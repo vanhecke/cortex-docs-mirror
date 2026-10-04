@@ -186,13 +186,14 @@ After you create an automation rule, the rule is added to the **Automation Rules
 
 <details>
 
-<summary>Scope-based access control for automation rules</summary>
+<summary>Editing automation rules</summary>
 
-Automation rules support SBAC (scope-based access control). The following parameters are considered when editing a rule:
+The following parameters are considered when editing a rule:
 
-* If **Scope-Based Access Control (SBAC)** is enabled and **Endpoint Scoping Mode** is set to restrictive mode, you can edit an automation rule if you are scoped to all tags in the rule.
-* If **Scope-Based Access Control (SBAC)** is enabled and **Endpoint Scoping Mode** is set to permissive mode, you can edit an automation rule if you are scoped to at least one tag listed in the rule.
+* If Scope-Based Access Control (SBAC) is enabled and **Endpoint Scoping Mode** is set to restrictive mode, you can edit an automation rule if you are scoped to all tags in the rule.
+* If **SBAC** is enabled and **Endpoint Scoping Mode** is set to permissive mode, you can edit an automation rule if you are scoped to at least one tag listed in the rule.
 * As a scoped user who has editing permissions to a rule, you can change the order among other rules that are locked.
 * If a rule was added when set to restrictive mode, and then changed to permissive (or vice versa), you will only have view permissions.
+* Editing permissions for automation rules respect the **Endpoints** scoping area only; all other SBAC areas will keep the rule locked for editing.
 
 </details>
