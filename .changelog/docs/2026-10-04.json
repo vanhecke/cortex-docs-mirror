@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-04",
+  "source": "docs",
+  "sha": "b5b5c91b65d8072adb5fa0f6ca2376cf45b33676",
+  "headline": "Agentic Playbook Builder documented in private preview; GCP gains an Automation API row, Azure drops a Graph permission",
+  "summary_md": "- Two changed cloud onboarding prerequisites and two new pages, all in the **Cortex XSIAM Documentation**.\n- **Google Cloud Platform** gained an **Automation** row in the required-APIs table, with six APIs that must be enabled on every scanned project.\n- **Microsoft Azure** dropped the Microsoft Graph `Application.Read.All` requirement from its provider permissions page entirely.\n- The **Agentic Playbook Builder** was documented as a private preview, with a child page of prompt examples; the XSIAM navigation grew from 2,232 to 2,234 pages.\n- The existing **Automation Engineer agent (preview)** page changed only in formatting — escaped dashes became a proper bullet list.",
+  "highlights": [
+    {
+      "title": "GCP onboarding adds an Automation capability row to the required APIs table",
+      "detail": "Automation requires `compute`, `container`, `storage`, `bigquery`, `cloudkms` and `cloudfunctions`, and an added note says that unlike every other row these must be enabled on every scanned project rather than only on projects already running the service.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/prerequisites-for-onboarding-gcp/required-apis"]
+    },
+    {
+      "title": "Azure onboarding no longer documents the Microsoft Graph Application.Read.All permission",
+      "detail": "The Microsoft Graph Application (GRAPH_API) section and its permission table were deleted, and the Discovery Engine bullet lost the sub-bullets explaining when the permission was used at tenant versus management group and subscription scope.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions"]
+    },
+    {
+      "title": "New page for the Agentic Playbook Builder, a private preview on top of the Automation Engineer agent",
+      "detail": "The page covers creating, maintaining and querying playbooks from natural language prompts, the AI Assisted tag applied automatically to anything the agent generates or significantly modifies, and a Known limitations list that restricts the agent to installed platform content.",
+      "paths": ["xsiam/configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-agentic-playbook-builder-private-preview"]
+    },
+    {
+      "title": "Compute Units for the Agentic Playbook Builder are free during the private preview",
+      "detail": "The new page states that consumed Compute Units are not charged against license usage during the private preview phase, and that usage tracking metrics for Compute Units are currently unavailable.",
+      "paths": ["xsiam/configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-agentic-playbook-builder-private-preview"]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/prerequisites-for-onboarding-gcp/required-apis": "Adds an Automation row requiring six APIs, with a note that they must be enabled on every scanned project rather than only those running the service.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions": "Removes the Microsoft Graph Application.Read.All requirement: the GRAPH_API section, its permission table and the per-scope usage notes are all gone.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-agentic-playbook-builder-private-preview": "New page documenting natural-language playbook creation, optimization and querying through the Automation Engineer agent, plus the preview's known limitations.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-agentic-playbook-builder-private-preview/agentic-playbook-builder-prompt-examples": "New child page tabulating four use case scenarios against the prompts that generate the corresponding XSIAM response playbooks.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-automation-engineer-agent-preview": "Formatting only — the prompt examples under step 4 became a markdown bullet list instead of escaped dashes."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
