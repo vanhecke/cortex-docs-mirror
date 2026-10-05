@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-04",
+  "source": "content",
+  "sha": "e508b7e60690068d175dd3e96ea6fd32f5db1319",
+  "headline": "Unit42 threat intel feed reworked, and a vCenter vcsa-audit SYSCALL parsing fix",
+  "summary_md": "- Six packs moved on six commits: **Unit42ThreatIntelligencebyPaloAltoNetworks**, **NozomiNetworks**, **Asimily_Insight**, **Netskope**, **VMwareVCenter** and **CybleEventsV2**.\n- **Unit42ThreatIntelligencebyPaloAltoNetworks** is four fifths of the day — 1,309 insertions against 512 deletions, the only pack with substantial rewriting rather than addition.\n- **VMwareVCenter** fixes corrupted `SYSCALL` fields in `vcsa-audit` on both the parsing and the modeling side, so previously ingested events were mapped wrong.\n- **Asimily_Insight** and **NozomiNetworks** are mostly additive (156/4 and 177/14); **CybleEventsV2** is a 10-line import fix.",
+  "highlights": [
+    {
+      "title": "Unit42 threat intelligence feed rewritten in place",
+      "detail": "1,309 insertions and 512 deletions in one commit (#45685) — by churn the only pack on the day whose existing code was substantially replaced rather than extended.",
+      "paths": ["Packs/Unit42ThreatIntelligencebyPaloAltoNetworks"]
+    },
+    {
+      "title": "vCenter vcsa-audit SYSCALL field corruption fixed in parsing and modeling",
+      "detail": "CRTX-257939 (#46087) changes both the parsing rule and the modeling rule, so the corruption affected how the field landed in the data model, not just how it was read.",
+      "paths": ["Packs/VMwareVCenter"]
+    },
+    {
+      "title": "Nozomi Networks integration improvements",
+      "detail": "177 insertions against 14 deletions (#46094), the second largest edit of the day and almost entirely new code.",
+      "paths": ["Packs/NozomiNetworks"]
+    },
+    {
+      "title": "Asimily Insight gains NAS and location device fields",
+      "detail": "156 insertions and 4 deletions (#46092) adding two device field groups; new fields rather than changed ones.",
+      "paths": ["Packs/Asimily_Insight"]
+    },
+    {
+      "title": "A failed event type now keeps its cursor instead of re-fetching",
+      "detail": "XSUP-76593 (#46072) is the day's only commit naming no pack, and Netskope the only pack naming no commit; it stops a failed fetch from restarting the event type from the beginning.",
+      "paths": ["Packs/Netskope"]
+    }
+  ],
+  "items": {
+    "Packs/Unit42ThreatIntelligencebyPaloAltoNetworks": "Feed reworked: 1,309 insertions against 512 deletions, the day's only large in-place rewrite (#45685).",
+    "Packs/VMwareVCenter": "Fixes vcsa-audit SYSCALL field corruption in both the parsing rule and the modeling rule (#46087).",
+    "Packs/NozomiNetworks": "Integration improvements, 177 lines added and 14 removed (#46094).",
+    "Packs/Asimily_Insight": "Adds NAS and location device fields, 156 insertions with 4 deletions (#46092).",
+    "Packs/Netskope": "Event collection keeps the cursor for an event type whose fetch failed rather than re-fetching it (#46072).",
+    "Packs/CybleEventsV2": "Fixes a broken demisto import, 10 insertions and 9 deletions (#46089)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
