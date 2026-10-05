@@ -171,12 +171,17 @@ Enabling the full list on all projects is the simplest approach and guarantees c
 
 If you enable any of the following Cortex XSIAM capabilities, the listed APIs must be enabled on every scanned project that holds the relevant resources. These are in addition to the core APIs, not a replacement for them.
 
-| Capability                              | APIs required on scanned projects                                                                              |
-| --------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Agentless Disk Scanning                 | `compute.googleapis.com`                                                                                       |
-| Data Security Posture Management (DSPM) | `bigquery.googleapis.com`, `bigtableadmin.googleapis.com`, `sqladmin.googleapis.com`, `storage.googleapis.com` |
-| Registry Scanning                       | `artifactregistry.googleapis.com`                                                                              |
-| Serverless Scanning                     | `cloudfunctions.googleapis.com`, `storage.googleapis.com`                                                      |
+| Capability                              | APIs required on scanned projects                                                                                                                                     |
+| --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Agentless Disk Scanning                 | `compute.googleapis.com`                                                                                                                                              |
+| Automation (see note below)             | `compute.googleapis.com`, `container.googleapis.com`, `storage.googleapis.com`, `bigquery.googleapis.com`, `cloudkms.googleapis.com`, `cloudfunctions.googleapis.com` |
+| Data Security Posture Management (DSPM) | `bigquery.googleapis.com`, `bigtableadmin.googleapis.com`, `sqladmin.googleapis.com`, `storage.googleapis.com`                                                        |
+| Registry Scanning                       | `artifactregistry.googleapis.com`                                                                                                                                     |
+| Serverless Scanning                     | `cloudfunctions.googleapis.com`, `storage.googleapis.com`                                                                                                             |
+
+{% hint style="info" %}
+**Note:** Unlike the other rows in this table, the Automation APIs must be enabled on every scanned project, not only on projects that already run the corresponding GCP service. Automation performs remediation actions, such as updating a firewall rule or revoking a storage bucket policy, directly against the resource's own project, so that project needs the relevant API enabled regardless of whether Cortex XSIAM discovered the resource through it. `cloudasset.googleapis.com`, `cloudresourcemanager.googleapis.com`, `serviceusage.googleapis.com`, and `iam.googleapis.com` are already required everywhere as Core APIs, so they are not repeated here.
+{% endhint %}
 
 #### Enable the APIs on the service account project <a href="#enable-the-apis-on-the-service-account-project" id="enable-the-apis-on-the-service-account-project"></a>
 

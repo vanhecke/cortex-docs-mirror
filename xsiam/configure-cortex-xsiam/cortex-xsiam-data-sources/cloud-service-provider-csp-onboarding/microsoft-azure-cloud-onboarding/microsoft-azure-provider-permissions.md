@@ -6,9 +6,7 @@ description: List of Microsoft Azure provider permissions for Cortex XSIAM.
 
 When onboarding Microsoft Azure using the onboarding wizard, Cortex XSIAM requests only the permissions needed for the security capabilities you enable, following the principle of least privilege. The required permissions depend on your onboarding scope (tenant, management group, or subscription) and your selected security capabilities. Permissions fall into three categories:
 
-* **Required at all scopes:** the Discovery Engine capability, which provides the asset visibility that all other Cortex XSIAM capabilities depend on and cannot be deselected. It requires the Microsoft Graph `Application.Read.All` permission, which is used as follows:
-  * **Tenant scope:** during onboarding to create the Cortex service principal, and post-onboarding for ongoing asset discovery.
-  * **Management group and subscription scopes:** during onboarding only, to create the Cortex service principal.
+* **Required at all scopes:** the Discovery Engine capability, which provides the asset visibility that all other Cortex XSIAM capabilities depend on and cannot be deselected.
 * **Required at tenant or management group scope only:** the Base capability, which grants the remediation role and cross-subscription managed identities. It is not requested at subscription scope.
 * **Conditional on selected capabilities:** requested only when the corresponding capability is enabled. Capabilities can be added or removed later, and the requested permissions adjust accordingly.
 
@@ -88,14 +86,6 @@ This custom Azure RBAC role has the minimal permissions needed for the Cortex Se
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Microsoft.PolicyInsights/remediations/read  | Retrieve Azure Policy remediation task details. Cortex uses this permission to monitor policy remediation status during onboarding deployments.                                            |
 | Microsoft.PolicyInsights/remediations/write | Create or update Azure Policy remediation tasks for Cortex onboarding. Cortex uses this permission to trigger policy-based remediation that deploys onboarding resources to subscriptions. |
-
-**Microsoft Graph Application (GRAPH\_API)**
-
-While not a traditional Azure RBAC custom role, this category represents a single Microsoft Graph application permission assigned directly to the Cortex service principal in your Entra ID tenant. This access is scoped strictly to your Microsoft Entra ID (formerly Azure AD) tenant environment. This permission is read-only and is not utilized for any post-onboarding scanning or operational workflows across Subscription and Management Group onboarding scopes.
-
-| Permission           | Description                                                                                                                                                                                |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Application.Read.All | This permission is assigned only for the creation of the Cortex service principal during onboarding and is not used post-onboarding. The permission is assigned for all onboarding scopes. |
 
 ## Discovery Engine
 

@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2232,
+  "page_count": 2234,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -7448,6 +7448,19 @@
                     {
                       "title": "Automation Engineer prompt examples",
                       "path": "configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-automation-engineer-agent-preview/automation-engineer-prompt-examples",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Accelerate playbook development using the Agentic Playbook Builder (private preview)",
+                  "path": "configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-agentic-playbook-builder-private-preview",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Agentic Playbook Builder prompt examples",
+                      "path": "configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-agentic-playbook-builder-private-preview/agentic-playbook-builder-prompt-examples",
                       "type": "document",
                       "children": []
                     }

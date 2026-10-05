@@ -42,9 +42,9 @@ For more information, see [Agentic Assistant role-based access control](../../co
 3. Click the Agentic Assistant icon. The Agentic Assistant pane opens with the Automation Engineer agent automatically selected.
 4. In the chat interface, enter a natural language prompt describing the automation you want to build or the change you want to make.\
    The agent automatically uses the active playbook as context. Any request to create, modify, or query details applies specifically to that playbook.\
-   Examples:\
-   \- "Build a playbook that is triggered by a phishing alert, extracts the sender's domain, and checks its reputation using VirusTotal. If malicious, block the domain in Okta and notify the security team via Slack."\
-   \- “Create a playbook that is triggered by a new network alert containing an IP address. First, run standard IP enrichment and threat intelligence lookups to triage the IP and check for associated malware. Next, add a conditional task to evaluate if the IP is marked as malicious. If it is malicious, use the mail integration to send an email to IT@palo.com containing the IP address, the alert details, and the associated malware context. If it is benign, close the incident.”
+   Examples:
+   * "Build a playbook that is triggered by a phishing alert, extracts the sender's domain, and checks its reputation using VirusTotal. If malicious, block the domain in Okta and notify the security team via Slack."
+   * “Create a playbook that is triggered by a new network alert containing an IP address. First, run standard IP enrichment and threat intelligence lookups to triage the IP and check for associated malware. Next, add a conditional task to evaluate if the IP is marked as malicious. If it is malicious, use the mail integration to send an email to IT@palo.com containing the IP address, the alert details, and the associated malware context. If it is benign, close the incident.”
 5. Click the submit arrow or press Enter to submit the prompt.\
    The Agentic Assistant then displays:
    * The plan describing the steps the Automation Engineer agent took, including analyzing the request, retrieving relevant integrations, and generating the playbook logic.
