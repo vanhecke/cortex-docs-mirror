@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-04",
+  "sha": "fce4eb89126fbd4905d32bf289570848b5b783a9",
+  "committed_at": "2026-10-04T18:54:01+03:00",
+  "packs": [
+    {
+      "name": "Asimily_Insight",
+      "insertions": 156,
+      "deletions": 4
+    },
+    {
+      "name": "CybleEventsV2",
+      "insertions": 10,
+      "deletions": 9
+    },
+    {
+      "name": "Netskope",
+      "insertions": 97,
+      "deletions": 29
+    },
+    {
+      "name": "NozomiNetworks",
+      "insertions": 177,
+      "deletions": 14
+    },
+    {
+      "name": "Unit42ThreatIntelligencebyPaloAltoNetworks",
+      "insertions": 1309,
+      "deletions": 512
+    },
+    {
+      "name": "VMwareVCenter",
+      "insertions": 27,
+      "deletions": 5
+    }
+  ],
+  "commits": [
+    {
+      "sha": "8665526f2055714b571b437df121f12bad997a29",
+      "subject": "Unit42Feed - Incremental Improvements (#45685)"
+    },
+    {
+      "sha": "574a85f4389e5ee41baee10f83a3134122341159",
+      "subject": "XSUP-76593 | keep failed event type cursor instead of re-fetching (#46072)"
+    },
+    {
+      "sha": "a7a1bea8652d0175d15b28765e3e7aec8c704533",
+      "subject": "XSUP-77962: CybleEvents  v2 - fix demisto import (#46089)"
+    },
+    {
+      "sha": "ac6859b9190ed079b65c2d7fc943edb30ab9d0b5",
+      "subject": "CRTX-257939 - fix vCenter vcsa-audit SYSCALL field corruption (parsing + modeling) (#46087)"
+    },
+    {
+      "sha": "2d51e71a47e33e7d5c773e62a280d43696e9f45d",
+      "subject": "Add NAS and location device fields to Asimily Insight (#46092)"
+    },
+    {
+      "sha": "fce4eb89126fbd4905d32bf289570848b5b783a9",
+      "subject": "Nozomi XSOAR integration improvements (#46094)"
+    }
+  ]
+}
