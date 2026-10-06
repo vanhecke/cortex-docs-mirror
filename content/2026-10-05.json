@@ -1,0 +1,235 @@
+{
+  "date": "2026-10-05",
+  "sha": "6ee82c1818e6fbf40e2e3dc3656ea4350b2a3a9b",
+  "committed_at": "2026-10-05T22:18:03+03:00",
+  "packs": [
+    {
+      "name": "AWS-EC2",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "AWS-Enrichment-Remediation",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "AWS_SystemManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AbuseDB",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Active_Directory_Query",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "AggregatedScripts",
+      "insertions": 3424,
+      "deletions": 1
+    },
+    {
+      "name": "Algosec",
+      "insertions": 29,
+      "deletions": 6
+    },
+    {
+      "name": "Azure",
+      "insertions": 2339,
+      "deletions": 2
+    },
+    {
+      "name": "Azure-Enrichment-Remediation",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Campaign",
+      "insertions": 152,
+      "deletions": 46
+    },
+    {
+      "name": "CheckpointFirewall",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Cisco-umbrella-cloud-security",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CiscoUmbrellaReporting",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CloudIncidentResponse",
+      "insertions": 44,
+      "deletions": 9
+    },
+    {
+      "name": "Core",
+      "insertions": 22,
+      "deletions": 4
+    },
+    {
+      "name": "DemistoRESTAPI",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "FeedMISP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Forcepoint",
+      "insertions": 15,
+      "deletions": 4
+    },
+    {
+      "name": "HelloWorld",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "IronPort",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Jira",
+      "insertions": 44,
+      "deletions": 9
+    },
+    {
+      "name": "KnowBe4_KMSAT",
+      "insertions": 101,
+      "deletions": 61
+    },
+    {
+      "name": "Malware",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "McAfee_ESM",
+      "insertions": 681,
+      "deletions": 68
+    },
+    {
+      "name": "MicrosoftGraphMail",
+      "insertions": 28,
+      "deletions": 4
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "NVIDIA_DOCA_Argus",
+      "insertions": 86,
+      "deletions": 47
+    },
+    {
+      "name": "Okta",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Palo_Alto_Networks_WildFire",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Phishing",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "PrismaCloud",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Slack",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "Smokescreen_IllusionBLACK",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Tenable_sc",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ThreatGrid",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TrendMicroVisionOne",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Unit42ThreatIntelligencebyPaloAltoNetworks",
+      "insertions": 14,
+      "deletions": 4
+    },
+    {
+      "name": "rasterize",
+      "insertions": 205,
+      "deletions": 122
+    }
+  ],
+  "commits": [
+    {
+      "sha": "7cfaab96c9a8d2dce1d6343202483b6aae2d46c4",
+      "subject": "New Script: block-url (#45865)"
+    },
+    {
+      "sha": "ba14ed4973b38b01f0f336228e6c6f7e64178f01",
+      "subject": "migrate azure firewall policy (#45883)"
+    },
+    {
+      "sha": "21046932c9657acd03d95bb359064ab20200f903",
+      "subject": "chore(docker): update docker images to latest tags (#46084)"
+    },
+    {
+      "sha": "4c3ef64de1219eef6a981c24214d21e95a25a287",
+      "subject": "Fix / XSUP-77132 / Rasterize under high concurrency (#45984)"
+    },
+    {
+      "sha": "04dbf4b4536b0eaf7cf807a7126e07b0c36543f6",
+      "subject": "XSUP-78147: ShowCampaignLastIncidentOccurred - use occurred instead of created (#46091)"
+    },
+    {
+      "sha": "b125b4b1fad8fca17e5dd1975d53b1e44d2d7772",
+      "subject": "CRTX-280417: NVIDIA DOCA Argus modeling rule Enhancement  (#46052)"
+    },
+    {
+      "sha": "42f6db107576e62df55b80a03e289c1d8f0d599b",
+      "subject": "Improved the ***msgraph-mail-test*** command error handling. (#45767)"
+    },
+    {
+      "sha": "61bbe8e43fd747992377632a9d5cedf406a6dfd5",
+      "subject": "rename pack from KMSAT to KSAT (#46096)"
+    },
+    {
+      "sha": "6ee82c1818e6fbf40e2e3dc3656ea4350b2a3a9b",
+      "subject": "Ciac 14355 trellix esm 11.6 aes login (#45992)"
+    }
+  ]
+}
