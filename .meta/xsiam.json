@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2234,
+  "page_count": 2233,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -6886,14 +6886,7 @@
               "title": "Cloud Posture and Runtime Security data sources",
               "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-posture-and-runtime-security-data-sources",
               "type": "document",
-              "children": [
-                {
-                  "title": "Activate AppSec Transporter",
-                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-posture-and-runtime-security-data-sources/activate-appsec-transporter",
-                  "type": "document",
-                  "children": []
-                }
-              ]
+              "children": []
             },
             {
               "title": "External alerts using External Issue Mapping",

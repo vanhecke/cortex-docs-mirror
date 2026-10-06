@@ -73,27 +73,19 @@ If you apply a new template, all the customizations to the previous template you
 
 Use the filters detailed in the following table to define rule conditions. This option provides an exceptional degree of granularity to customize your rule conditions.
 
-| Attribute                      | Type           | Condition example                                                       |
-| ------------------------------ | -------------- | ----------------------------------------------------------------------- |
-| Alert Name                     | String         |                                                                         |
-| Severity                       | enum           | High/Medium/Low                                                         |
-| Detection type                 | enum           | Detection type = WF/ AURL/Analytics                                     |
-| day\_of\_week                  | enum           | day\_of\_week in \['Sat','Sun']                                         |
-| sender\_ip                     | IP             | sender\_ip not\_in\_cidr \['10.0.0.0/8','192.168.0.0/16']               |
-| sender\_ip\_geo.country        | String         | sender\_ip\_geo.country not\_in \['US','IL','GB']                       |
-| spf.result                     | enum           | spf.result in \['fail','softfail']                                      |
-| dmarc.result                   | enum           | dmarc.result == 'fail'                                                  |
-| body.language                  | Set (string)   | body.language == 'en'                                                   |
-| urls.count                     | Number         | urls.count >= 3                                                         |
-| urls.any\_malicious            | Boolean        | urls.any\_malicious == true                                             |
-| urls.primary\_category         | enum           | urls.primary\_category intersects \['gambling','adult-and-pornography'] |
-| urls.risk\_level               | Set (string)   | urls.risk\_level intersects \['high-risk']                              |
-| attachments.count              | Number         | attachments.count >= 1                                                  |
-| attachments.extensions         | Set (string)   | attachments.extensions intersects \['exe','js','hta']                   |
-| attachments.total\_size        | Number (bytes) | attachments.total\_size > 1000000                                       |
-| headers.has\_list\_unsubscribe | Boolean        | headers.has\_list\_unsubscribe == true                                  |
-| headers.auto\_submitted        | enum           | headers.auto\_submitted in \['auto-replied','auto-generated']           |
-| headers.reply\_to              | String         | domain(headers.reply\_to) != domain(from.address)                       |
+| Attribute               | Type           | Condition example                                                       |
+| ----------------------- | -------------- | ----------------------------------------------------------------------- |
+| Alert Name              | String         |                                                                         |
+| Severity                | enum           | High/Medium/Low                                                         |
+| Detection type          | enum           | Detection type = WF/ AURL/Analytics                                     |
+| body.language           | Set (string)   | body.language == 'en'                                                   |
+| urls.count              | Number         | urls.count >= 3                                                         |
+| urls.any\_malicious     | Boolean        | urls.any\_malicious == true                                             |
+| urls.primary\_category  | enum           | urls.primary\_category intersects \['gambling','adult-and-pornography'] |
+| urls.risk\_level        | Set (string)   | urls.risk\_level intersects \['high-risk']                              |
+| attachments.count       | Number         | attachments.count >= 1                                                  |
+| attachments.extensions  | Set (string)   | attachments.extensions intersects \['exe','js','hta']                   |
+| attachments.total\_size | Number (bytes) | attachments.total\_size > 1000000                                       |
 
 10. Click **Next**.
 11. Review the rule summary and either go back to change them or click **Create**.
