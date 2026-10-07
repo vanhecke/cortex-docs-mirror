@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-06",
+  "source": "content",
+  "sha": "233a7af24c17da60d1657015a475872faf2bed39",
+  "headline": "Okta ingestion replatformed onto a new standard-connector pack; Azure WAF migration",
+  "summary_md": "- 17 packs on 11 commits. **OktaStandardConnector** arrives as a new pack at 6,011 insertions and no deletions, while **Okta** drops 4,252 lines against 94 added (#46008).\n- **ApiModules** (5,012/22) and **Azure** (2,054/2) are the next largest, Azure on a WAF migration (#46016).\n- **Core** is the only pack that shrinks — 748 insertions against 1,151 deletions, on a deprecation replacement (#45968) plus a MITRE-tactics hotfix (#46022).\n- **Base** adds CommonServerPython 1.42.30 streaming parse/send helpers for asset and vulnerability ingestion (#46088), and transient errors sending to XSIAM are now retried (#46068).\n- Four MCP packs — Atlassian Cloud, Generic, GitHub and ServiceNow — move 9 lines each on one shared Docker image bump (#46074) and nothing else.",
+  "highlights": [
+    {
+      "title": "Okta moves to a standard connector in a new pack",
+      "detail": "OktaStandardConnector is created with 6,011 insertions and zero deletions while the existing Okta pack loses 4,252 lines against 94 added (#46008) — the largest reshaping of the day, and a relocation rather than an extension.",
+      "paths": ["Packs/OktaStandardConnector", "Packs/Okta"]
+    },
+    {
+      "title": "Azure WAF migration",
+      "detail": "2,054 insertions against 2 deletions (#46016), so almost entirely new code rather than a rewrite of what was there.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "Core shrinks on a deprecation replacement",
+      "detail": "1,151 deletions against 748 insertions (#45968) makes Core the only pack on the day with net removal.",
+      "paths": ["Packs/Core"]
+    },
+    {
+      "title": "CommonServerPython 1.42.30 adds streaming ingestion helpers",
+      "detail": "New parse and send helpers for memory-efficient asset and vulnerability ingestion (#46088), landing in Base at 766 insertions against 2 deletions.",
+      "paths": ["Packs/Base"]
+    },
+    {
+      "title": "Slack Event Collector timeout fixed",
+      "detail": "XSUP-74148 and XSUP-78037 (#45981), 328 insertions against 37 deletions.",
+      "paths": ["Packs/Slack"]
+    },
+    {
+      "title": "ApiModules sees the day's largest edit with no commit naming it",
+      "detail": "5,012 insertions against 22 deletions in shared API module code, and none of the 11 commit subjects mentions the pack.",
+      "paths": ["Packs/ApiModules"]
+    }
+  ],
+  "items": {
+    "Packs/OktaStandardConnector": "New pack: 6,011 insertions, no deletions, carrying Okta onto a standard connector (#46008).",
+    "Packs/Okta": "Loses 4,252 lines against 94 added as its collection moves to OktaStandardConnector (#46008).",
+    "Packs/ApiModules": "5,012 insertions against 22 deletions in shared API module code; no commit subject names the pack.",
+    "Packs/Azure": "Azure WAF migration, 2,054 insertions against 2 deletions (#46016).",
+    "Packs/Core": "Deprecation replacement (#45968) and a MITRE-tactics Concat hotfix (#46022); 748 insertions against 1,151 deletions, the day's only net shrink.",
+    "Packs/Base": "CommonServerPython 1.42.30 gains streaming parse/send helpers for asset and vulnerability ingestion (#46088).",
+    "Packs/CrowdStrikeOpenAPI": "470 insertions against 81 deletions, the fourth largest edit; no commit subject names the pack.",
+    "Packs/Tenable_io": "455 insertions against 84 deletions; no commit subject names the pack.",
+    "Packs/Campaign": "Fixes hyperlink issues and reworks widget layouts, XSUP-78154 (#46095), 429 insertions against 69.",
+    "Packs/Slack": "Slack Event Collector timeout fix, XSUP-74148 and XSUP-78037 (#45981), 328 insertions against 37.",
+    "Packs/CortexDataLake": "277 insertions against 100 deletions; no commit subject names the pack.",
+    "Packs/qualys": "Small edit, 24 insertions against 18 deletions; no commit subject names the pack.",
+    "Packs/CommonScripts": "Pack-ignore entry added so SendNotification.yml skips the GR109 check (#46150)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
