@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-05",
+  "source": "content",
+  "sha": "30c714a68c7a8645ea78b585cdba61709f3dc0db",
+  "headline": "A new block-url script and an Azure firewall policy migration, over a wide Docker image bump",
+  "summary_md": "- 39 packs on 9 commits, but most of that breadth is one shared Docker image bump (#46084): around 30 packs move between 9 and 44 lines and nothing more.\n- **AggregatedScripts** adds a new `block-url` script — 3,424 insertions against a single deletion (#45865), the day's largest change.\n- **Azure** migrates firewall policy, 2,339 insertions against 2 deletions (#45883).\n- **McAfee_ESM** gains Trellix ESM 11.6 AES login (681/68, #45992) and **rasterize** is fixed under high concurrency (205/122, XSUP-77132).\n- The **KnowBe4_KMSAT** pack is renamed from KMSAT to KSAT (#46096).",
+  "highlights": [
+    {
+      "title": "New block-url script",
+      "detail": "3,424 insertions against one deletion in AggregatedScripts (#45865) — by itself more than all the Docker bumps on the day combined.",
+      "paths": ["Packs/AggregatedScripts"]
+    },
+    {
+      "title": "Azure firewall policy migrated",
+      "detail": "2,339 insertions against 2 deletions (#45883), almost entirely new code.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "McAfee ESM adds Trellix ESM 11.6 AES login",
+      "detail": "CIAC-14355 (#45992), 681 insertions against 68 — a new authentication path for a newer appliance version.",
+      "paths": ["Packs/McAfee_ESM"]
+    },
+    {
+      "title": "Rasterize fixed under high concurrency",
+      "detail": "XSUP-77132 (#45984), 205 insertions against 122 deletions, making it proportionally the most rewritten pack of the day.",
+      "paths": ["Packs/rasterize"]
+    },
+    {
+      "title": "KnowBe4 pack renamed from KMSAT to KSAT",
+      "detail": "#46096, 101 insertions against 61 deletions; the pack directory is still KnowBe4_KMSAT, so the rename is to the pack's name rather than its path.",
+      "paths": ["Packs/KnowBe4_KMSAT"]
+    },
+    {
+      "title": "NVIDIA DOCA Argus modeling rule enhanced",
+      "detail": "CRTX-280417 (#46052), 86 insertions against 47 deletions — it changes how Argus events map into the data model, not just how they are read.",
+      "paths": ["Packs/NVIDIA_DOCA_Argus"]
+    }
+  ],
+  "items": {
+    "Packs/AggregatedScripts": "New block-url script, 3,424 insertions against one deletion (#45865).",
+    "Packs/Azure": "Azure firewall policy migration, 2,339 insertions against 2 deletions (#45883).",
+    "Packs/McAfee_ESM": "Adds Trellix ESM 11.6 AES login, CIAC-14355 (#45992), 681 insertions against 68.",
+    "Packs/rasterize": "Fixes rasterize under high concurrency, XSUP-77132 (#45984), 205 insertions against 122.",
+    "Packs/KnowBe4_KMSAT": "Pack renamed from KMSAT to KSAT (#46096); the directory name is unchanged.",
+    "Packs/NVIDIA_DOCA_Argus": "Modeling rule enhancement, CRTX-280417 (#46052), 86 insertions against 47.",
+    "Packs/Campaign": "ShowCampaignLastIncidentOccurred now reads the occurred time instead of the created time, XSUP-78147 (#46091).",
+    "Packs/MicrosoftGraphMail": "Improves error handling in the msgraph-mail-test command (#45767)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
