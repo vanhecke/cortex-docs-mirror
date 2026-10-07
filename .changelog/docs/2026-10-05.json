@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-05",
+  "source": "docs",
+  "sha": "4bdcbc4db65d87f40100ee16f684f17d05515c31",
+  "headline": "Email remediation rules drop sender IP, SPF, DMARC and reply-to conditions; AppSec Transporter page removed",
+  "summary_md": "- **Email remediation response rules** lost eight condition attributes, among them `sender_ip`, `spf.result`, `dmarc.result` and `headers.reply_to`.\n- The **Activate AppSec Transporter** page was deleted from the Cloud Posture and Runtime Security data sources; the same feature is still documented as a Broker VM applet.\n- **Salesforce ingestion** now enumerates 18 linked real-time event objects where it previously gave two examples.\n- The Salesforce administrative prerequisite narrowed to a **Full System Admin (read only)**.",
+  "highlights": [
+    {
+      "title": "Eight filter attributes removed from email remediation rule conditions",
+      "detail": "day_of_week, sender_ip, sender_ip_geo.country, spf.result, dmarc.result, headers.has_list_unsubscribe, headers.auto_submitted and headers.reply_to no longer appear in the condition table, leaving only name, severity, detection type, body, URL and attachment filters.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/cortex-advanced-email-security/automate-remediation-for-the-cortex-advanced-email-security-module/email-remediation-response-rules"
+      ]
+    },
+    {
+      "title": "Activate AppSec Transporter deleted from the Cloud Posture and Runtime Security data sources",
+      "detail": "The surviving copy is the Broker VM data collector applet page, which carries the same Cloud Runtime Security, Cloud Posture Security or Cortex XSIAM Premium licence note.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-posture-and-runtime-security-data-sources/activate-appsec-transporter",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-transporter"
+      ]
+    },
+    {
+      "title": "Salesforce real-time events row now names 18 event objects",
+      "detail": "ApiAnomalyEvent, CredentialStuffingEvent, SessionHijackingEvent, LoginAnomalyEvent and 14 more are listed with links, replacing the earlier \"such as ApiEvent, ReportAnomalyEvent\"; the table was rewritten as inline HTML.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/salesforce/ingest-logs-and-data-from-salesforce"
+      ]
+    },
+    {
+      "title": "Salesforce client credentials flow now specifies a read-only Full System Admin",
+      "detail": "The administrative access prerequisite for creating the External Client App changed from \"a Full System Admin\" to \"a Full System Admin (read only)\".",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/salesforce/ingest-logs-and-data-from-salesforce"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/detect-investigate-and-respond-to-threats/cortex-advanced-email-security/automate-remediation-for-the-cortex-advanced-email-security-module/email-remediation-response-rules": "Eight condition attributes removed, including sender IP, SPF, DMARC, geo-country and reply-to filters.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-posture-and-runtime-security-data-sources/activate-appsec-transporter": "Page deleted; the Broker VM applet page Activate Transporter still documents the feature.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/salesforce/ingest-logs-and-data-from-salesforce": "Lists 18 linked real-time event objects and narrows the admin prerequisite to a read-only Full System Admin.",
+    "README": "Cortex XSIAM page count fell from 2234 to 2233, matching the deleted page.",
+    ".meta/xsiam": "Navigation manifest dropped the Activate AppSec Transporter entry."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
