@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-06",
+  "sha": "e2f53c303951b45b59af738d63011c1a7b9cbae4",
+  "committed_at": "2026-10-06T19:59:52+03:00",
+  "packs": [
+    {
+      "name": "ApiModules",
+      "insertions": 5012,
+      "deletions": 22
+    },
+    {
+      "name": "AtlassianCloudMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Azure",
+      "insertions": 2054,
+      "deletions": 2
+    },
+    {
+      "name": "Base",
+      "insertions": 766,
+      "deletions": 2
+    },
+    {
+      "name": "Campaign",
+      "insertions": 429,
+      "deletions": 69
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Core",
+      "insertions": 748,
+      "deletions": 1151
+    },
+    {
+      "name": "CortexDataLake",
+      "insertions": 277,
+      "deletions": 100
+    },
+    {
+      "name": "CrowdStrikeOpenAPI",
+      "insertions": 470,
+      "deletions": 81
+    },
+    {
+      "name": "GenericMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GitHubMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Okta",
+      "insertions": 94,
+      "deletions": 4252
+    },
+    {
+      "name": "OktaStandardConnector",
+      "insertions": 6011,
+      "deletions": 0
+    },
+    {
+      "name": "ServiceNowMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Slack",
+      "insertions": 328,
+      "deletions": 37
+    },
+    {
+      "name": "Tenable_io",
+      "insertions": 455,
+      "deletions": 84
+    },
+    {
+      "name": "qualys",
+      "insertions": 24,
+      "deletions": 18
+    }
+  ],
+  "commits": [
+    {
+      "sha": "948c54d0c85055b9a094ff5109bbc78ee473faa0",
+      "subject": "SLS - Internal Improvements (#46057)"
+    },
+    {
+      "sha": "4a7169e00d486eec1fcfabff73b3b018283cb301",
+      "subject": "Updated the Docker image to: *demisto/mcp:1.0.0.10120494*. (#46074)"
+    },
+    {
+      "sha": "968a0566966728553f9a29509fbe2aff8f0d1341",
+      "subject": "Standard Connector Okta (#46008)"
+    },
+    {
+      "sha": "a04998c336a9f6413a630e6cd792b8a1d9672bf4",
+      "subject": "XSUP-74148 | XSUP-78037 | Slack Event Collector fix a timeout issue (#45981)"
+    },
+    {
+      "sha": "8c58f3b6771ea975c2d50ecdbe1793a803dfca20",
+      "subject": "Get Entity Alerts by MITRE Tactics - hotfix for Concat error receiving a list (#46022)"
+    },
+    {
+      "sha": "44eaf0dd7522ba0431ce5a97335098b51e773282",
+      "subject": "CommonServerPython: add streaming parse/send helpers for memory-efficient asset & vulnerability ingestion (1.42.30) (#46088)"
+    },
+    {
+      "sha": "0cd04a362fe70f88681b909acdf0f78768ed3cad",
+      "subject": "azure_waf_migration (#46016)"
+    },
+    {
+      "sha": "239375268c1d946ad64e18f633573b5c72859582",
+      "subject": "XSUP-77050 | retry transient errors when sending data to XSIAM (#46068)"
+    },
+    {
+      "sha": "281efc7c86a21e1ac5860de65a2c2e7ba0f39258",
+      "subject": "Crtx 281170 - Deprecation replacement (#45968)"
+    },
+    {
+      "sha": "0341da8689ca248b6030d72f44a1f92ac7cc75f3",
+      "subject": "Fix/XSUP-78154/Fix hyperlink issues and improve widget layouts in Campaign pack (#46095)"
+    },
+    {
+      "sha": "e2f53c303951b45b59af738d63011c1a7b9cbae4",
+      "subject": "chore(CommonScripts): ignore GR109 for SendNotification.yml via pack-ignore (#46150)"
+    }
+  ]
+}
