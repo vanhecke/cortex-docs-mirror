@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-06",
+  "source": "docs",
+  "sha": "f3705dde5e1ed40705a397b84765e89b0f93ff1c",
+  "headline": "XDR agent kernel tables add 369 Linux kernel versions, every one requiring content 2450-42344",
+  "summary_md": "- **Cortex XDR agent kernel support** gained 369 kernel versions across 45 tables and 11 distributions, with nothing removed.\n- Every added row lists **2450-42344** as its minimal content version, so the whole refresh rides a single content release.\n- **Ubuntu** (82 rows), **Red Hat Enterprise Linux** (79) and **Amazon Linux 2** (72) moved most; no distribution or release gained a new support page.\n- Outside the kernel tables, only **Docker image security** changed: headings restructured and an embedded image table dropped.",
+  "highlights": [
+    {
+      "title": "All 369 new kernel rows require minimal content version 2450-42344",
+      "detail": "No added row names any earlier content version, so an agent below that content release picks up none of this new kernel support.",
+      "paths": [
+        "linux-kernels/red-hat-enterprise-linux-rhel/x86_64/9",
+        "linux-kernels/ubuntu/x86_64/22"
+      ]
+    },
+    {
+      "title": "Oracle Linux 9 [x86_64] gained more kernels than any other single table",
+      "detail": "29 new rows, ahead of Ubuntu 22 [x86_64] at 24 and Red Hat Enterprise Linux 9 [x86_64] at 20.",
+      "paths": [
+        "linux-kernels/oracle-linux/x86_64/9"
+      ]
+    },
+    {
+      "title": "Docker image security replaced an embedded image table with a text heading",
+      "detail": "The screenshot table at the top of the page became a \"Vunerability management\" heading, spelled that way upstream, and the bold Response prioritization and Troubleshooting labels became level-three headings.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/engines/install-an-engine/docker/docker-image-security"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/engines/install-an-engine/docker/docker-image-security": "Drops an embedded image table and promotes the Response prioritization and Troubleshooting labels to headings.",
+    "linux-kernels/oracle-linux/x86_64/9": "29 kernel versions added, the largest single-table gain of the day.",
+    "linux-kernels/ubuntu/x86_64/22": "24 kernel versions added.",
+    "linux-kernels/red-hat-enterprise-linux-rhel/x86_64/9": "20 kernel versions added.",
+    "linux-kernels/oracle-linux/x86_64/8": "17 kernel versions added.",
+    "linux-kernels/ubuntu/aarch64/22": "15 kernel versions added.",
+    "linux-kernels/red-hat-enterprise-linux-rhel/x86_64/10": "13 kernel versions added.",
+    "linux-kernels/red-hat-enterprise-linux-rhel/aarch64/10": "13 kernel versions added.",
+    "linux-kernels/red-hat-enterprise-linux-rhel/aarch64/9": "13 kernel versions added.",
+    "linux-kernels/ubuntu/x86_64/26": "9 kernel versions added."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
