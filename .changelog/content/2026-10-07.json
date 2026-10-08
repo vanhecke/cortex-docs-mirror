@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-07",
+  "source": "content",
+  "sha": "843c2345e8db299fea57af0bd995c2ddb934aa9f",
+  "headline": "New community IsMalicious pack and Panorays supply-chain ingestion, over a 21-pack uniform bump",
+  "summary_md": "- 25 packs on 6 commits, but 21 of those packs move only 5–12 lines each, alongside commits preparing content for a force update (#45950) and editing a layout's edit section (#46122).\n- **Panorays** is the day's largest change at 2,162 insertions against 189 deletions, adding ingestion of critical supplier (supply chain) findings (#46121).\n- **IsMalicious** arrives as a new community indicator reputation pack, 894 insertions and no deletions (#46154).\n- **ArcSightESM** fixes the v2 Query Viewer parser for ESM v7.9 and later, XSUP-77610 (#46177).\n- **AWS_WAF** takes 87 insertions against 4 deletions under XSUP-77079 (#45966).",
+  "highlights": [
+    {
+      "title": "Panorays ingests critical supplier supply-chain findings",
+      "detail": "2,162 insertions against 189 deletions (#46121) — the day's largest diff, and the only pack whose change is big enough to rework existing code rather than merely add to it.",
+      "paths": ["Packs/Panorays"]
+    },
+    {
+      "title": "IsMalicious joins the catalog as a community reputation pack",
+      "detail": "894 insertions with zero deletions (#46154), so the pack is new rather than revised, and it is contributed by the community rather than supported.",
+      "paths": ["Packs/IsMalicious"]
+    },
+    {
+      "title": "ArcSight ESM v2 Query Viewer parser fixed for ESM v7.9+",
+      "detail": "101 insertions against 3 deletions carrying XSUP-77610 (#46177), which matters to anyone collecting Query Viewer data from a recent ESM.",
+      "paths": ["Packs/ArcSightESM"]
+    },
+    {
+      "title": "AWS WAF reworked under XSUP-77079",
+      "detail": "87 insertions against 4 deletions (#45966) — far more added than replaced, in the only AWS pack on the day to move more than a handful of lines.",
+      "paths": ["Packs/AWS_WAF"]
+    },
+    {
+      "title": "Twenty-one packs move 5–12 lines each and nothing names them",
+      "detail": "AWS, Azure, GCP, Core, EDL, rasterize, Workday, Zoom and thirteen others take a uniform small diff that none of the six commit subjects mentions.",
+      "paths": ["Packs/AWS", "Packs/Azure", "Packs/GCP", "Packs/Core", "Packs/EDL"]
+    }
+  ],
+  "items": {
+    "Packs/Panorays": "Ingests critical supplier (supply chain) findings; 2,162 insertions against 189 deletions, the day's largest change (#46121).",
+    "Packs/IsMalicious": "New community pack for indicator reputation: 894 insertions, no deletions (#46154).",
+    "Packs/ArcSightESM": "v2 Query Viewer parser fixed for ESM v7.9 and later, XSUP-77610 (#46177); 101 insertions against 3.",
+    "Packs/AWS_WAF": "87 insertions against 4 deletions under XSUP-77079 (#45966).",
+    "Packs/XSOARContentUpdateNotifications": "50 insertions against 3 deletions, the largest of the day's otherwise uniform small edits; no commit subject names the pack.",
+    "Packs/Workday": "12 insertions against 1 deletion, marginally beyond the bump the other small packs took; no commit subject names the pack."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
