@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-07",
+  "sha": "3f093b25c6a61bb0672967cd583c26c016b8802a",
+  "committed_at": "2026-10-07T22:35:57+03:00",
+  "packs": [
+    {
+      "name": "AWS",
+      "insertions": 5,
+      "deletions": 3
+    },
+    {
+      "name": "AWS-SNS-Listener",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "AWS_WAF",
+      "insertions": 87,
+      "deletions": 4
+    },
+    {
+      "name": "AkamaiProlexic",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "ArcSightESM",
+      "insertions": 101,
+      "deletions": 3
+    },
+    {
+      "name": "Azure",
+      "insertions": 5,
+      "deletions": 3
+    },
+    {
+      "name": "Core",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DemistoRESTAPI",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "EDL",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "GCP",
+      "insertions": 5,
+      "deletions": 3
+    },
+    {
+      "name": "GenericWebhook",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "ImageOCR",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "IsMalicious",
+      "insertions": 894,
+      "deletions": 0
+    },
+    {
+      "name": "MagnetForensics",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 5,
+      "deletions": 1
+    },
+    {
+      "name": "OktaStandardConnector",
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "name": "PaloAltoNetworks_DeviceSecurity",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "Palo_Alto_Networks_WildFire",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "Panorays",
+      "insertions": 2162,
+      "deletions": 189
+    },
+    {
+      "name": "SalesforceFusion",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "TAXIIServer",
+      "insertions": 7,
+      "deletions": 2
+    },
+    {
+      "name": "Workday",
+      "insertions": 12,
+      "deletions": 1
+    },
+    {
+      "name": "XSOARContentUpdateNotifications",
+      "insertions": 50,
+      "deletions": 3
+    },
+    {
+      "name": "Zoom",
+      "insertions": 7,
+      "deletions": 2
+    },
+    {
+      "name": "rasterize",
+      "insertions": 7,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "be13b65da594e61c09852a9297f3c1e225048d9a",
+      "subject": "XSUP-77079: AWS WAF (#45966)"
+    },
+    {
+      "sha": "419555c410a284c8340012259bbe5b4160822183",
+      "subject": "Prepare content for force update connectus (#45950)"
+    },
+    {
+      "sha": "fb5d813935cb01d1dd0a1c0f0f8297dab96796d0",
+      "subject": "Add community IsMalicious indicator reputation pack (#46154)"
+    },
+    {
+      "sha": "1316236692c27786c04dd730ac02b468271d7ceb",
+      "subject": "Panorays: ingest critical supplier (supply chain) findings (#46121)"
+    },
+    {
+      "sha": "83ca37df8d11e73ed030f687a6d3059aed69b31f",
+      "subject": " XSUP-77610: Fix ArcSight ESM v2 Query Viewer parser for ESM v7.9+ ba… (#46177)"
+    },
+    {
+      "sha": "3f093b25c6a61bb0672967cd583c26c016b8802a",
+      "subject": "Add fields and description to edit section in layout (#46122)"
+    }
+  ]
+}
