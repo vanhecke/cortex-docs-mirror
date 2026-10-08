@@ -15,7 +15,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 Cortex XSIAM supports the Sentry _Business Plan_ account type.
 
-To access Harness, Cortex XSIAM requires the following information, which you will specify during the connection process.
+To access Sentry, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
 * **Personal Token**: A personal access token generated from a Sentry account. This unique alphanumeric string gives SaaS Security read-only access to organization and member data for a Sentry organization.
 

@@ -9,7 +9,7 @@ description: >-
 To secure access to your ServiceNow data and successfully onboard to Cortex, you must complete two main phases:
 
 1. Create an application registry that the platform will use to access your ServiceNow data via the REST API. The configuration consists of creating a user, creating an authentication scope, and using them to create an application registry.
-2. Onboard the ServiceNow platform to AISPM via Strata Cloud Manager.
+2. Onboard the ServiceNow platform to AISPM.
 
 **Prerequisites**: Ensure you have the necessary administrative privileges in your ServiceNow instance, including the ability to elevate your role to security\_admin to create and manage Access Control Lists (ACLs).
 

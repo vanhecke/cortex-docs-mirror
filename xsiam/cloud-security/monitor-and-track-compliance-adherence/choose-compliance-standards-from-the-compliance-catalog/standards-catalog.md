@@ -57,6 +57,7 @@ Clicking a control opens a side panel that displays all the control details in t
 | CIS Amazon Elastic Kubernetes Service (EKS) Benchmark                              | 1.8.0           |
 | CIS Amazon Linux 2 Benchmark                                                       | 1.0.0           |
 | CIS Amazon Linux 2 STIG Benchmark                                                  | 2.0.0           |
+| CIS Amazon Linux 2023 Benchmark Level 1 and Level 2 Server                         | 1.0.0           |
 | CIS Amazon Web Services Foundations Benchmark v3.0.0 - Level 1                     | 3.0.0           |
 | CIS Amazon Web Services Foundations Benchmark v3.0.0 - Level 2                     | 3.0.0           |
 | CIS Amazon Web Services Foundations Benchmark v4.0.0 - Level 1                     | 4.0.0           |
@@ -158,6 +159,7 @@ Clicking a control opens a side panel that displays all the control details in t
 | NEW YORK STATE DEPARTMENT OF FINANCIAL SERVICES (NYDFS) 23 CRR-NY 500.0            | –               |
 | New Zealand Information Security Manual (NZISM)                                    | 3.4             |
 | New Zealand Information Security Manual (NZISM)                                    | 3.9             |
+| NIS 2 Directive (EU) 2022/2555                                                     | –               |
 | NIST AI 600-1                                                                      | –               |
 | NIST Cybersecurity Framework (CSF)                                                 | 1.1             |
 | NIST Cybersecurity Framework (CSF)                                                 | 2               |
