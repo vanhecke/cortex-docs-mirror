@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-08",
+  "sha": "55433e7f7ca1f0570d0bb6aa57c339e64a10e44c",
+  "committed_at": "2026-10-08T19:35:56+03:00",
+  "packs": [
+    {
+      "name": "AIAgents",
+      "insertions": 6,
+      "deletions": 3
+    },
+    {
+      "name": "ApiModules",
+      "insertions": 595,
+      "deletions": 79
+    },
+    {
+      "name": "Azure",
+      "insertions": 1157,
+      "deletions": 3
+    },
+    {
+      "name": "CloudflareZeroTrust",
+      "insertions": 402,
+      "deletions": 22
+    },
+    {
+      "name": "Okta",
+      "insertions": 229,
+      "deletions": 270
+    },
+    {
+      "name": "Slack",
+      "insertions": 296,
+      "deletions": 23
+    }
+  ],
+  "commits": [
+    {
+      "sha": "fab7e9a876ae9f5b49b3bc7cec8efa413a34b6ef",
+      "subject": "Cloudflare Zero Trust: fix fetch failing with error 12091 (XSUP-77377) (#46034)"
+    },
+    {
+      "sha": "85fa5f42441c0ea8e4a5e920b8650b60072a0405",
+      "subject": "Slack: align Cortex Assistant messaging with updated assistant mechanism (#45944)"
+    },
+    {
+      "sha": "684004b6035f206c79bdade224ccde6da438fa8c",
+      "subject": "Crtx 269344 remove aiagents core packs (#45390)"
+    },
+    {
+      "sha": "9627956d6d21887ac6b809d8b0d79c108721b975",
+      "subject": "Fix AIAgents (#46193)"
+    },
+    {
+      "sha": "de54e2177285e97b036cff5f632b7e342ec70ae3",
+      "subject": "Okta v2 update test playbook to new secret (#46160)"
+    },
+    {
+      "sha": "55433e7f7ca1f0570d0bb6aa57c339e64a10e44c",
+      "subject": "Crtx 273299 migrate azure storage (#46005)"
+    },
+    {
+      "sha": "938d3a4b6c11494f5faa3df76ecf3fb498e9d8bd",
+      "subject": "CSF: ingest Spotlight assets on partial-success device lookups  (#46152)"
+    }
+  ]
+}
