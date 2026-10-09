@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-08",
+  "source": "content",
+  "sha": "ef60f892679d02b12817433248ff17817c21e0f7",
+  "headline": "Azure storage migration is the day's largest change; Cloudflare Zero Trust fetch error 12091 fixed",
+  "summary_md": "- **Azure** carries the day: 1,157 insertions against 3 deletions, from a storage migration (CRTX-273299).\n- **ApiModules**, the shared code packs import, churned alongside it — 595 insertions, 79 deletions.\n- **CloudflareZeroTrust** fixes a fetch that was failing outright with error 12091.\n- **Slack** realigns its Cortex Assistant messaging with a changed assistant mechanism.\n- **AIAgents** had its core packs removed, then needed a same-day follow-up fix.",
+  "highlights": [
+    {
+      "title": "Azure storage migration adds 1,157 lines and deletes 3",
+      "detail": "Almost pure addition, so the migration lands new storage code beside what was already there rather than replacing it.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "Cloudflare Zero Trust fetch no longer fails with error 12091",
+      "detail": "Filed as XSUP-77377 (#46034); a fetch failure is a broken ingestion path, so anyone pulling Zero Trust logs wants this pack version.",
+      "paths": ["Packs/CloudflareZeroTrust"]
+    },
+    {
+      "title": "AIAgents core packs removed, then fixed",
+      "detail": "Two commits hit this pack in one day — the removal (CRTX-269344, #45390) and a follow-up titled only \"Fix AIAgents\" (#46193).",
+      "paths": ["Packs/AIAgents"]
+    },
+    {
+      "title": "Slack Cortex Assistant messaging follows a changed assistant mechanism",
+      "detail": "296 insertions against 23 deletions (#45944); the pack is catching up to a mechanism that moved underneath it.",
+      "paths": ["Packs/Slack"]
+    }
+  ],
+  "items": {
+    "Packs/Azure": "Storage migration, CRTX-273299 (#46005): 1,157 insertions, 3 deletions — the largest pack change of the day.",
+    "Packs/ApiModules": "595 insertions and 79 deletions to the shared API module code that other packs import.",
+    "Packs/CloudflareZeroTrust": "Fetch failing with error 12091 fixed, XSUP-77377 (#46034); 402 insertions, 22 deletions.",
+    "Packs/Slack": "Cortex Assistant messaging aligned with the updated assistant mechanism (#45944).",
+    "Packs/Okta": "Test playbook for Okta v2 moved to a new secret (#46160); 229 insertions against 270 deletions, so test scaffolding rather than runtime behaviour.",
+    "Packs/AIAgents": "Core packs removed (CRTX-269344, #45390) and a follow-up fix (#46193), together a net 6 insertions and 3 deletions."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
