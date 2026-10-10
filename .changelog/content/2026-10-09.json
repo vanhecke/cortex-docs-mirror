@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-09",
+  "source": "content",
+  "sha": "1951bc9f168cdde4cf8941191f3f6648e65e16fc",
+  "headline": "CrowdStrike Falcon is the day's only pack: Spotlight fetch memory and cursor expiry reworked",
+  "summary_md": "- A single pack moved: **CrowdStrikeFalcon**, at +2,737/-363 lines from one upstream commit.\n- That commit names reduced Spotlight fetch memory use and cursor expiry as the change, against XSUP-76845 and XSUP-76789.\n- Upstream head advanced to `59b2286c` of 9 October 14:47 +03:00.\n- No other pack was added, updated or withdrawn, so anyone not ingesting CrowdStrike Spotlight has nothing to act on.",
+  "highlights": [
+    {
+      "title": "CrowdStrike Falcon Spotlight fetch reworked for memory use and cursor expiry",
+      "detail": "The day's one commit (#46041) addresses two support tickets together — XSUP-76845 and XSUP-76789 — and is the only thing behind the pack's 3,100 changed lines.",
+      "paths": ["Packs/CrowdStrikeFalcon"]
+    }
+  ],
+  "items": {
+    "Packs/CrowdStrikeFalcon": "Reduces Spotlight fetch memory use and handles cursor expiry (XSUP-76845, XSUP-76789); +2,737/-363 lines."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
