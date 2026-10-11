@@ -14,9 +14,9 @@ Cortex XSIAM currently supports onboarding the following cloud service providers
 * Oracle Cloud Infrastructure (OCI)
 * Alibaba Cloud
 
-The onboarding process has two main phases: configuring your template in Cortex XSIAM and deploying it in your CSP environment. This topic describes the high-level process of these two phases and the considerations you should have in mind before you start onboarding.
+The onboarding process has the following main phases: configuring your template in Cortex XSIAM, deploying it in your CSP environment, and performing post-deployment tasks. This topic describes the high-level process of these phases and the considerations to consider before you start onboarding.
 
-### Phase 1: Cortex CSP onboarding wizard
+### Phase 1: Run the Cortex CSP onboarding wizard
 
 In this phase, you use the Cortex XSIAM onboarding wizard to define the scope of your CSP environment and choose which security features you want to enable. Based on your selections, Cortex XSIAM generates a ready-to-deploy configuration template in a format compatible with your CSP.
 
