@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-10",
+  "source": "docs",
+  "sha": "7811e8cbb1c2fc8a6e95c514cc8a8f7bcbe5d181",
+  "headline": "CSP onboarding is now described as three phases, adding post-deployment tasks",
+  "summary_md": "- A one-page day: only **Cloud service provider (CSP) onboarding** in the Cortex XSIAM documentation changed.\n- The process overview no longer says the onboarding has two phases — it now names a third, **performing post-deployment tasks**.\n- The Phase 1 heading was reworded to **Run the Cortex CSP onboarding wizard**.\n- Page count held at **2,667**, unchanged since 2026-10-08.",
+  "highlights": [
+    {
+      "title": "The onboarding overview now names a post-deployment phase",
+      "detail": "\"two main phases\" became \"the following main phases\", with \"performing post-deployment tasks\" added after configuring the template and deploying it in the CSP environment; the diff touches only this overview paragraph, not the phase sections below it.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding"]
+    },
+    {
+      "title": "Phase 1 was retitled \"Run the Cortex CSP onboarding wizard\"",
+      "detail": "The heading gained an imperative verb while the body text describing the wizard is unchanged.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding"]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding": "Describes onboarding as three phases rather than two, adding post-deployment tasks, and retitles Phase 1 to \"Run the Cortex CSP onboarding wizard\"."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
