@@ -1,0 +1,780 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Discovery (TA0007)"
+  ],
+  "attack_techniques": [
+    "System Information Discovery (T1082)"
+  ],
+  "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+  "deduplication_period": "1 Day",
+  "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host.",
+  "name": "Abusable command-line activity by untrusted causality actor",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Password policy discovery via net accounts",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Password Policy Discovery (T1201)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "SMB session enumeration via net session",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Network Connections Discovery (T1049)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Server configuration discovery via net config",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Information Discovery (T1082)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Network share enumeration via net share",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Network Share Discovery (T1135)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Local account discovery via net user",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Account Discovery: Local Account (T1087.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Local account discovery via net users",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Account Discovery: Local Account (T1087.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Local group enumeration via net localgroup",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Permission Groups Discovery: Local Groups (T1069.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Domain group enumeration via net group",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Permission Groups Discovery: Domain Groups (T1069.002)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Service stop via net stop",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Service Stop (T1489)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Remote Desktop session enumeration via qwinsta",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Owner/User Discovery (T1033)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Full network configuration dump via ipconfig /all",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Network Configuration Discovery (T1016)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Network configuration discovery via ipconfig",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Network Configuration Discovery (T1016)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Verbose process listing via tasklist /v",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Process Discovery (T1057)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Legacy firewall state query via netsh",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Software Discovery: Security Software Discovery (T1518.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Firewall rule manipulation via netsh advfirewall",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Disable or Modify System Firewall (T1686)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "System event log enumeration via Get-EventLog",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Log Enumeration (T1654)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Installed hotfix enumeration via Get-HotFix",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Information Discovery (T1082)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "LSA registry key reconnaissance via Get-ItemProperty",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Query Registry (T1012)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "File permission modification via icacls",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "File and Directory Permissions Modification: Windows Permissions (T1222.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Masquerading binary execution from Temp directory",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Masquerading: Match Legitimate Resource Name or Location (T1036.005)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Kerberoasting attack via Invoke-Kerberoast",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Steal or Forge Kerberos Tickets: Kerberoasting (T1558.003)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Credential dumping via Invoke-Mimikatz",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "OS Credential Dumping: LSASS Memory (T1003.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Reflective PE injection via PowerShell",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Reflective Code Loading (T1620)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Process hollowing via Start-Hollow",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Process Injection: Process Hollowing (T1055.012)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Domain fronting probe via Invoke-WebRequest",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Application Layer Protocol: Web Protocols (T1071.001)",
+        "Proxy: Domain Fronting (T1090.004)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Scheduled task enumeration via Get-ScheduledTask",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Scheduled Task/Job: Scheduled Task (T1053.005)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Firewall profile discovery via Get-NetFirewallProfile",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Software Discovery: Security Software Discovery (T1518.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Windows Defender status query via Get-MpComputerStatus",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Software Discovery: Security Software Discovery (T1518.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Device Guard status query via Get-CimInstance",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Software Discovery: Security Software Discovery (T1518.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "BitLocker encryption status query via Get-BitLockerVolume",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Software Discovery (T1518)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Windows Update history retrieval via Get-WindowsUpdateLog",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Information Discovery (T1082)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "System information discovery via Get-ComputerInfo",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Information Discovery (T1082)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Security provider enumeration via Get-SecurityPackages",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Software Discovery: Security Software Discovery (T1518.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Secure Boot configuration query via Get-SecureBootPolicy",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Information Discovery (T1082)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Security event log enumeration via Get-EventLog",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Log Enumeration (T1654)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "PowerShell stealth execution with hidden/bypass flags",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Stealth (TA0005)",
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Hide Artifacts: Hidden Window (T1564.003)",
+        "Command and Scripting Interpreter: PowerShell (T1059.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Windows service configuration modification via sc config",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Create or Modify System Process: Windows Service (T1543.003)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Registry modification via regini",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Modify Registry (T1112)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Current user identity discovery via whoami",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Owner/User Discovery (T1033)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Routing table discovery via route print",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Network Configuration Discovery (T1016)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Registry credential search via reg query",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Unsecured Credentials: Credentials in Registry (T1552.002)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "SAM registry hive dump via reg save",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "OS Credential Dumping: Security Account Manager (T1003.002)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "LSASS memory dump via rundll32 comsvcs.dll",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "OS Credential Dumping: LSASS Memory (T1003.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Audit policy clearing via auditpol /clear",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Disable or Modify Tools: Disable or Modify Windows Event Log (T1685.001)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "CMSTP proxy execution",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Binary Proxy Execution: CMSTP (T1218.003)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Signed binary proxy execution via regsvr32",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Binary Proxy Execution: Regsvr32 (T1218.010)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "DLL injection via mavinject",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "System Binary Proxy Execution: Mavinject (T1218.013)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "BITS job execution via bitsadmin",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Persistence (TA0003)",
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "BITS Jobs (T1197)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Scheduled task management via schtasks",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Persistence (TA0003)",
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Scheduled Task/Job: Scheduled Task (T1053.005)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "Windows Defender signature removal via MpCmdRun",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Disable or Modify Tools (T1685)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "WMI command-line discovery via wmic",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Windows Management Instrumentation (T1047)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    },
+    {
+      "name": "DNS zone enumeration via dnscmd",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "System Information Discovery (T1082)",
+        "Remote System Discovery (T1018)"
+      ],
+      "description": "Abusable command-line activity was detected on this host. The observed command pattern is consistent with reconnaissance, defense evasion, or persistence techniques.",
+      "attackers_goals": "The command pattern observed is consistent with reconnaissance, defense evasion, or persistence techniques an adversary would perform.",
+      "investigative_actions": "Investigate the causality chain to determine whether this activity is expected. Cross-reference with the originating process and any related alerts on the host."
+    }
+  ]
+}

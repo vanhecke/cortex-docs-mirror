@@ -15,8 +15,12 @@
   "name": "SSO with abnormal operating system",
   "required_data": [
     "AzureAD",
+    "Azure SignIn Log",
+    "Idira",
+    "Duo",
     "Okta",
-    "OneLogin"
+    "OneLogin",
+    "PingOne"
   ],
   "severity": "Informational",
   "test_period": "N/A (single event)",

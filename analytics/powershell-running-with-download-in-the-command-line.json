@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter: PowerShell (T1059.001)"
+  ],
+  "attackers_goals": "Download and execute malicious payloads using PowerShell.",
+  "deduplication_period": "1 Day",
+  "description": "PowerShell can be used to download malicious content from the internet.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Review the full command line to identify the download URL. Check the downloaded content and its purpose. Verify whether this is a legitimate administrative action.",
+  "name": "PowerShell running with download in the command line",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "PowerShell running with download in the command line from an untrusted actor",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: PowerShell (T1059.001)"
+      ],
+      "description": "PowerShell can be used to download malicious content from the internet.",
+      "attackers_goals": "Download and execute malicious payloads using PowerShell.",
+      "investigative_actions": "Review the full command line to identify the download URL. Check the downloaded content and its purpose. Verify whether this is a legitimate administrative action."
+    }
+  ]
+}

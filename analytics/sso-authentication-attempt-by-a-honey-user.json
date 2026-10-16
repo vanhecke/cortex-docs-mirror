@@ -15,6 +15,10 @@
   "name": "SSO authentication attempt by a honey user",
   "required_data": [
     "AzureAD",
+    "Azure SignIn Log",
+    "Idira",
+    "Duo",
+    "Google Workspace Authentication",
     "Okta",
     "OneLogin",
     "PingOne"

@@ -12,7 +12,7 @@
   "deduplication_period": "1 Day",
   "description": "A rare or new FTP user has been detected on an existing FTP server.",
   "detection_modules": "",
-  "detector_tags": "",
+  "detector_tags": "NDR FTP Analytics",
   "investigative_actions": "Verify that the new username is legitimate.* Examine the legitimacy of the application that produced this uncommon FTP. Examine the parent process of this application. Check the logs on the FTP server for a new user creation.",
   "name": "A rare FTP user has been detected on an existing FTP server",
   "required_data": [

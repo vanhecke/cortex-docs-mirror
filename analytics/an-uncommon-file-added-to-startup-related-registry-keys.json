@@ -46,19 +46,6 @@
       "investigative_actions": "Verify if the registered file is malicious. Check if the installing software is a malicious binary or script."
     },
     {
-      "name": "An uncommon file added to startup-related Registry keys by a commonly known and signed application",
-      "severity": "Low",
-      "attack_tactics": [
-        "Persistence (TA0003)"
-      ],
-      "attack_techniques": [
-        "Boot or Logon Autostart Execution (T1547)"
-      ],
-      "description": "An attacker may add a file to the Registry \"Run Keys\" or the \"Winlogon\\Userinit\" key to cause it to be executed as the user logs in.",
-      "attackers_goals": "Gain persistence using the legitimate Windows registry run key mechanism, which executes files or scripts on user login or computer boot.",
-      "investigative_actions": "Verify if the registered file is malicious. Check if the installing software is a malicious binary or script."
-    },
-    {
       "name": "An uncommon LOLBIN added to startup-related Registry keys",
       "severity": "Low",
       "attack_tactics": [

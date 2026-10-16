@@ -1,0 +1,62 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Credential Access (TA0006)"
+  ],
+  "attack_techniques": [
+    "OS Credential Dumping: DCSync (T1003.006)"
+  ],
+  "attackers_goals": "An attacker can abuse replication to dump credentials from the Domain Controller.",
+  "deduplication_period": "1 Day",
+  "description": "A GetNCChanges replication request was observed that requests all changes for an object (USN starting from 0 with no up-to-date vector), which may indicate an attempt to dump credentials.",
+  "detection_modules": "Identity Analytics",
+  "detector_tags": "",
+  "investigative_actions": "Check for a suspicious process on the initiator. Check for users that logged-in to the actor ip and investigate their actions. Check for indicators of compromise on the actor ip.",
+  "name": "Possible DCSync attack",
+  "required_data": [
+    "XDR Agent with eXtended Threat Hunting (XTH)"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Possible DCSync attack using Impacket-like tool",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "OS Credential Dumping: DCSync (T1003.006)"
+      ],
+      "description": "A GetNCChanges replication request was observed that requests all changes for a single object, with parameters matching a known Impacket secretsdump DCSync signature.",
+      "attackers_goals": "An attacker can abuse replication to dump credentials from the Domain Controller.",
+      "investigative_actions": "Check for a suspicious process on the initiator. Check for users that logged-in to the actor ip and investigate their actions. Check for indicators of compromise on the actor ip."
+    },
+    {
+      "name": "Possible DCSync attack using Mimikatz-like tool",
+      "severity": "Low",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "OS Credential Dumping: DCSync (T1003.006)"
+      ],
+      "description": "A GetNCChanges replication request was observed that requests all changes for a single object, with parameters matching a known Mimikatz lsadump::dcsync signature.",
+      "attackers_goals": "An attacker can abuse replication to dump credentials from the Domain Controller.",
+      "investigative_actions": "Check for a suspicious process on the initiator. Check for users that logged-in to the actor ip and investigate their actions. Check for indicators of compromise on the actor ip."
+    },
+    {
+      "name": "Possible DCSync attack using unknown tool",
+      "severity": "Low",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "OS Credential Dumping: DCSync (T1003.006)"
+      ],
+      "description": "A GetNCChanges replication request was observed with parameters that resemble known credential dumping tools, though the specific tool could not be identified.",
+      "attackers_goals": "An attacker can abuse replication to dump credentials from the Domain Controller.",
+      "investigative_actions": "Check for a suspicious process on the initiator. Check for users that logged-in to the actor ip and investigate their actions. Check for indicators of compromise on the actor ip."
+    }
+  ]
+}

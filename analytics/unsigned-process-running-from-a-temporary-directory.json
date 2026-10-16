@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Stealth (TA0005)"
+  ],
+  "attack_techniques": [
+    "Hide Artifacts: Hidden Files and Directories (T1564.001)"
+  ],
+  "attackers_goals": "Evade detection by staging and executing unsigned malware from a temporary directory.",
+  "deduplication_period": "1 Day",
+  "description": "Malware often runs from a temporary folder.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Investigate the unsigned process. Verify whether the process is legitimate (e.g., an installer extracting to %TEMP%) or potentially malicious. Review the parent process command line and the causality chain. Check the SHA256 of the unsigned binary against threat intelligence.",
+  "name": "Unsigned process running from a temporary directory",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Unsigned process running from a temporary directory spawned by an untrusted parent process",
+      "severity": "Low",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Hide Artifacts: Hidden Files and Directories (T1564.001)"
+      ],
+      "description": "Malware often runs from a temporary folder.",
+      "attackers_goals": "Evade detection by staging and executing unsigned malware from a temporary directory.",
+      "investigative_actions": "Investigate the unsigned process. Verify whether the process is legitimate (e.g., an installer extracting to %TEMP%) or potentially malicious. Review the parent process command line and the causality chain. Check the SHA256 of the unsigned binary against threat intelligence."
+    }
+  ]
+}

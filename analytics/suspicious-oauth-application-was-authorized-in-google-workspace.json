@@ -1,0 +1,40 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)",
+    "Persistence (TA0003)"
+  ],
+  "attack_techniques": [
+    "Phishing (T1566)",
+    "Cloud Application Integration (T1671)"
+  ],
+  "attackers_goals": "Adversaries may manipulate users into authorizing malicious applications to gain access to their data or to maintain persistence.",
+  "deduplication_period": "1 Day",
+  "description": "A Google Workspace user authorized a new application with sensitive or restricted scopes.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "Google Workspace",
+  "investigative_actions": "Review the application's reputation and the scopes it requested. Verify if the user intended to authorize this application. Follow the application's activity and consider revoking the application access.",
+  "name": "Suspicious OAuth application was authorized in Google Workspace",
+  "required_data": [
+    "Google Workspace Audit Logs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Possible OAuth application consent phishing with sensitive permissions in Google Workspace",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Phishing (T1566)",
+        "Cloud Application Integration (T1671)"
+      ],
+      "description": "A user authorized a rare application with sensitive scopes in Google Workspace.",
+      "attackers_goals": "Adversaries may manipulate users into authorizing malicious applications to gain access to their data or to maintain persistence.",
+      "investigative_actions": "Review the application's reputation and the scopes it requested. Verify if the user intended to authorize this application. Follow the application's activity and consider revoking the application access."
+    }
+  ]
+}

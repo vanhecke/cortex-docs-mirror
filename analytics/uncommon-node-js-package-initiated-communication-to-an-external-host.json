@@ -1,0 +1,62 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)"
+  ],
+  "attack_techniques": [
+    "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)"
+  ],
+  "attackers_goals": "Abuse an npm package executed by node.exe/bun.exe (e.g. via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely-seen external host.",
+  "deduplication_period": "1 Day",
+  "description": "An npm package executed by node.exe/bun.exe initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such abnormal connections can indicate supply-chain compromise (e.g. malicious postinstall scripts), but also command-and-control, data exfiltration, or other unexpected outbound activity.",
+  "detection_modules": "",
+  "detector_tags": "Malicious Packages Analytics",
+  "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host.",
+  "name": "Uncommon Node.js package initiated communication to an external host",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Low",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Uncommon Node.js package initiated communication to an external host reaching a rare external host",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)"
+      ],
+      "description": "An npm package executed by node.exe/bun.exe initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such abnormal connections can indicate supply-chain compromise (e.g. malicious postinstall scripts), but also command-and-control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by node.exe/bun.exe (e.g. via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely-seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon Node.js package initiated communication to an external host from a package with limited destination diversity",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)"
+      ],
+      "description": "An npm package executed by node.exe/bun.exe initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such abnormal connections can indicate supply-chain compromise (e.g. malicious postinstall scripts), but also command-and-control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by node.exe/bun.exe (e.g. via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely-seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon Node.js package initiated communication to an external host over HTTP on a non-standard port",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)"
+      ],
+      "description": "An npm package executed by node.exe/bun.exe initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such abnormal connections can indicate supply-chain compromise (e.g. malicious postinstall scripts), but also command-and-control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by node.exe/bun.exe (e.g. via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely-seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    }
+  ]
+}

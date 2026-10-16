@@ -12,7 +12,7 @@
   "deduplication_period": "1 Day",
   "description": "A new FTP server has been detected.",
   "detection_modules": "",
-  "detector_tags": "",
+  "detector_tags": "NDR FTP Analytics",
   "investigative_actions": "Verify that the new service is legitimate.* Examine the legitimacy of the application that produced this uncommon FTP. Examine the parent process of this application.",
   "name": "New FTP Server",
   "required_data": [

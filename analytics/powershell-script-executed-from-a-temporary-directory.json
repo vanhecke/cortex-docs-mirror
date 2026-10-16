@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Collection (TA0009)"
+  ],
+  "attack_techniques": [
+    "Data Staged: Local Data Staging (T1074.001)"
+  ],
+  "attackers_goals": "Execute malicious PowerShell scripts from a temporary directory to avoid detection.",
+  "deduplication_period": "1 Day",
+  "description": "An attacker may try to avoid detection by executing a PowerShell script from a temporary directory.",
+  "detection_modules": "",
+  "detector_tags": "LOLBIN Execution Analytics",
+  "investigative_actions": "Review the full PowerShell command line and script content. Check the temporary directory for additional suspicious files. Determine if this is a legitimate administrative script or a malicious payload.",
+  "name": "PowerShell script executed from a temporary directory",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "PowerShell script executed from a temporary directory by an untrusted parent process",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data Staged: Local Data Staging (T1074.001)"
+      ],
+      "description": "An attacker may try to avoid detection by executing a PowerShell script from a temporary directory.",
+      "attackers_goals": "Execute malicious PowerShell scripts from a temporary directory to avoid detection.",
+      "investigative_actions": "Review the full PowerShell command line and script content. Check the temporary directory for additional suspicious files. Determine if this is a legitimate administrative script or a malicious payload."
+    }
+  ]
+}

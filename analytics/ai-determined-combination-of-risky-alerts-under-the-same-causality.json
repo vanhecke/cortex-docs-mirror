@@ -664,6 +664,20 @@
       "description": "A combination of alerts (suspicious powershell command line, powershell calling invoke expression argument) detected under the same causality chain.",
       "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
       "investigative_actions": "Investigate the causality of these alerts. Track down other suspicious activity under this causality."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same causality: user and group reconnaissance and management",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of alerts (uncommon user management via net command, uncommon net localgroup execution) detected under the same causality chain.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the causality of these alerts. Track down other suspicious activity under this causality."
     }
   ]
 }

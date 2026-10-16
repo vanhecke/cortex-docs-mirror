@@ -1,0 +1,62 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Exfiltration (TA0010)"
+  ],
+  "attack_techniques": [
+    "Exfiltration Over Alternative Protocol (T1048)"
+  ],
+  "attackers_goals": "The connection pattern observed is consistent with data exfiltration, command-and-control communication, or covert channel techniques an adversary would use to transfer data out of the network.",
+  "deduplication_period": "1 Day",
+  "description": "Uncommon network activity was detected from a process running under an untrusted causality actor. The causality actor is untrusted with a rare hash, and the connection was made to a rare domain. The observed connection pattern is consistent with data exfiltration, command-and-control communication, or covert channel techniques.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Investigate the causality chain to determine whether this network activity is expected. Cross-reference with the originating process, destination IP/hostname, and any related alerts on the host.",
+  "name": "Uncommon network connection under an untrusted causality actor",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Uncommon network connection from an unsigned process under an untrusted causality actor",
+      "severity": "Low",
+      "attack_tactics": [
+        "Exfiltration (TA0010)"
+      ],
+      "attack_techniques": [
+        "Exfiltration Over Alternative Protocol (T1048)"
+      ],
+      "description": "Uncommon network activity was detected from a process running under an untrusted causality actor. The causality actor is untrusted with a rare hash, and the connection was made to a rare domain. The observed connection pattern is consistent with data exfiltration, command-and-control communication, or covert channel techniques.",
+      "attackers_goals": "The connection pattern observed is consistent with data exfiltration, command-and-control communication, or covert channel techniques an adversary would use to transfer data out of the network.",
+      "investigative_actions": "Investigate the causality chain to determine whether this network activity is expected. Cross-reference with the originating process, destination IP/hostname, and any related alerts on the host."
+    },
+    {
+      "name": "Uncommon network connection from a LOLBIN under an untrusted causality actor",
+      "severity": "Low",
+      "attack_tactics": [
+        "Exfiltration (TA0010)"
+      ],
+      "attack_techniques": [
+        "Exfiltration Over Alternative Protocol (T1048)"
+      ],
+      "description": "Uncommon network activity was detected from a process running under an untrusted causality actor. The causality actor is untrusted with a rare hash, and the connection was made to a rare domain. The observed connection pattern is consistent with data exfiltration, command-and-control communication, or covert channel techniques.",
+      "attackers_goals": "The connection pattern observed is consistent with data exfiltration, command-and-control communication, or covert channel techniques an adversary would use to transfer data out of the network.",
+      "investigative_actions": "Investigate the causality chain to determine whether this network activity is expected. Cross-reference with the originating process, destination IP/hostname, and any related alerts on the host."
+    },
+    {
+      "name": "Uncommon network connection from a browser running under an untrusted causality actor",
+      "severity": "Low",
+      "attack_tactics": [
+        "Exfiltration (TA0010)"
+      ],
+      "attack_techniques": [
+        "Exfiltration Over Alternative Protocol (T1048)"
+      ],
+      "description": "Uncommon network activity was detected from a process running under an untrusted causality actor. The causality actor is untrusted with a rare hash, and the connection was made to a rare domain. The observed connection pattern is consistent with data exfiltration, command-and-control communication, or covert channel techniques.",
+      "attackers_goals": "The connection pattern observed is consistent with data exfiltration, command-and-control communication, or covert channel techniques an adversary would use to transfer data out of the network.",
+      "investigative_actions": "Investigate the causality chain to determine whether this network activity is expected. Cross-reference with the originating process, destination IP/hostname, and any related alerts on the host."
+    }
+  ]
+}

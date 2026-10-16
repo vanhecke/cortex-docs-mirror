@@ -1,0 +1,44 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)",
+    "Persistence (TA0003)",
+    "Impact (TA0040)"
+  ],
+  "attack_techniques": [
+    "Deploy Container (T1610)",
+    "Implant Internal Image (T1525)",
+    "Service Stop (T1489)"
+  ],
+  "attackers_goals": "Manipulate the Docker environment from inside a container (start/stop/restart containers, load or create images, delete networks) to deploy malicious workloads, disrupt services, or escape to the host.",
+  "deduplication_period": "1 Day",
+  "description": "A process inside a container issued state-changing Docker Engine API requests over the docker.sock to manipulate the state of the Docker environment.",
+  "detection_modules": "",
+  "detector_tags": "Containers",
+  "investigative_actions": "Verify whether the process and container legitimately require write access to docker.sock. Inspect the container's mounts to confirm docker.sock is exposed. Review the full command-line history of the actor process for follow-on container escape, malicious image deployment, or service-disruption attempts. Look for other containers/hosts executing similar docker.sock state-manipulation commands.",
+  "name": "Docker state manipulation via docker.sock",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "10 Minutes",
+  "variations": [
+    {
+      "name": "Docker state manipulation via docker.sock using a first-seen command line",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Persistence (TA0003)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Deploy Container (T1610)",
+        "Implant Internal Image (T1525)",
+        "Service Stop (T1489)"
+      ],
+      "description": "A process inside a container issued state-changing Docker Engine API requests over the docker.sock to manipulate the state of the Docker environment.",
+      "attackers_goals": "Manipulate the Docker environment from inside a container (start/stop/restart containers, load or create images, delete networks) to deploy malicious workloads, disrupt services, or escape to the host.",
+      "investigative_actions": "Verify whether the process and container legitimately require write access to docker.sock. Inspect the container's mounts to confirm docker.sock is exposed. Review the full command-line history of the actor process for follow-on container escape, malicious image deployment, or service-disruption attempts. Look for other containers/hosts executing similar docker.sock state-manipulation commands."
+    }
+  ]
+}

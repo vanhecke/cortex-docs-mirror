@@ -12,7 +12,7 @@
   "deduplication_period": "1 Day",
   "description": "Multiple suspicious FTP sessions were detected, which may indicate a brute-force attempt.",
   "detection_modules": "",
-  "detector_tags": "",
+  "detector_tags": "NDR FTP Analytics",
   "investigative_actions": "Examine the legitimacy of the application that produced this uncommon FTP connection. Examine the parent process of this application. Verify that the connection attempts were not performed from an illegitimate source.",
   "name": "Multiple Suspicious FTP Login Attempts",
   "required_data": [

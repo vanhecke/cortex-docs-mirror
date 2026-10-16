@@ -1,0 +1,70 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Persistence (TA0003)",
+    "Lateral Movement (TA0008)"
+  ],
+  "attack_techniques": [
+    "Account Manipulation (T1098)",
+    "Use Alternate Authentication Material (T1550)"
+  ],
+  "attackers_goals": "An adversary may leverage an access token generated from a device code authentication flow to gain unauthorized access to tenant resources, which can aid in bypassing multi-factor authentication (MFA) and avoiding traditional endpoint detection.",
+  "deduplication_period": "1 Day",
+  "description": "A user authenticated via Entra ID device code flow.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "",
+  "investigative_actions": "Validate if the account is authorized to use device flow to access resources. Examine possible logins from the IP address. Follow further actions done by the account and the IP address.",
+  "name": "Suspicious Entra ID Device Code Authentication Flow",
+  "required_data": [
+    "Azure Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Suspicious Entra ID Device Code Authentication Flow with suspicious characteristics",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Persistence (TA0003)",
+        "Lateral Movement (TA0008)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation (T1098)",
+        "Use Alternate Authentication Material (T1550)"
+      ],
+      "description": "A user authenticated via Entra ID device code flow.",
+      "attackers_goals": "An adversary may leverage an access token generated from a device code authentication flow to gain unauthorized access to tenant resources, which can aid in bypassing multi-factor authentication (MFA) and avoiding traditional endpoint detection.",
+      "investigative_actions": "Validate if the account is authorized to use device flow to access resources. Examine possible logins from the IP address. Follow further actions done by the account and the IP address."
+    },
+    {
+      "name": "Suspicious Entra ID Device Code Authentication Flow from a risky IP address",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)",
+        "Lateral Movement (TA0008)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation (T1098)",
+        "Use Alternate Authentication Material (T1550)"
+      ],
+      "description": "A user authenticated via Entra ID device code flow.",
+      "attackers_goals": "An adversary may leverage an access token generated from a device code authentication flow to gain unauthorized access to tenant resources, which can aid in bypassing multi-factor authentication (MFA) and avoiding traditional endpoint detection.",
+      "investigative_actions": "Validate if the account is authorized to use device flow to access resources. Examine possible logins from the IP address. Follow further actions done by the account and the IP address."
+    },
+    {
+      "name": "Suspicious Entra ID Device Code Authentication Flow with Entra Identity Protection risk",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)",
+        "Lateral Movement (TA0008)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation (T1098)",
+        "Use Alternate Authentication Material (T1550)"
+      ],
+      "description": "A user authenticated via Entra ID device code flow.",
+      "attackers_goals": "An adversary may leverage an access token generated from a device code authentication flow to gain unauthorized access to tenant resources, which can aid in bypassing multi-factor authentication (MFA) and avoiding traditional endpoint detection.",
+      "investigative_actions": "Validate if the account is authorized to use device flow to access resources. Examine possible logins from the IP address. Follow further actions done by the account and the IP address."
+    }
+  ]
+}
