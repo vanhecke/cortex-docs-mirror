@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-15",
+  "sha": "382b4b3f47614c3bdbd1a1535008598b5fb7fc83",
+  "committed_at": "2026-10-15T20:50:41+03:00",
+  "packs": [
+    {
+      "name": "Active_Directory_Query",
+      "insertions": 1,
+      "deletions": 0
+    },
+    {
+      "name": "AdminByRequest",
+      "insertions": 1,
+      "deletions": 0
+    },
+    {
+      "name": "AggregatedScripts",
+      "insertions": 79,
+      "deletions": 16
+    },
+    {
+      "name": "Armis",
+      "insertions": 35,
+      "deletions": 3
+    },
+    {
+      "name": "Azure",
+      "insertions": 6482,
+      "deletions": 11
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "CyberArkEPM",
+      "insertions": 1,
+      "deletions": 0
+    },
+    {
+      "name": "Cymptom",
+      "insertions": 1,
+      "deletions": 0
+    },
+    {
+      "name": "ImageOCR",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MailSenderNew",
+      "insertions": 8,
+      "deletions": 3
+    },
+    {
+      "name": "MicrosoftDefenderAdvancedThreatProtection",
+      "insertions": 1,
+      "deletions": 0
+    },
+    {
+      "name": "OktaStandardConnector",
+      "insertions": 11,
+      "deletions": 4
+    },
+    {
+      "name": "Tenable_io",
+      "insertions": 16,
+      "deletions": 4
+    },
+    {
+      "name": "ThycoticDSV",
+      "insertions": 1,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "719ab3a644d6ffe0a06efc3fdd2d841a1b80dfaa",
+      "subject": "feat(azure): migrate IP Group commands to the unified Azure pack (#45990)"
+    },
+    {
+      "sha": "23e50cc0876bebd9f59f6231722cb0d41ad5eb7c",
+      "subject": "internal improvments (#46261)"
+    },
+    {
+      "sha": "e4e0ec0a1cb57b19aeb91e785ceb2b0a684d41c7",
+      "subject": "CIAC-17814: revert integration name (#46244)"
+    },
+    {
+      "sha": "4c9a395e4c380c934df29731f6126b8c5ef3e53c",
+      "subject": "chore(AggregatedScripts): update docker images to latest tags (#46169)"
+    },
+    {
+      "sha": "dce1c7fc17fc3b35c877c7f5acf815cdb1a933b2",
+      "subject": "CRTX-280727_azure-rule-Service-Tag (#45937)"
+    },
+    {
+      "sha": "9b7f52a9b3eb6e63de438fc26ff7907fdcc0d804",
+      "subject": "Armis Release 1.3.5 (#46266) (#46267)"
+    },
+    {
+      "sha": "5ed21b54d9176c28e8af79f7bbc6f69ffc41f471",
+      "subject": "Tenable.io: clarify vulnerability fetch window and recommend separate instances (#46269)"
+    },
+    {
+      "sha": "0c5e1d63841e5f178cec871bed145c77f51964a2",
+      "subject": "feat(Azure): migrate Azure Storage Container commands into the unified Azure integration (#46069)"
+    },
+    {
+      "sha": "705cd2c936f63162c9861727b05f3b5f152d59dc",
+      "subject": "Okta exclude-fromtightly-coupled remove connector (#46280)"
+    },
+    {
+      "sha": "382b4b3f47614c3bdbd1a1535008598b5fb7fc83",
+      "subject": "azure_compute_v2_migration (#46017)"
+    },
+    {
+      "sha": "35b7b2dd3dfccca5ed9dd69cdd9506b072921910",
+      "subject": "Auto Updated Docker PR from 2026-10-14 GitLab Pipeline ID 13776521 [Success] (#46250)"
+    }
+  ]
+}
