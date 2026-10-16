@@ -23,7 +23,7 @@ Perform the following procedures in the order that they appear below.
 
 To access a Cisco Meraki API, Cortex XSIAM requires an API key that an organization administrator generates. This administrator must also enable access to the Cisco Meraki dashboard API. The API key inherits the permissions of the administrator who generates the key.
 
-1. Log in to Cisco Meraki  as an organization administrator with full permissions.
+1. Log in to Cisco Meraki as an organization administrator with full permissions.
 2. If more than one Cisco Meraki account and organization are associated with your login email address, Cisco Meraki prompts you to select an organization. Navigate to the organization for which you'll be generating the API access key.
 3. From the Cisco Meraki dashboard, navigate to your profile. Locate your login email address in the upper-right corner of the dashboard and select \<login\_name> > My Profile.
 4. On your profile page, locate the API access section and click **Generate new API key**. Administrators can have only two keys associated with their account. If you already have two API keys, you will need to revoke one before you can generate a new API key.
@@ -45,4 +45,3 @@ To access a Cisco Meraki API, Cortex XSIAM requires an API key that an organizat
 8. Under the **Connection** tab, enter the **API key** details.
 9. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message shows that your Cisco Meraki instance is successfully connected. Confirm the **Summary** details and click **Save instance**.
-

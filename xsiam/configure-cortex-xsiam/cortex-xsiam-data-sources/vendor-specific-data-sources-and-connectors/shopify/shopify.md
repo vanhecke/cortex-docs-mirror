@@ -19,7 +19,7 @@ To access Shopify, Cortex XSIAM requires the following information, which you wi
 * **Store Name**: The permanent subdomain identifier for your store, derived from the default URL Shopify assigned: \<store-name>.myshopify.com.
 
 {% hint style="info" %}
-Cortex XSIAM supports the Shopify Plus plan. The steps below connect a single Shopify store. To scan multiple stores, connect each store separately.&#x20;
+Cortex XSIAM supports the Shopify Plus plan. The steps below connect a single Shopify store. To scan multiple stores, connect each store separately.
 {% endhint %}
 
 #### **Task 1: Identify the Shopify account**

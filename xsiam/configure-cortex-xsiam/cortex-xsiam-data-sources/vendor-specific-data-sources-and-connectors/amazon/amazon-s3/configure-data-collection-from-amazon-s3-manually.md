@@ -30,10 +30,10 @@ Be sure you do the following tasks before you begin configuring data collection 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>It is your responsibility to define a retention policy for your Amazon S3 bucket by creating a Lifecycle rule in the Management tab. We recommend setting the retention policy to at least 7 days to ensure that the data can be retrieved under all circumstances.</p></div>
 * Ensure that you can access your Amazon Virtual Private Cloud (VPC) and have the necessary permissions to create flow logs.
 * Determine how you want to provide access to Cortex XSIAM to your logs and perform API operations. You have the following options.
-  * Use Workload Federated Identity to allow Cortex XSIAM's dedicated log collector service account to assume an IAM role in your AWS environment using a short-lived OIDC token, without storing any long-lived credentials. This is the Workload Federated Identity option in the Amazon S3 collection configuration and is the recommended option when available.
-  * Designate an AWS IAM user, where you will need to know the Account ID for the user and have the relevant permissions to create an access key/id for the relevant IAM user. This is the default option as explained in Configure the Amazon S3 collection by selecting Access Key.
-  * Create an assumed role in AWS to delegate permissions to a Cortex XSIAM AWS service. This role grants Cortex XSIAM access to your flow logs. For more information, see [Creating a role to delegate permissions to an AWS service](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-service.html). This is the Assumed Role option as described in the Configure the Amazon S3 collection. For more information on creating an assumed role for Cortex XSIAM, see [Create an assumed role](create-an-assumed-role). To collect Amazon S3 logs that use server-side encryption (SSE), the user role must have an IAM policy that states that Cortex XSIAM has kms:Decrypt permissions. With this permission, Amazon S3 automatically detects if a bucket is encrypted and decrypts it. If you want to collect encrypted logs from different accounts, you must have the decrypt permissions for the user role also in the key policy for the master account Key Management Service (KMS). For more information, see [Allowing users in other accounts to use a KMS key](https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-modifying-external-accounts.html).
-* If using Workload Federated Identity, ensure you have permissions to create an AWS IAM Identity Provider and an IAM role with a trust policy in your AWS account. You will need the Cortex XSIAM service account identifier (provided in the Cortex XSIAM UI after saving the configuration) to configure the trust relationship.
+  * Use Workload Federated Identity to allow the Cortex XSIAM log collector service account to assume an IAM role in your AWS account with a short-lived, Google-signed OIDC token instead of stored AWS access keys. This is the **Workload Federated Identity** option in the Amazon S3 collection configuration, which is selected by default when available. For setup instructions, see [Create a Workload Federated Identity role](create-a-workload-federated-identity-role).
+  * Designate an AWS IAM user, where you will need to know the Account ID for the user and have the relevant permissions to create an access key/id for the relevant IAM user. This is the **Access Key** option in the Amazon S3 collection configuration.
+  * Create an assumed role in AWS to delegate permissions to a Cortex XSIAM AWS service. This role grants Cortex XSIAM access to your flow logs. For more information, see [Creating a role to delegate permissions to an AWS service](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-service.html). This is the **STS AssumeRole** option in the Amazon S3 collection configuration. For more information on creating an assumed role for Cortex XSIAM, see [Create an assumed role](create-an-assumed-role). To collect Amazon S3 logs that use server-side encryption (SSE), the user role must have an IAM policy that states that Cortex XSIAM has kms:Decrypt permissions. With this permission, Amazon S3 automatically detects if a bucket is encrypted and decrypts it. If you want to collect encrypted logs from different accounts, you must have the decrypt permissions for the user role also in the key policy for the master account Key Management Service (KMS). For more information, see [Allowing users in other accounts to use a KMS key](https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-modifying-external-accounts.html).
+* If you use **Workload Federated Identity**, ensure that you have IAM permissions to create identity providers, policies, and roles in your AWS account. Google (`accounts.google.com`) must be registered as an OIDC identity provider in your AWS account with `sts.amazonaws.com` as an audience. If it isn't registered yet, you register it when you create the role. You also need the Cortex XSIAM service account identifier, which you copy from the Amazon S3 collection configuration in Cortex XSIAM before you save the configuration. To collect logs that use server-side encryption with AWS KMS, add a statement that allows `kms:Decrypt` on the key ARN to the permissions policy of the IAM role.
 
 {% hint style="info" %}
 **Note:** For resources such as Amazon S3, SQS, VPC flow logs, and event notifications, you may use the default configurations; yet, these settings remain fully customizable to meet your specific environment requirements.
@@ -63,23 +63,23 @@ Configure Cortex XSIAM to receive network flow logs from Amazon S3 manually.
 
 {% tabs %}
 {% tab title="Workload Federated Identity" %}
-Delegates permissions to a Cortex XSIAM AWS service using an IAM assumed role. For more information, see [Creating a role to delegate permissions to an AWS service](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-service.html).
+Uses a short-lived OIDC token to assume an IAM role in your AWS account, without stored AWS access keys. Before you enter these values, set up the IAM role and its trust policy as described in [Create a Workload Federated Identity role](create-a-workload-federated-identity-role).
 
-| Field    | Input                                                                                                                                                                      |
-| -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| SQS URL  | Specify the **SQS URL**, which is the URL of the Amazon SQS that you configured in the AWS Management Console.                                                             |
-| Name     | Specify a descriptive name for your log collection configuration.                                                                                                          |
-| Role ARN | Specify the ARN of the IAM role that Cortex XSIAM's log collector will assume. This role must have a trust policy that allows Cortex XSIAM's service account to assume it. |
-| Audience | Specify the OIDC audience value configured in your AWS IAM identity provider trust policy. This value scopes the OIDC token to your specific AWS environment.              |
-| Log Type | Select **Flow Logs** to configure your log collection to receive network flow logs from Amazon S3.                                                                         |
+| Field    | Input                                                                                                                                                                                         |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| SQS URL  | Specify the **SQS URL**, which is the URL of the Amazon SQS that you configured in the AWS Management Console.                                                                                |
+| Name     | Specify a descriptive name for your log collection configuration.                                                                                                                             |
+| Role ARN | Specify the ARN of the IAM role that you created for Workload Federated Identity, in the format `arn:aws:iam::<ACCOUNT_ID>:role/<ROLE_NAME>`. You can copy it from the role **Summary** page. |
+| Audience | Enter `sts.amazonaws.com`. This value must match the `accounts.google.com:aud` condition in the IAM role trust policy.                                                                        |
+| Log Type | Select **Flow Logs** to configure your log collection to receive network flow logs from Amazon S3.                                                                                            |
 
-Click **Copy Identifier** to copy the Cortex XSIAM service account identifier. Add this identifier to the trust policy of the IAM role in AWS to authorize Cortex XSIAM's log collector to assume the role.
+In the **Copy service account identifier** section, click **Identifier** to copy the Cortex XSIAM service account identifier. Use this value in the `accounts.google.com:sub` condition of the IAM role trust policy. The identifier is available as soon as you select **Workload Federated Identity**, so you can copy it before you create the IAM role.
 {% endtab %}
 
 {% tab title="Access Key" %}
 Uses a designated AWS IAM user's static access key and secret to authenticate.
 
-|                   | Input                                                                                                          |
+| Field             | Input                                                                                                          |
 | ----------------- | -------------------------------------------------------------------------------------------------------------- |
 | SQS URL           | Specify the **SQS URL**, which is the URL of the Amazon SQS that you configured in the AWS Management Console. |
 | Name              | Specify a descriptive name for your log collection configuration.                                              |
@@ -88,7 +88,7 @@ Uses a designated AWS IAM user's static access key and secret to authenticate.
 | Log Type          | Select **Flow Logs** to configure your log collection to receive network flow logs from Amazon S3.             |
 {% endtab %}
 
-{% tab title="Assumed Role" %}
+{% tab title="STS AssumeRole" %}
 Delegates permissions to a Cortex XSIAM AWS service using an IAM assumed role. For more information, see [Creating a role to delegate permissions to an AWS service](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-service.html).
 
 | Field       | Input                                                                                                          |
@@ -101,6 +101,6 @@ Delegates permissions to a Cortex XSIAM AWS service using an IAM assumed role. F
 {% endtab %}
 {% endtabs %}
 
-9. Click **Test** to validate access, and then click **Enable**.
+9. Click **Test** to validate access, and then click **Enable**. For Workload Federated Identity, the **Test** button isn't available, so click **Enable**.
 
 Once events start to come in, a green check mark appears underneath the Amazon S3 configuration with the number of logs received.

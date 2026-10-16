@@ -37,7 +37,7 @@ After completing the prerequisites, follow these instructions to onboard your Go
 
 ## Configure advanced settings (optional)
 
-*   Click Show advanced settings to define the following advanced settings:
+*   Click **Show advanced settings** to define the following advanced settings:
 
     * **Instance Name:** Enter a unique instance name or leave it empty to be automatically populated. The automatic naming convention is ``GCP- or `GCP-`<organizationID>``. Cortex XSIAM does not prevent you from reusing instance names, but it is best practice to use a unique name for every cloud instance.
     * **Deployment Method:** Select whether you want to onboard with a Cortex-generated IaC template or to perform a manual deployment:

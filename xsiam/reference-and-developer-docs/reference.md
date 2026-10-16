@@ -6,10 +6,6 @@ description: >-
 
 # Reference
 
-{% content-ref url="reference/cloud-service-provider-permissions" %}
-[cloud-service-provider-permissions](reference/cloud-service-provider-permissions)
-{% endcontent-ref %}
-
 {% content-ref url="reference/microsoft-windows-security-auditing-setup" %}
 [microsoft-windows-security-auditing-setup](reference/microsoft-windows-security-auditing-setup)
 {% endcontent-ref %}

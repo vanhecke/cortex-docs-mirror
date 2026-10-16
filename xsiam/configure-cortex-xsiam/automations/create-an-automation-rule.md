@@ -6,8 +6,6 @@ description: >-
 
 # Create an automation rule
 
-### Create Cortex XSIAM automation rules
-
 Cortex XSIAM automation rules allow users to automatically respond to events by defining trigger conditions and desired actions to perform once the condition is met. Automation rules can trigger playbooks and Quick Actions. Agentic Response, a feature that allows automation rules to trigger AI agents, is currently in preview and does not appear in your tenant by default. If you would like the Agentic Response feature enabled on your tenant, contact Customer Support.
 
 While per-object access determines who can see, edit, or manually trigger a playbook, any automated execution (including those triggered by automation rules, jobs, or feed-triggered actions) is performed by the system. These actions are not restricted by the organizational scope or object-level access of the user who may have triggered the case. Instead, automated workflows remain governed by the defined scope and permissions of the involved integrations.
@@ -125,22 +123,22 @@ Only users with both the **Edit Public Playbooks** permission, located under the
 4. (Optional) Provide a short description of the rule.
 5. (Optional) Change the rule status. A rule can be enabled or disabled.
 6. Define the rule conditions:
-   1.  For **If**, click **Add Condition** and from the **Issues** table, use the filter to set the criteria for the rule, and then click **Save**.
+   1.  For **If**, click **Add Condition** and, from the **Issues** table, use the filter to set the criteria for the rule, and then click **Save**.
 
-       For example, filter the field **Severity**, and then select the value **Critical**. The **Issues** table returns all issues where the severity=critical.
+       For example, filter the field **Severity**, and then select the value **Critical**. The **Issues** table returns all issues where the severity = Critical.
    2. For **Then**, click **Add Agent**.
    3.  Choose an agent from the **Select Agent** window. You can search for an agent or click on any of the agents shown. Hovering over an agent card shows a summary and the option to click **Show agent** to view the full list of actions available to the agent. Only public agents are available.
 
        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Only public agents can be selected. If you create a custom agent, it must be set as a public agent to use it in an automation rule.</p></div>
    4. Click **Next**.
-   5.  Either select a saved prompt from the prompt library or write a new prompt. You can edit a prompt from the prompt library but you cannot save the changes you make to the prompt library. Any edits are only applied to this automation rule.
+   5.  Either select a saved prompt from the prompt library or write a new prompt. You can edit a prompt from the prompt library, but you cannot save the changes you make to the prompt library. Any edits are only applied to this automation rule.
 
        For more information on writing prompts, see [Create a prompt](ai-prompts/create-a-prompt).
    6. Click **Test Prompt**.
    7. There are two options to load data for the test.
       *   **Select issue** to select an existing issue to use as sample data. You can switch between existing issues by clicking **Change issue**.
 
-          <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>To avoid making real world changes in third-party systems, we recommend expanding the <strong>Test Data</strong> field and clicking <strong>Edit</strong> to manually change the sample data. When you run the test, third-party actions are executed. For example, if the prompt leads the agent to create a Jira issue as part of the test, an actual Jira issue will be created.</p></div>
+          <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>To avoid making real-world changes in third-party systems, we recommend expanding the <strong>Test Data</strong> field and clicking <strong>Edit</strong> to manually change the sample data. When you run the test, third-party actions are executed. For example, if the prompt leads the agent to create a Jira issue as part of the test, an actual Jira issue will be created.</p></div>
       * Expand the **Test Data** section and click **Edit** to manually enter sample issue data.
    8. Use the Agentic Assistant to **Run test**.
    9. Expand the **Plan** and scroll down if needed to view all steps and the outcome for full visibility into step-by-step reasoning, step outputs, artifacts, prompts, and execution plans.
@@ -149,7 +147,7 @@ Only users with both the **Edit Public Playbooks** permission, located under the
 7. Click **Create**.
 
 {% hint style="info" %}
-* When automation rules trigger agents, there is a limited number of parallel agentic chats. If this limit is reached, there may be delays in execution, but all rules are still applied and agents are still triggered.
+* When automation rules trigger agents, there is a limited number of parallel agentic chats. If this limit is reached, there may be delays in execution, but all rules are still applied, and agents are still triggered.
 * If the agent tries to execute an action that is marked as sensitive and requires manual approval, the pending task shows in the **Resolution Center** and must be approved or denied for the agent to continue.
 * Agent runs are logged in the **War Room** and appear in the `agentix_agents_actions` dataset.
 * If LLM capabilities are disabled in your tenant, the option to create automation rules to trigger agents is not available. If you have automation rules that trigger agents and then disable LLM capabilities, the rule will fail. If you have LLM capabilities disabled in your tenant, we recommend disabling any automation rule that uses an agent or changing to a Quick Action or playbook.

@@ -15,13 +15,11 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 To access PagerDuty, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
-* **User**: The username or email address of the administrator account. \
+* **User**: The username or email address of the administrator account.\
   Required Permissions: The user must be the PagerDuty Account Owner.
 * **Password**: The password for the administrator account.
 * **PagerDuty Subdomain**: If your account has a personalized PagerDuty subdomain, the name of the subdomain.
-*   **Region**: PagerDuty manages data centers in different geographical regions. You must specify your service region.
-
-
+* **Region**: PagerDuty manages data centers in different geographical regions. You must specify your service region.
 
 If you are using Okta as your identity provider, you must also provide:
 
@@ -61,4 +59,3 @@ As you complete the following steps, make note of the values of the items descri
    * Region
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message indicates that PagerDuty is successfully connected. Confirm the Summary details and click **Save instance**.
-

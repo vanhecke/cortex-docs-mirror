@@ -15,7 +15,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 To access Asana, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
-* &#x20;**Contentful personal access token**
+* **Contentful personal access token**
 
 Perform the following procedures in the order that they appear below.
 

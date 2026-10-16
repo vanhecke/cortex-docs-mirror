@@ -16,4 +16,4 @@ After running the Terraform and it completes successfully:
 
 ## What's next?
 
-Continue with [Cortex XSIAM CSP onboarding](../../outpost-creation-workflow#phase-4-onboarding-the-csp).
+Continue with [Cortex XSIAM CSP onboarding](../../..#phase-1-run-the-cortex-csp-onboarding-wizard).

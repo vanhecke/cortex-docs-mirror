@@ -1387,6 +1387,12 @@
                           "children": []
                         },
                         {
+                          "title": "Create a Workload Federated Identity role",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/amazon/amazon-s3/create-a-workload-federated-identity-role",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
                           "title": "Configure data collection from Amazon S3 manually",
                           "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/amazon/amazon-s3/configure-data-collection-from-amazon-s3-manually",
                           "type": "document",
@@ -2235,7 +2241,7 @@
                           "children": []
                         },
                         {
-                          "title": "Data souce UUIDs",
+                          "title": "Data source UUIDs",
                           "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/cribl/ingest-data-from-cribl/data-souce-uuids",
                           "type": "document",
                           "children": []
@@ -5848,6 +5854,12 @@
                       "children": []
                     },
                     {
+                      "title": "How to onboard Amazon Web Services with foundational configuration",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/how-to-onboard-amazon-web-services-with-foundational-configuration",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
                       "title": "Deploy the authentication template in AWS",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/deploy-the-authentication-template-in-aws",
                       "type": "document",
@@ -5899,6 +5911,12 @@
                     {
                       "title": "How to onboard Microsoft Azure",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "How to onboard Microsoft Azure with foundational configuration",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure-with-foundational-configuration",
                       "type": "document",
                       "children": []
                     },
@@ -7434,20 +7452,7 @@
                   ]
                 },
                 {
-                  "title": "Accelerate playbook development using the Automation Engineer agent (preview)",
-                  "path": "configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-automation-engineer-agent-preview",
-                  "type": "document",
-                  "children": [
-                    {
-                      "title": "Automation Engineer prompt examples",
-                      "path": "configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-automation-engineer-agent-preview/automation-engineer-prompt-examples",
-                      "type": "document",
-                      "children": []
-                    }
-                  ]
-                },
-                {
-                  "title": "Accelerate playbook development using the Agentic Playbook Builder (private preview)",
+                  "title": "Accelerate playbook development using the Agentic Playbook Builder (preview)",
                   "path": "configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-agentic-playbook-builder-private-preview",
                   "type": "document",
                   "children": [
@@ -8474,6 +8479,12 @@
                   "children": []
                 },
                 {
+                  "title": "WildFire analysis concepts",
+                  "path": "protect-your-endpoints/endpoint-security/endpoint-protection/wildfire-analysis-concepts",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "File Integrity Monitoring (FIM)",
                   "path": "protect-your-endpoints/endpoint-security/endpoint-protection/file-integrity-monitoring-fim",
                   "type": "document",
@@ -8486,20 +8497,14 @@
                   "children": []
                 },
                 {
-                  "title": "WildFire analysis concepts",
-                  "path": "protect-your-endpoints/endpoint-security/endpoint-protection/wildfire-analysis-concepts",
+                  "title": "About content updates",
+                  "path": "protect-your-endpoints/endpoint-security/endpoint-protection/about-content-updates",
                   "type": "document",
                   "children": []
                 },
                 {
                   "title": "Guidelines for keeping Cortex XDR agents and content updated",
                   "path": "protect-your-endpoints/endpoint-security/endpoint-protection/guidelines-for-keeping-cortex-xdr-agents-and-content-updated",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "About content updates",
-                  "path": "protect-your-endpoints/endpoint-security/endpoint-protection/about-content-updates",
                   "type": "document",
                   "children": []
                 },
@@ -13945,12 +13950,6 @@
           "path": "reference-and-developer-docs/reference",
           "type": "document",
           "children": [
-            {
-              "title": "Cloud service provider permissions",
-              "path": "reference-and-developer-docs/reference/cloud-service-provider-permissions",
-              "type": "document",
-              "children": []
-            },
             {
               "title": "Microsoft Windows security auditing setup",
               "path": "reference-and-developer-docs/reference/microsoft-windows-security-auditing-setup",

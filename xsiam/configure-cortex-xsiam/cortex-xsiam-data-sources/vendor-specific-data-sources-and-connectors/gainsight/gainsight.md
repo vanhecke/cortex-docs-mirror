@@ -50,4 +50,3 @@ Do not continue to the next step unless you have copied the subscription ID. You
 8. Under **Connection**, enter the administrator login credentials and the subscription ID details.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message indicates that Gainsight is successfully connected. Confirm the Summary details and click **Save instance**.
-

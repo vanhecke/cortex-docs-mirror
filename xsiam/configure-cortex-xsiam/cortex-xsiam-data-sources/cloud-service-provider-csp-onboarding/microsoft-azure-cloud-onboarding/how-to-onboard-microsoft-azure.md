@@ -69,7 +69,7 @@ Cortex XSIAM performs a live verification of each tenant's approval status again
 
 ## Configure advanced settings (optional)
 
-* Click Show advanced settings to define the following advanced settings:
+* Click **Show advanced settings** to define the following advanced settings:
   * **Instance Name:** Enter a unique instance name or leave it empty to be automatically populated. The automatic naming convention is `Azure-<tenantID>` or `Azure-<subscriptionID>`. Cortex XSIAM does not prevent you from reusing instance names, but it is best practice to use a unique name for every cloud instance.
   * **Deployment Method:** Select whether you want to onboard with a Cortex-generated IaC template or to perform a manual deployment:
     * **Infrastructure as Code:** (Recommended) Automatically provisions all required cloud resources and permissions using an IaC template.

@@ -81,4 +81,4 @@ Cortex XSIAM uses this Connected App to authenticate to an Anypoint Platform API
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message indicates that MuleSoft is successfully connected. Confirm the Summary details and click **Save instance**.
 
-<a class="button secondary"></a><br>
+<br>

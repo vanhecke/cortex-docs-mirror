@@ -25,7 +25,7 @@ To access MongoDB Atlas, Cortex XSIAM requires the following information, which 
 * **Client ID**: Cortex XSIAM accesses the MongoDB Atlas Administration API through a MongoDB service account that you create. MongoDB Atlas generates a Client ID to uniquely identify the service account.
 * **Client Secret**: Cortex XSIAM accesses the MongoDB Atlas Administration API through a MongoDB service account that you create. MongoDB Atlas generates a client secret for the service account. The API verifies the client secret against the client ID to confirm requests are legitimate.
 
-#### **Task 1:** Create a service account in MongoDB Atlas&#x20;
+#### **Task 1:** Create a service account in MongoDB Atlas
 
 A MongoDB Atlas service account is a non-human, programmatic identity that Cortex XSIAM uses to scan your MongoDB organization. When you create a service account, MongoDB Atlas generates and displays the programmatic credentials (Client ID and Client Secret) that Cortex XSIAM uses to access information about your organization.
 
@@ -33,7 +33,7 @@ A MongoDB Atlas service account is a non-human, programmatic identity that Corte
 By following these steps, you onboard only one MongoDB Atlas organization to Cortex XSIAM. If you want Cortex XSIAM to scan multiple organizations, onboard each organization separately.
 {% endhint %}
 
-1. Identify the MongoDB Atlas account that you will use to create the service account. \
+1. Identify the MongoDB Atlas account that you will use to create the service account.\
    Required Permissions: A service account is scoped to one organization. To create a service account, you must be assigned to the Organization Owner role for the organization that you want Cortex XSIAM to scan.
 2. Open a web browser to [the MongoDB Atlas website](https://cloud.mongodb.com/) and log in to the Organization Owner account.
 3. If you're a member of multiple organizations, make sure you're in the organization that you want Cortex XSIAM to scan. A selection list in the top-left corner of the MongoDB Atlas page shows your current organization. If necessary, select a different organization from this list.
@@ -61,4 +61,3 @@ By following these steps, you onboard only one MongoDB Atlas organization to Cor
 10. A confirmation message indicates that MongoDB Atlas is successfully connected. Confirm the Summary details and click **Save instance**.
 
 </details>
-

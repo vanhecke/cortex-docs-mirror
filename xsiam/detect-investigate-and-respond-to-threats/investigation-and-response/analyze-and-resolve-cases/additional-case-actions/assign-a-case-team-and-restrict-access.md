@@ -15,7 +15,7 @@ For more information about the different team roles and case access and visibili
 Before restricting access or assigning teams, keep the following rules in mind:
 
 * **Permissions required:** To change the access settings of a case, you must have the **Restrict Case Access** permission under **Cases & Issues**.
-* **Team management:** When case access is restricted to **Team Only**, only assigned team members have permission to add new team members to the case.&#x20;
+* **Team management:** When case access is restricted to **Team Only**, only assigned team members have permission to add new team members to the case.
 * **Team access:** When case access is restricted to **Team Only**, assigned team members require the relevant RBAC and SBAC roles to view case data and take actions on the case. For more information see [Overview of case teams and roles](../../overview-of-cases/overview-of-case-teams-and-roles).
 * **Automatic reversion:** If a case has no assigned team members, the scope automatically reverts to **Case Scope**.
 * **Audit trail:** Any changes made to the case assignee or the case team are permanently recorded in the **Case Timeline**.

@@ -32,11 +32,11 @@ Select the scope for this cloud instance:
 
 ### Configure advanced settings (optional)
 
-Click Show advanced settings to define the following advanced settings:
+Click **Show advanced settings** to define the following advanced settings:
 
 * **Instance Name:** Enter a unique instance name or leave it empty to be automatically populated. The automatic naming convention is `GCP-<projectID>` or GCP`-<organizationID>`. Cortex XSIAM does not prevent you from reusing instance names, but it is best practice to use a unique name for every cloud instance.
 * **Scope Modifications:** Use these settings to fine-tune your GCP scope. You can modify the scope by including or excluding specific regions. Additionally, if you selected an organization or folder as the scope, you can modify the scope by including or excluding specific projects or folders. For more details, see [Apply region or account filters](../..#step-5-apply-region-or-account-filters-optional).
-  * **Additional Security Capabilities:** Choose which security capabilities you want to benefit from. Some security capabilities are enabled by default and can be modified. Adding security capability typically requires additional cloud provider permissions. For detailed information on the permissions required, see [Cloud service provider permissions](../../../../reference-and-developer-docs/reference/cloud-service-provider-permissions).
+  * **Additional Security Capabilities:** Choose which security capabilities you want to benefit from. Some security capabilities are enabled by default and can be modified. Adding security capability typically requires additional cloud provider permissions. For detailed information on the permissions required, see [Google Cloud Platform (GCP) provider permissions](google-cloud-platform-gcp-provider-permissions).
     * **Automation:** Use automation to pre-configure a list of integrations and associated commands to automate security issue responses. Commands can be utilized individually or as part of custom playbooks for issue remediation.
   * **Cloud Tags:** Define tags and tag values to be added to any new resource created by Cortex XSIAM in GCP. Note: The `managed_by = paloaltonetworks` tag is automatically added to all resources. This tag is mandatory. You cannot edit or remove this tag.
   * **Log Collection Configuration:** To maximize security coverage, include the collection of audit logs using GCP Pub/Sub.

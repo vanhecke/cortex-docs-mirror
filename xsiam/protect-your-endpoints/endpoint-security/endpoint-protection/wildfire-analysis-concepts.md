@@ -34,7 +34,7 @@ The Cortex XDR agent analyzes files based on the type of file, regardless of the
 * DMG files
 * Linux (ELF) files
 
-For information on file-examination settings, see [Set up malware prevention profiles](https://app.gitbook.com/s/FOhYBYLdbwpnbJgr6uaX/cortex-xdr-3.x-documentation/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-malware-prevention-profiles).
+For information on file-examination settings, see [Set up malware prevention profiles](../install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-malware-prevention-profiles).
 
 ### WildFire verdicts
 

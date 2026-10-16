@@ -26,14 +26,14 @@ After completing the [prerequisites](prerequisites-for-onboarding-oci), follow t
 
 ### Configure advanced settings (optional)
 
-* Click Show advanced settings to define the following advanced settings:
+* Click **Show advanced settings** to define the following advanced settings:
   *   **Scope Modifications:** You can modify the scope by including or excluding specific Compartments. If you choose to include specific compartments, only the specified compartments and their sub-compartments will be included. This setting will affect future sub-compartments added to your OCI environment after onboarding. If you choose to exclude specific compartments, this setting will also affect their sub-compartments.
 
       **Note**: The root compartment is always onboarded, and only the sub-compartment scope can be modified.
 
       Excluded compartments are not visible in Cortex XSIAM.
   * **Cloud Tags:** Define tags and tag values to be added to any new resource created by Cortex XSIAM in OCI. Note: The `managed_by = paloaltonetworks` tag is automatically added to all resources. This tag is mandatory. You cannot edit or remove this tag.
-  * **Log Collection Configuration:** To maximize security coverage, enable the collection of audit logs. This may require additional cloud service provider permissions. For detailed information on the permissions required, see [Cloud service provider permissions](../../../../reference-and-developer-docs/reference/cloud-service-provider-permissions). Enter the following details for each preexisting OCI storage bucket that you intend to use for log collection:
+  * **Log Collection Configuration:** To maximize security coverage, enable the collection of audit logs. This may require additional cloud service provider permissions. For detailed information on the permissions required, see [Oracle Cloud Infrastructure (OCI) provider permissions](oracle-cloud-infrastructure-oci-provider-permissions). Enter the following details for each preexisting OCI storage bucket that you intend to use for log collection:
     * Region: The geographic OCI region where the bucket is located. For example, "us-phoenix-1".
     * Bucket Name: The name of the OCI storage bucket.
     * Compartment OCID: The Oracle Cloud Identifier (OCID) of the compartment that contains the bucket.

@@ -61,13 +61,13 @@ The conditions for the rule are displayed. You can use the template as it is or 
 If you apply a new template, all the customizations to the previous template you used will be lost.
 {% endhint %}
 
-| Template name                     | Description                                                                                        | Condition details                                                                                                                            |
-| --------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| Malicious URL Detected            | Automatically remediates emails containing URLs classified as malicious by Advanced URL Filtering. | <p>Detection Method = AURL</p><p>Alert Name = "AURL - Email contains URL(s) classified as malicious"</p><p>Severity &#x26;amp;gt; Medium</p> |
-| Malicious Attachment Identified   | Triggers remediation for emails with attachments identified as malicious by WildFire.              | <p>Detection Method = SaaS Attachments</p><p>Alert Name = "WildFire Malware"</p><p>Severity > Medium</p>                                     |
-| SPF & DMARC Failures              | Removes spoofed emails failing both SPF and DMARC validation.                                      | <p>Alert Name contains "Suspicious SPF Result" or</p><p>"Suspicious DKIM Result" or</p><p>"Suspicious DMARC result"</p>                      |
-| Non-corporate Cloud Sharing Links | Detects suspicious links to file-sharing services not commonly used by your organization.          | Alert Name contains "External email with file-sharing link" AND Severity >= LOW                                                              |
-| Suspicious URL Categories         | Targets emails linking to risky web content such as gambling or adult content.                     | urls.primary\_category intersects \['gambling', 'adult-and-pornography']                                                                     |
+| Template name                     | Description                                                                                        | Condition details                                                                                                                |
+| --------------------------------- | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Malicious URL Detected            | Automatically remediates emails containing URLs classified as malicious by Advanced URL Filtering. | <p>Detection Method = AURL</p><p>Alert Name = "AURL - Email contains URL(s) classified as malicious"</p><p>Severity > Medium</p> |
+| Malicious Attachment Identified   | Triggers remediation for emails with attachments identified as malicious by WildFire.              | <p>Detection Method = SaaS Attachments</p><p>Alert Name = "WildFire Malware"</p><p>Severity > Medium</p>                         |
+| SPF & DMARC Failures              | Removes spoofed emails failing both SPF and DMARC validation.                                      | <p>Alert Name contains "Suspicious SPF Result" or</p><p>"Suspicious DKIM Result" or</p><p>"Suspicious DMARC result"</p>          |
+| Non-corporate Cloud Sharing Links | Detects suspicious links to file-sharing services not commonly used by your organization.          | Alert Name contains "External email with file-sharing link" AND Severity >= LOW                                                  |
+| Suspicious URL Categories         | Targets emails linking to risky web content such as gambling or adult content.                     | urls.primary\_category intersects \['gambling', 'adult-and-pornography']                                                         |
 
 #### Define Conditions:
 

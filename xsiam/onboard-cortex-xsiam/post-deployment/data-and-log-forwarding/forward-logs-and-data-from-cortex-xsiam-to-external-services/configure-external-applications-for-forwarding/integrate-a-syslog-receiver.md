@@ -42,7 +42,7 @@ Before you begin, enable access to the following Cortex XSIAM IP addresses for y
 | United Kingdom (UK)       | 34.105.227.105, 34.105.149.197 |
 {% endtab %}
 
-{% tab title="JPAC (Asia-Pacific)" %}
+{% tab title="JAPAC (Asia-Pacific)" %}
 | Region           | Log Forwarding IP Addresses   |
 | ---------------- | ----------------------------- |
 | Australia (AU)   | 35.189.38.167, 34.87.219.39   |

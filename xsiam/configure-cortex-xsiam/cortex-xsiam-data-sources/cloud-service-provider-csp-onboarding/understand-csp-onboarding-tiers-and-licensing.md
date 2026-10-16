@@ -23,7 +23,7 @@ Select your CSP and your license tier to view the step-by-step onboarding instru
   * [Onboard Alibaba Cloud](alibaba-cloud-cloud-onboarding/how-to-onboard-alibaba-cloud)
 * Amazon Web Services (AWS):
   * [Onboard Amazon Web Services (comprehensive)](amazon-web-services-cloud-onboarding/how-to-onboard-amazon-web-services)
-  * [Onboard Amazon Web Services (foundational)](amazon-web-services-cloud-onboarding/onboard-amazon-web-services)
+  * [Onboard Amazon Web Services (foundational)](amazon-web-services-cloud-onboarding/how-to-onboard-amazon-web-services-with-foundational-configuration)
 * Microsoft Azure:
   * [Onboard Microsoft Azure (comprehensive)](microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure)
   * [Onboard Microsoft Azure (foundational)](microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure)

@@ -34,7 +34,7 @@ Ensure you have the necessary administrative privileges in your ServiceNow insta
 
 #### **Task 1:** Create an Application Registry
 
-1. **Create a Service User**&#x20;
+1. **Create a Service User**
    1. Sign in to your ServiceNow instance.
    2. In the search box, start typing and select User Administration > Users > New and enter the following details:
       1. User ID
@@ -46,12 +46,12 @@ Ensure you have the necessary administrative privileges in your ServiceNow insta
       * The role must have read and write permission to the sys\_gen\_ai\_skill\_applicability table.
       * For all other tables, only read permission is required.
       * If necessary, you can create a custom role in ServiceNow with these specific permissions. The read permission will enable Cortex XSIAM to scan the ServiceNow AI Platform for agent risks. The write permission to the applicability table will enable you to remediate risky plugins and take agents offline.
-2. **Create the Authentication Scope**&#x20;
-   1. Before creating the OAuth 2.0 integration, create a scope that limits Cortex XSIAM's access to only the Table API.&#x20;
+2. **Create the Authentication Scope**
+   1. Before creating the OAuth 2.0 integration, create a scope that limits Cortex XSIAM's access to only the Table API.
    2. Navigate to the Authentication Scopes table (sys\_auth\_scope.list) by using the filter navigator.
    3. Click New to define the authentication scope.
    4. Specify a meaningful Name for your authentication scope, such as SaaS\_Agent\_Security\_Scope or SSPM Agentic Scope.
-   5. (Optional) Specify a Description.&#x20;
+   5. (Optional) Specify a Description.
    6. Click Submit.
 
 {% hint style="info" %}
@@ -93,7 +93,7 @@ Keep the authentication scope name handy, as it is required when configuring the
 
 ### How to configure the ServiceNow connector <a href="#how-to-configure-the-aha-connector" id="how-to-configure-the-aha-connector"></a>
 
-Cortex XSIAM connects to ServiceNow using OAuth 2.0 authorization. Before connecting, you register an OAuth 2.0 application in ServiceNow. Cortex XSIAM then redirects you to ServiceNow to log in and grant access.&#x20;
+Cortex XSIAM connects to ServiceNow using OAuth 2.0 authorization. Before connecting, you register an OAuth 2.0 application in ServiceNow. Cortex XSIAM then redirects you to ServiceNow to log in and grant access.
 
 To access ServiceNow, Cortex XSIAM requires the following information, which you will specify during the connection process:
 
@@ -132,7 +132,7 @@ By default, an OAuth token grants full access to all REST APIs the ServiceNow ac
    * Redirect URL — Enter the redirect URL you copied from Cortex. If you also want to enable ticketing, add the ticketing redirect URL separated by a comma.
    * Auth Scopes — Add the authentication scope you created in Step 1.
    * If the form includes an Enforce Token Restrictions checkbox, make sure it is not selected.
-   * Click Submit.&#x20;
+   * Click Submit.
 5. ServiceNow registers the application and displays it in the Application Registries list.
 6. Open your OAuth 2.0 application and copy the Client ID and Client Secret to a text file. Do not proceed until you have copied both values. You must provide them during onboarding.
 

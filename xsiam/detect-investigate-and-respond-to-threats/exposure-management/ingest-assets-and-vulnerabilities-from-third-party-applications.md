@@ -32,7 +32,7 @@ How to configure built-in integrations to ingest assets and vulnerabilities
 
 ## **Ingest assets and vulnerabilities using the Vulnerability Ingest API**
 
-The Vulnerability Ingest API is a single API endpoint that ingests asset records along with nested vulnerabilities. This API enables you to import vulnerabilities and related assets from your third-party tools directly into your asset inventory and vulnerability management workflows.
+The Vulnerability Ingest API (also called Bring Your Own Scanner) is a single API endpoint that ingests asset records along with nested vulnerabilities. This API enables you to import vulnerabilities and related assets from your third-party tools directly into your asset inventory and vulnerability management workflows.
 
 Imported assets will be asset type **Generic Device**, and will include vendor and product fields in the asset record. On findings, the **Findings Source** field will indicate **Third Party Scanner**. Data imported with the Vulnerability Ingest API will not be available in an intermediary XQL data set, but will appear in platform datasets such as asset\_inventory and uvm\_findings.
 
@@ -42,4 +42,4 @@ Imported assets will be asset type **Generic Device**, and will include vendor a
 Uploading assets and vulnerabilities with this API requires the **Manage Vulnerabilities** permission, which is under **Vulnerability Management & Import** on the permissions page, and is included in Instance Admin and other admin roles.
 {% endhint %}
 
-See the [Vulnerability Management](../vulnerability-management) API documentation for more information.
+See the [Bring Your Own Scanner](https://app.gitbook.com/s/1ZrobAtcwfCDWAJAWeuj/vulnerability-management/bring-your-own-scanner) API documentation for more information.

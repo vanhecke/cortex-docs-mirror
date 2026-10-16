@@ -14,8 +14,13 @@ The following built-in commands (also referred to as system commands) can be use
 
 The supported commands are:
 
-* _createNewIndicator_
-* _setIndicator_
+* _createNewIndicator:_ Create an indicator (IP, domain, file hash, or URL).
+
+{% hint style="info" %}
+The _createNewIndicator_ command is only supported with indicator _type=IP|Domain|File|URL_.
+{% endhint %}
+
+* _setIndicator:_ Update an indicator (IP, domain, file hash, or URL).
 
 **Related links**
 

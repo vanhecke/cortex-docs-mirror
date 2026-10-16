@@ -61,7 +61,7 @@ Cortex XSIAM collects various data types from Salesforce. Use the table below to
     * **API enabled**: The integration user's Profile or assigned Permission Set MUST have the **API Enabled** system permission checked. Without this, no objects can be fetched.
     * **User license status**: Ensure the integration user is **Active** and not locked out. (Required for `TenantSecurityLogin` and `TenantSecurityUserPerm`).
   * **License**: A Salesforce Shield license is required to avoid limited data fetching and errors. For more information, see [Salesforce Shield](https://help.salesforce.com/s/articleView?id=xcloud.shield_learning_map.htm\&type=5).
-  * Ensure that&#x20;
+  * Ensure that
   * To use the client credentials flow required for Salesforce–Cortex XSIAM integration, you must create a connected app for Cortex XSIAM in Salesforce, and configure its OAuth settings and access policies, as described in this procedure. The connected app must be created by a Full System Admin.
   *   Ensure your organization has a Salesforce Shield license.
 

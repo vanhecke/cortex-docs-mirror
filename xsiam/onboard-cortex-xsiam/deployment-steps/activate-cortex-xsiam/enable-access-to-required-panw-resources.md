@@ -8,7 +8,13 @@ description: >-
 
 After you receive your account details, enable and verify access to Cortex XSIAM communication servers, storage buckets, and other resources in your firewall configuration.
 
-Some required IP addresses are registered in the United States. GeoIP databases might not identify their actual usage location. Customer data remains in your deployment region. Data transmission stays restricted to that region.
+Some required IP addresses are registered in the United States. GeoIP databases might not identify their actual usage location.&#x20;
+
+Data Residency & Transmission:
+
+* Data at Rest: All customer data at rest is stored strictly within your selected deployment region.
+* Standard Deployments: By default, connection endpoints utilize global edge acceleration (Global Load Balancing) to optimize connection performance and volumetric DDoS resilience, with traffic fully encrypted in transit to the deployment region.
+* Regional Only Compliance Deployments: For organizations with strict local regulatory requirements mandating that network traffic and TLS termination remain strictly within national borders, dedicated Regional Load Balancer endpoints are available upon request. When configured with regional endpoints, all data transmission and TLS handshakes terminate strictly within the specified cloud region.
 
 Before configuring your firewall, review these guidelines:
 

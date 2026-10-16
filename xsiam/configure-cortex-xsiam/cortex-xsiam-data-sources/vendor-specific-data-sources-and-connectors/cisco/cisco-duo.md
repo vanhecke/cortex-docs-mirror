@@ -23,7 +23,7 @@ To access Cisco Duo, Cortex XSIAM requires the following information, which you 
 
 * **API Hostname**: A unique URL that serves as a secure entry point for all API requests between Cortex XSIAM and your Cisco Duo instance. It ensures that Cortex XSIAM is communicating directly with your Cisco Duo account.
 * **Integration Key**: Cortex XSIAM accesses the Admin API through an Admin API application that you create in Cisco Duo. Cisco Duo generates an Integration Key to uniquely identify this application. The Integration Key acts as a username for Cortex XSIAM to identify itself during the connection process.
-* **Secret Key:** Cortex XSIAM  accesses the Admin API through an Admin API application that you create in Cisco Duo. Cisco Duo generates a Secret Key, which acts as a password that Cortex XSIAM uses to securely authenticate to Cisco Duo.
+* **Secret Key:** Cortex XSIAM accesses the Admin API through an Admin API application that you create in Cisco Duo. Cisco Duo generates a Secret Key, which acts as a password that Cortex XSIAM uses to securely authenticate to Cisco Duo.
 
 Perform the following procedures in the order that they appear below.
 
@@ -54,7 +54,7 @@ Creating an Admin API application establishes a secure identity for Cortex XSIAM
        * Grant read log
        * Grant resource - Read
 
-       d. Click Save&#x20;
+       d. Click Save
 
 #### **Task 2: Connect** Cisco Duo **to Cortex XSIAM**
 

@@ -53,7 +53,7 @@ Required Permissions: The administrator must be able to grant access to the API 
 8. In the Add a client secret dialog, specify an expiration date for the client secret and click **Add**.
 9. Copy the Value of the new client secret and paste it into a text file. Do not continue to the next step unless you have copied the client secret. You will need to provide this information to Cortex XSIAM during the data connection process.
 
-#### Task 3: Configure API permissions  <a href="#step-4-configure-api-permissions-for-your-application" id="step-4-configure-api-permissions-for-your-application"></a>
+#### Task 3: Configure API permissions <a href="#step-4-configure-api-permissions-for-your-application" id="step-4-configure-api-permissions-for-your-application"></a>
 
 Configure your application to enable access only to the Microsoft Graph API scopes that Cortex XSIAM requires.
 

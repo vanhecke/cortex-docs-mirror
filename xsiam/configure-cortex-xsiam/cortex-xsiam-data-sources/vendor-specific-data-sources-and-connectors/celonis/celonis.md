@@ -22,7 +22,7 @@ Perform the following procedures in the order that they appear below.
 
 #### **Task 1:** Identify your team domain URL
 
-1. The URL for your team domain appears in the address bar of your browser and has the format https://\<team-domain>.\<region>.celonis.cloud. If you are not certain of your team domain URL, you can query Celonis for a list of all of your teams. To query Celonis for your team domain URL, open a web browser to [https://celonis.cloud/find-my-team](https://celonis.cloud/find-my-team).[ ](https://celonis.cloud/find-my-team) Before you continue to the next step, make note of your team domain URL. You will provide this information to Cortex XSIAM during the onboarding process.
+1. The URL for your team domain appears in the address bar of your browser and has the format https://\<team-domain>.\<region>.celonis.cloud. If you are not certain of your team domain URL, you can query Celonis for a list of all of your teams. To query Celonis for your team domain URL, open a web browser to [https://celonis.cloud/find-my-team](https://celonis.cloud/find-my-team).[ ](https://celonis.cloud/find-my-team)Before you continue to the next step, make note of your team domain URL. You will provide this information to Cortex XSIAM during the onboarding process.
 
 #### Task 2: Generate an API key for your team domain
 
@@ -35,13 +35,13 @@ Perform the following procedures in the order that they appear below.
 
 1. In Cortex XSIAM, navigate to **Settings** → **Data Sources & Integrations**.
 2. Click **+ Add new**.
-3. In the **Add Data Source** page, search for  Celonis.
-4. Under **Recommended**, hover over the new  Celonis integration and click **Add Instance** to launch the configuration wizard.
+3. In the **Add Data Source** page, search for Celonis.
+4. Under **Recommended**, hover over the new Celonis integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
 6. Select Security Posture under **Default Capabilities**.
 7. Click **Next**.
 8. Under the **Connection** tab, enter the Team Domain and API key details.
 9. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
-10. A confirmation message shows that your  Celonis instance is successfully connected. Confirm the **Summary** details and click **Save instance**.
+10. A confirmation message shows that your Celonis instance is successfully connected. Confirm the **Summary** details and click **Save instance**.
 
-<a class="button secondary"></a><br>
+<br>

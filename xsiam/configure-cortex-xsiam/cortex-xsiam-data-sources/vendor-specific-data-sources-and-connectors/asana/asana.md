@@ -38,7 +38,7 @@ To create an Asana service account, you must use an account assigned to the Supe
 3. In the left navigation pane, select **Apps > Service Accounts**.
 4. On the Service Accounts page, click **Add Service Account**.
 5. Complete the Add Service Account dialog:
-   1. Specify a **Name** for the service account.&#x20;
+   1. Specify a **Name** for the service account.
    2. Under **Permission scopes**, select **Full permissions**.
 6. Click **Save changes** to generate the service account token. Copy the service account token and paste it into a text file.
 

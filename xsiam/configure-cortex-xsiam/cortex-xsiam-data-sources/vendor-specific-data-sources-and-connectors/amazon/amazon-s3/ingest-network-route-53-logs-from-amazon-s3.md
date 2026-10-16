@@ -33,17 +33,20 @@ Be sure you do the following tasks before you begin configuring data collection 
   * **SQS**: `ChangeMessageVisibility`, `ReceiveMessage`, `GetQueueAttributes`, and `DeleteMessage`.
 * Ensure that you can access your Amazon Virtual Private Cloud (VPC) and have the necessary permissions to create Route 53 Resolver Query logs.
 * Determine how you want to provide access to Cortex XSIAM to your logs and perform API operations. You have the following options.
-  * Use Workload Federated Identity to allow Cortex XSIAM's dedicated log collector service account to assume an IAM role in your AWS environment using a short-lived OIDC token, without storing any long-lived credentials. This is the Workload Federated Identity option in the Amazon S3 collection configuration and is the recommended option when available.
-  * Designate an AWS IAM user, where you will need to know the Account ID for the user and have the relevant permissions to create an access key/id for the relevant IAM user. This is the default option when you configure the Amazon S3 collection by selecting Access Key.
-  * Create an assumed role in AWS to delegate permissions to a Cortex XSIAM AWS service. This role grants Cortex XSIAM access to your flow logs. For more information, see [Creating a role to delegate permissions to an AWS service](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-service.html). This is the Assumed Role option when you configure the Amazon S3 collection in Cortex XSIAM. For more information on creating an assumed role for Cortex XSIAM, see [create an assumed role](create-an-assumed-role). To collect Amazon S3 logs that use server-side encryption (SSE), the user role must have an IAM policy that states that Cortex XSIAM has kms:Decrypt permissions. With this permission, Amazon S3 automatically detects if a bucket is encrypted and decrypts it. If you want to collect encrypted logs from different accounts, you must have the decrypt permissions for the user role also in the key policy for the master account Key Management Service (KMS). For more information, see [Allowing users in other accounts to use a KMS key](https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-modifying-external-accounts.html).
-* If using Workload Federated Identity, ensure you have permissions to create an AWS IAM Identity Provider and an IAM role with a trust policy in your AWS account. You will need the Cortex XSIAM service account identifier (provided in the Cortex XSIAM UI after saving the configuration) to configure the trust relationship.
+  * Use Workload Federated Identity to allow the Cortex XSIAM log collector service account to assume an IAM role in your AWS account with a short-lived, Google-signed OIDC token instead of stored AWS access keys. This is the **Workload Federated Identity** option in the Amazon S3 collection configuration, which is selected by default when available. For setup instructions, see [Create a Workload Federated Identity role](create-a-workload-federated-identity-role).
+  * Designate an AWS IAM user, where you will need to know the Account ID for the user and have the relevant permissions to create an access key/id for the relevant IAM user. This is the **Access Key** option in the Amazon S3 collection configuration.
+  * Create an assumed role in AWS to delegate permissions to a Cortex XSIAM AWS service. This role grants Cortex XSIAM access to your logs. For more information, see [Creating a role to delegate permissions to an AWS service](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-service.html). This is the **STS AssumeRole** option in the Amazon S3 collection configuration. For more information on creating an assumed role for Cortex XSIAM, see [create an assumed role](create-an-assumed-role). To collect Amazon S3 logs that use server-side encryption (SSE), the user role must have an IAM policy that states that Cortex XSIAM has kms:Decrypt permissions. With this permission, Amazon S3 automatically detects if a bucket is encrypted and decrypts it. If you want to collect encrypted logs from different accounts, you must have the decrypt permissions for the user role also in the key policy for the master account Key Management Service (KMS). For more information, see [Allowing users in other accounts to use a KMS key](https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-modifying-external-accounts.html).
+* If you use **Workload Federated Identity**, ensure that you have IAM permissions to create identity providers, policies, and roles in your AWS account. Google (`accounts.google.com`) must be registered as an OIDC identity provider in your AWS account with `sts.amazonaws.com` as an audience. If it isn't registered yet, you register it when you create the role. You also need the Cortex XSIAM service account identifier, which you copy from the Amazon S3 collection configuration in Cortex XSIAM before you save the configuration. To collect logs that use server-side encryption with AWS KMS, add a statement that allows `kms:Decrypt` on the key ARN to the permissions policy of the IAM role.
 
 Configure Cortex XSIAM to receive network Route 53 DNS logs from Amazon S3 using the CloudFormation Script.
 
 1. Download the CloudFormation Script in Cortex XSIAM.
    1. Navigate to Settings → Data Sources & Integrations.
    2. On the Data Sources & Integrations page, click + Add New, search for Amazon S3, then hover over it and click Add.
-   3. To provide access to Cortex XSIAM to your logs and to perform API operations using a designated AWS IAM user, leave the Access Key option selected. Otherwise, select Assumed Role, and ensure that you Create an Assumed Role before continuing with these instructions.
+   3. Select the authentication method to use for Cortex XSIAM to access your logs and perform API operations:
+      * To use Workload Federated Identity, select **Workload Federated Identity**, which is selected by default when available. Ensure that you [create a Workload Federated Identity role](create-a-workload-federated-identity-role) before continuing.
+      * To use a designated AWS IAM user with static credentials, select **Access Key**.
+      * To use an IAM assumed role, select **STS AssumeRole**, and ensure that you [create an assumed role](create-an-assumed-role) for Cortex XSIAM before continuing with these instructions.
    4. For the Log Type, select Route 53 to configure your log collection to receive network Route 53 DNS logs from Amazon S3, and the following text is displayed under the field Download CloudFormation Script. See instructions here.
    5. Click the Download CloudFormation Script link to download the script to your computer.
 2.  Create a new Stack in the CloudFormation Console with the script you downloaded from Cortex XSIAM.
@@ -91,29 +94,33 @@ Configure Cortex XSIAM to receive network Route 53 DNS logs from Amazon S3 using
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><ul><li>It is the responsibility of the customer’s organization to ensure that the user who performs this task of creating the access key is designated with the relevant permissions. Otherwise, this can cause the process to fail with errors.</li><li>Skip this step if you are using an Assumed Role or Workload Federated Identity for Cortex XSIAM.</li></ul></div>
 
     1. Open the [AWS IAM Console](https://console.aws.amazon.com/iam/), and in the navigation pane, select Access management → Users.
-    2. Select the username of the AWS IAM user.
+    2. Select the User name of the AWS IAM user.
     3. Select the Security credentials tab, scroll down to the Access keys section, and click Create access key.
     4.  Click the copy icon next to the Access key ID and Secret access key, where you must click Show secret access key to see the secret key and record it somewhere safe before closing the window. You will need to provide these keys when you edit the Access policy of the SQS queue and when setting the AWS Client ID and AWS Client Secret in Cortex XSIAM. If you forget to record the keys and close the window, you will need to generate new keys and repeat this process.
 
         <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>For more information, see <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html">Managing access keys for IAM users</a>.</p></div>
 5.  When you create an Assumed Role, ensure that you edit the policy that defines the permissions for the role with the S3 Bucket ARN and SQS ARN, which is taken from the stack you created.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>Skip this step if you are using an Access Key to provide access to Cortex Cloud.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>Skip this step if you are using an Access Key to provide access to Cortex XSIAM. If you use Workload Federated Identity, use the S3 bucket ARN and SQS ARN from the stack in the permissions policy of the IAM role, as described in <a href="create-a-workload-federated-identity-role">Create a Workload Federated Identity role</a>.</p></div>
 6. Configure the Amazon S3 collection in Cortex XSIAM.
    1. Navigate to Settings → Data Sources & Integrations.
    2. In the Amazon S3 configuration, click Add Instance to begin a new configuration.
-   3. Set these parameters, where the parameters change depending on whether you configured an Access Key or Assumed Role.
+   3. Set these parameters, where the parameters change depending on whether you configured Workload Federated Identity, an Access Key, or an STS AssumeRole.
       * SQS URL: Specify the SQS URL, which is taken from the stack you created. In the browser you left open after creating the stack, open the Outputs tab, copy the Value of the QueueURL and paste it in this field.
       * Name: Specify a descriptive name for your log collection configuration.
+      * When setting Workload Federated Identity, set these parameters.
+        * Role ARN: Specify the ARN of the IAM role that you created for Workload Federated Identity, in the format `arn:aws:iam::<ACCOUNT_ID>:role/<ROLE_NAME>`.
+        * Audience: Enter `sts.amazonaws.com`. This value must match the `accounts.google.com:aud` condition in the IAM role trust policy.
+        * Identifier: In the **Copy service account identifier** section, click **Identifier** to copy the Cortex XSIAM service account identifier for the `accounts.google.com:sub` condition in the IAM role trust policy.
       * When setting an Access Key, set these parameters.
         * AWS Client ID: Specify the Access key ID, which you received when you created access keys for the AWS IAM user in AWS.
         * AWS Client Secret: Specify the Secret access key you received when you created access keys for the AWS IAM user in AWS.
-      * When setting an Assumed Role, set these parameters.
-        * Role ARN: Specify the Role ARN for the Assumed Role you created for Cortex XSIAMin AWS.
-        * External Id: Specify the External Id for the Assumed Role you created for Cortex XSIAM in AWS.
+      * When setting an STS AssumeRole, set these parameters.
+        * Role ARN: Specify the Role ARN for the assumed role you created for Cortex XSIAM in AWS.
+        * External ID: Specify the External ID for the assumed role you created for Cortex XSIAM in AWS.
       *   Log Type: Select Route 53 to configure your log collection to receive network Route 53 DNS logs from Amazon S3. When configuring network Route 53 log collection, the following additional field is displayed for Enhanced Cloud Protection.
 
           You can Normalize DNS logs by selecting the checkbox (default configuration). When selected, Cortex XSIAM ingests the network Route 53 DNS logs as XDR network connection stories, which you can query using XQL Search from the `xdr_data` dataset using the preset called `network_story`.
-   4.  Click Test to validate access, and then click Enable.
+   4.  Click **Test** to validate access, and then click **Enable**. For Workload Federated Identity, the **Test** button isn't available, so click **Enable**.
 
        When events start to come in, a green check mark appears underneath the Amazon S3 configuration with the number of logs received.

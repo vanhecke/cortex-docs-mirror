@@ -18,12 +18,21 @@ Agentic Assistant Threat Intel (TI) Agent works with Extended Threat Intelligenc
 
 The TI Agent can perform various read and write actions. The TI Agent can perform the following actions for XTI:
 
-| **Action**                                                              | **Example prompt**                              |
-| ----------------------------------------------------------------------- | ----------------------------------------------- |
-| List indicators                                                         | Show me the most recent malicious IP indicators |
-| List indicator relationships                                            | Show me relationships with 183.132.45.96        |
-| Update Indicator                                                        | Update 1.1.1.10 to verdict Benign               |
-| <p>Enrich Domain</p><p>Enrich File</p><p>Enrich IP</p><p>Enrich URL</p> | Show me information about 192.43.254.85         |
+{% hint style="info" %}
+TI agent reading from and writing to the XTI dataset supports the same indicator types that are supported by XTI:&#x20;
+
+* Domains&#x20;
+* File hashes (SHA-256 only)
+* IP addresses (IPv4 only)
+* URLs
+{% endhint %}
+
+| **Action**                   | **Example prompt**                              |
+| ---------------------------- | ----------------------------------------------- |
+| List indicators              | Show me the most recent malicious IP indicators |
+| List indicator relationships | Show me relationships with 183.132.45.96        |
+| Update an Indicator          | Update 1.1.1.10 to verdict Benign               |
+| Enrich an indicator          | Show me information about 192.43.254.85         |
 
 {% hint style="info" %}
 Enrich CVE is currently not supported.

@@ -16,9 +16,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 To access Redis Labs, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
 * **Account key**: An API account key that Redis Labs generates the first time a Redis Labs account owner enables the REST API. The API account key is an alphanumeric string that uniquely identifies your Redis Labs account. Cortex XSIAM uses this key and the API user key to authenticate to a Redis Labs API.
-*   **User key**: An API user key that you create in Redis Labs and associate with a particular user. Cortex XSIAM uses this key to authenticate to a Redis Labs API. Redis Labs authorizes requests from Cortex XSIAM based on the key's role, which it inherits from the user associated with the key.
-
-
+* **User key**: An API user key that you create in Redis Labs and associate with a particular user. Cortex XSIAM uses this key to authenticate to a Redis Labs API. Redis Labs authorizes requests from Cortex XSIAM based on the key's role, which it inherits from the user associated with the key.
 
 To onboard your Redis Labs instance, complete the following steps.
 
@@ -57,4 +55,3 @@ When you create an API user key, you associate the key with a specific Redis Lab
 8. Under **Connection**, enter your Account key and User key.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message indicates that Redis Labs is successfully connected. Confirm the Summary details and click **Save instance**.
-

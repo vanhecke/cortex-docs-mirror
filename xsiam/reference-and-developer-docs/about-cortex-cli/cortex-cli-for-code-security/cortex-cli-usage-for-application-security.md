@@ -49,7 +49,7 @@ The `cortexcli` provides different options for how scan results are presented.
 
 ## Exit codes and error handling
 
-For unified cli and Application Security-specific exit codes and error handling, refer to [exit-codes-and-error-handling](../exit-codes-and-error-handling "mention"). <br>
+For unified cli and Application Security-specific exit codes and error handling, refer to [exit-codes-and-error-handling](../exit-codes-and-error-handling "mention").<br>
 
 ## Supported flags
 

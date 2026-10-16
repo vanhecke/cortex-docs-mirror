@@ -14,7 +14,7 @@ Cortex provides built-in industry approved regulatory compliance standards, for 
 
 To reuse and modify a built-in standard, clone the built-in industry standard:
 
-1. In the **Standards** catalog, right-click on the built-in standard you want to edit or select <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FY4XEarbH6eoofHx6zLlS%2Freusable-menu.png?alt=media&#x26;token=bae02a0f-56cb-4d38-acb0-9cbc5b21b741" alt="" data-size="line"> from the standard's side pane.&#x20;
+1. In the **Standards** catalog, right-click on the built-in standard you want to edit or select <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FY4XEarbH6eoofHx6zLlS%2Freusable-menu.png?alt=media&#x26;token=bae02a0f-56cb-4d38-acb0-9cbc5b21b741" alt="" data-size="line"> from the standard's side pane.
 2. Select **Save as new**.
 3. Define compliance standard metadata, including:
    1. **Name**: By default, the original built-in standard name is used with “\_copy“ is appended. You can update it if needed.

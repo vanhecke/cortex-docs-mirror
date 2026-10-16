@@ -8,6 +8,8 @@ If you do not designate a separate AWS IAM user to provide access to Cortex XSIA
 
 When setting up any type of Amazon S3 Collector in Cortex XSIAM, these instructions explain setting up an Assumed Role.
 
+If you use the **Workload Federated Identity** authentication method instead, see [Create a Workload Federated Identity role](create-a-workload-federated-identity-role).
+
 {% hint style="info" %}
 **Prerequisite**
 

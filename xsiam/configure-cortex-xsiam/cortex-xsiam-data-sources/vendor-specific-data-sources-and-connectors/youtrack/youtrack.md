@@ -45,4 +45,3 @@ To access YouTrack, Cortex XSIAM requires the following information, which you w
 8. Under **Connection**, enter your **Instance Name** and **Permanent Token**.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message indicates that YouTrack is successfully connected. Confirm the Summary details and click **Save instance**.
-

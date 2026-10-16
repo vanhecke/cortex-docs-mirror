@@ -22,7 +22,7 @@ The key grouping methodologies of case grouping in Cortex XSIAM are:
 
 ### **Case grouping qualification**
 
-When a new issue is triggered, it is evaluated to determine if it meets the criteria for case promotion. If the issue qualifies, the system uses case grouping logic to correlate the issue with an existing case; if no match is found, a new case is generated.&#x20;
+When a new issue is triggered, it is evaluated to determine if it meets the criteria for case promotion. If the issue qualifies, the system uses case grouping logic to correlate the issue with an existing case; if no match is found, a new case is generated.
 
 {% hint style="info" %}
 The case grouping logic is dynamic and may be updated to reflect ongoing research and threat relevance.
@@ -35,7 +35,7 @@ Issues with the following conditions automatically qualify for case grouping:
 
 While case grouping is active, Cortex XSIAM can continue to link new issues to a case, however, to keep cases manageable, specific grouping thresholds are enforced. For more information see [Case thresholds](../overview-of-cases/case-thresholds).
 
-In cases with multiple linked issues, you can see the connection between the issues and the case grouping status (active/inactive) in the [Grouping Graph](../analyze-and-resolve-cases/analyze-case-details/grouping-graph).&#x20;
+In cases with multiple linked issues, you can see the connection between the issues and the case grouping status (active/inactive) in the [Grouping Graph](../analyze-and-resolve-cases/analyze-case-details/grouping-graph).
 
 ### **Grouping artifacts**
 

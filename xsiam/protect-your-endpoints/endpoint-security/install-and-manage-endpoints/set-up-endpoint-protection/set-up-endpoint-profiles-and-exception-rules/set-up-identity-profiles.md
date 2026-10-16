@@ -40,7 +40,7 @@ To customize settings for specific agents, create an Identity Profile and assign
    4. Enter a unique **Profile Name**. Use only letters, numbers, or spaces. Names must contain 30 characters or fewer.
    5. Add a **Description** with the profile's purpose or business reason. For example, include a case ID or help desk ticket link.
 2.  Use the toggle to enable or disable **AD-SPM**.\
-    Use **Active Directory Security Posture Management** to monitor Active Directory for risky account configurations, weak or compromised passwords, unused accounts, and excessive privileges.&#x20;
+    Use **Active Directory Security Posture Management** to monitor Active Directory for risky account configurations, weak or compromised passwords, unused accounts, and excessive privileges.
 
     When enabled, both **Weak Password** and **AD-SPM** are enabled.
 3.  Use the toggle to enable or disable **Conditional Access**. When enabled, configure these options:

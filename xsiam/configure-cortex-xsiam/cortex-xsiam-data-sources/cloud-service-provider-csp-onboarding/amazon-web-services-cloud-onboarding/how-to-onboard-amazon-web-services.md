@@ -18,9 +18,9 @@ After completing the prerequisites, follow these instructions to onboard your Am
 
 ## Access the AWS onboarding wizard in Cortex XSIAM:
 
-1. In Cortex XSIAM, select Settings → Data Sources & Integrations.
-2. On the Data Sources & Integrations page, click + Add New.
-3. On the Add Data Sources or Integrations page, search for Amazon Web Services (AWS), then hover over it and click Add.
+1. In Cortex XSIAM, select **Settings → Data Sources & Integrations**.
+2. On the Data Sources & Integrations page, click **+ Add New**.
+3. On the Add Data Sources or Integrations page, search for Amazon Web Services (AWS), then hover over it and click **Add** or **Add Another Instance**.
 
 ## Select the AWS environment
 
@@ -47,7 +47,7 @@ After completing the prerequisites, follow these instructions to onboard your Am
 
 ## Configure advanced settings (optional)
 
-*   Click Show advanced settings to define the following advanced settings:
+*   Click **Show advanced settings** to define the following advanced settings:
 
     * **Instance Name:** Enter a unique instance name or leave it empty to be automatically populated. The automatic naming convention is ``AWS- or `AWS-`<organizationID>``. Cortex XSIAM does not prevent you from reusing instance names, but it is best practice to use a unique name for every cloud instance.
     * **Deployment Method:** Select whether you want to onboard with a Cortex-generated IaC template or to perform a manual deployment:

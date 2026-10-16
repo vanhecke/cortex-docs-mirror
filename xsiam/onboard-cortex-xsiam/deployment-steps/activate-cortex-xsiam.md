@@ -8,8 +8,7 @@ description: >-
 
 To activate a tenant, you need to log in to Cortex Gateway, a centralized portal for activating and managing tenants, users, roles, and user groups. After activating the tenant, you can then access the tenant. You must repeat this task for each tenant if you have multiple tenants. The activation process involves accessing Cortex Gateway, activating the tenant, and then accessing the tenant's resources.
 
-{% hint style="warning" %}
-### Prerequisite
+### Prerequisite information for activating Cortex XSIAM
 
 You must have the following:
 
@@ -25,7 +24,6 @@ You must have the following:
     | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
     | Super User  | <p>Your Customer Support Portal account must have the Super User role. The user who creates the account receives this role.<br><br>Use this role to sign in to Cortex Gateway for the first time. You then receive the initial Account Admin permissions required to activate the Cortex XSIAM tenant.<br><br>In Cortex Gateway, you can activate new tenants, access existing tenants, and create and manage role-based access control (RBAC) for all your tenants.</p>                                                                    |
     | Cortex User | <p>You must be assigned the <strong>Cortex User</strong> role within the Customer Support Portal to ensure that user synchronization completes successfully during and after the activation process. Without this role assigned, activation fails.</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If adding users through the CSP, assign them the Cortex User role; otherwise, they won't appear in the Cortex Gateway or tenant user lists and will be blocked from using the tenant.</p></div> |
-{% endhint %}
 
 How to activate Cortex XSIAM
 

@@ -60,7 +60,7 @@ To associate a custom compliance control:
 
 ## Manage existing controls
 
-Existing compliance controls can be managed from **Posture Management → Compliance → Controls Catalog.**&#x20;
+Existing compliance controls can be managed from **Posture Management → Compliance → Controls Catalog.**
 
 ### Edit or delete a custom control
 
@@ -68,4 +68,4 @@ Custom controls can be edited or deleted. Right click on a control or select <im
 
 ### Clone a control
 
-All controls can be cloned using the **Save as new** option. Right click on a control or select <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FY4XEarbH6eoofHx6zLlS%2Freusable-menu.png?alt=media&#x26;token=bae02a0f-56cb-4d38-acb0-9cbc5b21b741" alt="" data-size="line"> from the control's side pane to access the option to **Save as new**. When cloning a control, you can update all its parameters. By default the original built-in control name is used with “\_copy“ appended.&#x20;
+All controls can be cloned using the **Save as new** option. Right click on a control or select <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FY4XEarbH6eoofHx6zLlS%2Freusable-menu.png?alt=media&#x26;token=bae02a0f-56cb-4d38-acb0-9cbc5b21b741" alt="" data-size="line"> from the control's side pane to access the option to **Save as new**. When cloning a control, you can update all its parameters. By default the original built-in control name is used with “\_copy“ appended.

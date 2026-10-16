@@ -7,13 +7,9 @@ description: >-
 
 # Detectors connected to URL and File log types
 
-If you turn off **URL and File log types collection**, some detectors are unable to detect cyber attacks or provide full context, and correlation rules are unable to detect cyber events.
+If you turn off **URL and File log types collection**, some detectors cannot detect cyberattacks or provide full context, and correlation rules cannot detect cyber events.
 
 The following detectors are affected by URL logs:
-
-<details>
-
-<summary>Read more...</summary>
 
 * A non-browser process accessed a website UI
 * Reverse SSH tunnel to external domain/IP
@@ -29,13 +25,7 @@ The following detectors are affected by URL logs:
 * Massive upload to a rare storage or mail domain
 * DNS Tunneling
 
-</details>
-
 The following detectors are affected by File logs:
-
-<details>
-
-<summary>Read more...</summary>
 
 * Rare AppID usage to a rare destination
 * Abnormal network communication through TOR using an uncommon port
@@ -50,5 +40,3 @@ The following detectors are affected by File logs:
 * Access to a domain that is categorized as malicious - silent
 * Recurring access to a rare domain categorized as malicious - silent
 * Cloud Large Upload (Generic) - disabled
-
-</details>

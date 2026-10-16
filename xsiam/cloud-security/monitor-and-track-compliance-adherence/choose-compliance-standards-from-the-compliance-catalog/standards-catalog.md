@@ -10,7 +10,7 @@ The **Standards Catalog** page displays a list of the available standards:
 
 ## View controls associated with a specific standard
 
-From the **Standards Catalog**, click on the Controls link on the tile corresponding to a specific standard to  view the list of all the controls that are part of the standard,
+From the **Standards Catalog**, click on the Controls link on the tile corresponding to a specific standard to view the list of all the controls that are part of the standard,
 
 All of the columns are sortable and filterable. By default, the table is sorted numerically by the control index number.
 

@@ -1,11 +1,11 @@
 ---
 description: >-
-  Use the private preview Agentic Playbook Builder in Cortex XSIAM to create,
+  Use the Agentic Playbook Builder (preview) in Cortex XSIAM to create,
   optimize, and troubleshoot playbooks using natural language and security best
   practices.
 ---
 
-# Accelerate playbook development using the Agentic Playbook Builder (private preview)
+# Accelerate playbook development using the Agentic Playbook Builder (preview)
 
 The Agentic Playbook Builder leverages the Automation Engineer agent to enable security teams to create, optimize, and troubleshoot playbooks using natural language and security best practices.
 
@@ -18,16 +18,16 @@ During the private preview phase, consumed Compute Units for the Agentic Playboo
 ### Agentic Playbook Builder capabilities in Cortex XSIAM
 
 * **Creating new playbooks**\
-  Generate functional, structured playbooks from a natural language prompt. The builder automatically matches optimal marketplace integrations, embeds security best practices, and optimizes performance.\
+  Generate functional, structured playbooks from a natural language prompt. During this preview phase, the builder automatically selects the best options from your installed integrations and follows security best practices to optimize performance. It does this by using its built-in knowledge of the platform's automation framework, including the required SDK and your existing playbooks. (Full access to the Marketplace catalog will be introduced at GA).\
   Example:\
   “Create a playbook that is triggered by a new network alert containing an IP address. First, run standard IP enrichment and threat intelligence lookups to triage the IP and check for associated malware. Next, add a conditional task to evaluate if the IP is marked as malicious. If it is malicious, send an email to IT@palo.com. If benign, close the incident.”
 * **Maintaining and optimizing existing playbooks**\
-  Modify existing tasks, logic, triggers, or integrations using conversational follow-ups. The builder scans available automations, optimizes workflow execution, and highlights potential bugs or design flaws.\
+  Modify existing tasks, logic, triggers, or integrations using conversational follow-ups. By dynamically learning tenant environment details, active instances, and custom automations, the builder redefines existing playbooks to continuously fix bugs and improve execution efficiency while scanning available automations to highlight potential design flaws.\
   Example:
   * “Add error handling to this flow”
   * “In the 'Is Malicious' condition, change the target email address to security-ops@palo.com.”
 * **Learning and extracting information (querying and explaining)**\
-  Ask the agent questions to understand complex workflow logic, break down custom scripts, or troubleshoot specific tasks. You can query and extract details from existing or out-of-the-box system playbooks.\
+  Ask questions in the prompt to understand complex workflow logic, break down custom scripts, or troubleshoot specific tasks. The builder allows analysts to query the platform and extract real-time data across any playbook, integration, or platform automation capability, including details from out-of-the-box system playbooks.\
   Example:
   * "Explain the logic behind the conditional branch in this playbook."
   * "How do I use the AgentiX SDK to add a custom header to the outgoing email task in this workflow?"
@@ -71,6 +71,11 @@ To help maintain visibility into which automations were created or modified by A
 
 You do not need a perfect prompt on the first try. Use iterative feedback to fine-tune your playbook.
 
+* **Automation best practices**\
+  **T**he builder guides creation using Cortex XSIAM security best practices to ensure optimal performance and error prevention.
+* **Best match automation**\
+  The builder analyzes thousands of marketplace components to ensure the best fit for your task.
+
 Example:
 
 * "Add error handling for the VirusTotal task."
@@ -84,13 +89,13 @@ During the private preview phase, keep the following temporary performance guide
 * Playbook generation and edit speeds\
   Generating or modifying playbooks takes approximately 3 minutes for small playbooks, 5 minutes for medium playbooks, and 8 minutes for large playbooks.
 * Marketplace scope\
-  The agent currently accesses installed platform content only. Full access to Marketplace will be introduced at General Availability (GA).
+  The agent currently accesses installed content only. Full access to Marketplace will be introduced at General Availability (GA).
 * Interactive clarification\
   Guided workflows to help refine incomplete prompts will be added at GA.
 * SOP / SOW file ingestion\
   Direct file upload for Statements of Work (SOW) and automation guidelines will be available at GA.
 * Compute Unit metrics\
-  Usage tracking metrics for Compute Units are currently unavailable and will roll out in upcoming releases.
+  Usage tracking metrics for Compute Units will be available in upcoming releases.
 * Knowledge customization\
   Adding custom files links to agents is not available for the private preview phase.
 

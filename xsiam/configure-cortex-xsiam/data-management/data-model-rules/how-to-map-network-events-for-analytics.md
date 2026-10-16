@@ -12,7 +12,7 @@ To enable Identity Threat Detection and Response (ITDR) analytics, you must have
 
 To enable Cortex XSIAM to automatically create network stories and run network analytics, you must map traffic-between-endpoints events to a fixed set of Cortex Data Model (XDM) fields. If a mandatory field is missing, the event is dropped from the network story.
 
-Once these network events are mapped, Cortex XSIAM provides out-of-the-box detection logic for third-party firewalls. For more information, see [Third-Party Firewalls](https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-data-source/third-party-firewalls).
+Once these network events are mapped, Cortex XSIAM provides out-of-the-box detection logic for a subset of the detectors listed in [Third-Party Firewalls](https://cortex-docs.paloaltonetworks.com/analytics-alerts/alerts-by-data-source/third-party-firewalls).
 
 {% hint style="info" %}
 **Note**
@@ -24,7 +24,7 @@ For technical conventions and implementation logic for complex authentication sc
 **Prerequisite**
 
 * You must have **View/Edit** RBAC permissions for **Data Management** (under **Configurations > Data Management**).
-* Familiarize yourself with the Cortex Data model (XDM) schema for field definitions and naming conventions, see [Cortex XSIAM Data Model Schema](https://app.gitbook.com/s/HVBaxKOW1b6qcIQ6iMBh/).
+* Familiarize yourself with the Cortex Data model (XDM) schema for field definitions and naming conventions, see [Cortex XSIAM Data Model Schema](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/HVBaxKOW1b6qcIQ6iMBh/).
 {% endhint %}
 
 <details>

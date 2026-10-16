@@ -34,7 +34,7 @@ View the supported Cortex XSIAM hosting regions for tenant deployment and data r
 | Switzerland (CH)    | All Cortex XSIAM logs and ingested data remain hosted within the boundaries of Switzerland.        |
 | UK (United Kingdom) | All Cortex XSIAM logs and ingested data remain hosted within the boundaries of the United Kingdom. |
 
-### Cortex XSIAM regions in JPAC
+### Cortex XSIAM regions in JAPAC
 
 | Country          | Description                                                                                 |
 | ---------------- | ------------------------------------------------------------------------------------------- |

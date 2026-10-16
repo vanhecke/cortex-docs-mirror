@@ -47,4 +47,3 @@ Required Permissions: To create the API key, you must use an account assigned to
 8. Under **Connection**, enter your API Key and Organization ID.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message indicates that JumpCloud is successfully connected. Confirm the Summary details and click **Save instance**.
-

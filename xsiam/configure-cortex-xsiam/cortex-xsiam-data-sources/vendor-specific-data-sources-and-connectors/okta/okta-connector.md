@@ -34,7 +34,7 @@ To access Okta, Cortex XSIAM requires the following information, which you will 
 5. On the API page, select the Tokens tab.
 6. Click **Create token**. A dialog opens prompting you to name your token.
 7. Specify a name for your token and click **Create token**. Okta generates and displays your token.
-8. Copy the generated token and paste it into a text file. Do not continue to the next step unless you have copied the API token. You will provide this token to Cortex XSIAM  during the onboarding process.
+8. Copy the generated token and paste it into a text file. Do not continue to the next step unless you have copied the API token. You will provide this token to Cortex XSIAM during the onboarding process.
 
 #### **Task 2:** Connect Okta to Cortex XSIAM
 

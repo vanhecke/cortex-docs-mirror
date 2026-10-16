@@ -35,7 +35,7 @@ Perform the following procedures in the order that they appear below.
 
 #### **Task 3: Connect** Businessmap **to Cortex XSIAM**
 
-1. In Cortex XSIAM, navigate to **Settings** → **Data Sources & Integrations**.<a class="button secondary"></a>
+1. In Cortex XSIAM, navigate to **Settings** → **Data Sources & Integrations**.
 2. Click **+ Add new**.
 3. In the **Add Data Source** page, search for Businessmap.
 4. Under **Recommended**, hover over the new Businessmap integration and click **Add Instance** to launch the configuration wizard.
@@ -45,4 +45,3 @@ Perform the following procedures in the order that they appear below.
 8. Under the **Connection** tab, enter the Host Name and API key details.
 9. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message shows that your Businessmap instance is successfully connected. Confirm the **Summary** details and click **Save instance**.
-

@@ -21,9 +21,7 @@ Cortex XSIAM supports the following Automox account plans:
 To access Automox, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
 * **API Key**: A unique, alphanumeric string that you generate from an Automox account. Cortex XSIAM uses the key to authenticate to the Automox API. The API key inherits the permissions of the Automox account.
-*   **Organization ID**: A unique identifier for your organization within the Automox platform.
-
-
+* **Organization ID**: A unique identifier for your organization within the Automox platform.
 
 Perform the following procedures in the order that they appear below.
 
@@ -57,7 +55,7 @@ Do not continue to the next step unless you have copied the API key. You must pr
 3. From the list of organizations, copy your Organization ID and paste it into a text file.
 
 {% hint style="info" %}
-&#x20;Do not continue to the next step unless you have copied the Organization ID. You must provide this information to Cortex XSIAM during the onboarding process.
+Do not continue to the next step unless you have copied the Organization ID. You must provide this information to Cortex XSIAM during the onboarding process.
 {% endhint %}
 
 #### **Task 3: Connect** Automox **to Cortex XSIAM**
@@ -67,7 +65,7 @@ Do not continue to the next step unless you have copied the API key. You must pr
 3. In the **Add Data Source** page, search for Automox.
 4. Under **Recommended**, hover over the new Automox integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**. Click **Next**&#x20;
+6. Select Security Posture under **Default Capabilities**. Click **Next**
 7. Under the **Connection** tab, enter the API key and Organization ID details.
 8. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 9. A confirmation message shows that Automox is successfully connected. Confirm the **Summary** details and click **Save instance**.

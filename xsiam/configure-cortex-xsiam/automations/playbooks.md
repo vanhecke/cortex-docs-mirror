@@ -23,8 +23,12 @@ Permissions must be enabled in the following order:
 For more information on setting RBAC permissions, see [Role permissions by component](../../reference-and-developer-docs/role-based-access-control/role-permissions-by-component).
 {% endhint %}
 
-### Automation Engineer agent for playbook development (preview)
+### Agentic Playbook Builder for playbook development (preview)
 
-Use the AI-powered Automation Engineer agent to simplify playbook creation and management through an intuitive, interactive experience. It enables you to generate, modify, and query playbooks with the Cortex Agentic Assistant natural language chat prompt. For example, within the chat, you can ask the agent to "Add a step to block the domain in Okta" or ask it to explain how a specific conditional branch operates.
+Use the AI-powered Agentic Playbook Builder to simplify playbook creation and management through an intuitive, interactive experience. It enables you to generate, modify, and query playbooks with the Cortex Agentic Assistant natural language chat prompt. For example, within the chat, you can ask the agent to "Add a step to block the domain in Okta" or ask it to explain how a specific conditional branch operates.
 
-For more details about using the Automation Engineer agent, see [Accelerate playbook development using the Automation Engineer agent (preview)](playbooks/accelerate-playbook-development-using-the-automation-engineer-agent-preview).
+{% hint style="info" %}
+### Note
+
+The Agentic Playbook Builder preview feature is not enabled by default. To request access, contact [Cortex Product Management](mailto:dl-CortexAgentixDesignPartners@paloaltonetworks.com).
+{% endhint %}

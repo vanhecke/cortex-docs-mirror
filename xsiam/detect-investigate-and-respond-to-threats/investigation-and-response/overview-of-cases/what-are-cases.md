@@ -20,10 +20,10 @@ While cases are configured to work OOTB, users with specific requirements can cu
 
 ### **Case creation and issue grouping**
 
-Not all issues are promoted to cases. When a new issue is triggered, it is evaluated to determine if it meets the criteria for case promotion. If the issue qualifies, the system uses case grouping logic to correlate the issue with an existing case; if no match is found, a new case is generated.  For more information, see [Case grouping](../case-concepts/case-grouping).
+Not all issues are promoted to cases. When a new issue is triggered, it is evaluated to determine if it meets the criteria for case promotion. If the issue qualifies, the system uses case grouping logic to correlate the issue with an existing case; if no match is found, a new case is generated. For more information, see [Case grouping](../case-concepts/case-grouping).
 
 {% hint style="warning" %}
-Case grouping is supported for Security and Posture domains only.&#x20;
+Case grouping is supported for Security and Posture domains only.
 {% endhint %}
 
 #### Automatic case creation

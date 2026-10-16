@@ -64,7 +64,7 @@ Perform the following procedures in the order that they appear below.
 
 <details>
 
-<summary><strong>Security Posture</strong> </summary>
+<summary><strong>Security Posture</strong></summary>
 
 To access Atlassian, Cortex XSIAM requires the following information, which you specify during the connection process.
 
@@ -76,13 +76,13 @@ To access Atlassian, Cortex XSIAM requires the following information, which you 
 **Note**: Your Atlassian Administrator settings may vary based on whether you have the free, Standard, or Premium versions. For Cortex XSIAM to scan settings at the Jira and Confluence level, you must connect a Jira app and a Confluence app.
 {% endhint %}
 
-If you extended Jira and Confluence capabilities by installing third-party plugins, Cortex XSIAM can also detect the third-party plugins and their access level.&#x20;
+If you extended Jira and Confluence capabilities by installing third-party plugins, Cortex XSIAM can also detect the third-party plugins and their access level.
 
 Perform the following procedures in the order that they appear below.
 
 #### Task 1. Generate and copy an Administrator API Token
 
-1. &#x20;Log in to Atlassian using Org Admin credentials.
+1. Log in to Atlassian using Org Admin credentials.
 2. From the Atlassian account profile, navigate to the API tokens page. Select **Security > Create and manage API tokens**, or go directly to [id.atlassian.com/manage-profile/security/api-tokens](https://id.atlassian.com/manage-profile/security/api-tokens).
 3. Click **Create API Token**. A dialog prompts you to specify a label for the API token.
 4. Specify a label and click **Create**. Atlassian generates and displays your new API token.

@@ -13,7 +13,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 * **Security Posture:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
 
-### &#x20;How to configure the SAP Ariba connector
+### How to configure the SAP Ariba connector
 
 To access SAP Ariba, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
@@ -33,7 +33,7 @@ If you use Azure Active Directory as your identity provider, you also need:
 
 Identify the SAP Ariba account whose login credentials you will supply during onboarding.Required permissions: The account must have administrator permissions to the SAP Ariba realm you want Cortex XSIAM to scan.
 
-#### **Task  2: Choose a login method**
+#### **Task 2: Choose a login method**
 
 Determine whether you want Cortex XSIAM to log in to the administrator account directly, or through Microsoft Azure AD.
 

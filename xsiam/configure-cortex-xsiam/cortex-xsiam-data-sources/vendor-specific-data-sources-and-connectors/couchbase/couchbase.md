@@ -32,8 +32,8 @@ Perform the following procedures in the order that they appear below.
 4. From the settings menu in the left-hand navigation, select **API Keys**.
 5. On the Management API Keys page, click **+ Generate Key**.
 6. On the Generate Management API Key page, complete the following actions:
-   1. Specify a Key Name for the key. For effective logging and auditing, give the key a meaningful name. For example, Cortex XSIAM  Integration.
-   2. (Optional) Provide a Description of the API key. For example, API key to enable Cortex XSIAM  scans.
+   1. Specify a Key Name for the key. For effective logging and auditing, give the key a meaningful name. For example, Cortex XSIAM Integration.
+   2. (Optional) Provide a Description of the API key. For example, API key to enable Cortex XSIAM scans.
 7. Under Organization Roles, assign your key to the Organization Owner role.
 8. Specify a Key Expiration period. The default expiration period is 180 days, because this key is assigned to the highly-privileged Organization Owner role, we recommend that you set the period to 90 days or less to enforce regular key rotation.
 9. Click **Generate Key**. Couchbase generates the API key and its associated API secret.

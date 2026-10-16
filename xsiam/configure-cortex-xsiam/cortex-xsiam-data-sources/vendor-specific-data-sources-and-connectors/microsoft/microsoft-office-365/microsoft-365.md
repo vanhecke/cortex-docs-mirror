@@ -51,7 +51,7 @@ After Cortex XSIAM connects to your Microsoft 365 instance, it performs an initi
 10. On the Register an application window, for supported account types, select Accounts in this organizational directory only.
 11. Click Register. Registering the application automatically creates its associated service principal.
 
-**Task 2:  Configure API Permissions for Your Application**
+**Task 2: Configure API Permissions for Your Application**
 
 1. From the left navigation pane in the Microsoft Entra admin center, select Enterprise applications.
 2. From the list of applications on the All applications page, open your application.
@@ -61,9 +61,7 @@ After Cortex XSIAM connects to your Microsoft 365 instance, it performs an initi
 6. On the Request API permissions flyout dialog, select **Microsoft Graph > Application Permissions**.
 7. Select each of the API scopes that you obtained from the Office 365 onboarding screen in Cortex and click Add permissions.
 8. On the API permissions page, verify that all the scopes were added as application permissions. The scopes you added should all have a type of Application. Only the _User.Read_ permission (added automatically by Microsoft Entra) will have a type of Delegated.
-9.  On the API permissions page, select Grant admin consent for your organization.
-
-
+9. On the API permissions page, select Grant admin consent for your organization.
 
 **Task 3: Copy the Application Credentials and Tenant ID**
 

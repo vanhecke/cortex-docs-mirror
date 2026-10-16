@@ -19,7 +19,7 @@ To access ClickUp, Cortex XSIAM requires the following information, which you wi
 
 #### **Task 1:** Collect Information for Accessing Your ClickUp Instance
 
-To access your ClickUp instance, Cortex XSIAM  requires connection information. During the onboarding process, you specify the following required and optional information.
+To access your ClickUp instance, Cortex XSIAM requires connection information. During the onboarding process, you specify the following required and optional information.
 
 * **User Email**: The login email address of a ClickUp administrator account. Required Permissions: The user must be assigned to the Admin role, or a role with greater permissions.
 * **Password**: The password for the ClickUp administrator account.
