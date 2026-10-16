@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-15",
+  "source": "content",
+  "sha": "c010e1534312a55c0a3cd06c7c5e8219532e83d7",
+  "headline": "Azure pack absorbs IP Group, Storage Container and Compute v2 commands; Armis 1.3.5",
+  "summary_md": "- **Azure** is nearly the whole day: +6,482 lines across three separate migrations folding standalone integrations into the unified Azure pack, plus a Service Tag rule.\n- **Armis** shipped release 1.3.5, and **Tenable.io** reworked its documentation of the vulnerability fetch window.\n- **OktaStandardConnector** had a connector removed as part of an exclude-from-tightly-coupled change.\n- The remaining ten packs are docker image bumps and one-line edits from the nightly auto-update.",
+  "highlights": [
+    {
+      "title": "Azure IP Group, Storage Container and Compute v2 commands migrated into the unified Azure integration",
+      "detail": "Three commits (#45990, #46069, #46017) account for most of the pack's 6,482 added lines against only 11 deletions, so the sources they came from were copied in rather than moved.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "Armis released 1.3.5",
+      "detail": "A 35-line addition against 3 deletions in the Armis pack.",
+      "paths": ["Packs/Armis"]
+    },
+    {
+      "title": "Tenable.io now recommends separate instances for vulnerability fetching",
+      "detail": "The commit clarifies the vulnerability fetch window and advises splitting instances; worth reading before configuring a single instance for everything.",
+      "paths": ["Packs/Tenable_io"]
+    },
+    {
+      "title": "A connector was removed from OktaStandardConnector",
+      "detail": "Part of an \"exclude from tightly coupled\" change (#46280), 11 lines added against 4 removed.",
+      "paths": ["Packs/OktaStandardConnector"]
+    },
+    {
+      "title": "An integration rename was reverted",
+      "detail": "CIAC-17814 (#46244) undoes a prior rename; the snapshot does not say which pack carried it.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "Packs/Azure": "Gains the IP Group, Storage Container and Compute v2 commands plus a Service Tag rule; +6,482/-11, the largest pack change of the day.",
+    "Packs/Armis": "Release 1.3.5.",
+    "Packs/Tenable_io": "Documentation clarifies the vulnerability fetch window and recommends separate instances.",
+    "Packs/OktaStandardConnector": "A connector is removed under an exclude-from-tightly-coupled change.",
+    "Packs/AggregatedScripts": "Docker images updated to latest tags, plus internal changes; +79/-16.",
+    "Packs/CommonScripts": "14 lines added against 3 removed, with no commit subject naming the pack.",
+    "Packs/ImageOCR": "9 lines added against 2 removed, consistent with the nightly docker image update.",
+    "Packs/MailSenderNew": "8 lines added against 3 removed, consistent with the nightly docker image update."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
