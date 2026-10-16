@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-15",
+  "source": "docs",
+  "sha": "7382e9f7f30e2dbf706c3dc4d3cf35963fe9e3bb",
+  "headline": "AWS Workload Federated Identity gets its own setup page; GCP agentless scanning splits out ADSScannedAssetsRole",
+  "summary_md": "- **Amazon S3 collection** now documents Workload Federated Identity end to end: a new page builds the Google OIDC trust policy in AWS IAM, and the four ingest pages give concrete values (`Audience` = `sts.amazonaws.com`) and rename the Assumed Role tab to **STS AssumeRole**.\n- **GCP permissions changed**: `compute.disks.createSnapshot` leaves `ADSConnectorRole` for a new `ADSScannedAssetsRole`, and the VPC Service Controls page now lists exactly which projects and service accounts a perimeter must allow per scan mode.\n- **Foundational CSP onboarding** gained real pages for AWS and Azure, and the combined \"Cloud service provider permissions\" reference page was deleted in favour of the per-CSP pages.\n- The **Automation Engineer agent** pages were deleted and folded into the **Agentic Playbook Builder**, now \"(preview)\" rather than \"(private preview)\" — two pages still link to it via `broken-reference`.\n- About 20 connector pages replaced the \"follow the configuration wizard\" placeholder with full instructions; 46 Cortex XDR kernel-support pages added agent rows.",
+  "highlights": [
+    {
+      "title": "New page: Create a Workload Federated Identity role for Amazon S3 collection",
+      "detail": "Registers Google (`accounts.google.com`) as an OIDC identity provider in AWS IAM and builds the role trust policy, so the log collector assumes a role with a short-lived Google-signed token instead of stored access keys; the page warns that dropping the `accounts.google.com:sub` condition would let any Google service account assume the role.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/amazon/amazon-s3/create-a-workload-federated-identity-role"]
+    },
+    {
+      "title": "GCP agentless disk scanning moves one permission to a new ADSScannedAssetsRole",
+      "detail": "`compute.disks.createSnapshot` is removed from `ADSConnectorRole` and granted instead through a new `ADSScannedAssetsRole` held by the Platform service account, and the IAM condition limiting scanning to `cortex-scan-` resources is now attributed to `ADSConnectorRole` and `ADSOutpostRole`.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions"]
+    },
+    {
+      "title": "VPC Service Controls page now enumerates every project and service account to authorize",
+      "detail": "Adds tables for customer-owned and Cortex XSIAM-owned projects plus the platform (`cts-pod`), Outpost (`cortex-engine`, `collector-*`, `dspm-scan-runner`, `registry-scan-runner`, `scanner-of-runner`) and audit-log (`crtx-al-*`) service accounts, marked by scan mode and ingress/egress direction.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/monitor-gcp-resources-inside-service-perimeters"]
+    },
+    {
+      "title": "Foundational onboarding pages added for AWS and Azure; the combined permissions reference was deleted",
+      "detail": "Both new pages scope foundational onboarding to asset discovery and audit log collection on NG SIEM, Enterprise and Enterprise+, the Azure page documents Event Hub collection (automated provisioning versus an existing hub) and service-principal verification, and `reference/cloud-service-provider-permissions` is gone with the OCI page repointed at the Oracle-specific permissions page.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/how-to-onboard-amazon-web-services-with-foundational-configuration",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure-with-foundational-configuration",
+        "xsiam/reference-and-developer-docs/reference/cloud-service-provider-permissions"
+      ]
+    },
+    {
+      "title": "Automation Engineer agent pages deleted and folded into the Agentic Playbook Builder",
+      "detail": "The preview page and its prompt-examples child are removed, the builder page drops \"private\" from its title and gains a contact-to-request-access note, and the two pages that pointed readers at the Automation Engineer agent now link to `broken-reference`.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-automation-engineer-agent-preview",
+        "xsiam/configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-agentic-playbook-builder-private-preview",
+        "xsiam/configure-cortex-xsiam/automations/playbooks/build-your-playbook"
+      ]
+    },
+    {
+      "title": "Roughly 20 connector pages replaced their placeholder with real configuration steps",
+      "detail": "Microsoft 365 Copilot, Box, Splunk, ChatGPT Enterprise, Gemini Enterprise, VMware, Qualtrics, Ping Identity, Cursor and Pipedrive all swapped \"follow the steps outlined in the configuration wizard\" for prerequisites and task-by-task instructions, though the Box page's connect task tells readers to search for Sentry.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365-copilot",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/box/box",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/splunk/splunk"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/amazon/amazon-s3/create-a-workload-federated-identity-role": "New page: register Google as an AWS OIDC provider and write the role trust policy so the log collector needs no stored AWS keys.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions": "`compute.disks.createSnapshot` moves out of `ADSConnectorRole` into a new `ADSScannedAssetsRole` on the Platform service account.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/monitor-gcp-resources-inside-service-perimeters": "Now lists the customer and Cortex-owned projects and the per-scan-mode service accounts a VPC Service Controls perimeter must allow.",
+    "xsiam/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/enable-access-to-required-panw-resources": "Adds a data-residency section: global edge acceleration by default, dedicated Regional Load Balancer endpoints for regional-only compliance.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure-with-foundational-configuration": "New page covering service-principal verification via `az ad sp create` and Event Hub audit log collection, automated or against an existing hub.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/how-to-onboard-amazon-web-services-with-foundational-configuration": "New page for foundational AWS onboarding, limited to asset discovery and audit log collection.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/understand-csp-onboarding-tiers-and-licensing": "The AWS foundational link is repointed from a stale path to the new foundational onboarding page.",
+    "xsiam/reference-and-developer-docs/reference/cloud-service-provider-permissions": "Deleted; the per-CSP provider permission pages are now the only place the onboarding permissions are listed.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-automation-engineer-agent-preview": "Deleted along with its prompt-examples child page; the content lives on the Agentic Playbook Builder page.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/accelerate-playbook-development-using-the-agentic-playbook-builder-private-preview": "Retitled from private preview to preview; the builder is now described as learning tenant instances and custom automations.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/build-your-playbook": "The Automation Engineer agent link became `broken-reference`, as it also did on the playbook development checklist.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/amazon/amazon-s3/ingest-audit-logs-from-aws-cloudtrail": "Workload Federated Identity is the default method where available, and Test is unavailable for it, so enable without testing.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365-copilot": "Gains six tasks of OATH TOTP setup in Entra ID, and notes Global Reader is view-only for this connector.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/splunk/splunk": "New instructions require Okta as the identity provider with one-time-passcode MFA, and an admin account plus MFA secret key.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/using-xti-with-threat-intel-agent": "The TI Agent is documented as limited to domains, SHA-256 file hashes, IPv4 addresses and URLs."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
