@@ -1,0 +1,153 @@
+{
+  "date": "2026-10-16",
+  "sha": "e46f08b8fafc9207f4f658fca4fa949c3ffd687d",
+  "committed_at": "2026-10-16T07:21:33+03:00",
+  "packs": [
+    {
+      "name": "AbuseDB",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AggregatedScripts",
+      "insertions": 66,
+      "deletions": 13
+    },
+    {
+      "name": "Azure",
+      "insertions": 695,
+      "deletions": 1
+    },
+    {
+      "name": "AzureSecurityCenter",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Base",
+      "insertions": 54,
+      "deletions": 11
+    },
+    {
+      "name": "Campaign",
+      "insertions": 49,
+      "deletions": 10
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 729,
+      "deletions": 146
+    },
+    {
+      "name": "CortexXDR",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "CortexXpanse",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "CrowdStrikeFalcon",
+      "insertions": 67,
+      "deletions": 13
+    },
+    {
+      "name": "DemistoRESTAPI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedMitreAttackv2",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Jira",
+      "insertions": 52,
+      "deletions": 10
+    },
+    {
+      "name": "MailListener",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnPremise",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnline",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "MicrosoftGraphMail",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "PaloAltoNetworks_IoT",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Palo_Alto_Networks_WildFire",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Phishing",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "PrismaCloud",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "PrismaCloudCompute",
+      "insertions": 40,
+      "deletions": 9
+    },
+    {
+      "name": "PrismaSaasSecurity",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "QRadar",
+      "insertions": 18,
+      "deletions": 4
+    },
+    {
+      "name": "ServiceNow",
+      "insertions": 22,
+      "deletions": 4
+    },
+    {
+      "name": "Slack",
+      "insertions": 37,
+      "deletions": 7
+    },
+    {
+      "name": "SplunkPy",
+      "insertions": 47,
+      "deletions": 9
+    }
+  ],
+  "commits": [
+    {
+      "sha": "e46f08b8fafc9207f4f658fca4fa949c3ffd687d",
+      "subject": "Crtx 273305 migrate azure resource graph (#46070)"
+    }
+  ]
+}
