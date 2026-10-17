@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-16",
+  "source": "content",
+  "sha": "85539c00dc9aa391387b705b87884e1106e996ca",
+  "headline": "Azure Resource Graph migrated into the unified Azure pack; CommonScripts is the day's largest change",
+  "summary_md": "- **Azure Resource Graph** moved into the unified Azure pack (#46070), +695 lines against a single deletion — a second day of the consolidation that folded IP Group, Storage Container and Compute v2 in on 15 October.\n- **CommonScripts** is actually the biggest change of the day at +729/-146, and it is the only pack with substantial deletions. No commit subject names it.\n- 28 packs moved on a total of +2,077/-280, but the snapshot carries only **one** upstream commit subject, so most of the day is unattributed.\n- Eight otherwise unrelated packs moved by an identical +9/-2, the shape of the nightly docker image bump.",
+  "highlights": [
+    {
+      "title": "Azure Resource Graph commands migrated into the unified Azure integration",
+      "detail": "Commit #46070 (CRTX-273305) accounts for the pack's 695 added lines against 1 deletion, so the source integration was copied in rather than moved out.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "CommonScripts churned 729 lines added against 146 removed",
+      "detail": "The largest pack change of the day and the only one deleting more than a handful of lines, yet the snapshot attributes it to no commit subject.",
+      "paths": ["Packs/CommonScripts"]
+    },
+    {
+      "title": "The Azure consolidation is now a multi-day migration",
+      "detail": "IP Group, Storage Container and Compute v2 landed on 15 October under #45990, #46069 and #46017; Resource Graph follows on the next sequential PR number.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "Eight packs moved by an identical +9/-2",
+      "detail": "AbuseDB, AzureSecurityCenter, DemistoRESTAPI, FeedMitreAttackv2, MailListener, MicrosoftExchangeOnPremise, PaloAltoNetworks_IoT and Palo_Alto_Networks_WildFire all show the same two-file footprint consistent with a docker image bump.",
+      "paths": []
+    },
+    {
+      "title": "Four mail-handling packs moved together",
+      "detail": "MicrosoftExchangeOnPremise, MicrosoftExchangeOnline, MicrosoftGraphMail and Phishing all changed on the same day; the counts are small and no subject explains them.",
+      "paths": ["Packs/Phishing"]
+    }
+  ],
+  "items": {
+    "Packs/Azure": "Gains the Azure Resource Graph commands; +695/-1 under #46070.",
+    "Packs/CommonScripts": "+729/-146, the day's largest change and the only pack with substantial deletions; no commit subject names it.",
+    "Packs/AggregatedScripts": "+66/-13, the third-largest change of the day.",
+    "Packs/CrowdStrikeFalcon": "+67/-13, among the largest unattributed changes.",
+    "Packs/Base": "+54/-11 to the pack every other pack depends on.",
+    "Packs/Jira": "+52/-10.",
+    "Packs/Campaign": "+49/-10.",
+    "Packs/SplunkPy": "+47/-9.",
+    "Packs/PrismaCloudCompute": "+40/-9.",
+    "Packs/Slack": "+37/-7.",
+    "Packs/PAN-OS": "+24/-5.",
+    "Packs/ServiceNow": "+22/-4.",
+    "Packs/CortexXDR": "+19/-4.",
+    "Packs/QRadar": "+18/-4."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
