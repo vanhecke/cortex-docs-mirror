@@ -1,0 +1,23 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter (T1059)",
+    "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)"
+  ],
+  "attackers_goals": "Execute tooling, shells, account-manipulation, or defense-evasion commands directly on the virtualization management plane.",
+  "deduplication_period": "1 Day",
+  "description": "An uncommon command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. This behavior may indicate an adversary who gained access to the hypervisor management plane and is running interactive shells, account-manipulation, or audit-tampering commands.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether the same uncommon command appears on other virtualization hosts.",
+  "name": "Uncommon command executed on a virtualization host",
+  "required_data": [
+    "VMware virtualization servers syslogs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": []
+}

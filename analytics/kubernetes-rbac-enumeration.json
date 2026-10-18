@@ -1,0 +1,55 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Discovery (TA0007)"
+  ],
+  "attack_techniques": [
+    "Permission Groups Discovery (T1069)",
+    "Permission Groups Discovery: Cloud Groups (T1069.003)"
+  ],
+  "attackers_goals": "Map the permissions granted in the cluster to plan privilege escalation or lateral movement. Identify over-permissive roles that can be bound to a controlled service account.",
+  "deduplication_period": "1 Day",
+  "description": "An identity read Kubernetes RBAC objects for the first time.",
+  "detection_modules": "Cloud",
+  "detector_tags": "Kubernetes - API",
+  "investigative_actions": "Check whether {identity_name} is expected to read RBAC roles and bindings. The event was originated from {caller_ip} using {user_agent} - verify the source is a known administrative tool. Review whether the identity subsequently created, patched or deleted any role or binding. Review other operations performed by the identity in the cluster around the same time.",
+  "name": "Kubernetes RBAC enumeration",
+  "required_data": [
+    "AWS Audit Log",
+    "Azure Audit Log",
+    "Gcp Audit Log",
+    "Kubernetes Audit Logs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Kubernetes RBAC enumeration by an unfamiliar client that also modifies RBAC",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "Permission Groups Discovery (T1069)",
+        "Permission Groups Discovery: Cloud Groups (T1069.003)"
+      ],
+      "description": "An identity read Kubernetes RBAC objects for the first time.",
+      "attackers_goals": "Map the permissions granted in the cluster to plan privilege escalation or lateral movement. Identify over-permissive roles that can be bound to a controlled service account.",
+      "investigative_actions": "Check whether {identity_name} is expected to read RBAC roles and bindings. The event was originated from {caller_ip} using {user_agent} - verify the source is a known administrative tool. Review whether the identity subsequently created, patched or deleted any role or binding. Review other operations performed by the identity in the cluster around the same time."
+    },
+    {
+      "name": "Kubernetes RBAC enumeration by an unfamiliar client",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "Permission Groups Discovery (T1069)",
+        "Permission Groups Discovery: Cloud Groups (T1069.003)"
+      ],
+      "description": "An identity read Kubernetes RBAC objects for the first time.",
+      "attackers_goals": "Map the permissions granted in the cluster to plan privilege escalation or lateral movement. Identify over-permissive roles that can be bound to a controlled service account.",
+      "investigative_actions": "Check whether {identity_name} is expected to read RBAC roles and bindings. The event was originated from {caller_ip} using {user_agent} - verify the source is a known administrative tool. Review whether the identity subsequently created, patched or deleted any role or binding. Review other operations performed by the identity in the cluster around the same time."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Credential Access (TA0006)"
+  ],
+  "attack_techniques": [
+    "Unsecured Credentials (T1552)",
+    "Unsecured Credentials: Credentials In Files (T1552.001)"
+  ],
+  "attackers_goals": "Harvest service account tokens from other pods to impersonate their identities and perform lateral movement or privilege escalation within the Kubernetes cluster.",
+  "deduplication_period": "1 Day",
+  "description": "A process within a Kubernetes pod accessed the service account tokens of multiple other pods by traversing the host filesystem.",
+  "detection_modules": "",
+  "detector_tags": "Kubernetes - AGENT, Kubernetes Credentials Theft Analytics",
+  "investigative_actions": "Verify if the pod has a legitimate reason for a hostPath mount. Check if the harvested tokens were used to access the Kubernetes API server. Investigate which operations were performed with the stolen credentials. Look for additional suspicious activities from the same pod.",
+  "name": "Harvesting multiple Kubernetes pod tokens from within a Kubernetes pod",
+  "required_data": [
+    "XDR Agent with eXtended Threat Hunting (XTH)"
+  ],
+  "severity": "Medium",
+  "test_period": "15 Minutes",
+  "variations": [
+    {
+      "name": "Harvesting multiple Kubernetes pod tokens from within a Kubernetes pod via an interactive shell",
+      "severity": "High",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "Unsecured Credentials (T1552)",
+        "Unsecured Credentials: Credentials In Files (T1552.001)"
+      ],
+      "description": "A process within a Kubernetes pod accessed the service account tokens of multiple other pods by traversing the host filesystem.",
+      "attackers_goals": "Harvest service account tokens from other pods to impersonate their identities and perform lateral movement or privilege escalation within the Kubernetes cluster.",
+      "investigative_actions": "Verify if the pod has a legitimate reason for a hostPath mount. Check if the harvested tokens were used to access the Kubernetes API server. Investigate which operations were performed with the stolen credentials. Look for additional suspicious activities from the same pod."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter: PowerShell (T1059.001)"
+  ],
+  "attackers_goals": "An attacker may spawn a 32-bit PowerShell to maximize compatibility across hosts while executing malicious code.",
+  "deduplication_period": "1 Day",
+  "description": "64-bit PowerShell spawning an uncommon 32-bit PowerShell.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Determine whether the 32-bit PowerShell execution and its command line are expected for this host and user. Inspect the command line, script path, and parent process chain. Verify whether the initiating tool is a known/approved automation.",
+  "name": "64-bit PowerShell spawning an uncommon 32-bit PowerShell",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Low",
+  "test_period": "N/A (single event)",
+  "variations": []
+}

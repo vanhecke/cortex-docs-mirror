@@ -33,8 +33,47 @@
       "investigative_actions": "Review the process executed by the schedule task. Investigate the specific scheduled task execution chain."
     },
     {
+      "name": "Process, with a rare untrusted signature, execution by scheduled task",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Scheduled Task/Job (T1053)"
+      ],
+      "description": "Process with a rare and untrusted signature was executed by a scheduled task.",
+      "attackers_goals": "Attackers may attempt to gain persistence on the endpoint using scheduled tasks.",
+      "investigative_actions": "Review the process executed by the schedule task. Investigate the specific scheduled task execution chain."
+    },
+    {
+      "name": "Rare unsigned process execution from a suspicious folder by scheduled task",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Scheduled Task/Job (T1053)"
+      ],
+      "description": "Rare and unsigned process was execution from a suspicious folder by a scheduled task.",
+      "attackers_goals": "Attackers may attempt to gain persistence on the endpoint using scheduled tasks.",
+      "investigative_actions": "Review the process executed by the schedule task. Investigate the specific scheduled task execution chain."
+    },
+    {
+      "name": "Rare unsigned process execution with high entropy by scheduled task",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Scheduled Task/Job (T1053)"
+      ],
+      "description": "Rare and unsigned process was execution with high entropy by a scheduled task.",
+      "attackers_goals": "Attackers may attempt to gain persistence on the endpoint using scheduled tasks.",
+      "investigative_actions": "Review the process executed by the schedule task. Investigate the specific scheduled task execution chain."
+    },
+    {
       "name": "Rare unsigned process execution with high integrity level by scheduled task",
-      "severity": "Medium",
+      "severity": "Low",
       "attack_tactics": [
         "Persistence (TA0003)"
       ],

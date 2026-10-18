@@ -48,6 +48,21 @@
       "investigative_actions": "Review the action of the created scheduled task. Correlate the RPC call from the source host and understand which software initiated it."
     },
     {
+      "name": "Rare masquerading scheduled task created",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)",
+        "Lateral Movement (TA0008)"
+      ],
+      "attack_techniques": [
+        "Scheduled Task/Job (T1053)",
+        "Remote Services (T1021)"
+      ],
+      "description": "A new rare masquerading scheduled task was created with a rare masquerading path and a rare masquerading command line.",
+      "attackers_goals": "Attackers may attempt to gain persistence or perform lateral movement to new hosts to expand the foothold within a network.",
+      "investigative_actions": "Review the action of the created scheduled task. Correlate the RPC call from the source host and understand which software initiated it."
+    },
+    {
       "name": "Uncommon local scheduled task created",
       "severity": "Low",
       "attack_tactics": [
@@ -69,7 +84,7 @@
       "attack_techniques": [
         "Scheduled Task/Job (T1053)"
       ],
-      "description": "A new rare scheduled task was created with an highly rare path and a rare command line.",
+      "description": "A new highly rare scheduled task was created with a rare path and a rare command line.",
       "attackers_goals": "Attackers may attempt to gain persistence on the endpoint using scheduled task.",
       "investigative_actions": "Review the action of the created scheduled task. Investigate the execution chain of the process creating the scheduled task."
     }

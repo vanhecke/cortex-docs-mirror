@@ -1,0 +1,40 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)",
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Phishing: Spearphishing Link (T1566.002)",
+    "User Execution (T1204)"
+  ],
+  "attackers_goals": "Trick the user into interacting with a malicious n8n workflow automation link, potentially leading to credential harvesting, data exfiltration, or malware delivery.",
+  "deduplication_period": "1 Hour 30 Minutes",
+  "description": "The email contains unusual app.n8n.cloud URL(s) for the mailbox owner.",
+  "detection_modules": "Email",
+  "detector_tags": "Malicious URLs",
+  "investigative_actions": "Examine the n8n workflow URL to determine if it leads to a legitimate automation or a phishing page. Check the sender's communication history within the organization. Verify whether the mailbox owner or organization commonly uses n8n cloud workflows. Analyze whether similar n8n cloud links were sent to other users in the organization.",
+  "name": "Unusual app.n8n.cloud URL(s) in email",
+  "required_data": [
+    "Microsoft 365 Emails"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Unusual app.n8n.cloud URL(s) in email for organization",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Phishing: Spearphishing Link (T1566.002)",
+        "User Execution (T1204)"
+      ],
+      "description": "The email contains unusual app.n8n.cloud URL(s) for the organization.",
+      "attackers_goals": "Trick the user into interacting with a malicious n8n workflow automation link, potentially leading to credential harvesting, data exfiltration, or malware delivery.",
+      "investigative_actions": "Examine the n8n workflow URL to determine if it leads to a legitimate automation or a phishing page. Check the sender's communication history within the organization. Verify whether the mailbox owner or organization commonly uses n8n cloud workflows. Analyze whether similar n8n cloud links were sent to other users in the organization."
+    }
+  ]
+}

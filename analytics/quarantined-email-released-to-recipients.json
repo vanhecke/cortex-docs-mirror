@@ -10,7 +10,7 @@
   "deduplication_period": "1 Hour 30 Minutes",
   "description": "This message was previously quarantined by vendor and has now been released and delivered to the intended recipients.",
   "detection_modules": "Email",
-  "detector_tags": "",
+  "detector_tags": "Released From Quarantine",
   "investigative_actions": "Examine email headers to trace origins and check for signs of spoofing. Analyze the email content for spam indicators like suspicious links and aggressive marketing language. Monitor further actions taken, such as file downloads or access to potentially malicious links.",
   "name": "Quarantined email released to recipients",
   "required_data": [

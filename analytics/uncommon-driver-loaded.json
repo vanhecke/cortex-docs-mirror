@@ -6,9 +6,9 @@
   "attack_techniques": [
     "Rootkit (T1014)"
   ],
-  "attackers_goals": "Install rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+  "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
   "deduplication_period": "1 Day",
-  "description": "An uncommon driver loaded which may be an attempt to kill the EDR or install rootkit.",
+  "description": "An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit.",
   "detection_modules": "",
   "detector_tags": "",
   "investigative_actions": "Investigate which process created the driver or how it has been loaded.",
@@ -28,8 +28,47 @@
       "attack_techniques": [
         "Rootkit (T1014)"
       ],
-      "description": "An uncommon driver loaded which may be an attempt to kill the EDR or install rootkit by a Web server process.",
-      "attackers_goals": "Install rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+      "description": "An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit by a Web server process.",
+      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+      "investigative_actions": "Investigate which process created the driver or how it has been loaded."
+    },
+    {
+      "name": "Known malicious driver loaded",
+      "severity": "High",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Rootkit (T1014)"
+      ],
+      "description": "Known malicious driver loaded.",
+      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+      "investigative_actions": "Investigate which process created the driver or how it has been loaded."
+    },
+    {
+      "name": "Uncommon and known vulnerable driver loaded",
+      "severity": "High",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Rootkit (T1014)"
+      ],
+      "description": "Uncommon and known vulnerable driver loaded.",
+      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+      "investigative_actions": "Investigate which process created the driver or how it has been loaded."
+    },
+    {
+      "name": "Globally rare and unsigned driver loaded from a non-standard path",
+      "severity": "High",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Rootkit (T1014)"
+      ],
+      "description": "Globally rare and unsigned driver loaded from a non-standard path.",
+      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
       "investigative_actions": "Investigate which process created the driver or how it has been loaded."
     },
     {
@@ -42,7 +81,7 @@
         "Rootkit (T1014)"
       ],
       "description": "Globally rare and unsigned driver loaded.",
-      "attackers_goals": "Install rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
       "investigative_actions": "Investigate which process created the driver or how it has been loaded."
     },
     {
@@ -54,8 +93,21 @@
       "attack_techniques": [
         "Rootkit (T1014)"
       ],
-      "description": "An uncommon driver loaded which may be an attempt to kill the EDR or install rootkit.",
-      "attackers_goals": "Install rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+      "description": "An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit.",
+      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+      "investigative_actions": "Investigate which process created the driver or how it has been loaded."
+    },
+    {
+      "name": "Uncommon driver loaded from a non-standard path",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Rootkit (T1014)"
+      ],
+      "description": "An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit from a non-standard path.",
+      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
       "investigative_actions": "Investigate which process created the driver or how it has been loaded."
     }
   ]

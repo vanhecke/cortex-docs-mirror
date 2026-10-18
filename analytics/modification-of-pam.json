@@ -8,22 +8,22 @@
   "attack_techniques": [
     "Modify Authentication Process: Pluggable Authentication Modules (T1556.003)"
   ],
-  "attackers_goals": "Credential access, defense evasion or persistence.",
+  "attackers_goals": "Establish persistence, capture plaintext credentials, or bypass authentication mechanisms by altering PAM configurations.",
   "deduplication_period": "1 Day",
   "description": "Modification of PAM configuration files.",
   "detection_modules": "",
-  "detector_tags": "Kubernetes - AGENT, Containers",
-  "investigative_actions": "Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.",
+  "detector_tags": "Persistence Analytics, Evasion Analytics, Credentials Grabbing Analytics, Authentication Process Modification Analytics, Kubernetes - AGENT, Containers",
+  "investigative_actions": "Review the full command line of the process modifying the PAM configuration file. Inspect the modified file for directives frequently used for backdoors (e.g., pam_permit.so, pam_exec.so expose_authtok, pam_tty_audit.so). Check for legitimate configuration management agents deploying customized authentication policies. Verify whether the modification is part of legitimate system administration, provisioning, or authorized security testing.",
   "name": "Modification of PAM",
   "required_data": [
     "XDR Agent"
   ],
-  "severity": "Informational",
+  "severity": "High",
   "test_period": "N/A (single event)",
   "variations": [
     {
       "name": "Modification of PAM from a Kubernetes pod",
-      "severity": "Informational",
+      "severity": "High",
       "attack_tactics": [
         "Persistence (TA0003)",
         "Credential Access (TA0006)",
@@ -33,8 +33,8 @@
         "Modify Authentication Process: Pluggable Authentication Modules (T1556.003)"
       ],
       "description": "Modification of PAM configuration files.",
-      "attackers_goals": "Credential access, defense evasion or persistence.",
-      "investigative_actions": "Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow."
+      "attackers_goals": "Establish persistence, capture plaintext credentials, or bypass authentication mechanisms by altering PAM configurations.",
+      "investigative_actions": "Review the full command line of the process modifying the PAM configuration file. Inspect the modified file for directives frequently used for backdoors (e.g., pam_permit.so, pam_exec.so expose_authtok, pam_tty_audit.so). Check for legitimate configuration management agents deploying customized authentication policies. Verify whether the modification is part of legitimate system administration, provisioning, or authorized security testing."
     }
   ]
 }

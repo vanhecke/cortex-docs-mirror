@@ -1,0 +1,62 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)"
+  ],
+  "attack_techniques": [
+    "Phishing (T1566)"
+  ],
+  "attackers_goals": "Leverage the resend mechanism to bypass email security controls Deliver phishing or malicious payloads through a seemingly legitimate email forwarding chain Compromise internal accounts and use them to resend malicious content.",
+  "deduplication_period": "1 Hour 30 Minutes",
+  "description": "An email was received with a Resent-From address that has not been observed in the organization in the last 30 days. Since the Resend mechanism should be constant and repetitive, a first-seen Resent-From address may indicate early phases of an attack, or a new user that configures a forwarding rule (by resent headers) to his organization's mailbox.",
+  "detection_modules": "Email",
+  "detector_tags": "",
+  "investigative_actions": "Verify whether the Resent-From address is known and legitimate within the organization. Check if the Resent-From address belongs to a public email provider, which may indicate an external threat. Review the email content for suspicious links, attachments, or social engineering attempts. Investigate the original sender and the full email chain for signs of tampering.",
+  "name": "First seen Resent-From address in the organization",
+  "required_data": [
+    "Microsoft 365 Emails"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "First-seen Resent-From address from a public email provider",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Phishing (T1566)"
+      ],
+      "description": "An email was received with a Resent-From address that has not been observed in the organization in the last 30 days. Since the Resend mechanism should be constant and repetitive, a first-seen Resent-From address may indicate early phases of an attack, or a new user that configures a forwarding rule (by resent headers) to his organization's mailbox.",
+      "attackers_goals": "Leverage the resend mechanism to bypass email security controls Deliver phishing or malicious payloads through a seemingly legitimate email forwarding chain Compromise internal accounts and use them to resend malicious content.",
+      "investigative_actions": "Verify whether the Resent-From address is known and legitimate within the organization. Check if the Resent-From address belongs to a public email provider, which may indicate an external threat. Review the email content for suspicious links, attachments, or social engineering attempts. Investigate the original sender and the full email chain for signs of tampering."
+    },
+    {
+      "name": "First-seen Resent-From internal address in the organization",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Phishing (T1566)"
+      ],
+      "description": "An email was received with a Resent-From address that has not been observed in the organization in the last 30 days. Since the Resend mechanism should be constant and repetitive, a first-seen Resent-From address may indicate early phases of an attack, or a new user that configures a forwarding rule (by resent headers) to his organization's mailbox.",
+      "attackers_goals": "Leverage the resend mechanism to bypass email security controls Deliver phishing or malicious payloads through a seemingly legitimate email forwarding chain Compromise internal accounts and use them to resend malicious content.",
+      "investigative_actions": "Verify whether the Resent-From address is known and legitimate within the organization. Check if the Resent-From address belongs to a public email provider, which may indicate an external threat. Review the email content for suspicious links, attachments, or social engineering attempts. Investigate the original sender and the full email chain for signs of tampering."
+    },
+    {
+      "name": "First-seen Resent-From distribution list in the organization",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Phishing (T1566)"
+      ],
+      "description": "An email was received with a Resent-From address that has not been observed in the organization in the last 30 days. Since the Resend mechanism should be constant and repetitive, a first-seen Resent-From address may indicate early phases of an attack, or a new user that configures a forwarding rule (by resent headers) to his organization's mailbox.",
+      "attackers_goals": "Leverage the resend mechanism to bypass email security controls Deliver phishing or malicious payloads through a seemingly legitimate email forwarding chain Compromise internal accounts and use them to resend malicious content.",
+      "investigative_actions": "Verify whether the Resent-From address is known and legitimate within the organization. Check if the Resent-From address belongs to a public email provider, which may indicate an external threat. Review the email content for suspicious links, attachments, or social engineering attempts. Investigate the original sender and the full email chain for signs of tampering."
+    }
+  ]
+}
