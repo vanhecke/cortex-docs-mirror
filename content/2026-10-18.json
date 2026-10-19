@@ -1,0 +1,85 @@
+{
+  "date": "2026-10-18",
+  "sha": "8d9e1a29ae498d3850885fb602c642f373bf39ee",
+  "committed_at": "2026-10-18T22:12:16+03:00",
+  "packs": [
+    {
+      "name": "Auditd",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "Azure",
+      "insertions": 5113,
+      "deletions": 118
+    },
+    {
+      "name": "CrowdStrikeFalcon",
+      "insertions": 69,
+      "deletions": 1
+    },
+    {
+      "name": "CyberArkPAS",
+      "insertions": 174,
+      "deletions": 12
+    },
+    {
+      "name": "GroupIB_DigitalRiskProtection",
+      "insertions": 6106,
+      "deletions": 810
+    },
+    {
+      "name": "MicrosoftDefenderAdvancedThreatProtection",
+      "insertions": 22,
+      "deletions": 11
+    },
+    {
+      "name": "ProofpointTAP",
+      "insertions": 510,
+      "deletions": 25
+    },
+    {
+      "name": "Vega",
+      "insertions": 5098,
+      "deletions": 1386
+    }
+  ],
+  "commits": [
+    {
+      "sha": "63941e2e230c066c9fbef093e0f213c1b11c1e29",
+      "subject": "migrate Azure-Network-Security-Groups (#46018)"
+    },
+    {
+      "sha": "2449bc001d97d03a2d5f8f7988e3221d80425815",
+      "subject": "Partner/vega version1.0.3 (#46247)"
+    },
+    {
+      "sha": "5ccf3973a6e6b796bb8d0f6edfe0b3433864770e",
+      "subject": "azure-Network-Rules-migration (#45889)"
+    },
+    {
+      "sha": "9694f9529a8b0381a1705ad2b6dcfd1f151afbb4",
+      "subject": "GroupIB_DigitalRiskProtection 1.2.0: creation filters, approve/reject automations, violation indicators (#46214)"
+    },
+    {
+      "sha": "a7a63ac1b1fb27cc3090caf0dddaa05bda8548cb",
+      "subject": "[Crowdstrike Falcon] Add arg command_line to command cs-falcon-run-script (#46006)"
+    },
+    {
+      "sha": "eaf99ed8537d06ae2706a51e63febd15587822f2",
+      "subject": "XSUP-79004 auditd parsing modeling fixes (#46287)"
+    },
+    {
+      "sha": "6337fc4f4677c4176f3fd6ea160456ff8fc4fe5d",
+      "subject": "CRTX-288889: Unmask the ID parameter in Microsoft Defender for Endpoint (#46277)"
+    },
+    {
+      "sha": "0be29b507606d7c1ac34270b80af4b9d7edbf7b6",
+      "subject": "XSUP-78844 | fix(CyberArkPAS): test-module tests fetch only when enabled"
+    },
+    {
+      "sha": "8d9e1a29ae498d3850885fb602c642f373bf39ee",
+      "subject": "XSUP-78416 / Prppfpoint TAP V2 / Fix fetch incidents overflow handling (#46197)"
+    }
+  ]
+}
