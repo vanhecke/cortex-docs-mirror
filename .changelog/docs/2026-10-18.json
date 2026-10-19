@@ -1,0 +1,69 @@
+{
+  "date": "2026-10-18",
+  "source": "docs",
+  "sha": "14729978c25c9d8f3d53aed9b5c7998d391ce0fd",
+  "headline": "A new Insights and Tips section adds 49 XSIAM pages; Agentic Playbook Builder named in the playbook docs",
+  "summary_md": "- A new **Insights and Tips for Cortex XSIAM** section lands whole: 49 new pages under six areas — endpoint and agent management, detection engineering and threat intelligence, investigation and case management, security operations and response, data and platform administration, and automation and integrations.\n- The **Agentic Playbook Builder (preview)** is now named in the playbook docs, replacing a broken reference to an \"Automation Engineer agent\".\n- A new **Best practices for using Agentic AI** page documents staged RBAC rollout and the four Agentic Assistant permissions.\n- Cortex XDR **Android agent 9.3.1 and 9.3.2** were added to the mobile patch release table.\n- The Cortex XSIAM book grew from 2,233 to 2,282 pages.",
+  "highlights": [
+    {
+      "title": "Insights and Tips for Cortex XSIAM: 49 new pages across six areas",
+      "detail": "Each area gets a one-line landing page plus practical sub-pages — agent platform support and Linux operation modes, detection readiness, prebuilt detections by data source, SLA timers, ransomware layers, retention defaults, license guardrails and playbook promotion.",
+      "paths": [
+        "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management",
+        "xsiam/insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence",
+        "xsiam/insights-and-tips-cortex-xsiam/investigation-and-case-management",
+        "xsiam/insights-and-tips-cortex-xsiam/security-operations-and-response",
+        "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration",
+        "xsiam/insights-and-tips-cortex-xsiam/automation-and-integrations"
+      ]
+    },
+    {
+      "title": "Agentic Playbook Builder (preview) replaces the broken \"Automation Engineer agent\" reference",
+      "detail": "It is added as the first playbook best practice and rewrites Task 1 of Build your playbook; it is not enabled by default, and access is requested from Cortex Product Management.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/automations/playbooks/best-practices-for-playbooks",
+        "xsiam/configure-cortex-xsiam/automations/playbooks/build-your-playbook"
+      ]
+    },
+    {
+      "title": "New page: Best practices for using Agentic AI in Cortex XSIAM",
+      "detail": "Covers enabling the Agentic Assistant, connecting the integrations agents need, and splitting the Interact with agents / Manage actions / Manage agents / Agents admin permissions across a staged pilot.",
+      "paths": [
+        "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/best-practices-for-using-agentic-ai-in-cortex-xsiam"
+      ]
+    },
+    {
+      "title": "Android agent 9.3.1 and 9.3.2 added to the mobile patch releases",
+      "detail": "Dated 24 August 2026 and 18 October 2026, both pointing at the Cortex XDR agent 9.3 for Android admin guide.",
+      "paths": [
+        "agent-releases/cortex-xdr-agent-releases/cortex-xdr-mobile-patch-releases"
+      ]
+    },
+    {
+      "title": "Frontier Models section restructured by region",
+      "detail": "The EU/US and SG/JP/IN/UK groups became headings under a new line stating that available models and model selector access depend on tenant region; the model lists themselves did not change.",
+      "paths": [
+        "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/automations/playbooks/best-practices-for-playbooks": "Adds the AI-powered Agentic Playbook Builder (preview) as the first best practice; access is by request, not on by default.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/build-your-playbook": "Task 1 now names the Agentic Playbook Builder instead of linking a broken-reference \"Automation Engineer agent\".",
+    "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/best-practices-for-using-agentic-ai-in-cortex-xsiam": "New page: prepare the tenant, roll out agent access in stages, and map the four Agentic Assistant permissions to roles.",
+    "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam": "Frontier model regions become headings, with a new line that models and selector access depend on tenant region.",
+    "agent-releases/cortex-xdr-agent-releases/cortex-xdr-mobile-patch-releases": "Adds Android agent 9.3.1 (24 August 2026) and 9.3.2 (18 October 2026) rows.",
+    "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-supported-platforms": "New: per-OS agent support, noting Chromebooks run the Android app because there is no native ChromeOS agent.",
+    "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-linux-operation-modes": "New: compares Kernel Mode against User Space (eBPF) collection and enforcement on Linux.",
+    "xsiam/insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/prebuilt-detections-by-data-source": "New: where to find detections per data source, and why an active source does not mean every detector runs.",
+    "xsiam/insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/detection-readiness-and-learning-period": "New: agent prevention starts at policy, IOC/BIOC/correlation at ingestion, analytics after each detector's activation and training periods.",
+    "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/license-usage-and-guardrails": "New: only Analytics-tier ingestion counts toward the daily quota; Data Lake tier and agent data are counted separately.",
+    "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/data-retention": "New: default retention table — 31 days hot storage for ingested data, 186 days for cases and issues.",
+    "xsiam/insights-and-tips-cortex-xsiam/investigation-and-case-management/sla-timers": "New: timer fields are disabled by default and driven from playbook tasks to measure per-phase SLAs.",
+    "xsiam/insights-and-tips-cortex-xsiam/security-operations-and-response/ransomware-protection-and-response": "New: the layered ransomware path from local analysis and WildFire through exploit and behavioral protection.",
+    "xsiam/insights-and-tips-cortex-xsiam/automation-and-integrations/itsm-and-collaboration-integrations": "New: ITSM, messaging and document integrations available through Marketplace without separate SOAR licensing.",
+    "xsiam/insights-and-tips-cortex-xsiam/automation-and-integrations/playbook-versioning-and-promotion": "New: playbook and script version history, audit-log coverage, and testing before production."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
