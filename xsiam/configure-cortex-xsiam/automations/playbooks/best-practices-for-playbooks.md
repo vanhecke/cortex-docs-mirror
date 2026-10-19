@@ -14,6 +14,20 @@ Review them before creating workflows or optimizing existing playbooks.
 
 <details>
 
+<summary>Use the Agentic Playbook Builder (preview) to create and manage playbooks</summary>
+
+The AI-powered Agentic Playbook Builder simplifies playbook creation and management through an intuitive, interactive experience. It enables you to generate, modify, and query playbooks with the Cortex Agentic Assistant natural language chat prompt. For example, within the chat, you can ask the agent to "Add a step to block the domain in Okta" or ask it to explain how a specific conditional branch operates.
+
+{% hint style="info" %}
+### Note
+
+The Agentic Playbook Builder preview feature is not enabled by default. To request access, contact [Cortex Product Management](mailto:dl-CortexAgentixDesignPartners@paloaltonetworks.com).
+{% endhint %}
+
+</details>
+
+<details>
+
 <summary>Use clear task names and descriptions</summary>
 
 Describe tasks clearly for people unfamiliar with the workflow. Apply this to task names, descriptions, and the playbook description.

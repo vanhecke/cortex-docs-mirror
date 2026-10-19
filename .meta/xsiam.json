@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2233,
+  "page_count": 2282,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -48,6 +48,12 @@
             {
               "title": "Agentic Assistant security",
               "path": "learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/agentic-assistant-security",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Best practices for using Agentic AI in Cortex XSIAM",
+              "path": "learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/best-practices-for-using-agentic-ai-in-cortex-xsiam",
               "type": "document",
               "children": []
             }
@@ -14054,6 +14060,307 @@
             {
               "title": "Fair Usage policy for Cortex XSIAM",
               "path": "reference-and-developer-docs/reference/fair-usage-policy-for-cortex-xsiam",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Insights & Tips - Cortex XSIAM",
+      "path": "insights-and-tips-cortex-xsiam",
+      "type": "group",
+      "children": [
+        {
+          "title": "Endpoint and agent management",
+          "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management",
+          "type": "document",
+          "children": [
+            {
+              "title": "Agent upgrade and rollout control",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-upgrade-and-rollout-control",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Endpoint isolation and live terminal",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/endpoint-isolation-and-live-terminal",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Agent supported platforms",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-supported-platforms",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Agent migration",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-migration",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Agent offline protection",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-offline-protection",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Agent temporarily disable protection",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-temporarily-disable-protection",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Agent Linux operation modes",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-linux-operation-modes",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Agent reboot requirements",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-reboot-requirements",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Agent detection techniques",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-detection-techniques",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Agent resource usage",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-resource-usage",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Data and platform administration",
+          "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration",
+          "type": "document",
+          "children": [
+            {
+              "title": "Audit logs",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/audit-logs",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Parsing and XQL",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/parsing-and-xql",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "License usage and guardrails",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/license-usage-and-guardrails",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Data encryption BYOK",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/data-encryption-byok",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Data ingestion health",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/data-ingestion-health",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Data retention",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/data-retention",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Data ingestion methods",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/data-ingestion-methods",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Event forwarding and data portability",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/event-forwarding-and-data-portability",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Access control and authentication",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/access-control-and-authentication",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Dashboards and reports",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/dashboards-and-reports",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Release and documentation updates",
+              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/release-and-documentation-updates",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Detection engineering and threat intelligence",
+          "path": "insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence",
+          "type": "document",
+          "children": [
+            {
+              "title": "Custom detection rules",
+              "path": "insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/custom-detection-rules",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Identity analytics and ITDR",
+              "path": "insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/identity-analytics-and-itdr",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Threat intel management",
+              "path": "insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/threat-intel-management",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Prebuilt detections by data source",
+              "path": "insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/prebuilt-detections-by-data-source",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Detection rule change management",
+              "path": "insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/detection-rule-change-management",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "MITRE ATT&CK mapping",
+              "path": "insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/mitre-att-and-ck-mapping",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Detection readiness and learning period",
+              "path": "insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/detection-readiness-and-learning-period",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "False positive management",
+              "path": "insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/false-positive-management",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Investigation and case management",
+          "path": "insights-and-tips-cortex-xsiam/investigation-and-case-management",
+          "type": "document",
+          "children": [
+            {
+              "title": "War room and evidence",
+              "path": "insights-and-tips-cortex-xsiam/investigation-and-case-management/war-room-and-evidence",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Categorize cases and assets",
+              "path": "insights-and-tips-cortex-xsiam/investigation-and-case-management/categorize-cases-and-assets",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Case lifecycle and grouping",
+              "path": "insights-and-tips-cortex-xsiam/investigation-and-case-management/case-lifecycle-and-grouping",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "SLA timers",
+              "path": "insights-and-tips-cortex-xsiam/investigation-and-case-management/sla-timers",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Automation and integrations",
+          "path": "insights-and-tips-cortex-xsiam/automation-and-integrations",
+          "type": "document",
+          "children": [
+            {
+              "title": "ITSM and collaboration integrations",
+              "path": "insights-and-tips-cortex-xsiam/automation-and-integrations/itsm-and-collaboration-integrations",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Playbook capabilities",
+              "path": "insights-and-tips-cortex-xsiam/automation-and-integrations/playbook-capabilities",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Playbook versioning and promotion",
+              "path": "insights-and-tips-cortex-xsiam/automation-and-integrations/playbook-versioning-and-promotion",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Security operations and response",
+          "path": "insights-and-tips-cortex-xsiam/security-operations-and-response",
+          "type": "document",
+          "children": [
+            {
+              "title": "Host firewall overview",
+              "path": "insights-and-tips-cortex-xsiam/security-operations-and-response/host-firewall-overview",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Managed threat hunting",
+              "path": "insights-and-tips-cortex-xsiam/security-operations-and-response/managed-threat-hunting",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Email security",
+              "path": "insights-and-tips-cortex-xsiam/security-operations-and-response/email-security",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Network detection and IoT",
+              "path": "insights-and-tips-cortex-xsiam/security-operations-and-response/network-detection-and-iot",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Ransomware protection and response",
+              "path": "insights-and-tips-cortex-xsiam/security-operations-and-response/ransomware-protection-and-response",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Remediation actions",
+              "path": "insights-and-tips-cortex-xsiam/security-operations-and-response/remediation-actions",
               "type": "document",
               "children": []
             }

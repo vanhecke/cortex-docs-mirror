@@ -68,14 +68,14 @@ The Cortex Agentic Assistant is currently available for tenants in the following
 * United States (US)
 
 {% hint style="info" %}
-### Note
-
 In multi-tenant/MSSP environments, agentic AI features are not available on the main tenant.
 {% endhint %}
 
 ### Frontier Models
 
-**EU and US Regions**
+Frontier AI models are available by region. The available models and model selector access depend on your tenant region.
+
+#### **EU and US Regions**
 
 Tenants in the EU and US regions can use the following frontier AI models:
 
@@ -88,11 +88,9 @@ Tenants in the EU and US regions can use the following frontier AI models:
 Claude Sonnet 5 is available upon request in the US and EU regions.
 
 {% hint style="info" %}
-**NOTE**
-
 Only tenants in the EU and US regions have the model selector. Using the model selector, you can choose between different frontier models per chat, AI prompt, and AI prompt task.
 {% endhint %}
 
-**SG, JP, IN, and UK regions**
+#### **SG, JP, IN, and UK regions**
 
 Tenants in the SG, JP, IN, UK, CA, and DE regions have Gemini 3.5 Flash.
