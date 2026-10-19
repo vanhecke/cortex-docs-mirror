@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-17",
+  "source": "analytics",
+  "sha": "942ddf271254ed1cbdea65f39b6f9a1b4c55f676",
+  "headline": "Nine detectors added — email resend abuse, Kubernetes credential theft, SSO tunnel operators; PAM goes High",
+  "summary_md": "- **Nine new detectors** take the reference from 1,330 to 1,339: three on email resend abuse, two on Kubernetes, two on SSO through suspicious tunnel operators, plus a VMware hypervisor and a PowerShell rule.\n- **Thirteen Google Workspace detectors now also list the Email module** alongside Identity Threat Module and SaaS Threat Detection — a licensing change, with no edit to the detection itself.\n- **Modification of PAM jumps from Informational to High**, picking up four analytics tags and far more specific investigative actions.\n- Nine new variations land across three endpoint detectors — uncommon driver loaded, rare scheduled task created, rare unsigned process execution by scheduled task — and one existing variation drops from Medium to Low.\n- One rename: the S3 block-public-access detector now covers the setting being **deleted** as well as turned off.",
+  "highlights": [
+    {
+      "title": "Modification of PAM is now a High-severity detector",
+      "detail": "Severity moves from Informational to High on both the base rule and its Kubernetes-pod variation, and detector_tags gains Persistence, Evasion, Credentials Grabbing and Authentication Process Modification Analytics.",
+      "paths": ["analytics/modification-of-pam"]
+    },
+    {
+      "title": "Thirteen Google Workspace detectors gained the Email module",
+      "detail": "Every Google Workspace rule touched today changed detection_modules from \"Identity Threat Module, SaaS Threat Detection\" to add \"Email\", which widens the licence set these detectors are sold under.",
+      "paths": [
+        "analytics/a-mail-forwarding-rule-was-configured-in-google-workspace",
+        "analytics/gmail-routing-settings-changed",
+        "analytics/mfa-was-disabled-for-a-google-workspace-user"
+      ]
+    },
+    {
+      "title": "Three new Email-module detectors target resend and redirect abuse",
+      "detail": "First-seen Resent-From addresses, high-volume resends relayed through one free-provider account, and unusual app.n8n.cloud workflow URLs all arrive on Microsoft 365 Emails.",
+      "paths": [
+        "analytics/first-seen-resent-from-address-in-the-organization",
+        "analytics/high-volume-resent-emails-from-various-sources",
+        "analytics/unusual-app-n8n-cloud-url-s-in-email"
+      ]
+    },
+    {
+      "title": "Kubernetes gains a detector on the agent and one on the audit log",
+      "detail": "Pod token harvesting through the host filesystem needs XDR Agent with eXtended Threat Hunting, while RBAC enumeration is a Cloud-module rule reading Kubernetes audit logs.",
+      "paths": [
+        "analytics/harvesting-multiple-kubernetes-pod-tokens-from-within-a-kubernetes-pod",
+        "analytics/kubernetes-rbac-enumeration"
+      ]
+    },
+    {
+      "title": "SSO from suspicious tunnel operators is detected across eight identity providers",
+      "detail": "Both new Identity Threat Module rules list AzureAD, Azure SignIn Log, Idira, Duo, Google Workspace Authentication, Okta, OneLogin and PingOne as required data.",
+      "paths": [
+        "analytics/successful-sso-authentication-from-a-suspicious-tunnel-operator",
+        "analytics/a-user-authenticated-successfully-via-sso-from-a-suspicious-tunnel-operator"
+      ]
+    },
+    {
+      "title": "A VMware hypervisor detector brings a new required data source",
+      "detail": "Uncommon command executed on a virtualization host is the only rule requiring \"VMware virtualization servers syslogs\", and hunts Hypervisor CLI (T1059.012).",
+      "paths": ["analytics/uncommon-command-executed-on-a-virtualization-host"]
+    }
+  ],
+  "items": {
+    "analytics/modification-of-pam": "Severity rises from Informational to High, on the base rule and its Kubernetes-pod variation, and four analytics tags are added.",
+    "analytics/uncommon-driver-loaded": "Gains four variations: known malicious driver, known vulnerable driver, and unsigned driver from a non-standard path are High; uncommon driver from a non-standard path is Medium.",
+    "analytics/rare-unsigned-process-execution-by-scheduled-task": "Gains three Low variations — rare untrusted signature, execution from a suspicious folder, high entropy — while the high-integrity-level variation drops from Medium to Low.",
+    "analytics/rare-scheduled-task-created": "Gains a Low variation for a rare masquerading scheduled task created with a masquerading path and command line.",
+    "analytics/bucket-s-block-public-access-setting-disabled-or-deleted": "Renamed from \"turned off\" to \"disabled or deleted\": the rule now also fires when the block-public-access setting is deleted outright.",
+    "analytics/first-seen-resent-from-address-in-the-organization": "New Email-module detector on Microsoft 365 for a Resent-From address unseen in 30 days, with variations for public providers, internal addresses and distribution lists.",
+    "analytics/high-volume-resent-emails-from-various-sources": "New Email-module detector: one free-provider Resent-From address relaying inbound mail across many different From domains, a resend/redirect phishing pattern.",
+    "analytics/unusual-app-n8n-cloud-url-s-in-email": "New Email-module detector for unusual app.n8n.cloud workflow URLs in inbound mail, scoped both per mailbox owner and per organization.",
+    "analytics/harvesting-multiple-kubernetes-pod-tokens-from-within-a-kubernetes-pod": "New Medium detector, High via an interactive shell, for a pod reading other pods' service account tokens through the host filesystem. Needs XDR Agent with XTH.",
+    "analytics/kubernetes-rbac-enumeration": "New Cloud-module detector on Kubernetes audit logs for a first-time read of RBAC objects; Medium when the unfamiliar client goes on to modify RBAC.",
+    "analytics/successful-sso-authentication-from-a-suspicious-tunnel-operator": "New Identity Threat Module detector for a successful SSO authentication through a tunnel operator with suspicious characteristics.",
+    "analytics/a-user-authenticated-successfully-via-sso-from-a-suspicious-tunnel-operator": "Companion detector for a successful SSO sign-in from a suspicious tunnel operator, with a Low variation for the user's first such sign-in.",
+    "analytics/uncommon-command-executed-on-a-virtualization-host": "New detector hunting Hypervisor CLI (T1059.012) on VMware virtualization host syslogs — the only rule requiring that data source.",
+    "analytics/64-bit-powershell-spawning-an-uncommon-32-bit-powershell": "New Low detector for 64-bit PowerShell spawning an uncommon 32-bit PowerShell, on XDR Agent process data.",
+    "analytics/quarantined-email-released-to-recipients": "detector_tags goes from empty to \"Released From Quarantine\"; the detection itself is unchanged."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
