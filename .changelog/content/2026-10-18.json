@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-18",
+  "source": "content",
+  "sha": "53ce025f574ebdb9add815c7cfb95f03b0311e78",
+  "headline": "GroupIB DRP 1.2.0 and Vega 1.0.3 lead a 17,000-line day; the Azure network migration continues",
+  "summary_md": "- **GroupIB Digital Risk Protection** 1.2.0 (#46214) is the day's largest change at +6,106/-810, adding creation filters, approve/reject automations and violation indicators.\n- The **Azure** network migration continues: Network Security Groups (#46018) and Network Rules (#45889) move into the unified pack for +5,113/-118.\n- **Vega** reaches 1.0.3 (#46247) at +5,098/-1,386 — the day's heaviest deletions, a rework rather than an extension.\n- Only 8 packs moved, but they carry 17,102 insertions against 2,366 deletions, and every one of them is named by a commit subject.\n- The rest are targeted fixes: Proofpoint TAP fetch overflow, CyberArk PAS test-module, CrowdStrike Falcon `command_line`, Defender for Endpoint ID unmasking and Auditd parsing.",
+  "highlights": [
+    {
+      "title": "GroupIB Digital Risk Protection reaches 1.2.0 with new automations and indicator types",
+      "detail": "#46214 adds creation filters, approve/reject automations and violation indicators across +6,106/-810, the largest pack change of the day.",
+      "paths": ["Packs/GroupIB_DigitalRiskProtection"]
+    },
+    {
+      "title": "Azure Network Security Groups and Network Rules migrate into the unified Azure pack",
+      "detail": "#46018 and #45889 land together for +5,113/-118, extending the consolidation that took IP Group, Storage Container and Compute v2 on 15 October and Resource Graph on 16 October.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "Vega 1.0.3 removes more than any other pack on the day",
+      "detail": "+5,098/-1,386 under #46247 is the only change deleting over a thousand lines, so the partner pack was reworked rather than extended.",
+      "paths": ["Packs/Vega"]
+    },
+    {
+      "title": "Proofpoint TAP v2 fixes fetch-incidents overflow handling",
+      "detail": "#46197 (XSUP-78416) changes +510/-25 in the fetch path, the mechanism that pulls TAP incidents in.",
+      "paths": ["Packs/ProofpointTAP"]
+    },
+    {
+      "title": "Every pack that moved is named by a commit subject",
+      "detail": "Nine subjects cover eight packs, with Azure taking two — unlike 16 October, when 28 packs moved behind a single subject.",
+      "paths": []
+    },
+    {
+      "title": "Microsoft Defender for Endpoint unmasks the ID parameter",
+      "detail": "CRTX-288889 (#46277) is small at +22/-11 but changes how the integration surfaces endpoint IDs.",
+      "paths": ["Packs/MicrosoftDefenderAdvancedThreatProtection"]
+    }
+  ],
+  "items": {
+    "Packs/GroupIB_DigitalRiskProtection": "Version 1.2.0 under #46214 adds creation filters, approve/reject automations and violation indicators; +6,106/-810, the day's largest change.",
+    "Packs/Azure": "Network Security Groups (#46018) and Network Rules (#45889) migrate in; +5,113/-118, a third day of the Azure consolidation.",
+    "Packs/Vega": "Partner pack to version 1.0.3 under #46247; +5,098/-1,386, the heaviest deletions of the day.",
+    "Packs/ProofpointTAP": "TAP v2 fixes fetch-incidents overflow handling under #46197 (XSUP-78416); +510/-25.",
+    "Packs/CyberArkPAS": "test-module now tests fetch only when fetch is enabled (XSUP-78844); +174/-12.",
+    "Packs/CrowdStrikeFalcon": "cs-falcon-run-script gains a command_line argument under #46006; +69/-1.",
+    "Packs/MicrosoftDefenderAdvancedThreatProtection": "Unmasks the ID parameter under CRTX-288889 (#46277); +22/-11.",
+    "Packs/Auditd": "Parsing and modeling fixes under XSUP-79004 (#46287); +10/-3."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
