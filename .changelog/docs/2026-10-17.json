@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-17",
+  "source": "docs",
+  "sha": "e1315dcf509ebc518297c59259a41a5c41b278f0",
+  "headline": "Cortex Data Lake connector drops its AgentiX licence line; the engine removal commands are legible again",
+  "summary_md": "- The **Cortex Data Lake** connector page no longer says the sub-capability requires an active Cortex AgentiX licence — a licensing claim removed, not reworded.\n- The same page stops naming Cortex XDR among the cloud-delivered services whose logs the Strata Logging Service connector aggregates.\n- **Remove an engine** had a mangled RPM row: its uninstall commands are now spelled out for RPM, DEB and SH.\n- Two pages in all, and nothing was added, removed or renamed.",
+  "highlights": [
+    {
+      "title": "Cortex Data Lake no longer documented as needing a Cortex AgentiX licence",
+      "detail": "The sentence \"This sub-capability is available with any active Cortex AgentiX license\" was deleted outright, and \"such as Cortex XDR\" dropped from the list of cloud-delivered services the connector covers.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-networks-integrations/cortex-data-lake"
+      ]
+    },
+    {
+      "title": "The engine removal table is readable again",
+      "detail": "The RPM row had collapsed into a truncated `rpm -qa` fragment with no removal command; it now gives both the query and `rpm -evv`, and the SH row's escaped bold markup was cleaned up.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/engines/remove-an-engine"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-networks-integrations/cortex-data-lake": "Removes the Cortex AgentiX licence requirement for the sub-capability, and no longer cites Cortex XDR as a covered cloud-delivered service.",
+    "xsiam/configure-cortex-xsiam/engines/remove-an-engine": "Repairs the broken RPM uninstall row and the garbled SH command formatting in the removal command table."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
