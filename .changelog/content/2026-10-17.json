@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-17",
+  "source": "content",
+  "sha": "ffd137124451386acb99df456960bb4583c3b1bf",
+  "headline": "A quiet day — no content packs changed in the 17 October window",
+  "summary_md": "- Nothing moved: the snapshot records **no packs changed and no commits** for the 17 October window, and the export's run marker counts `0`.\n- Upstream head advanced to `63941e2e` of 18 October 08:14 +03:00, from `e46f08b8` the previous day, so the export did read a newer `demisto/content` and still found nothing inside the day.\n- That head commit — the Azure Network Security Groups migration (#46018) — is counted in the 18 October window instead, alongside the rest of the Azure network migration.\n- No pack was added, updated or withdrawn, so there is nothing here to act on.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
