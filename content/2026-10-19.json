@@ -1,0 +1,285 @@
+{
+  "date": "2026-10-19",
+  "sha": "5a2465396a00cdf8e4e70c1c9b43d37b1c5e1dbe",
+  "committed_at": "2026-10-19T22:17:26+03:00",
+  "packs": [
+    {
+      "name": "AnsibleAlibabaCloud",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleAzure",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleCiscoIOS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleCiscoNXOS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleHetznerCloud",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleKubernetes",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleLinux",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "AnsibleMicrosoftWindows",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleVMware",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Azure",
+      "insertions": 2349,
+      "deletions": 3
+    },
+    {
+      "name": "AzureOpenAIService",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "Base",
+      "insertions": 11,
+      "deletions": 4
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 22,
+      "deletions": 7
+    },
+    {
+      "name": "CommunityCommonScripts",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "ComputerVisionEngine",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CortexDataLake",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CyberArkIdentity",
+      "insertions": 1011,
+      "deletions": 111
+    },
+    {
+      "name": "CyberChef",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DB2",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DeveloperTools",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "Elasticsearch",
+      "insertions": 1249,
+      "deletions": 1
+    },
+    {
+      "name": "ExodusIntelligence",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleBigQuery",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCloudTranslate",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleKeyManagementService",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleVisionAPI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "IBMResilientSystems",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Koi",
+      "insertions": 637,
+      "deletions": 29
+    },
+    {
+      "name": "Lacework",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftECM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnline",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OTRS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OnboardingIntegration",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PowershellRemoting",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "QRCodeReader",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ReversingLabs_A1000",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ReversingLabs_TitaniumScale",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SSLCertificates",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "Snowflake",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TAXIIServer",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Tidy",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TrendMicroApex",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TrendMicroVisionOne",
+      "insertions": 581,
+      "deletions": 92
+    },
+    {
+      "name": "UnifiVideoNVR",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Whois",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "dnstwist",
+      "insertions": 9,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "c5be8bf6a154f663cd71d33b4db20cf022346305",
+      "subject": "Improved Trend Micro Vision One Event Collector resilience and pagination (#46248)"
+    },
+    {
+      "sha": "5d619c40bc420b889d9ebe185fb0f377557185ef",
+      "subject": "Fix Cyberark Identity Event Collector  (#46207)"
+    },
+    {
+      "sha": "4864166b9644726f13d9c12fc3b2e8e236ad9f0d",
+      "subject": "CRTX-273290: Support Azure Log Analytics in the Azure unified integration (#45812)"
+    },
+    {
+      "sha": "0609e0abce2c5c6484a896e4f17d6b09de824845",
+      "subject": "Auto Updated Docker PR from 2026-10-19 GitLab Pipeline ID 13879986 [Success] (#46307)"
+    },
+    {
+      "sha": "00563e0740f27091ea2c62e31f49f44e67898944",
+      "subject": "metadata fixes (#46292)"
+    },
+    {
+      "sha": "4ecd181120cbbf92ea31e8fbc669eb971aacbbd1",
+      "subject": "New azure postgresql felexible server command (#45962)"
+    },
+    {
+      "sha": "bae68e0829470e346f22da82796fe9e5ca441c01",
+      "subject": "Auto Updated Docker PR from 2026-10-19 GitLab Pipeline ID 13832160 [Success] (#46305)"
+    },
+    {
+      "sha": "e0c7753ad22cd4e1aa4b5858e710b35225922617",
+      "subject": "KOI: Fix fetch getting stuck on alerts and crowded timestamps (#46268)"
+    },
+    {
+      "sha": "5a2465396a00cdf8e4e70c1c9b43d37b1c5e1dbe",
+      "subject": "Added Elastic Defender command to Isolate endpoints (#46323)"
+    }
+  ]
+}
