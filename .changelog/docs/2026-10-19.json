@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-19",
+  "source": "docs",
+  "sha": "8c5c538c588d3ea6dc563e3b34993c1b2c99a010",
+  "headline": "setIssue no longer assigns issue owners — use core-update-issue; ten XDR agent tip pages renamed",
+  "summary_md": "- **`setIssue` must no longer be used to assign an issue owner.** Three pages now say the legacy `owner` field is deprecated and direct you to `core-update-issue` with `assigned_user_mail` instead.\n- **Job creation narrowed to one role**: only Account Admin can create jobs and view or edit job runs; Instance Administrator was removed from that list.\n- **Ten Cortex XDR agent pages in Insights and Tips were renamed** from `agent-*` to `cortex-xdr-agent-*`, and one page was deleted — bookmarks to all eleven break.\n- The rest of the day is a metadata pass over the Insights and Tips book: `description` front matter on nearly every page, \"Explore these topics\" link lists on the section indexes, and ✅/❌ marks in capability tables.",
+  "highlights": [
+    {
+      "title": "The legacy `owner` field is deprecated — `setIssue` will not change an issue's assignee",
+      "detail": "The CLI reference gains a `core-update-issue` section documenting `assigned_user_mail` for assignment and `case_id` for linking an unassigned issue to a case, and warns that `setIssue owner=` silently fails to update the assignee.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/investigate-issues/issue-investigation-actions/update-issue-fields",
+        "xsiam/configure-cortex-xsiam/automations/playbooks/build-your-playbook/customize-your-playbook/update-issue-fields-with-playbook-tasks"
+      ]
+    },
+    {
+      "title": "Sample issue field-triggered script rewritten to use `core-update-issue`",
+      "detail": "The worked Python example that set an owner via `demisto.executeCommand('setIssue', {'owner': …})` now calls `core-update-issue` with `ids` and `assigned_user_mail`, so copied-and-pasted automations need the same edit.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/customize-cases-and-issues/customize-issue-fields-and-layouts/issue-fields/issue-field-triggered-scripts"
+      ]
+    },
+    {
+      "title": "Only the Account Admin role can create jobs",
+      "detail": "The permission note dropped Instance Administrator, leaving Account Admin as the sole role able to create jobs and view or edit job runs.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/automations/jobs/manage-jobs"
+      ]
+    },
+    {
+      "title": "Ten Cortex XDR agent pages renamed, and \"Release and documentation updates\" deleted",
+      "detail": "Every `agent-*` page under Endpoint and agent management became `cortex-xdr-agent-*` with a matching title, and the deleted page takes the XSIAM book from 2,282 to 2,281 pages.",
+      "paths": [
+        "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management",
+        "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/release-and-documentation-updates"
+      ]
+    },
+    {
+      "title": "Two broken cross-references resolved in opposite directions",
+      "detail": "Access control now links to the Data encryption BYOK page where it previously read `broken-reference`, while the agent releases archive lost its Cortex XDR agent 9.0.1 link and now reads `broken-reference` instead.",
+      "paths": [
+        "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/access-control-and-authentication",
+        "agent-releases/cortex-xdr-agent-releases/cortex-xdr-agent-past-releases-archive"
+      ]
+    },
+    {
+      "title": "\"ServiceNow CDMB\" corrected to \"ServiceNow CMDB\"",
+      "detail": "The page title was fixed, though the mirror path still carries the `servicenow-cdmb` misspelling.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow-cdmb"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/investigate-issues/issue-investigation-actions/update-issue-fields": "Adds a core-update-issue section for assigning issues and linking them to cases, and warns that the deprecated owner field will not update the assignee.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/build-your-playbook/customize-your-playbook/update-issue-fields-with-playbook-tasks": "New warning that setIssue cannot update the Assignee field; playbooks that assign an owner must use a core-update-issue command task.",
+    "xsiam/configure-cortex-xsiam/customize-cases-and-issues/customize-issue-fields-and-layouts/issue-fields/issue-field-triggered-scripts": "The owner-mapping code sample now calls core-update-issue with assigned_user_mail rather than setIssue with owner.",
+    "xsiam/configure-cortex-xsiam/automations/jobs/manage-jobs": "Instance Administrator removed from the roles that can create jobs and view or edit job runs, leaving only Account Admin.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow-cdmb": "Page title corrected from ServiceNow CDMB to ServiceNow CMDB; the mirror path keeps the old misspelling.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow-cdmb/ingest-data-from-servicenow-cmdb": "Grammar fix and the configuration steps promoted to a heading; the collected cmdb_ci tables are unchanged.",
+    "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/release-and-documentation-updates": "Deleted. The page covered release notes, agent releases and analytics content as update channels.",
+    "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management": "Gains an \"Explore these topics\" list of all ten agent pages under it, pointing at their new cortex-xdr-agent-* paths.",
+    "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-offline-protection": "Renamed from agent-offline-protection; the offline capability table gained ✅/❌ marks, with its Yes/No/Partly verdicts unchanged.",
+    "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-linux-operation-modes": "Renamed from agent-linux-operation-modes; the Kernel Mode versus User Space (eBPF) comparison gained ✅/❌ marks, requirements unchanged.",
+    "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-supported-platforms": "Renamed from agent-supported-platforms and retitled \"Cortex XDR Agent-supported platforms\".",
+    "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/access-control-and-authentication": "The tenant isolation section's broken-reference link now resolves to the Data encryption BYOK page.",
+    "agent-releases/cortex-xdr-agent-releases/cortex-xdr-agent-past-releases-archive": "The Cortex XDR agent 9.0.1 entry lost its release-notes link and now reads broken-reference; its March 16, 2026 date and August 23, 2026 EOL stand."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
