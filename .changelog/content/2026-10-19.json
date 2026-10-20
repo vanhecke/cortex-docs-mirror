@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-19",
+  "source": "content",
+  "sha": "a0988b877f32278c8a40271dcf3df461c3fced1c",
+  "headline": "Azure Log Analytics joins the unified integration; Elastic Defender can isolate endpoints",
+  "summary_md": "- **Azure** takes Azure Log Analytics into the unified integration (CRTX-273290, #45812) and adds a PostgreSQL flexible server command (#45962); +2,349/-3 makes it the day's largest change.\n- **Elasticsearch** gains an Elastic Defender command to isolate endpoints (#46323) at +1,249/-1.\n- Three event collectors were repaired or hardened: **CyberArk Identity** (#46207), **Koi** (#46268) and **Trend Micro Vision One** (#46248).\n- The remaining 40-odd packs each moved by exactly +9/-2 — two auto-updated Docker image PRs (#46307, #46305) and a metadata pass (#46292).",
+  "highlights": [
+    {
+      "title": "Azure Log Analytics is now supported in the unified Azure integration",
+      "detail": "CRTX-273290 (#45812) lands in the Azure pack, which also picked up a new PostgreSQL flexible server command (#45962) for +2,349/-3 in total.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "Elastic Defender gained a command to isolate endpoints",
+      "detail": "#46323 adds the containment action to the Elasticsearch pack across +1,249 insertions against a single deletion, so it extends the integration rather than reworking it.",
+      "paths": ["Packs/Elasticsearch"]
+    },
+    {
+      "title": "The CyberArk Identity Event Collector was fixed",
+      "detail": "#46207 rewrites +1,011/-111 — proportionally the heaviest churn of the day, and the only one of the three collector changes framed as a fix rather than an improvement.",
+      "paths": ["Packs/CyberArkIdentity"]
+    },
+    {
+      "title": "Koi fetch no longer gets stuck on alerts and crowded timestamps",
+      "detail": "#46268 reworks the fetch loop for +637/-29.",
+      "paths": ["Packs/Koi"]
+    },
+    {
+      "title": "Trend Micro Vision One Event Collector gained pagination and resilience",
+      "detail": "#46248 revises the collector for +581/-92.",
+      "paths": ["Packs/TrendMicroVisionOne"]
+    }
+  ],
+  "items": {
+    "Packs/Azure": "Azure Log Analytics joins the unified integration under CRTX-273290 (#45812), plus a new PostgreSQL flexible server command (#45962); +2,349/-3, the day's largest change.",
+    "Packs/Elasticsearch": "An Elastic Defender command to isolate endpoints lands under #46323; +1,249/-1, almost purely additive.",
+    "Packs/CyberArkIdentity": "The Event Collector is fixed under #46207; +1,011/-111, the day's heaviest rewrite.",
+    "Packs/Koi": "Fetch no longer gets stuck on alerts and crowded timestamps (#46268); +637/-29.",
+    "Packs/TrendMicroVisionOne": "The Event Collector gains pagination and resilience improvements (#46248); +581/-92."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
