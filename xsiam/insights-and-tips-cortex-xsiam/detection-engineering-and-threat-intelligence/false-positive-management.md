@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how Cortex XSIAM reduces false positives with baselining, case grouping,
+  and exceptions.
+---
+
 # False positive management
 
 Cortex XSIAM reduces false positives in two ways. Built-in mechanisms tune detections automatically, and exception rules let you suppress or allow specific activity.

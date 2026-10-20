@@ -2,7 +2,7 @@
 description: Use ServiceNow CMDB data in Cortex XSIAM.
 ---
 
-# ServiceNow CDMB
+# ServiceNow CMDB
 
 You can configure collecting data from the ServiceNow CMDB database using a Standard Collector or connector (onboarded after July 26, 2026):
 

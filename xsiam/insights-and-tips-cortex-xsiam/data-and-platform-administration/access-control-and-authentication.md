@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how Cortex XSIAM manages role-based and scope-based access, SAML single
+  sign-on, session controls, and tenant isolation.
+---
+
 # Access control and authentication
 
 ### Roles (RBAC)
@@ -22,4 +28,4 @@ See [Configure security settings](https://cortex-docs.paloaltonetworks.com/corte
 
 ### Tenant isolation
 
-Each tenant's data is logically isolated. To segregate business units completely, use separate child tenants managed from a main tenant. For customer-managed encryption keys, see [Data encryption and Bring Your Own Keys](broken-reference).
+Each tenant's data is logically isolated. To segregate business units completely, use separate child tenants managed from a main tenant. For customer-managed encryption keys, see [Data encryption BYOK](data-encryption-byok).

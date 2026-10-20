@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how to safely test, version, export, and audit detection rule changes in
+  Cortex XSIAM.
+---
+
 # Detection rule change management
 
 Use the following practices to manage changes to detection logic safely.

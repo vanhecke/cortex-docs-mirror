@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how Cortex XSIAM Identity Analytics and ITDR detect identity threats and
+  assess user risk.
+---
+
 # Identity analytics and ITDR
 
 Cortex XSIAM provides user and entity behavior analytics (UEBA) at two levels.

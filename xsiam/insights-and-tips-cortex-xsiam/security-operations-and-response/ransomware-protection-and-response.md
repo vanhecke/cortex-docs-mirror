@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how Cortex XSIAM prevents, contains, investigates, and recovers from
+  ransomware across every attack stage.
+---
+
 # Ransomware protection and response
 
 Cortex XSIAM stops ransomware in layers, so an attack that gets past one layer is caught by the next.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Use Cortex XSIAM remediation actions to restore files, scan endpoints, isolate
+  devices, and automate recovery workflows.
+---
+
 # Remediation actions
 
 After you contain a threat, use the following actions to clean up and recover.

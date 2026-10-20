@@ -12,15 +12,34 @@ You can run CLI commands in the **War Room**. When you start typing the CLI prov
 
 ### setIssue
 
-Sets values for specific issue fields. The supported fields are presented in the list of arguments.
+Use the `setIssue` command to update the values of standard and custom issue fields, such as severity, tags, or custom drop downs. The supported fields are presented in the list of arguments.
 
-#### Example of using the setIssue command in the CLI
+**CLI example**
 
-The following example show how to run the `setIssue` command in the CLI to change the issue severity to `high`:
+You can change the issue severity to `high`:
 
 ```
 !setIssue severity=high
 ```
+
+{% hint style="warning" %}
+### Important
+
+Do not use the `setIssue` command to assign an owner to an issue. The legacy `owner` field is deprecated and will not update the issue assignee in Cortex XSIAM. To assign or change the user assigned to an issue, use the `!core-update-issue` command.
+{% endhint %}
+
+### core-update-issue
+
+Use the `core-update-issue` command for system-level updates, including assigning users and linking issues to cases.
+
+* **Assign an issue**\
+  You can assign an issue to an analyst using the analyst's email address.\
+  CLI example\
+  &#x20;`!core-update-issue ids=${issue.id} assigned_user_mail="analyst@abc.com"`
+* **Link an issue**\
+  You can link an unassigned issue to an existing case.\
+  CLI example\
+  `!core-update-issue ids=${issue.id} case_id="12345"`
 
 ### setIssueStatus
 

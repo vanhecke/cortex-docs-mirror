@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how to manage threat intelligence feeds, indicators, verdicts, and
+  sharing in Cortex XSIAM.
+---
+
 # Threat intel management
 
 Threat Intel Management (TIM) aggregates indicators from feeds, enrichment, and your own investigations.

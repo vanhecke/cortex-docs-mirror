@@ -1,4 +1,10 @@
-# War room and evidence
+---
+description: >-
+  Use the Cortex XSIAM War Room to review evidence, investigate issues, and
+  record response actions.
+---
+
+# War Room and evidence
 
 Each case and issue has a **War Room**: an investigation workspace that records automatic and manual activity.
 

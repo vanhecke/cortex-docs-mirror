@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how to create and validate custom BIOC, correlation, and IOC detection
+  rules in Cortex XSIAM.
+---
+
 # Custom detection rules
 
 In addition to the built-in detections that Palo Alto Networks maintains, you can add your own detection logic. All custom rules use XQL (Cortex Query Language).

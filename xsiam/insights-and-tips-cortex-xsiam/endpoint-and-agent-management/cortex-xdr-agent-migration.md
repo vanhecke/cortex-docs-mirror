@@ -1,4 +1,10 @@
-# Agent migration
+---
+description: >-
+  Plan a phased migration to the Cortex XDR agent in Cortex XSIAM, including
+  compatibility checks, rollout, validation, and rollback.
+---
+
+# Cortex XDR Agent migration
 
 You can move to the Cortex XDR agent without a protection gap by running it alongside your existing product for a short period, then removing the legacy agent. Use the following phased approach and adapt the batch sizes to your environment.
 
@@ -30,4 +36,4 @@ While both agents run, CPU and memory usage are additive. Keep each batch's coex
 
 ### Roll back
 
-If you need to stop the migration, you can uninstall Cortex XDR agents in bulk from the console. See [Uninstall the Cortex XDR agent](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/uninstall-the-cortex-xdr-agent). Agent installation, upgrade, and uninstallation normally don't require a reboot; see [Reboot requirements for Cortex XDR agent installation and upgrade](broken-reference).
+If you need to stop the migration, you can uninstall Cortex XDR agents in bulk from the console. See [Uninstall the Cortex XDR agent](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/uninstall-the-cortex-xdr-agent).&#x20;

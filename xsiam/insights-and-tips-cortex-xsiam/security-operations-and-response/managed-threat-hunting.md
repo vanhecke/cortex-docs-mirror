@@ -1,3 +1,9 @@
+---
+description: >-
+  Cortex XSIAM Managed Threat Hunting provides 24/7 proactive hunting with
+  threat and impact reports.
+---
+
 # Managed threat hunting
 
 The **Managed Threat Hunting (MTH)** add-on provides 24/7 proactive hunting in your tenant by Palo Alto Networks threat researchers and Unit 42 experts.

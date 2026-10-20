@@ -1,3 +1,7 @@
+---
+description: Isolate endpoints and investigate them with Live Terminal in Cortex XSIAM.
+---
+
 # Endpoint isolation and live terminal
 
 ### Isolate an endpoint

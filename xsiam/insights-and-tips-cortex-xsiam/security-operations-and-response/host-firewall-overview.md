@@ -1,3 +1,9 @@
+---
+description: >-
+  Configure and manage the Cortex XSIAM host firewall through the Cortex XDR
+  agent, including rules and location-based policies.
+---
+
 # Host firewall overview
 
 The Cortex XDR agent includes a host firewall. You manage endpoint firewall policy centrally from Cortex XSIAM, without a separate firewall agent.

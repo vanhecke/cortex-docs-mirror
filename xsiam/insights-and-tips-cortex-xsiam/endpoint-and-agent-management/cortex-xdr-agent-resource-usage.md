@@ -1,4 +1,11 @@
-# Agent resource usage
+---
+description: >-
+  Understand Cortex XDR agent resource usage, minimum system requirements,
+  performance factors, and troubleshooting steps for Windows, macOS, and Linux
+  in Cortex XSIAM.
+---
+
+# Cortex XDR Agent resource usage
 
 The Cortex XDR agent prevents threats in real time, when files and processes run. It doesn't continuously sweep the disk, so I/O stays low during normal operation. Heavy analysis, such as WildFire sandboxing and analytics, runs in the cloud rather than on the endpoint.
 

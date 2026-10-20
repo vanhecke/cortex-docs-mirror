@@ -1,3 +1,9 @@
+---
+description: >-
+  Manage Cortex XSIAM playbook versions, test safely, and promote automation
+  content between tenants.
+---
+
 # Playbook versioning and promotion
 
 ### Version history

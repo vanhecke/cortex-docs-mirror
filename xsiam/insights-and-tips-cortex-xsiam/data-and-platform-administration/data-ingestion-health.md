@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how Cortex XSIAM monitors data ingestion health, detects gaps and
+  delays, measures data freshness, and creates custom alerts.
+---
+
 # Data ingestion health
 
 Cortex XSIAM tracks ingestion for each data source, so you can find gaps and delays before they affect detection.

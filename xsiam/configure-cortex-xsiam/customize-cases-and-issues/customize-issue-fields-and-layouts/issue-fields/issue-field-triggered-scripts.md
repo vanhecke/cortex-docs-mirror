@@ -96,10 +96,12 @@ After you create an issue field-triggered script in Python, PowerShell, or JavaS
     # Get the mapped email address
     owner_email = owner_mapping.get(val, val)
 
-    # Set the owner of the incident
-    demisto.executeCommand('setIssue', {
-        'owner': owner_email
+    # Set the assignee of the issue using core-update-issue
+    demisto.executeCommand('core-update-issue', { 
+        'ids': demisto.incident()['id'], 
+        'assigned_user_mail': owner_email 
     })
+
     ```
 
     <br>

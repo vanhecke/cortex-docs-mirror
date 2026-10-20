@@ -1,4 +1,10 @@
-# Agent supported platforms
+---
+description: >-
+  Review Windows, macOS, Linux, mobile, and ChromeOS platforms supported by the
+  Cortex XDR agent in Cortex XSIAM.
+---
+
+# Cortex XDR Agent-supported platforms
 
 The Cortex XDR agent protects desktops, laptops, servers, cloud workloads, and mobile devices from a single console.
 

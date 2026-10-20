@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how Cortex XSIAM maps detections to MITRE ATT&CK and helps measure
+  coverage gaps.
+---
+
 # MITRE ATT\&CK mapping
 
 Cortex XSIAM maps detections to the MITRE ATT\&CK framework, so you can understand attacker intent and measure your coverage.

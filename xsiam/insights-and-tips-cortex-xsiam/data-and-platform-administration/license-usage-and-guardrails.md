@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how to monitor Cortex XSIAM data ingestion, set quota alerts, and manage
+  storage, retention, and compute costs.
+---
+
 # License usage and guardrails
 
 ### Monitor usage

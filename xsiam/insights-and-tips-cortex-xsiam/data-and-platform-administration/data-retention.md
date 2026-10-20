@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn about Cortex XSIAM data retention periods, storage tiers, lifecycle
+  options, and ways to manage retention costs.
+---
+
 # Data retention
 
 ### Default retention

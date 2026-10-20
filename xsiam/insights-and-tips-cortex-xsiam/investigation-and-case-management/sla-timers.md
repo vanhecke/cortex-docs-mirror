@@ -1,3 +1,9 @@
+---
+description: >-
+  Use Cortex XSIAM SLA timers to track response targets, deadlines, and
+  issue-resolution progress.
+---
+
 # SLA timers
 
 Timer fields measure elapsed time for a phase of your process, such as time to assign or time to contain. You control timers from playbook tasks, so you can measure SLAs for each playbook and each phase.

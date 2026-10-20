@@ -1,3 +1,9 @@
+---
+description: >-
+  Connect Cortex XSIAM with ITSM, collaboration, enrichment, and custom tools to
+  automate security workflows.
+---
+
 # ITSM and collaboration integrations
 
 Cortex XSIAM includes an orchestration engine and the Cortex Marketplace, so you can connect third-party tools without separate SOAR licensing.

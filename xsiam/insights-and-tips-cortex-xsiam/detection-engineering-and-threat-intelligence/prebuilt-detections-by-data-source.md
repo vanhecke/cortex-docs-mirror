@@ -1,3 +1,9 @@
+---
+description: >-
+  Explore Cortex XSIAM prebuilt detections by data source and review detection
+  coverage in your tenant.
+---
+
 # Prebuilt detections by data source
 
 Cortex XSIAM includes a large, continuously updated library of prebuilt detections, including analytics detectors, analytics BIOCs, and correlation rules. Palo Alto Networks adds and tunes detections in content updates, so the count for each data source changes over time.

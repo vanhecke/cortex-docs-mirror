@@ -1,3 +1,9 @@
+---
+description: >-
+  Categorize Cortex XSIAM cases and assets to organize investigations,
+  prioritize response, and improve tracking.
+---
+
 # Categorize cases and assets
 
 Cortex XSIAM gives you several ways to categorize work. Each has a different purpose.

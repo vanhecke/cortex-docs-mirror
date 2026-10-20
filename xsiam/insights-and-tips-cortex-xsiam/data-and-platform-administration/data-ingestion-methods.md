@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how Cortex XSIAM ingests endpoint, on-premises, cloud, identity, and
+  third-party data using collectors, integrations, and Broker VMs.
+---
+
 # Data ingestion methods
 
 Cortex XSIAM is a cloud-delivered (SaaS) platform. The management console, analytics, and storage run in Palo Alto Networks' cloud. You deploy lightweight components on-premises only to collect data and run actions inside your network.

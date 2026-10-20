@@ -1,3 +1,9 @@
+---
+description: >-
+  Build Cortex XSIAM playbooks with visual tasks, custom code, flow controls,
+  error handling, and execution tracking.
+---
+
 # Playbook capabilities
 
 Playbooks automate response workflows. Build them in a visual drag-and-drop editor, and add custom code where you need it.

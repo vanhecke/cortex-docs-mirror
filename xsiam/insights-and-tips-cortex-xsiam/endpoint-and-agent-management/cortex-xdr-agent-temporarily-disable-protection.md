@@ -1,4 +1,10 @@
-# Agent temporarily disable protection
+---
+description: >-
+  Temporarily disable Cortex XDR agent protections in Cortex XSIAM for
+  troubleshooting, using exceptions, policy changes, or Cytool.
+---
+
+# Cortex XDR Agent temporarily disable protection
 
 Sometimes you need to bypass protection temporarily, for example to troubleshoot an application conflict. Cortex XSIAM gives you several options, from narrow to broad. Prefer the narrowest option that solves the problem.
 

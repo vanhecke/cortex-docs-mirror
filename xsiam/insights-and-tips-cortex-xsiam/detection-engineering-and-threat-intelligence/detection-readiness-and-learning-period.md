@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn when Cortex XSIAM detections activate and how analytics learning periods
+  establish baselines.
+---
+
 # Detection readiness and learning period
 
 Detections in Cortex XSIAM start at different times depending on the type of detection.

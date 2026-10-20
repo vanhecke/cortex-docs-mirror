@@ -1,4 +1,10 @@
-# Agent detection techniques
+---
+description: >-
+  Learn how the Cortex XDR agent in Cortex XSIAM detects and prevents malware,
+  exploits, ransomware, fileless attacks, and credential theft.
+---
+
+# Cortex XDR Agent detection techniques
 
 The Cortex XDR agent is a native endpoint protection platform (EPP) and EDR agent. It doesn't rely on a single technique. It combines several layers of signature, machine-learning, behavioral, and technique-based protection so it can stop known and unknown threats before and during execution. A separate antivirus product is not required.
 

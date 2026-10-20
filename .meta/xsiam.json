@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2282,
+  "page_count": 2281,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -5015,7 +5015,7 @@
                   "type": "document",
                   "children": [
                     {
-                      "title": "ServiceNow CDMB",
+                      "title": "ServiceNow CMDB",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow-cdmb",
                       "type": "document",
                       "children": [
@@ -14078,8 +14078,8 @@
           "type": "document",
           "children": [
             {
-              "title": "Agent upgrade and rollout control",
-              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-upgrade-and-rollout-control",
+              "title": "Cortex XDR Agent upgrade and rollout control",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-upgrade-and-rollout-control",
               "type": "document",
               "children": []
             },
@@ -14090,50 +14090,50 @@
               "children": []
             },
             {
-              "title": "Agent supported platforms",
-              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-supported-platforms",
+              "title": "Cortex XDR Agent-supported platforms",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-supported-platforms",
               "type": "document",
               "children": []
             },
             {
-              "title": "Agent migration",
-              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-migration",
+              "title": "Cortex XDR Agent migration",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-migration",
               "type": "document",
               "children": []
             },
             {
-              "title": "Agent offline protection",
-              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-offline-protection",
+              "title": "Cortex XDR Agent offline protection",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-offline-protection",
               "type": "document",
               "children": []
             },
             {
-              "title": "Agent temporarily disable protection",
-              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-temporarily-disable-protection",
+              "title": "Cortex XDR Agent temporarily disable protection",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-temporarily-disable-protection",
               "type": "document",
               "children": []
             },
             {
-              "title": "Agent Linux operation modes",
-              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-linux-operation-modes",
+              "title": "Cortex XDR Agent Linux operation modes",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-linux-operation-modes",
               "type": "document",
               "children": []
             },
             {
-              "title": "Agent reboot requirements",
-              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-reboot-requirements",
+              "title": "Cortex XDR Agent reboot requirements",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-reboot-requirements",
               "type": "document",
               "children": []
             },
             {
-              "title": "Agent detection techniques",
-              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-detection-techniques",
+              "title": "Cortex XDR Agent detection techniques",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-detection-techniques",
               "type": "document",
               "children": []
             },
             {
-              "title": "Agent resource usage",
-              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/agent-resource-usage",
+              "title": "Cortex XDR Agent resource usage",
+              "path": "insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-resource-usage",
               "type": "document",
               "children": []
             }
@@ -14203,12 +14203,6 @@
               "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/dashboards-and-reports",
               "type": "document",
               "children": []
-            },
-            {
-              "title": "Release and documentation updates",
-              "path": "insights-and-tips-cortex-xsiam/data-and-platform-administration/release-and-documentation-updates",
-              "type": "document",
-              "children": []
             }
           ]
         },
@@ -14273,7 +14267,7 @@
           "type": "document",
           "children": [
             {
-              "title": "War room and evidence",
+              "title": "War Room and evidence",
               "path": "insights-and-tips-cortex-xsiam/investigation-and-case-management/war-room-and-evidence",
               "type": "document",
               "children": []

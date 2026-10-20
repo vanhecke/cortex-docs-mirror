@@ -1,4 +1,11 @@
-# Agent reboot requirements
+---
+description: >-
+  Learn when Cortex XDR agent installation, upgrades, or uninstallation require
+  an endpoint reboot, including Device Control and Secure Boot requirements in
+  Cortex XSIAM.
+---
+
+# Cortex XDR Agent reboot requirements
 
 Installing, upgrading, and uninstalling the Cortex XDR agent is designed to run without interrupting users. In most cases you do not need to reboot the endpoint, and protection starts as soon as the agent registers with Cortex XSIAM.
 

@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how to use Cortex XSIAM dashboards, scheduled reports, compliance
+  content, and MITRE ATT&CK coverage to monitor security operations.
+---
+
 # Dashboards and reports
 
 ### Dashboards

@@ -10,7 +10,7 @@ A job is an automated playbook task or set of playbook tasks that are scheduled 
 * Jobs triggered by a delta or change in a feed: For example, you can define an event triggered job to run a playbook when a specified TIM feed finishes a fetch operation for new indicators.
 
 {% hint style="info" %}
-- Only Account Admins and Instance Administrator roles can create jobs and view/edit job runs.
+- Only the Account Admin role can create jobs and view/edit job runs.
 - If the owner of a job has been removed from Cortex XSIAM, the job will fail to run. In this case, you must change the owner to a current user.
 {% endhint %}
 

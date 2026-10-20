@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how Cortex XSIAM audit logs track administrative and investigative
+  activity, retain records, and forward notifications to external services.
+---
+
 # Audit logs
 
 The management audit log records administrative and investigative activity in your tenant: who performed each action, when, the action type and result, and the affected object.

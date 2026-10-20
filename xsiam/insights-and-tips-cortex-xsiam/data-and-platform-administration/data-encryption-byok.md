@@ -1,3 +1,9 @@
+---
+description: >-
+  Learn how Cortex XSIAM encrypts tenant data and how Cortex BYOK lets you
+  manage your own encryption keys.
+---
+
 # Data encryption BYOK
 
 ### Default encryption

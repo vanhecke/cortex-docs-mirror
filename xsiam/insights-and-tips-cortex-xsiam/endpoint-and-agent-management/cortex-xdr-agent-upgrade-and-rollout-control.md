@@ -1,4 +1,10 @@
-# Agent upgrade and rollout control
+---
+description: >-
+  Control Cortex XDR agent upgrades and rollout rates in Cortex XSIAM, including
+  automatic updates, schedules, and failure handling.
+---
+
+# Cortex XDR Agent upgrade and rollout control
 
 Cortex XSIAM lets you control when, and how quickly, new Cortex XDR agent releases and content updates reach your endpoints. Upgrades are driven from the console; you don't need third-party software distribution tools.
 
