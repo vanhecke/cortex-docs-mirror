@@ -18,7 +18,7 @@ You can export your data and the content you build, for archiving, integration w
 
 ### Event Forwarding
 
-Enable **GB Event Forwarding** (non-endpoint data, such as firewall, cloud, and identity logs), **Endpoints Event Forwarding** (raw endpoint telemetry), or both. Cortex XSIAM creates the bucket and gives you the path and service account credentials. Optionally subscribe to the Pub/Sub topic to be notified of new files; messages are available for 7 days. Data can take up to two hours to appear. See [Manage Event Forwarding](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/data-management/manage-event-forwarding).
+Enable **GB Event Forwarding** (non-endpoint data, such as firewall, cloud, and identity logs), **Endpoints Event Forwarding** (raw endpoint telemetry), or both. Cortex XSIAM creates the bucket and gives you the path and service account credentials. Optionally subscribe to the Pub/Sub topic to be notified of new files; messages are available for 7 days. Data can take up to two hours to appear. See [Manage Event Forwarding](../../configure-cortex-xsiam/data-management/manage-event-forwarding).
 
 {% hint style="info" %}
 Playbooks and detection rules are exported in open formats (YAML, JSON, and XQL text). Another platform needs to translate the logic into its own language.

@@ -8,15 +8,23 @@ description: >-
 
 ### Roles (RBAC)
 
-Cortex XSIAM includes predefined roles for administration, investigation and response, and specialized functions (for example, Account Admin, Instance Administrator, Investigator, Responder, Security Admin, and Viewer). Copy a predefined role to create a custom role with least-privilege permissions. Some roles depend on licensed modules. See [Set up users, groups, and roles](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/set-up-users-and-roles).
+Cortex XSIAM includes predefined roles for administration, investigation and response, and specialized functions (for example, Account Admin, Instance Administrator, Investigator, Responder, Security Admin, and Viewer). Copy a predefined role to create a custom role with least-privilege permissions. Some roles depend on licensed modules. See [Set up users, groups, and roles](../../onboard-cortex-xsiam/deployment-steps/set-up-users-and-roles).
+
+### Cortex Agentic Assistant permissions
+
+These permissions govern how you interact with and manage the artificial intelligence (AI) workforce in Cortex XSIAM. **Interact with Agents** lets you use assistants in chat, trigger agents, and access system or public agents. **Manage Actions** lets you view, create, update, delete, and register actions from scripts or commands. **Manage Agents** lets you manage your custom interactive AI assistants. **Agents Admin** provides full administrative control over system actions, system agents, and every agent in the organization.
+
+{% hint style="info" %}
+AI agents in the Cortex Agentic Assistant never exceed the invoking user's permissions or scope.
+{% endhint %}
 
 ### Scope-based access (SBAC)
 
-Limit what each user, group, or API key can see, such as endpoints, assets, cases, and dataset rows, by tags, for example by region or business unit. SBAC is disabled by default. Assign scopes before you enable it. See [Manage user scope](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-user-scope).
+Limit what each user, group, or API key can see, such as endpoints, assets, cases, and dataset rows, by tags, for example by region or business unit. SBAC is disabled by default. Assign scopes before you enable it. See [Manage user scope](../../onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-user-scope).
 
 ### Authentication
 
-* **SSO with SAML 2.0:** Use your identity provider, such as Microsoft Entra ID or Okta, and map IdP groups to Cortex XSIAM user groups and roles. Enforce MFA and conditional access in the IdP. See [Authenticate users using SSO](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/set-up-authentication/authenticate-users-using-sso).
+* **SSO with SAML 2.0:** Use your identity provider, such as Microsoft Entra ID or Okta, and map IdP groups to Cortex XSIAM user groups and roles. Enforce MFA and conditional access in the IdP. See [Authenticate users using SSO](../../onboard-cortex-xsiam/deployment-steps/set-up-authentication/authenticate-users-using-sso).
 * **Directory groups:** Synchronize Active Directory groups to assign roles.
 
 ### Session and network restrictions
@@ -24,7 +32,7 @@ Limit what each user, group, or API key can see, such as endpoints, assets, case
 * Restrict console logins and API access to approved IP ranges.
 * Set session expiration (1–24 hours) and inactivity logout.
 
-See [Configure security settings](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/post-deployment/configure-security-settings).
+See [Configure security settings](../../onboard-cortex-xsiam/post-deployment/configure-security-settings).
 
 ### Tenant isolation
 

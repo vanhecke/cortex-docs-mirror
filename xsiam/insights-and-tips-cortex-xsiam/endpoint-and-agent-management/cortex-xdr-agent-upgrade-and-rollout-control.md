@@ -29,7 +29,7 @@ You can also schedule rollouts to run **immediately** or **delayed** after a rel
 
 ### Limit the rollout rate
 
-To reduce risk, auto-upgrades of a new release roll out to a single batch of agents during the first week. After that, the number of parallel upgrades follows the value you configure in [global agent settings](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/install-cortex-xdr-agents/configure-global-agent-settings). Content-update bandwidth is controlled in the same place.
+To reduce risk, auto-upgrades of a new release roll out to a single batch of agents during the first week. After that, the number of parallel upgrades follows the value you configure in [global agent settings](../../onboard-cortex-xsiam/deployment-steps/install-cortex-xdr-agents/configure-global-agent-settings). Content-update bandwidth is controlled in the same place.
 
 {% hint style="warning" %}
 Auto-upgrade is not available for mobile, VDI, and Terminal Server installations. You cannot upgrade an agent on a VDI golden image; reinstall the relevant version on the golden image instead.
@@ -37,12 +37,12 @@ Auto-upgrade is not available for mobile, VDI, and Terminal Server installations
 
 ### Monitor upgrades and handle failures
 
-* Track the status and failure reason of each upgrade in [Monitor agent upgrade status](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/monitor-agent-upgrade-status).
+* Track the status and failure reason of each upgrade in [Monitor agent upgrade status](../../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/monitor-agent-upgrade-status).
 * While an upgrade action is **Pending**, you can cancel it from the **Action Center**.
 * If an upgrade does not complete, the endpoint keeps running its installed agent version. To move it to a known-good release, push the installation package for that release.
 
-For recommended practices, see [Guidelines for keeping Cortex XDR agents and content updated](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/guidelines-for-keeping-cortex-xdr-agents-and-content-updated).
+For recommended practices, see [Guidelines for keeping Cortex XDR agents and content updated](../../protect-your-endpoints/endpoint-security/endpoint-protection/guidelines-for-keeping-cortex-xdr-agents-and-content-updated).
 
 ### Remove agents after a migration
 
-To retire agents in bulk, for example after a pilot or a migration, uninstall them from the console. See [Uninstall the Cortex XDR agent](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/uninstall-the-cortex-xdr-agent).
+To retire agents in bulk, for example after a pilot or a migration, uninstall them from the console. See [Uninstall the Cortex XDR agent](../../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/uninstall-the-cortex-xdr-agent).

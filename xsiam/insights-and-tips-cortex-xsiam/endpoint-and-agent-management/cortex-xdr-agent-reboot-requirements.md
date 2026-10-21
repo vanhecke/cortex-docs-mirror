@@ -7,14 +7,14 @@ description: >-
 
 # Cortex XDR Agent reboot requirements
 
-Installing, upgrading, and uninstalling the Cortex XDR agent is designed to run without interrupting users. In most cases you do not need to reboot the endpoint, and protection starts as soon as the agent registers with Cortex XSIAM.
+Installing, upgrading, and uninstalling the Cortex XDR agent is designed to run without interrupting users. In most cases, you do not need to reboot the endpoint, and protection starts as soon as the agent registers with Cortex XSIAM.
 
 ### Upgrade
 
-* The endpoint operating system might ask for a reboot during an agent upgrade. **You don't need to reboot for the Cortex XDR agent upgrade to complete successfully.**
+* The endpoint operating system may ask for a reboot during an agent upgrade. **You don't need to reboot for the Cortex XDR agent upgrade to complete successfully.**
 * **Exception:** if you use **Device Control** rules, reboot the endpoint after the upgrade so that the rules take effect.
 
-For upgrade methods and limitations, see [Upgrade Cortex XDR agents](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/upgrade-cortex-xdr-agents).
+For upgrade methods and limitations, see [Upgrade Cortex XDR agents](../../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/upgrade-cortex-xdr-agents).
 
 ### Installation
 
@@ -28,8 +28,8 @@ The agent starts protecting the endpoint after installation and registration, wi
 
 ### Uninstallation
 
-You can uninstall agents from the console without a reboot. See [Uninstall the Cortex XDR agent](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/uninstall-the-cortex-xdr-agent).
+You can uninstall agents from the console without a reboot. See [Uninstall the Cortex XDR agent](../../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/uninstall-the-cortex-xdr-agent).
 
 {% hint style="info" %}
-Reboot behavior can differ between agent releases. For the guidance that matches your release, see the [Cortex XDR agent documentation](https://cortex-docs.paloaltonetworks.com/cortex-xdr-agent-docs/readme) and select your agent version.
+Reboot behavior can differ between agent releases. For the guidance that matches your release, see the [Cortex XDR agent documentation](https://app.gitbook.com/s/5UJguKA09UlnsSwXqQSr/) and select your agent version.
 {% endhint %}

@@ -21,11 +21,15 @@ Cortex XSIAM provides user and entity behavior analytics (UEBA) at two levels.
 2. Activate Analytics.
 3. In **Settings** → **Configurations** → **Analytics**, enable **Identity Analytics**.
 
-See [Identity Analytics](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/threat-management/analytics/identity-analytics) and [Enable the Analytics Engine and Identity Analytics](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/cortex-xsiam-analytics/enable-the-analytics-engine-and-identity-analytics).
+See [Identity Analytics](../../detect-investigate-and-respond-to-threats/threat-management/analytics/identity-analytics) and [Enable the Analytics Engine and Identity Analytics](../../onboard-cortex-xsiam/deployment-steps/cortex-xsiam-analytics/enable-the-analytics-engine-and-identity-analytics).
 
 ### ITDR
 
-See [Identity Threat Detection and Response (ITDR)](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/identity-threat-module-itdr).
+See [Identity Threat Detection and Response (ITDR)](../../detect-investigate-and-respond-to-threats/identity-threat-module-itdr).
+
+{% hint style="info" %}
+Use Autonomous playbooks for ITDR, Active Directory, and SSO Cortex Analytics issues.
+{% endhint %}
 
 ### Data sources
 

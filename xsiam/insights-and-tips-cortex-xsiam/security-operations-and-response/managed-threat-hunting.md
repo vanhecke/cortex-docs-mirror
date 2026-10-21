@@ -13,7 +13,11 @@ The **Managed Threat Hunting (MTH)** add-on provides 24/7 proactive hunting in y
 * **Threat reports** for critical security incidents found in your environment.
 * **Impact reports** on emerging threats, analyzing your organization's exposure.
 
-Review report summaries and attachments on the **MTH** page, and add comments to communicate with the hunting team. See [About managed threat hunting](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/multi-tenant/about-managed-threat-hunting) and [Investigate Managed Threat Hunting reports](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/multi-tenant/about-managed-threat-hunting/investigate-managed-threat-hunting-reports).
+Review report summaries and attachments on the **MTH** page, and add comments to communicate with the hunting team. See [About managed threat hunting](../../configure-cortex-xsiam/multi-tenant/about-managed-threat-hunting) and [Investigate Managed Threat Hunting reports](../../configure-cortex-xsiam/multi-tenant/about-managed-threat-hunting/investigate-managed-threat-hunting-reports).
+
+{% hint style="info" %}
+Use the Threat Intel agent for in-house hunting in addition to Managed Threat Hunting (MTH) reports.
+{% endhint %}
 
 ### Requirements
 

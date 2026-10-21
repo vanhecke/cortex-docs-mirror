@@ -17,7 +17,7 @@ Parsing rules transform raw logs into structured rows in a dataset. They are wri
 | XML and other formats | Use string functions (`split`, `arrayindex`, `replace`) and regex to extract values                 |
 | CEF and LEEF          | Parsed automatically by the collectors                                                              |
 
-Set a `no_hit` policy to keep or drop logs that no rule matches. See [Parsing Rules file structure and syntax](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/data-management/parsing-rules/parsing-rules-file-structure-and-syntax).
+Set a `no_hit` policy to keep or drop logs that no rule matches. See [Parsing Rules file structure and syntax](../../configure-cortex-xsiam/data-management/parsing-rules/parsing-rules-file-structure-and-syntax).
 
 ### XQL capabilities
 
@@ -29,6 +29,10 @@ XQL is a pipeline query language: each stage, separated by `|`, transforms the r
 * **JSON:** `json_extract` functions and arrow notation, for example `event -> user.name`.
 * **Correlate and schedule:** Save queries as correlation rules, or run them on a schedule.
 
-See the [XQL command reference](https://cortex-docs.paloaltonetworks.com/xql-command-reference-guide/readme).
+See the [XQL command reference](../../reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql).
 
-You can also write queries in natural language with the Agentic Assistant, which translates your request into XQL. See [Create and run XQL queries with Agentic Assistant chat](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/agentic-assistant-chat/create-and-run-xql-queries-with-agentic-assistant-chat).
+You can also write queries in natural language with the Agentic Assistant, which translates your request into XQL. See [Create and run XQL queries with Agentic Assistant chat](../../detect-investigate-and-respond-to-threats/agentic-assistant-chat/create-and-run-xql-queries-with-agentic-assistant-chat).
+
+{% hint style="info" %}
+AI agents can't generate queries for custom datasets. Custom agents need the **Cortex - Run XQL Query** action.
+{% endhint %}

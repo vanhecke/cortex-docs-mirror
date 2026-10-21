@@ -17,4 +17,4 @@ Cortex XSIAM stops ransomware in layers, so an attack that gets past one layer i
 | Investigation                | The causality chain and case timeline show the root cause and every affected asset.                                                       |
 | Recovery                     | Restore quarantined files, run remediation, and verify with a malware scan.                                                               |
 
-See [How the Cortex XDR agent detects and prevents threats](broken-reference), [Contain endpoints and investigate them live](broken-reference), and [Remediate and recover after an incident](broken-reference).
+See [How the Cortex XDR agent detects and prevents threats](../endpoint-and-agent-management/cortex-xdr-agent-detection-techniques), [Contain endpoints and investigate them live](../endpoint-and-agent-management/endpoint-isolation-and-live-terminal), and [Remediate and recover after an incident](remediation-actions).

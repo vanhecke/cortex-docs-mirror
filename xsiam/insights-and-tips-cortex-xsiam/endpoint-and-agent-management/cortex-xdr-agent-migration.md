@@ -10,9 +10,9 @@ You can move to the Cortex XDR agent without a protection gap by running it alon
 
 ### Before you start
 
-1. Confirm that your endpoint operating systems are supported. See [Where can I install the Cortex XDR agent?](https://cortex-docs.paloaltonetworks.com/compatibility-matrix/where-can-i-install-the-cortex-xdr-agent).
-2. Check the existing product against [Cortex XDR agent compatibility with third-party security products](https://cortex-docs.paloaltonetworks.com/compatibility-matrix/cortex-xdr-agent-compatibility-with-third-party-security-products). This page lists tested products and any required actions. Products that aren't listed have not been compatibility-tested by Palo Alto Networks; test them internally before broad deployment.
-3. Allow the network access that the agent requires, and size content-update bandwidth in [global agent settings](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/install-cortex-xdr-agents/configure-global-agent-settings).
+1. Confirm that your endpoint operating systems are supported. See [Where can I install the Cortex XDR agent?](cortex-xdr-agent-supported-platforms).
+2. Check the existing product against [Cortex XDR agent compatibility with third-party security products](https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/cortex-xdr-agent-compatibility-with-third-party-security-products). This page lists tested products and any required actions. Products that aren't listed have not been compatibility-tested by Palo Alto Networks; test them internally before broad deployment.
+3. Allow the network access that the agent requires, and size content-update bandwidth in [global agent settings](../../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/configure-global-agent-settings).
 
 ### Phased rollout
 
@@ -32,8 +32,8 @@ While both agents run, CPU and memory usage are additive. Keep each batch's coex
 ### Validate
 
 * Confirm agent health and status in **All Endpoints**.
-* Review issues raised during the pilot, and add exceptions only for confirmed false positives. See [Exception configuration](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-exception-profiles-and-rules/exception-configuration).
+* Review issues raised during the pilot, and add exceptions only for confirmed false positives. See [Exception configuration](../../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-exception-profiles-and-rules/exception-configuration).
 
 ### Roll back
 
-If you need to stop the migration, you can uninstall Cortex XDR agents in bulk from the console. See [Uninstall the Cortex XDR agent](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/uninstall-the-cortex-xdr-agent).&#x20;
+If you need to stop the migration, you can uninstall Cortex XDR agents in bulk from the console. See [Uninstall the Cortex XDR agent](../../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/uninstall-the-cortex-xdr-agent).

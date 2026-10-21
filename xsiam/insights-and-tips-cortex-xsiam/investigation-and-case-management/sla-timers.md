@@ -25,3 +25,7 @@ One task can run several timer actions, for example stopping the assignment time
 ### Escalate on SLA breach
 
 A timer reaching its SLA doesn't trigger an action by itself. Attach a script tagged `SLA` to escalate, notify, or reassign when the SLA is breached.
+
+{% hint style="info" %}
+Ask the Cortex Agentic Assistant to show all issues with an overdue SLA.
+{% endhint %}

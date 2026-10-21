@@ -21,7 +21,7 @@ The Cortex XDR agent is a native endpoint protection platform (EPP) and EDR agen
 | Credential-gathering protection | Blocks attempts to access credential stores                                       | Credential theft tools                                                                   |
 | Child process protection        | Blocks targeted processes from launching commonly abused child processes          | For example, an Office macro launching a script interpreter                              |
 
-Which modules are available depends on the operating system and the security profiles you assign. For the full list per platform, see [Endpoint protection capabilities](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities) and Endpoint protection modules.
+Which modules are available depends on the operating system and the security profiles you assign. For the full list per platform, see [Endpoint protection capabilities](../../protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities) and Endpoint protection modules.
 
 ### Fileless and memory-based attacks
 
@@ -33,10 +33,10 @@ Fileless and in-memory attacks are handled by several layers working together:
 
 ### Ransomware
 
-The agent blocks ransomware in layers. Local analysis and WildFire stop known and unknown ransomware binaries before they run. Behavioral threat protection and the anti-ransomware module stop encryption activity that starts at runtime. In Cortex XSIAM, you can then contain the endpoint with [endpoint isolation](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/response-actions/isolate-an-endpoint).
+The agent blocks ransomware in layers. Local analysis and WildFire stop known and unknown ransomware binaries before they run. Behavioral threat protection and the anti-ransomware module stop encryption activity that starts at runtime. In Cortex XSIAM, you can then contain the endpoint with [endpoint isolation](../../detect-investigate-and-respond-to-threats/investigation-and-response/response-actions/isolate-an-endpoint).
 
 ### On-demand and periodic scans
 
-The agent prevents threats at execution time, so a scheduled full-disk scan is not required for protection. To find dormant malware, enable a **Periodic Scan** (weekly or monthly) in the malware security profile, or [scan an endpoint on demand](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/investigate-endpoints/scan-an-endpoint-for-malware).
+The agent prevents threats at execution time, so a scheduled full-disk scan is not required for protection. To find dormant malware, enable a **Periodic Scan** (weekly or monthly) in the malware security profile, or [scan an endpoint on demand](../../detect-investigate-and-respond-to-threats/investigation-and-response/investigate-endpoints/scan-an-endpoint-for-malware).
 
-See also [File analysis and protection flow](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/file-analysis-and-protection-flow).
+See also [File analysis and protection flow](../../protect-your-endpoints/endpoint-security/endpoint-protection/file-analysis-and-protection-flow).

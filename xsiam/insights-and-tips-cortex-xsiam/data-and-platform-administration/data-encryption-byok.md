@@ -19,4 +19,4 @@ With Cortex BYOK, you generate and supply your own KEK, which is imported into a
 * All key operations (set up, import, rotate, and disable) are recorded in audit logs and trigger email notifications.
 * Manage keys from Cortex Gateway.
 
-See [Bring your own keys](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/bring-your-own-keys).
+See [Bring your own keys](../../onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/bring-your-own-keys).

@@ -17,11 +17,11 @@ In addition to the built-in detections that Palo Alto Networks maintains, you ca
 
 ### BIOC rules
 
-Define a BIOC with XQL Search or the entity-based builder. The query must filter on `event_type`. Then set the severity and, optionally, map the rule to MITRE ATT\&CK tactics and techniques. See [Create a BIOC rule](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-bioc/create-a-bioc-rule).
+Define a BIOC with XQL Search or the entity-based builder. The query must filter on `event_type`. Then set the severity and, optionally, map the rule to MITRE ATT\&CK tactics and techniques. See [Create a BIOC rule](../../detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-bioc/create-a-bioc-rule).
 
 ### Correlation rules
 
-Correlation rules can stitch together endpoint, firewall, identity, and cloud data, for example "a blocked malware execution, then a blocked outbound connection from the same host, then a failed login for the same user within 10 minutes". Choose **Real Time** or **Scheduled** (as frequently as every 10 minutes), and choose whether the rule raises an issue or saves results to a dataset. See [Create a correlation rule](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-correlation-rule/create-a-correlation-rule).
+Correlation rules can stitch together endpoint, firewall, identity, and cloud data, for example "a blocked malware execution, then a blocked outbound connection from the same host, then a failed login for the same user within 10 minutes". Choose **Real Time** or **Scheduled** (as frequently as every 10 minutes), and choose whether the rule raises an issue or saves results to a dataset. See [Create a correlation rule](../../detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-correlation-rule/create-a-correlation-rule).
 
 ### Validate a rule before production
 

@@ -18,12 +18,12 @@ Cortex XSIAM gives you several ways to categorize work. Each has a different pur
 
 ### Domains
 
-Issues get a domain automatically, and their case inherits it. Use built-in domains where you can: custom domains may not work with all content, and smart grouping and SmartScore aren't supported for them. A domain can't be changed after it's assigned. See [Case and issue domains](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/overview-of-cases/case-and-issue-domains) and [Create a case domain](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/customize-cases-and-issues/create-a-case-domain).
+Issues get a domain automatically, and their case inherits it. Use built-in domains where you can: custom domains may not work with all content, and smart grouping and SmartScore aren't supported for them. A domain can't be changed after it's assigned. See [Case and issue domains](../../detect-investigate-and-respond-to-threats/investigation-and-response/overview-of-cases/case-and-issue-domains) and [Create a case domain](../../configure-cortex-xsiam/customize-cases-and-issues/create-a-case-domain).
 
 ### Custom fields
 
-See [Create custom case fields](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/customize-cases-and-issues/customize-case-fields-and-layouts/case-fields/create-custom-case-fields).
+See [Create custom case fields](../../configure-cortex-xsiam/customize-cases-and-issues/customize-case-fields-and-layouts/case-fields/create-custom-case-fields).
 
 ### Assets and endpoints
 
-See [Asset groups](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-groups) and [Track your endpoint tags](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/manage-endpoint-tags/track-your-endpoint-tags).
+See [Asset groups](../../detect-investigate-and-respond-to-threats/asset-management/asset-groups) and [Track your endpoint tags](../../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/manage-endpoint-tags/track-your-endpoint-tags).

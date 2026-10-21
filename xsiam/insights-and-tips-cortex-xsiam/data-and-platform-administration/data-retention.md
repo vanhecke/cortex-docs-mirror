@@ -36,11 +36,11 @@ Data automatically moves through the lifecycle you purchase. Data is written to 
 
 ### Optimize cost for high-volume data
 
-* Route high-volume, low-value data to the [Cortex Data Lake tier](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/data-management/configure-cortex-data-lake-tier).
+* Route high-volume, low-value data to the [Cortex Data Lake tier](../../configure-cortex-xsiam/data-management/configure-cortex-data-lake-tier).
 * Filter or drop unneeded fields and events with parsing rules before ingestion.
 * Apply longer retention only to the datasets that need it.
 
-See [Data retention](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/learn-about-cortex-xsiam/cortex-xsiam-product-licenses/data-retention), [Data storage lifecycle](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/learn-about-cortex-xsiam/cortex-xsiam-product-licenses/data-storage-lifecycle), and [Dataset management](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/data-management/dataset-management).
+See [Data retention](../../learn-about-cortex-xsiam/cortex-xsiam-product-licenses/data-retention), [Data storage lifecycle](../../learn-about-cortex-xsiam/cortex-xsiam-product-licenses/data-storage-lifecycle), and [Dataset management](../../configure-cortex-xsiam/data-management/dataset-management).
 
 {% hint style="info" %}
 Make retention changes while your current license is active. Data that has passed its retention period is purged and can't be recovered.

@@ -19,4 +19,4 @@ On Linux, you choose how the agent collects data and enforces protection.
 
 To use eBPF, set **Agent Operation Mode** to **User Space** in the Linux Agent Settings profile. You can also configure Kernel Mode agents to fall back to User Space when a compatible kernel module isn't available. If neither mode's requirements are met, the agent runs in asynchronous mode.
 
-For hardware and package requirements, see the Linux requirements in the [Cortex XDR agent documentation](https://cortex-docs.paloaltonetworks.com/cortex-xdr-agent-docs/readme).
+For hardware and package requirements, see the Linux requirements in the [Cortex XDR agent documentation](https://app.gitbook.com/s/5UJguKA09UlnsSwXqQSr/).

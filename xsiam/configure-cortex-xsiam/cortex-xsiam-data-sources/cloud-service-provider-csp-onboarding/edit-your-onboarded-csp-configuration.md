@@ -19,10 +19,14 @@ In order to make changes to your onboarded CSP configuration, you first modify t
 When using Terraform authentication templates, you must execute the updated Terraform template from the same folder where the original Terraform template was executed. Terraform stores its state file in that folder, which is how it identifies existing cloud resources and updates them in place rather than creating new ones. For more information, see [Introduction to Terraform for Cloud Service Provider (CSP) Onboarding](introduction-to-terraform-for-cloud-service-provider-csp-onboarding).
 {% endhint %}
 
-5. On the **Cloud Instances** page, a notification appears stating that there are pending changes for the cloud instance you updated. These changes are not applied until you execute the updated template in the CSP environment.\
-   While a cloud instance has pending changes, you can manage those changes using the following options:
-   * **Revoke pending changes:** Discard the pending changes and return the cloud instance to the last successfully executed state. After you revoke pending changes, the cloud instance exits the _Pending Changes_ state and no template reexecution is required.
-   * **Edit pending changes:** The configuration wizard opens and displays the current pending changes. Use this option to continue editing from the pending state rather than starting from the last executed configuration. For example, if you added a capability, saved the updated template, and did not yet execute the template in the CSP, selecting **Edit pending changes** opens the wizard with that capability already selected.
+5.  On the **Cloud Instances** page, a notification appears stating that there are pending changes for the cloud instance you updated. These changes are not applied until you execute the updated template in the CSP environment.
+
+    To manage pending changes, click the **Configuration** pencil icon for the cloud instance. Under **Manage unsaved changes**, select one of the following options:
+
+    * **Revoke pending changes:** Discards the pending changes and returns the cloud instance to the last successfully executed state. Click **Revoke**. The cloud instance exits the _Pending Changes_ state, and you don't need to execute a template.
+    * **Edit pending state:** Opens the configuration wizard with the pending changes already applied, so you continue editing from the pending state. Click **Edit**. For example, if you added a capability and saved the updated template without executing it, the wizard opens with that capability already selected.
+
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If you already executed a setup file from a previous edit in your cloud instance, those changes are applied. Saving a new edit replaces any earlier pending changes.</p></div>
 6. Execute the updated authentication template in your CSP environment by selecting the appropriate procedure below.
 
 {% tabs %}

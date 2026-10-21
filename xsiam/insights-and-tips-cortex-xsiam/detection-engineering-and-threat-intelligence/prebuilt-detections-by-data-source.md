@@ -17,7 +17,7 @@ The [Analytics alerts reference](https://cortex-docs.paloaltonetworks.com/analyt
 
 ### See coverage in your tenant
 
-The **MITRE ATT\&CK** coverage dashboard shows the detection rules and protection modules that apply to your tenant, mapped to tactics and techniques, together with the status of the contributing data sources. See [Review MITRE ATT\&CK framework coverage](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/threat-management/analytics/review-mitre-att-and-ck-framework-coverage).
+The **MITRE ATT\&CK** coverage dashboard shows the detection rules and protection modules that apply to your tenant, mapped to tactics and techniques, together with the status of the contributing data sources. See [Review MITRE ATT\&CK framework coverage](../../detect-investigate-and-respond-to-threats/threat-management/analytics/review-mitre-att-and-ck-framework-coverage).
 
 {% hint style="info" %}
 A data source with **active** status doesn't mean that every related detector is active. Some detectors need specific fields, log types, or learning periods.

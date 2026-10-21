@@ -19,8 +19,8 @@ Most Cortex XDR agent prevention capabilities run locally on the endpoint, so th
 | EDR data and issues in the tenant                                           | ❌ No     | Data reaches Cortex XSIAM only when the agent reconnects.                                                                     |
 | Response actions (isolation, Live Terminal, malware scan, script execution) | ❌ No     | Delivered to the agent at its next heartbeat.                                                                                 |
 
-For details of each module, see [Endpoint protection capabilities](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities) and [File analysis and protection flow](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/file-analysis-and-protection-flow).
+For details of each module, see [Endpoint protection capabilities](../../protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities) and [File analysis and protection flow](../../protect-your-endpoints/endpoint-security/endpoint-protection/file-analysis-and-protection-flow).
 
 {% hint style="info" %}
-To collect forensic evidence from a machine that has no network connection or no agent, use [offline triage collection](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/forensics/data-collection/triage/offline-triage-collection).
+To collect forensic evidence from a machine that has no network connection or no agent, use [offline triage collection](../../detect-investigate-and-respond-to-threats/investigation-and-response/forensics/data-collection/triage/offline-triage-collection).
 {% endhint %}
