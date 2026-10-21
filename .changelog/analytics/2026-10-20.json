@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-20",
+  "source": "analytics",
+  "sha": "96bde7663a72a606d2f82da8e3c8fb3601c37eb1",
+  "headline": "Quiet day: no rule changed, and the reference holds at 1,339 detectors",
+  "summary_md": "- **Nothing changed.** The export ran and touched no file under `analytics/` — no detector added, withdrawn or edited.\n- The run marker holds at **1,339 detectors**, unchanged since the 17 October day that added 9 rules.\n- The marker moved from **19 October to 20 October** with no gap, making this the third quiet day in a row.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
