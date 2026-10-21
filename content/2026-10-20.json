@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-20",
+  "sha": "47a5e8cf8f9d2c4a8ce9a2042d38d893be912149",
+  "committed_at": "2026-10-20T22:13:56+03:00",
+  "packs": [
+    {
+      "name": "Azure",
+      "insertions": 0,
+      "deletions": 4
+    },
+    {
+      "name": "Core",
+      "insertions": 19,
+      "deletions": 1
+    },
+    {
+      "name": "GoogleGemini",
+      "insertions": 470,
+      "deletions": 152
+    },
+    {
+      "name": "Mimecast",
+      "insertions": 672,
+      "deletions": 34
+    },
+    {
+      "name": "rasterize",
+      "insertions": 342,
+      "deletions": 52
+    }
+  ],
+  "commits": [
+    {
+      "sha": "bee5b38a470aeb70569850098cd7f657d25541f4",
+      "subject": "Fix / XSUP-77132 / Rasterize retry recursion tab leak (#46219)"
+    },
+    {
+      "sha": "d5dbad6ca515376b9b51a0b79ab321aae50ca7a5",
+      "subject": " Mimecast - fetch uses dates and not cursor (#45802)"
+    },
+    {
+      "sha": "31f6d318b9c1e618b17efe8889fd17f973690747",
+      "subject": "Fix duplicate command in azure (#46332)"
+    },
+    {
+      "sha": "dbd988a487d72a34abd43a023126ba2f2d45e381",
+      "subject": "GoogleGemini ContentPack Update To Include Additional Generation Arguments (#46340)"
+    },
+    {
+      "sha": "47a5e8cf8f9d2c4a8ce9a2042d38d893be912149",
+      "subject": "Set ask/email tasks to use built-in mail sender (#46284)"
+    },
+    {
+      "sha": "c080045a5d25b5097064936986e5b9617630c5a3",
+      "subject": "Fix/device security vulnerability fetch duplicates and enhancement to incident layouts (#46343)"
+    }
+  ]
+}
