@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-20",
+  "source": "docs",
+  "sha": "2e47439d7d3427d798e945a5c64ab88c50a67df6",
+  "headline": "Agentic Assistant guidance added across Insights and Tips; the book's links rewritten to relative paths",
+  "summary_md": "- **Cortex Agentic Assistant** guidance was woven through the Insights and Tips for Cortex XSIAM book: new permissions, audit-log coverage, agent limits and per-page notes on where to use an agent.\n- Nearly every link in that book moved from absolute `cortex-docs.paloaltonetworks.com` URLs to relative in-book paths, and several `broken-reference` placeholders were resolved to real pages.\n- Three links to the Cortex XDR agent documentation and the compatibility matrix now point at `app.gitbook.com` space URLs instead of the public portal.\n- The endpoint agent is now called the **XDR Agent** in the isolation requirements table, separating it from the newly documented AI agents.\n- Outside that book, one page changed: CSP onboarding moved pending-change management behind the **Configuration** pencil icon.",
+  "highlights": [
+    {
+      "title": "Cortex Agentic Assistant permissions are documented for the first time",
+      "detail": "**Interact with Agents** covers using assistants in chat, triggering agents and reaching system or public agents, while **Manage Actions** covers viewing, creating, updating, deleting and registering actions; a note adds that agents never exceed the invoking user's permissions or scope.",
+      "paths": ["xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/access-control-and-authentication"]
+    },
+    {
+      "title": "Autonomous playbooks are capped at 100 runs per hour and cannot be edited",
+      "detail": "License guardrails gained the rate cap, and playbook versioning now states that Palo Alto Networks versions and updates autonomous playbooks, so you cannot edit, duplicate or promote them.",
+      "paths": [
+        "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/license-usage-and-guardrails",
+        "xsiam/insights-and-tips-cortex-xsiam/automation-and-integrations/playbook-versioning-and-promotion"
+      ]
+    },
+    {
+      "title": "Three agent-documentation links now point at app.gitbook.com space URLs",
+      "detail": "The Cortex XDR agent documentation and the compatibility matrix are now linked as `https://app.gitbook.com/s/5UJguKA09UlnsSwXqQSr/` and `https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/…` rather than public portal addresses.",
+      "paths": [
+        "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-supported-platforms",
+        "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-linux-operation-modes",
+        "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-reboot-requirements"
+      ]
+    },
+    {
+      "title": "Playbook task types and error handling lost their content",
+      "detail": "The flow-control table covering conditional branching, approval gates, loops, reuse and AI steps was deleted along with the error-handling paragraph, leaving both headings with no body, and a stray empty bullet was added to the capabilities list.",
+      "paths": ["xsiam/insights-and-tips-cortex-xsiam/automation-and-integrations/playbook-capabilities"]
+    },
+    {
+      "title": "AI agents do not consume compute units, and cannot query custom datasets",
+      "detail": "Cost guidance adds that XQL run by AI agents is free of compute units and that AI Prompt tasks pass only the context keys the prompt needs, while parsing and XQL adds that agents can't generate queries for custom datasets and custom agents need the **Cortex - Run XQL Query** action.",
+      "paths": [
+        "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/license-usage-and-guardrails",
+        "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/parsing-and-xql"
+      ]
+    },
+    {
+      "title": "Managing pending CSP changes moved behind the Configuration pencil icon",
+      "detail": "Revoke and edit are now found under **Manage unsaved changes**, **Edit pending changes** was renamed **Edit pending state**, and a new note says an already executed setup file applies its changes and that saving a new edit replaces any earlier pending changes.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/edit-your-onboarded-csp-configuration"]
+    }
+  ],
+  "items": {
+    "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/access-control-and-authentication": "Adds a Cortex Agentic Assistant permissions section covering Interact with Agents and Manage Actions.",
+    "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/license-usage-and-guardrails": "Adds the 100-runs-per-hour autonomous playbook cap and notes that XQL run by AI agents doesn't consume compute units.",
+    "xsiam/insights-and-tips-cortex-xsiam/automation-and-integrations/playbook-capabilities": "The task types and flow control table and the error handling paragraph were removed, leaving both headings empty.",
+    "xsiam/insights-and-tips-cortex-xsiam/automation-and-integrations/playbook-versioning-and-promotion": "Autonomous playbooks can't be edited, duplicated or promoted, and Playground access is now described as Playground permissions.",
+    "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/endpoint-isolation-and-live-terminal": "Isolation requirements now say XDR Agent, and XDR agents can request isolation with analyst approval kept in place.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/edit-your-onboarded-csp-configuration": "Pending changes are managed under Manage unsaved changes, and Edit pending changes was renamed Edit pending state.",
+    "xsiam/insights-and-tips-cortex-xsiam/security-operations-and-response/remediation-actions": "Adds an Agentic remediation row whose sensitive actions await approval, and a Potential Response review for autonomous playbooks.",
+    "xsiam/insights-and-tips-cortex-xsiam/investigation-and-case-management/war-room-and-evidence": "Adds a Resolution Center section for pending approvals, records Agentic Response in the War Room, and introduces Knowledge Center (preview).",
+    "xsiam/insights-and-tips-cortex-xsiam/investigation-and-case-management/case-lifecycle-and-grouping": "Triage can run Agentic Response, the Case Investigation agent assists investigation, and Ask AI starts an agent on an entity.",
+    "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/audit-logs": "Audit logs now record AI agent actions, including which agent ran each action and which user invoked the agent.",
+    "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/parsing-and-xql": "AI agents can't generate queries for custom datasets, and custom agents need the Cortex - Run XQL Query action.",
+    "xsiam/insights-and-tips-cortex-xsiam/automation-and-integrations/itsm-and-collaboration-integrations": "Adds an AI Agent tools row for GitHub, Atlassian and Cloudflare MCP servers, plus Slack v3 threads and Knowledge Center sync.",
+    "xsiam/insights-and-tips-cortex-xsiam/data-and-platform-administration/dashboards-and-reports": "Command Center gains a Cortex Agentic Assistant view, and the Cortex Compliance link now points into the cloud security book.",
+    "xsiam/insights-and-tips-cortex-xsiam/endpoint-and-agent-management/cortex-xdr-agent-supported-platforms": "The three compatibility matrix links now point at app.gitbook.com space URLs instead of the public portal.",
+    "xsiam/insights-and-tips-cortex-xsiam/security-operations-and-response/ransomware-protection-and-response": "Its three broken-reference links now resolve to the agent detection, endpoint isolation and remediation pages."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
