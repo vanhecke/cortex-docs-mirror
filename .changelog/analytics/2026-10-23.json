@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-23",
+  "source": "analytics",
+  "sha": "14a8b905650544ddf0582fd0533bf911162beca9",
+  "headline": "Quiet day: no rule changed, and the export left no commit for 21-22 October",
+  "summary_md": "- **Nothing changed.** The export ran and touched no file under `analytics/` — no detector added, withdrawn or edited.\n- The run marker holds at **1,339 detectors**, unchanged since the 17 October day that added 9 rules.\n- The marker jumped from **20 October straight to 23 October**: the two days in between left no `Sync` commit at all, so they are unreported rather than quiet.\n- Counting only the days that did report, this is the fourth quiet one in a row.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
