@@ -1,0 +1,69 @@
+{
+  "date": "2026-10-23",
+  "source": "docs",
+  "sha": "42c3e9a05d0b704ee78217eab1c6dddbafbc5063",
+  "headline": "Issue exceptions and exclusions merge onto one page with a full RBAC matrix; allocation restated in GB/day",
+  "summary_md": "- Issue exception and exclusion rules consolidate onto a combined **Issue Exception & Exclusion** page, and five pages now give three alternative navigation paths that depend on RBAC permissions and tenant configuration.\n- **Exceptions Configuration** gains a per-action permission matrix, and the prerequisite for the exceptions page swaps **Exception Approver Admin** for **Issue Exclusion**.\n- Four SaaS connector pages — Claude, Google Workspace, Microsoft 365 and Microsoft Teams — were restructured into numbered tasks behind collapsible wizard tabs, each gaining an RBAC prerequisite, and the Microsoft Entra ID permission tables were filled in.\n- Multi-tenant child allocation is restated as employees plus daily data ingestion in GB/day, replacing Gigabytes, with a floor of 50 GB/day.\n- Ubuntu 26.x is added to supported engine operating systems, and Identity Profile adds Cortex XSIAM 3.6. Every changed file was an edit: nothing was added, removed or renamed.",
+  "highlights": [
+    {
+      "title": "The Microsoft Entra ID permission tables are filled in",
+      "detail": "Four previously empty collapsible blocks now list the exact Graph API permissions per capability — four for Data Security, seven for Identity Posture, three for Automation and Remediation and ten for Teams Data Security — with a note that `Organization.Read.All` and `DelegatedPermissionGrant.Read.All` can each be substituted by `Directory.Read.All`.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365/create-a-microsoft-entra-id"]
+    },
+    {
+      "title": "Multi-tenant allocation is now measured in GB/day, not Gigabytes",
+      "detail": "Both the allocation flow and the minimum-allocation table drop Gigabytes for daily data ingestion, so the floor for MSSP and Enterprise multi-tenant alike reads 100 employees AND 50 GB/day.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/multi-tenant/dynamic-license-allocation",
+        "xsiam/configure-cortex-xsiam/multi-tenant/onboard-cortex-multi-tenant/onboarding-checklist-for-multi-tenant-central-licensing-deployments/step-2.-create-a-child-tenant"
+      ]
+    },
+    {
+      "title": "A new matrix states the permission required for each exceptions action",
+      "detail": "It covers page access, exclusion rules, individual and bulk issue exclusion, exception rules, the approval workflow and the public API, and records that the three Exceptions Configuration permissions depend on each other and that Exception Management Admin alone cannot open the page.",
+      "paths": [
+        "xsiam/reference-and-developer-docs/role-based-access-control/exceptions-configuration-permissions",
+        "xsiam/reference-and-developer-docs/role-based-access-control/exceptions-configuration-permissions/issue-exclusions-permissions"
+      ]
+    },
+    {
+      "title": "Exception rules are reached by three different navigation paths",
+      "detail": "The single Settings → Exceptions Configuration → Exception Rules route is replaced across five pages by a choice of Settings → Issue Exception & Exclusion, Settings → Exception Management → Issue Exception & Exclusion, or Settings → Exception Configurations, depending on permissions and tenant configuration.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/customize-cases-and-issues/create-issue-exceptions/view-issue-exception-rules",
+        "xsiam/configure-cortex-xsiam/customize-cases-and-issues/create-issue-exceptions/create-issue-exception-rules",
+        "xsiam/configure-cortex-xsiam/customize-cases-and-issues/create-issue-exceptions/disable-issue-exception-rules",
+        "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-exception-profiles-and-rules/issue-exclusions"
+      ]
+    },
+    {
+      "title": "Ubuntu 26.x is supported for Cortex XSIAM engines",
+      "detail": "The engine's supported operating system table adds 26.x to the existing Ubuntu 18.04, 20.04, 22.04 and 24.04 entries; no other operating system row changed.",
+      "paths": ["xsiam/configure-cortex-xsiam/engines/engine-requirements"]
+    },
+    {
+      "title": "Identity Profile now lists Cortex XSIAM 3.6",
+      "detail": "The version note adds XSIAM 3.6 alongside Cortex XDR 3.5, Cortex XDR 5.1 and Cortex Cloud Runtime 2.1, while still requiring XDR agent 9.1 or later and remaining unavailable on XDR 2.x and 3.x tenants.",
+      "paths": ["xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-identity-profiles"]
+    }
+  ],
+  "items": {
+    "xsiam/reference-and-developer-docs/role-based-access-control/exceptions-configuration-permissions": "Adds a per-action RBAC matrix for pages, exclusion rules, bulk exclusion, exception rules, approval and the public API, and names the three permissions as interdependent.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365/create-a-microsoft-entra-id": "The four empty permission blocks now list the required Graph API permissions per capability, including ten for Microsoft Teams Data Security.",
+    "xsiam/configure-cortex-xsiam/multi-tenant/dynamic-license-allocation": "Child tenant allocation is now employees plus daily data ingestion (GB/day), replacing the previous Gigabytes and endpoints.",
+    "xsiam/configure-cortex-xsiam/multi-tenant/onboard-cortex-multi-tenant/onboarding-checklist-for-multi-tenant-central-licensing-deployments/step-2.-create-a-child-tenant": "Minimum child tenant allocation is restated as 100 employees AND 50 GB/day, replacing 50 Gigabytes, for both MSSP and Enterprise multi-tenant.",
+    "xsiam/configure-cortex-xsiam/engines/engine-requirements": "Ubuntu 26.x is added to the engine's supported operating system versions.",
+    "xsiam/configure-cortex-xsiam/customize-cases-and-issues/create-issue-exceptions": "The prerequisite now requires View on Exception Management Admin plus Issue Exclusion, where it previously named Exception Approver Admin, and a duplicate prerequisite block was dropped.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/exceptions-configuration-permissions/issue-exclusions-permissions": "Rewritten around what the permission opens: the combined page needs both permission sets, and users holding only Exception Management Admin cannot access it.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-exception-profiles-and-rules/issue-exclusions": "Gains a required-RBAC block and two navigation paths to the combined page, replacing the single Settings → Exception Configuration → Issue Exclusions route.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365": "Restructured into four tasks, and now states the legacy Office 365 data source must be configured first for SharePoint Online and OneDrive scanning.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-teams": "Restructured into three tasks with an RBAC prerequisite; the exposure categories move from a trailing section into the Data Security capability bullet.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google/google-workspace/google-workspace-connector": "Restructured into five tasks; troubleshooting now points at Google Workspace logs and data ingestion rather than the log collector sharing credentials.",
+    "xsiam/configure-cortex-xsiam/multi-tenant/child-tenant-management": "Managed configuration types add Rules & Exceptions and rename Profiles to Prevention Profiles and Starred Issue Policies to Starred Issues.",
+    "xsiam/configure-cortex-xsiam/multi-tenant/child-tenant-management/create-a-security-managed-action": "Adds BIOC Rules and IOC/BIOC Exceptions as security-managed actions a parent tenant can configure for a child tenant.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/investigate-issues/issue-investigation-actions/close-an-issue": "Closing an issue now offers creating an issue exclusion rule, which requires View/Edit on Exceptions Configuration → Issue Exclusions.",
+    "xsiam/detect-investigate-and-respond-to-threats/agentic-assistant-chat/create-and-run-xql-queries-with-agentic-assistant-chat": "Rewritten as a three-step walkthrough with example prompts; a custom agent cannot run queries unless the Cortex - Run XQL Query action is enabled."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
