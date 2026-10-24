@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-23",
+  "source": "content",
+  "sha": "7e2fef8da346e66e8fabd0b1f6dc81550359a761",
+  "headline": "Genesys Cloud is the day's only pack: a seven-line modeling modification",
+  "summary_md": "- A single pack moved: **GenesysCloud**, at +5/-2 lines from one upstream commit.\n- That commit names a Genesys Cloud modeling modification, tracked as CRTX-291372 (#46368) — seven lines in all, so an adjustment rather than new coverage.\n- Upstream head advanced to `767c807e` of 23 October 11:21 +03:00, from `47a5e8cf` of 20 October.\n- No pack was added or withdrawn, so anyone not ingesting Genesys Cloud has nothing to act on.\n- The mirror holds no snapshot for 21 or 22 October: those days are absent from the export, not quiet.",
+  "highlights": [
+    {
+      "title": "Genesys Cloud modeling modification is the day's entire change",
+      "detail": "This is the first time GenesysCloud appears in the mirror's pack snapshots, which begin on 17 August, and the commit subject (#46368, CRTX-291372) is all the diff says about it.",
+      "paths": ["Packs/GenesysCloud"]
+    }
+  ],
+  "items": {
+    "Packs/GenesysCloud": "Modeling modification tracked as CRTX-291372 (#46368); +5/-2 lines."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
