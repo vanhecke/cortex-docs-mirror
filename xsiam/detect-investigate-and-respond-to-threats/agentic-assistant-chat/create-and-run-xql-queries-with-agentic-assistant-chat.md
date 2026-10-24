@@ -1,42 +1,66 @@
 ---
 description: >-
-  Interact with Cortex Agentic Assistant agents to build and run XQL queries in
-  Cortex XSIAM.
+  Use natural language in Cortex Agentic Assistant Chat to automatically
+  generate and execute Cortex Query Language (XQL) queries in Cortex XSIAM.
 ---
 
 # Create and run XQL queries with Agentic Assistant chat
 
-You can use natural language prompts to generate and run XQL queries through the Cortex Agentic Assistant chat. This allows you to access and analyze datasets without requiring prior knowledge of XQL syntax.
+With the Agentic Assistant Chat, security analysts can query system datasets without writing manual XQL code. By typing plain English prompts, the assistant translates your intent into valid XQL, executes the search, and previews the results directly in your chat interface.
 
-This capability is provided through two actions. The first is a built-in TextToXQL action available for all agents, that takes natural language prompts and translates them into XQL queries. The second is the Cortex - Run XQL Query action, which is included with all system agents and can be added to custom agents. If a custom agent does not have the Cortex - Run XQL Query action, it cannot execute XQL queries.
+### Core capabilities and actions
 
-| Action                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| TextToXQL              | <p>Translates your natural language request into a valid XQL query. This action is built-in to all agents. It does not display in the list of actions for an agent and it cannot be removed.</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>The TextToXQL action is a hidden system action and does not appear in the Agentic Assistant Hub.</p></div> |
-| Cortex - Run XQL Query | Executes an XQL query and returns the data.                                                                                                                                                                                                                                                                                                                                                                                  |
+The Cortex Agentic Assistant relies on the following actions to handle XQL requests:
 
-**Data access and permissions**
-
-The TextToXQL action is designed for system datasets. It cannot create XQL queries for custom datasets. You can manually write a query for custom datasets and ask the agent to run the query.
-
-The TextToXQL action can generate XQL queries for datasets that you do not have permission to access, but the Cortex - Run XQL Query action can only execute if you have the necessary permissions for the dataset.
-
-**Best practices for prompting**
-
-We recommend using clear specific language to request that the agent create and execute XQL queries. Use terminology such as:
-
-* Create an XQL query to...
-* Build an XQL query for...
-* Generate an XQL query that...
-
-You can have the agent automatically run the query or you can manually run it yourself.
-
-**Results**
-
-When a query runs, the agent provides a preview of the results and you can also see the full dataset by pivoting directly to the XQL page.
+| Action                   | Description                                                                                                                                                                                                                                                       |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `TextToXQL`              | <p>Translates natural language prompts into valid XQL syntax. </p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>This is a hidden system action and cannot be removed or displayed in the Agentic Assistant Hub.</p></div> |
+| `Cortex - Run XQL Query` | Executes an XQL query against your datasets and returns the results.                                                                                                                                                                                              |
 
 {% hint style="info" %}
-### Note
+System agents include `Cortex - Run XQL Query` by default. If you are using a custom agent, ensure the `Cortex - Run XQL Query` action is enabled; otherwise, the agent cannot run queries.
+{% endhint %}
 
+### **Data access and permission requirements**
+
+* System datasets only: The `TextToXQL` action supports system datasets, but cannot create XQL queries for custom datasets. You can manually write a query for custom datasets and ask the agent to run the query.
+* Role-Based Access Control (RBAC): The `TextToXQL` action can generate XQL queries for datasets that you do not have permission to access, but the Cortex - Run XQL Query action can only execute if you have the necessary permissions for the dataset.
+
+### How to create and run XQL Queries
+
+{% stepper %}
+{% step %}
+#### Open Cortex Agentic Assistant Chat
+
+Navigate to the Agentic Assistant Chat panel.
+{% endstep %}
+
+{% step %}
+#### Prompt the Assistant
+
+Prompt the assistant using clear, intent-driven natural language.
+
+Recommended prompt phrases
+
+* _"Create an XQL query to..."_
+* _"Build an XQL query for..."_
+* _"Generate an XQL query that..."_
+
+Example prompts:
+
+* _"Build an XQL query to search for all failed login attempts in the past 24 hours."_
+* "Generate an XQL query that filters for high-severity process execution events on host `Workstation-01`."
+{% endstep %}
+
+{% step %}
+#### Review and run
+
+1. Automatic or Manual Execution: The agent displays the generated XQL query. Depending on your instructions, it will execute automatically or wait for manual confirmation.
+2. Inspect Results: View result previews directly inside the chat window.
+3. Pivot to Detailed Search: Click the query link to pivot directly to the dedicated XQL Query Builder page to analyze full dataset outputs, modify stages, or save the query.
+{% endstep %}
+{% endstepper %}
+
+{% hint style="info" %}
 Running XQL queries manually through an agent does not consume compute units. This includes scenarios where you prompt the agent to create and execute a multi-step plan.
 {% endhint %}

@@ -24,4 +24,4 @@ You can create a maximum of 10 issue exception rules per day.
 4. Verify that the correct issue appears in the table, and click Next.
 5.  Review the summary of the proposed rule. If it is correct, click Create.
 
-    The proposed exception rule will now appear in the All Exception Rules list with the status Pending Decision, and, if the Exception Rule Approval workflow is enabled, an Exception Rule Request email will be sent to the approver. The exception rule will not take effect until the request has been approved.
+    The proposed exception rule will now appear in the Exception Rules tab on the **Issue Exception & Exclusion** page with the status Pending Decision, and, if the Exception Rule Approval workflow is enabled, an Exception Rule Request email will be sent to the approver. The exception rule will not take effect until the request has been approved.

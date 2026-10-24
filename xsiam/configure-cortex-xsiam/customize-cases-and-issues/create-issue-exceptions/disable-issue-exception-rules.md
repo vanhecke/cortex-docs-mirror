@@ -14,5 +14,8 @@ You cannot delete issue exception rules. You can disable them so that they no lo
 You cannot re-enable an issue exception rule after it has been disabled.
 {% endhint %}
 
-1. Navigate to Settings → Exceptions → Configuration → Exception Rules.
+1. The navigation path depends on your RBAC permissions and tenant configuration. Take one of the following paths:
+   * **Settings** →  **Issue Exception & Exclusion**
+   * **Settings** → **Exception Management** → **Issue Exception & Exclusion**
+   * **Settings** → **Exception Configurations**
 2. Right-click a rule and select Disable.

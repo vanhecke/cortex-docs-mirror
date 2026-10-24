@@ -15,18 +15,24 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 To configure this connector, follow these steps:
 
-### Prerequisite
+{% hint style="warning" %}
+**Prerequisite**
 
-Sign in to your Anthropic Claude organization as a **Primary Owner** and generate a Compliance API key.
+**RBAC permissions**: Requires **View/Edit** permissions for **Log Collections**, **Data Sources**, and **Integrations** (under **Configurations > Data Collections**).
+{% endhint %}
 
-#### 1. Enable Compliance API access
+### How to configure the Claude connector
+
+Perform the following procedures in the order listed below.
+
+#### Task 1. Enable Compliance API access
 
 1. Sign in to the Claude.ai console using an account with **Primary Owner** privileges.
 2. Click **Settings** in the left navigation menu, and select **Organization Settings**.
 3. In **Organization Settings**, select the **API** tab.
 4. Verify that the **Compliance API** option is enabled.
 
-#### 2. Generate a Compliance API key and assign scopes
+#### Task 2. Generate a Compliance API key and assign scopes
 
 1. On the **API** tab, locate the **Keys** section and click **+ Create Key**.
 2. Enter a name for the API key.
@@ -40,65 +46,70 @@ Sign in to your Anthropic Claude organization as a **Primary Owner** and generat
 
     **Note:** You cannot retrieve the API key after you close the dialog.
 
-### How to configure the Claude connector
-
-#### Task 1. Select services
+#### Task 3. Configure Claude connector in Cortex
 
 1. In Cortex Cloud, navigate to **Settings** → **Data Sources & Integrations**.
 2. Click **+ Add new**.
 3. On the **Add Data Sources or Integrations** page, search for **Claude**, hover over it, and click **Add**.
+4. Set up your Claude instance by following the wizard steps in the following tabs.
 
-In the Configuration Wizard, configure the following settings.
+<details>
 
-#### Capabilities tab
+<summary>Capabilities tab</summary>
 
-1. Enter a unique name for the new connector instance.
-2.  Under **Select Capabilities**, select the capabilities that you want to enable.
+* Enter a unique name for the new connector instance.
+*   Under **Select Capabilities**, select the capabilities that you want to enable.
 
     * **Data Security** to enable scanning and inventory collection across the selected repositories.
     * **Identity Posture** to maintain visibility and control over SaaS-based identities, including users, groups, roles, and granular permissions.
 
     **Note:** **Identity Posture** is automatically enabled when **Data Security** is selected and cannot be disabled during setup. Identity Posture is required for user and group validation and cross-tenant exposure analysis.
-3. Click **Next**.
+* Click **Next**.
 
-#### Connection tab
+</details>
 
-1. On the **Connection** tab, select your preferred authentication method:
-   * **Recommended:** Paste your Anthropic Claude organization API key into the API key field.
-   * **Advanced:** Select this option if your enterprise security policy requires separate authentication tokens for **Data Security** and **Identity Posture**.
-2. Click **Test** to validate the connection.
-3. If the connection is successful, the wizard displays a green **Verified** status indicator.
-4. Click **Save** to save the connection settings.
-5. Click **Next**.
+<details>
 
-#### Summary tab
+<summary>Connection tab</summary>
 
-1. On the **Summary** tab, verify that each selected capability displays a **Connected** status.
-2. If validation succeeds, the wizard displays a **Verification Success** message.
-3. Click **Create Instance** to create the Claude connector.
+* Select your preferred authentication method:
+  * **Recommended:** Paste your Anthropic Claude organization API key into the API key field.
+  * **Advanced:** Select this option if your enterprise security policy requires separate authentication tokens for **Data Security** and **Identity Posture**.
+* Click **Test** to validate the connection.
+* If the connection is successful, the wizard displays a green **Verified** status indicator.
+* Click **Save** to save the connection settings.
+* Click **Next**.
 
-#### Task 2. Post verification
+</details>
+
+<details>
+
+<summary>Summary tab</summary>
+
+* Verify that each selected capability displays a **Connected** status.
+* If validation succeeds, the wizard displays a **Verification Success** message.
+* Click **Create Instance** to create the Claude connector.
+
+</details>
+
+#### Task 4. (Optional) Post verification
 
 After configuration is complete, verify asset discovery and data security findings.
 
 #### 1. Verify discovered assets
 
-1. Go to **Inventory** > **All Assets**.
-2. Filter the asset list by setting **Provider** to **Anthropic**.
-3. Verify that Cortex discovers the following supported asset types:
-   * **Claude Personal Workspace:** Individual user conversations, chat history, and associated metadata.
-   * **Claude Project:** Shared workspaces, custom prompt instructions, and attached knowledge repositories.
+* Go to **Inventory** > **All Assets**.
+* Filter the asset list by setting **Provider** to **Anthropic**.
+* Verify that Cortex discovers the following supported asset types:
+  * **Claude Personal Workspace:** Individual user conversations, chat history, and associated metadata.
+  * **Claude Project:** Shared workspaces, custom prompt instructions, and attached knowledge repositories.
 
 #### 2. Verify policy findings
 
-1. Select an asset to open the details panel.
-2. Click the **Overview** tab to review general properties and total finding counts.
-3. Click **Findings** or navigate to the **Compliance** tabs to review detected security findings, such as:
-   * Personally identifiable information (PII)
-   * API keys or secrets
-   * Credit card numbers
-   * Unauthorized data sharing
-
-### Exposure Definitions:
-
-All content is **Restricted** and it can be shared **Organization-Wide.**
+* Select an asset to open the details panel.
+* Click the **Overview** tab to review general properties and total finding counts.
+* Click **Findings** or navigate to the **Compliance** tabs to review detected security findings, such as:
+  * Personally identifiable information (PII)
+  * API keys or secrets
+  * Credit card numbers
+  * Unauthorized data sharing

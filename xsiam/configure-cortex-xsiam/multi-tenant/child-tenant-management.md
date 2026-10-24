@@ -29,7 +29,8 @@ Once a configuration is created, Cortex XSIAM resets the child tenant data and s
 
 You can create configurations for the following actions:
 
-* Starred Issue Policies
+* Rules & Exceptions
+* Starred Issues
 * Issue Exclusions
-* Profiles
-* Allow/Block Lists
+* Prevention Profiles
+* Allow List / Block List

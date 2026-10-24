@@ -9,9 +9,9 @@ description: >-
 {% hint style="warning" %}
 ### Prerequisites
 
-* To create issue exception rules, delete or disable exception rules, and view the **All Exception Rules** page you must have at least **View** permissions for the following roles under **Exception Configurations**:
+* To create issue exception rules, delete or disable exception rules, and view the **Issue Exception & Exclusion** page you must have at least **View** permissions for the following roles under **Exception Configurations**:
   * **Exception Management Admin**
-  * **Exception Approver Admin**
+  * **Issue Exclusion**
 * You must have **Exception Approver Admin** permission to add or delete issue exception approvers and to turn off and on approver functionality.
 {% endhint %}
 
@@ -53,11 +53,4 @@ Every step of the approval process, from the initial request to the final decisi
 - Issue exceptions do not automatically update standard dashboards, reporting widgets, or compliance reporting profiles. To view the aggregate impact of exceptions, you must manually filter the issues table.
 - Exceptions do not alter Attack Path policies.
 - Exceptions do not bypass any preventative blocking actions executed by XDR or AppSec agents.
-{% endhint %}
-
-{% hint style="warning" %}
-### Prerequisites
-
-* You must have Exception Approver Admin permission to add or delete issue exception approvers and to turn off and on approver functionality.
-* You must have Exception Management Admin permission to create issue exception rules, delete or disable exception rules, and view the All Exception Rules page.
 {% endhint %}

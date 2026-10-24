@@ -4,7 +4,7 @@ description: Learn more about migrating to a new Microsoft 365 connector.
 
 # Migrate to new Microsoft 365 connector
 
-Migrate from the legacy **Microsoft365** connector to the new **Microsoft 365** connector to take advantage of improved performance, enhanced remediation capabilities, and unified Microsoft 365 configuration.
+Migrate from the legacy **Microsoft365** connector to the new [**Microsoft 365**](../microsoft-365) connector to take advantage of improved performance, enhanced remediation capabilities, and unified Microsoft 365 configuration.
 
 #### Why migrate? <a href="#why-migrate" id="why-migrate"></a>
 

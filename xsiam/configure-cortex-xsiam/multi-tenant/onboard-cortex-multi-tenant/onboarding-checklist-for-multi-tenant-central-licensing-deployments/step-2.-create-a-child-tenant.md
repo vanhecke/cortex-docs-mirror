@@ -22,7 +22,7 @@ In Cortex Gateway, you can view all the available tenants. If you want to create
     | Child Tenant Name      | <p>Give the Cortex XSIAM tenant an easily recognizable name.</p><p>Choose a name that is 59 or fewer characters and is unique across your company account.</p>                                                                                                                                                                                                                                     |
     | Region                 | View the region for the child tenant.                                                                                                                                                                                                                                                                                                                                                              |
     | Child Tenant Subdomain | <p>Give your Cortex XSIAM instance an easy-to-recognize name that is used to access the tenant directly using the full URL.</p><p>https://&#x3C;subdomain>.crtx.&#x3C;region>.paloaltonetworks.com</p><p>This is a public FQDN, so be careful with sensitive information such as the company name.</p><p>After activating a child tenant, you can only change the child tenant subdomain once.</p> |
-    | Child Units Allocation | <p>Assign the number of employees and Gigabytes you want to allocate to this child tenant. The amount used and the total amount available to this multi-tenant environment are displayed.</p><p>Ensure that you meet the <a href="#child-tenant-minimum-resource-allocations">minimum requirements</a> for child tenant allocation.</p>                                                            |
+    | Child Units Allocation | <p>Assign the number of employees and the dail y data ingestion (GB/day) you want to allocate to this child tenant. The amount used and the total amount available to this multi-tenant environment are displayed.</p><p>Ensure that you meet the <a href="#child-tenant-minimum-resource-allocations">minimum requirements</a> for child tenant allocation.</p>                                   |
     | Add Ons                | If any license add-ons were purchased with your multi-tenant license, they are listed here. If you acquired compute units (CU) or forensics, you can allocate how many units to allocate to this child tenant.                                                                                                                                                                                     |
 3.  Confirm approval of the terms and conditions of the privacy policy and click Activate.
 
@@ -35,9 +35,9 @@ In Cortex Gateway, you can view all the available tenants. If you want to create
 
 ### Child tenant minimum resource allocations
 
-The following are the minimum employee and storage allocations for each Cortex XSIAM child tenant. You cannot create or update a child tenant below these minimum allocations.
+The following are the minimum employee and daily data ingestion (GB/day) allocations for each Cortex XSIAM child tenant. You cannot create or update a child tenant below these minimum allocations.
 
 | Multi-tenant environment | Child tenant minimum allocation |
 | ------------------------ | ------------------------------- |
-| MSSP multi-tenant        | 100 employees AND 50 Gigabytes. |
-| Enterprise multi-tenant  | 100 employees AND 50 Gigabytes. |
+| MSSP multi-tenant        | 100 employees AND 50 GB/day.    |
+| Enterprise multi-tenant  | 100 employees AND 50 GB/day.    |

@@ -9,7 +9,11 @@ Secure sensitive data, monitor identity risks, and ensure compliance across your
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
 * **Automation and Remediation:** Run automation and remediation actions against Google Drive. This capability is available with any active Cortex AgentiX or Cortex XSIAM license.
-* **Data Security:** Scan and protect Google Workspace data across Drive, Gmail, and shared resources. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
+* **Data Security:** Scan and protect Google Workspace data across Drive, Gmail, and shared resources. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license. Google Workspace content is classified into four exposure categories:
+  * **Internal**: Documents that are not shared or are shared only with specific members of the organization.
+  * **Organization-Wide**: Documents shared with all members of the organization, such as through a “People in your organization” link or tenant-wide permissions.
+  * **External**: Documents shared with one or more users outside the organization.
+  * **Public**: Documents with an anonymous sharing link enabled, allowing anyone with the link to access them.
 * **Identity Posture:** Maintain visibility and control over Google Workspace identities, including users, groups, roles, and privileges. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
   * **Groups:** Ingest user groups from Google Workspace. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
   * **Privileges:** Ingest privileges from Google Workspace. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
@@ -18,11 +22,17 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 To configure this connector, follow these steps:
 
-#### Prerequisites
+{% hint style="warning" %}
+**Prerequisite**
 
-Create a service account and generate a JSON key in the Google Cloud Console. Cortex Cloud uses this service account to authenticate and access Google Workspace resources.
+**RBAC permissions**: Requires **View/Edit** permissions for **Log Collections**, **Data Sources**, and **Integrations** (under **Configurations & Data Collections**).
+{% endhint %}
 
-#### 1. Enable the Google Drive API
+### How to configure the Google Workspace connector
+
+Perform the following procedures in the order listed below.
+
+#### Task 1. Enable the Google Drive API
 
 1. Sign in to the Google Cloud Console with an account that has the following administrative privileges: Users → user → Admin Roles and privileges → Role=Super Admin.
 2. From the project selector, select an existing project or create a new project.
@@ -30,7 +40,7 @@ Create a service account and generate a JSON key in the Google Cloud Console. Co
 4. Search for **Google Drive API**.
 5. Select **Google Drive API**, and click **Enable**.
 
-#### 2. Create a Service Account and Generate a JSON Key
+#### Task 2. Create a Service Account and Generate a JSON Key
 
 1. Log in to [`https://console.cloud.google.com/`](https://console.cloud.google.com/) using the super admin user credentials.
 2. Go to **APIs & Services** > **Credentials**.
@@ -48,7 +58,7 @@ Create a service account and generate a JSON key in the Google Cloud Console. Co
 12. Click **+ Enable APIs and services**.
 13. Search for **Admin SDK API** and enable it.
 
-#### 3. Configure Domain wide Delegation permissions
+#### Task 3. Configure Domain wide Delegation permissions
 
 1. Navigate to [`https://admin.google.com/`](https://admin.google.com/).
 2. Navigate to **Security** -> **Access and data control** -> **API controls**.
@@ -72,29 +82,34 @@ Create a service account and generate a JSON key in the Google Cloud Console. Co
 
 </details>
 
-#### 4. Configure the Google Workspace logs and data Ingestion
+#### Task 4. Configure the Google Workspace logs and data Ingestion
 
 Before configuring Google Workspace, enable the Google Workspace logs ingestion to collect the Management Activity logs required for workspace scanning.
 
 For detailed configuration steps, see [Configure the Google workspace logs ingestion](ingest-logs-and-data-from-google-workspace).
 
-### How to configure the Google Workspace connector
-
-#### Task 1. Select services
+#### Task 5. Configure Google Workspace connector in Cortex
 
 1. In Cortex Cloud, navigate to **Settings** → **Data Sources & Integrations**.
 2. Click **+ Add new**.
-3. On the **Add Data Source** page, search for **Google Workspace**, hover over it, and click **Add**.
+3. On the **Add Data Source** **& Integrations** page, search for **Google Workspace**, hover over it, and click **Add**.
+4. Set up your Google Workspace instance by following the wizard steps in the following tabs.
 
-#### Capabilities tab
+<details>
+
+<summary>Capabilities tab</summary>
 
 1. Enter a unique name for the new connector instance.
 2. Select **Data Security** and **Identity Posture**.
 3. Click **Next**.
 
-#### Connection tab
+</details>
 
-1. On the **Connection** tab, locate the **Google Workspace Admin Email** field.
+<details>
+
+<summary>Connection tab</summary>
+
+1. Locate the **Google Workspace Admin Email** field.
 2. Enter your Google Workspace administrator email address.
 3. Click **Apply**.
 4. Upload the JSON credentials file that you generated earlier.
@@ -102,47 +117,45 @@ For detailed configuration steps, see [Configure the Google workspace logs inges
 6. If the connection is successful, the status displays a green **Verified** indicator.
 7. Click **Next**.
 
-#### Summary tab
+</details>
 
-1. On the **Summary** tab, verify that all selected capabilities display a **Connected** status.
+<details>
+
+<summary>Summary tab</summary>
+
+1. Verify that all selected capabilities display a **Connected** status.
 2. If validation succeeds, the wizard displays a **Verification Success** message.
 3. Click **Create Instance** to create the Google Workspace connector.
 
-#### Task 2. (Optional) Post verification
+</details>
+
+#### Task 6. (Optional) Post verification
 
 After the configuration is complete, verify asset discovery and data security findings.
 
 #### 1. Verify Discovered Assets
 
-1. Go to **Inventory** > **All Assets**.
-2. Filter the asset list by setting **Provider** to **Google Workspace**.
-3. Verify that Cortex discovers the following supported asset types:
-   * **Google Personal Drive:** Individual user drives that contain personal files, documents, and private folder structures.
-   * **Google Shared Drive:** Organization-owned shared drives used to store collaborative documents and project content.
+* Go to **Inventory** > **All Assets**.
+* Filter the asset list by setting **Provider** to **Google Workspace**.
+* Verify that Cortex discovers the following supported asset types:
+  * **Google Personal Drive:** Individual user drives that contain personal files, documents, and private folder structures.
+  * **Google Shared Drive:** Organization-owned shared drives used to store collaborative documents and project content.
 
 #### 2. Verify Security and Policy Findings
 
-1. Select an asset to open its details panel.
-2. Click the **Overview** tab to review general metadata, file counts, and finding details.
-3. Go to **Findings** to review detected security findings, including:
-   * **Sensitive Data Exposure:** PII, credit card numbers (PCI), Social Security numbers (SSNs), or proprietary source code detected in Google Docs, Sheets, Slides, or PDF attachments.
-   * **External and Public Sharing Risks:** Files shared publicly through links, such as **Anyone with the link**, or files shared with external third-party email domains.
-   * **Orphaned or Unowned File Risks:** Files owned by deleted or suspended user accounts.
+* Select an asset to open its details panel.
+* Click the **Overview** tab to review general metadata, file counts, and finding details.
+* Go to **Findings** to review detected security findings, including:
+  * **Sensitive Data Exposure:** PII, credit card numbers (PCI), Social Security numbers (SSNs), or proprietary source code detected in Google Docs, Sheets, Slides, or PDF attachments.
+  * **External and Public Sharing Risks:** Files shared publicly through links, such as **Anyone with the link**, or files shared with external third-party email domains.
+  * **Orphaned or Unowned File Risks:** Files owned by deleted or suspended user accounts.
 
 #### Troubleshooting
 
 1. **Connector Health Monitoring**
 
-If the connector health status shows a _**Warning**_ or _**Error**_, follow the instructions displayed in the `Connector Health` dialog box in the console. If the issue persists, contact Support for further assistance.
+If the connector health status shows a **Warning** or **Error**, follow the instructions displayed in the **Connector Health** dialog box in the console. If the issue persists, contact Support for further assistance.
 
 2. **Forward Scan / Real-Time Events**
 
-Customer needs to make sure that log collector is onboarded with the same credentials as the connector with Google drive log collection enabled.
-
-#### Exposure Definitions:
-
-Google Workspace content is classified into four exposure categories:\
-• **Internal**: Documents that are not shared or are shared only with specific members of the organization.\
-• **Organization-Wide**: Documents shared with all members of the organization, such as through a “People in your organization” link or tenant-wide permissions.\
-• **External**: Documents shared with one or more users outside the organization.\
-• **Public**: Documents with an anonymous sharing link enabled, allowing anyone with the link to access them.
+Customer needs to make sure that Google Workspace logs and data Ingestion is onboarded with the same credentials as the connector.

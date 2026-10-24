@@ -29,7 +29,7 @@ You can deploy a Cortex XSIAM engine on the following operating systems:
 
 | Operating System | Supported Versions                                       |
 | ---------------- | -------------------------------------------------------- |
-| Ubuntu           | 18.04, 20.04, 22.04, 24.04                               |
+| Ubuntu           | 18.04, 20.04, 22.04, 24.04, 26.x                         |
 | RHEL             | <p>8.x, 9.x, 10.x</p><p>Includes all minor versions.</p> |
 | Oracle Linux     | 7.x, 8.9, 9.3, 9.4, 10.1                                 |
 | Amazon Linux     | 2, Amazon Linux 2023                                     |

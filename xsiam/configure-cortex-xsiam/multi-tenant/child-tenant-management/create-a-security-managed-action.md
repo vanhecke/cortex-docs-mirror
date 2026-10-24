@@ -13,13 +13,17 @@ After you have created and assigned a configuration for each of your child tenan
    * Case & Issues → Case Configuration → Starred Issues → **Starred Issues** page.
    * Inventory → Endpoints → Policy Management → Prevention → Profiles → **Prevention Profiles** page.
    * Investigation & Response → Response → Action Center → Applied Actions → Block List/Allow List → **Allow List/Block List** page.
+   * Detection & Threat Intel → Detection Rules → BIOC → **BIOC Rules** page.
+   * Settings → Exception Configuration → IOC/BIOC Suppression Rules → **IOC/BIOC Exceptions** page.
 2.  In the corresponding **Configuration** panel, select the [action configuration](create-and-allocate-configurations) you created and allocated to your child tenant.
 
     The corresponding security action **Table** displays the actions managing the child tenant.
-3.  Depending on the security action, select:
+3. Depending on the security action, select:
+   * Add an exclusion to create an issue exclusion.
+   * Add a starring configuration to create a starred issue inclusion.
+   *   Add a new profile to create a new endpoint profile.
 
-    * Add an exclusion to create an issue exclusion.
-    * Add a starring configuration to create a starred issue inclusion.
-    * Add a new profile to create a new endpoint profile.
-
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Profiles you create are automatically cloned to your child tenants.</p></div>
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Profiles you create are automatically cloned to your child tenants.</p></div>
+   * Add a BIOC rule to create a BIOC rule.
+   * Add an exception to create an IOC/BIOC exception.
+   * Add a has to create an allow list or block list entry.

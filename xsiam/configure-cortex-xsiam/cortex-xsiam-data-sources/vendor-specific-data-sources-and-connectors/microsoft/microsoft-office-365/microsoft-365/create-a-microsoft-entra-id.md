@@ -41,7 +41,14 @@ To add a permission:
 
 <summary>Microsoft 365 Data Security</summary>
 
+These permissions are required to scan files for sensitive content across SharePoint and OneDrive repositories.
 
+| Permission                   |
+| ---------------------------- |
+| `SensitivityLabels.Read.All` |
+| `Files.Read.All`             |
+| `User.Read.All`              |
+| `Sites.Read.All`             |
 
 </details>
 
@@ -49,7 +56,23 @@ To add a permission:
 
 <summary>Microsoft 365 and Entra ID Identity Posture</summary>
 
+These permissions are required for user and group validation and for computing cross-tenant exposure scopes.
 
+| Permission                          |
+| ----------------------------------- |
+| `User.Read.All`                     |
+| `Group.Read.All`                    |
+| `Application.Read.All`              |
+| `RoleManagement.Read.Directory`     |
+| `AuditLog.Read.All`                 |
+| `Organization.Read.All`             |
+| `DelegatedPermissionGrant.Read.All` |
+
+{% hint style="info" %}
+**Note**
+
+`Organization.Read.All` and `DelegatedPermissionGrant.Read.All` can each be substituted by `Directory.Read.All`.
+{% endhint %}
 
 </details>
 
@@ -57,7 +80,13 @@ To add a permission:
 
 <summary>Microsoft 365 Automation and Remediation</summary>
 
+These permissions are required for automated remediation actions.
 
+| Permissions                            |
+| -------------------------------------- |
+| `Files.ReadWrite.All`                  |
+| `Sites.ReadWrite.All`                  |
+| `InformationProtectionPolicy.Read.All` |
 
 </details>
 
@@ -65,11 +94,24 @@ To add a permission:
 
 <summary>Microsoft Teams Data Security Permissions</summary>
 
+These permissions are required for scanning sensitive data in Microsoft Teams channels and messages.
 
+| Permissions               |
+| ------------------------- |
+| `Chat.Read.All`           |
+| `Chat.ReadWrite.All`      |
+| `ChatMessage.Read.All`    |
+| `Group.Read.All`          |
+| `Team.ReadBasic.All`      |
+| `TeamMember.Read.All`     |
+| `User.Read.All`           |
+| `Channel.ReadBasic.All`   |
+| `ChannelMessage.Read.All` |
+| `ChannelMember.Read.All`  |
 
 </details>
 
-### Task 3. Grant Admin Consent
+#### Task 3. Grant Admin Consent
 
 After adding all required API permissions:
 

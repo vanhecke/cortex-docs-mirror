@@ -6,13 +6,16 @@ description: >-
 
 # Create issue exception rules
 
-You create an issue exception by creating an exception rule. The following steps describe how to create an exception rule on the All Exceptions Rules page.
+You create an issue exception by creating an exception rule. The following steps describe how to create an exception rule on the **Issue Exception & Exclusion** page.
 
 {% hint style="info" %}
 You can create a maximum of 10 issue exceptions per day.
 {% endhint %}
 
-1. Navigate to Settings → Exceptions Configuration and click on the Exception Rules tab to display the All Exception Rules page.
+1. The navigation path depends on your RBAC permissions and tenant configuration. Take one of the following paths:
+   * **Settings** →  **Issue Exception & Exclusion**
+   * **Settings** → **Exception Management** → **Issue Exception & Exclusion**
+   * **Settings** → **Exception Configurations**
 2. Click + Add Exception, select Create new exception, and then click Next.
 3. Complete the following fields, and then click Next:
    1. Rule Name
@@ -28,4 +31,4 @@ You can create a maximum of 10 issue exceptions per day.
     Click Next.
 5.  Review the summary of the proposed rule. If it is correct, click Create.
 
-    The proposed exception rule will now appear in the All Exception Rules list with the status Pending Decision, and, if the Exception Rule Approval workflow is enabled, an Exception Rule Request email will be sent to the approver. The exception rule will not take effect until the request has been approved.
+    The proposed exception rule will now appear in the Exception Rules list with the status Pending Decision, and, if the Exception Rule Approval workflow is enabled, an Exception Rule Request email will be sent to the approver. The exception rule will not take effect until the request has been approved.

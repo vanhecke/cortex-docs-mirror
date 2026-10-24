@@ -1,7 +1,8 @@
 ---
 description: >-
-  Dynamically allocate Cortex XSIAM licenses, endpoints, employees, and storage
-  across child tenants in centrally managed multi-tenant deployments.
+  Dynamically allocate Cortex XSIAM licenses, endpoints, employees, and daily
+  data ingestion (GB/day) across child tenants in centrally managed multi-tenant
+  deployments.
 ---
 
 # Dynamic license allocation
@@ -21,7 +22,7 @@ Changing the tenant's allocations might result in a short downtime of your tenan
 {% endhint %}
 
 1. In Cortex Gateway, locate the main account and then hover over the child tenant until the three-dot menu appears and click **Edit Tenant Allocations**.
-2. In the **Edit Tenant Allocations** window, assign the number of Gigabytes and endpoints you want to allocate to this child tenant. The amount used and the total amount available to this multi-tenant environment are displayed. Ensure you meet the [minimum allocation requirements](onboard-cortex-multi-tenant/onboarding-checklist-for-multi-tenant-central-licensing-deployments/step-2.-create-a-child-tenant). Click **Done**.
+2. In the **Edit Tenant Allocations** window, assign the number of employees and the daily data ingestion (GB/day) you want to allocate to this child tenant. The amount used and the total amount available to this multi-tenant environment are displayed. Ensure you meet the [minimum allocation requirements](onboard-cortex-multi-tenant/onboarding-checklist-for-multi-tenant-central-licensing-deployments/step-2.-create-a-child-tenant). Click **Done**.
 
 </details>
 
@@ -39,7 +40,7 @@ When you have enough license allocations available in your multi-tenant central 
     | Child Tenant Name      | <p>Give the Cortex XSIAM tenant an easily recognizable name.</p><p>Choose a name that is 59 or fewer characters and is unique across your company account.</p>                                                                                                                                                                                                                                                                                                                                                          |
     | Region                 | View the region for the child tenant.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
     | Child Tenant Subdomain | <p>Give your Cortex XSIAM instance an easy-to-recognize name that is used to access the tenant directly using the full URL.</p><p>https://&#x3C;subdomain>.crtx.&#x3C;region>.paloaltonetworks.com</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>This is a public FQDN, so be careful with sensitive information such as the company name.</p><p>After activating a child tenant, you can only change the child tenant subdomain once.</p></div> |
-    | Child Units Allocation | <p>Assign the number of employees and Gigabytes you want to allocate to this child tenant. The amount used and the total amount available to this multi-tenant environment are displayed.</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>Ensure that you meet the minimum requirements for child tenant allocation.</p></div>                                                                                                                     |
+    | Child Units Allocation | <p>Assign the number of employees and the daily data ingestion (GB/day) you want to allocate to this child tenant. The amount used and the total amount available to this multi-tenant environment are displayed.</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>Ensure that you meet the minimum requirements for child tenant allocation.</p></div>                                                                                             |
     | Add Ons                | If any license add-ons were purchased with your multi-tenant license, they are listed here. If you acquired compute units (CU) or forensics, you can allocate how many units to allocate to this child tenant.                                                                                                                                                                                                                                                                                                          |
 3.  Confirm approval of the terms and conditions of the privacy policy and click **Activate**.
 

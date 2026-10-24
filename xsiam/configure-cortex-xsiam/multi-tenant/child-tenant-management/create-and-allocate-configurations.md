@@ -13,7 +13,9 @@ To manage security actions on behalf of your child tenant, you need to first cre
    * Case & Issues → Case Configuration → Starred Issues → **Starred Issues** page.
    * Inventory → Endpoints → Policy Management → Prevention → Profiles → **Prevention Profiles** page.
    * Investigation & Response → Response → Action Center → Applied Actions → Block List/Allow List → **Allow List/Block List** page.
-2. On the corresponding page, add the relevent configuration.
+   * Detection & Threat Intel → Detection Rules → BIOC → **BIOC Rules** page.
+   * Settings → Exception Configuration → IOC/BIOC Suppression Rules → **IOC/BIOC Exceptions** page.
+2. On the corresponding page, add the relevant configuration.
 3. Enter the configuration **Name** and **Description**.
 4.  **Create**.
 

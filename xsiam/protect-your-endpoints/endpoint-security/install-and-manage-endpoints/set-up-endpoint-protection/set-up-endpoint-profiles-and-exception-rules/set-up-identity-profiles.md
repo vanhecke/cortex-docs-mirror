@@ -18,7 +18,7 @@ The Identity Profile centralizes identity security policies for Domain Controlle
 {% hint style="info" %}
 ### Note
 
-Identity Profile requires Cortex XDR 3.5, Cortex XDR 5.1, or Cortex Cloud Runtime 2.1 or later. It also requires Cortex XDR agent 9.1 or later. It is unavailable for Cortex XDR 2.x and Cortex XDR 3.x tenants.
+Identity Profile is supported by Cortex XSIAM 3.6, Cortex XDR 3.5, Cortex XDR 5.1, or Cortex Cloud Runtime 2.1 or later. It also requires Cortex XDR agent 9.1 or later. It is unavailable for Cortex XDR 2.x and Cortex XDR 3.x tenants.
 
 Conditional Access Policy (CAP) requires agent version 9.3 or later, and takes effect after agent restart.
 

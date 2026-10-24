@@ -12,7 +12,10 @@ Once you complete your investigation, perform one of the following actions to cl
 The `closeInvestigation` command supports the `closeReason` and `closeNotes` arguments. The `closeReason` argument accepts a free text value; however, if the free text value doesn't match one of the defined resolution reasons the `resolution_status` field is set to `Resolved - Other`. To see a description of the resolution reasons, see [Resolution reasons for cases and issues](../../analyze-and-resolve-cases/resolve-the-case/resolution-reasons-for-cases-and-issues).
 
 {% hint style="info" %}
-When an issue is resolved it remains linked to a case. Once all of the issues in a case are resolved, the case is automatically closed.
+**Notes:**
+
+* When an issue is resolved it remains linked to a case. Once all of the issues in a case are resolved, the case is automatically closed.
+* When you close an issue you have the option to create an issue exclusion rule. This option requires **View/Edit** permission for **Exceptions Configuration > Issue Exclusions**.&#x20;
 {% endhint %}
 
 ### Example of using the closeInvestigation command in the CLI
