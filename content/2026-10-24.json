@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-24",
+  "sha": "c884e7014cb9b6f85ab6c2c402148e87c2d641d4",
+  "committed_at": "2026-10-24T17:02:40+03:00",
+  "packs": [
+    {
+      "name": "ANYRUN",
+      "insertions": 8647,
+      "deletions": 506
+    }
+  ],
+  "commits": [
+    {
+      "sha": "c884e7014cb9b6f85ab6c2c402148e87c2d641d4",
+      "subject": "[ANY.RUN pack update] Add Cortex XDR playbooks, fix the Using input, and improve IOC handling for Sandbox (#46291)"
+    }
+  ]
+}
