@@ -1,0 +1,24 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Persistence (TA0003)",
+    "Privilege Escalation (TA0004)"
+  ],
+  "attack_techniques": [
+    "Account Manipulation (T1098)",
+    "Account Manipulation: Additional Cloud Roles (T1098.003)"
+  ],
+  "attackers_goals": "Maintain persistent access or escalate privileges within cloud environment.",
+  "deduplication_period": "1 Day",
+  "description": "An external principal was assigned a privileged role on a GCP project.",
+  "detection_modules": "Cloud",
+  "detector_tags": "",
+  "investigative_actions": "Verify which permissions were granted to the external principal.",
+  "name": "External GCP principal was assigned a privileged role",
+  "required_data": [
+    "Gcp Audit Log"
+  ],
+  "severity": "Medium",
+  "test_period": "N/A (single event)",
+  "variations": []
+}

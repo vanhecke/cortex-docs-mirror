@@ -21,6 +21,32 @@
   "test_period": "N/A (single event)",
   "variations": [
     {
+      "name": "Object versioning was disabled on a previously compliant cloud storage account",
+      "severity": "Low",
+      "attack_tactics": [
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Inhibit System Recovery (T1490)"
+      ],
+      "description": "Object versioning of a cloud storage resource was disabled.",
+      "attackers_goals": "Impair the ability of the cloud environment to recover in disaster scenarios.",
+      "investigative_actions": "Confirm that the identity intended to disable the resource versioning. Follow further actions done by the identity. Monitor this resource for other suspicious activities."
+    },
+    {
+      "name": "Object versioning was disabled on a previously compliant S3 bucket",
+      "severity": "Low",
+      "attack_tactics": [
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Inhibit System Recovery (T1490)"
+      ],
+      "description": "Object versioning of a cloud storage resource was disabled.",
+      "attackers_goals": "Impair the ability of the cloud environment to recover in disaster scenarios.",
+      "investigative_actions": "Confirm that the identity intended to disable the resource versioning. Follow further actions done by the identity. Monitor this resource for other suspicious activities."
+    },
+    {
       "name": "Object versioning was disabled by an unusual identity",
       "severity": "Informational",
       "attack_tactics": [

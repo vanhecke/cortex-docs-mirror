@@ -1,0 +1,58 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)",
+    "Privilege Escalation (TA0004)"
+  ],
+  "attack_techniques": [
+    "Container Administration Command (T1609)",
+    "Command and Scripting Interpreter: Container CLI/API (T1059.013)",
+    "Escape to Host (T1611)"
+  ],
+  "attackers_goals": "Execute arbitrary code on another container or the host from inside a container by abusing the Docker Engine API over docker.sock.",
+  "deduplication_period": "1 Day",
+  "description": "A process inside a container issued a Docker Engine API request over the docker.sock Unix socket that can lead to remote code execution on another container or the host.",
+  "detection_modules": "",
+  "detector_tags": "Containers",
+  "investigative_actions": "Verify whether the process and container legitimately require write access to docker.sock. Inspect the container's mounts to confirm docker.sock is exposed. Review the full command-line history of the actor process for suspicious activity.",
+  "name": "Remote code execution via docker.sock",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Remote code execution via docker.sock with a suspicious payload",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Privilege Escalation (TA0004)"
+      ],
+      "attack_techniques": [
+        "Container Administration Command (T1609)",
+        "Command and Scripting Interpreter: Container CLI/API (T1059.013)",
+        "Escape to Host (T1611)"
+      ],
+      "description": "A process inside a container issued a Docker Engine API code-execution request over the docker.sock Unix socket, and the executed command contained suspicious payload.",
+      "attackers_goals": "Execute arbitrary code on another container or the host from inside a container by abusing the Docker Engine API over docker.sock.",
+      "investigative_actions": "Verify whether the process and container legitimately require write access to docker.sock. Inspect the container's mounts to confirm docker.sock is exposed. Review the full command-line history of the actor process for suspicious activity."
+    },
+    {
+      "name": "Remote code execution via docker.sock from a first-seen container process",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Privilege Escalation (TA0004)"
+      ],
+      "attack_techniques": [
+        "Container Administration Command (T1609)",
+        "Command and Scripting Interpreter: Container CLI/API (T1059.013)",
+        "Escape to Host (T1611)"
+      ],
+      "description": "A process inside a container issued a Docker Engine API code-execution request over the docker.sock Unix socket. This container-image and process pair has not been seen issuing socket commands before in this organization, and the command line itself is not an established one on this host population.",
+      "attackers_goals": "Execute arbitrary code on another container or the host from inside a container by abusing the Docker Engine API over docker.sock.",
+      "investigative_actions": "Verify whether the process and container legitimately require write access to docker.sock. Inspect the container's mounts to confirm docker.sock is exposed. Review the full command-line history of the actor process for suspicious activity."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Credential Access (TA0006)"
+  ],
+  "attack_techniques": [
+    "Steal or Forge Authentication Certificates (T1649)"
+  ],
+  "attackers_goals": "An adversary may reuse hijacked or replayed identity provider session tokens across disparate infrastructure endpoints, which can aid in bypassing location-based access controls and masking anomalous authentication origins while maintaining unauthorized persistent access to the compromised corporate environment.",
+  "deduplication_period": "1 Day",
+  "description": "An Okta session context alteration event was observed where the calling IP address maps to an Autonomous System Number (ASN) with no significant historical baseline within the organization over the past 30 days.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "Okta Audit Analytics",
+  "investigative_actions": "Determine whether the authentication aligns with an expected user context change, such as traveling personnel, a newly deployed corporate VPN, or an alternate Internet Service Provider (ISP). Examine contiguous event streams associated with the same identity or session token to identify indicators of token replay, session hijacking, or impossible-travel anomalies. Revoke all concurrent active sessions and force immediate multi-factor re-authentication for the affected identity if the activity cannot be verified as legitimate.",
+  "name": "Okta User Session Context Change from an Uncommon ASN",
+  "required_data": [
+    "Okta Audit Log"
+  ],
+  "severity": "Low",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Okta User Session Context Change from a suspicious IP",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "Steal or Forge Authentication Certificates (T1649)"
+      ],
+      "description": "An Okta session context alteration event was observed where the calling IP address maps to an Autonomous System Number (ASN) with no significant historical baseline within the organization over the past 30 days.",
+      "attackers_goals": "An adversary may reuse hijacked or replayed identity provider session tokens across disparate infrastructure endpoints, which can aid in bypassing location-based access controls and masking anomalous authentication origins while maintaining unauthorized persistent access to the compromised corporate environment.",
+      "investigative_actions": "Determine whether the authentication aligns with an expected user context change, such as traveling personnel, a newly deployed corporate VPN, or an alternate Internet Service Provider (ISP). Examine contiguous event streams associated with the same identity or session token to identify indicators of token replay, session hijacking, or impossible-travel anomalies. Revoke all concurrent active sessions and force immediate multi-factor re-authentication for the affected identity if the activity cannot be verified as legitimate."
+    },
+    {
+      "name": "Okta User Session Context Change from first time seen ASN",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "Steal or Forge Authentication Certificates (T1649)"
+      ],
+      "description": "An Okta session context alteration event was observed where the calling IP address maps to an Autonomous System Number (ASN) with no significant historical baseline within the organization over the past 30 days.",
+      "attackers_goals": "An adversary may reuse hijacked or replayed identity provider session tokens across disparate infrastructure endpoints, which can aid in bypassing location-based access controls and masking anomalous authentication origins while maintaining unauthorized persistent access to the compromised corporate environment.",
+      "investigative_actions": "Determine whether the authentication aligns with an expected user context change, such as traveling personnel, a newly deployed corporate VPN, or an alternate Internet Service Provider (ISP). Examine contiguous event streams associated with the same identity or session token to identify indicators of token replay, session hijacking, or impossible-travel anomalies. Revoke all concurrent active sessions and force immediate multi-factor re-authentication for the affected identity if the activity cannot be verified as legitimate."
+    }
+  ]
+}

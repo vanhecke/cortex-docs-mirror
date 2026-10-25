@@ -18,5 +18,19 @@
   ],
   "severity": "Informational",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Soft delete was disabled on a previously compliant cloud storage account",
+      "severity": "Low",
+      "attack_tactics": [
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Inhibit System Recovery (T1490)"
+      ],
+      "description": "A Soft Delete configuration was disabled on a cloud storage account. Soft delete allows a deletion of a blob or a container to be restored. Disabling it will impair the ability of the cloud environment to recover in disaster scenarios.",
+      "attackers_goals": "Impair the ability of the cloud environment to recover in disaster scenarios.",
+      "investigative_actions": "Check if the identity intended to disable soft delete for this storage account. Check if the identity performed additional malicious operations in the cloud environment."
+    }
+  ]
 }

@@ -9,7 +9,7 @@
     "Account Manipulation: Additional Cloud Roles (T1098.003)"
   ],
   "attackers_goals": "Escalate privileges in cloud environments.",
-  "deduplication_period": "5 Days",
+  "deduplication_period": "1 Day",
   "description": "An identity attached an administrative policy to an IAM user or role.",
   "detection_modules": "Cloud",
   "detector_tags": "",
