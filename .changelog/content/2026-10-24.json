@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-24",
+  "source": "content",
+  "sha": "ae130ce3285e4f69dd295bd8d7d9b7912a235c31",
+  "headline": "ANY.RUN pack gains Cortex XDR playbooks in the mirror's largest single-pack day",
+  "summary_md": "- A single pack moved: **ANYRUN**, at +8,647/-506 lines from one upstream commit (#46291).\n- That commit names three changes: new Cortex XDR playbooks, a fix to the `Using` input, and improved IOC handling for the Sandbox integration.\n- At 8,647 insertions it is the largest single-pack day across the mirror's 42 content snapshots, and roughly 44x the pack's only previous appearance (+195/-72 on 25 August).\n- Insertions outweigh deletions about 17 to 1, so this is overwhelmingly added content rather than a rewrite of what was there.\n- Upstream head advanced to `c884e701` of 24 October 17:02 +03:00, from `767c807e` of 23 October.",
+  "highlights": [
+    {
+      "title": "Cortex XDR playbooks are the commit's lead change",
+      "detail": "The snapshot works at pack granularity, so the playbook names are not in the diff — but the commit subject puts them first, and the pack's only earlier appearance in the mirror was a bug-fix and SDK bump, so playbook content is new to its record here.",
+      "paths": ["Packs/ANYRUN"]
+    },
+    {
+      "title": "The Sandbox integration gets a Using-input fix and better IOC handling",
+      "detail": "Both land on the same integration the pack's 25 August update touched when it added a root_url parameter, which is the only other ANY.RUN change the mirror has recorded.",
+      "paths": ["Packs/ANYRUN"]
+    }
+  ],
+  "items": {
+    "Packs/ANYRUN": "Adds Cortex XDR playbooks, fixes the Sandbox `Using` input and improves its IOC handling (#46291); +8,647/-506."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
