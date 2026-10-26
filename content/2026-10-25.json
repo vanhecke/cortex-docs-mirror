@@ -1,0 +1,81 @@
+{
+  "date": "2026-10-25",
+  "sha": "bf624d4dc1c8304a451be7143cd8809d00a3115f",
+  "committed_at": "2026-10-25T20:28:03+02:00",
+  "packs": [
+    {
+      "name": "Active_Directory_Query",
+      "insertions": 304,
+      "deletions": 21
+    },
+    {
+      "name": "Base",
+      "insertions": 425,
+      "deletions": 501
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 323,
+      "deletions": 3
+    },
+    {
+      "name": "CortexDataLake",
+      "insertions": 67,
+      "deletions": 5
+    },
+    {
+      "name": "Elasticsearch",
+      "insertions": 139,
+      "deletions": 7
+    },
+    {
+      "name": "Lumu",
+      "insertions": 6123,
+      "deletions": 22
+    },
+    {
+      "name": "MicrosoftExchangeOnline",
+      "insertions": 245,
+      "deletions": 133
+    },
+    {
+      "name": "rasterize",
+      "insertions": 69,
+      "deletions": 4
+    }
+  ],
+  "commits": [
+    {
+      "sha": "721acef278a93cba1831f837adf8d73f47001efc",
+      "subject": "XSUP-77134 Elasticsearch v2: retain sub-second precision in the security-alert fetch cursor (#46201)"
+    },
+    {
+      "sha": "b42cc7a250f073e7fd9b2cc9e9f612c4a72e91c0",
+      "subject": "CRTX-287844: Active Directory Query - escape special characters in LDAP search values (#46245)"
+    },
+    {
+      "sha": "cde152ac8612a38c17b69eede1999135d7d64240",
+      "subject": "CIAC-18422: re-enable CSP streaming/threaded send tests with a deterministic thread-free executor (#46276)"
+    },
+    {
+      "sha": "419ccb1fff0f05e638124dd60334863f1176d1f1",
+      "subject": "EWS Extension Documentation Improvements (#46200)"
+    },
+    {
+      "sha": "6f20e51ad5847d45885eaf66a86bea79ae0116b3",
+      "subject": "SLS - Improve Test Module Reliability (#46363)"
+    },
+    {
+      "sha": "25fc70b4f983289b5424b8f7d7ce8112ae42098d",
+      "subject": "Fix / CRTX-287744 / Rasterize test module on memory pressure (#46228)"
+    },
+    {
+      "sha": "a0a4bb7a2cfcf73be695d106ee84f4c4f3b48f91",
+      "subject": "Fix ParseEmailFilesV2 root attachment parsing (#46012) (#46380)"
+    },
+    {
+      "sha": "bf624d4dc1c8304a451be7143cd8809d00a3115f",
+      "subject": "Lumu SecOps Integration - SecOps Operation [update new API] (#46379)"
+    }
+  ]
+}
