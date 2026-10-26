@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-25",
+  "source": "content",
+  "sha": "c56a3987f26f325a5740b806f55f0756d0414a28",
+  "headline": "Lumu SecOps rebuilt on a new API; Active Directory Query escapes LDAP special characters",
+  "summary_md": "- **Lumu** is the bulk of the day: 6,123 insertions against 22 deletions, reworking the SecOps integration onto a new API.\n- **Active Directory Query** now escapes special characters in LDAP search values.\n- **Elasticsearch v2** keeps sub-second precision in its security-alert fetch cursor.\n- The rest is shared plumbing and test reliability: **Base**, **CommonScripts**, **rasterize** and **CortexDataLake**.\n- **Microsoft Exchange Online** changed for documentation only.",
+  "highlights": [
+    {
+      "title": "Lumu SecOps integration moved onto a new API",
+      "detail": "At 6,123 insertions against 22 deletions it is closer to a rewrite than an edit, and by far the largest pack change of the day.",
+      "paths": ["Packs/Lumu"]
+    },
+    {
+      "title": "Active Directory Query escapes special characters in LDAP search values",
+      "detail": "CRTX-287844 sanitizes values before they reach the LDAP query — the injection class of bug for a directory search.",
+      "paths": ["Packs/Active_Directory_Query"]
+    },
+    {
+      "title": "Elasticsearch v2 retains sub-second precision in the security-alert fetch cursor",
+      "detail": "XSUP-77134 changes how the fetch cursor is carried between runs, in 139 insertions against 7 deletions.",
+      "paths": ["Packs/Elasticsearch"]
+    },
+    {
+      "title": "ParseEmailFilesV2 root attachment parsing fixed",
+      "detail": "A re-land of upstream #46012 into CommonScripts, 323 insertions against 3 deletions.",
+      "paths": ["Packs/CommonScripts"]
+    },
+    {
+      "title": "Base re-enables the CommonServerPython streaming and threaded-send tests",
+      "detail": "CIAC-18422 swaps the threaded executor in those tests for a deterministic thread-free one; Base is the only pack today with more deletions (501) than insertions (425).",
+      "paths": ["Packs/Base"]
+    }
+  ],
+  "items": {
+    "Packs/Lumu": "SecOps integration updated for a new API (+6,123/-22), the day's dominant change.",
+    "Packs/Active_Directory_Query": "CRTX-287844 escapes special characters in LDAP search values (+304/-21).",
+    "Packs/Elasticsearch": "XSUP-77134 retains sub-second precision in the Elasticsearch v2 security-alert fetch cursor (+139/-7).",
+    "Packs/CommonScripts": "Fixes root attachment parsing in ParseEmailFilesV2, re-landing upstream #46012 (+323/-3).",
+    "Packs/Base": "CIAC-18422 re-enables the CommonServerPython streaming and threaded-send tests using a thread-free executor (+425/-501).",
+    "Packs/rasterize": "CRTX-287744 fixes the rasterize test module under memory pressure (+69/-4).",
+    "Packs/CortexDataLake": "Improves Strata Logging Service test-module reliability (+67/-5).",
+    "Packs/MicrosoftExchangeOnline": "EWS extension documentation improvements only (+245/-133)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
