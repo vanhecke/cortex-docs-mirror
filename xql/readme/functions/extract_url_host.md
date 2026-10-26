@@ -139,7 +139,7 @@ config timeframe = 1d
 
 ### Example: Host extraction from a URL string
 
-**Goal**: Return a single record from the `sample_xql_raw` dataset showing the extracted host name from a specific URL string ("[https://www.test.paloaltonetworks.com](https://www.test.paloaltonetworks.com)").
+**Goal**: Return a single record from the `sample_xql_raw` dataset showing the extracted host name from a specific URL string ("`https://www.test.paloaltonetworks.com`").
 
 **XQL Code**:
 
@@ -157,7 +157,7 @@ config timeframe = 1d
 2. The alter stage creates a new field named url\_host.
 3. The extract\_url\_host() function parses the provided URL string and isolates the host component (www.test.paloaltonetworks.com).
 4. The fields stage restricts the final output to only show the newly created url\_host column.
-5. The limit 1 stage ensures that only a single result is returned.
+5. The `limit 1` stage ensures that only a single result is returned.
 
 **Output**:
 
