@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-25",
+  "source": "docs",
+  "sha": "5a11f6e28f4904bb5737ac75d6c2d0cbe7b41eff",
+  "headline": "Comprehensive CSP onboarding now requires a cloud add-on; Windows Server 2012 dropped from XDR Collector",
+  "summary_md": "- **CSP onboarding** rewrote its licensing table: comprehensive onboarding now *requires* a Cloud Runtime Security, Cloud Posture Security or XSIAM Premium license, and foundational onboarding covers any XSIAM license.\n- **XDR Collector machine requirements** removed Windows Server 2012 from the XDRC 1.4.3+ supported list.\n- The **MCP integrations** page was restructured into real headings, with no change to the procedure.\n- One formatting fix in the Cortex XQL Command Reference; a quiet day otherwise.",
+  "highlights": [
+    {
+      "title": "Comprehensive CSP onboarding is gated on a cloud add-on or XSIAM Premium",
+      "detail": "The tier that used to be \"included with\" Premium and with NG SIEM or Enterprise carrying a cloud add-on now reads \"requires a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license\", while foundational onboarding widened from three named licenses to any XSIAM license.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/understand-csp-onboarding-tiers-and-licensing"]
+    },
+    {
+      "title": "Windows Server 2012 is no longer a supported XDR Collector host",
+      "detail": "Its entry and the \"Supported until October 2026\" note are gone from the XDRC 1.4.3 and later table; 2012 R2 remains but is now identified as 6.3.x with its January 2026 end-of-support date removed, and the Server Core option narrows to 2012 R2 and 2016.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/xdr-collectors/xdr-collector-machine-requirements-and-supported-operating-systems"]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/understand-csp-onboarding-tiers-and-licensing": "Comprehensive onboarding now requires a Cloud Runtime Security, Cloud Posture Security or XSIAM Premium license; foundational onboarding covers any XSIAM license.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/xdr-collectors/xdr-collector-machine-requirements-and-supported-operating-systems": "Windows Server 2012 dropped from the XDRC 1.4.3+ list; 2012 R2 is now given as 6.3.x with no end-of-support date, and the Server Core note drops 2012.",
+    "xsiam/configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/expand-agent-capabilities-with-mcp-integrations": "Editorial only: the bold pseudo-headings became Configure, Manage and Control sections and the example MCP content packs became a bullet list.",
+    "xql/readme/functions/extract_url_host": "Formatting only: the sample URL and the limit 1 stage are now inline code instead of a link and plain text."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
