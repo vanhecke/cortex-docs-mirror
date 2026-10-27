@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2281,
+  "page_count": 2236,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -4040,6 +4040,12 @@
                       "children": []
                     },
                     {
+                      "title": "Microsoft Security",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-security",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
                       "title": "Microsoft Windows Tools",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-windows-tools",
                       "type": "document",
@@ -7473,6 +7479,12 @@
                 {
                   "title": "Best practices for playbooks",
                   "path": "configure-cortex-xsiam/automations/playbooks/best-practices-for-playbooks",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Monitor and troubleshoot playbook automations with XQL datasets",
+                  "path": "configure-cortex-xsiam/automations/playbooks/monitor-and-troubleshoot-playbook-automations-with-xql-datasets",
                   "type": "document",
                   "children": []
                 }
@@ -12019,7 +12031,7 @@
           ]
         },
         {
-          "title": "Cortex Cloud SaaS Security",
+          "title": "Cloud SaaS Security",
           "path": "cloud-security/cortex-cloud-saas-security",
           "type": "document",
           "children": [
@@ -12033,245 +12045,10 @@
               "title": "Connect a SaaS application",
               "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application",
               "type": "document",
-              "children": [
-                {
-                  "title": "Onboard Asana",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-asana",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Atlassian",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-atlassian",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Automox",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-automox",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Businessmap",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-businessmap",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Celonis",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-celonis",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Cisco Duo",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-cisco-duo",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Cisco Meraki",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-cisco-meraki",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard ClickUp",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-clickup",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Contentful",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-contentful",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Couchbase",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-couchbase",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Coveo",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-coveo",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Databricks",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-databricks",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Datadog",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-datadog",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Gainsight PX",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-gainsight-px",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Grammarly",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-grammarly",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Harness",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-harness",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Intercom",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-intercom",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Jamf Pro",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-jamf-pro",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard JumpCloud",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-jumpcloud",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Kustomer",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-kustomer",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Microsoft Entra ID",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-microsoft-entra-id",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Monday.com",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-monday.com",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard MongoDB Atlas",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-mongodb-atlas",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard MuleSoft",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-mulesoft",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Mural",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-mural",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Office 365",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-office-365",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Okta",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-okta",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard PagerDuty",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-pagerduty",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Redis Labs",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-redis-labs",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Salesforce",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-salesforce",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard SAP Ariba",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-sap-ariba",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Sentry",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-sentry",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard ServiceNow",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-servicenow",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Shopify",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-shopify",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Slack Enterprise",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-slack-enterprise",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Sumo Logic",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-sumo-logic",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Workday",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-workday",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard Wrike",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-wrike",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Onboard YouTrack",
-                  "path": "cloud-security/cortex-cloud-saas-security/connect-a-saas-application/onboard-youtrack",
-                  "type": "document",
-                  "children": []
-                }
-              ]
+              "children": []
             },
             {
-              "title": "SaaS Security Overview",
+              "title": "SaaS Security Overview dashboard",
               "path": "cloud-security/cortex-cloud-saas-security/saas-security-overview",
               "type": "document",
               "children": []
@@ -12307,7 +12084,7 @@
               "children": []
             },
             {
-              "title": "SaaS AI Agent Security",
+              "title": "SaaS AI Security",
               "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security",
               "type": "document",
               "children": [
@@ -12318,62 +12095,13 @@
                   "children": []
                 },
                 {
-                  "title": "Onboard SaaS AI Agents",
+                  "title": "Connect SaaS AI",
                   "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents",
                   "type": "document",
-                  "children": [
-                    {
-                      "title": "Onboard Atlassian Rovo",
-                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents/onboard-atlassian-rovo",
-                      "type": "document",
-                      "children": []
-                    },
-                    {
-                      "title": "Onboard Box AI Agents",
-                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents/onboard-box-ai-agents",
-                      "type": "document",
-                      "children": []
-                    },
-                    {
-                      "title": "Onboard ChatGPT Enterprise",
-                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents/onboard-chatgpt-enterprise",
-                      "type": "document",
-                      "children": []
-                    },
-                    {
-                      "title": "Onboard Cursor Enterprise",
-                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents/onboard-cursor-enterprise",
-                      "type": "document",
-                      "children": []
-                    },
-                    {
-                      "title": "Onboard Gemini Enterprise",
-                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents/onboard-gemini-enterprise",
-                      "type": "document",
-                      "children": []
-                    },
-                    {
-                      "title": "Onboard M365 Copilot",
-                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents/onboard-m365-copilot",
-                      "type": "document",
-                      "children": []
-                    },
-                    {
-                      "title": "Onboard Microsoft Copilot Studio",
-                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents/onboard-microsoft-copilot-studio",
-                      "type": "document",
-                      "children": []
-                    },
-                    {
-                      "title": "Onboard Service Now",
-                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents/onboard-service-now",
-                      "type": "document",
-                      "children": []
-                    }
-                  ]
+                  "children": []
                 },
                 {
-                  "title": "Manage SaaS AI Agents",
+                  "title": "Manage SaaS AI",
                   "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/manage-saas-ai-agents",
                   "type": "document",
                   "children": [

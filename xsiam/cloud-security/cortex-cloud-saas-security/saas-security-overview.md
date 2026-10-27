@@ -4,7 +4,7 @@ description: >-
   data, and AI agent security.
 ---
 
-# SaaS Security Overview
+# SaaS Security Overview dashboard
 
 The SaaS Overview dashboard provides unified visibility into your multi-SaaS security posture to streamline daily operations. The dashboard seamlessly aggregates and presents security data from all four core SaaS Security pillars including: SaaS Security Posture Management, SaaS Identity Security, SaaS Data Security, and SaaS Agent Security. Leverage this view to:
 

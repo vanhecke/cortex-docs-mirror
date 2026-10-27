@@ -12,7 +12,7 @@ Integrate SaaS Security with Jira or ServiceNow to streamline misconfiguration r
 
 **Prerequisites**
 
-Before managing tickets from the Cortex console, ensure:
+Before managing tickets from the Cortex XSIAM, ensure:
 
 * An active Jira or ServiceNow instance is connected and authenticated within your tenant settings. Follow these steps to activate [Issue Syncing](../../detect-investigate-and-respond-to-threats/investigation-and-response/investigate-issues/issue-syncing).
 
@@ -37,7 +37,7 @@ Once created, SaaS Security establishes a bi-directional reference linking the s
 
 You can track remediation progress directly from the SaaS interface:
 
-* Navigate to the targeted Issue and choose War Room to view the highlighted ticket reference. To track remediation progress, click on the ticket to open the issue directly in Jira, and Service Now.
+* Navigate to the targeted Issue and choose **War Room** to view the highlighted ticket reference. To track remediation progress, click on the ticket to open the issue directly in Jira, and Service Now.
 
 ***
 

@@ -50,6 +50,43 @@ Example
 
 <details>
 
+<summary>Examples for double quotes usage</summary>
+
+1\. Double quotes (`"*test"`): Matches strings containing the specified sequence, such as `adam.testadam`, where `test` appears within the string.\
+Example:
+
+
+
+```
+string = adam.testadam
+operator = "*test"
+expected value = adam.testadam
+```
+
+2\. Triple quotes (`"""*test"""`): Uses wildcard matching, allowing the specified pattern to match a portion of the string.
+
+Example:
+
+```
+string = adam.testadam
+operator = """*test"""
+expected value = adam.test
+```
+
+3\. Wildcards on both sides (`"""*test*"""`): Matches a string containing `test`, with any characters allowed before and after it.
+
+Example:
+
+```
+string = adam.testadam
+operator = """*test*"""
+expected value = adam.test.adam
+```
+
+</details>
+
+<details>
+
 <summary>Query example using alter</summary>
 
 When using the `alter` stage, you can use both single (`"<text>"`) and triple (`"""<text>"""`) double quotes when specifying string values. The difference lies in how special characters and pattern matching are interpreted.
