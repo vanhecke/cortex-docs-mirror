@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-26",
+  "sha": "af1b423f7e0dcdc5d98655326b2db5e81d9920b5",
+  "committed_at": "2026-10-26T21:44:50+02:00",
+  "packs": [
+    {
+      "name": "ApiModules",
+      "insertions": 1030,
+      "deletions": 90
+    },
+    {
+      "name": "AtlassianCloudMCP",
+      "insertions": 22,
+      "deletions": 10
+    },
+    {
+      "name": "CloudflareMCP",
+      "insertions": 23,
+      "deletions": 11
+    },
+    {
+      "name": "CortexDataLake",
+      "insertions": 19,
+      "deletions": 5
+    },
+    {
+      "name": "GenericMCP",
+      "insertions": 24,
+      "deletions": 12
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 9,
+      "deletions": 3
+    },
+    {
+      "name": "ServiceNowMCP",
+      "insertions": 20,
+      "deletions": 9
+    },
+    {
+      "name": "Zendesk",
+      "insertions": 215,
+      "deletions": 90
+    }
+  ],
+  "commits": [
+    {
+      "sha": "a4462702aca25b15607dc7a699728e4d99f7a9f7",
+      "subject": "MCPApiModule | Align with MCP 2026-07-28 spec (#46223)"
+    },
+    {
+      "sha": "5a7631fe1e55ed1581cc5ebe3e732dd73f889d10",
+      "subject": "update pan-os-platform-get-jobs target argument (#46385)"
+    },
+    {
+      "sha": "e94e67bef02409df0c60ef214ff37a624cd37a1a",
+      "subject": "SLS - Clarify Constraints (#46367)"
+    },
+    {
+      "sha": "af1b423f7e0dcdc5d98655326b2db5e81d9920b5",
+      "subject": "ZENDESK : create or update ticket with attachements (#46386)"
+    }
+  ]
+}
