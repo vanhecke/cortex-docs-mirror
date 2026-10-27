@@ -1,0 +1,64 @@
+{
+  "date": "2026-10-26",
+  "source": "docs",
+  "sha": "8c89169839f8062c4ab3229119c163240df421e0",
+  "headline": "50 SaaS onboarding pages removed in favour of the connector reference; Microsoft Purview DLP page added",
+  "summary_md": "- **SaaS Security was flattened**: all 50 per-application onboarding pages were deleted, and both parent pages now send readers to *Vendor specific data sources and connectors* instead. XSIAM's page count drops 2,281 → 2,236.\n- Five SaaS pages were **retitled**, including the section root (*Cortex Cloud SaaS Security* → *Cloud SaaS Security*) and *SaaS AI Agent Security* → *SaaS AI Security*.\n- Both SaaS setup pages now name **Cortex XSIAM Premium** as the first qualifying licence where they named Cortex XSIAM, and each lost its onboarding/administration link rows.\n- Two new pages: a **Microsoft Security** connector for Purview DLP policy discovery (beta), and a guide to the **playbook automation XQL datasets**.\n- Outside SaaS, only wording: an ASM sentence trimmed and new double-quote examples in the XQL string reference.",
+  "highlights": [
+    {
+      "title": "Every per-application SaaS onboarding page was deleted",
+      "detail": "42 \"Onboard <app>\" pages under Connect a SaaS application and 8 under Onboard SaaS AI Agents are gone, and the link tables that pointed at them were replaced by a single link to the vendor-specific connector reference.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-saas-security/connect-a-saas-application",
+        "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents"
+      ]
+    },
+    {
+      "title": "New Microsoft Security connector page documents Purview DLP policy discovery",
+      "detail": "Marked beta; it specifies the generated PowerShell script's seven read-only Graph and Office 365 permissions, the Compliance Data Administrator role it assigns, a 12-hour re-scan, 30-day retention after disabling, and a client secret that starts at a 24-month lifetime and falls back to 12, 6 or 3 months.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-security"]
+    },
+    {
+      "title": "SaaS Security's licence prerequisite now reads Cortex XSIAM Premium",
+      "detail": "On both setup pages the first entry in the required-licence list changed from Cortex XSIAM to Cortex XSIAM Premium.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-saas-security/setup-saas-security",
+        "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/setup-saas-security-for-aispm"
+      ]
+    },
+    {
+      "title": "New page on monitoring playbook automations with XQL datasets",
+      "detail": "Documents the playbook_runs, playbook_tasks and scripts_and_commands_metrics datasets field by field, and notes that Playground and debug-mode executions are excluded and that the error and errors fields are deprecated.",
+      "paths": ["xsiam/configure-cortex-xsiam/automations/playbooks/monitor-and-troubleshoot-playbook-automations-with-xql-datasets"]
+    },
+    {
+      "title": "Five SaaS page titles changed, so existing bookmarks and links shift",
+      "detail": "Cortex Cloud SaaS Security → Cloud SaaS Security, SaaS AI Agent Security → SaaS AI Security, Onboard SaaS AI Agents → Connect SaaS AI, Manage SaaS AI Agents → Manage SaaS AI, and SaaS Security Overview → SaaS Security Overview dashboard; the paths themselves are unchanged.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-saas-security",
+        "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security"
+      ]
+    },
+    {
+      "title": "XQL string reference gained worked examples for double-quote matching",
+      "detail": "A new collapsible contrasts \"*test\", \"\"\"*test\"\"\" and \"\"\"*test*\"\"\" against the same input string and gives the expected value for each.",
+      "paths": ["xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/understanding-string-manipulation-in-xql"]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-security": "New connector page for Microsoft Purview DLP policy discovery, including the exact Entra ID permissions the setup script grants.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/monitor-and-troubleshoot-playbook-automations-with-xql-datasets": "New page covering the playbook_runs, playbook_tasks and scripts_and_commands_metrics datasets and their fields.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/connect-a-saas-application": "The 50-row table of per-application instructions is replaced by one link to the vendor-specific connector reference.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/onboard-saas-ai-agents": "Retitled Connect SaaS AI; the eight AI platforms are now an unlinked list pointing at the connector reference.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/setup-saas-security": "Licence list now names Cortex XSIAM Premium, and the Configure SaaS Security row was removed.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/setup-saas-security-for-aispm": "Licence list now names Cortex XSIAM Premium; the Onboard SaaS Agents and Administration rows were removed.",
+    "xsiam/cloud-security/cortex-cloud-saas-security": "Retitled Cloud SaaS Security; the intro is rewritten around five named components and loses two framing paragraphs.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security": "Retitled SaaS AI Security; the Supported Agent Platforms section was removed entirely.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/saas-security-overview": "Retitled SaaS Security Overview dashboard.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/manage-saas-ai-agents": "Retitled Manage SaaS AI.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/understanding-string-manipulation-in-xql": "Adds three worked examples showing how double and triple quotes differ in wildcard matching.",
+    "xsiam/detect-investigate-and-respond-to-threats/attack-surface-management/get-started-with-attack-surface-management": "Wording only: the Dashboards & Reports bullet no longer mentions identifying business units."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
