@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-26",
+  "source": "content",
+  "sha": "9820904adc3cb7f440be86b2366553248b84ced1",
+  "headline": "MCPApiModule aligned with the MCP 2026-07-28 spec; Zendesk gains ticket attachments",
+  "summary_md": "- **ApiModules** is the bulk of the day at 1,030 insertions against 90 deletions, bringing MCPApiModule in line with the MCP 2026-07-28 specification.\n- The four MCP integration packs — **AtlassianCloudMCP**, **CloudflareMCP**, **GenericMCP** and **ServiceNowMCP** — each moved by about twenty lines alongside that shared module.\n- **Zendesk** can now create or update a ticket with attachments (+215/-90).\n- **PAN-OS** changed the `target` argument of `pan-os-platform-get-jobs`.\n- **CortexDataLake** clarifies the Strata Logging Service constraints.",
+  "highlights": [
+    {
+      "title": "MCPApiModule aligned with the MCP 2026-07-28 specification",
+      "detail": "Upstream #46223 is the day's dominant change at 1,030 insertions against 90 deletions, and it lands in the shared module every MCP integration builds on.",
+      "paths": ["Packs/ApiModules"]
+    },
+    {
+      "title": "Four MCP integration packs moved with the shared module",
+      "detail": "AtlassianCloudMCP, CloudflareMCP, GenericMCP and ServiceNowMCP each changed by roughly twenty insertions and ten deletions, the uniform size of a module bump rather than per-integration work.",
+      "paths": ["Packs/AtlassianCloudMCP", "Packs/CloudflareMCP", "Packs/GenericMCP", "Packs/ServiceNowMCP"]
+    },
+    {
+      "title": "Zendesk can create or update a ticket with attachments",
+      "detail": "Upstream #46386 adds attachment handling to ticket creation and update, the second-largest pack change of the day at 215 insertions against 90 deletions.",
+      "paths": ["Packs/Zendesk"]
+    },
+    {
+      "title": "PAN-OS changed the target argument of pan-os-platform-get-jobs",
+      "detail": "Upstream #46385, nine insertions against three — small, but it is a command argument, so existing playbooks that pass it are worth a check.",
+      "paths": ["Packs/PAN-OS"]
+    }
+  ],
+  "items": {
+    "Packs/ApiModules": "MCPApiModule aligned with the MCP 2026-07-28 spec, upstream #46223 (+1,030/-90) — the day's dominant change.",
+    "Packs/Zendesk": "Ticket creation and update can now carry attachments, upstream #46386 (+215/-90).",
+    "Packs/GenericMCP": "Moved with the MCPApiModule spec alignment (+24/-12).",
+    "Packs/CloudflareMCP": "Moved with the MCPApiModule spec alignment (+23/-11).",
+    "Packs/AtlassianCloudMCP": "Moved with the MCPApiModule spec alignment (+22/-10).",
+    "Packs/ServiceNowMCP": "Moved with the MCPApiModule spec alignment (+20/-9).",
+    "Packs/CortexDataLake": "Clarifies the Strata Logging Service constraints, upstream #46367 (+19/-5).",
+    "Packs/PAN-OS": "Updates the target argument of pan-os-platform-get-jobs, upstream #46385 (+9/-3)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
