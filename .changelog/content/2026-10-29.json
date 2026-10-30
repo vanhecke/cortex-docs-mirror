@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-29",
+  "source": "content",
+  "sha": "cd1972c512174b6904c4e78349f3ed9630d6bc4f",
+  "headline": "Microsoft Graph Security gains mirroring; SailPoint IdentityNow pagination loop fixed",
+  "summary_md": "- **MicrosoftGraphSecurity** is almost the entire day at 5,824 insertions against 67 deletions, adding mirroring to the integration.\n- **SailPointIdentityNow** fixes a loop that failed to break when a whole page of results was duplicated (+557/-20).\n- **XSOARmirroring** implements multipart file upload for incident entries (+54/-2).\n- **CSCDomainManager** is a single-line README rewording.\n- Four packs moved in total, two of them on mirroring.",
+  "highlights": [
+    {
+      "title": "Microsoft Graph Security gains mirroring",
+      "detail": "Upstream #46350 at 5,824 insertions against 67 deletions — a ratio that marks new capability rather than a revision of what was there.",
+      "paths": ["Packs/MicrosoftGraphSecurity"]
+    },
+    {
+      "title": "SailPoint IdentityNow no longer loops on a duplicated page",
+      "detail": "Upstream #46331 (+557/-20) fixes a loop that failed to break when a whole page of results came back duplicated.",
+      "paths": ["Packs/SailPointIdentityNow"]
+    },
+    {
+      "title": "XSOAR mirroring uploads incident entry files as multipart",
+      "detail": "Upstream #46410 (+54/-2), carrying fix XSUP-79801, changes how entries attach files during mirroring.",
+      "paths": ["Packs/XSOARmirroring"]
+    }
+  ],
+  "items": {
+    "Packs/MicrosoftGraphSecurity": "Adds mirroring to the integration, upstream #46350 (+5,824/-67) — the day's dominant change.",
+    "Packs/SailPointIdentityNow": "Fixes a loop that did not break when a whole page of paginated results was duplicated, upstream #46331 (+557/-20).",
+    "Packs/XSOARmirroring": "Implements multipart file upload for incident entries, fix XSUP-79801, upstream #46410 (+54/-2).",
+    "Packs/CSCDomainManager": "Rewords the \"What does this pack do?\" section of the pack README, upstream #46391 and #46413 (+1/-1)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
