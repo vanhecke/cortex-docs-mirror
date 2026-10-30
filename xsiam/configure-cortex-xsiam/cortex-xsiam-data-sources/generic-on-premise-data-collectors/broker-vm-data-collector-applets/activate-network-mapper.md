@@ -5,12 +5,10 @@ description: Configure the Network Mapper applet for Cortex XSIAM.
 # Activate Network Mapper
 
 {% hint style="info" %}
-This feature is included with a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM license that includes endpoints or Cortex Cloud Runtime Security.
+This feature is included with an Enterprise Runtime Security, Cortex XSIAM Enterprise, Cortex XSIAM Premium, or Cloud Runtime Security license.
 {% endhint %}
 
 {% hint style="warning" %}
-### Prerequisite
-
 After you have configured and registered your Broker VM, you can choose to activate the Network Mapper application.
 {% endhint %}
 
@@ -50,8 +48,8 @@ The Network Mapper allows you to scan your network to detect and identify unmana
     **Resources**: Displays the amount of CPU, Memory, and Disk space the applet is using.
 6.  Manage the Network Mapper.
 
-    After the network mapper has been activated, left-click the **Network Mapper** connection in the **APPS** column to display the Network Mapper settings, and select:
+    After the Network Mapper has been activated, left-click the **Network Mapper** connection in the **APPS** column to display the Network Mapper settings, and select:
 
-    * **Configure** to redefine the network mapper configurations.
+    * **Configure** to redefine the Network Mapper configurations.
     * **Scan Now** to initiate a scan.
     * **Deactivate** to disable the network mapper.

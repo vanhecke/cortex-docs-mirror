@@ -128,6 +128,6 @@ For DEB/RPM engines, Python (including 3.x) and the containerization platform (D
     If you want to add the engine to a new group, click **Add to new group** from the list.
 
     When the engine is in the load-balancing group, it cannot be used as an individual engine and does not appear when configuring an engine from the list.
-7. (Optional) After installing the engine, you may want to set up a proxy, set up Docker hardening, configure the number of workers for the engine, or perform other related engine configurations. For more information, see [Configure Engines](configure-engines). You can also configure an integration instance to run on the engine you created.
+7. (Optional) After installing the engine, you may want to set up a proxy, set up Docker hardening, or perform other related engine configurations. For more information, see [Configure Engines](configure-engines). You can also configure an integration instance to run on the engine you created.
 
 </details>

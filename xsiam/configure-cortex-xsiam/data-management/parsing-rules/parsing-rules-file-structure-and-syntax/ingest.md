@@ -24,7 +24,7 @@ An `INGEST` section is used to define the resulting dataset. The `COLLECT`, `CON
   * `drop` can only appear last in a statement. No other XQLp rules can follow.
 *   `INGEST` sections take parameters, and not names as `RULE` sections use, where some are mandatory and others optional.
 
-    ```programlisting
+    ```sql
     [ingest:vendor=<vendor>, product=<product>, target_dataset=<dataset>, no_hit=<keep\drop>, ingestnull=<true\false>]
     filter raw_log not contains "issue";
     ```
@@ -41,7 +41,7 @@ The parameter descriptions are explained in the following table:
 
 Each statement represents a different Parsing Rule in the same group as depicted in the following example:
 
-```programlisting
+```sql
 [CONST]
 DEVICE_NAME = "ngfw"; 
 [rule:use_two_rules]
@@ -62,7 +62,7 @@ This generates 1 group of 2 Parsing Rules for panw/ngfw, where all the ingested 
 
 The following represents the syntax for the rules:
 
-```programlisting
+```sql
 Rule #1:
 filter log_type="traffic" | alter url = json_extract(_raw_log, "$.url"); 
 Rule #2:
@@ -84,9 +84,7 @@ A few more points to keep in mind when writing `INGEST` sections:
 * Since section order is unimportant, you do not have to declare a `RULE` or a `CONST` before using it in an `INGEST` section.
 *   You can have multiple `INGEST` sections with the same `vendor`, `product`, `dataset` , and `no_hit` values. Yet, this can lead to unexpected results. Consider the following example:
 
-    Example 36.
-
-    ```programlisting
+    ```sql
     [ingest:vendor=panw, product=ngfw, tartget_dataset=panw_ngfw_ds, no_hit=keep]
     filter raw_log not contains "issue"; 
     [ingest:vendor=panw, product=ngfw, target_dataset=panw_ngfw_ds, no_hit=keep]
@@ -101,7 +99,7 @@ A few more points to keep in mind when writing `INGEST` sections:
 * You can override the default raw dataset in `INGEST` sections. For more information, see [Parsing Rules Raw Dataset](../parsing-rules-raw-dataset).
 *   Cortex XSIAM supports configuring case sensitivity in Parsing Rules only within the `INGEST` section using the following configuration stage:
 
-    ```programlisting
+    ```sql
     config case_sensitive = true | false
     ```
 *   You can add a single tag or list of tags to the ingested data as part of the ingestion flow that you can easily query. You can add tags as part of the `INGEST` section or use both the `INGEST` and `RULE` sections.
@@ -114,41 +112,39 @@ A few more points to keep in mind when writing `INGEST` sections:
 
         Adding a single tag:
 
-        ```programlisting
+        ```sql
         [INGEST:vendor="MSFT", product="Azure AD Audit", target_dataset="msft_ad_audit_tagging", no_hit=drop, ingestnull = false ]
         tag add "New Event"
         ```
 
         Adding a list of tags:
 
-        ```programlisting
+        ```sql
         [INGEST:vendor="MSFT", product="Azure AD Audit", target_dataset="msft_ad_audit_tagging", no_hit=drop, ingestnull = false ]
         tag add "New Event1", "New Event2", "New Event3"
         ```
     *   `INGEST` and `RULE` sections:
 
-        Example 38.
-
         Adding a single tag:
 
-        ```programlisting
+        ```sql
         [INGEST:vendor="Check Point", product="Anti Malware", target_dataset="malware_test", no_hit= drop  , ingestnull = true ]
         alter xx = call new_tag_rule; 
         ```
 
-        ```programlisting
+        ```sql
         [RULE:new_tag_rule]
         tag add "test";
         ```
 
         Adding a list of tags:
 
-        ```programlisting
+        ```sql
         [INGEST:vendor="Check Point", product="Anti Malware", target_dataset="malware_test", no_hit= drop  , ingestnull = true ]
         alter xx = call new_tag_rule; 
         ```
 
-        ```programlisting
+        ```sql
         [RULE:new_tag_rule]
         tag add  "test1", "test2", "test3";
         ```

@@ -28,8 +28,6 @@ Cortex XSIAM supports the following Elasticsearch Filebeat versions with the ope
 Cortex XSIAM supports the input types and modules available in Elasticsearch Filebeat.
 
 {% hint style="info" %}
-**Note**
-
 Fileset validation is enforced. You must enable at least one fileset in the module, because filesets are disabled by default.
 {% endhint %}
 

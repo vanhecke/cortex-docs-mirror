@@ -8,7 +8,9 @@ description: >-
 
 ### What is Cloud SaaS Security?
 
-Modern security teams have to contend with the difficult task of managing the proliferation of both sanctioned and unsanctioned Software-as-a-Service (SaaS) applications, while ensuring consistent cloud compliance and mitigating risks to critical information and users.\
+Modern security teams have to contend with the difficult task of managing the proliferation of both sanctioned and unsanctioned Software-as-a-Service (SaaS) applications, while ensuring consistent cloud compliance and mitigating risks to critical information and users.
+
+SaaS Security helps you identify the SaaS apps and AI agents currently deployed in your cloud environment, manage their configuration, review access permissions, while ensuring regulatory compliance.\
 \
 SaaS Security offers a robust framework that:
 

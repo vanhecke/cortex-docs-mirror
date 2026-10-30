@@ -52,32 +52,32 @@ You can manually sync existing issues with external applications.
 2. Under **Quick Actions**, select the action you want to configure, such as **Create Jira Ticket** or **Create ServiceNow Ticket**.
 3.  Define the required ticket parameters.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Using issue fields as variables is not currently supported.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Using issue fields as variables is not currently supported.</p></div>
 4.  Under **Using**, select the name of the instance to execute the command.
 
-    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><h3>Warning</h3><p>If you leave this field blank, all configured instances will be used.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>If you leave this field blank, all configured instances will be used.</p></div>
 5. Under **Sync Configuration**, the following options are displayed, depending on your selection:
-   * **Link to issue:** select this option if you want the issue to be linked to the created ticket. You must check this option if you want to sync the issue with the ticket.
-   * **Sync Direction:** select the syncing configuration:
+   * **Link to issue:** select this option if you want the issue to be linked to the created ticket. You must check this option to sync the issue with the ticket.
+   * **Sync Direction:** Select the syncing configuration:
      * **Inbound:** Sync changes from the external ticket with the Cortex XSIAM issue.
      * **Outbound:** Sync changes from the Cortex XSIAM issue with the external ticket.
      * **Bi-directional:** Sync changes in both directions.
-     * **None:** Do not sync changes between the Cortex XSIAM issue with the external ticket. If you select this option, the tickets are still linked, but changes are not synced. You can update this option at any time to start syncing.
+     * **None:** Do not sync changes between the Cortex XSIAM issue and the external ticket. If you select this option, the tickets are still linked, but changes are not synced. You can update this option at any time to start syncing.
 6.  Define the inbound and/or outbound sync profiles.
 
-    Depending on the selected option, select sync profiles that define field mapping between the issue and the external ticket. You can use the default sync profiles or you can create custom profiles. For more information about sync profiles, see [Create a sync profile](../../../configure-cortex-xsiam/customize-cases-and-issues/create-a-sync-profile).
+    Depending on the selected option, select sync profiles that define field mapping between the issue and the external ticket. You can use the default sync profiles, or you can create custom profiles. For more information about sync profiles, see [Create a sync profile](../../../configure-cortex-xsiam/customize-cases-and-issues/create-a-sync-profile).
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>You can only define a single inbound profile. If you change the inbound sync profile the current profile is overwritten.</p><p>You can define multiple outbound profiles; one issue can update multiple tickets.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>You can only define a single inbound profile. If you change the inbound sync profile, the current profile is overwritten.</p><p>You can define multiple outbound profiles; one issue can update multiple tickets.</p></div>
 7.  Click **OK**.
 
-    After ticket creation, the ticket number is shown in the Issue card. Click on the ticket number to see details about the created ticket and syncing configuration. In addition, the execution is recorded in the **War Room** tab. If there is a error in the requested action, you can see details in the audit.
+    After ticket creation, the ticket number is shown in the Issue card. Click on the ticket number to see details about the created ticket and syncing configuration. In addition, the execution is recorded in the **War Room** tab. If there is an error in the requested action, you can see details in the audit.
 8. View or edit the syncing configuration. For more information, see **View, update, or resolve a ticket** below.
 
 #### Example
 
 The following example shows an automation run on an issue to create a ServiceNow ticket that is synced in an outbound flow with the ticket.
 
-![Outbound\_SNOW\_sync\_example.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-90168a95212d19d43da2c09e433db653f24a324e%2F035920bfaf9907d48b6df51c3e797e6cd0c85e9b663ef1b21da97c49e48caf6a.png?alt=media)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-90168a95212d19d43da2c09e433db653f24a324e%2F035920bfaf9907d48b6df51c3e797e6cd0c85e9b663ef1b21da97c49e48caf6a.png?alt=media)
 
 ### Create an automation rule for syncing issues with external tickets
 
@@ -97,10 +97,10 @@ You can set up automation rules that create external tickets when certain issues
 6. Under THEN select the desired automation, such as **Create Jira Ticket** and complete the following fields:
    1.  Define the required ticket parameters.
 
-       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Using issue fields as variables is not currently supported.</p></div>
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Using issue fields as variables is not currently supported.</p></div>
    2.  Under **Using**, select the name of the instance to execute the command.
 
-       <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><h3>Warning</h3><p>If you leave this field blank, all configured instances will be used.</p></div>
+       <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>If you leave this field blank, all configured instances will be used.</p></div>
    3. Under **Sync Configuration**, the following options are displayed, depending on your selection:
       * **Link to issue:** select this option if you want the issue to be linked to the created ticket. You must check this option if you want to sync the issue with the ticket.
       * **Sync Direction:** select the syncing configuration:
@@ -112,7 +112,7 @@ You can set up automation rules that create external tickets when certain issues
 
           Depending on the selected option, select sync profiles that define field mapping between the issue and the external ticket. You can use the default sync profiles or you can create custom profiles. For more information about sync profiles, see [Create a sync profile](../../../configure-cortex-xsiam/customize-cases-and-issues/create-a-sync-profile).
 
-          <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>You can only define a single inbound profile. If you change the inbound sync profile the current profile is overwritten.</p><p>You can define multiple outbound profiles; one issue can update multiple tickets.</p></div>
+          <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>You can only define a single inbound profile. If you change the inbound sync profile the current profile is overwritten.</p><p>You can define multiple outbound profiles; one issue can update multiple tickets.</p></div>
    4.  Click **OK**.
 
        If a ticket is created, the ticket number is shown in the Issue card. You can click on the ticket number to see details about the created ticket and syncing configuration. In addition, the execution is recorded in the **War Room** tab. If there is a error in the requested action, you can see details in the audit.
@@ -124,11 +124,11 @@ You can set up automation rules that create external tickets when certain issues
 
 The following example shows an automation rule that creates a Jira ticket with bi-directional syncing when a Critical Posture issue is triggered.
 
-![issue\_sync\_automation\_rule.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ab3b53f00a7a427eba42053ab50649351d9827f1%2Fd04f2e1b404cf393f108881c193d2174b737320070ba626d17641a987ef595b4.png?alt=media)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ab3b53f00a7a427eba42053ab50649351d9827f1%2Fd04f2e1b404cf393f108881c193d2174b737320070ba626d17641a987ef595b4.png?alt=media)
 
 ### View, update, or resolve a ticket
 
-Once you have set up ticket syncing, you can view, update and resolve the issue and external ticket as required The changes are reflected according to the defined syncing configuration.
+Once you have set up ticket syncing, you can view, update, and resolve the issue and external ticket as required. The changes are reflected according to the defined syncing configuration.
 
 1.  To open the ticket details, in the **Overview** section of the issue card, click on the external ticket number.
 
@@ -138,10 +138,10 @@ Once you have set up ticket syncing, you can view, update and resolve the issue 
 
     The updates are logged in the ticket history.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><ul><li>The inbound syncing flow runs every two minutes, and the outbound syncing flow runs every five minutes.</li><li>In a bi-directional set-up, if the same field is updated in both tickets, the most recently updated value is used.</li><li>In the external ticket, the logged history shows updates to the ticket. The user name that is logged with the history reflects the user token of the user who configured the data source.</li></ul></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><ul><li>The inbound syncing flow runs every two minutes, and the outbound syncing flow runs every five minutes.</li><li>In a bi-directional setup, if the same field is updated in both tickets, the most recently updated value is used.</li><li>In the external ticket, the logged history shows updates to the ticket. The username that is logged with the history reflects the user token of the user who configured the data source.</li></ul></div>
 4.  Resolve the ticket.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>After an issue is resolved, ticket syncing remains active for up-to seven days. Therefore, you still update, change, or reopen the issue or external ticket and the tickets will continue to sync.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>After an issue is resolved, ticket syncing remains active for up to seven days. Therefore, if you still update, change, or reopen the issue or external ticket, the tickets will continue to sync.</p></div>
 
 ### Edit or disable ticket syncing
 
@@ -153,14 +153,14 @@ You can change the syncing configuration between a ticket and an issue from the 
 2. Click on the settings icon.
 3.  Under **Sync Configuration**, change the syncing configuration as required.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>If you change the selected inbound sync profile, the original sync profile is immediately overwritten.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If you change the selected inbound sync profile, the original sync profile is immediately overwritten.</p></div>
 4. To disable ticket syncing, take one of the following actions:
    *   To pause ticket syncing, set the **Sync Direction** value to **None**.
 
        This temporarily stops the tickets from syncing, but the tickets are still linked. You can update the syncing configuration at any time to resume ticket syncing.
    *   To unlink the tickets, uncheck **Link to issue**.
 
-       This action is not reversable.
+       This action is not reversible.
 5. Click **Save**.
 
 ### Limitations of issue mirroring

@@ -28,10 +28,6 @@ All parsing errors and Cortex Data Model (XDM) errors are saved to a dataset cal
 Some errors can only be found after the applicable logs are collected in Cortex XSIAM.
 {% endhint %}
 
-<details>
-
-<summary>Read more...</summary>
-
 | Field                            | Description                                                                                                                                                                                                                                                                                                                                                                                                                    | Source                       |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------- |
 | \_BROKER\_DEVICE\_ID             | Displays the ID of the Broker VM associated to the log that triggered this error.                                                                                                                                                                                                                                                                                                                                              | Log Metadata                 |
@@ -65,5 +61,3 @@ Some errors can only be found after the applicable logs are collected in Cortex 
 | XDRC\_IP                         | Displays the IP address of the XDR Collector associated to the log that triggered this error.                                                                                                                                                                                                                                                                                                                                  | Log Metadata                 |
 | XDRC\_NAME                       | Displays the name of the XDR Collector associated to the log that triggered this error.                                                                                                                                                                                                                                                                                                                                        | Log Metadata                 |
 | XQL\_TEXT                        | Displays the specific section of the rule related to the error generated.                                                                                                                                                                                                                                                                                                                                                      | Parsing Rule                 |
-
-</details>

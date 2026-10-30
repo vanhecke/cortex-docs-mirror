@@ -19,31 +19,9 @@ Deploy the Cortex Advanced Email Security module to collect data from your organ
 1. From **Settings** → **Cortex XSIAM License**, select **Cortex Advanced Email Security Module**, and click **Enable**.
 2. Configure the Microsoft 365 email collector. For more information, see [Ingest logs and data from Microsoft 365](../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365-email/ingest-logs-and-data-from-microsoft-365).
 
-### Configure Quick Actions
+### Automate remediation
 
-Define remediation actions to be run for the email security issues.
-
-{% hint style="info" %}
-### Notice
-
-To configure a quick action, you must first create an application in Microsoft O365.
-{% endhint %}
-
-To configure each set of actions, do the following:
-
-1.  Go to **Marketplace** and select the content pack that corresponds to the action(s) you want to add.
-
-    | Quick action                             | Content pack              | Integration                                        |
-    | ---------------------------------------- | ------------------------- | -------------------------------------------------- |
-    | <p>Block Sender</p><p>Unblock Sender</p> | Microsoft Exchange Online | EWS Extension Online Powershell v3                 |
-    | <p>Delete Email</p><p>Undelete Email</p> | Microsoft Exchange Online | O365 - Security And Compliance - Content Search v2 |
-    | Send Email to Recipients - Office 365    | Microsoft Graph Mail      | Microsoft Graph Mail Single User                   |
-2. Select the integration.
-3. Select **Add Instance**.
-4. Configure the connection using the credentials from Microsoft O365.
-5. **Test** the connection, and then **Save**.
-
-After you onboard your domains and configure the quick actions, Cortex XSIAM manages your protected domains in **Modules** → **Email Security** → **Email Security Configuration**.
+Configure policy-driven response rules to automatically remediate email threats. Customize out-of-the-box templates or define rule conditions, actions, and user scope in **Modules** → **Email Security** → **Remediation** → **Rules**. Monitor initiated remediation actions in **Modules** → **Email Security** → **Remediation** → **Action Center**. To read more about remediation automation, see [Automate remediation for the Cortex Advanced Email Security module](automate-remediation-for-the-cortex-advanced-email-security-module).
 
 ### Configure the Cortex Advanced Email Security module
 

@@ -7,7 +7,7 @@ description: Extend default rule logic in Cortex XSIAM Parsing Rules.
 {% hint style="warning" %}
 ### Prerequisite
 
-Parsing Rules requires **View/Edit** RBAC permissions for **Data Management** (under **Configurations** → **Data Management**), which are the same permissions required for Dataset Management, Data Model Rules, and Event Forwarding.
+Parsing Rules require **View/Edit** RBAC permissions for **Data Management** (under **Configurations** → **Data Management**), which are the same permissions required for Dataset Management, Data Model Rules, and Event Forwarding.
 {% endhint %}
 
 An `EXTEND` section is used to chain your Parsing Rules logic to extend your existing default `RULE` sections, which are added by a Content Package you installed from [Marketplace](../../../marketplace). While optional to configure, an `EXTEND` section runs immediately after the default `RULE` section that it extends, and enables data manipulation without overriding or interfering with the existing vendor Parsing Rules. For more information on the `RULE` section in Parsing Rules, see [RULE](rule).
@@ -15,8 +15,6 @@ An `EXTEND` section is used to chain your Parsing Rules logic to extend your exi
 `EXTEND` syntax is derived from Cortex Query Language (XQL) with a few modifications as explained in the [Parsing Rules file structure and syntax]() section. You can have multiple XQL statements, separated by a semicolon (;). Each statement creates a different extension.
 
 {% hint style="info" %}
-### Note
-
 For more information on the XQL syntax, see [Get started with XQL](../../../../reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql).
 {% endhint %}
 
@@ -33,7 +31,7 @@ A few more points to keep in mind when writing `EXTEND` sections:
 
     Default Rules:
 
-    ```programlisting
+    ```sql
     [RULE:parse_ngfw_hipmatch content_id = "IronNet"]
     alter _time = time_generated
     | call extract_common_ngfw_fields
@@ -43,7 +41,7 @@ A few more points to keep in mind when writing `EXTEND` sections:
 
     User Defined Rules:
 
-    ```programlisting
+    ```sql
     [EXTEND:parse_ngfw_hipmatch content_id = "IronNet"]
     alter source = json_extract_scalar(source, "$.string")
     | filter __firewall_type = "firewall.hipmatch";
@@ -51,7 +49,7 @@ A few more points to keep in mind when writing `EXTEND` sections:
 
     When this rule is run, the default `RULE` section runs, and is immediately followed by the `EXTEND` section. This is equivalent to running one single `RULE` section as follows:
 
-    ```programlisting
+    ```sql
     [RULE:parse_ngfw_hipmatch content_id = "IronNet"]
     alter _time = time_generated
     | call extract_common_ngfw_fields

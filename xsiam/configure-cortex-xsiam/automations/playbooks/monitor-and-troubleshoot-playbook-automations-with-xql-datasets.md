@@ -9,6 +9,8 @@ description: >-
 Cortex XSIAM provides centralized visibility into playbook executions and their automation logs. Use XQL datasets to monitor performance, investigate workflow failures, and analyze activity across playbooks, scripts, and commands.
 
 {% hint style="info" %}
+### Note
+
 The datasets do not include playbook executions in the Playground or in debug mode.
 {% endhint %}
 

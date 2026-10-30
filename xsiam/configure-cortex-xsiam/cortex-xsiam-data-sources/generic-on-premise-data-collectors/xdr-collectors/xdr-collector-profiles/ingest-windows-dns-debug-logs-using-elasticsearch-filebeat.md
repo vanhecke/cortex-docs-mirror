@@ -35,7 +35,7 @@ During configuration of an XDR Collector Windows Filebeat profile, you can confi
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>To avoid formatting issues in your <code>filebeat.yml</code> file, we recommend that you validate the syntax of the file.</p></div>
 
-    ```
+    ```yaml
     filebeat.inputs:
     - type: filestream
       enabled: true
@@ -50,7 +50,7 @@ During configuration of an XDR Collector Windows Filebeat profile, you can confi
 
     Example for detailed Windows DNS log collection:
 
-    ```
+    ```yaml
     filebeat.inputs:
     - type: log
       enabled: true

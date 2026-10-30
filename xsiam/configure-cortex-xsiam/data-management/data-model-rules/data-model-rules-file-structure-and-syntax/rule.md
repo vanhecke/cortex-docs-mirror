@@ -9,8 +9,6 @@ Rules are very similar to functions in modern programming languages. They are es
 `RULE` syntax is derived from XQL with a few modifications, as explained in the [Data Model Rules file structure and syntax]().
 
 {% hint style="info" %}
-### Note
-
 For more information on the XQL syntax, see the XQL Language Reference Guide.
 {% endhint %}
 
@@ -20,7 +18,7 @@ For more information on the XQL syntax, see the XQL Language Reference Guide.
 
 *   Rules are defined by `[rule:ruleName]` as shown in the following example:
 
-    ```programlisting
+    ```sql
     [RULE: common_ngfw_modeling]
     alter xdm.source.ipv4 = json_extract_scalar(actor, "$.client_ip")
     | alter xdm.network.ip_protocol = if(

@@ -13,8 +13,6 @@ In addition, Cortex XSIAM creates Collection health issues if connectivity disru
 ### **Troubleshoot collector errors in Cortex XSIAM**
 
 {% hint style="info" %}
-### Note
-
 For more information on troubleshooting data collector applet errors, see Troubleshoot Broker VM applet connectivity.
 {% endhint %}
 
@@ -34,7 +32,7 @@ Each status change of an instance is logged in the `collection_auditing` dataset
 
 This example searches for status changes on Strata IOT integrations:
 
-```programlisting
+```sql
 dataset = collection_auditing 
 |filter collector_type = "STRATA_IOT"
 ```
@@ -53,21 +51,21 @@ In this example, a correlation rule triggers a Collection issue if an integratio
 
 Example XQL:
 
-```programlisting
+```sql
 dataset = collection_auditing 
 |filter classification = "Warning" and collector_type = "STRATA_IOT"
 ```
 
 Additional fields to specify in the correlation rule:
 
-| Field             | Value                                                                                                                                                                                                                                                                                                                                              |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Time Schedule     | Hourly                                                                                                                                                                                                                                                                                                                                             |
-| Query time frame  | 1 Hour                                                                                                                                                                                                                                                                                                                                             |
-| Issue Suppression | Select **Enable issue suppression**.                                                                                                                                                                                                                                                                                                               |
-| Action            | Select **Generate issue**.                                                                                                                                                                                                                                                                                                                         |
-| Issue Domain      | Health                                                                                                                                                                                                                                                                                                                                             |
-| Severity          | Medium                                                                                                                                                                                                                                                                                                                                             |
-| Category          | <p>Collection</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>If an issue is triggered, the investigation options in the right-click menu of the <strong>Health Issues</strong> pages are context-specific. Make sure that you specify the relevant issue category.</p></div> |
+| Field             | Value                                                                                                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Time Schedule     | Hourly                                                                                                                                                                                                                        |
+| Query time frame  | 1 Hour                                                                                                                                                                                                                        |
+| Issue Suppression | Select **Enable issue suppression**.                                                                                                                                                                                          |
+| Action            | Select **Generate issue**.                                                                                                                                                                                                    |
+| Issue Domain      | Health                                                                                                                                                                                                                        |
+| Severity          | Medium                                                                                                                                                                                                                        |
+| Category          | <p>Collection</p><p>If an issue is triggered, the investigation options in the right-click menu of the <strong>Health Issues</strong> pages are context-specific. Make sure that you specify the relevant issue category.</p> |
 
 </details>

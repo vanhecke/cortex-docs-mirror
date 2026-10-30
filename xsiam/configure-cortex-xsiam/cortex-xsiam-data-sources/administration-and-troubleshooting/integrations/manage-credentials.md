@@ -7,17 +7,13 @@ description: Manage integration credentials securely in Cortex XSIAM.
 Credentials simplify and compartmentalize administrative tasks, and enable you to save login information without exposing usernames, passwords, certificates, and SSH keys. You can reuse credentials across multiple systems, for example, when using the same administrator password across multiple endpoints.
 
 {% hint style="warning" %}
-### Prerequisite
-
 To view the **Credentials** page and manage its content, your user role must have the following minimum permissions:
 
 * **Integrations**: View
 * **Data Sources**: View
 * **External Issue Mapping**: View
 
-Without these permissions, the **Credentials** page is hidden. Furthermore, if the **Credentials** permission itself is set to **None**, the page is hidden even if the above prerequisites are met. For more information, see [Credentials permissions](../../../../reference-and-developer-docs/role-based-access-control/configuration-permissions/credentials-permissions).
-
-<br>
+Without these permissions, the **Credentials** page is hidden. Also, if the **Credentials** permission itself is set to **None**, the page is hidden even if the above prerequisites are met. For more information, see [Credentials permissions](../../../../reference-and-developer-docs/role-based-access-control/configuration-permissions/credentials-permissions).
 {% endhint %}
 
 After you set up a credential, you can configure integration instances to use it instead of entering the name and password manually.
@@ -43,7 +39,7 @@ How to add credentials to an integration instance
 
        If there is more than one credential, select the relevant credential.
 
-       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>If your user role has the <strong>Credentials</strong> permission set to <strong>None</strong>, the <strong>Switch to credentials</strong> option is hidden. Instead, the message <strong>Credentials are locked by admin</strong> is displayed, and you cannot reference stored secrets. This restriction applies to both data sources and unified connectors.</p></div>
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If your user role has the <strong>Credentials</strong> permission set to <strong>None</strong>, the <strong>Switch to credentials</strong> option is hidden. Instead, the message <strong>Credentials are locked by admin</strong> is displayed, and you cannot reference stored secrets. This restriction applies to both data sources and unified connectors.</p></div>
    4. **Test** and **Save & Exit** the integration instance.
 
 ### **Configure an external credentials vault in Cortex XSIAM**

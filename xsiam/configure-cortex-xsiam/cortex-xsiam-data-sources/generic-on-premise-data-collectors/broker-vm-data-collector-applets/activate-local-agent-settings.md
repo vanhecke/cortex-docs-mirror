@@ -1,5 +1,7 @@
 ---
-description: Configure the Local Agent Settings applet for Cortex XSIAM.
+description: >-
+  Configure Cortex XSIAM Local Agent Settings on a Broker VM, including agent
+  proxy, content caching, requirements, and activation.
 ---
 
 # Activate Local Agent Settings
@@ -7,87 +9,68 @@ description: Configure the Local Agent Settings applet for Cortex XSIAM.
 {% hint style="info" %}
 **License**
 
-This feature is included with a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM license that includes endpoints or Cortex Cloud Runtime Security.
+This feature is included with Enterprise Runtime Security, Cortex XSIAM Enterprise, Cortex XSIAM Premium, or Cloud Runtime Security.
 {% endhint %}
 
 The Local Agent Settings applet on the Palo Alto Networks Broker VM enables you to:
 
-<details>
-
-<summary>Deploy the Broker VM proxy</summary>
-
-To deploy Cortex XSIAM in restricted networks where endpoints do not have a direct connection to the internet, setup the Broker VM to act as a proxy that routes all the traffic between the Cortex XSIAM management server and XDR agents/XDR Collectors via a centralized and controlled access point. This enables your agents and XDR Collectors to receive security policy updates, upgrades, and send logs and files to Cortex XSIAM without a direct internet connection. The Broker VM acts like a transparent proxy and doesn’t decrypt the secure connection between the server and the XDR agent/XDR Collectors, and hides the XDR agent’s/XDR Collector's original IP addresses. If your network topology includes SSL decryption in an upstream proxy/firewall, the Broker VM does not participate in the trust relationship as it is not initiating the connection to the server to be fully transparent.
+* Deploy the Broker VM proxy\
+  To deploy Cortex XSIAM in restricted networks where endpoints do not have a direct connection to the internet, set up the Broker VM to act as a proxy that routes all traffic between Cortex XSIAM and XDR agents/XDR Collectors via a centralized and controlled access point. This enables your agents and XDR Collectors to receive security policy updates, upgrades, and send logs and files to Cortex XSIAM without a direct internet connection.\
+  The Broker VM acts like a transparent proxy and doesn’t decrypt the secure connection between the server and the XDR agent/XDR Collectors, and hides the XDR agent’s/XDR Collector's original IP addresses.\
+  If your network topology includes SSL decryption in an upstream proxy/firewall, the Broker VM does not participate in the trust relationship, as it is not initiating the connection to the server to be fully transparent.
 
 {% hint style="info" %}
-**Note**
-
 When routing traffic through a Broker VM proxy that sits behind a firewall, you may experience intermittent agent disconnections if the firewall is configured to drop challenge ACK reset (RST) packets. For environments using a Palo Alto Networks Next-Generation Firewall (NGFW), see [this Knowledge Base article](https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000boBJCAY) for details on managing this behavior via the Allow Challenge Ack setting.
 {% endhint %}
 
-</details>
+* Enable broker caching\
+  To reduce your external network bandwidth loads, you can cache XDR agent installations, upgrades, and content updates on your Broker VM. Every 15 minutes, the Broker VM retrieves the latest installers and content files from Cortex XSIAM, downloading them only if they are not already stored locally. The Broker VM stores this content for 7 days and agent installers for up to 30 days from the agent's last request. If the files were not available on the Broker VM at the time of the request, the agent proceeds to download the files directly from the Cortex XSIAM server.
 
-<details>
+### Broker VM requirements for Local Agent Settings
 
-<summary>Enable broker caching</summary>
+Before you activate Local Agent Settings, review Broker VM requirements for agent proxy, content caching, certificates, fully qualified domain names (FQDNs), and network access.
 
-To reduce your external network bandwidth loads, you can cache XDR agent installations, upgrades, and content updates on your Cortex XSIAM Broker VM. Every 15 minutes, the Broker VM retrieves the latest installers and content files from Cortex XSIAM, downloading them only if they are not already stored locally. The Broker VM stores this content for 7 days and agent installers for up to 30 days from the agent's last request. If the files were not available on the Broker VM at the time of the ask, the agent proceeds to download the files directly from the Cortex XSIAM server.
-
-</details>
-
-<details>
-
-<summary>Requirements</summary>
-
-Before you activate the Local Agent Settings applet, verify the following prerequisites and limitations listed by the main features.
-
-**General**
+#### **General requirements**
 
 The Local Agent Settings applet on the Broker VM is capable of supporting:
 
-* Up to 28,000 agents for an Agent Proxy running on a Broker VM deployed prior to February 22, 2026.
+* Up to 28,000 agents for an Agent Proxy running on a Broker VM deployed before February 22, 2026.
 * Up to 50,000 agents for an Agent Proxy running on a Broker VM deployed after February 22, 2026.
 * Up to 10,000 agents for Content Caching.
 
-This is assuming a standard hardware setup with 2vCPU 8 GB memory.
+This assumes a standard hardware setup with 2 vCPU and 8 GB memory.
 
-**Agent Proxy**
+#### **Agent Proxy**
 
 * Supported with Traps agent version 5.0.9 and Traps agent version 6.1.2 and later releases.
 * Broker VM supports forwarding the XDR Collectors request URLs on all Broker VM versions.
-* Supported with all XDR Collector versions. Broker VMs can act as as a proxy for routing XDR Collector traffic to the Cortex XSIAM tenant. The Broker VM does not cache XDR Collector installers.
+* Supported with all XDR Collector versions.\
+  Broker VMs can act as a proxy for routing XDR Collector traffic to the Cortex XSIAM tenant. The Broker VM does not cache XDR Collector installers.
 * The Agent Proxy can also act as a proxy for other brokers. It supports all the data that brokers send to the server, including the logs they collect, using the Cortex Broker VM applets.
 
-**Agent Installer and Content Caching**
+#### **Agent Installer and Content Caching**
 
 * Supported with XDR agent version 7.4 and later releases and Broker VM 12.0 and later.
 * Requires a Broker VM with a minimum of an 8-core processor and increase the disk space allocated for data storage to 1024 GB to support caching for 10,000 agents. For more information, see Increase Broker VM storage allocated for data caching.
-* For the agent installer and content caching to work properly, you must configure different settings where the instructions differ depending on whether you are configuring a standalone Broker VM or High Availability (HA) cluster.
+* For the agent installer and content caching to work properly, you must configure different settings where the instructions differ depending on whether you are configuring a standalone Broker VM or High Availability (HA) cluster:
+  * **Standalone broker:**
+    * FQDN: A FQDN must be configured for the standalone broker as configured in your local DNS server. This is to ensure that XDR agents know who to access to receive agent installer and content caching data.
+    * SSL certificates: Ensure you upload strong cipher SHA256-based SSL certificates when you setup the Broker VM. For more information, see Set up and configure Broker VM.
+    * Download source: Requires adding the Broker VM as a download source in your Agent Settings Profile.
+  * **HA cluster:**
+    * FQDN: A FQDN must be configured in the cluster settings as configured in your local DNS server, which points to a Load Balancer. This ensures that the XDR agents turn to the load balancer to route the requests for the agent installer and content caching data to the correct broker. For more information on configuring the Load Balancer FQDN in a HA cluster, see Configure High Availability Cluster.
+    * SSL certificates: In each broker in the cluster, ensure you upload strong cipher SHA256-based SSL certificates when you setup the Broker VM. For more information, see Set up and configure Broker VM.
+    * Download source: Requires adding the cluster as a download source in your Agent Settings Profile.
 
-**Standalone broker**
-
-* FQDN: A FQDN must be configured for the standalone broker as configured in your local DNS server. This is to ensure that XDR agents know who to access to receive agent installer and content caching data.
-* SSL certificates: Ensure you upload strong cipher SHA256-based SSL certificates when you setup the Broker VM. For more information, see Set up and configure Broker VM.
-* Download source: Requires adding the Broker VM as a download source in your Agent Settings Profile.
-
-**HA cluster**
-
-* FQDN: A FQDN must be configured in the cluster settings as configured in your local DNS server, which points to a Load Balancer. This ensures that the XDR agents turn to the load balancer to route the requests for the agent installer and content caching data to the correct broker. For more information on configuring the Load Balancer FQDN in a HA cluster, see Configure High Availability Cluster.
-* SSL certificates: In each broker in the cluster, ensure you upload strong cipher SHA256-based SSL certificates when you setup the Broker VM. For more information, see Set up and configure Broker VM.
-* Download source: Requires adding the cluster as a download source in your Agent Settings Profile.
-
-**Agent communication with Broker VM**
+### **Agent communication with Broker VM**
 
 Agents communicate with the Broker VM using Hypertext Transfer Protocol Secure (https) over port 443. You must ensure this port is open so that the Broker VM is accessible to all agents that are configured to use its cache.
 
-**Broker communication with cloud manager**
+### **Broker communication with cloud manager**
 
 The broker needs to communicate with the same URLs that the agents communicate with to avoid receiving any inaccessible URLs errors. For a complete list of the URLs that you need to allow access, see Enable access to required PANW resources.
 
-</details>
-
-<details>
-
-<summary>How to activate the Local Agent Settings applet</summary>
+### How to activate the Local Agent Settings applet
 
 After you configure and register your Palo Alto Networks Broker VM, proceed to set up your Local Agent Settings applet.
 
@@ -133,5 +116,3 @@ After you configure and register your Palo Alto Networks Broker VM, proceed to s
 
 * **Configure** to change your settings.
 * **Deactivate** to disable the local agent settings altogether.
-
-</details>

@@ -24,13 +24,13 @@ A few more points to keep in mind when writing `RULE` sections.
 
 *   Rules are defined by `[rule:ruleName]` as depicted in the following example:
 
-    ```programlisting
+    ```sql
     [rule:filter_issues]
     filter raw_log not contains "issue";
     ```
 *   Rules are invoked by using a `call` keyword as depicted in the following example:
 
-    ```programlisting
+    ```sql
     [rule:filter_issues]
     filter raw_log not contains "issue"; 
     [rule:use_another_rule]
@@ -39,37 +39,31 @@ A few more points to keep in mind when writing `RULE` sections.
 
     This is equivalent to writing:
 
-    ```programlisting
+    ```sql
     [rule:use_another_rule]
     filter severity="LOW" | filter raw_log not contains "issue" | fields - raw_log;
     ```
-* Rule names are not case-sensitive. They can be written in any user-desired casing, such as UPPER\_SNAKE, lower\_snake, camelCase, and CamelCase). For example, `MY_RULE=My_Rule=my_rule`.
+* Rule names are not case-sensitive. Can be in any user-desired casing, such as UPPER\_SNAKE, lower\_snake, camelCase, and CamelCase. For example, `MY_RULE=My_Rule=my_rule`.
 * Rule names must be unique across the entire file. This means you cannot have the same rule name defined more than once in the same file.
 * Since section order is unimportant, you do not have to declare a `rule` before using it. You can have the `rule` definition section written below other sections that use this rule.
 *   You can add a single tag or list of tags to the ingested data as part of the ingestion flow that you can easily query. You can add tags using both the `INGEST` and `RULE` sections.
 
     Adding a single tag:
 
-    ```programlisting
+    ```sql
     [INGEST:vendor="Check Point", product="Anti Malware", target_dataset="malware_test", no_hit= drop  , ingestnull = true ]
     alter xx = call new_tag_rule; 
-    ```
-
-    ```programlisting
     [RULE:new_tag_rule]
     tag add "test";
     ```
 
     Adding a list of tags:
 
-    ```programlisting
+    ```sql
     [INGEST:vendor="Check Point", product="Anti Malware", target_dataset="malware_test", no_hit= drop  , ingestnull = true ]
     alter xx = call new_tag_rule; 
-    ```
-
-    ```programlisting
     [RULE:new_tag_rule]
     tag add "test1", "test2", "test3";
     ```
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>You can also add tags using only the <code>INGEST</code> section. For more information, see <a href="ingest">INGEST</a>.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>You can also add tags using only the <code>INGEST</code> section. For more information, see <a href="ingest">INGEST</a>.</p></div>

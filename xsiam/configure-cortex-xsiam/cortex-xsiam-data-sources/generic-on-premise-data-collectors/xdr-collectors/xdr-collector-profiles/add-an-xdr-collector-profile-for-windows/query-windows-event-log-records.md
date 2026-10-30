@@ -76,7 +76,7 @@ To filter by Windows EventID, always use `action_evtlog_event_id`.
 
 **Find Windows EventID 501 from a specific host:**
 
-```xql
+```sql
 dataset = xdr_data
 | filter agent_hostname = "<hostname>"
 and action_evtlog_event_id = 501
@@ -87,7 +87,7 @@ and action_evtlog_event_id = 501
 
 **Find events from providers excluded from microsoft\_windows\_raw:**
 
-```xql
+```sql
 dataset = xdr_data
 | filter agent_hostname = "<hostname>"
 and action_evtlog_provider_name in ("AD FS Auditing", "Microsoft-Windows-Sysmon")

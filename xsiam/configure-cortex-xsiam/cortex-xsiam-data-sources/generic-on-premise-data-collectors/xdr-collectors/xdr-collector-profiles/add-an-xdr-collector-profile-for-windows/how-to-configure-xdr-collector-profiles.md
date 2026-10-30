@@ -12,7 +12,7 @@ Ingestion of log events larger than 5 MB is not supported.
 
 <details>
 
-<summary><strong>Filebeat configuration</strong></summary>
+<summary><strong>Filebeat profile configuration</strong></summary>
 
 In the **Filebeat Configuration File** editor, you can define the data collection for your Elasticsearch Filebeat configuration file called `filebeat.yml`.
 
@@ -24,9 +24,9 @@ Cortex XSIAM provides YAML templates for DHCP, DNS, IIS, XDR Collector Logs, NGI
    * **Profile Name**: Enter a unique name to identify the profile. The name can contain only letters, numbers, or spaces, and must be no more than 30 characters. The name that you enter here will be displayed in the list of profiles when you configure a policy.
    * (Optional) **Add description here**: To provide additional context for the purpose or business reason for your new profile, enter a profile description.
 4. In the **Filebeat Configuration File** editing box, type or paste the contents of your configuration file, or use a template. To add a template, select one from the list, and click **Add**.
-5.  Cortex XSIAM supports all sections in the `filebeat.yml` configuration file, such as support for Filebeat fields and tags. You can use the "Add fields" processor to identify the product/vendor for the data collected by the XDR Collectors, so that the collected events go through the ingestion flow (Parsing Rules). To configure the product/vendor, ensure that you use the default `fields` attribute (do not use the **target** attribute), as shown in the following example:
+5.  Cortex XSIAM supports all sections in the `filebeat.yml` configuration file, such as support for Filebeat `fields` and `tags`. You can use the `add_fields` processor to identify the `product` and `vendor` for the data collected by the XDR Collectors, so that the collected events go through the ingestion flow (Parsing Rules). To configure the `product` and `vendor`, ensure that you use the default `fields` attribute (do not use the `target` attribute), as shown in the following example:
 
-    ```
+    ```yaml
     processors:
       - add_fields:
           fields:
@@ -34,19 +34,19 @@ Cortex XSIAM provides YAML templates for DHCP, DNS, IIS, XDR Collector Logs, NGI
             product: <Product>
     ```
 
-    For more information about the "Add fields" processor, see [Add\_fields](https://www.elastic.co/guide/en/beats/filebeat/current/add-fields.html).
+    For more information about the `add_fields` processor, see [Add\_fields](https://www.elastic.co/guide/en/beats/filebeat/current/add-fields.html).
 6.  To finish creating your new profile, click **Create**.
 
     Your new profile will be listed under the applicable platform on the **XDR Collectors Profiles** page.
 7. Apply profiles to XDR Collector machine policies by performing one of the following:
-   * Right-click a profile, and select **Create a new policy rule using this profile**.
+   * Right-click a profile and select **Create a new policy rule using this profile**.
    * Launch the new policy wizard from **XDR Collectors** → **Policies** → **XDR Collectors Policies**.
 
 </details>
 
 <details>
 
-<summary><strong>Winlogbeat configuration</strong></summary>
+<summary><strong>Winlogbeat profile configuration</strong></summary>
 
 In the **Winlogbeat Configuration File** editor, you can define the data collection for your Elasticsearch Winlogbeat configuration file called `winlogbeat.yml`.
 
@@ -58,9 +58,9 @@ Cortex XSIAM provides YAML templates for Windows Security, and any templates add
    * **Profile Name**: Enter a unique name to identify the profile. The name can contain only letters, numbers, or spaces, and must be no more than 30 characters. The name that you enter here will be displayed in the list of profiles when you configure a policy.
    * (Optional) **Add description here**: To provide additional context for the purpose or business reason for your new profile, enter a profile description.
 4. In the **Winlogbeat Configuration File** editing box, type or paste the contents of your configuration file, or use the template. To add the template, click **Select template**, and then click **Windows Security**. Click **Add**.
-5.  Cortex XSIAM supports all sections in the `winlogbeat.yml` configuration file, such as support for Winlogbeat fields and tags. You can use the "Add fields" processor to identify the product/vendor for the data collected by the XDR Collectors, so that the collected events go through the ingestion flow (Parsing Rules). To configure the product/vendor, ensure that you use the default `fields` attribute (do not use the `target` attribute), as shown in the following example:
+5.  Cortex XSIAM supports all sections in the `winlogbeat.yml` configuration file, such as support for Winlogbeat fields and tags. Use the "Add fields" processor to identify the product/vendor for the data collected by the XDR Collectors, so that the collected events go through the ingestion flow (Parsing Rules). To configure the product/vendor, ensure that you use the default `fields` attribute (do not use the `target` attribute), as shown in the following example:
 
-    ```
+    ```yaml
     processors:
       - add_fields:
           fields:
@@ -73,14 +73,14 @@ Cortex XSIAM provides YAML templates for Windows Security, and any templates add
 
     Your new profile will be listed under the applicable platform on the **XDR Collectors Profiles** page.
 7. Apply profiles to XDR Collector machine policies by performing one of the following:
-   * Right-click a profile, and select **Create a new policy rule using this profile**.
+   * Right-click a profile and select **Create a new policy rule using this profile**.
    * Launch the new policy wizard from **XDR Collectors** → **Policies** → **XDR Collectors Policies**.
 
 </details>
 
 <details>
 
-<summary><strong>Settings configuration</strong></summary>
+<summary><strong>Settings profile configuration</strong></summary>
 
 You can configure automatic upgrades for XDR Collector releases. By default, this is disabled, and the **Use Default (Disabled)** option is selected. To implement automatic upgrades, follow these steps:
 
@@ -108,7 +108,7 @@ You can configure automatic upgrades for XDR Collector releases. By default, thi
 
     Your new profile will be listed under the applicable platform on the **XDR Collectors Profiles** page.
 8. Apply profiles to XDR Collector machine policies by performing one of the following:
-   * Right-click a profile, and select **Create a new policy rule using this profile**.
+   * Right-click a profile and select **Create a new policy rule using this profile**.
    * Launch the new policy wizard from **XDR Collectors** → **Policies** → **XDR Collectors Policies**.
 
 </details>

@@ -23,8 +23,6 @@ Click on a finding from any location in the UI to open the findings card. To vie
 The following table describes the different types of findings:
 
 {% hint style="info" %}
-### Note
-
 Some finding types require the Cortex XSIAM Premium license, or any other XSIAM license with the Cloud Posture Security or Cloud Runtime Security add-on.
 {% endhint %}
 
@@ -34,12 +32,12 @@ Some finding types require the Cortex XSIAM Premium license, or any other XSIAM 
 
 Findings themselves are not issues, but findings that match a specific logic can generate issues. You can also set up your own policies and rules to trigger issues when the following types of findings are recorded:
 
-* Compliance, Malware, or Secrets findings, for more information, see [Cloud workload policies and rules](../../cloud-security/rules-and-policies/cloud-workload-policies-and-rules).
-* Vulnerability findings, for more information, see [Vulnerability policies](../vulnerability-management/vulnerability-policies).
+* Compliance, Malware, or Secrets findings. For more information, see [Cloud workload policies and rules](../../cloud-security/rules-and-policies/cloud-workload-policies-and-rules).
+* Vulnerability findings. For more information, see [Vulnerability policies](../vulnerability-management/vulnerability-policies).
 
 ### Query findings data
 
-You can query finding data in the `findings` data set.
+You can query finding data in the `findings` dataset.
 
 **Example:** The following query searches for all findings for AssetA:
 

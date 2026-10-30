@@ -59,9 +59,6 @@ Available values for control Category and Type
 | ----------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Network Security  | Network Firewall, Next Generation Firewall, Web Application Firewall, Intrusion Prevention System, Virtual Private Network |
 | Endpoint Security | Endpoint Detection and Response, Extended Detection and Response, Anti-Virus, Host Based FW                                |
-| Data Security     | Virtual Private Network, Disk Encryption, Data Loss Prevention, Database Activity Monitor                                  |
-| Identity Security | Multi-factor Authentication, Single Sign-On, Privilege Access Management                                                   |
-| Other             | Text String (4 chars min, 256 chars max)                                                                                   |
 
 {% hint style="info" %}
 ### Tip

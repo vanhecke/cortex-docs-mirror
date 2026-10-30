@@ -19,7 +19,7 @@ Related information
 
 * For more information about configuring the `filebeat.yml` file, see [Elasticsearch Filebeat documentation](https://www.elastic.co/guide/en/beats/filebeat/current/configuring-howto-filebeat.html).
 
-#### **Ingest Windows DHCP Logs with an XDR Collector Profile**
+### **Ingest Windows DHCP Logs with an XDR Collector Profile**
 
 When you add an XDR Collector Windows Filebeat profile using the Elasticsearch Filebeat default configuration file, called `filebeat.yml`, you can define whether the collected data undergoes follow-up processing in the backend for Windows DHCP data. You can further enrich network logs with Windows DHCP data by setting `vendor` to `“microsoft”`, and `product` to `“dhcp”` in the `filebeat.yml` file.
 
@@ -27,9 +27,9 @@ When you add an XDR Collector Windows Filebeat profile using the Elasticsearch F
 Configuration activities include editing the `filebeat.yml` file. To avoid formatting issues in this file, use the template provided by Cortex XSIAM to make your customizations. We recommend that you edit the file inside the user interface, instead of copying it and editing it elsewhere. Validate the syntax of the YML file before you finish creating your profile.
 {% endhint %}
 
-Configure Cortex XSIAM to receive logs from Windows DHCP using an XDR Collector Windows Filebeat profile:
+#### Configure Cortex XSIAM to receive logs from Windows DHCP using an XDR Collector Windows Filebeat profile
 
-1. In Cortex XSIAM, select Settings → Configurations → XDR Collectors → Profiles → +Add Profile → Windows.
+1. In Cortex XSIAM, select Settings → Configurations → XDR Collectors → Profiles → Add Profile → Windows.
 2. Select Filebeat, then click Next.
 3. Configure the General Information parameters:
    * Profile Name: Enter a unique name to identify the profile. The name can contain only letters, numbers, or spaces, and must be no more than 30 characters. The name that you enter here will be displayed in the list of profiles when you configure a policy.
@@ -45,7 +45,7 @@ Configure Cortex XSIAM to receive logs from Windows DHCP using an XDR Collector 
    * Right-click a profile, and select Create a new policy rule using this profile.
    * Launch the new policy wizard from XDR Collectors → Policies → XDR Collectors Policies.
 
-#### **Ingest Windows DHCP Logs with the Windows DHCP Collector**
+### **Ingest Windows DHCP Logs with the Windows DHCP Collector**
 
 To receive Windows DHCP logs with this collector, you must configure data collection from Windows DHCP via Elasticsearch Filebeat. This is configured by setting up a Windows DHCP Collector in Cortex XSIAM and installing and configuring an Elasticsearch Filebeat agent on your Windows DHCP Server. Cortex XSIAM supports using Filebeat up to version 8.0.1 with the Windows DHCP Collector.
 
@@ -57,7 +57,7 @@ Windows DHCP logs are stored as CSV (comma-separated values) log files. The logs
 Configuration activities include editing the `filebeat.yml` file. To avoid formatting issues in this file, use the example file provided by Cortex XSIAM to make your customizations. Do not copy and paste the code syntax examples provided later in this procedure into your `filebeat.yml` file. Validate the syntax of the YML file before you finish creating your profile.
 {% endhint %}
 
-Configure Cortex XSIAM to receive logs from Windows DHCP via Elasticsearch Filebeat with the Windows DHCP collector:
+#### Configure Cortex XSIAM to receive logs from Windows DHCP via Elasticsearch Filebeat with the Windows DHCP collector
 
 1. In Cortex XSIAM, configure the Windows DHCP Collector.
    1. Select Settings → Data Sources.
@@ -80,7 +80,7 @@ Configure Cortex XSIAM to receive logs from Windows DHCP via Elasticsearch Fileb
    2. Update the following sections and tags in the `filebeat.yml` file. The following code examples detail the specific sections to make these changes in the file.
       *   **Filebeat inputs**: Define the paths to crawl and fetch. The code in the example below shows how to configure the Filebeat inputs section in the `filebeat.yml` file with these paths configured.
 
-          ```
+          ```yaml
           # ============================== Filebeat inputs ===============================
           filebeat.inputs:
             # Each - is an input. Most options can be set at the input level, so
@@ -97,7 +97,7 @@ Configure Cortex XSIAM to receive logs from Windows DHCP via Elasticsearch Fileb
           <br>
       *   **Elasticsearch Output**: Set the `hosts` and `api_key`, where both of these values were obtained when you configured the Windows DHCP Collector in Cortex XSIAM, as explained in **Step #1**. The following code example shows how to configure the Elasticsearch Output section in the `filebeat.yml` file, and indicates which settings need to be obtained from Cortex XSIAM.
 
-          ```
+          ```yaml
           # ---------------------------- Elasticsearch Output ----------------------------
           output.elasticsearch:  
             enabled: true  
@@ -119,7 +119,7 @@ Configure Cortex XSIAM to receive logs from Windows DHCP via Elasticsearch Fileb
           * For Windows Server 2008 and 2008 R2, use `"%{id},%{date},%{time},%{description},%{ipAddress},%{hostName},%{macAddress},%{userName},%{transactionID},%{qResult},%{probationTime},%{correlationID}"`
           * For Windows Server 2012 and later, use `"%{id},%{date},%{time},%{description},%{ipAddress},%{hostName},%{macAddress},%{userName},%{transactionID},%{qResult},%{probationTime},%{correlationID},%{dhcid},%{vendorClassHex},%{vendorClassASCII},%{userClassHex},%{userClassASCII},%{relayAgentInformation},%{dnsRegError}"`
 
-          ```
+          ```yaml
           # ================================= Processors =================================
           processors:  
             - add_host_metadata:      
@@ -144,7 +144,7 @@ Configure Cortex XSIAM to receive logs from Windows DHCP via Elasticsearch Fileb
           <br>
 3.  Verify the status of the integration.
 
-    Return to the integrations page in Cortex XSIAM, and view the statistics for the log collection configuration.
+    Return to the integrations page in Cortex XSIAM and view the statistics for the log collection configuration.
 4. After Cortex XSIAM begins receiving logs from Windows DHCP via Elasticsearch Filebeat, you can use XQL Search to search for logs in the new `microsoft_dhcp_raw` dataset.
 
 <br>

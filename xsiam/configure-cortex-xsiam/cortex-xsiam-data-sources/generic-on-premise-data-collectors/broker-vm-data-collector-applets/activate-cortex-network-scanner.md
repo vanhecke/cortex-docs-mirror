@@ -8,12 +8,8 @@ The Cortex Network Scanner identifies and analyzes devices, services, and vulner
 
 Cortex Network Scanner is installed as an applet on a Broker VM.
 
-{% hint style="info" %}
-This feature is included with a Cortex XSIAM Premium license. It is also included with an active Cortex XSIAM NG SIEM and Cortex XSIAM Enterprise license that has the Exposure Management add-on.
-{% endhint %}
-
 {% hint style="warning" %}
-**Important**
+Requires an Exposure Management or Cortex XSIAM Premium license.&#x20;
 
 The Cortex Network Scanner applet is not supported for FedRAMP customers.
 
@@ -28,7 +24,7 @@ Cortex Network Scanner does not support high availability (HA) Broker VM configu
 ### How to activate Cortex Network Scanner
 
 1. Navigate to Settings → Configurations → Data Broker → Broker VMs.
-2. Right click the Broker VM, and select Add App → Network Scanner.
+2. Right-click the Broker VM and select Add App → Network Scanner.
 3. After the applet has installed, the scanner should automatically connect to the tenant. If the connection is successful, you’ll see a green dot next to Network Scanner in the Apps column of the Broker VMs table.\
    A red dot indicates that an error occurred and the scanner is not connected.
 4. (Optional) Click on the network scanner in the table to display details about the scanner or to deactivate it.

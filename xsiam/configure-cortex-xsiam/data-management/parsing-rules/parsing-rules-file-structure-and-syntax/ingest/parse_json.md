@@ -6,11 +6,10 @@ description: Use `parse_json` in Cortex XSIAM Parsing Rules.
 
 ### Syntax
 
-```
-parse_json()
+```sql
+parse_json(<string>)
 ```
 
 ### Description
 
-The `parse_json()` function processes a JSON string and returns an object whose structure (key and\
-value pairs) is determined by the input parameters.
+The `parse_json()` function processes a JSON string and returns an object whose structure is determined by the input string.

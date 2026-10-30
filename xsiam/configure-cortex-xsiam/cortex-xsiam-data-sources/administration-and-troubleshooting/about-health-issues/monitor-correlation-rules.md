@@ -16,7 +16,7 @@ In the `correlations_auditing` dataset, audit entries are added as follows:
 
 In the dataset, the Query start time and Query end time indicate the timeframe of the data that was queried. The actual start and end times of the correlation rule execution are recorded in the \_time field for the Initiated and Completed entries.
 
-### Field descriptions for the correlations\_auditing dataset in Cortex XSIAM
+### Field descriptions for the `correlations_auditing` dataset in Cortex XSIAM
 
 The following table describes the fields in the correlations\_auditing dataset:
 

@@ -16,7 +16,7 @@ You can override the default raw dataset, by creating an `INGEST` section referr
 
 The following syntax overrides the `panw_ngfw_raw` automatic Parsing Rule:
 
-```programlisting
+```sql
 [ingest:vendor=panw, product=ngfw, target_dataset=panw_ngfw_raw]
 filter ... | alter ...;
 ```

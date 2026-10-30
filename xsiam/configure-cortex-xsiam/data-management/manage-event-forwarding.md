@@ -32,18 +32,16 @@ You can forward the following events to GCP:
 
     Forwards raw, high-fidelity security telemetry collected by EDR, including data from endpoints through the XDR Agent and cloud workloads (VMs, containers, or third-party EDRs). The exported logs are raw data, without any stories, and export a subset of the endpoint data without filtering or configuration options. For more information about the type of information forwarded, see [Endpoints Event Forwarding - included/excluded fields by event type](manage-event-forwarding/endpoints-event-forwarding-included-excluded-fields-by-event-type).
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Requires the Endpoints Event Forwarding add-on.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Requires the Endpoints Event Forwarding add-on.</p></div>
 *   GB Event Forwarding
 
     Covers all other security data measured by daily ingestion volume (in Gigabytes). This includes non-endpoint logs such as firewall traffic, cloud audit logs, network flow logs, identity data, and general Syslogs from servers and devices. The exported logs are raw data, without any stories, and export all the data without filtering or configuration options.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Requires the GB Event Forwarding add-on</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Requires the GB Event Forwarding add-on</p></div>
 
-Use the **Event Forwarding** page to activate Event Forwarding, to retrieve the path and credentials of your external storage destination on GCP. Once this page is activated, Cortex XSIAM automatically creates the GCP bucket.
+Use the **Event Forwarding** page to activate Event Forwarding to retrieve the path and credentials of your external storage destination on GCP. Once this page is activated, Cortex XSIAM automatically creates the GCP bucket.
 
-{% hint style="info" %}
-### Important
-
+{% hint style="warning" %}
 Since data is aggregated and compressed, it may take up to two hours until the data is available in the forwarding bucket.
 {% endhint %}
 

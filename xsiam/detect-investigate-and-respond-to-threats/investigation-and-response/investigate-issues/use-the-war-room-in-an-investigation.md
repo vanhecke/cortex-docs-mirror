@@ -4,11 +4,9 @@ description: Use the Cortex XSIAM War Room to investigate issues and run respons
 
 # Use the War Room in an investigation
 
-## Use the War Room in an investigation
+The War Room contains an audit trail of all automatic or manual actions that take place in a case or issue. A War Room is where you can review and interact with your case or issue. Cortex XSIAM provides machine learning insights to suggest the most effective analysts and command sets. Each case and issue has a unique War Room.
 
-The War Room contains an audit trail of all automatic or manual actions that take place in a case or issue. A War Room is where you can review and interact with your case or issue. Cortex XSIAM provides machine learning insights to suggest the most effective analysts and command-sets. Each case and issue has a unique War Room.
-
-![war-room-overview.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-f92a851dc704e7a4b7979bc6f452bb88dbee9848%2Fae739b32b1d0c475e000690359637f178f3a7c9b3a08e61a2f6843c9307a21ca.png?alt=media)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-f92a851dc704e7a4b7979bc6f452bb88dbee9848%2Fae739b32b1d0c475e000690359637f178f3a7c9b3a08e61a2f6843c9307a21ca.png?alt=media)
 
 ### Investigate in the War Room
 
@@ -22,14 +20,10 @@ Within Cortex XSIAM, real-time investigation is facilitated through the War Room
 * Communicate with others for joint investigations.
 
 {% hint style="info" %}
-### Note
-
-The case War Room is usually used for communication capabilities, but unlike the issue War Room, it does not include playbook specific entries. The case War Room enables you to investigate an entire case, not just an issue.
+The case War Room is usually used for communication capabilities, but unlike the issue War Room, it does not include playbook-specific entries. The case War Room enables you to investigate an entire case, not just an issue.
 {% endhint %}
 
-### Use the Playground
-
-Every case has a War Room, but every user has access, subject to permissions, to a private War Room called the Playground.
+### Use the Playground for safe testing
 
 The Playground is a non-production environment where you can safely develop and test data, such as scripts, APIs, and commands. It is an investigation area that is not connected to a live (active) investigation.
 
@@ -44,9 +38,9 @@ To access the Playground, do one of the following:
 In the Playground, you can clear the context data, if needed, which deletes everything in the Playground context data, but does not affect the actual issue or case. To clear the context, run `!DeleteContext all=yes'` from the CLI or click **Clear Context Data** while viewing the context data.
 {% endhint %}
 
-### View War Room entries
+### View and manage War Room entries
 
-When you open the War Room, you can see all the actions taken on a case, such as commands and notes in several formats such as Markdown, and HTML. When Markdown, HTML, or geographical information is received, the content is displayed in the relevant format.
+When you open the War Room, you can see all the actions taken on a case, such as commands and notes in several formats such as Markdown and HTML. When Markdown, HTML, or geographical information is received, the content is displayed in the relevant format.
 
 To view specific data entries, you can filter entries by selecting the relevant checkbox, such as:
 
@@ -58,8 +52,6 @@ To view specific data entries, you can filter entries by selecting the relevant 
 * **Tags**: Any tags added to the investigation.
 
 {% hint style="info" %}
-### Note
-
 Cortex XSIAM does not index notes and chats.
 {% endhint %}
 
@@ -75,9 +67,11 @@ In the CLI, you can run various commands by typing the following:
 
 <table><thead><tr><th width="110">Action</th><th>Description</th></tr></thead><tbody><tr><td><code>!</code></td><td>Runs integration commands, scripts, and built-in commands, such as adding evidence and assigning an analyst.</td></tr></tbody></table>
 
-You can find relevant commands, scripts, and arguments with the CLI’s auto-complete feature. This also includes fuzzy searching to help you find relevant commands based on keywords. If you type the exclamation mark (**!**) and start typing, autocomplete populates with options that might suit your needs. For example, if you want to work with tasks, type `!task`, and all commands and scripts that include the `task` in their name will display.
+You can find relevant commands, scripts, and arguments with the CLI’s auto-complete feature. This also includes fuzzy searching to help you find relevant commands based on keywords. If you type the exclamation mark (**!**) and start typing, autocomplete populates with options that might suit your needs. For example, if you want to work with tasks, type`!task`, and all commands and scripts that include the `task` in their name will display.
 
-\{% hint style="info" %\} Tip: Use the up/down arrow keys in the CLI to search command history. This searches previous commands with the same prefix. \{% endhint %\}
+{% hint style="info" %}
+Use the up/down arrow keys in the CLI to search command history. This searches previous commands with the same prefix.
+{% endhint %}
 
 <details>
 
@@ -104,9 +98,9 @@ The following common arguments are available for every script run from the CLI.
 
 <summary>Access attributes in the Unified Asset Inventory</summary>
 
-\{% hint style="info" %\} **License type:** This feature is included with a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM license that has the Cloud Posture Security or Cloud Runtime Security add-on. \{% endhint %\}
+**License type:** Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 
-Commands you run in the War Room can automatically populate parameters such as region, account id, and tags, based on asset data. Commands can reference UIA attributes for the relevant asset(s) in the issue context and use those attributes as input. The issue must contain the relevant `Asset ID`.
+Commands you run in the War Room can automatically populate parameters such as region, account ID, and tags, based on asset data. Commands can reference UIA attributes for the relevant asset(s) in the issue context and use those attributes as input. The issue must contain the relevant `Asset ID`.
 
 The syntax to reference attributes in the UAI is `${asset.xdm.asset.attributename}`. To find the property path in the XDM data set, see the asset data card for the asset in the **Inventory** page. For example, to print the region for the asset, enter `!print value=${asset.xdm.asset.cloud.region}`. You can also run commands and scripts directly on the asset using `${asset.xdm.asset}`.
 

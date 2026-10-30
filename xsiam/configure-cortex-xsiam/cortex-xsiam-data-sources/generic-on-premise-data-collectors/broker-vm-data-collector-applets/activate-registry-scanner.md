@@ -7,13 +7,11 @@ description: Configure Registry Scanner applet for Cortex XSIAM.
 The **Broker VM** provides a **Registry Scanner** applet that scans and secures your container image registries. It supports Docker V2 or JFrog self-hosted registries located on-premises or in private cloud networks.
 
 {% hint style="info" %}
-**License type:** Requires a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM product that has the Cloud Posture security or the Cloud Runtime Security add-on.
+**License type:** Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 {% endhint %}
 
 {% hint style="info" %}
-**Note**
-
-* You cannot activate the **Registry Scanner** directly on a new or existing Broker VM. You can only activate or deactivate existing Registry Scanner applets. To activate or deactivate existing applets, see **Step 4** under [Verify Registry Scanner connection](#verify-registry-scanner-connection) section.
+You cannot activate the **Registry Scanner** directly on a new or existing Broker VM. You can only activate or deactivate existing Registry Scanner applets. To activate or deactivate existing applets, see **Step 4** under [Verify Registry Scanner connection](#verify-registry-scanner-connection) section.
 {% endhint %}
 
 ### **Verify Registry Scanner connection**

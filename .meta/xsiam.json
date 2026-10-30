@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2236,
+  "page_count": 2238,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -3106,6 +3106,12 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "title": "Grammarly",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/grammarly",
+                  "type": "document",
+                  "children": []
                 },
                 {
                   "title": "GraphQL",
@@ -8487,6 +8493,12 @@
                 {
                   "title": "Endpoint protection capabilities",
                   "path": "protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Endpoint protection modules",
+                  "path": "protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-modules",
                   "type": "document",
                   "children": []
                 },

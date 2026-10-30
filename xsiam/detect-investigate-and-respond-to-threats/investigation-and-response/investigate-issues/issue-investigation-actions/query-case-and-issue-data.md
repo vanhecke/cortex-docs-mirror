@@ -20,12 +20,12 @@ You can query case and issue data in the `cases` and `issues` datasets. When usi
 
 The `issues` dataset is categorized by domain. To query only security issues, use the following XQL:
 
-```
+```sql
 dataset = issues | filter issue_domain = "SECURITY"
 ```
 
 To query only posture issues, use the following XQL:
 
-```
+```sql
 dataset = issues | filter issue_domain = "POSTURE"
 ```

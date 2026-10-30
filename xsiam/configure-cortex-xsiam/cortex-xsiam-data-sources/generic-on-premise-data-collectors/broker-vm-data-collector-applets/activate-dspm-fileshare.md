@@ -7,7 +7,7 @@ description: Configure the DSPM Fileshare applet for Cortex XSIAM.
 {% hint style="info" %}
 **License**
 
-This feature is included with a Cortex XSIAM Premium license. It is also included with a Cortex XSIAM NG SIEM and Cortex XSIAM Enterprise license that has the Cloud Posture Security or Cloud Runtime Security add-on.
+This feature is included with a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 {% endhint %}
 
 The DSPM Fileshare applet is an application installed directly onto the Broker VM. The applet’s primary role is to establish and manage connections with your on-premise network file shares, including those using the SMB (Server Message Block) and NFS (Network File Sharing) protocols.
@@ -26,7 +26,7 @@ Prerequisite
 
 * [Set up and configure Broker VM](../../../data-management/broker-vm/set-up-and-configure-broker-vm)
 * Know the complete path to the files and folders that you want Cortex XSIAM to monitor.
-* Necessary user permissions to access the network shares. For the SMB connection type, you need the user name and password.
+* Necessary user permissions to access the network shares. For the SMB connection type, you need the username and password.
 {% endhint %}
 
 ### How to activate the DSPM Fileshare applet
@@ -37,7 +37,7 @@ Prerequisite
     * On the **Brokers** tab, find the Broker VM, and in the **APPS** column, left-click **Add** → **DSPM Fileshare**.
     * On the **Clusters** tab, find the Broker VM, and in the **APPS** column, left-click **Add** → **DSPM Fileshare**.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>The applet list displays only the applets for which you have permissions.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>The applet list displays only the applets for which you have permissions.</p></div>
 3.  Configure the DSPM Fileshare settings.
 
     #### File Share Connection
@@ -53,7 +53,7 @@ Prerequisite
     | Scan every            | Select the cadence of how often the files are to be scanned. If you want the scans to occur less frequently, choose the **Custom** option and enter the amount of days, weeks, or months that you require.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
     | Test Connection       | Select to validate the connection permissions.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>By default, all configured connections are saved.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>By default, all configured connections are saved.</p></div>
 4. (Optional) Click **Add Connection** to define another database connection. You can add multiple connections under one DSPM Fileshare applet instance.
 5. Activate the DSPM Fileshare applet.\
    After a successful activation, the **APPS** field displays DSPM Fileshare with a green dot indicating a successful connection.

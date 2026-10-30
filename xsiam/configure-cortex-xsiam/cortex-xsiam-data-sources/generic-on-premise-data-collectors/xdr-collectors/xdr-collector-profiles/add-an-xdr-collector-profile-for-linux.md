@@ -69,7 +69,7 @@ Cortex XSIAM provides YAML templates for XDR Collector Logs, Linux (RHEL/CentOS)
 4. In the Filebeat Configuration File editing box, type or paste the contents of your configuration file, or use a template. To add a template, select one from the list, and click Add.
 5.  Cortex XSIAM supports all sections in the `filebeat.yml` configuration file, such as support for Filebeat fields and tags. You can use the "Add fields" processor to identify the product/vendor for the data collected by the XDR Collectors, so that the collected events go through the ingestion flow (Parsing Rules). To configure the product/vendor, ensure that you use the default `fields` attribute (do not use the target attribute), as shown in the following example:
 
-    ```
+    ```yaml
     processors:
       - add_fields:
           fields:

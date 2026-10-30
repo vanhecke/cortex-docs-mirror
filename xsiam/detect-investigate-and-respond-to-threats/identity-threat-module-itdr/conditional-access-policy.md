@@ -27,6 +27,7 @@ Conditional Access Policy delivers the following core capabilities:
 * **Real-time enforcement**: Enforce access decisions in near real time with minimal delays, leveraging Cortex XSIAM-enriched data.
 * **MFA integration**: Trigger multi-factor authentication challenges based on risk conditions, with configurable challenge frequency and context scope.
 * **Simulation mode**: Monitor access patterns without blocking users, allowing security teams to validate rules before enforcing access restrictions.
+* **Inline DC-level blocking**: Intercept Kerberos and NTLM authentication in real time, acting as an identity sensor deployed directly on Active Directory Domain Controllers. It enforces Conditional Access decisions inline at authentication time, blocking threats directly at the domain level.
 
 ### **Supported environments**
 

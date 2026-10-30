@@ -22,4 +22,4 @@ To help you with issue analysis, Cortex XSIAM can provide related files and memo
 
     In the **Action Center**, wait for the data retrieval action to complete successfully. Then, right-click the action row and select **Additional Data**. From the **Detailed Results** view, right-click the row and select **Download Files**. A ZIP folder with the retrieved data is downloaded locally.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4>Tip</h4><p>If you require assistance from Palo Alto Networks support to investigate the issue, make sure to provide the downloaded ZIP file.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If you require assistance from Palo Alto Networks support to investigate the issue, make sure to provide the downloaded ZIP file.</p></div>

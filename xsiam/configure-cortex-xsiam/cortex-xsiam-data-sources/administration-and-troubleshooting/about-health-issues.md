@@ -6,13 +6,13 @@ description: >-
 
 # Health issues in Cortex XSIAM
 
-{% hint style="info" %}
+{% hint style="warning" %}
 For Cortex XSIAM to monitor data ingestion health and create health issues, you must enable the following settings under Configurations:
 
 Cortex - Analytics: Go to Configurations → Cortex - Analytics. For more information, see [Enable the Analytics Engine and Identity Analytics](../../../onboard-cortex-xsiam/deployment-steps/cortex-xsiam-analytics/enable-the-analytics-engine-and-identity-analytics).
 {% endhint %}
 
-Cortex XSIAM provides health issues to help you monitor the health and integrity of supported Cortex XSIAM resources. Health issues provide insights into health drifts, such as failure events or status changes. The issues help you stay on top of your health-relatedhealth related errors and ensure optimal performance in Cortex XSIAM. In addition, you can set up notifications on health issues.
+Cortex XSIAM provides health issues to help you monitor the health and integrity of supported Cortex XSIAM resources. Health issues provide insights into health drifts, such as failure events or status changes. The issues help you stay on top of your health-related errors and ensure optimal performance in Cortex XSIAM. In addition, you can set up notifications on health issues.
 
 Health issues are associated with the Health Domain. When setting up notification forwarding or other configurations for health issues, use the filter Issue Domain = Health.
 
@@ -35,7 +35,7 @@ Cortex XSIAM enforces the dedup logic for health issues. This logic reduces the 
 
 Health issues are associated with the Health domain. To query health issue data, use the following XQL:
 
-```
+```sql
 dataset = alerts | filter alert_domain = "DOMAIN_HEALTH"
 ```
 

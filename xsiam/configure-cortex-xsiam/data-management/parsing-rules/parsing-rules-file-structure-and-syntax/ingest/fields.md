@@ -6,7 +6,7 @@ description: Use 'fields' in Cortex XSIAM Parsing Rules.
 
 ### Syntax
 
-```
+```sql
 [INGEST: vendor="<vendor>", product="<product>", target_dataset="<dataset_name>"]
 fields <field_1>, <field_2>, ... ;
 ```
@@ -25,7 +25,5 @@ Use the `fields` stage to:
 * **Manage large datasets:** If you know in advance that a data source will ingest more than 2,000 fields, you can use this stage to pre-filter and define the specific fields you wish to retain.
 
 {% hint style="info" %}
-**Note**
-
 For more details on field selection, including how to use aliases and wildcards, see the Cortex Query Language (XQL) [fields](https://cortex-docs.paloaltonetworks.com/xql-command-reference-guide/readme/stages/fields) stage reference.
 {% endhint %}

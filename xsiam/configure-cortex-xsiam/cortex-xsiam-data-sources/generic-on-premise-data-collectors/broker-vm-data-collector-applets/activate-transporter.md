@@ -9,7 +9,7 @@ description: Configure Transporter applet for Cortex XSIAM.
 {% hint style="info" %}
 ### Notice
 
-This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.
+This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.  If you plan to use the Transporter for Code Security scanning, you will also need the Code Security add-on license.
 {% endhint %}
 
 The Transporter over Broker VM enables secure communication between your self-hosted Version Control Systems (VCS) and Cortex XSIAM. This solution addresses the need for secure code scanning without exposing your internal network to the cloud.
@@ -25,17 +25,13 @@ The Transporter over Broker VM enables secure communication between your self-ho
 * Open Port `443` (outbound), which is required for the Broker VM to pull data from your version control system (VCS)
 {% endhint %}
 
-**License**
-
-To gain access to and use the Transporter applet, you must possess one of these license types: Cloud Posture Security or Runtime Management) or XSIAM Premium. If you plan to use the Transporter for Code Security scanning, you will also need the Code Security add-on license.
-
 {% hint style="warning" %}
 ### Warning
 
 The Transporter applet is not supported for FedRAMP customers.
 {% endhint %}
 
-**How to activate the Transporter applet**
+### **How to activate the Transporter applet**
 
 1. Select Settings → Configurations → Broker VMs (under Data Broker.
 2. **Select the Brokers tab** → **locate your Broker VM** → **hover and click + Add under the Apps column** → **AppSec Transporter**.
@@ -48,7 +44,7 @@ The Transporter applet is not supported for FedRAMP customers.
 
     For more information, refer to [Set up a Transporter on your VCS](https://app.gitbook.com/s/8Z0RLJ1BFF5TQL8VtUeK/application-security/onboard-data-sources/transporter-over-broker-vm/set-up-a-transporter-on-your-vcs).
 
-**Manage Transporter applets**
+### **Manage Transporter applets**
 
 To manage Transporter applet configurations, disable connections, or deactivate an applet, navigate to the Broker VMs page. From there, select your **Appsec Transporter** under the App column.
 
@@ -60,4 +56,4 @@ To manage Transporter applet configurations, disable connections, or deactivate 
       This disables the specific integration, but it can be re-enabled.
 *   **Deactivate an applet** (all connections): **Select the Appsec Transporter under the App column** → **Deactivate** → **Confirm when prompted**
 
-    All existing connections are deleted but their configurations are saved in the database. When adding a new connection, you'll be prompted if you want to reuse previous configurations.
+    All existing connections are deleted, but their configurations are saved in the database. When adding a new connection, you'll be prompted if you want to reuse previous configurations.

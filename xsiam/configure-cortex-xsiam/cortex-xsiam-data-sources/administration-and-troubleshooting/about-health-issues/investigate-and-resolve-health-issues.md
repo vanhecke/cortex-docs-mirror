@@ -42,7 +42,7 @@ A collection issue identifies connectivity disruption in your collection integra
 
     This example searches for status changes for the "instance1" data collector integration:
 
-    ```
+    ```sql
     dataset = collection_auditing 
     |filter collector_type = "STRATA_IOT" and instance = "instance1"
     ```

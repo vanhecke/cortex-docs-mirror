@@ -12,22 +12,22 @@ Data Model Rules requires **View/Edit** RBAC permissions for **Data Management**
 
 When creating Data Model Rules, each field used in the `MODEL` and `RULE` sections is constructed using dot notation using the following format:
 
-```programlisting
+```sql
 xdm.<context>.[<compound>].<field>
 ```
 
 *   `xdm.<context>.[<compound>].<field>`
 
-    Example 53.
+    Example:
 
-    ```programlisting
+    ```sql
     xdm.source.host.device_id
     ```
 *   `xdm.<context>.<field>`
 
-    Example 54.
+    Example:
 
-    ```programlisting
+    ```sql
     xdm.source.ipv4
     ```
 
@@ -38,8 +38,6 @@ xdm.<context>.[<compound>].<field>
 | `<field>`    | This is a field that represents a primitive data type, such as a string or number or an array, or an IP address.                                                                |
 
 {% hint style="info" %}
-### Note
-
 For more information on these data model fields, see [XSIAM Data Model Schema](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/HVBaxKOW1b6qcIQ6iMBh/).
 {% endhint %}
 
@@ -49,9 +47,9 @@ For more information on these data model fields, see [XSIAM Data Model Schema](h
 
 For fields of the `ENUM` type, you can map values from a predefined list of ENUMs. For example, the field `xdm.network.ip_protocol` is defined as `Enum.IP_PROTOCOL`, so you can assign it values such as `XDM_CONST.IP_PROTOCOL_TCP`. The full list can be found in the automatically suggested values for the relevant fields.
 
-This syntax is not mandatory, and you can map any `STRING` value, but we recommend its use for consistency across all model mapping.
+This syntax is not mandatory, and you can map any `STRING` value, but we recommend its use for consistency across all model mappings.
 
-```programlisting
+```sql
 [RULE: common_ngfw_modeling]
 alter xdm.source.ipv4 = json_extract_scalar(actor, "$.client_ip")
 | alter xdm.network.ip_protocol = if( 

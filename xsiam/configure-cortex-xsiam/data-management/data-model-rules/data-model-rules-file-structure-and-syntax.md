@@ -30,8 +30,6 @@ The order of the sections is not significant.
 The syntax used in the Data Model Rules file is derived from XQL, with a few modifications. This subset of XQL is called _XQL for Data Modeling (XQLm)_.
 
 {% hint style="info" %}
-### Note
-
 For more information on XQL syntax, see the XQL Language Reference Guide.
 {% endhint %}
 
@@ -39,13 +37,13 @@ In the `MODEL` and `RULE` sections, the following modifications apply to the XQL
 
 *   Only the following XQL stages are permitted: [alter](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/stages/alter) and [filter](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/stages/filter). An additional `call` stage is supported, which is used to invoke another rule.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>You cannot <code>call</code> a <code>RULE</code> section that exists in Default Rules from the User Defined Rules section.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>You cannot <code>call</code> a <code>RULE</code> section that exists in Default Rules from the User Defined Rules section.</p></div>
 * No output stages are supported.
 * `XDM_ALIAS` cannot be used in rules. It is only supported in queries. For more information, see the [search](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/stages/search) stage.
 * Every model definition in the Data Model Rules file must end with a semicolon (`;`).
 *   Each XDM field used in the `MODEL` and `RULE` sections is constructed using dot notation using the following format:
 
-    ```programlisting
+    ```sql
     xdm.[<context>].[<compound>].<field>
     ```
 
