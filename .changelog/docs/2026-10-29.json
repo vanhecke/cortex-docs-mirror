@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-29",
+  "source": "docs",
+  "sha": "ee704a0e6e1fec6fb0f1612874ff1c5534d4599e",
+  "headline": "Celonis connector switches to OAuth; Grammarly connector and an endpoint protection modules page added",
+  "summary_md": "- **Celonis** now authenticates with a server-to-server OAuth client instead of a team API key, so existing instances have to be recreated.\n- Two new pages — a **Grammarly** SaaS posture connector and **Endpoint protection modules**, split out of the capabilities page — take the XSIAM book from 2,236 to 2,238.\n- **Email Security** drops the Microsoft O365 Quick Actions setup in favour of policy-driven remediation rules.\n- **Nintex Workflow Cloud** gains the configuration steps it previously left to the wizard.\n- The remaining 70-odd files are an editorial pass over the collector, parsing-rule and issue pages: collapsible sections become headings, Note and Warning titles drop out of callouts, and code fences gain `sql` or `powershell` tags.",
+  "highlights": [
+    {
+      "title": "Celonis connector replaces its API key with an OAuth client",
+      "detail": "Team Domain and Team API key give way to Team Name, Realm, Client ID and Client Secret, with four read scopes and four Admin & Settings services that must be set to Use API or every call returns 403.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/celonis/celonis"]
+    },
+    {
+      "title": "New Grammarly connector for SaaS posture",
+      "detail": "The connector signs in through Okta SSO and needs an MFA secret key for one-time passcodes alongside the email and password of an Okta user holding Grammarly administrator privileges.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/grammarly"]
+    },
+    {
+      "title": "Email Security swaps Quick Actions for remediation rules",
+      "detail": "The table mapping Block Sender, Delete Email and Send Email to Microsoft Exchange Online and Microsoft Graph Mail content packs is gone, replaced by rule templates under Modules → Email Security → Remediation → Rules.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/cortex-advanced-email-security/deploy-and-configure-the-email-security-module"]
+    },
+    {
+      "title": "Endpoint protection modules move to their own page",
+      "detail": "The modules table was cut out of Endpoint protection capabilities into a new page, and both now open with a platform-support matrix followed by one section per capability or module.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-modules",
+        "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities"
+      ]
+    },
+    {
+      "title": "XDR collector access page documents regional-only deployments",
+      "detail": "A new Data Residency & Transmission section contrasts the default global edge acceleration with Regional Only Compliance Deployments, where dedicated regional load balancers keep traffic and TLS termination inside national borders.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/xdr-collectors/resources-required-to-enable-access-to-xdr-collectors"]
+    },
+    {
+      "title": "ITDR conditional access gains inline DC-level blocking",
+      "detail": "A new capability intercepts Kerberos and NTLM authentication in real time from an identity sensor deployed on Active Directory domain controllers, enforcing Conditional Access decisions inline.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/identity-threat-module-itdr/conditional-access-policy"]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/celonis/celonis": "Rewritten for OAuth client credentials; Team Name and Realm are read off the tenant URL and cannot be changed after the instance is created.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/grammarly": "New page: a SaaS posture connector reached through Okta SSO with an MFA secret key, covering config monitoring and remediation.",
+    "xsiam/detect-investigate-and-respond-to-threats/cortex-advanced-email-security/deploy-and-configure-the-email-security-module": "The Configure Quick Actions section and its O365 content-pack prerequisite are replaced by an Automate remediation section built on rule templates.",
+    "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-modules": "New page carrying the ~45 protection modules table that used to sit at the bottom of Endpoint protection capabilities.",
+    "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities": "One wide table becomes a platform matrix plus per-capability sections; several labels were tidied, including Anti webshell to Anti-webshell.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/xdr-collectors/resources-required-to-enable-access-to-xdr-collectors": "Adds data-residency guidance and regional-only compliance deployments, and recasts the firewall notes as App-ID, rule-direction and SSL-decryption guidelines.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/nintex-workflow-cloud/nintex-workflow-cloud": "Replaces \"follow the configuration wizard\" with full steps: create an app as Global Administrator, then supply Client ID and Client Secret.",
+    "xsiam/detect-investigate-and-respond-to-threats/identity-threat-module-itdr/conditional-access-policy": "Adds inline DC-level blocking of Kerberos and NTLM authentication via an identity sensor on domain controllers.",
+    "xsiam/detect-investigate-and-respond-to-threats/exposure-management/security-controls": "Drops the Data Security, Identity Security and Other rows from the security control types table; nothing was added in their place.",
+    "xsiam/cloud-security/cortex-cloud-saas-security": "Now says SaaS Security identifies the SaaS apps and AI agents deployed in a cloud environment and reviews their access permissions.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/xdr-collectors/xdr-collector-machine-requirements-and-supported-operating-systems": "Split into Linux and Windows sections with separate supported-OS tables; the set of supported OS versions is unchanged.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-windows-event-collector": "Prerequisites move into a warning callout, the WEF collection path is spelled out, and some screenshots are rehosted on paloaltonetworks.fluidtopics.net.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/integrations/forward-requests-to-long-running-integrations": "Four collapsible sections become headings and the tenant, request and curl examples move into fenced code blocks; the integration list is unchanged.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/integrations/fetch-issues-from-an-integration-instance": "The correlation-rule guidance is promoted out of a step note into its own section, with the ServiceNow XQL example as a tagged code block.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/xdr-collectors/xdr-collector-profiles": "Gains a child-page list linking the Windows and Linux profile pages and the two Filebeat ingestion walkthroughs."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
