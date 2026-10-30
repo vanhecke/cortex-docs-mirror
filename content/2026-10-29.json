@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-29",
+  "sha": "ee15a28a989d48fc7ea936991e4bb2b944fb0324",
+  "committed_at": "2026-10-29T21:19:04+02:00",
+  "packs": [
+    {
+      "name": "CSCDomainManager",
+      "insertions": 1,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphSecurity",
+      "insertions": 5824,
+      "deletions": 67
+    },
+    {
+      "name": "SailPointIdentityNow",
+      "insertions": 557,
+      "deletions": 20
+    },
+    {
+      "name": "XSOARmirroring",
+      "insertions": 54,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "1b456b190753e776c73c40be048b30989ed92b50",
+      "subject": "Microsoft graph security mirroring (#46350)"
+    },
+    {
+      "sha": "17105ba9d1f0a7044ae17fc8210ec5775375b12f",
+      "subject": "Updated the text in the \"What does this pack do?\" section of the README.md file. (#46391) (#46413)"
+    },
+    {
+      "sha": "5543e526b2f98ac6224d14da52dbbb71b76b4bbb",
+      "subject": "Fix / XSUP-79801 / XSOAR mirror implement multipart file upload for incident entries (#46410)"
+    },
+    {
+      "sha": "ee15a28a989d48fc7ea936991e4bb2b944fb0324",
+      "subject": "fix loop breaking when a whole page is duplicated sailpoint (#46331)"
+    }
+  ]
+}
