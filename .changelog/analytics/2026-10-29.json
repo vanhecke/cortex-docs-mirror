@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-29",
+  "source": "analytics",
+  "sha": "aac4af90d2487c448c477174aa46702e3e170bf1",
+  "headline": "A third quiet day: no rule moved, detector count still 1,344",
+  "summary_md": "- **No detector changed.** The export touched no file under `analytics/` — nothing added, withdrawn or edited.\n- The run marker still reads **1,344 detectors**, unchanged since 24 October.\n- Third reported quiet day in a row; **24 October** remains the last day any rule moved.\n- The marker stepped straight from **26 to 29 October**, so no export landed for the 27th or 28th — those days are pending, not quiet.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
