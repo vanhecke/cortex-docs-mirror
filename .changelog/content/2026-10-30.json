@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-30",
+  "source": "content",
+  "sha": "ca426afb872e25b64b7e9061902dcf956a61082b",
+  "headline": "A new pack and nothing else: XSOARIncidentExporter arrives as a push integration",
+  "summary_md": "- **XSOARIncidentExporter** is a brand new pack — 1,830 insertions against no deletions, so nothing existed here before today.\n- Upstream #46412 describes it as a push integration.\n- One pack and one upstream commit is the whole day: no existing pack was touched.",
+  "highlights": [
+    {
+      "title": "XSOARIncidentExporter is a new pack",
+      "detail": "Upstream #46412 adds it whole at 1,830 insertions and zero deletions, described in its subject as a push integration.",
+      "paths": ["Packs/XSOARIncidentExporter"]
+    }
+  ],
+  "items": {
+    "Packs/XSOARIncidentExporter": "New pack added whole, described upstream as a push integration, #46412 (+1,830/-0)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
