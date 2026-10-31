@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-30",
+  "source": "docs",
+  "sha": "de52e2a9aac786330a4b0f9abef0c6185483f751",
+  "headline": "XTI adds third-party intel feeds and retrohunting; 15 new SaaS connectors; SaaS AI Agent Security exits Beta",
+  "summary_md": "- **Extended Threat Intelligence** gained third-party feed ingestion and enrichment, with normalization, verdict reconciliation, and four new indicator pages.\n- **XTI indicator rules** added a 30-day historical lookback (retrohunting) and three out-of-the-box rules enabled by default.\n- **15 new SaaS connectors** landed: 13 for SaaS posture configuration monitoring, plus Glean and Salesforce Agentforce for agent security scanning.\n- **Cloud Network Analyzer** now detects internet exposure of object storage (Amazon S3, Azure Blob Storage, GCS).\n- **SaaS AI Agent Security** dropped its Beta and limited-availability notice; compliance is now scoped by SBAC.",
+  "highlights": [
+    {
+      "title": "XTI now ingests and normalizes third-party threat intelligence",
+      "detail": "Indicator input sources gained a \"Third party intelligence integration\" row sourced from external marketplace integrations, merged alongside Unit 42 data into a single golden record.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators",
+        "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/configure-threat-intelligence-integrations"
+      ]
+    },
+    {
+      "title": "Indicator rules gained historical lookback and three default rules",
+      "detail": "Enable Historical Lookback runs a one-time 30-day scan per dataset evaluating 200 events per indicator, and three malicious domain, file hash, and IP rules now ship enabled by default.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicator-rules"
+      ]
+    },
+    {
+      "title": "SaaS AI Agent Security is no longer marked Beta",
+      "detail": "The note stating the feature was in Beta with limited availability and needed a Customer Service Representative to activate it was removed.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security"
+      ]
+    },
+    {
+      "title": "Cloud Network Analyzer detects exposed object storage",
+      "detail": "Amazon S3, Azure Blob Storage, and GCS were added to the internet exposure support table, and Object Storage became a selectable destination asset type for network exposure rules.",
+      "paths": [
+        "xsiam/cloud-security/network-exposure-detection/internet-exposure-detection",
+        "xsiam/cloud-security/rules-and-policies/cloud-security-rules-and-policies/create-and-manage-cloud-security-rules/create-a-network-exposure-rule"
+      ]
+    },
+    {
+      "title": "BTA availability is now stated as a default rather than a region list",
+      "detail": "The explicit eight-region list was replaced with BTA enabled by default for US and EU customers, with other regions opting into the AI Gateway Regional Hub via the Agents & LLM Experience toggle.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/threat-intel-context-in-cases-and-issues"
+      ]
+    },
+    {
+      "title": "Snowflake onboarding was rewritten around a Programmatic Access Token",
+      "detail": "The data-sharing flow is replaced by an ACCOUNTADMIN SQL script that provisions a warehouse, custom role, network policy, and PAT, and the page adds Snowflake credit consumption estimates.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/snowflake/how-to-onboard-snowflake"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators": "Adds third-party intelligence as a fourth indicator input source and documents how conflicting verdicts are reconciled by source reliability.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicator-rules": "Adds three out-of-the-box indicator rules, historical lookback, the four matched datasets, and the event field to XDM mapping used for matching.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/configure-threat-intelligence-integrations": "New page on adding threat intel feeds and enrichment integrations; notes Feed Expiration Policy is not supported and falls back to the system policy.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/indicator-field-structure": "New page listing every default XTI indicator field and its threat_intel_indicators XQL attribute; indicators are STIX 2.1 cyber-observable objects.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/investigate-indicators": "New page covering the Indicators list, its filters, and the Overview, Details, Detections, Associations, and Reports tabs of the side pane.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/exclude-xti-indicators-from-enrichment": "New page on exclusion lists, which stop enrichment from any source including Unit 42, with regex and CIDR matching.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/threat-intel-context-in-cases-and-issues": "Replaces the BTA supported-regions list with a US and EU default plus AI Gateway Regional Hub opt-in for other regions.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/using-xti-in-playbooks": "Adds four read scripts: CortexXTIGetThreatActors, CortexXTIGetMalwareFamilies, CortexXTIGetReports, and CortexXTIGetBTAContext.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/using-xti-with-threat-intel-agent": "Expands TI Agent actions from four to nine, adding threat actor, malware family, report, and BTA context lookups.",
+    "xsiam/cloud-security/network-exposure-detection/internet-exposure-detection": "Adds object storage to the supported asset types and a note that follow-up scans are triggered automatically when an external scan misses a newly exposed asset.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security": "Removes the Beta and limited-availability notice that required contacting a Customer Service Representative to activate the feature.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/snowflake/how-to-onboard-snowflake": "Replaces the onboarding flow with a PAT-based SQL script, splits Security/Identity Posture from Data Security, and adds credit consumption estimates.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/anthropic/claude": "Gains Agent Security Scanning, configured with a Claude Enterprise Compliance Access Key whose scopes are immutable once created.",
+    "xsiam/cloud-security/monitor-and-track-compliance-adherence": "Compliance assessment profiles, results, reports, and the Overview Dashboard are now governed by SBAC granular asset-group scoping.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/manage-saas-ai-agents/view-ai-ecosystem": "New page on inspecting MCP servers and agent tools from Asset Details, filtered by Agent Tool, Dataset, or MCP Tool."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
