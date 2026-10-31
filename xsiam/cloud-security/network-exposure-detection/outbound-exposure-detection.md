@@ -22,6 +22,7 @@ Outbound exposure rules do not have out of the box rules, but you can create cus
 
 CNA can detect outbound internet exposure in the following cloud services and asset types:
 
-| **Provider/ Service**        | **AWS**    | **Azure** | **GCP** |
-| ---------------------------- | ---------- | --------- | ------- |
-| **Managed virtual machines** | Amazon EC2 | –         | –       |
+|                              | AWS        | Azure | GCP |
+| ---------------------------- | ---------- | ----- | --- |
+| **Managed virtual machines** | Amazon EC2 | –     | –   |
+

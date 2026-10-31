@@ -1,7 +1,7 @@
 ---
 description: >-
-  Use Cortex XSIAM threat intelligence context to analyze indicators and
-  Behavioral Threat Analysis findings in cases and issues.
+  Analyze indicator intelligence and Behavioral Threat Analysis (BTA) findings
+  in cases and issues.
 ---
 
 # Threat intel context in cases and issues
@@ -12,9 +12,12 @@ When an indicator is associated with an issue, you can view the threat intellige
 
 ## Analyzing threat intel in a case
 
-You can access threat intel context for a case as follows:
+You can access threat intelligence context for a case as follows:
 
-### Case overview
+* By reviewing the **Artifacts** in the case **Overview**.
+* By reviewing the information in the **Threat Intel** tab.
+
+### Artifacts in case overview
 
 In the **Overview**, under **Artifacts**, you can see indicators extracted from the case.
 
@@ -22,7 +25,7 @@ Expand each indicator that is listed here and hover over it to access more infor
 
 <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FPofqUtJWWAtEvAcTiUJz%2Funknown.png?alt=media&#x26;token=fbc994f3-1d55-4016-9e69-9280b9f91d5d" alt="This screenshot from Cortex UI shows the indicators listed under Artifacts in Overview view of a case." height="349" width="299"><figcaption></figcaption></figure>
 
-### Threat Intel tab
+### Threat Intel tab in case details
 
 In the **Detailed** view of a case, access threat intel context through the **Threat Intel** tab. When indicators are identified in one or more issues grouped under the case, the tab includes overview widgets and a list of the aggregated indicators.
 
@@ -74,26 +77,9 @@ BTA performs the following actions:
 * **Supplies evidence and rationale**: Provides the model's reasoning, evidence details, and direct links to supporting Unit 42 or OSINT publications.
 * **Reconciles context**: Evaluates the "totality of case evidence"—including all extracted indicators, their relationships, and behavioral patterns—to provide a highly contextualized attribution story.
 
-### Supported regions
+### BTA availability
 
-BTA is only available on Cortex tenants located in the following regions:
-
-Americas
-
-* United States (US)
-* Canada (CA)
-
-EMEA
-
-* Italy (IT)
-* Netherlands
-* Spain (ES)
-* United Kingdom (UK)
-
-JPAC
-
-* India (IN)
-* Singapore (SG)
+BTA is enabled by default for US and EU customers. Customers in other regions may need to opt into the AI Gateway Regional Hub by enabling the Agents & LLM Experience toggle to use BTA. For more information, see _Frontier model access and AI Hub_ documentation.
 
 ### BTA eligibility
 

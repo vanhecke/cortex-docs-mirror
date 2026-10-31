@@ -14,12 +14,13 @@ Review internet exposure issues to learn which assets are exposed to the interne
 
 1. Go to **Cases & Issues**.
 2. Select the **Detection Method** filter and then select the **Cloud Network Analyzer** as the **Detecting Engine**.
-3. Select a specific issue to investigate. You can review:
+3. Select a specific issue to investigate. From the **Overview** tab, you can review:
    * Affected asset
    * Policy that triggered the exposure
    * Exposure details (Public IP, FQDN, protocol, port, and HTTPs response code)
    * Exposure path
-4.  From an issue, you can navigate to a specific affected asset and investigate further by clicking on the **Network** tab. The Network tab provides in-depth visibility over specific network details and internal network reachability:
+4. Navigate to the **Resolution** tab to access remediation guidance. This section provides actionable network-related recommendations, including "Restrict inbound internet exposure" for publicly accessible assets. Click on each recommendation to review it.
+5.  From an issue, you can navigate to a specific affected asset and investigate further by clicking on the **Network** tab. The Network tab provides in-depth visibility over specific network details and internal network reachability:
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>NOTE:</strong></p><p>The <strong>Network</strong> tab is currently only available for virtual machines.</p></div>
 

@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2238,
+  "page_count": 2262,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -1685,6 +1685,12 @@
                   ]
                 },
                 {
+                  "title": "Basecamp",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/basecamp",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "BeyondTrust",
                   "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/beyondtrust",
                   "type": "document",
@@ -2538,6 +2544,12 @@
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/docusign/docusign",
                       "type": "document",
                       "children": []
+                    },
+                    {
+                      "title": "DocuSign (Posture)",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/docusign/docusign-posture",
+                      "type": "document",
+                      "children": []
                     }
                   ]
                 },
@@ -2555,6 +2567,12 @@
                     {
                       "title": "Dropbox",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/dropbox/dropbox",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Dropbox Business",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/dropbox/dropbox-business",
                       "type": "document",
                       "children": []
                     }
@@ -2728,6 +2746,12 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "title": "Figma",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/figma",
+                  "type": "document",
+                  "children": []
                 },
                 {
                   "title": "Filigran",
@@ -3026,6 +3050,12 @@
                   ]
                 },
                 {
+                  "title": "Glean",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/glean",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "Google",
                   "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google",
                   "type": "document",
@@ -3033,6 +3063,12 @@
                     {
                       "title": "Google AI",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google/google-ai",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Google Analytics",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google/google-analytics",
                       "type": "document",
                       "children": []
                     },
@@ -3106,6 +3142,12 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "title": "GoToMeeting",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/gotomeeting",
+                  "type": "document",
+                  "children": []
                 },
                 {
                   "title": "Grammarly",
@@ -3998,6 +4040,12 @@
                       ]
                     },
                     {
+                      "title": "Microsoft Power BI",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-power-bi",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
                       "title": "Microsoft Teams",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-teams",
                       "type": "document",
@@ -4064,6 +4112,12 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "title": "Miro",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/miro",
+                  "type": "document",
+                  "children": []
                 },
                 {
                   "title": "MISP",
@@ -4882,6 +4936,12 @@
                           "children": []
                         }
                       ]
+                    },
+                    {
+                      "title": "Salesforce Agentforce",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/salesforce/salesforce-agentforce",
+                      "type": "document",
+                      "children": []
                     }
                   ]
                 },
@@ -5052,6 +5112,12 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "title": "Sharefile",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/sharefile",
+                  "type": "document",
+                  "children": []
                 },
                 {
                   "title": "Shopify",
@@ -5697,6 +5763,12 @@
                   ]
                 },
                 {
+                  "title": "Wrike",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/wrike",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "X",
                   "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/x",
                   "type": "document",
@@ -5732,6 +5804,12 @@
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/zendesk/zendesk",
                       "type": "document",
                       "children": []
+                    },
+                    {
+                      "title": "Zendesk (Posture)",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/zendesk/zendesk-posture",
+                      "type": "document",
+                      "children": []
                     }
                   ]
                 },
@@ -5762,6 +5840,12 @@
                   ]
                 },
                 {
+                  "title": "Zoho WorkDrive",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/zoho-workdrive",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "Zoom",
                   "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/zoom",
                   "type": "document",
@@ -5769,6 +5853,12 @@
                     {
                       "title": "Zoom",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/zoom/zoom",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Zoom (Posture)",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/zoom/zoom-posture",
                       "type": "document",
                       "children": []
                     }
@@ -10910,7 +11000,32 @@
                   "title": "XTI Indicators",
                   "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators",
                   "type": "document",
-                  "children": []
+                  "children": [
+                    {
+                      "title": "Investigate Indicators",
+                      "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/investigate-indicators",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Configure threat intelligence integrations",
+                      "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/configure-threat-intelligence-integrations",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Exclude XTI indicators from enrichment",
+                      "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/exclude-xti-indicators-from-enrichment",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Indicator field structure",
+                      "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/indicator-field-structure",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
                 },
                 {
                   "title": "Threat intel context in cases and issues",
@@ -12078,8 +12193,26 @@
               "children": []
             },
             {
+              "title": "Connected Apps Inventory",
+              "path": "cloud-security/cortex-cloud-saas-security/connected-apps-inventory",
+              "type": "document",
+              "children": []
+            },
+            {
               "title": "Detection Rules",
               "path": "cloud-security/cortex-cloud-saas-security/detection-rules",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Create a Custom Rule",
+              "path": "cloud-security/cortex-cloud-saas-security/create-a-custom-rule",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Create a Custom SaaS Dashboard",
+              "path": "cloud-security/cortex-cloud-saas-security/create-a-custom-saas-dashboard",
               "type": "document",
               "children": []
             },
@@ -12120,6 +12253,18 @@
                     {
                       "title": "View AI Agents",
                       "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/manage-saas-ai-agents/view-ai-agents",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "View Agents with no guardrails",
+                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/manage-saas-ai-agents/view-agents-with-no-guardrails",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "View AI Ecosystem",
+                      "path": "cloud-security/cortex-cloud-saas-security/saas-ai-agent-security/manage-saas-ai-agents/view-ai-ecosystem",
                       "type": "document",
                       "children": []
                     },

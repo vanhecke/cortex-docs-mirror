@@ -1,7 +1,7 @@
 ---
 description: >-
-  Use the Cortex XSIAM Threat Intel Dashboard to monitor intelligence
-  distribution, ingestion health, and emerging threats.
+  Visualize threat intelligence data to monitor distribution, ingestion health,
+  and emerging trends.
 ---
 
 # Threat Intel Dashboard

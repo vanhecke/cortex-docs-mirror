@@ -14,6 +14,10 @@ You can view all compliance-related details in the tenant under **Posture Manage
 This feature requires Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 {% endhint %}
 
+{% hint style="info" %}
+Users with access defined by SBAC granular scoping can only view compliance assessment profiles, assessment results, and reports when their access is scoped to the corresponding asset group. Furthermore, users can only view data within the Compliance Overview Dashboard for their assigned asset groups. For more information on granular scoping, see [manage-user-scope](../onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-user-scope "mention"). When no SBAC restriction is applied, the user’s access is determined solely by their RBAC permissions.
+{% endhint %}
+
 ## Cortex XSIAM compliance flow
 
 Cortex compliance workflow for evaluating your overall compliance posture for various compliance standards.

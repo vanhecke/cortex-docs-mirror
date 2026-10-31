@@ -1,7 +1,7 @@
 ---
 description: >-
-  Explore Extended Threat Intelligence in Cortex XSIAM to research threats,
-  investigate indicators, and strengthen security workflows.
+  Research threats, investigate indicators, and apply intelligence across Cortex
+  XSIAM workflows.
 ---
 
 # Extended Threat Intelligence
@@ -13,12 +13,12 @@ Extended Threat Intelligence (XTI) offers operationalized Threat Intelligence (T
 XTI offers the following core capabilities:
 
 * **Threat Intel Library:** Powered by Unit 42 threat intel data, the Threat Intel Library provides a unified catalog of curated threat objects (threat actors, malware families, vulnerabilities, and reports), helping you understand the broader threat landscape.
-* **XTI Indicators:** XTI indicators include first-party indicators, as well as observables extracted from detections and customer-managed indicators.
+* **XTI Indicators:** XTI indicators include first-party indicators, as well as observables extracted from detections, third-party intel normalization and aggregation, and customer-managed indicators.
 * **TI context in case and issue investigations:** Cases and issues are enriched with the XTI threat intelligence, providing SOC analysts with threat intel context during case and issue investigations.
 * **AI-driven Behavioral Threat Analysis (BTA):** XTI correlates observed behaviors and evidence from security cases and issues with known threat actor Tactics, Techniques, and Procedures (TTPs).
 * **TI investigations through XQL:** Build investigations and hunt queries, and correlate threat intel data with issues data through Cortex Query Language (XQL) using the full depth of XTI intelligence library.
 * **Interactive TI dashboard:** Leverage the built-in XQL dashboard summarizing threat intel relevant to your organization, and clone and modify it as needed.
-* **Indicator/IOC detections:** Continuously monitor your environment for known threat indicators with automated issue generation and dynamic targeting.
+* **Indicator/IOC detections:** Continuously monitor your environment for known threat indicators with automated issue generation, historical lookback (retrohunting), and dynamic targeting.
 * **Threat-aware automation and response:** Utilize built-in commands in playbooks to automate TI triage, enrichment, and response.
 * **Accessible TI with AgentiX:** Natural language assistance for TI search and explanations powered by AgentiX.
 

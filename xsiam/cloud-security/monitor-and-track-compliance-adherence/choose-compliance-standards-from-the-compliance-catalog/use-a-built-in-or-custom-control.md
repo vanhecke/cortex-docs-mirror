@@ -18,11 +18,11 @@ You can create a new control that is tailored to your own business needs, standa
 
 1. In the **Controls** catalog, click **+ Create Control**.
 2. Define control metadata, including:
-   * A single category
-   * A single sub category (optional)
-   * Control name
-   * ​Description (optional)
-   * One or more custom standards to associate the control with
+   * **Category**: You can select an existing category or create a new category by typing a new category name. To add a new category, type its name.
+   * **Sub category** (optional): You can select an existing subcategory or create a new subcategory by typing a new subcategory name. To add a new subcategory, type its name.
+   * **Control name**: Provide a name for the control.
+   * **Description** (optional): Provide a description.
+   * **Select custom standards**: Select one or more custom standards with which the control should be associated.
 3. Click **Create**.
 4. Assign a custom detection rule to the control. See [Associate a custom control to a detection rule](#associate-a-custom-control-to-a-detection-rule).
 

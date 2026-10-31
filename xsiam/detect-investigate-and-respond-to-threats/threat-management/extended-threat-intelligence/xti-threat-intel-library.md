@@ -1,7 +1,7 @@
 ---
 description: >-
-  Explore the Cortex XSIAM XTI Threat Intel Library for Unit 42 threat actors,
-  malware families, vulnerabilities, and reports.
+  Research curated threat actors, malware families, vulnerabilities, and reports
+  from Unit 42.
 ---
 
 # XTI Threat Intel Library
@@ -21,7 +21,7 @@ To access the Threat Intel Library, go to **Threat Management → Threat Intelli
 
 ## Threat Actors
 
-Use the **Threat Actor** tab to research threat actors. It can display listings in card view with a graphical representation for each threat object or in grid view as a list. You can search for specific threat actors in the search box.
+Use the **Threat Actors** tab to research threat actors. It can display listings in card view with a graphical representation for each threat object or in list view. You can search for specific threat actors in the search box.
 
 <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FfgqohfZlHMei5r9mobRS%2Funknown.png?alt=media&#x26;token=d63be7a9-dc9a-4afe-b999-2ec139433e8e" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page listing threat actors." height="411" width="624"><figcaption></figcaption></figure>
 
@@ -62,6 +62,7 @@ When you select a vulnerability, a side pane opens and the following tabs provid
 
 * **Overview**: High-level profile of the vulnerability, including description, EPSS details, CVSS details, vulnerability intelligence, and exploit intelligence.
 * **Affected Software**: Information about the software/packages affected by the vulnerability, such as software/package name, distribution, release, and affected versions.
+* **Associations**: Threat actors associated with the vulnerability.
 
 ## Reports
 

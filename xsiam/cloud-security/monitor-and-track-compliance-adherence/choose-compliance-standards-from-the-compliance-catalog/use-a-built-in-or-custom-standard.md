@@ -26,7 +26,7 @@ To reuse and modify a built-in standard, clone the built-in industry standard:
 
 You can create a custom compliance standard that is tailored to your own business needs and organizational policies.
 
-To organize controls within a custom compliance standard, you establish categories and optional sub-categories. Every control is defined as part of a specific standard and assigned to a single category within it. Sub-categories offer an additional layer of organizational structure.
+To organize controls within a custom compliance standard, you establish categories and optional sub-categories. Every control is defined as part of a specific standard and assigned to a single category within it. Sub-categories offer an additional layer of organizational structure.<br>
 
 1. In the **Standards** catalog, click **Create Standard**.
 2. Define compliance standard metadata, including:
@@ -34,8 +34,19 @@ To organize controls within a custom compliance standard, you establish categori
    2. **Description** (optional)
    3. **Labels** (optional)
 3. Click **Next.**
-4. Under **Select Controls**, you select the controls that you would like to add to the standard.
-5. Click **Create**.
+4. ​Under **Select Controls**, click **Create and Assign New Controls** to save the standard, and open the interface to create a new control for that standard.
+5. The **Create New Control** wizard appears:&#x20;
+
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FTPqNsYqubJGMeIiClega%2FCompliance-Create-New-Standard.png?alt=media&#x26;token=b4e524aa-077e-4203-8737-e83782c48cb2" alt="The screenshot shows a pop-up window with parameters for creating a new standard." height="419" width="421"><figcaption></figcaption></figure>
+
+6. Define control metadata, including:
+   1. **Category**: You can select an existing category or create a new category by typing a new category name. To add a new category, type its name.
+   2. **Sub category** (optional): You can select an existing subcategory or create a new subcategory by typing a new subcategory name. To add a new subcategory, type its name.
+   3. **​Control name**: Provide a name for the control.
+   4. **​Description** (optional): Provide a description.
+   5. **Select custom standards**: Select one or more custom standards with which the control should be associated.
+7. Click **Create** or, if you’d like to create and assign another control, click **Create and Add Another**.
+8. Assign a custom detection rule to all newly created controls, as described in [#associate-a-custom-control-to-a-detection-rule](../use-a-built-in-or-custom-control#associate-a-custom-control-to-a-detection-rule "mention").&#x20;
 
 ## Manage existing custom standards
 

@@ -6,7 +6,27 @@ description: Browse available compliance standards in Cortex XSIAM.
 
 The **Standards Catalog** page displays a list of the available standards:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FBE4ZrFLV12XR33QA4cPS%2FScreenshot%202026-09-03%20at%201.26.02%E2%80%AFPM.png?alt=media&#x26;token=434f018c-0122-4ca2-b7b6-7295a3b5c596" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FuJf9tQrUjrwV1WyshQm6%2FCompliance-Standards-Catalog.png?alt=media&#x26;token=599273c3-c7b7-4e6b-9941-2d849520f9c0" alt="The screenshot shows a list view of all standards in the Standards Catalog."><figcaption></figcaption></figure>
+
+This includes information such as:
+
+* Name
+* Version
+* Description
+* Created By
+* Controls&#x20;
+* Profiles
+* Labels
+* Is Custom
+* ID
+
+You can click the **Display** option to switch **View** from **Table** to **Card** **view**.
+
+Click on a specific standard to open the standard overview side panel with detailed information about the standard:
+
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FDsOt92AByQFSCBKMndhv%2FCompliace-Standard-Side-Pane.png?alt=media&#x26;token=0c0fb773-8f72-42f2-9f6c-37e7645f670e" alt="The screenshot shows the standard side pane including details of a specific standard, including the controls associated with it."><figcaption></figcaption></figure>
+
+From the side panel, you can view and filter controls associated with the standard, and click on a control to view its details and the rules associated with it.
 
 ## View controls associated with a specific standard
 
@@ -160,6 +180,7 @@ Clicking a control opens a side panel that displays all the control details in t
 | New Zealand Information Security Manual (NZISM)                                    | 3.4             |
 | New Zealand Information Security Manual (NZISM)                                    | 3.9             |
 | NIS 2 Directive (EU) 2022/2555                                                     | –               |
+| NIST AI 100-1                                                                      | –               |
 | NIST AI 600-1                                                                      | –               |
 | NIST Cybersecurity Framework (CSF)                                                 | 1.1             |
 | NIST Cybersecurity Framework (CSF)                                                 | 2               |

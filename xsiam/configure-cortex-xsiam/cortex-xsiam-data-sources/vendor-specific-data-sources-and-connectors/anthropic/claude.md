@@ -12,6 +12,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 * **Data Security:** Scan and protect data across the Claude service
 * **Identity Posture:** Maintain visibility and control over Claude identities, including users, groups, roles, and granular permissions.
+* Agent Security Scanning
 
 To configure this connector, follow these steps:
 
@@ -20,6 +21,53 @@ To configure this connector, follow these steps:
 
 **RBAC permissions**: Requires **View/Edit** permissions for **Log Collections**, **Data Sources**, and **Integrations** (under **Configurations > Data Collections**).
 {% endhint %}
+
+<details>
+
+<summary>Agent Security</summary>
+
+### How to configure the Anthropic Claude connector
+
+Cortex XSIAM supports Anthropic Claude Enterprise plan accounts with Compliance API access explicitly enabled by Anthropic. You must generate a Compliance Access Key through the Claude Enterprise chat interface at [claude.ai](https://claude.ai) — not through the standard Claude Console.
+
+> **Important:** Compliance Access Key scopes are immutable. To modify permissions after key creation, you must provision a new key.
+
+To access Anthropic Claude, Cortex XSIAM requires the following information, which you will specify during the connection process.
+
+* **Compliance Access Key:** A long-lived API key with the `sk-ant-api01-` prefix, generated from the Claude Enterprise admin settings. Cortex XSIAM uses this key to authenticate to the Anthropic Compliance API.
+
+Perform the following procedures in the order that they appear below.
+
+#### Task 1: Generate a Compliance Access Key
+
+**Required Permissions:** You must be logged in as a **Primary Owner** (to create a key covering all linked organizations) or an **Organization Owner** (for single-organization scope).
+
+1. Log in to your Claude Enterprise account at [https://claude.ai](https://claude.ai).
+2. Navigate to **Organization settings** → **API**, or go directly to [https://claude.ai/admin-settings/api-access](https://claude.ai/admin-settings/api-access).
+3. In the **Keys** section, click **Create key** (or **+ Create key**).
+4. Enter a descriptive name for the key (for example, the name of your integration platform).
+5. Select the compliance scopes required by your integration. Required scopes include:
+   * `read:compliance_org_data`
+   * `read:compliance_user_data`
+   * `read:compliance_activities`
+6. Click **Create**.
+7.  Copy the generated key (beginning with `sk-ant-api01-`) immediately and store it securely.
+
+    > The full key is displayed only once. If you close the window without saving it, you must delete the key and generate a new one. You must provide this value to Cortex XSIAM during the onboarding process.
+
+#### Task 2: Connect Anthropic Claude to Cortex XSIAM
+
+1. In Cortex XSIAM, navigate to **Settings** → **Data Sources & Integrations**.
+2. Click **+ Add new**.
+3. In the **Add Data Source** page, search for Anthropic Claude.
+4. Under **Recommended**, hover over the new Anthropic Claude integration and click **Add Instance** to launch the configuration wizard.
+5. Under the **Capabilities** tab, enter a name for your application.
+6. Select **Anthropic Claude** under **Capabilities**. Click **Next**.
+7. Under the **Connection** tab, enter the **Compliance Access Key** details.
+8. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
+9. A confirmation message shows that Anthropic Claude is successfully connected. Confirm the **Summary** details and click **Save instance**.
+
+</details>
 
 ### How to configure the Claude connector
 

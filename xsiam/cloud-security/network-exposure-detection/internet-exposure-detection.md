@@ -14,6 +14,10 @@ CNA detects assets that are exposed to unrestricted public network access. It us
 
 When CNA identifies an asset that is potentially exposed to the internet, it requests confirmation from an external scanning service. After the external scan finishes, CNA publishes network exposure findings and issues, as well as an internal network topology to map the path between the internet and the asset. You can review this information and mitigate risks.
 
+{% hint style="info" %}
+Due to the dynamic nature of cloud environments, external scans may miss newly exposed assets. In such cases, Cortex Cloud automatically triggers follow-up scans.
+{% endhint %}
+
 ## **External network scanning service**
 
 When CNA determines that an asset is potentially exposed to the internet, it forwards the public IP address or a fully qualified domain name (FQDN) to the external scanning service. The service verifies whether the IP or FQDN already exists in its database. If a match is found, the service notifies CNA and sends the additional information retrieved by the scan. The scan covers the entire internet rather than a subset of IP addresses owned by Cortex Cloud customers.
@@ -35,7 +39,7 @@ The external network scanning service scans the entire internet CIDRs two times 
 
 The external network scanning service collects the following information:
 
-| **Information type**                                                | **Examples**                   |
+| Information type                                                    | Examples                       |
 | ------------------------------------------------------------------- | ------------------------------ |
 | Protocol and port                                                   | tcp/80, tcp/443, tcp/22        |
 | Server information (Service or daemon connected to an exposed port) | Apache, Microsoft IIS, OpenSSH |
@@ -74,12 +78,15 @@ Cortex XSIAM includes out-of-the-box internet exposure rules and allows you to d
 
 CNA detects internet exposure for the following cloud services and asset types:
 
-| **Provider/ Service**        | **AWS**                                                           | **Azure**                                                                                                            | **GCP**                                                           |
-| ---------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| **Managed virtual machines** | <ul><li>Amazon EC2</li></ul>                                      | <ul><li>Azure Virtual Machines</li></ul>                                                                             | <ul><li>GCP Compute Instances</li></ul>                           |
-| **Managed databases**        | <ul><li>RDS</li><li>Redshift</li></ul>                            | <ul><li>Azure SQL</li><li>Azure Database for Postgresql</li><li>Azure Database for MySQL</li><li>Cosmos DB</li></ul> | –                                                                 |
-| **Serverless functions**     | <ul><li>AWS Lambda</li></ul>                                      | –                                                                                                                    | –                                                                 |
-| **Managed Kubernetes**       | <ul><li>EKS (Services behind load balancer and ingress)</li></ul> | <ul><li>AKS (Services behind load balancer and ingress)</li></ul>                                                    | <ul><li>GKE (Services behind load balancer and ingress)</li></ul> |
+CNA detects internet exposure for the following cloud services and asset types:
+
+|                              | AWS                                                               | Azure                                                                                                                       | GCP                                                               |
+| ---------------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| **Managed virtual machines** | <ul><li>Amazon EC2</li></ul>                                      | <ul><li>Azure Virtual Machines</li></ul>                                                                                    | <ul><li>GCP Compute Instances</li></ul>                           |
+| **Managed databases**        | <ul><li>RDS</li><li>Redshift</li></ul>                            | <p></p><ul><li>Azure SQL</li><li>Azure Database for Postgresql</li><li>Azure Database for MySQL</li><li>Cosmos DB</li></ul> | –                                                                 |
+| **Serverless functions**     | <ul><li>AWS Lambda</li></ul>                                      | –                                                                                                                           | –                                                                 |
+| **Managed Kubernetes**       | <ul><li>EKS (Services behind load balancer and ingress)</li></ul> | <ul><li>AKS (Services behind load balancer and ingress)</li></ul>                                                           | <ul><li>GKE (Services behind load balancer and ingress)</li></ul> |
+| **Object storage**           | <ul><li>Amazon S3</li></ul>                                       | <ul><li>Azure Blob Storage</li></ul>                                                                                        | <ul><li>GCS</li></ul>                                             |
 
 CNA supports Kubernetes containers exposed to the internet behind a load balancer or behind an ingress.
 

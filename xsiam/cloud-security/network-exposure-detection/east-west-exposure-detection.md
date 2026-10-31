@@ -22,6 +22,6 @@ East-west exposure rules do not have out of the box rules, but you can create cu
 
 CNA can detect east-west exposure in the following cloud services and asset types:
 
-| **Provider/ Service**        | **AWS**    | **Azure** | **Azure** |
-| ---------------------------- | ---------- | --------- | --------- |
-| **Managed virtual machines** | Amazon EC2 | –         | –         |
+|                              | AWS        | Azure | GCP |
+| ---------------------------- | ---------- | ----- | --- |
+| **Managed virtual machines** | Amazon EC2 | –     | –   |

@@ -8,10 +8,6 @@ description: >-
 
 Cortex's [AI Security Posture Management (AISPM)](../cortex-cloud-ai-security) module surfaces SaaS AI Agent data to help you tackle the unique challenges of securing AI agents deployed across enterprise SaaS environments. It provides your security teams with comprehensive visibility, proactive threat detection, and automated enforcement mechanisms specifically tailored for agentic platforms. To get started, see [Setup SaaS Security for AISPM](saas-ai-agent-security/setup-saas-security-for-aispm).
 
-{% hint style="info" %}
-Note: SaaS AI Agent Security is currently in Beta with limited availability. Contact your Customer Service Representative to activate AI Agent Security in your environment.
-{% endhint %}
-
 #### Core Capabilities
 
 AISPM helps protect the autonomous workflows in your cloud environment with following key functionality:

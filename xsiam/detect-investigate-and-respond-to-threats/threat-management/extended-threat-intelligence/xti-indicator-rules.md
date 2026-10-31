@@ -1,25 +1,40 @@
 ---
 description: >-
-  Create Cortex XSIAM XTI indicator rules to detect known threat indicators and
-  generate issues from matching data.
+  Create indicator rules that detect known threat indicators and generate issues
+  from matching data.
 ---
 
 # XTI indicator rules
 
 Use XTI indicator rules to monitor your environment for known threat indicators—such as malicious IPs, domains, and file hashes. Configure an indicator rule to scan collected log data and generate an issue for investigation upon a match.
 
-XTI indicator rules offer smart, dynamic targeting. In addition to manually selecting static lists of indicators, you can build dynamic, attribute-based filters using rich threat intelligence context. For example, you can create a rule that automatically targets "all indicators linked to a specific threat actor with a malicious verdict". As new intel is ingested that matches your filters, the rule dynamically updates its scope without manual intervention.
+XTI indicator rules offer smart, dynamic targeting. In addition to manually selecting static lists of indicators, you can build dynamic, attribute-based filters using rich threat intelligence context. For example, you can create a rule that automatically targets "all indicators linked to a specific threat actor with a malicious verdict". As new intel is ingested that matches your filters, the rule dynamically updates its scope without manual intervention. Historical lookback through recurring retrohunting enables ongoing scanning of past log data.
 
-## Indicator rule limits
+## Out-of-the box indicator rules
 
-* Each tenant is limited to a maximum of 4 million indicators flagged by indicator rules.
-* The maximum number of indicators allowed per rule depends on the scoping mechanism used (static list or dynamic filter). Rules using static lists support up to 1,000 indicators, while rules using dynamic filters can support up to 1 million indicators. If you require a higher limit, reach out to Palo Alto Networks.
+Cortex provides out-of-the-box (OOTB) indicator rules to empower security teams with immediate, battle-tested protection that requires minimal setup effort. These rules are designed to bridge the gap between initial onboarding and high-maturity detection engineering by providing broad, industry-standard coverage for common threats.&#x20;
+
+The following out-of-the-box indicator rules are enabled by default and can be disabled if needed:
+
+| **Rule name**                                                              | **Description**                                                                                                                                                                                                                                                                                      |
+| -------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Malicious domain associated with a known threat actor or malware family    | Identifies activity involving a domain classified as malicious by threat intelligence and associated with at least one known threat actor or malware family, indicating contact with attributed adversary infrastructure.                                                                            |
+| Malicious file hash associated with a known threat actor or malware family | <p>Identifies a file whose hash is classified as malicious by threat intelligence and is associated with at least one known threat actor or malware family. Hash matches are deterministic and indicate the presence of tooling or malware attributed to tracked adversary activity. </p><p><br></p> |
+| Malicious IP address associated with a known threat actor or malware       | Identifies activity involving an IP address classified as malicious by threat intelligence and associated with at least one known threat actor or malware family. Note that IP addresses are more frequently shared across hosting providers, proxies, and CDNs than other indicator types.          |
+
+
 
 ## Supported indicator rule types
 
 Currently, only detection rules are supported.
 
 You can create a detection rule using a static list of manually selected indicators or a dynamic filter that automatically adds new indicators to the rule based on the filter conditions.
+
+## Indicator rule limits
+
+* Each tenant is limited to a maximum of 4 million indicators flagged by indicator rules.
+* The maximum number of indicators allowed per rule depends on the scoping mechanism used (static list or dynamic filter). Rules using static lists support up to 1,000 indicators, while rules using dynamic filters can support up to 1,000,000 indicators. If you require a higher limit, reach out to Palo Alto Networks.
+* Retrohunting evaluates 200 events per indicator, processing the earliest 200 events ingested.
 
 ## Permissions required for using indicator rules
 
@@ -31,6 +46,8 @@ Creating, modifying, enabling/disabling, and deleting indicator rules requires *
 
 To view and manage indicator rules, go to **Threat Management → Detection Rules → Indicator Rules**. For each rule, you can see: Modification Date, Name, Type, Target, Severity, # of Issues, Created by, Description, Status, Rule ID, and Creation Date.
 
+To view issues generated by a specific rule, right-click on the rule and select **View Related Issues**.
+
 ## Create an indicator rule for detection
 
 To create a detection rule:
@@ -40,13 +57,25 @@ To create a detection rule:
 3. In the **Overview**, provide:
    1. **Rule Name**: The rule name is used when creating issues triggered by the rule (The title and description of an issue will include the rule name and the indicator value). The rule name can include up to 75 characters; no special characters are allowed.
    2. **Severity** (Critical, High, Medium, or Low): The severity of an indicator rule determines the severity of issues created as a result of rule matching. Severity also dictates rule priority. If two rules flag the same indicator, the rule with the highest severity is associated with the indicator and the corresponding issue. If two rules have the same severity, the last modified rule has priority.
-   3. **Description** (Optional).
+   3. **Description** (Optional)
+   4.  You can optionally select to **Enable Historical Lookback** to enable one-time lookback scan per dataset triggered on rule creation and rule edit for the last 30 days. Retrohunting evaluates 200 events per indicator, processing the earliest 200 events ingested.&#x20;
+
+       Select the data sets for the scans. All datasets are preselected by default.
+
+       | **Dataset**      | **Description**                                                                                                                                   | **Indicators in scope** |
+       | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+       | XDR Data         | The **xdr\_data** dataset is the primary normalized dataset for endpoint and network telemetry.                                                   | File hash, IP, Domain   |
+       | Email Data       | The **email\_data** dataset contains normalized information related to email traffic and security events ingested from supported email providers. | File hash, IP           |
+       | Cloud Audit Logs | The **cloud\_audit\_logs** dataset stores normalized audit telemetry from public cloud environments.                                              | IP                      |
+       | SaaS Audit Logs  | The **saas\_audit\_logs** dataset contains normalized logs from third-party SaaS applications.                                                    | IP                      |
 4. Select **Next**.
 5. In the **Select Target Indicators**, select one of the following.
-   1. **Static List**: Manually select indicators one by one. You can select up to 1000 indicators.
+   1. **Static List**: Manually select indicators one by one. Click on **Add Indicators** to filter and add them. You can select up to 1000 indicators.
    2. **Dynamic Filters**: Specify a filter. The filter automatically adds new indicators to the rule based on the filter conditions, up to 1 million indicators per rule.
 6. Select **Next**.
 7. Confirm the details and select **Create New Rule** to save the rule.
+
+During forward-looking matching, Cortex generates a single issue for each indicator. Retrohunting generates a separate issue for each indicator per dataset. When investigating an issue, you can view matching indicators and matching raw events from the issue side pane.
 
 ## Modify an indicator rule
 
@@ -85,5 +114,34 @@ To delete a rule:
 2. Right-click a rule and then select **Delete Rule**.
 3. Confirm by selecting **Delete**.
 
-\
+### Datasets used for indicator rule matching
+
+XTI indicator rules match against the following datasets:
+
+| **Dataset**      | **Description**                                                                                                                                   | **Indicators in scope** |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| XDR Data         | The **xdr\_data** dataset is the primary normalized dataset for endpoint and network telemetry.                                                   | File hash, IP, Domain   |
+| Email Data       | The **email\_data** dataset contains normalized information related to email traffic and security events ingested from supported email providers. | File hash, IP           |
+| Cloud Audit Logs | The **cloud\_audit\_logs** dataset stores normalized audit telemetry from public cloud environments.                                              | IP                      |
+| SaaS Audit Logs  | The **saas\_audit\_logs** dataset contains normalized logs from third-party SaaS applications.                                                    | IP                      |
+
+
+
+### Event field mapping
+
+The following event fields are utilized for indicator rule matching against a dataset:
+
+| **Event field**                                                    | **Normalized XDM**                                                                                                                                                                      | **XTI type** |
+| ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| action\_process\_image\_sha256                                     | xdm.target.process.executable.sha256                                                                                                                                                    | File Hash    |
+| action\_process\_image\_md5                                        | xdm.target.process.executable.md5                                                                                                                                                       | File Hash    |
+| action\_file\_sha256                                               | xdm.target.file.sha256                                                                                                                                                                  | File Hash    |
+| action\_file\_md5                                                  | xdm.target.file.md5                                                                                                                                                                     | File Hash    |
+| action\_remote\_ip                                                 | <p>Can be one of the following:</p><p><br></p><p>Xdm.target.host.ipv4_addresses</p><p>Xdm.target.ipv4</p><p>Xdm.target.ipv6</p><p>Xdm.intermediate.ipv4</p><p>xdm.intermediate.ipv6</p> | IP           |
+| action\_external\_hostname                                         | <p>Can be one of the following:</p><p><br></p><p>Xdm.intermediate.host.fqdn</p><p>Xdm.source.host.fqdn</p><p>Xdm.target.host.fqdn</p><p>Xdm.target.ipv4</p><p>xdm.target.ipv6</p>       | Domain       |
+| action\_remote\_ip                                                 | <p>Can be one of the following:</p><p><br></p><p>Xdm.intermediate.ipv4</p><p>Xdm.intermediate.ipv6</p><p>Xdm.target.host.ipv4_addresses</p><p>Xdm.target.ipv4</p><p>xdm.target.ipv6</p> | IP           |
+| action\_local\_ip                                                  | <p>Can be one of the following:</p><p><br></p><p>Xdm.source.ipv4</p><p>xdm.source.ipv6</p>                                                                                              | IP           |
+| <p>action_external_hostname</p><p>dst_action_external_hostname</p> | <p>Can be one of the following:</p><p><br></p><p>Xdm.target.host.fqdn</p><p>Xdm.target.ipv4</p><p>Xdm.target.ipv6</p><p><br></p>                                                        | Domain, IP   |
+| dns\_query\_name                                                   | xdm.network.dns.dns\_question.name                                                                                                                                                      | Domain       |
+
 <br>

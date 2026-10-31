@@ -1,7 +1,7 @@
 ---
 description: >-
-  Use the Cortex XSIAM Threat Intel Agent to list, enrich, and update Extended
-  Threat Intelligence indicators.
+  Use the Threat Intel Agent to list, enrich, and update XTI indicators, and
+  more.
 ---
 
 # Using XTI with Threat Intel Agent
@@ -16,7 +16,7 @@ Agentic Assistant Threat Intel (TI) Agent works with Extended Threat Intelligenc
 
 ## TI Agent actions supported by XTI
 
-The TI Agent can perform various read and write actions. The TI Agent can perform the following actions for XTI:
+The TI Agent can perform the following actions related to investigating XTI indicators and threat objects:
 
 {% hint style="info" %}
 TI agent reading from and writing to the XTI dataset supports the same indicator types that are supported by XTI:&#x20;
@@ -27,16 +27,16 @@ TI agent reading from and writing to the XTI dataset supports the same indicator
 * URLs
 {% endhint %}
 
-| **Action**                   | **Example prompt**                              |
-| ---------------------------- | ----------------------------------------------- |
-| List indicators              | Show me the most recent malicious IP indicators |
-| List indicator relationships | Show me relationships with 183.132.45.96        |
-| Update an Indicator          | Update 1.1.1.10 to verdict Benign               |
-| Enrich an indicator          | Show me information about 192.43.254.85         |
-
-{% hint style="info" %}
-Enrich CVE is currently not supported.
-{% endhint %}
+| **Action**                                                              | **Description**                                                                                                                                                               | **Example prompt**                                                               |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| Cortex - List Indicators                                                | Lists and describes indicators.                                                                                                                                               | Show me the most recent malicious IP indicators                                  |
+| Cortex - List indicator relationships                                   | Lists indicator relationships, including the threat actors and malware families related to the indicator.                                                                     | Show me relationships with 183.132.45.96                                         |
+| Cortex - Update Indicator                                               | Updates indicator fields.                                                                                                                                                     | Update IP 1.1.1.10 to verdict Benign                                             |
+| <p>Enrich Domain</p><p>Enrich File</p><p>Enrich IP</p><p>Enrich URL</p> | <p>Provides detailed context and intelligence about a specific indicator from all available sources. </p><p><strong>Note</strong>: Enrich CVE is currently not supported.</p> | Show me information about 192.43.254.85                                          |
+| Cortex - XTI Get Threat Actors                                          | Lists and describes threat actors.                                                                                                                                            | Show me information on Opaque Draco.                                             |
+| Cortex - XTI Get Malware Families                                       | Lists and describes malware families.                                                                                                                                         | Show me information about the malware family VenomRAT.                           |
+| Cortex - XTI Get Reports                                                | Lists and describes threat intel reports.                                                                                                                                     | <p>Show me reports about Opaque Draco.</p><p>Show me reports about VenomRAT.</p> |
+| Cortex - XTI Get BTA Context                                            | Provides Behavioral Threat Analysis (BTA) information related to a specific case.                                                                                             | Show me the BTA information on case 3012.                                        |
 
 **Related links**
 
