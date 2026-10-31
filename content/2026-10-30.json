@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-30",
+  "sha": "a5426bb7ca01d0068fcda2e3f7c25768c7ba52b8",
+  "committed_at": "2026-10-30T16:13:54+02:00",
+  "packs": [
+    {
+      "name": "XSOARIncidentExporter",
+      "insertions": 1830,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "a5426bb7ca01d0068fcda2e3f7c25768c7ba52b8",
+      "subject": "Add XSOARIncidentExporter pack (push integration) (#46412)"
+    }
+  ]
+}
