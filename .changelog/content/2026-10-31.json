@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-31",
+  "source": "content",
+  "sha": "9fb1cdd6a63533607b0bafd4be6402c301b0a15a",
+  "headline": "A quiet day — no content packs changed in the 31 October window",
+  "summary_md": "- Nothing moved: the snapshot records **no packs changed and no commits** for the 31 October window, and the export's run marker counts `0`.\n- Upstream head stayed at `a5426bb7` of 30 October 16:13 +02:00 — the same head the 30 October export recorded, so `demisto/content` gained no new commit at all between the two runs.\n- That head commit — the XSOARIncidentExporter pack addition (#46412) — is counted in the 30 October window, not this one.\n- No pack was added, updated or withdrawn, so there is nothing here to act on.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
