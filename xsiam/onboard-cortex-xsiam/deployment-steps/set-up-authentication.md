@@ -22,6 +22,7 @@ SSO authentication provides several administrative advantages:
 * Removes the administrative burden of requiring separate accounts to be configured through the Customer Support Portal.
 * Enforces multi-factor authentication (MFA) and any conditional access policies on the user login at the IdP before granting a user access to Cortex XSIAM.
 * Maps SAML group memberships to user groups and roles, allowing you to manage role-based access control.
+* Automated user lifecycle management, which enables automatic de-provisioning and purging of inactive SSO user records based on a configurable inactivity threshold. For more information, see [Configure SSO user removal](authenticate-users-using-sso#configure-sso-user-removal).
 
 Customer Support Portal authentication, by contrast, is useful if you have users who need the same permissions across multiple tenants. If you use SSO for multiple tenants, you must set up the SSO configuration separately for each tenant, both in the IdP and in Cortex XSIAM.
 
@@ -30,5 +31,7 @@ To restrict a user to SSO login only, ensure they are not assigned the **Cortex 
 For more information, see [Assign user roles and groups](set-up-users-and-roles/assign-user-roles-and-groups).
 
 {% hint style="info" %}
+**Note**
+
 You should have at least one user in the Customer Support Portal for backup, in case of any authentication issues with your IdP provider.
 {% endhint %}

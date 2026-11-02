@@ -4,6 +4,12 @@ description: Monitor in-progress and completed Cortex XSIAM queries in Query Cen
 
 # Overview of the Query Center
 
+{% hint style="warning" %}
+#### Prerequisite
+
+Query Center requires **View/Edit** RBAC permissions for **Query Center** (under **Investigation & Response → Search**).
+{% endhint %}
+
 The **Query Center** displays information about all queries that were run on the tenant, and the queries that are currently **In Progress**. The **Query Center** displays the following tabs:
 
 *   **Query History**

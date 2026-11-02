@@ -4,6 +4,12 @@ description: View in-progress and completed queries in Query Center in Cortex XS
 
 # Overview of the Query Center
 
+{% hint style="warning" %}
+#### Prerequisite
+
+Query Center requires **View/Edit** RBAC permissions for **Query Center** (under **Investigation & Response** → **Search**).
+{% endhint %}
+
 The **Query Center** displays information about all queries that were run on the tenant, and the queries that are currently **In Progress**. The **Query Center** displays the following tabs:
 
 *   **Query History**

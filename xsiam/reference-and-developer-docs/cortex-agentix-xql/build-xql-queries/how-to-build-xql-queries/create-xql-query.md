@@ -8,13 +8,20 @@ Review the following topics:
 
 * [How to build XQL queries]()
 
+{% hint style="warning" %}
+#### Prerequisite
+
+* **Query Center** (under **Investigation & Response** → **Search**) requires **View/Edit** permissions to access **XQL Search** and run manual queries.
+* **Scheduled Queries** (under **Investigation & Response** → **Search**) requires **View/Edit** permissions to automate queries. The **Schedule** button is only visible in **XQL Search** if you have **View/Edit** permissions for both **Query Center** and **Scheduled Queries**. For more information, see [Scheduled Queries permissions](../../../role-based-access-control/investigation-and-response-permissions/search-permissions/scheduled-queries-permissions).
+{% endhint %}
+
 Build Cortex Query Language (XQL) queries to analyze raw log data stored in Cortex XSIAM. You can query the Cortex Data Model (XDM) or datasets using specific syntax.
 
 <details>
 
 <summary>How to create a XDM query</summary>
 
-1. From Cortex AgentiX, select **Investigation & Response** → **Search** → **Query Builder**.
+1. From Cortex AgentiX, select **Investigation & Response** → **Search** → **XQL Search**.
 2. Click **XQL**.
 3.  _(Optional)_ Change the default time period against which to run your query from the time picker at the top right of the window. You can select the required time period from any of the following options available:
 
@@ -46,8 +53,8 @@ Build Cortex Query Language (XQL) queries to analyze raw log data stored in Cort
             | limit 100  
         ```
 6. Choose when to run your query:
-   * Run the query immediately.
-   * Run the query by the specified date and time, or on a specific date, by selecting the calendar icon (![query-calendar-icon.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ecc2f1d84a0c8f48991afeadea0050026af46e29%2Feb3b32c669ba53c9a0fdf3d660dfdbd58a8a443bfb8f847de1b32e6b2948cdcc.png?alt=media)).
+   * **Run**: Execute the query immediately.
+   * **Schedule**: Automate the execution of the query by specific date, time, or recurring frequency by clicking **Schedule**.
 7. _(Optional)_ The Save As options save your query for future use:
    * **Correlation Rule**: When compatible, saves the query as a Correlation Rule. For more information, see [What's a correlation rule?](../../../../detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-correlation-rule).
    * **Query to Library**: Saves the query to your personal query library. For more information, see [Manage your personal query library](../manage-your-personal-query-library).
@@ -65,7 +72,7 @@ While the query is running, you can navigate away from the page. A notification 
 
 <summary>How to create a dataset query</summary>
 
-1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Builder**.
+1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **XQL Search**.
 2. Click **XQL**.
 3.  _(Optional)_ Change the default time period against which to run your query from the time picker at the top right of the window. You can select the required **Timeframe** from any of the following options available:
 
@@ -96,8 +103,8 @@ While the query is running, you can navigate away from the page. A notification 
         | limit 250  
         ```
 6. Choose when to run your query:
-   * Run the query immediately.
-   * Run the query by the specified date and time, or on a specific date, by selecting the calendar icon (![query-calendar-icon.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ecc2f1d84a0c8f48991afeadea0050026af46e29%2Feb3b32c669ba53c9a0fdf3d660dfdbd58a8a443bfb8f847de1b32e6b2948cdcc.png?alt=media)).
+   * **Run**: Execute the query immediately.
+   * **Schedule**: Automate the execution of the query by specific date, time, or recurring frequency by clicking **Schedule**.
 7. _(Optional)_ The Save As options save your query for future use:
    * **BIOC Rule**: When compatible, saves the query as a BIOC rule. The XQL query must contain a filter for the **event\_type** field.
    * **Correlation Rule**: When compatible, saves the query as a Correlation Rule. For more information, see [What's a correlation rule?](../../../../detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-correlation-rule).

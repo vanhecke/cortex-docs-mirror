@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2262,
+  "page_count": 2267,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -465,8 +465,20 @@
                       "path": "onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-saved-queries",
                       "type": "document",
                       "children": []
+                    },
+                    {
+                      "title": "Manage access to datasets",
+                      "path": "onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-datasets",
+                      "type": "document",
+                      "children": []
                     }
                   ]
+                },
+                {
+                  "title": "Access Context Switching",
+                  "path": "onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/access-context-switching",
+                  "type": "document",
+                  "children": []
                 }
               ]
             },
@@ -635,6 +647,12 @@
             {
               "title": "Configure Cortex Data Lake tier",
               "path": "configure-cortex-xsiam/data-management/configure-cortex-data-lake-tier",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Configure Data Pipelines",
+              "path": "configure-cortex-xsiam/data-management/configure-data-pipelines",
               "type": "document",
               "children": []
             },
@@ -10313,7 +10331,7 @@
                   ]
                 },
                 {
-                  "title": "Manage your personal query library",
+                  "title": "Manage your query library",
                   "path": "detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/manage-your-personal-query-library",
                   "type": "document",
                   "children": []
@@ -12814,7 +12832,7 @@
                   ]
                 },
                 {
-                  "title": "Manage your personal query library",
+                  "title": "Manage your query library",
                   "path": "reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/manage-your-personal-query-library",
                   "type": "document",
                   "children": []
@@ -13236,6 +13254,12 @@
                   "children": []
                 },
                 {
+                  "title": "Dataset Management permissions",
+                  "path": "reference-and-developer-docs/role-based-access-control/configuration-permissions/dataset-management-permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "Data Management permissions",
                   "path": "reference-and-developer-docs/role-based-access-control/configuration-permissions/data-management-permissions",
                   "type": "document",
@@ -13402,6 +13426,12 @@
                     {
                       "title": "Query Center permissions",
                       "path": "reference-and-developer-docs/role-based-access-control/investigation-and-response-permissions/search-permissions/query-center-permissions",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Scheduled Queries permissions",
+                      "path": "reference-and-developer-docs/role-based-access-control/investigation-and-response-permissions/search-permissions/scheduled-queries-permissions",
                       "type": "document",
                       "children": []
                     },

@@ -10,7 +10,7 @@ Review the following:
 
 * [Manage access to objects]()
 
-The **Report Templates** page serves as the central repository where you can view, create, and modify report templates for your reports. By using object-level access, you can ensure that custom (user-defined) report templates, such as those used for specialized department metrics or sensitive internal audits, are only accessible to authorized users and user groups. Your access is determined by your role permissions combined with report template ownership; you can only interact with report templates where you are the Owner, report templates explicitly shared with you (or your user group), or report templates marked as **Public**.
+The **Report Templates** page serves as the central repository where you can view, create, and modify report templates for your reports. By using object-level access, you can ensure that custom (user-defined) report templates, such as those used for specialized department metrics or sensitive internal audits, are only accessible to authorized users and user groups. Your access is determined by your role permissions combined with report template ownership; you can only interact with report templates where you are the Owner, report templates explicitly shared with you (or your user group), or report templates marked as **Public**. By default, newly created report templates are **Restricted**.
 
 {% hint style="warning" %}
 ### Prerequisite
@@ -19,8 +19,11 @@ The **Report Templates** page serves as the central repository where you can vie
 
     The configuration of these settings defines the authorized sharing workflows for all custom objects, including report templates:
 
-    * **Enable "Owners can Share objects they created"**: Grants owners the ability to share report templates with specific users, user groups, and API keys. This enables the **Share** option in the right-click menu for any report template listed on the **Report Templates** page.
-    * **Disable "Owners can Share objects they created"**: Restricts owners to managing only **General access** (**Public** vs. **Restricted**). In this case, the **Share** option is removed from the report template menu on the **Report Templates** page and is replaced with the **Manage Access** option.
+    * **Owners can Share objects they created**: Grants owners the ability to share report templates with specific users, user groups, and API keys. This enables the Share option in the right-click menu for any report template listed on the **Report Templates** page.
+    * **Owners and editors can change the general access**: Allows owners and any user with Editor access to manage **General access** (**Public** vs. **Restricted**). In this case, the **Share** option is removed from the report template menu on the **Report Templates** page and is replaced with the **Manage Access** option.
+    * **Default access for newly created objects**: New report templates follow the access level defined in your tenant settings, which defaults to **Restricted**.
+
+    For more information on configuring tenant-level settings, see [Manage access to objects]().
 * **Define Scope-Based Access Control (SBAC)**: While per-object access controls the visibility of the report template itself, the underlying data in generated reports remains governed by SBAC. The scope of a generated report is based on the scope of the user who last saved the report template. Ensure the report template creator or last editor has the appropriate data permissions to provide intended results for all report recipients. For more information on defining SBAC, see [Manage user scope](../manage-user-scope).
 {% endhint %}
 
@@ -74,7 +77,7 @@ Role permissions define the functional capabilities for report templates and det
    * **Disabled**: Users cannot navigate to the **Report Templates** or **Reports** pages. Report templates cannot be shared with this role.
    * **Enabled**: Allows report templates to be accessed and managed according to defined sub-permissions.
 5. If **Enabled**, assign specific capabilities:
-   * **Create Reports**: Enables the **New Template** button, allowing the user to create new custom report templates. The user who creates the report template is designated as the **Owner**.
+   * **Create Reports**: Enables the **New Template** button, allowing the user to create new custom report templates. The user who creates the report template is designated as the **Owner**. By default, newly created report templates are assigned an initial access state (**Restricted** or **Public**) based on your tenant-level access settings.
    * **Edit Public Reports**: Allows the user to modify custom report templates set to **Public**, even if they are not the **Owner**.
 6. Click **Save**.
 

@@ -14,16 +14,21 @@ Managing user roles in Cortex XSIAM Access Management requires **View/Edit** RBA
 
 Review the following topics:
 
-* Set up users and roles
-* User group management
-* Assign user roles and groups
-* Manage user roles and access management
+* [Set up users, groups, and roles](../../deployment-steps/set-up-users-and-roles)
+* [User group management](../../deployment-steps/set-up-users-and-roles/user-group-management)
+* [Assign user roles and groups](../../deployment-steps/set-up-users-and-roles/assign-user-roles-and-groups)
+* [Manage user roles and access management]()
 
 Manage user roles that are assigned to Cortex XSIAM users, user groups, or API keys. User roles enable you to define the type of access and actions a user can perform.
 
-You can only set dataset access permissions from a user role in Cortex XSIAM **Access Management** for the tenant. When creating user roles from the Cortex Gateway, these settings are disabled. By default, dataset access management is disabled, and users have access to all datasets. If you enable dataset access management, you must configure access permissions for each dataset type and for each user role. When a dataset component is enabled for a particular role, the Issues and Cases pages include information about datasets.
+You can only set dataset access permissions from a user role in Cortex XSIAM **Access Management** for the tenant. When creating user roles from the Cortex Gateway, these settings are disabled. By default, dataset access management is disabled, and users have access to all system datasets; existing custom roles keep the settings previously saved for them. If you enable dataset access management, you must configure access permissions for each user role based on the dataset type:
 
-Be aware that even with scoped access to dataset rows applied, users can still indirectly access unauthorized dataset rows through dataset views and correlation rules. You can prevent this by ensuring that users don't have access to these dataset views and are unable to write correlation rules based on these datasets by enabling dataset access management for the relevant user roles and limiting access to the applicable datasets. You may also want to consider not allowing these dataset-scoped users to write correlation rules, which we recommend as a best practice. For more information on row-level scoping, see Manage user scope.
+* **System-managed datasets**: (Raw, System, Snapshot, and External) Configure access permissions using RBAC for each dataset under **Datasets**.
+* **User-managed datasets**: (User, Lookup, Dataset Views, and Correlation) Configure access using the **Dataset Management** page (under **Configurations** → **Data Management**) and per-object sharing.
+
+When a dataset component is enabled for a particular role, the Issues and Cases pages include information about datasets.
+
+Be aware that even with scoped access to dataset rows applied, users can still indirectly access unauthorized dataset rows through dataset views and correlation rules. You can prevent this by ensuring that users don't have access to these dataset views and are unable to write correlation rules based on these datasets by managing per-object sharing and limiting role-level creation capabilities. For more information on row-level scoping, see [Manage user scope](manage-user-scope).
 
 <details>
 
@@ -36,7 +41,9 @@ Be aware that even with scoped access to dataset rows applied, users can still i
 5. Under **Components**, expand each list and select the permissions for each of the components.
 6. Under **Datasets (Disabled)**, you have two options for setting the Cortex Query Language (XQL) dataset access permissions for the user role:
    * Set the user role with access to all XQL datasets by leaving the dataset access management as disabled (default).
-   * Set the user role with limited access to certain XQL datasets by selecting the **Enable dataset access management** toggle and selecting the datasets under the different dataset category headings.
+   *   Set the user role with limited access to certain XQL datasets by selecting the **Enable dataset access management** toggle and selecting the datasets under the different dataset category headings.
+
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4>Note</h4><p>Only system-managed datasets are listed here. User-managed datasets (User, Lookup, Dataset Views, and Correlation) are managed through the <strong>Dataset Management</strong> page and per-object sharing.</p></div>
 7. Click **Save**.
 
 </details>
@@ -52,7 +59,9 @@ Be aware that even with scoped access to dataset rows applied, users can still i
 5. Under **Components**, expand each list and select the permissions for each of the components.
 6. Under **Datasets**, you have two options for setting the Cortex Query Language (XQL) dataset access permissions for the user role:
    * Set the user role with access to all XQL datasets by disabling the **Enable dataset access management** toggle.
-   * Set the user role with limited access to certain XQL datasets by selecting the **Enable dataset access management** toggle and selecting the datasets under the different dataset category headings.
+   *   Set the user role with limited access to certain XQL datasets by selecting the **Enable dataset access management** toggle and selecting the datasets under the different dataset category headings.
+
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4>Note</h4><p>Only system-managed datasets are listed here. User-managed datasets (User, Lookup, Dataset Views, and Correlation) are managed through the <strong>Dataset Management</strong> page and per-object sharing.</p></div>
 7. Click **Save**.
 
 </details>
@@ -68,7 +77,9 @@ Be aware that even with scoped access to dataset rows applied, users can still i
 5. Under **Components**, expand each list and select the permissions for each of the components.
 6. Under **Datasets**, you have two options for setting the Cortex Query Language (XQL) dataset access permissions for the user role:
    * Set the user role with access to all XQL datasets by disabling the **Enable dataset access management** toggle.
-   * Set the user role with limited access to certain XQL datasets by selecting the **Enable dataset access management** toggle and selecting the datasets under the different dataset category headings.
+   *   Set the user role with limited access to certain XQL datasets by selecting the **Enable dataset access management** toggle and selecting the datasets under the different dataset category headings.
+
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4>Note</h4><p>Only system-managed datasets are listed here. User-managed datasets (User, Lookup, Dataset Views, and Correlation) are managed through the <strong>Dataset Management</strong> page and per-object sharing.</p></div>
 7. Click **Save**.
 
 </details>

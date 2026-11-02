@@ -144,4 +144,6 @@ The claim for the [membership attribute](#UUID-1192642a-c44e-58e5-4af1-b3654ab2e
 
     To view your role and any role assigned to a user group you are a member of, click your name in the bottom left-hand corner, and click **About**.
 
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4>Note</h4><p>If users are not receiving the expected permissions after logging in, use the <strong>Management Audit Logs</strong> page to troubleshoot. The logs help you verify if the Microsoft Entra ID Object IDs are correctly matching your local Cortex XSIAM user groups during the authentication sequence.</p></div>
+
 </details>

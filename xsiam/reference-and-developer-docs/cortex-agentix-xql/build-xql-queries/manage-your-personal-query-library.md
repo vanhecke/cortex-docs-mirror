@@ -2,7 +2,7 @@
 description: Save and manage personal XQL queries in the Query Library in Cortex XSIAM.
 ---
 
-# Manage your personal query library
+# Manage your query library
 
 Cortex XSIAM provides a Query Library for saving and managing your custom Cortex Query Language (XQL) queries. When creating a query in XQL or managing your queries from the Query Center, you can save them in the Query Library.
 
@@ -47,10 +47,10 @@ The Query Library contains a powerful search mechanism that enables you to searc
 ## Managing your queries
 
 {% hint style="info" %}
-The ability to create, edit, or share queries is governed by access management. If certain options are unavailable, contact your administrator.
+The ability to create, edit, or share queries is governed by access management. If certain options are unavailable, contact your administrator. For more information, see [Manage access to saved queries](../../../onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-saved-queries).
 {% endhint %}
 
-The visibility of saved queries in the Query Library is determined by access management. You can manage who can view (and run) or edit your queries by sharing them with specific users, user groups, or API keys. You can also view queries created and shared by others in your organization if they have granted you access or marked the query as Public.
+The visibility of saved queries in the Query Library is determined by access management. New queries follow the default access level defined in your tenant settings. You can manage who can view (and run) or edit your queries by sharing them with specific users, user groups, or API keys. You can also view queries created and shared by others in your organization if they have granted you access or marked the query as Public.
 
 The following icons in the Query Library table help you identify the sharing status of each query:
 

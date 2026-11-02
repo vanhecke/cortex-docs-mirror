@@ -7,10 +7,15 @@ description: Download a lookup dataset as JSON from Cortex XSIAM.
 {% hint style="warning" %}
 ### Prerequisite
 
-Dataset Management requires **View/Edit** RBAC permissions for **Data Management** (under **Configurations** → **Data Management**), which are the same permissions required for Parsing Rules, Data Model Rules, and Event Forwarding.
+Dataset Management requires the RBAC permissions for **Dataset Management** to be **Enabled** (under **Configurations** → **Data Management**).
+
+* Users must have the **Create Datasets** capability to create new user, lookup, dataset views, or correlation datasets.
+* Users must have the **Edit Public Datasets** capability to modify datasets marked as **Public** that they do not own.
 {% endhint %}
 
 You can only download a JSON file for a lookup dataset, where the **Type** set to **Lookup** on the **Dataset Management** page. This option is not available for any other dataset type.
+
+Additionally, you must have at least **Viewer** access to the lookup dataset to perform a download.
 
 When you download a lookup dataset with field names in a foreign language, the downloaded JSON file displays the fields as `COL_<randomstring>` as opposed to returning the fields in the foreign language as expected.
 

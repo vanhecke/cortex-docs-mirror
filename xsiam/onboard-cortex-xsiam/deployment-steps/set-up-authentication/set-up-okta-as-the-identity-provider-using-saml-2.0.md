@@ -106,4 +106,6 @@ Create a list of the Okta groups and their corresponding Cortex XSIAM user group
 
     To view your role and any role assigned to a user group you are a member of, click your name in the bottom left-hand corner, and click **About**.
 
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4>Note</h4><p>To verify that your Okta groups are mapping correctly to Cortex XSIAM user groups, you can monitor the <strong>Management Audit Logs</strong> page. The logs record successful group matches and assignments, allowing you to confirm that the <code>memberOf</code> attributes from Okta are being processed as expected.</p></div>
+
 </details>

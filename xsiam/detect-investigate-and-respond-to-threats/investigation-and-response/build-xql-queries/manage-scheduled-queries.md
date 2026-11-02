@@ -4,6 +4,12 @@ description: Create and manage scheduled queries for recurring analysis in Corte
 
 # Manage scheduled queries
 
+{% hint style="warning" %}
+#### Prerequisite
+
+Scheduled Queries requires **View/Edit** RBAC permissions for **Scheduled Queries** (under **Investigation & Response** → **Search**). With these permissions, you can manage existing scheduled queries, including the ability to enable, disable, rename, delete, and modify execution schedules. For more information, see [Scheduled Queries permissions](../../../reference-and-developer-docs/role-based-access-control/investigation-and-response-permissions/search-permissions/scheduled-queries-permissions).
+{% endhint %}
+
 The **Scheduled Queries** page displays information about your scheduled and recurring queries in Cortex XSIAM. From this page, you can edit scheduled query parameters, view previous executions, disable, and remove scheduled queries. Right-click a query to see the available options.
 
 <details>

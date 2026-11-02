@@ -13,6 +13,8 @@ Use SAML SSO when you want your platform users to be authenticated according to 
 Configuring SSO with SAML 2.0 is dependent on your organization’s IdP. Some of the parameter values need to be supplied from your organization’s IdP and some need to be added to your organization’s IdP. You must have sufficient knowledge about IdPs, how to access your organization’s IdP, which values to add to Cortex XSIAM, and which values to add to your IdP fields.
 
 {% hint style="info" %}
+**Note**
+
 * To set up SSO authentication in the tenant, you must be assigned an Instance Administrator or Account Admin role.
 * SAML 2.0 users must log in to Cortex XSIAM using the FQDN (full URL) of the tenant. To allow login directly from the IdP to the tenant, you must set the relay state on the IdP to the FQDN of the tenant.
 * If you have multiple tenants, you must set up the SSO configuration separately for each tenant, both in the IdP and in Cortex XSIAM.
@@ -44,7 +46,7 @@ Once account objects successfully register via JIT login, administrators can man
 
 If you are configuring Okta or Microsoft Entra ID, follow the procedure in Okta or Microsoft Entra ID. You can also adapt these instructions for use with any similar SAML 2.0 IdP.
 
-1. In Cortex XSIAM, go to Settings → Configurations → Access Management → **Authentication Settings**.
+1. In Cortex XSIAM, go to **Settings** → **Configurations** → **Access Management** → **Authentication Settings**.
 2.  In the **Login Options** tab, toggle **SSO Disabled** to on.
 
     You can see the SSO settings, so you can configure them according to your organization’s IdP.
@@ -52,7 +54,7 @@ If you are configuring Okta or Microsoft Entra ID, follow the procedure in Okta 
 
     Different SSO parameters for an SSO are displayed to configure according to your organization’s additional IdP.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><ul><li>The first SSO cannot be deleted; it can only be deactivated by toggling <strong>SSO Enabled</strong> to off.</li><li><p>The <strong>Domain</strong> parameter is predefined for the first SSO.</p><p>If you add additional SSO providers, you must provide the email Domain in the SSO Integration settings for all providers except the first. Cortex XSIAM uses this domain to determine to which identity provider to send the user for authentication.</p></li><li>When mapping IdP user groups to Cortex XSIAM user groups, you must include the group attribute for each IdP you want to use. For example, if you are using Microsoft Entra ID and Okta, your Cortex XSIAM user group SAML Group Mapping field must include the IdP groups for each provider. Each group name is separated by a comma.</li></ul></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><ul><li>The first SSO cannot be deleted; it can only be deactivated by toggling <strong>SSO Enabled</strong> to off.</li><li><p>The <strong>Domain</strong> parameter is predefined for the first SSO.</p><p>If you add additional SSO providers, you must provide the email Domain in the SSO Integration settings for all providers except the first. Cortex XSIAM uses this domain to determine to which identity provider to send the user for authentication.</p></li><li>When mapping IdP user groups to Cortex XSIAM user groups, you must include the group attribute for each IdP you want to use. For example, if you are using Microsoft Entra ID and Okta, your Cortex XSIAM user group SAML Group Mapping field must include the IdP groups for each provider. Each group name is separated by a comma.</li></ul></div>
 4. Set the following parameters using your organization’s IdP, where the field parameters are explained in the tables below.
    * **General parameters**
    * **IdP Attribute Mapping**
@@ -65,7 +67,7 @@ If you are configuring Okta or Microsoft Entra ID, follow the procedure in Okta 
 
         If you have enabled more than one SSO provider, an optional email field appears. If the user does not enter an email address or if the email address does not match an existing domain, the user is automatically directed to the default IdP provider (the first in the list of SSO providers in the Authentication Settings). If the user enters an email address and it matches a domain listed in the **Domain** field in the SSO Integration settings for one of your IdPs, **Sign-In with SSO** sends the user to the IdP associated with that email domain.
 
-    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Programmatic constraint</strong>:</p><p>There is no public API endpoint available to provision or de-provision users programmatically within Cortex XSIAM. All target accounts must be initialized or explicitly managed using the native interactive Single Sign-On (SSO) or Customer Support Portal (CSP) interface workflows defined in this guide. To review the list of supported programmatic actions and ingestion endpoints, see the Cortex XSIAM API Reference guide.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Warning - Programmatic constraint</strong>:</p><p>There is no public API endpoint available to provision or de-provision users programmatically within Cortex XSIAM. All target accounts must be initialized or explicitly managed using the native interactive Single Sign-On (SSO) or Customer Support Portal (CSP) interface workflows defined in this guide. To review the list of supported programmatic actions and ingestion endpoints, see the Cortex XSIAM API Reference guide.</p></div>
 
 <details>
 
@@ -119,7 +121,26 @@ The following advanced settings are optional to configure and some are specific 
 
 <details>
 
+<summary>Configure SSO user removal</summary>
+
+Administrators can define the inactivity threshold for the automatic purging of SSO user records to maintain security hygiene and clean up stale identity profiles.
+
+1. Select **Settings** > **Configurations** > **General** > **Security Settings**.
+2. In the **SSO User Removal** section, enter the number of days in the **Removal period** field.
+   * **Range:** 30–180 days.
+     * **Default:** 180 days.
+3. **Save** your changes.\
+   Changes to this setting and the automatic removal of users are recorded in the **Management Audit Logs** page.
+
+When the threshold is reached, the user’s record and associated group mappings are permanently purged from the **Users** table. If a removed user needs to access the platform again, they must perform a new successful sign-in via the Identity Provider to be re-provisioned.
+
+</details>
+
+<details>
+
 <summary>Troubleshoot SSO issues</summary>
+
+Use the **Management Audit Logs** page to help debug SSO configuration and group mapping issues. The audit logs provide visibility into SSO login attempts, Just-in-Time (JIT) user provisioning, and dynamic group assignments. If a user is denied access or fails to receive the correct permissions, the audit logs record the specific reason for the failure and details about the IdP attributes received during the login process.
 
 The following list describes the common errors and issues when using SAML 2.0 authentication.
 

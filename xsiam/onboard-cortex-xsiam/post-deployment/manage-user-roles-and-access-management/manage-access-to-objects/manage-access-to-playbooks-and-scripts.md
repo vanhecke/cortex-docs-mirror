@@ -19,7 +19,7 @@ The **Playbooks** and **Scripts** pages serve as the central repositories where 
 
     The configuration of these settings defines the authorized sharing workflows for all custom objects, including report templates:
 
-    * **Enable "Owners can Share objects they created"**: Grants owners the ability to share playbooks and scripts with specific users, user groups, and API keys. This enables the **Share** option in the right-click menu for any playbook listed on the on the **Playbooks** page or any script listed on the **Scripts** page.
+    * **Enable "Owners can Share objects they created"**: Grants owners the ability to share playbooks and scripts with specific users, user groups, and API keys. This enables the **Share** option in the right-click menu for any playbook listed on the **Playbooks** page or any script listed on the **Scripts** page.
     * **Disable "Owners can Share objects they created"**: Restricts owners to managing only **General access** (**Public** vs. **Restricted**). In this case, the **Share** option is removed from the playbook menu on the **Playbooks** page or from the script menu on the **Scripts** page, and replaced with the **Manage Access** option.
 
     For more information on configuring tenant-level settings, see [Manage access to objects](#UUID-ff05f1c8-e516-ea74-9dff-ea8b26692754).

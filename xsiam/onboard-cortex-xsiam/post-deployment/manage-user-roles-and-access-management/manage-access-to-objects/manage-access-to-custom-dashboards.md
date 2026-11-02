@@ -10,7 +10,7 @@ Review the following:
 
 * [Manage access to objects]()
 
-The **Dashboard Manager** serves as the central repository for your visualizations. By using object-level access, you can ensure that custom (user-defined) dashboards, such as those used for sensitive executive reporting or specialized department views, are only accessible to authorized users and user groups. The permissions assigned to your role, combined with the ownership of specific objects, directly determine the content available to you; you can only access dashboards where you are the Owner, dashboards that have been explicitly shared with you (or your user group), or dashboards marked as **Public**.
+The **Dashboard Manager** serves as the central repository for your visualizations. By using object-level access, you can ensure that custom (user-defined) dashboards, such as those used for sensitive executive reporting or specialized department views, are only accessible to authorized users and user groups. The permissions assigned to your role, combined with the ownership of specific objects, directly determine the content available to you; you can only access dashboards where you are the Owner, dashboards that have been explicitly shared with you (or your user group), or dashboards marked as **Public**. By default, newly created dashboards are **Restricted**.
 
 {% hint style="warning" %}
 ### Prerequisite
@@ -19,8 +19,9 @@ The **Dashboard Manager** serves as the central repository for your visualizatio
 
     The configuration of these settings defines the authorized sharing workflows for for all custom objects, including dashboards:
 
-    * **Enable "Owners can Share objects they created"**: Grants owners the ability to share dashboards with specific users and user groups. In the **Dashboard Manager**, this enables the **Share** option.
-    * **Disable "Owners can Share objects they created"**: Restricts owners to managing only **General access** (**Public** vs. **Restricted**). In the **Dashboard Manager**, this replaces the **Share** option with the **Manage Access** option.
+    * **Owners can Share objects they created**: Grants owners the ability to share dashboards with specific users and user groups. In the **Dashboard Manager**, this enables the **Share** option.
+    * **Owners can Share objects they created**: Restricts owners to managing only **General access** (**Public** vs. **Restricted**). In the **Dashboard Manager**, this replaces the **Share** option with the **Manage Access** option.
+    * **Default access for newly created objects**: New dashboards follow the access level defined in your tenant settings, which defaults to **Restricted**.
 
     For more information on configuring tenant-level settings, see [Manage access to objects](#UUID-ff05f1c8-e516-ea74-9dff-ea8b26692754).
 * **Define Scope-Based Access Control (SBAC)**: While object-level sharing grants access to the dashboard's layout and configuration, users must also have the appropriate SBAC permissions to view the actual data populated within the widgets. If a user has access to a shared dashboard but lacks the required data scope for the underlying datasets, the dashboard will load, but the widgets may appear empty or display an error. For more information on defining SBAC, see [Manage user scope](#UUID-071cdbb6-6c6a-6afe-3a67-1fa79991a0a8).
@@ -83,7 +84,7 @@ Role permissions define the functional capabilities for dashboards and the Widge
    * **Disabled**: Users cannot navigate to **Dashboards & Reports** → **Dashboard Manager** or **Dashboards & Reports** → **Widget Library**. Dashboards cannot be shared with this role. If the user previously owned or had access to shared dashboards, they are no longer available.
    * **Enabled**: Allows dashboards to be accessed and managed according to defined sub-permissions. Grants access to the Widget Library as explained below in Manage the Widget Library.
 5. If **Enabled**, assign specific capabilities to control the UI:
-   * **Create Dashboards**: Enables the **New Dashboard** button on the **Dashboard Manager** page, allowing the user to create new custom dashboard objects. The user who performs this action becomes the **Owner** of the object and is granted the inherent right to edit, delete, and manage sharing for that specific object..
+   * **Create Dashboards**: Enables the **New Dashboard** button on the **Dashboard Manager** page, allowing the user to create new custom dashboard objects. The user who performs this action becomes the **Owner** of the object and is granted the inherent right to edit, delete, and manage sharing for that specific object. By default, newly created dashboards are assigned an initial access state (**Restricted** or **Public**) based on your tenant-level access settings.
    * **Edit Public Dashboards**: Allows the user to modify custom dashboards set to **Public**, even if they are not the owner.
 6. Click **Save**.
 

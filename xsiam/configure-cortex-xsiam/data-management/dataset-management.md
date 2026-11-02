@@ -7,7 +7,10 @@ description: Manage Cortex XSIAM datasets, storage, and period-based retention.
 {% hint style="warning" %}
 ### Prerequisite
 
-Dataset Management requires **View/Edit** RBAC permissions for **Data Management** (under **Configurations** → **Data Management**), which are the same permissions required for Parsing Rules, Data Model Rules, and Event Forwarding.
+Dataset Management requires the RBAC permissions for **Dataset Management** to be **Enabled** (under **Configurations** → **Data Management**).
+
+* Users must have the **Create Datasets** capability to create new user, lookup, dataset views, or correlation datasets.
+* Users must have the **Edit Public Datasets** capability to modify datasets marked as **Public** that they do not own.
 {% endhint %}
 
 The **Dataset Management** page enables you to manage your datasets and understand your overall data storage duration for different retention periods and datasets based on your hot and cold storage licenses, and retention add-ons that extend your storage. You can view details about your Cortex XSIAM licenses and retention add-ons by selecting **Settings** → **Cortex XSIAM License**. For more information on license retention and the defaults provided per license, see [Data retention](../../learn-about-cortex-xsiam/cortex-xsiam-product-licenses/data-retention).
@@ -73,14 +76,19 @@ For each dataset listed in the table, the following information is available:
 ### Note
 
 * Certain fields are exposed and hidden by default. An asterisk (\*) is beside every field that is exposed by default.
-* Datasets include dataset permission enforcements in the Cortex Query Language(XQL), Query Center, and XQL Widgets. For example, to view or access any of the **`endpoints`** and **`host_inventory`** datasets, you need role-based access control (RBAC) permissions to the **Endpoint Administration** and **Host Inventory** views. Managed Security Services Providers (MSSP) administration permissions are not enforced on child tenants, but only on the MSSP tenant.
+* **RBAC and SBAC enforcement**: Datasets include dataset permission enforcements in the Cortex Query Language(XQL), Query Center, and XQL Widgets. For example, to view or access any of the **`endpoints`** and **`host_inventory`** datasets, you need role-based access control (RBAC) permissions to the **Endpoint Administration** and **Host Inventory** views. Managed Security Services Providers (MSSP) administration permissions are not enforced on child tenants, but only on the MSSP tenant. While per-object access controls visibility of the dataset itself, underlying data remains governed by Scope-Based Access Control (SBAC).
+* **Access control**: User-managed datasets (User, Lookup, Dataset Views, and Correlation) enforce object-level permissions. You only see datasets that you own, that are shared with you, or that are marked as **Public**. Actions such as **Share** and **Change Owner** are only available for these user-managed types.
+* **Target command enforcement**: To prevent unauthorized or accidental modifications to data collections, the XQL `target` command is strictly enforced based on object-level permissions. Users must hold an **Editor** or **Owner** role for a specific dataset to append or overwrite its data; users with **Viewer** access are restricted from these actions.
 {% endhint %}
 
 | Field                    | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | \*TYPE                   | Displays the type of dataset based on the method used to upload the data. The possible values include: Correlation, Lookup, Raw, Snapshot, System, and User. For more information on each dataset type, see [What are datasets?](dataset-management/what-are-datasets).                                                                                                                                                                                                                                                                                                                      |
 | \*LOG UPDATE TYPE        | Event logs are updated either continuously (**Logs**) or the current state is updated periodically (**State**) as detailed in the **Last Updated** column.                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| \*CREATED BY             | Indicates the user who created the dataset. For system-provided datasets, this displays **Palo Alto Networks**.                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | \*LAST UPDATED           | <p>Last time the data in the dataset logs were updated.</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Important</strong></p><p>This column is updated once a day. Therefore, if the dataset was created or updated by the target or lookup flows, it's possible that the <strong>Last Updated</strong> value is a day behind when the queries or reports were run as it was before this column was updated.</p></div>                                                                                                                     |
+| \*SOURCE                 | Displays the source principal or process that created or last updated the dataset entries. For system-provided datasets, this displays **Palo Alto Networks**.                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| \*ACCESS                 | Details the access level of the dataset. For user-managed datasets, this is either **Restricted** or **Public**. For system-managed datasets, this displays **System Default**.                                                                                                                                                                                                                                                                                                                                                                                                              |
 | \*ADDITIONAL STORAGE     | Amount of flexible hot storage-based retention designated for this dataset in months, where a month is calculated as 31 days.                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | \*TOTAL DAYS STORED      | Actual number of days that the data is stored in the Cortex XSIAM tenant, which is comprised of the **HOT RANGE** + the **COLD RANGE**.                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | \*HOT RANGE              | Details the exact period of the Hot Storage from the start date to the end date.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
@@ -102,7 +110,7 @@ For each dataset listed in the table, the following information is available:
 
 <summary>Dataset views</summary>
 
-Cortex XSIAM supports creating dataset views in the `Dataset Management` page to enhance data efficiency and security. Dataset views provide a virtual representation of data from one or more datasets, based on the Cortex Query Language (XQL) query defined, and provide multiple benefits, such as joining datasets into logical subsets through defined queries, manipulating data without altering underlying datasets, and segregating data for specific user needs or access privileges through the Role-based access control (RBAC) settings.
+Cortex XSIAM supports creating dataset views in the `Dataset Management` page to enhance data efficiency and security. Dataset views provide a virtual representation of data from one or more datasets, based on the Cortex Query Language (XQL) query defined, and provide multiple benefits, such as joining datasets into logical subsets through defined queries, manipulating data without altering underlying datasets, and segregating data for specific user needs or access privileges through the per-object access settings.
 
 Once a dataset view is created, you can edit or delete the dataset view by right-clicking the dataset view in the **Dataset Views** table. A dataset view can only be deleted if there are no other dependencies. For example, if a Correlation Rule is based on a dataset view, you wouldn't be able to delete the dataset view until you removed the dataset view from the XQL query of the Correlation Rule.
 
@@ -110,7 +118,7 @@ Cortex XSIAM logs entries for events related to creating, editing, and deleting 
 
 **Building XQL dataset view queries**
 
-When building an XQL query to define a dataset view, the query is built in the same way as creating a query through the Query Builder. Yet, it's important to be aware of the following points that are specific for dataset view queries:
+When building an XQL query to define a dataset view, the query is built in the same way as creating a query through XQL Search. Yet, it's important to be aware of the following points that are specific for dataset view queries:
 
 * The following features are unsupported in dataset view queries:
   * RT Correlation Rules
@@ -126,7 +134,7 @@ When building an XQL query to define a dataset view, the query is built in the s
   * `join`
   * `replacenull`
   * `union`
-* Once the dataset view is created, it is listed as an available `dataset` when building your XQL queries as long as you have the necessary permissions to access the dataset view in the Role-based access control (RBAC) settings.
+* Once the dataset view is created, it is listed as an available `dataset` when building your XQL queries as long as you are the owner or have been granted access.
 
 **How to create a dataset view**
 
@@ -139,41 +147,61 @@ When building an XQL query to define a dataset view, the query is built in the s
     The query must contain no errors, including using only supported commands, to run; otherwise, the Run button remain disabled.
 6.  Click Save.
 
-    You'll only be able to save the dataset view if the query contains no errors; otherwise, the Save button is disabled.
-
-    Once the dataset view is created, you can now control user access permissions through Role-based access control (RBAC).
+    You'll only be able to save the dataset view if the query contains no errors; otherwise, the Save button is disabled. By default, newly created dataset views are **Restricted**.\
+    Once the dataset view is created, you can now control user access permissions through the **Share** action.
 
 **Dataset views access permissions**
 
-Access permissions for dataset views are configured in the same way that you set dataset access permissions for any dataset through user roles in Cortex XSIAM Access Management. Cortex XSIAM uses role-based access control (RBAC) to manage roles with specific permissions for controlling user access. RBAC helps manage access to Cortex XSIAM components and datasets, so that users, based on their roles, are granted minimal access required to accomplish their tasks. Once the user role is configured to access these dataset views, you can now assign the user role to the designated users or user groups, who you want to access these dataset views.
+Access for dataset views is managed through the same per-object access framework as other datasets and custom objects. By using object-level access, you can ensure that specific dataset views are only accessible to authorized users and user groups. Once the dataset view is shared with the designated principals, they can access it according to their assigned **Viewer** or **Editor** role. For more information, see [Manage access to datasets](../../onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-datasets).
+
+{% hint style="info" %}
+#### Note
+
+Only Account Admins and Instance Administrators have the authority to change the owner of a dataset view.
+{% endhint %}
 
 How to set access permissions for dataset views
 
-1. Select Settings → Configurations → Access Management.
-2.  Configure a user role with the dataset views that you want users to access.
+1. Select **Settings** → **Configurations** → **Access Management**.
+2. Under **Dataset Views**, right-click the dataset view and select **Share**.
+   * (If sharing is enabled) Search for the **User** or **User Group**.
+3. Assign the access level: **Viewer** (read/query) or **Editor** (modify/append).
+4. Set the **General access** state:
+   * **Restricted**: Private to the Owner and explicitly added principals.
+   * **Public**: Visible to all users with the **Dataset Management** RBAC permission enabled.
+5. Click **Save**.
 
-    1. Select Roles.
-    2. You can perform one of the following:
-       * To create a new role to assign the dataset views, click New Role, and set a Role Name and Description (optional).
-       * To edit an existing user role with these dataset views, right-click the relevant user role, and select Edit Role.
-       * To create a new role based on an existing role, right-click the relevant user role, select Save As New Role, and set a Role Name and Description (optional).
-    3. Under Datasets, you have two options for setting the Cortex Query Language (XQL) dataset access permissions for the user role:
-       * Set the user role with access to all XQL datasets by disabling the Enable dataset access management toggle.
-       * Set the user role with limited access to certain XQL datasets by selecting the Enable dataset access management toggle and selecting the datasets under the different dataset category headings.
-    4. Scroll down to Dataset View and select the particular dataset views that you want assigned to this user role.
-    5. Click Save.
-
-    For more information on user roles, see [Manage user roles](../../onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-user-roles).
-3. Assign the user role with the dataset views configured to the designated users or user groups. For more information, see [Assign user roles and groups](../../onboard-cortex-xsiam/deployment-steps/set-up-users-and-roles/assign-user-roles-and-groups).
+For more information on user roles, see [Manage access to datasets](../../onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-datasets).
 
 **Dataset Views table**
 
 For each dataset view listed in the table, information is available. Here are descriptions on the columns that may require further explanation:
 
-| Field          | Description                                                           |
-| -------------- | --------------------------------------------------------------------- |
-| SOURCE QUERY   | Displays the query used to create the dataset view.                   |
-| IS VALID       | Details whether the query for the dataset view is still valid or not. |
-| RELATED TABLES | Details the other datasets that are related to this dataset view.     |
+| Field          | Description                                                                 |
+| -------------- | --------------------------------------------------------------------------- |
+| \*CREATED BY   | The username of the creator or **Palo Alto Networks**.                      |
+| \*SOURCE       | Displays the source principal or process for the dataset view.              |
+| \*ACCESS       | The access level, either **Restricted**, **Public**, or **System Default**. |
+| SOURCE QUERY   | Displays the query used to create the dataset view.                         |
+| IS VALID       | Details whether the query for the dataset view is still valid or not.       |
+| RELATED TABLES | Details the other datasets that are related to this dataset view.           |
+
+</details>
+
+<details>
+
+<summary>Change owner of a dataset or dataset view</summary>
+
+To ensure continuity when personnel changes occur or to hand off management of a resource, administrators can change the ownership of a user-managed dataset (User, Lookup, Dataset Views, or Correlation) or dataset view.
+
+{% hint style="info" %}
+#### Note
+
+Only Account Admins and Instance Administrators have the authority to change the owner of an object.
+{% endhint %}
+
+1. Select **Settings** → **Configurations** → **Data Management** → **Dataset Management**.
+2. In the **Datasets** or **Dataset Views** table, right-click the user-managed item and select **Change Owner**.
+3. Select the new owner from the list of users, and click **Change**.
 
 </details>

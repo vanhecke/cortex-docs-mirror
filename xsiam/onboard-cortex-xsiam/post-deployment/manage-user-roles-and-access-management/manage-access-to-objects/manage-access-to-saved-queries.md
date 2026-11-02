@@ -10,7 +10,7 @@ Review the following:
 
 * [Manage access to objects]()
 
-The Query Library serves as the central repository for your team's investigation logic. By using object-level access, you can ensure that specific Cortex Query Language (XQL) queries, such as those used for sensitive internal investigations or executive reporting, are only accessible to authorized users, user groups, and API keys.
+The Query Library serves as the central repository for your team's investigation logic. By using object-level access, you can ensure that specific Cortex Query Language (XQL) queries, such as those used for sensitive internal investigations or executive reporting, are only accessible to authorized users, user groups, and API keys. By default, newly created saved queries are **Restricted**.
 
 {% hint style="warning" %}
 ### Prerequisite
@@ -19,8 +19,9 @@ The Query Library serves as the central repository for your team's investigation
 
 The configuration of these settings defines the authorized sharing workflows for saved queries in the Query Library, including the options that appear to users when clicking the three dot, vertical ellipsis (⋮) for a query in the Query Library:
 
-* **Enable "Owners can Share objects they created"**: Grants owners the ability to share saved queries with specific users, user groups, and API keys to the query's access list. In the Query Library, this enables the **Share** option.
-* **Disable "Owners can Share objects they created"**: Restricts owners to managing only **General access** (**Public** vs. **Restricted**). In the Query Library, this replaces the **Share** option with the **Manage Access** option.
+* **Owners can Share objects they created**: Grants owners the ability to share saved queries with specific users, user groups, and API keys to the query's access list. In the Query Library, this enables the **Share** option.
+* ​**Owners and editors can change the general access**: Allows owners and any user with Editor access to manage **General access** (**Public** vs. **Restricted**). In the Query Library, this replaces the **Share** option with the **Manage Access** option.
+* ​**Default access for newly created objects**: New saved queries follow the access level defined in your tenant settings, which defaults to **Restricted**.
 
 For more information on these tenant-level configurations, see [Manage access to objects](#UUID-ff05f1c8-e516-ea74-9dff-ea8b26692754).
 {% endhint %}
@@ -52,7 +53,7 @@ Role-level permissions act as the "master switch" for Query Builder functionalit
 4. Ensure **Query Library** is set to **Enabled**.
 5.  Define functional capabilities to control the UI:
 
-    * **Create Queries**: Selecting this enables the **Save as** drop-down menu in the Query Builder. This allows users to select **Save as** → **Query to Library** or **Save as** → **Widget to Library**. The user who performs this action becomes the Owner of the object and is granted the inherent right to edit, delete, and manage sharing for that specific object..
+    * **Create Queries**: Selecting this enables the **Save as** drop-down menu in the Query Builder. This allows users to select **Save as** → **Query to Library** or **Save as** → **Widget to Library**. The user who performs this action becomes the Owner of the object and is granted the inherent right to edit, delete, and manage sharing for that specific object. By default, newly created saved queries are assigned an initial access state (**Restricted** or **Public**) based on your tenant-level access settings.
     *   **Edit Public Queries**: This allows a user to modify queries marked as **Public** by others.
 
         <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>If the role of a user is set to <strong>Edit Public Queries</strong> but not <strong>Create Queries</strong>, they can update existing public queries, but the <strong>Save as</strong> drop-down menu will be hidden, preventing them from creating new Query Library entries.</p></div>

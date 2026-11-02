@@ -14,15 +14,17 @@ Managing users, roles, scopes, user groups, and authentication settings in Corte
 
 Access management enables you to control who can access the different parts of your organization's resources. It ensures only authorized users can interact with sensitive data.
 
-Cortex XSIAM uses a combination of Role-Based Access Control (RBAC) and Scope-Based Access Control (SBAC) to ensure scalability and granular control.
+Cortex XSIAM uses a combination of Role-Based Access Control (RBAC), Scope-Based Access Control (SBAC), and Per-object access to ensure scalability and granular control.
 
 <details>
 
-<summary>What is the difference between RBAC and SBAC?</summary>
+<summary>What is the difference between RBAC, SBAC, and Per-object access?</summary>
 
 RBAC assigns permissions based on a user's organizational role, such as Investigator or Responder, establishing a clear hierarchy and set of capabilities for each role and simplifying management by linking access to job functions. RBAC does this by helping to manage access to Cortex XSIAM components and Cortex Query Language (XQL) datasets, so that users, based on their roles, are granted the minimal access required to accomplish their tasks.
 
 SBAC refines RBAC by granting access only to the relevant data that the user requires for their designated role. Users with **Access Management** permission apply scopes to limit the data and content that users can be granted access to in Cortex XSIAM, which are divided into different scoping areas. The scoping areas include Assets, Cases and Issues, Endpoints, and Dataset Rows, which can be applied as relevant to the enforcement area, entity, or dataset.
+
+Per-object access allows you to manage access for individual instances of custom (user-defined) objects, such as specific dashboards, saved XQL queries, and user-managed datasets. This ensures that sensitive tools and data collections are only accessible to the owner and explicitly authorized principals, such as specific users, user groups, or API keys.
 
 For example, an Investigator role might have access to asset information based on the RBAC permissions, but SBAC granular scoping could limit that investigator's view and control to only assets within a particular scoping area. This hybrid approach ensures scalability and granular control, significantly strengthening system security.
 
@@ -56,13 +58,28 @@ Cortex XSIAM provides predefined built-in user roles that provide specific acces
 
 **Dataset access permissions**
 
-You can also set dataset access permissions using user roles or set specific permissions using role-based access control (RBAC). Configuring administrative access depends on the security requirements of your organization. Dataset permissions control dataset access for all components, while RBAC controls access to a specific component. By default, dataset access management is disabled, and users have access to all datasets. If you enable dataset access management, you must configure access permissions for each dataset type and for each user role. When a dataset component is enabled for a particular role, the Issues and Cases pages include information about datasets. For more information on how to set dataset access permissions, see [Manage user roles](#UUID-751d26ed-9390-dddd-d4f6-bb1f20db3a1d).
+Configuring dataset access depends on the type of dataset:
 
-Be aware that even with scoped access to dataset rows applied, users can still indirectly access unauthorized dataset rows through dataset views and correlation rules. You can prevent this by ensuring that users don't have access to these dataset views and are unable to write correlation rules based on these datasets by enabling dataset access management for the relevant user roles, and limiting access to the applicable datasets. You may also want to consider not allowing these dataset-scoped users to write correlation rules, which we recommend as a best practice. For more information on how to set dataset access permissions, see [Manage user roles](manage-user-roles-and-access-management/manage-user-roles). For more information on row-level scoping, see [Manage user scope](manage-user-roles-and-access-management/manage-user-scope).
+* **System-managed datasets**: (Raw, System, Snapshot, and External) Access is managed by RBAC permissions on the **Datasets** tab. For new roles, **Enable dataset access management** is disabled by default, providing access to all system-managed datasets. When enabled, you can restrict access to specific dataset categories and individual datasets.
+* **User-managed datasets**: (User, Lookup, Dataset Views, and Correlation) Access is managed per object via the **Share** action in the **Dataset Management** page. This ensures that users only interact with datasets they own, that have been shared with them, or that are marked as **Public**.
+
+Be aware that even with scoped access to dataset rows applied, users can still indirectly access unauthorized dataset rows through dataset views and correlation rules. You can prevent this by ensuring that users don't have access to these dataset views and are unable to write correlation rules based on these datasets by managing per-object sharing and limiting role-level creation capabilities. For more information on how to set dataset access permissions, see [Manage access to datasets](manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-datasets). For more information on row-level scoping, see [Manage user scope](manage-user-roles-and-access-management/manage-user-scope).
 
 {% hint style="info" %}
 Some features are license-dependent. Accordingly, users may not see a specific feature if the feature is not supported by the license type or if they do not have access based on their assigned role or scope.
 {% endhint %}
+
+**Per-object access management**
+
+In addition to role-level permissions, Cortex XSIAM enforces least-privileged access for individual instances of custom (user-defined) objects. Supported objects include:
+
+* Dashboards and widgets
+* Report Templates
+* Playbooks and Scripts
+* Saved XQL queries (located in the Query Library)
+* User-managed datasets (User, Lookup, Dataset Views, and Correlation datasets)
+
+For more information, see [Manage access to objects](manage-user-roles-and-access-management/manage-access-to-objects).
 
 **User groups and scoping areas**
 

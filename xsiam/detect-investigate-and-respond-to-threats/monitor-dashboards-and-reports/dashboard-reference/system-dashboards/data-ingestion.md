@@ -1,12 +1,12 @@
----
-description: >-
-  Use Cortex XSIAM Data Ingestion to monitor data collection health, volume, and
-  coverage.
----
-
 # Data Ingestion
 
 The **Data Ingestion** dashboard provides interactive, high-level overviews of your data ingestion health, rates, and storage consumption across different ingestion tiers. You can use this dashboard to monitor the status of your data sources and ensure that logs are being ingested as expected.
+
+{% hint style="warning" %}
+**Important**
+
+Due to a calculation change in NGFW log ingestion and improvements to data ingestion metrics, you cannot view data earlier than July 2023 on this dashboard. Yet, you can still view this data by running Cortex Query Language (XQL) queries on the `metrics_center` dataset.
+{% endhint %}
 
 ### What the Data Ingestion dashboard measures
 
@@ -57,6 +57,48 @@ The following data types are non-billable:
 * ​Data source categorization: Data sources are grouped by vendor and product to allow for granular monitoring.
 * ​Ingestion tiers: The dashboard distinguishes between the Analytics and Data Lake tiers. Only data ingested into the Analytics tier counts toward your primary daily quota.
 * ​Stale data: While the system can collect data offline (such as using the Broker VM), the ingestion dashboard focuses on real-time pipeline health. Large uploads of stale data from prolonged disconnections are typically handled to avoid triggering daily ingestion limit alerts.
+
+### Verifying Cortex XDR agent data ingestion
+
+### Key Features
+
+* **Unified monitoring**: Displays a unified view of your ingestion health across different storage tiers, such as Analytics and Cortex Data Lake.
+* **Consumption tracking**: Monitors daily data consumption to help you manage license quotas and plan capacity.
+* **Drill-down capabilities**: Allows you to click on widgets to see a full breakdown of ingested data by source or investigate specific ingestion alerts.
+
+### Data Ingestion widgets
+
+The dashboard includes several widgets to help you visualize your data pipeline:
+
+* **Ingestion Rate**: Displays the rate at which logs are ingested by each data source.
+* **Analytics Daily Consumption**: Shows the amount of data consuming your primary Analytics (GB) license quota.
+* **Data Lake Daily Consumption**: Shows data ingested into the low-cost Cortex Data Lake tier for long-term storage and compliance.
+* **Daily Quota Consumption**: Tracks the current data usage against your organization's daily allowance.
+* **Top Data Sources**: A breakdown of the top contributors to your daily billable ingestion volume.
+
+### Non-billable data ingestion
+
+To provide comprehensive security visibility without increasing ingestion costs, specific log types are moved to a non-billable status. While these logs continue to be ingested and analyzed, they do not consume your licensed daily ingestion quota and are excluded from the billable totals on this dashboard.
+
+The following data types are non-billable:
+
+* **Enhanced Application Logs (EAL)**: Specialized telemetry from Palo Alto Networks firewalls. EAL data volume is excluded from your daily license consumption totals. To ensure consistency, the EAL category is removed from the **NGFW Ingestion Rate** graph to align with its non-billable status.
+* **Cortex Audit Logs (PANW/Cortex Audit)**: Logs documenting administrative and investigative actions within the Cortex platform. These logs are excluded from the billable daily ingestion quota calculation and are not displayed in the Data Ingestion dashboard widgets to ensure that system auditing does not impact your organization's data allowance.
+
+{% hint style="info" %}
+**Note**
+
+You can continue to search and monitor non-billable logs, such as `panw_cortex_audit_logs`, in their respective datasets using XQL queries.
+{% endhint %}
+
+### Important design considerations
+
+When using the Data Ingestion dashboard, keep the following design exclusions in mind:
+
+* **Cortex XDR agent data exclusion**: By design, data collected from Cortex XDR agents is excluded from the Data Ingestion dashboard and the Ingestion Rate widget . This dashboard focuses on external data sources and integrations rather than endpoint agent telemetry. Data ingested from Cortex XDR agents is licensed under a different model, such as Analytics Enterprise.
+* **Data source categorization**: Data sources are grouped by vendor and product to allow for granular monitoring.
+* **Ingestion tiers**: The dashboard distinguishes between the Analytics and Data Lake tiers. Only data ingested into the Analytics tier counts toward your primary daily quota.
+* **Stale data**: While the system can collect data offline (such as using the Broker VM), the ingestion dashboard focuses on real-time pipeline health. Large uploads of stale data from prolonged disconnections are typically handled to avoid triggering daily ingestion limit alerts.
 
 ### Verifying Cortex XDR agent data ingestion
 

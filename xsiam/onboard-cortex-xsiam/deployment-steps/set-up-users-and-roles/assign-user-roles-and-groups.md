@@ -70,7 +70,11 @@ Before configuring, ensure you review **Understand scoping** in the [Manage user
 
 Set the **Scope** by selecting one of the following:
 
-* **No assets**: No asset is accessible.
+* **No assets**: No asset is accessible.\
+  Visibility of a case or issue is determined by the presence of associated entities:
+  * If a case or issue is associated with only an asset OR only an endpoint agent, it is visible only if that specific entity is within the user's scope and the domain is in scope.
+  * If a case or issue is associated with both an asset AND an endpoint agent, it is visible if either the asset OR the endpoint agent is within the user's scope and the domain is in scope.
+  * If a case or issue has no associated asset or endpoint agent, visibility depends on the domain scope and the **Allow access to cases and issues that are not referencing known assets or endpoints** setting.
 * **All assets**: Defines access to all assets.
 * **Select asset groups**: Defines access to the specific assets associated with the Asset Groups selected, and to view all their related cases, issues, and findings for these specific assets and Asset Groups. Under **Select asset groups**, define the specific asset groups that you want to grant access. Only Asset Groups relevant for scoping are listed, which are asset groups that are using only the asset attributes listed in [Manage user scope](../../../post-deployment/manage-user-roles-and-access-management/manage-user-scope#UUID-071cdbb6-6c6a-6afe-3a67-1fa79991a0a8_section-idm235041053079477) (under **Understand scoping** → **Scoping Areas** → **Assets**).
 
@@ -88,11 +92,11 @@ Visibility of Security domain Issues that refer to assets with agents is control
 
 Set the Scope by selecting one of the following:
 
-* No cases and issues: Defines access to no cases and issues.
-* All cases and issues: Defines access to all cases and issues. Users can view cases or issues referencing assets within their scope. Use the Assets section to define which assets are in scope.
-*   Select domains: Defines access to the domains selected to view their related cases and issues. Under Select domains, define the specific domains that you want to grant access.
+* **No cases and issues**: Defines access to no cases and issues.
+* **All cases and issues**: Defines access to all cases and issues. Users can view cases or issues where either the referenced asset OR endpoint agent is in scope. Use the **Assets** and **Endpoints** sections to define which entities are in scope.
+*   **Select domains**: Defines access to the domains selected to view their related cases and issues. Under Select domains, define the specific domains that you want to grant access.
 
-    Users can only view cases or issues referencing assets and endpoints within their scope. Use the Assets section to define which assets are in scope.
+    Users can only view cases or issues that belong to a domain for which the user has a scope, and where either the referenced asset or endpoint agent is within their scope. Use the **Assets**, **Endpoints**, and **Cases and Issues** (Select domains) sections to define which entities and domains are in scope.
 
 When selecting All cases and issues or Select domains, you can separately configure access to issues and cases that lack an asset reference or where the referenced asset is not in All Assets and All Endpoints inventories. To provide access, select the Allow access to cases and issues that are not referencing known assets or endpoints checkbox. Once selected, you can specifically control which users have access to issues and cases that lack Affected Assets (as seen in the issue’s panel) and Assets (as seen in the case's panel), or where the listed assets are not part of the Asset or Endpoint inventories. When the assets listed are not part of the inventories, the asset string is typically non-clickable. In some cases, such as for identity-related issues, assets may open a dedicated User Risk View, which differs from the standard inventories panels. In the Issues and Cases tables, such items can be identified by empty values in the following columns: Asset IDs, Target Agent Identifier, and Source Agent Identifier.
 
@@ -104,9 +108,15 @@ When selecting All cases and issues or Select domains, you can separately config
 
 Set the Scope by selecting one of the following:
 
-* No endpoints: Defines access to no endpoints, with no ability to view their related agent management and enterprise policies.
-* All endpoints: Defines access to all endpoints with the ability to view their related agent management and enterprise policies. This configuration can impact the visibility of related Security domain Cases and Issues, but will not affect asset visibility.
-* Select specific (at least one required): Defines specific access to all endpoint groups by selecting Endpoint Groups or all endpoint tags by selecting Endpoint Tags to view their related agent management and enterprise policies. This configuration can impact the visibility of related Security domain Cases and Issues, but will not affect asset visibility.
+* **No endpoints**: Defines access to no endpoints, with no ability to view their related agent management and enterprise policies.
+*   **All endpoints**: Defines access to all endpoints with the ability to view their related agent management and enterprise policies.&#x20;
+
+    Visibility of a case or issue is determined by the presence of associated entities:
+
+    * If a case or issue is associated with only an endpoint agent OR only an asset, it is visible only if that specific entity is within the user's scope and the domain is in scope.
+    * If a case or issue is associated with both an endpoint agent AND an asset, it is visible if either the endpoint agent OR the asset is within the user's scope and the domain is in scope.
+    * If a case or issue has no associated endpoint agent or asset, visibility depends on the domain scope and the **Allow access to cases and issues that are not referencing known assets or endpoints** setting.
+* **Select specific** (at least one required): Defines specific access to all endpoint groups by selecting Endpoint Groups or all endpoint tags by selecting Endpoint Tags to view their related agent management and enterprise policies. This configuration can impact the visibility of related Security domain Cases and Issues, but will not affect asset visibility.
 
 </details>
 

@@ -7,10 +7,13 @@ description: Create and manage lookup datasets in Cortex XSIAM.
 {% hint style="warning" %}
 ### Prerequisite
 
-Dataset Management requires **View/Edit** RBAC permissions for **Data Management** (under **Configurations** → **Data Management**), which are the same permissions required for Parsing Rules, Data Model Rules, and Event Forwarding.
+Dataset Management requires the RBAC permissions for **Dataset Management** to be **Enabled** (under **Configurations** → **Data Management**).
+
+* Users must have the **Create Datasets** capability to create new user, lookup, dataset views, or correlation datasets.
+* Users must have the **Edit Public Datasets** capability to modify datasets marked as **Public** that they do not own.
 {% endhint %}
 
-Lookup datasets enable you to correlate data from a data source you provide with the events in your environment. For example, you can create a lookup with a list of high-value assets, terminated employees, or service accounts in your environment. Use lookups in your search, detection rules, threat hunting, and response playbooks. Lookups are stored as name-value pairs and are cached for optimal query performance and low latency.
+Lookup datasets enable you to correlate data from a data source you provide with the events in your environment. For example, you can create a lookup with a list of high-value assets, terminated employees, or service accounts in your environment. Use lookups in your search, detection rules, threat hunting, and response playbooks. Lookups are stored as name-value pairs and are cached for optimal query performance and low latency. By default, newly created lookup datasets are **Restricted**.
 
 Lookup tables support low-frequency changes of up to 1200 modifications per day. Changes are implemented whenever a lookup dataset is edited, where only one person or user can edit the file at a given time. Concurrent users editing the file are not supported.
 
@@ -44,5 +47,22 @@ After a lookup, a dataset is imported, you can always edit the dataset to update
 
 A lookup dataset can only be deleted if there are no other dependencies. For example, if a Correlation Rule is based on a lookup dataset, you wouldn't be able to delete the lookup dataset until you removed the dataset from the XQL query of the Correlation Rule.
 {% endhint %}
+
+</details>
+
+<details>
+
+<summary>How to set access permissions for a lookup dataset</summary>
+
+1. Select **Settings** → **Configurations** → **Data Management** → **Dataset Management**.
+2. Right-click the lookup dataset and select **Share**.
+3. (If sharing is enabled) Search for the **User** or **User Group**.
+4. Assign the access level: **Viewer** (query only) or **Editor** (query/modify/edit).
+5. Set the **General access** state:
+   * **Restricted**: Private to the **Owner** and explicitly added principals.
+   * **Public**: Visible to all users with the **Dataset Management** RBAC permission enabled.
+6. Click **Save**.
+
+For more information, see [Manage access to datasets](../../../onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-datasets).
 
 </details>

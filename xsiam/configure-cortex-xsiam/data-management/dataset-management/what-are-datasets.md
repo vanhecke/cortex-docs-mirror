@@ -7,7 +7,10 @@ description: Learn how Cortex XSIAM datasets store and organize your data.
 {% hint style="warning" %}
 ### Prerequisite
 
-Dataset Management requires **View/Edit** RBAC permissions for **Data Management** (under **Configurations** → **Data Management**).
+Dataset Management requires the RBAC permissions for **Dataset Management** to be **Enabled** (under **Configurations** → **Data Management**).
+
+* Users must have the **Create Datasets** capability to create new user, lookup, dataset views, or correlation datasets.
+* Users must have the **Edit Public Datasets** capability to modify datasets marked as **Public** that they do not own.
 {% endhint %}
 
 Cortex XSIAM runs every Cortex Query Language (XQL) query against a dataset. A dataset is a collection of column:value sets. If you do not specify a dataset in your query, Cortex XSIAM runs the query against the default datasets configured, which is by default `xdr_data` for a dataset query. The `xdr_data` dataset contains all of the endpoint and network data that Cortex XSIAM collects. For a Cortex Data Model (XDM) query, unless specific datasets are specified, a query will run against all mapped datasets. You can always change the default datasets using the set to default option. You can also upload datasets as a CSV, TSV, or JSON file that contains the data you are interested in querying. These uploaded datasets are called lookup datasets.
@@ -69,6 +72,7 @@ By default, forensic datasets are not included in XQL query results, unless the 
 
 Cortex Query Language (XQL) supports using different languages for dataset and field names. In addition, when setting up your XQL query, it is important to keep in mind the following:
 
+* **Enforcement**: XQL Search suggestions and execution respect object-level permissions. You will only see and be able to query datasets that you own, that have been shared with you, or that are marked as **Public**. Additionally, executing the target stage command requires **Editor** or **Owner** permissions on the target dataset. If you have only **Viewer** access, the query will not be allowed to execute and will return a permission error.
 * The dataset formats supported are dependent on the data retention offerings available in Cortex XSIAM according to whether you want to query hot storage or cold storage.
   *   Hot Storage queries are performed on a dataset using the format **`dataset = <dataset name>`**. This is the default option.
 
@@ -88,7 +92,7 @@ Cortex Query Language (XQL) supports using different languages for dataset and f
     * Scheduled: If you specify a collection interval, the value represents the number of hours between updates, such as an interval of 24 equals once per day.
     * Minimum: The shortest allowable interval is 12 hours.
 * Query against a dataset by selecting it with the `dataset` command when you create an XQL query. For more information, see [Create XQL query](../../../detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/create-xql-query).
-* After your query runs, you can always save your query results as a dataset. You can use the `target` stage command to save query results as a dataset.
+* After your query runs, you can always save your query results as a dataset using the target stage command. The system dynamically creates the dataset, assigns you as the **Owner**, and applies the initial access state defined in your tenant-level settings (**Restricted** by default). For more information on the `target` stage syntax, see [target](https://cortex-docs.paloaltonetworks.com/xql-command-reference-guide/readme/stages/target).
 * Schema changes to datasets may not be reflected in the autocomplete suggestions and deﬁnitions as you type in real time the XQL query and can appear with a slight delay.
 
 </details>
@@ -114,6 +118,14 @@ Below are some of the main tasks available for all dataset types by right-clicki
 {% hint style="info" %}
 For more information on tasks specific to lookup datasets, see [Lookup datasets](lookup-datasets).
 {% endhint %}
+
+**Share**
+
+Select **Share** to grant specific users or user groups **Viewer** or **Editor** access to the dataset. You can also toggle the **General access** between **Restricted** and **Public**. This option is only available if permitted by your role and tenant-level settings.
+
+**Change Owner**
+
+Administrators can select **Change Owner** to reassign the dataset or dataset view to another user. This is an administrative-only action.
 
 **View Schema**
 

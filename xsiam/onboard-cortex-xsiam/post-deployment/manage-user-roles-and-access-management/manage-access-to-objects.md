@@ -1,7 +1,8 @@
 ---
 description: >-
   Manage Cortex XSIAM per-object access for dashboards, reports, playbooks,
-  scripts, and saved XQL queries using owner, editor, and viewer roles.
+  scripts, datasets, and saved XQL queries using owner, editor, and viewer
+  roles.
 ---
 
 # Manage access to objects
@@ -24,6 +25,7 @@ Supported custom objects include:
 * Report Templates
 * Playbooks and Scripts
 * Saved Cortex Query Language (XQL) queries (located in the Query Library)
+* User-managed datasets (User, Lookup, Dataset Views, and Correlation datasets)
 
 **System objects**
 
@@ -92,9 +94,15 @@ Configuring access follows a top-down workflow:
 
 Administrators first establish the "rules of engagement" for all objects. These settings are located under **Settings** → **Configurations** → **Access Management** → **Objects**:
 
-* **Owners can Share objects they created**: Allows the creator (Owner) of an object to share it with users, user groups, or API keys. When enabled, the **Share** option is available in object menus. When disabled, this is replaced with the **Manage Access** option.
-  * **Editors can also Share objects with others**: Allows users with Editor access to further share the object with additional principals (users, user groups, and API keys).
+* **Owners can Share objects they created** (default): Allows the creator (Owner) of an object to share it with users, user groups, or API keys. When enabled, the **Share** option is available in object menus. When disabled, this is replaced with the **Manage Access** option.
+  * **Editors can also Share objects with others** (default): Allows users with Editor access to further share the object with additional principals (users, user groups, and API keys).
 * **Owners and editors can change the general access** (default): Allows the object owner and any user with Editor access to modify the object's **General access** settings (**Restricted** or **Public**) using the drop-down menu in the object's sharing settings. When disabled, only an administrator can change this state.
+*   **Default access for newly created objects**: Sets the baseline visibility for custom objects at the time of creation, whether created interactively or via the Public API (PAPI).
+
+    * **Restricted** (default): New objects are visible only to the **Owner** and those with whom they are specifically shared.
+    * ​**Public**: New objects are immediately visible as **Viewer** to all users who have the corresponding component enabled in their role permissions.
+
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>This setting currently does not apply to playbooks and scripts.</p></div>
 
 #### Step 2: Set role permissions
 
