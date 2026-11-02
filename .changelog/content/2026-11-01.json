@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-01",
+  "source": "content",
+  "sha": "4b55e3ec034839ead5a6ad18a38b66d314b291be",
+  "headline": "BitSight event collector and Tenable.io OOM fixes; ExportToXLSX handles falsy values",
+  "summary_md": "- **BitSight** fixes the event collector (+538/-104), upstream #45994 carrying XSUP-77274 — the pack's ingestion path.\n- **Tenable_io** fixes an out-of-memory issue (+547/-91), upstream #46399.\n- **CommonScripts** teaches `ExportToXLSX` to handle non-string list items and falsy values (+111/-6), upstream #46417 carrying CIAC-18775.\n- Three packs moved and all three are fixes — nothing was added or withdrawn.\n- A fourth commit in the window, CrowdStrike Falcon Spotlight timeout and page size (#46415), left no pack entry in the snapshot.",
+  "highlights": [
+    {
+      "title": "BitSight event collector fixed",
+      "detail": "Upstream #45994 at +538/-104, the largest share of the day's deletions, and the one change here that sits on an ingestion path rather than inside a script.",
+      "paths": ["Packs/BitSight"]
+    },
+    {
+      "title": "Tenable.io no longer exhausts memory",
+      "detail": "Upstream #46399 at +547/-91 — the day's biggest pack by insertions, and a rewrite rather than a patch at that ratio.",
+      "paths": ["Packs/Tenable_io"]
+    },
+    {
+      "title": "ExportToXLSX stops tripping over falsy and non-string values",
+      "detail": "Upstream #46417, fix CIAC-18775 (+111/-6), in the shared CommonScripts pack, so it reaches every playbook that exports a spreadsheet.",
+      "paths": ["Packs/CommonScripts"]
+    }
+  ],
+  "items": {
+    "Packs/Tenable_io": "Fixes an out-of-memory issue in the integration, upstream #46399 (+547/-91) — the day's largest pack change.",
+    "Packs/BitSight": "Fixes the BitSight event collector, fix XSUP-77274, upstream #45994 (+538/-104).",
+    "Packs/CommonScripts": "Makes the ExportToXLSX script handle non-string list items and falsy values, fix CIAC-18775, upstream #46417 (+111/-6)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
