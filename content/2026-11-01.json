@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-01",
+  "sha": "0527e21263ede34cffc64a68e30347f5f7a4cef0",
+  "committed_at": "2026-11-01T20:04:53+02:00",
+  "packs": [
+    {
+      "name": "BitSight",
+      "insertions": 538,
+      "deletions": 104
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 111,
+      "deletions": 6
+    },
+    {
+      "name": "Tenable_io",
+      "insertions": 547,
+      "deletions": 91
+    }
+  ],
+  "commits": [
+    {
+      "sha": "c2d71a705675f3f86df19e28d8e47f2267c34aee",
+      "subject": "CIAC-18775: ExportToXLSX - handle non-string list items and falsy values (#46417)"
+    },
+    {
+      "sha": "1cef5927b3de6f7961cd6f968e5098a7186f5036",
+      "subject": "Fix Tenable.io OOM issue (#46399)"
+    },
+    {
+      "sha": "0527e21263ede34cffc64a68e30347f5f7a4cef0",
+      "subject": "XSUP-77274 | Fix BitSight Event Collector  (#45994)"
+    },
+    {
+      "sha": "d19885d8a7777351a7fa7acc0ee7b74af12f88ca",
+      "subject": "CrowdStrike Falcon: Spotlight request timeout 120s, long-running page size 2500 (#46415)"
+    }
+  ]
+}
