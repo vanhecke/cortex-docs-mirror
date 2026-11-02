@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-01",
+  "source": "docs",
+  "sha": "bbcab2994b9b34129d4e81350eeb36c6e4205103",
+  "headline": "XDR agent 9.4 and a PHP2Shell hotfix; XSIAM datasets move to per-object sharing; new Data Pipelines add-on",
+  "summary_md": "- **Per-object access reaches datasets**: User, Lookup, Dataset Views and Correlation datasets leave role-level dataset RBAC for Owner/Editor/Viewer sharing, behind a new **Dataset Management** permission.\n- **Configure Data Pipelines** is a new 271-line page for an optional add-on that filters and samples events before ingestion, and it gains a row in the XSIAM licence package table.\n- **Scheduled Queries** splits out of **Query Center** as its own RBAC permission, and **Query Builder** is renamed **XQL Search** throughout.\n- **Cortex XDR agent 9.4** is listed as released on 1 November alongside a PHP2Shell hotfix, and 47 Linux kernel support tables gained rows.\n- SBAC case and issue visibility is restated as **either** the asset or the endpoint agent being in scope, where the old wording read as requiring every condition to be met.",
+  "highlights": [
+    {
+      "title": "Data Pipelines is documented as a licensed capability for filtering before ingestion",
+      "detail": "A visual canvas enforces a strict Source → Filter → Parse → Model → Destination order, the licence is metered on GB saved rather than ingested, and exceeding the quota is stated to throttle nothing and be handled commercially.",
+      "paths": ["xsiam/configure-cortex-xsiam/data-management/configure-data-pipelines"]
+    },
+    {
+      "title": "Cortex XDR agent 9.4 is released, with a hotfix for two PHP2Shell CVEs",
+      "detail": "The release table dates 9.4 to 1 November 2026, and the hotfix table adds CVE-2026-109618 and CVE-2026-109619 covered by agent 9.4.0.470, 9.3.0.319 and 9.2.1.318.",
+      "paths": [
+        "agent-releases/cortex-xdr-agent-releases/cortex-xdr-hotfix-releases",
+        "agent-releases/cortex-xdr-agent-releases/readme"
+      ]
+    },
+    {
+      "title": "Dataset permissions split into system-managed and user-managed, and the two are configured in different places",
+      "detail": "Raw, System, Snapshot and External datasets stay on role-to-dataset RBAC, while User, Lookup, Dataset Views and Correlation datasets are no longer listed under a role's Datasets tab at all and are shared per object instead.",
+      "paths": [
+        "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-user-roles",
+        "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-datasets"
+      ]
+    },
+    {
+      "title": "SBAC visibility for cases and issues is now OR across assets and endpoints",
+      "detail": "A case or issue associated with both an asset and an endpoint agent is visible if either one is in the user's scope and the domain is in scope; the replaced text said all conditions had to be met.",
+      "paths": [
+        "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-user-scope",
+        "xsiam/onboard-cortex-xsiam/deployment-steps/set-up-users-and-roles/assign-user-roles-and-groups"
+      ]
+    },
+    {
+      "title": "A new Access Context Switching toggle lets a user adopt one user group's permissions for a session",
+      "detail": "Disabled by default in Server Settings, unavailable to anyone holding a direct Account or Instance Administrator role, and every switch is written to the Management Audit Logs.",
+      "paths": [
+        "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/access-context-switching",
+        "xsiam/onboard-cortex-xsiam/post-deployment/configure-server-settings"
+      ]
+    },
+    {
+      "title": "Inactive SSO users are now purged automatically",
+      "detail": "A new SSO User Removal period in Security Settings, 30 to 180 days and defaulting to 180, permanently deletes the user record and its group mappings; the user must sign in through the IdP again to be re-provisioned.",
+      "paths": [
+        "xsiam/onboard-cortex-xsiam/deployment-steps/set-up-authentication/authenticate-users-using-sso",
+        "xsiam/onboard-cortex-xsiam/post-deployment/configure-security-settings"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/reference-and-developer-docs/role-based-access-control/configuration-permissions/dataset-management-permissions": "New permission page: Dataset Management is Disabled/Enabled, with Create Datasets and Edit Public Datasets as capabilities underneath it.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/investigation-and-response-permissions/search-permissions/scheduled-queries-permissions": "New permission page: creating a schedule needs View/Edit on both Scheduled Queries and Query Center, and scheduled queries are exempt from their creator's SBAC.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/configuration-permissions/data-management-permissions": "Dataset Management is removed from this permission, which now covers only Parsing Rules, Data Model Rules and Event Forwarding.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/investigation-and-response-permissions/search-permissions/query-center-permissions": "No longer grants scheduling; View/Edit now covers running, cancelling and deleting executions only.",
+    "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-access-to-objects": "Adds user-managed datasets to the supported objects and a tenant-level Default access for new objects, Restricted by default and not applied to playbooks or scripts.",
+    "xsiam/configure-cortex-xsiam/data-management/dataset-management": "Gains CREATED BY, SOURCE and ACCESS columns plus a Change Owner action, and dataset view permissions move from role configuration to the Share action.",
+    "xsiam/configure-cortex-xsiam/data-management/dataset-management/what-are-datasets": "The XQL target command now needs Editor or Owner access to write to an existing dataset, and the Create Datasets permission to bring a new one into being.",
+    "xsiam/configure-cortex-xsiam/data-management/dataset-management/lookup-datasets": "Adds a procedure for sharing a lookup dataset as Viewer or Editor and switching its general access between Restricted and Public.",
+    "xsiam/configure-cortex-xsiam/data-management/dataset-management/lookup-datasets/import-a-lookup-dataset": "The importing user becomes the dataset Owner, and the + Lookup button now requires the Create Datasets capability.",
+    "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-user-access": "User-managed datasets are no longer listed under a user's Datasets permissions, in both the edit and view procedures.",
+    "xsiam/learn-about-cortex-xsiam/manage-api-keys": "Non-administrators now see a read-only Scope tab, their keys inherit their own scope, and they can view only the keys they created.",
+    "xsiam/learn-about-cortex-xsiam/cortex-xsiam-product-licenses": "The licence package table gains a Data Pipeline entry, and the tiers diagram is replaced with a new image.",
+    "compatibility/where-can-i-install-the-cortex-xdr-agent/kubernetes-platforms-supported": "Red Hat OpenShift Container Platform 4.22 is added to the compatibility-tested Kubernetes versions.",
+    "xsiam/detect-investigate-and-respond-to-threats/monitor-dashboards-and-reports/dashboard-reference/system-dashboards/data-ingestion": "Warns that data earlier than July 2023 is no longer viewable here; widget and design sections are added, leaving the non-billable list on the page twice.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/manage-your-personal-query-library": "Retitled from \"Manage your personal query library\" to \"Manage your query library\"; new queries follow the tenant's default access level."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
