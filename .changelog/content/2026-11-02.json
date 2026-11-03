@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-02",
+  "source": "content",
+  "sha": "6c535a08b66541f0808ead24e515fd3489330eb4",
+  "headline": "Azure deprecates azure-rg-list-operations; Wiz notes move to the Comments API; Armis throughput",
+  "summary_md": "- **Azure** adds `azure-rg-operations-list` and deprecates `azure-rg-list-operations` (+57/-13), upstream #46423 — the one command-surface change on the day.\n- **Wiz** v2.1.0 migrates notes to the Wiz Comments API (+947/-865), upstream #46419, a near-even rewrite rather than a patch.\n- **Armis** improves event collector ingestion throughput on high-volume instances (+1255/-55), upstream #46194 carrying XSUP-78370 — the day's largest pack.\n- **Flashpoint** ships release 2.3.0 (+1032/-17), upstream #46024 via #46440.\n- Nine packs moved; four are support fixes (SentinelOne, AWS GuardDuty, ArcherRSA, SpyCloud), and no pack was added or withdrawn.",
+  "highlights": [
+    {
+      "title": "azure-rg-list-operations is deprecated in favour of azure-rg-operations-list",
+      "detail": "Upstream #46423 (+57/-13) replaces the command rather than renaming it, so playbooks calling the old name are the thing to check on this day.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "Wiz v2.1.0 moves notes onto the Wiz Comments API",
+      "detail": "Upstream #46419 at +947/-865 — almost as much removed as added, which at that ratio is a replaced integration path rather than an added feature.",
+      "paths": ["Packs/Wiz"]
+    },
+    {
+      "title": "Armis event collector reworked for high-volume instances",
+      "detail": "Upstream #46194, fix XSUP-78370 (+1255/-55), the largest pack change of the day and on an ingestion path.",
+      "paths": ["Packs/Armis"]
+    },
+    {
+      "title": "Flashpoint release 2.3.0",
+      "detail": "Upstream #46024 landed via #46440 at +1032/-17, the day's second-largest pack and almost entirely additive.",
+      "paths": ["Packs/Flashpoint"]
+    }
+  ],
+  "items": {
+    "Packs/Armis": "Improves event collector ingestion throughput on high-volume instances, fix XSUP-78370, upstream #46194 (+1255/-55).",
+    "Packs/Flashpoint": "Ships Flashpoint release 2.3.0, upstream #46024 via #46440 (+1032/-17).",
+    "Packs/Wiz": "Content pack v2.1.0 migrates notes to the Wiz Comments API, upstream #46419 (+947/-865).",
+    "Packs/Azure": "Adds azure-rg-operations-list and deprecates azure-rg-list-operations, upstream #46423 (+57/-13).",
+    "Packs/ArcherRSA": "Fixes ArcherV2 cache handling for field value names, fix XSUP-79980, upstream #46427 (+128/-8).",
+    "Packs/AWS-GuardDuty": "Carries fix XSUP-79928 for AWS GuardDuty, upstream #46426 (+68/-5); the subject names no further detail.",
+    "Packs/SpyCloudEnterpriseProtection": "Enrichment 1.0.14 adds support for severity 30, upstream #46439 (+68/-32).",
+    "Packs/SentinelOne": "Fixes SentinelOne v2 params handling in sentinelone-list-agents, upstream #46430 (+10/-4).",
+    "Packs/CrowdStrikeFalcon": "Moved at +22/-2 with no commit in the snapshot's window naming the pack."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
