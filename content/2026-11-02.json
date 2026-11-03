@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-02",
+  "sha": "a17b3068397fa271d7816adc940c899e76101376",
+  "committed_at": "2026-11-02T23:02:55+02:00",
+  "packs": [
+    {
+      "name": "AWS-GuardDuty",
+      "insertions": 68,
+      "deletions": 5
+    },
+    {
+      "name": "ArcherRSA",
+      "insertions": 128,
+      "deletions": 8
+    },
+    {
+      "name": "Armis",
+      "insertions": 1255,
+      "deletions": 55
+    },
+    {
+      "name": "Azure",
+      "insertions": 57,
+      "deletions": 13
+    },
+    {
+      "name": "CrowdStrikeFalcon",
+      "insertions": 22,
+      "deletions": 2
+    },
+    {
+      "name": "Flashpoint",
+      "insertions": 1032,
+      "deletions": 17
+    },
+    {
+      "name": "SentinelOne",
+      "insertions": 10,
+      "deletions": 4
+    },
+    {
+      "name": "SpyCloudEnterpriseProtection",
+      "insertions": 68,
+      "deletions": 32
+    },
+    {
+      "name": "Wiz",
+      "insertions": 947,
+      "deletions": 865
+    }
+  ],
+  "commits": [
+    {
+      "sha": "03b69ee782f1323a3714b8dfc674b212db08f885",
+      "subject": "Fix SentinelOne v2 params handling in sentinelone-list-agents (#46430)"
+    },
+    {
+      "sha": "b55daed01283b27c7f97cc412babf6f8635cd9eb",
+      "subject": "XSUP-79928: AWS GuardDuty (#46426)"
+    },
+    {
+      "sha": "e792f4620f81716a441c03cd9f800ac18fb33356",
+      "subject": "Fix / XSUP-79980 / ArcherV2 cache handling for field value names (#46427)"
+    },
+    {
+      "sha": "536ea4538b7aff186c7286f3d53f037e89b8e088",
+      "subject": "Azure: add azure-rg-operations-list and deprecate azure-rg-list-operations (#46423)"
+    },
+    {
+      "sha": "55155f5841e53e00296bb22cfdd884dd081ad517",
+      "subject": "[XSUP-78370] - Armis Event Collector: improve ingestion throughput on high-volume instances (#46194)"
+    },
+    {
+      "sha": "1b14f8105c3889812f01e520fa8ecf3e00a2c1d8",
+      "subject": "Flashpoint Release 2.3.0 (#46024) (#46440)"
+    },
+    {
+      "sha": "b84d3ac490281cd74cfbe54e59288e7ad2208403",
+      "subject": "Wiz content pack v2.1.0: migrate notes to the Wiz Comments API (#46419)"
+    },
+    {
+      "sha": "a17b3068397fa271d7816adc940c899e76101376",
+      "subject": "SpyCloud Enterprise Protection Enrichment: support severity 30 (1.0.14) (#46439)"
+    }
+  ]
+}
