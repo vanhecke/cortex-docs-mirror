@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-02",
+  "source": "docs",
+  "sha": "d75e06eb86fbe05bc14e196b6a24f7586ee97308",
+  "headline": "A quiet day: no documentation page changed, and the portal held at 2,701 pages",
+  "summary_md": "- The daily export ran and picked up **no changes** to any documentation page.\n- Page count held at **2,701**, unchanged from 2026-11-01.\n- Nothing was added, removed or renamed, and the navigation manifests are untouched.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
