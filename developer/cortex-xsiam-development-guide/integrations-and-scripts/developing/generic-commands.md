@@ -26,7 +26,7 @@ The following are available generic reputation commands.
 
 Runs reputation on files.
 
-```programlisting
+```yaml
 - name: file
    arguments:
    - name: file
@@ -43,7 +43,7 @@ Runs reputation on files.
 
 Runs reputation on IPs.
 
-```programlisting
+```yaml
 - name: ip
    arguments:
    - name: ip
@@ -60,7 +60,7 @@ Runs reputation on IPs.
 
 Runs reputation on URLs.
 
-```programlisting
+```yaml
 - name: url
    arguments:
    - name: url
@@ -77,7 +77,7 @@ Runs reputation on URLs.
 
 Runs reputation on domains.
 
-```programlisting
+```yaml
 - name: domain
    arguments:
    - name: domain
@@ -94,7 +94,7 @@ Runs reputation on domains.
 
 Runs reputation on emails.
 
-```programlisting
+```yaml
 - name: email
    arguments:
    - name: email
@@ -111,7 +111,7 @@ Runs reputation on emails.
 
 Runs reputation on CVEs.
 
-```programlisting
+```yaml
 - name: cve
    arguments:
    - name: cve
@@ -132,7 +132,7 @@ The following is the generic endpoint command.
 
 Returns information about an endpoint.
 
-```programlisting
+```yaml
 - name: endpoint
    arguments:
    - default: false

@@ -20,7 +20,7 @@ To begin, we have the option to import Python libraries, so that their commands 
 
 When working in Visual Studio Code, we recommend importing the following at the top of your code for [debugging](../../testing/debugging) purposes.
 
-```programlisting
+```python
 # uncomment the import statements for debugging in PyCharm, VS Code or other IDEs.
 # import demistomock as demisto
 # from CommonServerPython import *  # noqa # pylint: disable=unused-wildcard-import
@@ -33,7 +33,7 @@ If you want to use Python libraries that are not included in the standard Cortex
 
 Set the term Phrase as a prefix for the output context keys.
 
-```programlisting
+```python
 TRANSLATE_OUTPUT_PREFIX = 'Phrase'
 ```
 
@@ -41,7 +41,7 @@ TRANSLATE_OUTPUT_PREFIX = 'Phrase'
 
 Next we prevent Python from raising a warning when accessing resources insecurely.
 
-```programlisting
+```python
 # Disable insecure warnings
 requests.packages.urllib3.disable_warnings()  # pylint: disable=no-member
 ```
@@ -50,7 +50,7 @@ Since we created the insecure parameter that allows the integration to ignore TL
 
 ### Create the integration API client
 
-```programlisting
+```python
 class Client(BaseClient):
     def __init__(self, api_key: str, base_url: str, proxy: bool, verify: bool):
        super().__init__(base_url=base_url, proxy=proxy, verify=verify)
@@ -72,7 +72,7 @@ The number of methods our Client class has usually matches the number of command
 
 ### Implement the `test_module` command
 
-```programlisting
+```python
 def test_module(client: Client) -> str:
     """
     Tests API connectivity and authentication'
@@ -106,7 +106,7 @@ The `test_module` function is run whenever the **Test** integration button is cl
 
 ### Implement the translation command
 
-```programlisting
+```python
 def translate_command(client: Client, text: str) -> CommandResults:
     if not text:
         raise DemistoException('the text argument cannot be empty.')
@@ -144,7 +144,7 @@ The `translate_command` function uses the client that is provided as an argument
 
 Everything actually runs within `main`. We pull in the integration parameters, arguments, and the translate command. The parameters are assigned to variables. Notice that the parameters are the same ones we set up in the integration settings earlier.
 
-```programlisting
+```python
 def main() -> None:
     params = demisto.params()
     args = demisto.args()
@@ -158,13 +158,13 @@ def main() -> None:
 
 When the function runs, the command will be logged for debugging purposes.
 
-```programlisting
+```python
 demisto.debug(f'Command being called is {command}')
 ```
 
 We now create a Client using the given parameters. The Client is defined.
 
-```programlisting
+```python
 try:
     client = Client(api_key=api_key, base_url=base_url, verify=verify, proxy=proxy)
 ```
@@ -173,12 +173,12 @@ There are two possible commands that can be passed to the main function in our i
 
 1.  `test-module`: If the command name is `test-module`, it means the user has clicked the integration **Test** button while setting up or editing an integration instance.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>We did not explicitly create a command called <code>test-module</code>. It is a built-in command.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>We did not explicitly create a command called <code>test-module</code>. It is a built-in command.</p></div>
 
     When returning `ok`, the user is shown a green `Success` message. If any value other than `ok` is returned, an error is displayed. Make sure you return errors that help the user understand what to change in the integration settings in order to fix connection issues.
 2. `yoda-speak-translate`: This is the primary command for our integration and lets us translate strings of text.
 
-```programlisting
+```python
 if command == 'test-module':
     # This is the call made when clicking the integration Test button.
     return_results(test_module(client))
@@ -194,7 +194,7 @@ There is also an `else` option. This returns an error if someone tries to run a 
 
 ### Log and return integration errors
 
-```programlisting
+```python
 # Log exceptions and return errors
 except Exception as e:
     demisto.error(traceback.format_exc())  # print the traceback
@@ -207,7 +207,7 @@ If any errors occur during the execution of our code, show those errors to the u
 
 ### Run the integration `main` function
 
-```programlisting
+```python
 if __name__ in ('__main__', '__builtin__', 'builtins'):
     main()
 ```

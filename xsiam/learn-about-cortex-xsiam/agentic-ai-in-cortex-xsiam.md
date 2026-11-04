@@ -16,6 +16,7 @@ Cortex XSIAM integrates advanced artificial intelligence to streamline security 
 * **MCP Integration**: Supports the configuration of integrations that communicate with external MCP servers, enabling agents to access third-party tools and data sources via a standardized protocol.
 * **Embedded AI Prompts**: Facilitates the inclusion of generative AI tasks within playbooks. These prompts function as standalone workflow steps to analyze data or generate content without requiring a dedicated agent.
 * **AI-Generated Case Summaries**: Automatically generate technical overviews of security incidents. These summaries consolidate complex telemetry and impact data into high-level reports to accelerate initial triage and stakeholder reporting.
+* **Screen awareness:** Screen awareness gives the Agentic Assistant information from the page you're viewing, such as page details, active filters, and the table rows currently in view or selected. It works on pages such as Cases, Issues, and Assets. Because the assistant already has this context, you don't need to describe your screen in your prompts.
 
 ### Cortex Agentic Assistant
 
@@ -50,47 +51,3 @@ The system **Help Center** agent delivers fast, context-aware assistance to answ
 {% endhint %}
 
 Within the **XSIAM Command Center** dashboard, you can click **Cortex Agentic Assistant** to view how your organization utilizes the Agentic Assistant, including information on agent plans, user prompts, as well as open cases. For more information, see [XSIAM Command Center](../detect-investigate-and-respond-to-threats/monitor-dashboards-and-reports/dashboard-reference/command-center-reference/xsiam-command-center).
-
-### Supported regions
-
-The Cortex Agentic Assistant is currently available for tenants in the following regions:
-
-* Australia (AU)
-* Canada (CA)
-* France (FA)
-* Germany (DE)
-* India (IN)
-* Japan (JP)
-* Netherlands (EU)
-* Singapore (SG)
-* South Korea (KR)
-* United Kingdom (UK)
-* United States (US)
-
-{% hint style="info" %}
-In multi-tenant/MSSP environments, agentic AI features are not available on the main tenant.
-{% endhint %}
-
-### Frontier Models
-
-Frontier AI models are available by region. The available models and model selector access depend on your tenant region.
-
-#### **EU and US Regions**
-
-Tenants in the EU and US regions can use the following frontier AI models:
-
-| Name     | Model             |
-| -------- | ----------------- |
-| Flash    | Gemini 3.5 Flash  |
-| Thinking | Claude Sonnet 4.6 |
-| Pro      | Claude Opus 4.8   |
-
-Claude Sonnet 5 is available upon request in the US and EU regions.
-
-{% hint style="info" %}
-Only tenants in the EU and US regions have the model selector. Using the model selector, you can choose between different frontier models per chat, AI prompt, and AI prompt task.
-{% endhint %}
-
-#### **SG, JP, IN, and UK regions**
-
-Tenants in the SG, JP, IN, UK, CA, and DE regions have Gemini 3.5 Flash.

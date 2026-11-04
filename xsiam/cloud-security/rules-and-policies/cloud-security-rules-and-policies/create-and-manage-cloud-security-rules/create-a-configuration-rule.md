@@ -47,18 +47,14 @@ Follow these guidelines when creating an XQL query in a cloud security configura
 
 Example XQL query for AWS EC2 in which IMDSv2 is not configured:
 
-```programlisting
-dataset = asset_inventory 
+```
+dataset = asset_inventory
 | filter xdm.asset.provider = "aws" and xdm.asset.type.id = "EC2_INSTANCE"
-| alter state = json_extract_scalar(xdm.asset.raw_fields, "$.Platform 
-Discovery.state.name")
-| alter httpEndpoint = json_extract_scalar(xdm.asset.raw_fields, 
-"$.Platform Discovery.metadataOptions.httpEndpoint")
-| alter httpTokens = json_extract_scalar(xdm.asset.raw_fields, 
-"$.Platform Discovery.metadataOptions.httpTokens")
-| filter state contains "running" and httpEndpoint = "enabled" and 
-httpTokens not contains "required"
-| fields xdm.asset.id as asset_id, xdm.asset.type.id  as asset_type_id
+| alter state = json_extract_scalar(xdm.asset.raw_fields, "$.Platform Discovery.state.name")
+| alter httpEndpoint = json_extract_scalar(xdm.asset.raw_fields, "$.Platform Discovery.metadataOptions.httpEndpoint")
+| alter httpTokens = json_extract_scalar(xdm.asset.raw_fields, "$.Platform Discovery.metadataOptions.httpTokens")
+| filter state contains "running" and httpEndpoint = "enabled" and httpTokens not contains "required"
+| fields xdm.asset.id as asset_id, xdm.asset.type.id as asset_type_id
 ```
 
 ## **Cloud security rule status for custom configuration rules** <a href="#cloud-security-rule-status-for-custom-configuration-rules" id="cloud-security-rule-status-for-custom-configuration-rules"></a>

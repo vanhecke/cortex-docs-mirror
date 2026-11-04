@@ -40,7 +40,7 @@ To organize controls within a custom compliance standard, you establish categori
 <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FTPqNsYqubJGMeIiClega%2FCompliance-Create-New-Standard.png?alt=media&#x26;token=b4e524aa-077e-4203-8737-e83782c48cb2" alt="The screenshot shows a pop-up window with parameters for creating a new standard." height="419" width="421"><figcaption></figcaption></figure>
 
 6. Define control metadata, including:
-   1. **Category**: You can select an existing category or create a new category by typing a new category name. To add a new category, type its name.
+   1. **Category**: You can select an existing category or create a new category by typing a new category name. To add a new category, type its name. You can enter any text for categories and subcategories. We automatically trim extra spaces and save your input in title case (e.g., "my custom category" → "My Custom Category").
    2. **Sub category** (optional): You can select an existing subcategory or create a new subcategory by typing a new subcategory name. To add a new subcategory, type its name.
    3. **​Control name**: Provide a name for the control.
    4. **​Description** (optional): Provide a description.

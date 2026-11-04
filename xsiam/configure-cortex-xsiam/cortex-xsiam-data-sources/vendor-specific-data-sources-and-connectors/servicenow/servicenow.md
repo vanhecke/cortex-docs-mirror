@@ -72,7 +72,20 @@ Keep the authentication scope name handy, as it is required when configuring the
    8. Specify your OAuth Scope that you created in Step 2.
    9. Click **Submit**.
 
-#### **Task 2: Connect ServiceNow to Cortex XSIAM**
+#### **Task 2:** Configure egress in Cortex Gateway
+
+You must set up an egress configuration in Cortex Gateway to allow Cortex to send requests to your Snowflake account. Follow the steps below to configure the Egress path:
+
+1. In Cortex XSIAM navigate to Tenant Navigator → Cortex Gateway and sign-in to the Egress Configurations page.
+2. Choose the specific TENANT for which you want to create a new path   .
+3. Click +Path (or Path)   .
+4. Select the Requester: Choose the appropriate user from the dropdown list   .
+5. Select the Flow: Choose the relevant data service, in this case, ServiceNow.
+6. Enter the Path: Provide the specific domain name, IP address, or resource identifier (like a bucket name) required for that flow   . Do not include "HTTP" or "HTTPS" in the path field   .
+7. Click Add to submit the request   .
+8. Once submitted, the path is added to the Egress configuration table. An administrator must then approve the request before the outgoing traffic is enabled for that tenant.
+
+#### **Task 3: Connect ServiceNow to Cortex XSIAM**
 
 1. In Cortex XSIAM, navigate to **Settings** → **Data Sources & Integrations**.
 2. Click **+ Add new**.

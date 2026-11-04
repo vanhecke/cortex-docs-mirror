@@ -1,7 +1,7 @@
 ---
 description: >-
   Use Agentic Response in Cortex XSIAM to trigger AI agents from automation
-  rules.
+  rules and collaborate with the agent in a shared conversation on the issue.
 ---
 
 # Agentic Response (Preview)
@@ -22,7 +22,11 @@ The Agentic Response preview feature is not enabled by default. To request acces
 
 ### Configure Agentic Response agents and prompts
 
-The foundation of Agentic Response is defining exactly what the agent should do when the automation rule is triggered. You initiate this workflow by selecting an appropriate agent and providing it with a dedicated prompt tailored to your specific use case. Designed for rapid, fully autonomous execution, the agent runs independently to complete its tasks without requiring interactive chat or user follow-up. All of the inputs the agent needs must be provided entirely within the prompt inputs or gathered directly from the issue.
+The foundation of Agentic Response is defining exactly what the agent should do when the automation rule is triggered. You initiate this workflow by selecting an appropriate agent and providing it with a dedicated prompt tailored to your specific use case.&#x20;
+
+The agent runs autonomously and requires user input only to approve sensitive actions. All of the inputs the agent needs at the start of the run must be provided in the prompt inputs or gathered from the issue.
+
+When an automation rule triggers the agent, Cortex XSIAM creates a shared conversation for the issue. Multiple users can open the shared conversation to review the agent's work. Users can also ask follow-up questions and give the agent more instructions.
 
 When triggered, the agent automatically ingests relevant data points from the issue, eliminating the need to manually map context fields for every run. By default, the agent can view basic details such as the issue ID, name, description, severity, and category name. If you need the agent to evaluate additional data points, you can configure them as inputs to the prompt. This allows you to create dynamic, context-aware prompts by linking placeholders directly to your existing issue fields.
 
@@ -32,8 +36,26 @@ Since agent execution is completely autonomous, thoroughly testing the prompt is
 
 ### Monitor Agentic Response activity and approvals
 
-After an agent is triggered, you can view its step-by-step reasoning, execution plan, and the full conversation directly from the **Resolution** tab on an issue, or from the side panel in the case **Resolution Center**. To ensure you maintain human-in-the-loop control over your environment, agents do not automatically execute any actions marked as sensitive. If an agent requires a sensitive action, it pauses execution and generates a pending task in the case **Resolution Center**, requiring an analyst to manually approve or deny the action before the agent continues.
+After an agent is triggered, you can view its step-by-step reasoning, execution plan, and the full conversation directly from the **Resolution** tab on an issue, or from the side panel in the case **Resolution Center**. To ensure you maintain human-in-the-loop control over your environment, agents do not automatically execute any actions marked as sensitive. If an agent requires a sensitive action, it pauses execution and generates a pending task in the case **Resolution Center**. The approval request also appears in the shared conversation. Before the agent continues, a user must approve or decline the action from either location.&#x20;
 
-The **Issues** table includes the name of the agent running on an issue, as well as the status (Running, Pending, Done, or Error). The **Resolution Center** for a case displays agent pending tasks, errors, and completed runs. Agent runs are logged in the **War Room** and also appear in audit logs.
+The **Issues** table includes the name of the agent running on an issue, as well as the status (Running, Pending, Completed, or Error). The **Resolution Center** for a case displays agent pending tasks, errors, and completed runs. Agent runs are logged in the **War Room** and also appear in audit logs.
+
+### Shared conversations for Agentic Response
+
+When an automation rule triggers an agent on an issue, Cortex XSIAM creates a shared conversation for that issue. The shared conversation is a single chat between the agent and every user who works on the issue.
+
+Use the shared conversation to:
+
+* Review the agent's work: View the agent's actions and outputs.
+* Continue the investigation: Ask the agent follow-up questions or give it more instructions.
+* Run collaborative investigations: See messages from other users on the issue. Each message is attributed to the user who sent it.
+
+The shared conversation behaves as follows:
+
+* The shared conversation is available from the agent card on the **Resolution** tab of the issue and from the agent task in the case **Resolution Center**. It doesn't appear in your personal chat history.
+* To send messages or respond to approval requests in the shared conversation, you need the **Interact with agents** permission. Without this permission, you can read the conversation but you can't send messages or respond to approval requests.
+* The agent processes one message at a time. While the agent responds, other users can type a message but can't send it until the agent finishes.
+* If the agent is disabled, the shared conversation becomes read-only.
+* Shared conversations are created only by automation rules that trigger an agent.&#x20;
 
 Automation rules can trigger AI agents when issues are created that meet your specific criteria. To implement Agentic Response capabilities, [Create an automation rule](create-an-automation-rule).

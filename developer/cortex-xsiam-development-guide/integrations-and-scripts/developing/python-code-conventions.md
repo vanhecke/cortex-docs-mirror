@@ -14,9 +14,9 @@ Follow these Python code conventions for consistency and best practices.
 
 <summary>Python imports</summary>
 
-Define imports and disable insecure warning at the top of the file.
+Define imports and disable the insecure warning at the top of the file.
 
-```programlisting
+```python
 import demistomock as demisto
 from CommonServerPython import *
 from CommonServerUserPython import *
@@ -37,17 +37,17 @@ urllib3.disable_warnings()
 
 Define constants in the file below the imports. Do not define global variables in the constants section.
 
-```programlisting
+```python
 ''' CONSTANTS '''
 DATE_FORMAT = "%Y-%m-%dT%H:%M:%SZ"
 ```
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Important**
 
 Do NOT name constants as follows:
 
-```programlisting
+```python
 apiVersion = "v1"
 url = demisto.params().get("url")
 ```
@@ -67,7 +67,7 @@ Define the `main` function as follows:
 4. For logging, use the `demisto.debug("write some log here")` function.
 5. In the `main` function, initialize the client instance and pass that client to `_command` functions.
 
-```programlisting
+```python
 def main():
     params = demisto.params()
 
@@ -102,7 +102,7 @@ Follow these best practices for defining the Client class.
 * The `Client` class should implement the third party service API.
 * The `Client` class should contain all the necessary parameters to establish connection and authentication with the third party API.
 
-```programlisting
+```python
 class Client(BaseClient):
     """
     Client will implement the service API, should not contain Cortex XSIAM logic.
@@ -148,7 +148,7 @@ class Client(BaseClient):
 
 #### Client instance using an API key
 
-```programlisting
+```python
 api_key = demisto.params().get('apikey')
 
 # get the service API url
@@ -173,7 +173,7 @@ client = Client(
 
 #### Client instance using basic authentication
 
-```programlisting
+```python
 username = demisto.params().get('credentials', {}).get('identifier')
 password = demisto.params().get('credentials', {}).get('password')
 
@@ -195,7 +195,7 @@ client = Client(
 
 #### HTTP call retries
 
-`sleep` can cause performance issues so do not use it in the code. Instead, use the retry mechanism implemented in the BaseClient with the `_http_request` function `retries` and `backoff_factor` arguments.
+`sleep` can cause performance issues, so do not use it in the code. Instead, use the retry mechanism implemented in the BaseClient with the `_http_request` function `retries` and `backoff_factor` arguments.
 
 </details>
 
@@ -212,7 +212,7 @@ Follow these best practices for defining the command functions.
 * The `_command` function will return an instance of the CommandResults class.
 * To return results to the War Room, in the Main use `return_results`(`say_hello_command(client, demisto.args()`).
 
-```programlisting
+```python
 def say_hello_command(client, args):
     """
     Returns Hello {somename}
@@ -298,14 +298,14 @@ The `test-module` executes when users click the **Test** button in the integrati
 
 If the test module returns the string "ok" then the test will be green (success). Any other string will be red.
 
-```programlisting
+```python
 if demisto.command() == 'test-module':
     # This is the call made when pressing the integration Test button.
     result = test_module(client)
     return_results(result)
 ```
 
-```programlisting
+```python
 def test_module(client):
     """
     Returning 'ok' indicates that the integration works like it suppose to. Connection to the service is successful.
@@ -339,7 +339,7 @@ Follow these best practices for defining the fetch-events function.
 * Should return `next_run` back to Main, instead of executing `demisto.setLastRun()` inside the `fetch-events` function.
 * Should return incidents back to main instead of executing `demisto.incidents()` inside the `fetch-events` function.
 
-```programlisting
+```python
 def get_events(client, alert_status, args):
     limit = args.get('limit', 50)
     from_date = args.get('from_date')
@@ -361,7 +361,7 @@ def get_events(client, alert_status, args):
 
 When developing an event collector, set the Parsing Rules within the collector code. The most common parsing rule is the `_time` system property which indicates the event time from the remote system. For example, if we use the following events as an example:
 
-```programlisting
+```python
  {
     "id": "1234",
     "message": "New user added 'root2'",
@@ -378,7 +378,7 @@ When developing an event collector, set the Parsing Rules within the collector c
 
 We see that the created event property is a `str` representation of a timestamp (without milliseconds). However, The `_time` system property expects the result to be an `str` in format `%Y-%m-%dT%H:%M:%S.000Z`. So we can can transform it using the `timestamp_to_datestring` function from `CommonServerPython`.
 
-```programlisting
+```python
 from datetime import datetime
 from CommonServerPython import *
 
@@ -393,7 +393,7 @@ from CommonServerPython import *
 
 To verify that the parsing rule has been applied and is working as expected, run an XQL search to compare the `_time` and `created` fields:
 
-```programlisting
+```sql
 dataset = "MyVendor_MyProduct_raw" | 
 fields
   _time,
@@ -413,7 +413,7 @@ Follow these best practices for defining exceptions and errors.
 * If the `return_error` second argument is error, you can pass an Exception object.
 *   You can use `demisto.error("some error message")` to log your error.
 
-    ```programlisting
+    ```python
     def main():
         try:
             if demisto.command() == 'test-module':
@@ -459,7 +459,7 @@ Linking context together prevents a command from overwriting existing data or fr
 
 Example to link context:
 
-```programlisting
+```python
 ec = ({
     'URLScan(val.URL && val.URL == obj.URL)': cont_array,
     'URL': url_array,
@@ -480,7 +480,7 @@ You can pass information to the logs to assist future debugging.
 
 To post to the logs:
 
-```programlisting
+```python
 demisto.debug('DEBUG level - This is some information we want in the logs')
 demisto.info('INFO level - This is some information we want in the logs')
 demisto.error('ERROR level - This is some information we want in the logs')
@@ -488,14 +488,14 @@ demisto.error('ERROR level - This is some information we want in the logs')
 
 You can also use the `@logger` decorator in Cortex XSIAM. When the decorator is placed at the top of each function, the logger prints the function name as well as all the argument values to the `LOG`.
 
-```programlisting
+```python
 @logger
 def get_ip(ip):
     ip_data = http_request('POST', '/v1/api/ip' + ip)
     return ip_data
 ```
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Important**
 
 Do not print sensitive data to the log. When an integration is ready to be used as part of a public release (meaning you are done debugging it), always remove print statements that are not absolutely necessary.
@@ -509,7 +509,7 @@ Do not print sensitive data to the log. When an integration is ready to be used 
 
 Cortex XSIAM does not use epoch time for customer facing results (for example context and human readable). If the API you are working with requires the time format to be in epoch, then convert the date string into epoch as needed. Where possible, use the human readable format of the date `%Y-%m-%dT%H:%M:%S`.
 
-```programlisting
+```python
 time_epoch = 499137720
 formatted_time = timestamp_to_datestring(time_epoch, "%Y-%m-%dT%H:%M:%S")
 print(formatted_time)
@@ -537,15 +537,15 @@ When working on a command that supports pagination (usually has API parameters l
 #### Pagination use cases
 
 * Manual Pagination: The user wants to control the pagination by using the `page` and `page size` arguments, usually as part of a wrapper script for the command. The command passes the `page` and `page size` values on to the API request. If the limit argument is also provided, it is redundant and should be ignored.
-* Automatic Pagination: Useful when the user prefers to work with the total number of results returned from the playbook task rather than implementing a wrapper script that works with pages. In this case, the `limit` argument aggregates results by iterating over the necessary pages from the first page until collecting all the needed results. This implies a pagination loop mechanism is implemented behind the scenes. For example, if the limit value received is 250 and the maximal page size enforced by the API is 100, the command performs 3 API calls (pages 1,2, and 3) to collect the 250 requested results. Note that when a potentially large number of results may be returned and the user wants to perform filters and/or transformers on them, we still recommend creating a wrapper script for the command for better performance.
+* Automatic Pagination: Useful when the user prefers to work with the total number of results returned from the playbook task rather than implementing a wrapper script that works with pages. In this case, the `limit` argument aggregates results by iterating over the necessary pages from the first page until collecting all the needed results. This implies a pagination loop mechanism is implemented behind the scenes. For example, if the limit value received is 250 and the maximal page size enforced by the API is 100, the command performs 3 API calls (pages 1,2, and 3) to collect the 250 requested results. Note that when a potentially large number of results may be returned, and the user wants to perform filters and/or transformers on them, we still recommend creating a wrapper script for the command for better performance.
 
 #### Pagination recommendations
 
 * Page Tokens - If an API supports page tokens, instead of the more common 'limit' and 'offset'/'skip' as query parameters:
   * The arguments that are implemented are: `limit`, `page_size` , and `next_token`.
-  *   The retrieved `next_token` should be displayed in human readable output and in the context. It is a single node in the context and overwritten with each command run.
+  *   The retrieved `next_token` should be displayed in human-readable output and in the context. It is a single node in the context and overwritten with each command run.
 
-      ```programlisting
+      ```python
       {
         "IntegrationName":
         {
@@ -559,7 +559,7 @@ When working on a command that supports pagination (usually has API parameters l
 * Standard argument defaults: `limit` is a default of '50' in the YAML. `page_size` should be defaulted in the code to '50', if only `page` was provided.
 * There should be no maximum value for the `limit` argument. This means that users should be able to retrieve as many records as they need in a single command execution.
 * When an integrated API doesn't support pagination parameters at all - then only `limit` will be applied, and implemented internally in the code. An additional argument will be added to allow the user to retrieve all results by overriding the default `limit: all_result`=true.
-* If the API supports only 'limit' and 'offset'/'skip' as query parameters, then all 3 standard Cortex XSIAMpagination arguments should be implemented.
+* If the API supports only 'limit' and 'offset'/'skip' as query parameters, then all 3 standard Cortex XSIAM pagination arguments should be implemented.
 
 </details>
 
@@ -567,16 +567,16 @@ When working on a command that supports pagination (usually has API parameters l
 
 <summary>Integration credentials</summary>
 
-When working on integrations that require user credentials (such as username/password and API token/key) best practice is to use the `credentials` parameter type.
+When working on integrations that require user credentials (such as username/password and API token/key), best practice is to use the `credentials` parameter type.
 
 #### Username and password credentials
 
 *   In the UI:
 
-    ![xsiam-credentials.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-5e6384c37ca37935ea37e35b3aa3271418cef0a3%2F727e82ff88707a36cbad0e5847815bdc4cfc2db267a3b109305bb0c3d9f34fd4.png?alt=media)
+    ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-5e6384c37ca37935ea37e35b3aa3271418cef0a3%2F727e82ff88707a36cbad0e5847815bdc4cfc2db267a3b109305bb0c3d9f34fd4.png?alt=media)
 *   In the YAML file:
 
-    ```programlisting
+    ```yaml
     - display: Username
       name: credentials
       type: 9
@@ -584,14 +584,14 @@ When working on integrations that require user credentials (such as username/pas
     ```
 *   In the code:
 
-    ```programlisting
+    ```python
     params = demisto.params()
     username = params.get('credentials', {}).get('identifier')
     password = params.get('credentials', {}).get('password')
     ```
 *   In demistomock.py:
 
-    ```programlisting
+    ```python
     return {
             "base_url": "...",
             "credentials": {"identifier": "<username>",
@@ -604,10 +604,10 @@ When working on integrations that require user credentials (such as username/pas
 
 *   In the UI:
 
-    ![xsiam-api-token.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-d0f0d161e29cf2c590f4a81dd21bef386cccb774%2F49ef840e68c4c109ab4fd78371fb77bf91108fffa5e0c9f15e4db30798169499.png?alt=media)
+    ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-d0f0d161e29cf2c590f4a81dd21bef386cccb774%2F49ef840e68c4c109ab4fd78371fb77bf91108fffa5e0c9f15e4db30798169499.png?alt=media)
 *   In the YAML file:
 
-    ```programlisting
+    ```yaml
     - displaypassword: API Token
       name: credentials
       type: 9
@@ -625,11 +625,11 @@ Check the script helper for common predefined functions to facilitate script dev
 
 <details>
 
-<summary>fileResult</summary>
+<summary><code>fileResult</code></summary>
 
 Returns a file to the War Room by using the following syntax:
 
-```programlisting
+```python
 filename = "sample.txt",
 file_content = "hello sample"
 
@@ -642,13 +642,13 @@ You can specify the file type, but it defaults to "None" when not provided.
 
 <details>
 
-<summary>create_indicator_result_with_dbotscore_unknown</summary>
+<summary><code>create_indicator_result_with_dbotscore_unknown</code></summary>
 
 Used when the API response to an indicator is not found and returns a verdict with an unknown score (0).
 
 A generic response is returned to the War Room and to the context path by using the following syntax:
 
-```programlisting
+```python
 indicator = "www.google.com",
 indicator_type = DBotScoreType.URL
 reliability = DBotScoreReliability.C
@@ -658,17 +658,15 @@ return_results(create_indicator_result_with_dbotscore_unknown(indicator, indicat
 
 The War Room result shows:
 
-![xsiam-create-indicator-war-room.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-0239f260e073e94a4c53ce47b00cdb1920f8ae57%2F0a68f73928aaf0841faf0442613d0c00d3e9a030c5163bdda0e00c845a7f2e58.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-0239f260e073e94a4c53ce47b00cdb1920f8ae57%2F0a68f73928aaf0841faf0442613d0c00d3e9a030c5163bdda0e00c845a7f2e58.png?alt=media)
 
 The Context Path shows:
 
-![xsiam-create-indicator-context-path.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-e79ed55f3afc9ce615a4174d2dc78148341eaa51%2F759d38377cebd2f3d61ff0b50bcf67194ae9dd1de708389521465c0852f4c4d0.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-e79ed55f3afc9ce615a4174d2dc78148341eaa51%2F759d38377cebd2f3d61ff0b50bcf67194ae9dd1de708389521465c0852f4c4d0.png?alt=media)
 
-If the integration has a reliability it should be noted, but it defaults to `None` when not provided.
+If the integration has a reliability, it should be noted, but it defaults to `None` when not provided.
 
 {% hint style="info" %}
-**Note**
-
 * If the indicator type is `CustomIndicator`, you need to provide the `context_prefix` argument.
 * If the indicator type is `Cryptocurrency`, you need to provide the `address_type` argument.
 {% endhint %}
@@ -677,11 +675,11 @@ If the integration has a reliability it should be noted, but it defaults to `Non
 
 <details>
 
-<summary>tableToMarkdown</summary>
+<summary><code>tableToMarkdown</code></summary>
 
 Transforms your JSON, dict, or other table into a Markdown table.
 
-```programlisting
+```python
 name = 'Sample Table'
 t = {'first':'Foo', 'second': 'bar', 'third': 'baz', 'fourth': ''}
 headers = ['Input', 'Output']
@@ -699,13 +697,13 @@ This sample code snippet creates this table:
 
 In the War Room, tables appear as follows:
 
-![xsiam-war-room-table.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-645506174f3d3afe752c007a54d8c2fd5cdb1bb2%2F2bd8762b96cdc82ee5b8b33944186d2355204ffc86cba2a6769e96a2c75feafc.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-645506174f3d3afe752c007a54d8c2fd5cdb1bb2%2F2bd8762b96cdc82ee5b8b33944186d2355204ffc86cba2a6769e96a2c75feafc.png?alt=media)
 
 #### Add table headers
 
 Use `headerTransform` to convert existing keys into formatted headers.
 
-````programlisting
+````python
 t = {'header_1': 'a1', 'header_2': 'b1', 'header_3': 'c1'}
 tableToMarkdown('headerTransform Example', t, headerTransform=underscoreToCamelCase)
 |Header1|Header2|Header3|
@@ -738,13 +736,13 @@ and using ` ``url_keys=('url1', 'url2', 'url3')``` `
 
 The resulting table is:
 
-![xsiam-table-metadata.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-70b2dd6ea110f03794d9164f6b9d55c28fd3e8f7%2F2a0226580eeabc4b4b29ed30cd094a1c6cd163dfb29036233fdaca600d28ccd2.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-70b2dd6ea110f03794d9164f6b9d55c28fd3e8f7%2F2a0226580eeabc4b4b29ed30cd094a1c6cd163dfb29036233fdaca600d28ccd2.png?alt=media)
 
 #### Format date fields
 
 Use the `date_fields` argument (list) of date fields to format date values to human-readable output.
 
-````programlisting
+````python
 data = [
     {
         "docker_image": "demisto/python3",
@@ -804,13 +802,13 @@ table = tableToMarkdown("tableToMarkdown test", data_with_list,
 
 For example, this code snippet generates the following table:
 
-![xsiam-format-table.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-fc14991b71989984ecdfd5c2dd7e3c7a29b67997%2Facaea2276d7be039e87079e76f468f8eab208396d986b8f1d9227f0e64ced20b.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-fc14991b71989984ecdfd5c2dd7e3c7a29b67997%2Facaea2276d7be039e87079e76f468f8eab208396d986b8f1d9227f0e64ced20b.png?alt=media)
 
 #### Transform JSON data into a table
 
-Use the `is_auto_json_transform` argument (bool), to auto-transform a complex JSON.
+Use the `is_auto_json_transform` argument (bool) to auto-transform a complex JSON.
 
-```programlisting
+```python
 nested_data_example = {
   "name": "Active Directory Query",
   "changelog": {
@@ -837,17 +835,17 @@ table = tableToMarkdown("tableToMarkdown test", nested_data_example,
 
 For example, this code snippet generates the following table:
 
-![xsiam-transform-json-to-table.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-5e7367cbbd1dc5b1f7b483faf38f704e0d299459%2F56a3715f8a9c10dd858bb481ea2c0fde0fd62604ad34ad6ce8bfa4d902c79218.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-5e7367cbbd1dc5b1f7b483faf38f704e0d299459%2F56a3715f8a9c10dd858bb481ea2c0fde0fd62604ad34ad6ce8bfa4d902c79218.png?alt=media)
 
 </details>
 
 <details>
 
-<summary>demisto.command()</summary>
+<summary><code>demisto.command()</code></summary>
 
 `demisto.command()` ties a function to a command in Cortex XSIAM, for example:
 
-```programlisting
+```python
     if demisto.command() == 'ip':
         ip_search_command()
 ```
@@ -856,11 +854,11 @@ For example, this code snippet generates the following table:
 
 <details>
 
-<summary>demisto.params()</summary>
+<summary><code>demisto.params()</code></summary>
 
 `demisto.params()` returns a dictionary of parameters for a given integration to grab global variables in an integration, for example:
 
-```programlisting
+```python
     APIKEY = demisto.params().get('apikey')
     ACCOUNT_ID = demisto.params().get('account')
     MODE = demisto.params().get('mode')
@@ -871,27 +869,27 @@ For example, this code snippet generates the following table:
 
 <details>
 
-<summary>demisto.args()</summary>
+<summary><code>demisto.args()</code></summary>
 
 `demisto.args()` returns a dictionary of arguments for a given command to get non-global variables, for example:
 
-```programlisting
+```python
     url = demisto.args().get('url')
 ```
 
 This argument can be seen in the integration settings as shown below:
 
-![xsiam-demisto-args.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-49e5a30aac5e30eb88b09a109511b44525775d30%2Ffe713349b4eb74e32c4d53864483f5983a5f4a073576924393f56cfa865cbdad.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-49e5a30aac5e30eb88b09a109511b44525775d30%2Ffe713349b4eb74e32c4d53864483f5983a5f4a073576924393f56cfa865cbdad.png?alt=media)
 
 After the command is executed, the arguments are displayed in the War Room as part of the command, for example:
 
-![xsiam-args-in-war-room.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-733ce249cf9448611321f7b4f6b19a8cf09b7341%2F7af93e922913b08f2ef127b489ffbdbf09606e1ae9136c1dabb9108ec84e4c41.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-733ce249cf9448611321f7b4f6b19a8cf09b7341%2F7af93e922913b08f2ef127b489ffbdbf09606e1ae9136c1dabb9108ec84e4c41.png?alt=media)
 
 </details>
 
 <details>
 
-<summary>IndicatorsTimeline</summary>
+<summary><code>IndicatorsTimeline</code></summary>
 
 `IndicatorTimeline` is an optional object, applicable only for commands that operate on indicators. It is a dictionary (or list of dictionaries) in the following format:
 
@@ -923,7 +921,7 @@ A timeline object should be included when a command operates on an indicator. Fo
 
 For example:
 
-```programlisting
+```python
 results = [
     CommandResults(
         outputs_prefix='VirusTotal.IP',
@@ -944,7 +942,7 @@ results = [
 return_results(results)
 ```
 
-```programlisting
+```python
 timeline = IndicatorsTimeline(
       indicators=[args.get('ips')],
       message='Important to note'
@@ -961,7 +959,7 @@ timeline = IndicatorsTimeline(
 
 <details>
 
-<summary>CommandResults</summary>
+<summary><code>CommandResults</code></summary>
 
 This object returns outputs. It represents an entry in the War Room. A string representation of an object must be parsed into an object before being passed into the field.
 
@@ -982,7 +980,7 @@ This object returns outputs. It represents an entry in the War Room. A string re
 
 #### CommandResults example
 
-```screen
+```python
 results = CommandResults(
     outputs_prefix='VirusTotal.IP',
     outputs_key_field='Address',
@@ -1001,13 +999,13 @@ For more information on how to return results, see [Context and outputs](context
 
 <details>
 
-<summary>return_results</summary>
+<summary><code>return_results</code></summary>
 
 `return_results()` calls `demisto.results()`. It accept either a list or single item of the `CommandResults` object or any object that `demisto.results` can accept. Use `return_results` to return the `CommandResults` object or a basic string.
 
 For example:
 
-```programlisting
+```python
 results = CommandResults(
     outputs_prefix='VirusTotal.IP',
     outputs_key_field='Address',
@@ -1019,7 +1017,7 @@ results = CommandResults(
 return_results(results)
 ```
 
-```programlisting
+```python
 results = CommandResults(
     outputs_prefix='VirusTotal.IP',
     outputs_key_field='Address',
@@ -1032,7 +1030,7 @@ results = CommandResults(
 return_results(results)
 ```
 
-```programlisting
+```python
 return_results('Hello World')
 ```
 
@@ -1040,23 +1038,23 @@ return_results('Hello World')
 
 <details>
 
-<summary>return_error</summary>
+<summary><code>return_error</code></summary>
 
 Returns an error entry to the War Room and calls `sys.exit()`, meaning the script will stop.
 
-```programlisting
+```python
 return_error(message="error has occurred: API Key is incorrect", error=ex)
 ```
 
 It produces an error in the War Room, for example:
 
-![xsiam-war-room-error.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-1dcb5c575383449da1e8fee587b7ccba0fc4efdd%2Ff42357d93339858fd5d8c15a05c1488d824dc294e6247774c660627e9ef3f63d.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-1dcb5c575383449da1e8fee587b7ccba0fc4efdd%2Ff42357d93339858fd5d8c15a05c1488d824dc294e6247774c660627e9ef3f63d.png?alt=media)
 
 </details>
 
 <details>
 
-<summary>CommandRunner</summary>
+<summary><code>CommandRunner</code></summary>
 
 `CommandRunner` is a class for executing multiple commands, which returns all valid results together with a human readable summary table of successful commands and commands that return errors.
 
@@ -1071,9 +1069,9 @@ The following are `CommandRunner.Command` arguments.
 | `instance` | String             | (Optional) The instance the command should run.                                                                                                                                                                                                                                   |
 | `brand`    | String             | (Optional) The brand the command should run.                                                                                                                                                                                                                                      |
 
-For example, the following code snippet returns all the results of all commands, including a human readable summary table.
+For example, the following code snippet returns all the results of all commands, including a human-readable summary table.
 
-```programlisting
+```python
 commands = [CommandRunner.Command('command1', {'arg': 'val'},
             CommandRunner.Command('command2', [{'arg1': 'val2'}, {'arg2': 'val2'}])),
             CommandRunner.Command(['command3', 'command4'], [{'arg1': 'val2'}, {'arg2': 'val2'}]),
@@ -1086,7 +1084,7 @@ return_results(CommandRunner.run_commands_with_summary(commands))
 
 <details>
 
-<summary>AutoExtract</summary>
+<summary><code>AutoExtract</code></summary>
 
 As part of `CommandResults()` there is an argument called `ignore_auto_extract`, which prevents the built-in indicator extraction feature from enriching IPs, URLs, files, and other indicators from the result.
 
@@ -1094,7 +1092,7 @@ By default, `ignore_auto_extract` is set to `False`.
 
 For example:
 
-```programlisting
+```python
 results = CommandResults(
     outputs_prefix='VirusTotal.IP',
     outputs_key_field='Address',

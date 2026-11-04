@@ -9,23 +9,21 @@ In some cases, you might need to store data between integration command runs. A 
 To store objects in the database per integration instance, Cortex XSIAM uses the cached object `integrationContext`.
 
 {% hint style="info" %}
-**Note**
-
 The `integrationContext` object cannot be retrieved or set in the `test-module` command.
 {% endhint %}
 
 ### Implement integration caching
 
-The `integrationContext` supports two methods, `getter` and `setter`. Both methods are provided by the demisto class that have wrappers in the `CommonServerPython` script. If no object is stored, the method returns an empty dictionary.
+The `integrationContext` supports two methods, `getter` and `setter`. Both methods are provided by the demisto class that has wrappers in the `CommonServerPython` script. If no object is stored, the method returns an empty dictionary.
 
 * The `get_integration_context()` method is the getter of the cached object, which returns a key-value dictionary.
-* The `set_integration_context()` method is the setter of the cached object. This method takes as argument the object to store. Its keys and values must be strings. Note that this method overrides the existing object which is stored. In order to update a stored object, get it, make the requested changes, and then set it.
+* The `set_integration_context()` method is the setter of the cached object. This method takes as an argument the object to store. Its keys and values must be strings. Note that this method overrides the existing object that is stored. In order to update a stored object, get it, make the requested changes, and then set it.
 
 ### Integration cache examples
 
 #### General integration cache usage
 
-```programlisting
+```python
 integration_context: Dict = get_integration_context()
 demisto.results(integration_context)
 >>> {}
@@ -43,7 +41,7 @@ demisto.results(integration_context['token'])
 
 #### Cache an access token with expiration
 
-```programlisting
+```python
 integration_context = get_integration_context()
 token = integration_context.get('access_token')
 valid_until = integration_context.get('valid_until')

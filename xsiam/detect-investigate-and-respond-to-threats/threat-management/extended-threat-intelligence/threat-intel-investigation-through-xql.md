@@ -12,13 +12,7 @@ You can query threat intel indicators and threat objects through the XQL Search 
 
 The following threat intel XQL datasets are available:
 
-| **Dataset name**                | **Description**                                                                                 |
-| ------------------------------- | ----------------------------------------------------------------------------------------------- |
-| _threat\_intel\_indicators_     | Contains all active threat intel indicators with their attributes.                              |
-| _threat\_intel\_threat\_actors_ | Contains all threat intel actors with their attributes.                                         |
-| _threat\_intel\_malware_        | Contains all threat intel malware families with their attributes.                               |
-| _threat\_intel\_relationships_  | Describes associations between threat objects (threat actors, malware families) and indicators. |
-| _issue\_to\_indicator_          | Correlates threat intel data with issues data.                                                  |
+<table data-header-hidden><thead><tr><th width="274.1640625">Dataset name</th><th>Description</th></tr></thead><tbody><tr><td><strong>Dataset name</strong></td><td><strong>Description</strong></td></tr><tr><td><em>threat_intel_indicators</em></td><td>Contains all active threat intel indicators with their attributes.</td></tr><tr><td><em>threat_intel_threat_actors</em></td><td>Contains all threat intel actors with their attributes.</td></tr><tr><td><em>threat_intel_malware</em></td><td>Contains all threat intel malware families with their attributes.</td></tr><tr><td><em>threat_intel_relationships</em></td><td>Describes associations between threat objects (threat actors, malware families) and indicators.</td></tr><tr><td><em>issue_to_indicator</em></td><td>Correlates threat intel data with issues data.</td></tr></tbody></table>
 
 Select the **Schema** tab to see all fields available for each dataset.
 

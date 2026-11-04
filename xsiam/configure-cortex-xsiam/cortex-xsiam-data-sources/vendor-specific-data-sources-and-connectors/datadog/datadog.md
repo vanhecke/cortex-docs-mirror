@@ -8,8 +8,8 @@ The capabilities and sub-capabilities listed for this connector are available wi
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
-* **Security Posture:** Detect, monitor and alert on settings of your SaaS application.
-  * `saas-posture-config-remediation`: Help remediate the misconfigured security settings of your SaaS application.
+* [**Security Posture**](../../../../cloud-security/cortex-cloud-saas-security/saas-security-checks): Detect, monitor and alert on settings of your SaaS application.
+  * [`saas-posture-config-remediation`](../../../../cloud-security/cortex-cloud-saas-security/remediation-actions): Help remediate the misconfigured security settings of your SaaS application.
 
 ### How to configure the DataDog connector
 

@@ -34,7 +34,7 @@ To add a permission:
 1. In the application registration, go to **API permissions**.
 2. Click **Add a permission**.
 3. Select **Microsoft Graph**.
-4. Select **Application permissions**.
+4. Select **Application** permissions.
 5. Search for and select the required permissions listed in the following sections. Click on **Add permissions** once all the required permissions are added to the list.
 
 <details>
@@ -71,7 +71,8 @@ These permissions are required for user and group validation and for computing c
 {% hint style="info" %}
 **Note**
 
-`Organization.Read.All` and `DelegatedPermissionGrant.Read.All` can each be substituted by `Directory.Read.All`.
+* `Organization.Read.All` and `DelegatedPermissionGrant.Read.All` can each be substituted by `Directory.Read.All`.
+* Ensure that each permission shows **Application** in the **Type** column.
 {% endhint %}
 
 </details>

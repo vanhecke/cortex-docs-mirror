@@ -34,8 +34,6 @@ For example, if the pack name is **HelloWorld** and the integration name is also
 The description file contains details on how to configure an integration instance, together with the relevant details needed from the product that are important for configuration. The file content can include troubleshooting tips and advanced details for different configuration cases.
 
 {% hint style="info" %}
-**Note**
-
 This file should not be confused with the integration [README file](../../documentation/readme-files-for-content-entities).
 {% endhint %}
 
@@ -43,7 +41,7 @@ This file should not be confused with the integration [README file](../../docume
 
 This is the content of the HelloWorld\_description.md file:
 
-```programlisting
+```markdown
 ## Hello World
 - This section explains how to configure the instance of HelloWorld in Cortex XSIAM.
 - You can use the following API Key: `43ea9b2d-4998-43a6-ae91-aba62a26868c`

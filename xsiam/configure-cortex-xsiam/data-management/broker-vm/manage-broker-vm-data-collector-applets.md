@@ -11,7 +11,8 @@ After you activate a Broker VM data collector applet, you can make additional ch
 {% hint style="info" %}
 #### Note
 
-For more information on the Broker VM applet connectivity status, see [Manage Broker VM](manage-broker-vm).
+* Activating an applet on the broker may take several minutes depending on applet and network bandwidth.
+* For more information on the Broker VM applet connectivity status, see [Manage Broker VM](manage-broker-vm).
 {% endhint %}
 
 ### Configuration options available for all Broker VM data collector applets

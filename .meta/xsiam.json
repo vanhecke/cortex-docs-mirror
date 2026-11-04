@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2267,
+  "page_count": 2295,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -33,6 +33,19 @@
           "path": "learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam",
           "type": "document",
           "children": [
+            {
+              "title": "AI Hub",
+              "path": "learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/ai-hub",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Opt in to the AI Hub",
+                  "path": "learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/ai-hub/opt-in-to-the-ai-hub",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
             {
               "title": "Agentic Assistant use cases",
               "path": "learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/agentic-assistant-use-cases",
@@ -528,6 +541,12 @@
                           "children": []
                         },
                         {
+                          "title": "Forward notifications to AWS Security Hub",
+                          "path": "onboard-cortex-xsiam/post-deployment/data-and-log-forwarding/forward-logs-and-data-from-cortex-xsiam-to-external-services/configure-external-applications-for-forwarding/forward-notifications-to-aws-security-hub",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
                           "title": "Forward notifications to Splunk",
                           "path": "onboard-cortex-xsiam/post-deployment/data-and-log-forwarding/forward-logs-and-data-from-cortex-xsiam-to-external-services/configure-external-applications-for-forwarding/forward-notifications-to-splunk",
                           "type": "document",
@@ -587,6 +606,12 @@
                     {
                       "title": "Cortex XSIAM issue notification format",
                       "path": "onboard-cortex-xsiam/post-deployment/data-and-log-forwarding/data-and-log-notification-formats/issue-notification-format",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "AWS Security Hub finding format",
+                      "path": "onboard-cortex-xsiam/post-deployment/data-and-log-forwarding/data-and-log-notification-formats/aws-security-hub-finding-format",
                       "type": "document",
                       "children": []
                     },
@@ -740,6 +765,12 @@
                   "path": "configure-cortex-xsiam/data-management/broker-vm/manage-broker-vm",
                   "type": "document",
                   "children": [
+                    {
+                      "title": "Broker VM TUI administration console",
+                      "path": "configure-cortex-xsiam/data-management/broker-vm/manage-broker-vm/broker-vm-tui-administration-console",
+                      "type": "document",
+                      "children": []
+                    },
                     {
                       "title": "Edit Broker VM Configuration",
                       "path": "configure-cortex-xsiam/data-management/broker-vm/manage-broker-vm/edit-broker-vm-configuration",
@@ -1051,6 +1082,12 @@
               "path": "configure-cortex-xsiam/data-management/data-model-rules",
               "type": "document",
               "children": [
+                {
+                  "title": "Accelerated Cortex Data Modeling",
+                  "path": "configure-cortex-xsiam/data-management/data-model-rules/accelerated-cortex-data-modeling",
+                  "type": "document",
+                  "children": []
+                },
                 {
                   "title": "Data Model Rules editor views",
                   "path": "configure-cortex-xsiam/data-management/data-model-rules/data-model-rules-editor-views",
@@ -3926,7 +3963,14 @@
                           "title": "Ingest logs from Microsoft Azure Event Hub",
                           "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/azure-event-hub/ingest-logs-from-microsoft-azure-event-hub",
                           "type": "document",
-                          "children": []
+                          "children": [
+                            {
+                              "title": "Create the User-Assigned Managed Identity for Azure Event Hub",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/azure-event-hub/ingest-logs-from-microsoft-azure-event-hub/create-the-user-assigned-managed-identity-for-azure-event-hub",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
                         }
                       ]
                     },
@@ -6897,6 +6941,12 @@
                   ]
                 },
                 {
+                  "title": "Strata Cloud Manager",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-networks-integrations/strata-cloud-manager",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "Ingest detection data from Strata Logging Service",
                   "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-networks-integrations/ingest-detection-data-from-strata-logging-service",
                   "type": "document",
@@ -7098,6 +7148,12 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "title": "Manage custom content for connectors",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/manage-custom-content-for-connectors",
+                  "type": "document",
+                  "children": []
                 },
                 {
                   "title": "Integrations",
@@ -7711,7 +7767,20 @@
                   "title": "Change the Docker image in an integration or script",
                   "path": "configure-cortex-xsiam/automations/scripts/change-the-docker-image-in-an-integration-or-script",
                   "type": "document",
-                  "children": []
+                  "children": [
+                    {
+                      "title": "Pull Docker images from a private image registry",
+                      "path": "configure-cortex-xsiam/automations/scripts/change-the-docker-image-in-an-integration-or-script/pull-docker-images-from-a-private-image-registry",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Connect an engine to an image registry",
+                      "path": "configure-cortex-xsiam/automations/scripts/change-the-docker-image-in-an-integration-or-script/connect-an-engine-to-an-image-registry",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
                 }
               ]
             },
@@ -8508,6 +8577,19 @@
                   "path": "configure-cortex-xsiam/multi-tenant/child-tenant-management/create-a-security-managed-action",
                   "type": "document",
                   "children": []
+                },
+                {
+                  "title": "Pairing accesss control",
+                  "path": "configure-cortex-xsiam/multi-tenant/child-tenant-management/pairing-accesss-control",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Manage the pairing API key",
+                      "path": "configure-cortex-xsiam/multi-tenant/child-tenant-management/pairing-accesss-control/manage-the-pairing-api-key",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
                 }
               ]
             },
@@ -10483,6 +10565,12 @@
                   "path": "detect-investigate-and-respond-to-threats/agentic-assistant-chat/streamline-troubleshooting-and-support-with-the-help-center-agent/help-center-agent-actions",
                   "type": "document",
                   "children": []
+                },
+                {
+                  "title": "Long-running operations",
+                  "path": "detect-investigate-and-respond-to-threats/agentic-assistant-chat/streamline-troubleshooting-and-support-with-the-help-center-agent/long-running-operations",
+                  "type": "document",
+                  "children": []
                 }
               ]
             },
@@ -10622,6 +10710,12 @@
                     {
                       "title": "Serverless functions assets",
                       "path": "detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/serverless-functions-assets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "VM instances assets",
+                      "path": "detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/vm-instances-assets",
                       "type": "document",
                       "children": []
                     },
@@ -11020,8 +11114,8 @@
                   "type": "document",
                   "children": [
                     {
-                      "title": "Investigate Indicators",
-                      "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/investigate-indicators",
+                      "title": "Investigate XTI indicators",
+                      "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/investigate-xti-indicators",
                       "type": "document",
                       "children": []
                     },
@@ -11348,7 +11442,14 @@
                   "title": "Attack Surface Testing",
                   "path": "detect-investigate-and-respond-to-threats/attack-surface-management/attack-surface-management-detections/attack-surface-testing",
                   "type": "document",
-                  "children": []
+                  "children": [
+                    {
+                      "title": "Attack Surface Testing Scan Now",
+                      "path": "detect-investigate-and-respond-to-threats/attack-surface-management/attack-surface-management-detections/attack-surface-testing/ast-scan-now",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
                 },
                 {
                   "title": "Externally inferred CVEs",
@@ -12421,6 +12522,80 @@
           "path": "cloud-security/cortex-cloud-application-security",
           "type": "document",
           "children": []
+        },
+        {
+          "title": "Agentless disk scanning",
+          "path": "cloud-security/agentless-disk-scanning",
+          "type": "document",
+          "children": [
+            {
+              "title": "ADS use cases",
+              "path": "cloud-security/agentless-disk-scanning/ads-use-cases",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "ADS advantages",
+              "path": "cloud-security/agentless-disk-scanning/ads-advantages",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "ADS scan modes",
+              "path": "cloud-security/agentless-disk-scanning/ads-scan-modes",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "ADS capabilities",
+              "path": "cloud-security/agentless-disk-scanning/ads-capabilities",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Enable Agentless disk scanning on a cloud account",
+              "path": "cloud-security/agentless-disk-scanning/enable-agentless-disk-scanning-on-a-cloud-account",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Run an on-demand scan",
+              "path": "cloud-security/agentless-disk-scanning/run-an-on-demand-scan",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "View scan findings for a VM",
+              "path": "cloud-security/agentless-disk-scanning/view-scan-findings-for-a-vm",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Agentless file integrity monitoring",
+          "path": "cloud-security/agentless-file-integrity-monitoring",
+          "type": "document",
+          "children": [
+            {
+              "title": "Create an agentless FIM policy",
+              "path": "cloud-security/agentless-file-integrity-monitoring/create-an-agentless-fim-policy",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "View agentless FIM events",
+              "path": "cloud-security/agentless-file-integrity-monitoring/view-agentless-fim-events",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Limitations of agentless FIM",
+              "path": "cloud-security/agentless-file-integrity-monitoring/limitations-of-agentless-fim",
+              "type": "document",
+              "children": []
+            }
+          ]
         },
         {
           "title": "Registry scanning",

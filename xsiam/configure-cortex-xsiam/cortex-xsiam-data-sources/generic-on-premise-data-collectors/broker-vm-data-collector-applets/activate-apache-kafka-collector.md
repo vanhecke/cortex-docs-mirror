@@ -6,14 +6,15 @@ description: Configure the Apache Kafka Collector applet for Cortex XSIAM.
 
 Apache Kafka is an open-source distributed event streaming platform for high-performance data pipelines, streaming analytics and data integration. Kafka records are organized into Topics. The partitions for each Topic are spread across the bootstrap servers in the Kafka cluster. The bootstrap servers are responsible for transferring data from Producers to Consumer Groups, which enable the Kafka server to save offsets of each partition in the Topic consumed by each group.
 
-The Broker VM provides a Kafka Collector applet that enables you to monitor and collect events from Topics on self-managed on-prem Kafka clusters directly to your log repository for query and visualization purposes. The applet supports Kafka setups with no authentication, with SSL authentication, and SASL SSL authentication.
+The Broker VM provides a Kafka Collector applet that enables you to monitor and collect events from Topics on self-managed on-prem Kafka clusters directly to your log repository for query and visualization purposes. The applet supports Kafka setups with no authentication, with SSL authentication, and SASL SSL authentication (including SCRAM-SHA-256 and SCRAM-SHA-512).
 
 After you activate the Kafka Collector applet, you can collect events as datasets (`<Vendor>_<Product>_raw`) by defining the following.
 
 * Kafka connection details including the Bootstrap Server List and Authentication Method.
 * Topics Collection configuration for the Kafka topics that you want to collect.
 
-### Prerequisite
+{% hint style="warning" %}
+#### Prerequisite
 
 * Apache Kafka version 2.5.1 and above.
 * Kafka cluster set up on premises, from which the data will be ingested.
@@ -22,24 +23,26 @@ After you activate the Kafka Collector applet, you can collect events as dataset
   * Broker Certificate and Private Key for an SSL connection.
   * Username and Password for an SASL SSL connection.
 * [Set up and configure Broker VM](../../../data-management/broker-vm/set-up-and-configure-broker-vm)
+{% endhint %}
 
 ### How to activate the Kafka Collector
 
-1. Select Settings → Configurations → Data Broker → Broker VMs.
+1. Select **Settings** → **Configurations** → **Data Broker** → **Broker VMs**.
 2. Do one of the following:
 
-* On the Brokers tab, find the Broker VM, and in the APPS column, left-click Add → Kafka Collector.
-* On the Clusters tab, find the Broker VM, and in the APPS column, left-click Add → Kafka Collector.
+* On the **Brokers** tab, find the Broker VM, and in the **APPS** column, left-click **Add** → **Kafka Collector**.
+* On the **Clusters** tab, find the Broker VM, and in the **APPS** column, left-click **Add** → **Kafka Collector**.
 
 3. Configure the Kafka Connection.
    1. Specify the Bootstrap Server List, which is the `<hostname/ip>:<port>` of the bootstrap server (or servers). You can specify multiple servers, separated with a comma. For example, **`hostname1:9092,1.1.1.1:9092`**.
    2. Select one of the Authentication Methods:
       * **No Authentication:** Default connection method for a new Kafka setup, which doesn’t require authentication. With a standard Kafka setup, any user or application can write messages to any topic, as well as read data from any topic.
       * **SSL Authentication:** Authenticate your connection to Kafka using an SSL certificate. Use this authentication method when the connection to the Kafka server is a secure TCP, and upload the following:
-        * Broker Certificate: Signed certificate used for the applet to authenticate to the Kafka server.
-        * Private Key: Private key for the applet used for decrypting the SSL messages coming from the Kafka server.
-        * (Optional) CA Certificate: CA certificate that was used to sign the server and private certificates. This CA certificate is also used to authenticate the Kafka server identity.
+        * **Broker Certificate**: Signed certificate used for the applet to authenticate to the Kafka server.
+        * **Private Key**: Private key for the applet used for decrypting the SSL messages coming from the Kafka server.
+        * (Optional) **CA Certificate**: CA certificate that was used to sign the server and private certificates. This CA certificate is also used to authenticate the Kafka server identity.
       * **SASL SSL (SCRAM-SHA-256):** Authenticate your connection to the Kafka server with your Username, Password, and optionally, your CA Certificate.
+      * **SASL SSL (SCRAM-SHA-512)**: Authenticate your connection to the Kafka server using a higher level of hashing for credentials. Provide your Username, Password, and optionally, your CA Certificate.
    3. Test Connection to verify that you can connect to the Kafka server. An error message is displayed for each server connection test that fails.
 4. Configure the Topics Collection parameters.
    * **Topic Subscription Method:** Select the Topic Subscription Method for subscribing to Kafka topics. Use List Topics to specify a list of topics. Use Regex Pattern Matching to specify a regular expression to search available topics.

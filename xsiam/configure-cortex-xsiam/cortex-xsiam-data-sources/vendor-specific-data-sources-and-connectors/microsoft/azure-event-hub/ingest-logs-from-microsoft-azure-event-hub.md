@@ -51,21 +51,23 @@ Ensure that you do the following tasks before you begin configuring data collect
 
 ### Configure the Azure Event Hub collection in Cortex XSIAM
 
+To configure data collection from Azure Event Hub, you must first gather the necessary details from your Azure environment and then enable the collector in Cortex XSIAM.
+
+#### **Task 1. Gather Event Hub details in Azure**
+
 1. In the Microsoft Azure console, open the **Event Hubs** page, and select the Azure Event Hub that you created for collection in Cortex XSIAM.
 2. Record the following parameters from your configured event hub, which you will need when configuring data collection in Cortex XSIAM.
 
-* Your event hub’s consumer group.
+* **Your event hub’s consumer group**:
   1. Select **Entities** → **Event Hubs**, and select your event hub.
   2. Select **Entities** → **Consumer groups**, and select your event hub.
   3. In the Consumer group table, copy the applicable value listed in the **Name** column for your Cortex XSIAM data collection configuration.
-* Your event hub’s connection string for the designated policy.
-  1. Select **Settings** → **Shared access policies**.
-  2. In the Shared access policies table, select the applicable policy.
-  3. Copy the Connection string-primary key.
-* Your storage account connection string required for partitions lease management and checkpointing in Cortex XSIAM.
-  1. Open the **Storage accounts** page, and either create a new storage account or select an existing one, which will contain the storage account connection string.
-  2. Select **Security + networking** → **Access keys**, and click **Show keys**.
-  3. Copy the applicable **Connection string**.
+* **If you plan to use Connection String (SAS) authentication, record the following**:
+  1. (**Event Hub Connection String**): Select your Event Hub → **Settings** → **Shared access policies**. Select the applicable policy and copy the **Connection string-primary key**.
+  2. (**Storage Account Connection String**) Open the **Storage accounts** page, select the account for lease management, and select **Security + networking** → **Access keys**. Click **Show keys** and copy the **Connection string**.
+* **If you plan to use Managed Identity authentication, record the following**:
+  1. **Azure Details**: Record the **Client ID** and **Tenant ID** from your Azure Entra ID configuration.
+  2. **Audience**: Record the **Audience** (typically `api://AzureADTokenExchange`).
 
 3.  Configure diagnostic settings for the relevant log types you want to collect and then direct these diagnostic settings to the designated Azure Event Hub.
 
@@ -95,19 +97,42 @@ Ensure that you do the following tasks before you begin configuring data collect
       * **Event hub policy:** Select the applicable **Event hub policy** for your Azure Event Hub.
 
     d. Save your settings.
-4. Configure the Azure Event Hub collection in Cortex XSIAM.
-   1. Navigate to **Settings** → **Data Sources & Integrations**.
-   2. Click **+ Add New**, search for **Azure Event Hub**, then hover over it and click **Add**.
-   3. Set these parameters:
-      * **Name:** Specify a descriptive name for your log collection configuration.
-      * **Event Hub Connection String:** Specify your event hub’s connection string for the designated policy.
-      * **Storage Account Connection String:** Specify your storage account’s connection string for the designated policy.
-      * **Consumer Group:** Specify your event hub’s consumer group.
-      *   **Log Format:** Select the log format for the logs collected from the Azure Event Hub as Raw, JSON, CEF, LEEF, Cisco-asa, or Corelight.
 
-          <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>When you Normalize and enrich audit logs, the log format is automatically configured. As a result, the Log Format option is removed and is no longer available to configure (default).</p></div>
-      *   **Vendor and Product:** Specify the Vendor and Product for the type of logs you are ingesting. The Vendor and Product are used to define the name of your Cortex Query Language (XQL) dataset (`<vendor>_<product>_raw`). The Vendor and Product values vary depending on the Log Format selected. To uniquely identify the log source, consider changing the values if the values are configurable.
+#### Task 2. Create and configure the Managed Identity in Azure
 
-          <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>When you Normalize and enrich audit logs, the Vendor and Product fields are automatically configured, so these fields are removed as available options (default).</p></div>
-      * **Normalize and enrich audit logs:** (Optional) For enhanced cloud protection, you can Normalize and enrich audit logs by selecting the checkbox (default). If selected, Cortex XSIAM normalizes and enriches Azure Event Hub audit logs with other Cortex XSIAM authentication stories across all cloud providers using the same format. You can query this normalized data with XQL Search using the `cloud_audit_logs` dataset.
-   4. Click **Test** to validate access, and then click Enable. When events start to come in, a green check mark appears underneath the Azure Event Hub configuration with the amount of data received.
+If you select **Managed Identity** as your authentication method, you must create a User-Assigned Managed Identity (UAMI) in Azure and configure workload identity federation.
+
+For detailed, step-by-step instructions and Azure CLI examples, see [Create the User-Assigned Managed Identity for Azure Event Hub](ingest-logs-from-microsoft-azure-event-hub/create-the-user-assigned-managed-identity-for-azure-event-hub).
+
+1. **Create the UAMI**: In the Azure Portal or CLI, create a User-Assigned Managed Identity and record the **Client ID** and **Principal ID**.
+2. **Configure Federation**: In the UAMI's **Federated credentials** settings, add a credential. In the **Subject** field, paste the service account identifier you copied by clicking **Identifier** in the **Copy service account identifier** field in Cortex XSIAM (as detailed in Task 3 below).
+3. **Grant Permissions**: Assign the **Storage Blob Data Contributor** role for your storage account and the **Azure Event Hubs Data Receiver** role for your Event Hub entity to the UAMI.
+
+#### Task 3. Enable the Azure Event Hub collection in Cortex XSIAM
+
+1. Navigate to **Settings** → **Data Sources & Integrations**.
+2. Click **+ Add New**, search for **Azure Event Hub**, then hover over it and click **Add**.
+3. Set these parameters:
+   * **Name:** Specify a descriptive name for your log collection configuration.
+   * **Authentication Method**: Select the method used to authenticate with Azure Event Hub.
+     * **Managed Identity** (default): Authenticates using Microsoft Entra ID managed identity. This aligns with Microsoft's recommended security model and avoids long-lived shared secrets.
+     * **Connection String (SAS)**: Authenticates using a shared access signature.
+   * **(Managed Identity only) Event Hub Namespace**: Specify the namespace of your event hub.
+   * **(Managed Identity only) Event Hub Name**: Specify the name of your Azure Event Hub.
+   * **(Managed Identity only) Storage Account Name**: Specify the name of the storage account used for lease management and checkpointing.
+   * **(Managed Identity only) Client ID**: Specify the client ID for your managed identity.
+   * **(Managed Identity only) Tenant ID**: Specify the tenant ID for your Azure environment.
+   * **(Managed Identity only)** Audience: Specify the audience for the token (such as, `api://AzureADTokenExchange`).
+   * **(Managed Identity only) Copy service account identifier**: Click Identifier to copy the service account identifier required for role assignment in Azure.
+   * **(FedRAMP only) Cloud Partition**: Select the Azure partition where your resources are located (Commercial or Government).
+   * (**Connection String only**) **Event Hub Connection String:** Specify your event hub’s connection string for the designated policy.
+   * (**Connection String only**) **Storage Account Connection String:** Specify your storage account’s connection string for the designated policy.
+   * **Consumer Group:** Specify your event hub’s consumer group.
+   *   **Log Format:** Select the log format for the logs collected from the Azure Event Hub as Raw, JSON, CEF, LEEF, Cisco-asa, or Corelight.
+
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>When you select <strong>Use audit logs in analytics</strong>, the log format is automatically configured. As a result, the <strong>Log Format</strong> option is removed and is no longer available to configure (default).</p></div>
+   *   **Vendor and Product:** Specify the Vendor and Product for the type of logs you are ingesting. The Vendor and Product are used to define the name of your Cortex Query Language (XQL) dataset (`<vendor>_<product>_raw`). The Vendor and Product values vary depending on the Log Format selected. To uniquely identify the log source, consider changing the values if the values are configurable.
+
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>When you select <strong>Use audit logs in analytics</strong>, the Vendor and Product fields are automatically configured, so these fields are removed as available options (default).</p></div>
+   * **Use audit logs in analytics** (optional): For enhanced cloud protection, select the checkbox to normalize and enrich Azure Event Hub audit logs (default). If selected, Cortex XSIAM normalizes and enriches Azure Event Hub audit logs with other Cortex XSIAM authentication stories across all cloud providers using the same format. You can query this normalized data with XQL Search using the `cloud_audit_logs` dataset.
+4. Click **Test** to validate access, and then click Enable. When events start to come in, a green check mark appears underneath the Azure Event Hub configuration with the amount of data received.

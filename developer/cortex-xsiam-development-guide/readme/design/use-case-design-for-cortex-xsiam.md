@@ -6,35 +6,29 @@ description: >-
 
 # Use Case Design for Cortex XSIAM
 
-When designing your use case, consider how you want to create alerts, enrich data, and respond to alerts.
+When designing your use case, consider how you create issues, enrich data, and respond to issues.
 
-*   Alert creation
+* **Issue creation:** Fetch issues from external application programming interfaces (APIs) or send them to Cortex XSIAM through representational state transfer (REST) APIs or email. You can also create custom layouts that help security operations center (SOC) analysts focus on relevant information.
+* **Data enrichment:** Cortex XSIAM automatically collects additional data from sources such as directories and databases. This data gives analysts the context needed to determine priority and impact.
+* **Issue response:** Responses can range from closing a false positive to running complex playbooks. Playbooks can automate or partially automate remediation across your IT infrastructure, including blocking, quarantining, notifying users, collecting data, forensic analysis, and reporting.
 
-    Alerts can be fetched from external APIs or pushed to Cortex XSIAM using REST APIs or emails. Custom layouts can also be created to allow the SOC analyst to focus on the most relevant information.
-*   Data enrichment
+When you design a content pack, start with user stories. Define a successful outcome for users. Identify ways to improve the case workflow and reduce investigation time and resources. Consider these questions:
 
-    Additional data is automatically collected from multiple sources (including directories and databases) to provide the analyst with all the necessary context to make decisions on priority and impact.
-*   Alert response
-
-    This can range from closing a false positive to complex playbooks including automated or semi-automated remediation steps across the entire IT infrastructure, such as blocking, quarantining, notifying people, collecting more data, forensics analysis, reporting, etc.
-
-When you begin designing a content pack, we recommend you start by thinking about user stories. What would be a successful outcome for the user? How can you improve your incident workflow and decrease the time and resources required for investigation? The following points can help you design your contribution:
-
-* Do you want to create an end-to-end use case that includes all of the phases of alert creation, data enrichment, and incident response?
-* Do you want Cortex XSIAM to consume alerts from a new product?
-* Do you want to provide enrichment from a data or reputation source that isn't already available in content?
-* Do you want to automatically fetch IOCs from a third party platform into Cortex XSIAM?
-* Do you want to map a third party product API into Cortex XSIAM, so that actions can be automated?
+* Do you want to create an end-to-end use case that includes all of the phases of issue creation, data enrichment, and case response?
+* Do you want Cortex XSIAM to consume issues from a new product?
+* Do you want to provide enrichment from a data or reputation source that content does not already support?
+* Do you want to automatically fetch indicators of compromise (IOCs) from a third-party platform into Cortex XSIAM?
+* Do you want to map a third-party product API to Cortex XSIAM to automate actions?
 * Do you want to create playbooks that automate a response workflow across multiple security products?
 * Are there time-consuming manual tasks in your products or security department that could be automated?
 
-The following are examples of use cases:
+Consider these example use cases:
 
-* The SOC team wants to include a new source of alerts in Cortex XSIAM from a security product that is currently not supported by Marketplace. This could be already achieved through a SIEM, but a direct integration makes it easier to consume and provide a better UX to the analysts.
-* The SOC team wants Cortex XSIAM to automatically provide reputation information about IOCs from a Threat Intelligence source that is currently not supported by Cortex XSIAM.
-* The SOC team wants to integrate to an existing IT solution (i.e. a CMDB, Instant Messaging platform or Database) to automatically exchange data with Cortex XSIAM.
-* The SOC team wants to automatically trigger actions on a third party security product that is currently not available in the Marketplace.
+* A SOC team wants to add a new issue source from a security product that Marketplace does not support. A direct integration can be easier to consume than a security information and event management (SIEM) integration. It can also provide a better user experience for analysts.
+* A SOC team wants Cortex XSIAM to automatically provide IOC reputation information from an unsupported threat intelligence source.
+* A SOC team wants to integrate an existing IT solution, such as a configuration management database (CMDB), instant messaging platform, or database, to exchange data automatically with Cortex XSIAM.
+* A SOC team wants to automatically trigger actions on a third-party security product that Marketplace does not support.
 
 You can also view more [use cases](../../documentation/content-pack-metadata-file) across a variety of product categories.
 
-If you are a third-party security vendor and want to integrate your product, we encourage you to think creatively about your product's unique capabilities that can be provided through Cortex XSIAM to provide value to joint customers. We recommend not limiting the use case to your existing APIs, during the design phase. In some cases, when creating a content contribution, technology partners decide to implement new APIs in their platforms to improve automation and better integrate with Cortex XSIAM.
+If you are a third-party security vendor, consider how Cortex XSIAM can use your product's unique capabilities to support joint customers. Do not limit the use case to your existing APIs during the design phase. Technology partners sometimes implement new platform APIs to improve automation and integration with Cortex XSIAM.

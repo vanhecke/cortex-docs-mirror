@@ -29,3 +29,11 @@ From the **Reports** page, you can perform the following tasks on your report te
   * **Restricted**: Visible only to the template owner and specific authorized users or groups.
 
 Icons in the **Source** column can help you to identify the security access and status of your reports. For more information, see [Access and visibility for dashboards and reports](../access-and-visibility-for-dashboards-and-reports).
+
+{% hint style="info" %}
+You can enable custom report retention by going to **Settings > Configurations > General > Server Settings > Report Retention**. If this feature is not enabled, reports are retained indefinitely.
+
+NOTE: This feature is enabled by default for main tenants in Multi-Tenant/MSSP deployments created after November 22, 2026.
+{% endhint %}
+
+<br>

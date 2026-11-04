@@ -8,26 +8,24 @@ description: >-
 
 <details>
 
-<summary>Which IDE should I use?</summary>
+<summary>Which integrated development environment should I use?</summary>
 
-When it comes to an external IDE, you have multiple options. .
+You can use several external integrated development environments (IDEs).
 
-Cortex XSIAM offers a free [Visual Studio Code extension](content-development-environments/visual-studio-code-extension) that simplifies/automates tasks such as:
+Cortex XSIAM provides a [Visual Studio Code extension](content-development-environments/visual-studio-code-extension) that automates tasks such as:
 
 * Running unit tests
 * Creating a blank integration or automation script
-* Uploading/downloading your integration code to/from Cortex XSIAM
+* Uploading and downloading integration code to and from Cortex XSIAM
 
-However, if you want to use a different IDE (for example Sublime, vi, emacs), some tasks must be performed manually. To automate them, you can use the [Demisto SDK](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/README).
+If you use another IDE, such as Sublime, vi, or Emacs, you must perform some tasks manually. Use the [Demisto SDK](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/) to automate them.
 
-You can also write code directly in the Cortex XSIAM, but is not recommended if you want to contribute supported content. Check [here]() for details.
+You can also write code directly in Cortex XSIAM. This approach is not recommended for supported content contributions. See [Getting started]() for details.
 
 {% hint style="info" %}
-### Note
+Use IDEs only to write integrations and scripts. Develop other resources, such as playbooks, dashboards, and layouts, in the Cortex XSIAM user interface (UI).
 
-IDEs are used only for writing integrations and scripts, everything else (for example playbooks, dashboards, and layouts) should be developed in the Cortex XSIAM UI.
-
-Once the resource is developed in the Cortex XSIAM UI, you can download it using `demisto-sdk download -i "$NAME_OF_RESOURCE"` or export it from the UI.
+After you develop a resource in the Cortex XSIAM UI, download it with `demisto-sdk download -i "$NAME_OF_RESOURCE"` or export it from the UI.
 {% endhint %}
 
 </details>
@@ -36,21 +34,21 @@ Once the resource is developed in the Cortex XSIAM UI, you can download it using
 
 <summary>Which software development tools should I use?</summary>
 
-While the basics of writing code and changing configuration options can be done in the Cortex XSIAM UI, for complex solutions and supported contributions you'll probably need a combination of both the Cortex XSIAM UI and other tools. See [Content development environments](content-development-environments) for more information.
+You can write code and change configuration options in the Cortex XSIAM tenant. Complex solutions and supported contributions usually require the Cortex XSIAM tenant and external tools. See [Content development environments](content-development-environments) for more information.
 
-We recommend using Visual Studio Code with the Cortex XSOAR extension when you want to contribute content to the Marketplace. The Cortex XSOAR extension works with both Cortex XSOAR and Cortex XSIAM.
+Use Visual Studio Code with the Cortex XSOAR extension when contributing content to Marketplace. The extension works with Cortex XSOAR and Cortex XSIAM.
 
-We recommend using the Cortex XSIAM UI when:
+Use the Cortex XSIAM tenant for these tasks:
 
-* Creating [Playbooks](../playbooks).
-* Creating non-code entities (everything but integrations and scripts), such as:
-  * Alert fields, types and layouts
-  * Indicator fields, types and layouts
+* Create [playbooks](../playbooks).
+* Create non-code entities, such as:
+  * Issue fields, types, and layouts
+  * Indicator fields, types, and layouts
   * Classifiers and mappers
   * Widgets
   * Dashboards
-* Working on the properties of your integration/script (parameters, commands, arguments, and outputs) in the [YAML](../integrations-and-scripts/components/integration-metadata-yaml-file) file - this can also be done using [Visual Studio Code extension](content-development-environments/visual-studio-code-extension).
-* Testing the user experience for what you developed.
+* Configure integration or script properties, including parameters, commands, arguments, and outputs, in the [YAML](../integrations-and-scripts/components/integration-metadata-yaml-file) file. You can also do this with the [Visual Studio Code extension](content-development-environments/visual-studio-code-extension).
+* Test the user experience for developed content.
 
 </details>
 
@@ -60,7 +58,7 @@ We recommend using the Cortex XSIAM UI when:
 
 *   Python
 
-    Python is the preferred development language, since it provides a wider set of capabilities and tools. Cortex XSIAM supports Python 3, and new contributions must be developed in Python 3.7 or later.
+    Python is the preferred development language because it provides a broad set of capabilities and tools. Cortex XSIAM supports Python 3. New contributions must use Python 3.7 or later.
 *   PowerShell
 
     Cortex XSIAM supports PowerShell integrations and scripts.
@@ -71,9 +69,9 @@ We recommend using the Cortex XSIAM UI when:
 
 <summary>Which operating systems are supported for development?</summary>
 
-The recommended OS for development is either macOS or Linux, as Bash and Docker are used in some validation/testing flows.
+Use macOS or Linux for development. Some validation and testing flows use Bash and Docker.
 
-For Windows, you can either work with a Linux VM or use [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
+On Windows, use a Linux virtual machine (VM) or [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
 
 </details>
 
@@ -87,33 +85,31 @@ The Cortex XSIAM content repository has an [MIT License](https://github.com/demi
 
 <details>
 
-<summary>Why is my CLA pending after I signed the agreement?</summary>
+<summary>Why is my contributor license agreement pending?</summary>
 
-The CLA should be signed by all branch committers. The CLA bot will let you know the committers who have not yet signed the agreement by marking them with a red X.
+All branch committers must sign the contributor license agreement (CLA). The CLA bot marks unsigned committers with a red X.
 
 ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-98d17fcb0f7d72c0cdbf4992d64e975db914fa08%2Fd1ab12bc87bbe24b8e84e6389b0c7f8ee2faea724646efe62626a79ffc337b63.png?alt=media)
 
-If the missing user appears under one of your commits (can be checked by visiting the **Commits** tab in the PR), it probably means that one of your commits was done with this user. Try the following:
+If the missing user appears on one of your commits, open the **Commits** tab in the pull request (PR). A commit was likely created with that user's identity. Try these actions:
 
-1. If you have the credentials for the missing user, try to log in and sign the CLA, then click the **recheck** button at the bottom of the CLA message.
-2. Try to link your commits: Add the email address of the missing user to your GitHub email settings, then click the **recheck** button at the bottom of the CLA message.
-3. If the missing user is not a real user or named `Root`, you need to open a new branch:
-   1. In your local environment, manually copy the code you edited (usually you can copy the entire pack) to another location.
+1. If you have the missing user's credentials, sign the CLA, then select **recheck** at the bottom of the CLA message.
+2. Add the missing user's email address to your GitHub email settings. Then select **recheck** at the bottom of the CLA message.
+3. If the missing user is not a real user or is named `Root`, create a branch:
+   1. In your local environment, copy the edited code to another location. You can usually copy the entire content pack.
    2. Check out the master branch.
    3. Create a new branch.
-   4. Paste the code from before into your new branch.
-   5. Commit and push your new branch.
-   6. Open a new Pull Request for the new branch.
-4.  If the license/CLA status check remains on **Pending** even though all contributors have accepted the CLA, you can recheck the CLA status by visiting the following link (replace `[PRID]` with your PR ID):
+   4. Paste the copied code into the new branch.
+   5. Commit and push the new branch.
+   6. Open a pull request for the new branch.
+4.  If the license or CLA status remains **Pending** after all contributors accept the CLA, recheck the CLA status using this link. Replace `[PRID]` with the PR ID:
 
     [https://cla-assistant.io/check/demisto/content?pullRequest=\[PRID\]](https://cla-assistant.io/check/demisto/content?pullRequest=%5BPRID%5D%20)
 
-{% hint style="info" %}
-### Important
-
-Don't forget to close the old PR and delete the old branch.
+{% hint style="warning" %}
+Close the old pull request and delete the old branch.
 {% endhint %}
 
-You can find information about troubleshooting commits in the GitHub docs site [Troubleshooting Guide](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/troubleshooting-commits/why-are-my-commits-linked-to-the-wrong-user).
+For more information, see the GitHub [Troubleshooting Guide](https://docs.github.com/en/pull-requests/committing-changes-to-your-project/troubleshooting-commits/why-are-my-commits-linked-to-the-wrong-user).
 
 </details>

@@ -22,6 +22,9 @@ The `target` stage persists the query results to the specified storage destinati
 
 ## Usage notes
 
+* **Permissions**:
+  * **Creation**: To create a new dataset via the target stage, your role must have the **Create Datasets** capability enabled. The system dynamically creates the dataset, assigns you as the **Owner**, and applies the initial access state defined in your tenant-level settings (**Restricted** by default).
+  * **Modification**: To modify or append data to an existing dataset using the target stage, you must have **Editor** or **Owner** permissions for that specific dataset. If you have only **Viewer** access, the query will fail with a permission error.
 * The `target` stage **must** be the final stage in your XQL query. You cannot place any other stages after it.
 * Datasets created via the `target` stage are persistent and can be queried later using the standard `dataset = <dataset name>` syntax.
 * For very long time windows or complex operations, running multiple smaller queries and appending their results to a working dataset using `target type=dataset append=true` can significantly outperform a single, long-running query.
@@ -42,7 +45,7 @@ dataset = sample_xql_raw
 | target type=dataset my_successful_logins
 ```
 
-**Explanation**: The query filters the `sample_xql_raw` dataset for successful user logins and saves the selected fields to a new persistent dataset named `my_successful_logins`. Since `append` is not specified, it defaults to `false` (overwrite) behavior when creating new, but functionally acts as a creation step.
+**Explanation**: The query filters the `sample_xql_raw` dataset for successful user logins and saves the selected fields to a new persistent dataset named `my_successful_logins`. Since `append` is not specified, it defaults to `false` (overwrite) behavior when creating new, but functionally acts as a creation step. The system creates the dataset, assigns the user as the **Owner**, and applies the initial access state defined in the tenant settings.
 
 **Output**:
 
@@ -63,7 +66,7 @@ dataset = sample_xql_raw
 | target type=dataset append=false event_durations_summary
 ```
 
-**Explanation**: This query filters for network connection events and saves them to `event_durations_summary`. The `append=false` parameter ensures that if this dataset already exists, its previous content is completely overwritten with these new results.
+**Explanation**: This query filters for network connection events and saves them to `event_durations_summary`. The `append=false` parameter ensures that if this dataset already exists and you have **Editor** or **Owner** access, its previous content is completely overwritten with these new results.
 
 **Output**:
 
@@ -84,7 +87,7 @@ dataset = sample_xql_raw
 | target type=dataset append=true my_successful_logins
 ```
 
-**Explanation**: This query filters for successful database backup events. The `append=true` parameter appends these new records to the existing `my_successful_logins` dataset (created in Example 1) instead of overwriting it.
+**Explanation**: This query filters for successful database backup events. The `append=true` parameter appends these new records to the existing `my_successful_logins` dataset (created in Example 1) instead of overwriting it. This operation requires the user to be the **Owner** or have an **Editor** role for the dataset.
 
 **Output**:
 
@@ -107,7 +110,7 @@ dataset = sample_xql_raw
 | target type=lookup event_codes_lookup
 ```
 
-**Explanation**: The query extracts status codes from the JSON data, filters out nulls, and saves the `event_id` and `status_code` mapping to a lookup table named `event_codes_lookup`. Lookup tables are optimized for small, static reference data.
+**Explanation**: The query extracts status codes from the JSON data, filters out nulls, and saves the `event_id` and `status_code` mapping to a lookup table named `event_codes_lookup`. Lookup tables are optimized for small, static reference data. Upon creation, the user is assigned as the **Owner** and the lookup is assigned an initial access state based on tenant-level settings.
 
 **Output**:
 

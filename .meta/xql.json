@@ -2,7 +2,7 @@
   "book": "xql",
   "title": "Cortex XQL Command Reference",
   "section": "xql-command-reference-guide",
-  "page_count": 186,
+  "page_count": 187,
   "tree": [
     {
       "title": "Cortex XQL Command Reference",
@@ -1068,6 +1068,12 @@
             {
               "title": "sort",
               "path": "readme/stages/sort",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "switch",
+              "path": "readme/stages/switch",
               "type": "document",
               "children": []
             },

@@ -8,6 +8,10 @@ After choosing an agent, type a request using natural language. Be as clear and 
 
 During a conversation, when an agent is formulating a plan or executing steps, clicking the agent will show which actions it is using. You can scroll between the actions or close the panel.
 
+{% hint style="info" %}
+If Agentic Response started a shared conversation for an issue, open it from the agent card on the **Resolution** tab of the issue or by clicking **Open Conversation** on the agent task in the case **Resolution Center**. The shared conversation doesn't appear in your chat history. The agent selected in the automation rule answers your prompts. To send prompts, you need the **Interact with agents** permission. Each message shows the initials of the analyst who sent it. Hover over the initials to see the full name. If the agent is disabled, the conversation is read-only.
+{% endhint %}
+
 **Prompt examples**
 
 Using chat prompt conversation starters in the Agentic Assistant simplifies and speeds up your interactions by providing pre-defined, common queries that guide you to relevant actions and information.
@@ -58,9 +62,13 @@ When interacting with the Cortex Agentic Assistant directly within Slack, keep t
   * Small tables (less than 5 rows) are rendered as Markdown, while larger tables will be summarized with a link to view the full results. Code and logs will use standard Slack code blocks.
   * Chat artifacts are not visible via Slack.
 
-**Case context and chat continuity**
+**Case context, screen awareness, and chat continuity**
 
 When you chat with an agent while you have a case open, the agent automatically receives the case context. This allows for immediate, context-aware analysis without requiring you to manually provide case details. The agent can visualize the entire scope of the investigation, interpreting complex relationships between entities and identifying patterns across the case data.
+
+When screen awareness is active, the Agentic Assistant uses information from supported pages, such as the Cases, Issues, and Assets pages, to answer your questions. This information includes the page you're on, filters applied to the page, and data from page components such as tables. Because the assistant already has this context, you don't need to describe your screen in your prompts. When the assistant has data from your current page, an eye icon appears in the chat header. When you navigate to a different page, the assistant stops using data from the previous page and uses data from the new page instead.
+
+The agent receives only data that is already displayed to you. If your conversation is focused on a specific case, that case remains the primary context, and screen details add to it rather than replace it.
 
 *   When you begin a chat while viewing a case, the agent automatically receives the relevant case context.
 
@@ -69,6 +77,7 @@ When you chat with an agent while you have a case open, the agent automatically 
   * If you return to a case with a previous chat history, the chat and the associated context automatically load.
   * If no chat history exists for the case, the agent automatically opens a new chat.
 * If you are in the middle of a chat and switch to a different case, the Agentic Assistant asks if you want to start a new chat for the case you are viewing. If you begin a new chat and send a prompt, the case context for the new case is provided to the agent.
+* Shared conversations created by Agentic Response don't appear in your chat history, and the Agentic Assistant doesn't open them automatically when you view an issue or case. Open a shared conversation from the agent card on the Resolution tab of the issue or from the agent task in the case Resolution Center.&#x20;
 
 | User action                        | Context status                                                                                                                   |
 | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -82,7 +91,9 @@ When you chat with an agent while you have a case open, the agent automatically 
 
 * **Navigate long responses**: If an agent's response is long, you can jump directly to the last line of the response by clicking the anchor icon.
 * **Start over**: Sometimes an investigation takes a new direction, or you want to pivot to a different task. You can always open a new conversation or start a new investigation path with a new agent whenever needed.
-* **Processing time**: While an agent is processing a prompt, you can begin typing a new prompt. However, you can only submit this new prompt once the previous one has completed its processing. For complex actions, the system may indicate that it's taking some time. Actions exceeding five minutes result in an error.
+* **Processing time**: While an agent is processing a prompt, you can type a new prompt, but you can submit it only after the previous prompt finishes processing. In a shared conversation that Agentic Response creates for an issue, you also can't submit a prompt while the agent is processing a prompt from another analyst. \
+  \
+  For complex actions, the system may indicate that it's taking some time. An action that runs for more than five minutes fails with a timeout error.
 
 **Review the plan and execution**
 
@@ -104,8 +115,8 @@ Cortex Agentic Assistant implements the following safeguards to ensure agent pla
 
 * Agents are designed to intelligently validate their proposed plans, ensuring that all necessary permissions are in place before any action is taken.
 * Cortex Agentic Assistant clarifies ambiguous prompt intentions and blocks requests that may be exploitative or harmful, for example, to perform a malicious operation.
-* For any sensitive actions, agents will always require your explicit approval.
-* Your conversations within the Agentic Assistant chat are private. However, for transparency and auditing purposes, Cortex XSIAM audit logs record all actions performed by the agents in response to your prompts. This ensures transparency by providing a detailed, traceable record of who initiated an action, what action was taken, and when, without logging the private content of your prompts themselves.
+* Agents always require explicit approval for sensitive actions. When an automation rule triggers an agent through Agentic Response, Cortex XSIAM creates a shared conversation for the issue. In a shared conversation, any user with access to the issue and the **Interact with agents** permission  can approve or decline a sensitive action.&#x20;
+* Conversations that you start in the Agentic Assistant chat are private. Conversations that Agentic Response creates for an issue are shared, and analysts who can open the issue can view them. Cortex XSIAM records all actions that agents perform in the **agentix\_agents\_actions** dataset, including who initiated each action, which action was taken, the prompt that led to it, and when it ran. For actions in a run that an automation rule triggers, the user is recorded as **Agentic Response**.
 
 {% hint style="info" %}
 ### Tip

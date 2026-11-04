@@ -18,7 +18,7 @@ Feed integration names (id, name and display fields) should end with the word `F
 
 Every feed integration should have the following parameters in the integration YAML file:
 
-```programlisting
+```yaml
 - display: Fetch indicators
   name: feed
   defaultvalue: true
@@ -89,7 +89,7 @@ Examples of incremental feeds usually include feeds that fetch based on a time r
 
 To indicate to Cortex XSIAM that a feed is incremental, add the configuration parameter: `feedIncremental`. If the user is not able to modify this setting, set the parameter to `hidden` with a `defaultValue` of `true`. For example:
 
-```programlisting
+```yaml
 - additionalinfo: Incremental feeds pull only new or modified indicators that have been sent from the integration. The determination if the indicator is new or modified happens on the third-party vendor's side, so only indicators that are new or modified are sent to Cortex XSIAM. Therefore, all indicators coming from these feeds are labeled new or modified.
   defaultvalue: 'true'
   display: Incremental feed
@@ -111,14 +111,14 @@ Code example of incremental feeds:
 Every feed integration has a minimum of three commands:
 
 * `test-module` - The command that is run when the **Test** button in the configuration panel of an integration is clicked.
-* `<product-prefix>-get-indicators` - Where \<product-prefix> is replaced by the name of the Product or Vendor source providing the feed. For example, if you were developing a feed integration for Microsoft Intune, this command might be called msintune-get-indicators. This command should fetch a limited number of indicators from the feed source and display them in the War Room.
-* `fetch-indicators` - this command will initiate a request to the feed endpoint, format the data fetched from the endpoint to conform to Cortex XSIAM's expected input format, and create new indicators. If the integration instance is configured to fetch indicators, then this is the command that will be executed at the specified feed fetch Interval.
+* `<product-prefix>-get-indicators` - Where `<product-prefix>` is replaced by the name of the Product or Vendor source providing the feed. For example, if you were developing a feed integration for Microsoft Intune, this command might be called msintune-get-indicators. This command should fetch a limited number of indicators from the feed source and display them in the War Room.
+* `fetch-indicators` - This command will initiate a request to the feed endpoint, format the data fetched from the endpoint to conform to Cortex XSIAM's expected input format, and create new indicators. If the integration instance is configured to fetch indicators, then this is the command that will be executed at the specified feed fetch Interval.
 
 ### Create indicators with `demisto.createIndicators()`
 
 Use the `demisto.createIndicators()` function when the `fetch-indicators` command is executed. Here is an example from an existing feed integration:
 
-```programlisting
+```python
 def main():
     params = demisto.params()
 
@@ -151,7 +151,7 @@ The `batch` function is imported from `CommonServerPython`. We see that indicato
 
 Indicator Objects are passed to `demisto.createIndicators`. An example:
 
-```programlisting
+```python
 {
     "value": value,
     "type": raw_json['type'],
@@ -161,12 +161,12 @@ Indicator Objects are passed to `demisto.createIndicators`. An example:
 }
 ```
 
-The object key and values:
+The object keys and values:
 
 * `"value"` - required. The indicator value, e.g., `"8.8.8.8"`.
 *   "`type"` - required. The indicator type (types as defined in Cortex XSIAM), e.g., `"IP"`. One can use the `FeedIndicatorType` class to populate this field. This class, which is imported from `CommonServerPython` has all of the indicator types that come out-of-the-box with Cortex XSIAM.
 
-    ```programlisting
+    ```python
     class FeedIndicatorType(object):
         """Type of Indicator (Reputations), used in TIP integrations"""
         Account = "Account"
@@ -207,12 +207,10 @@ The object key and values:
 
         For more information, see [entity relationship](../../indicators/relationships).
     2. Use the `to_indicator()` function of the object to convert each object (or a list of objects) to the required format.
-    3.  If the relationships is part of an indicator, add the list to the relationship key of the indicator after running `to_indicator`.
+    3.  If the relationship is part of an indicator, add the list to the relationship key of the indicator after running `to_indicator`.
 
-        If the relationship is not attached to an indicator, create a dummy indicator with the value `$$DummyIndicator$$` and add the relationships key with the list after running `to_indicator`.
+        If the relationship is not attached to an indicator, create a dummy indicator with the value `$$DummyIndicator$$` and add the relationship key with the list after running `to_indicator`.
 
 {% hint style="info" %}
-**Note**
-
-In indicators of type "File", if you have multiple hash types for the same file (i.e., MD5, SHA256, etc.), you can use the corresponding `"fields"` to associate all hashes to the same object. The supported fields are: `md5`, `sha1`, `sha256`, `sha512`, `ssdeep`. You can use any of the aforementioned hash types as the indicator value for an indicator of type "File".
+In indicators of `File` type, if you have multiple hash types for the same file (i.e., MD5, SHA256, etc.), you can use the corresponding `fields` to associate all hashes to the same object. The supported fields are: `md5`, `sha1`, `sha256`, `sha512`, `ssdeep`. You can use any of the aforementioned hash types as the indicator value for an indicator of `File` type.
 {% endhint %}

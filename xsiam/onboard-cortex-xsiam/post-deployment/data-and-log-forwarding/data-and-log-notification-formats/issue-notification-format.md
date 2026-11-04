@@ -1,7 +1,7 @@
 ---
 description: >-
   Reference Cortex XSIAM issue notification formats and payloads for email,
-  Slack, syslog, Splunk, Amazon S3, Amazon SQS, and webhooks.
+  Slack, syslog, Splunk, Amazon S3, Amazon SQS, AWS Security Hub, and webhooks.
 ---
 
 # Cortex XSIAM issue notification format
@@ -15,7 +15,7 @@ Issues can be forwarded to the following:
 * Email distribution list
 * Syslog server
 * Slack
-* Splunk, Amazon SQS, Amazon S3, or Webhook
+* Splunk, Amazon SQS, Amazon S3, AWS Security Hub, or Webhook
 
 {% hint style="info" %}
 For issues with relevant assets, issue notifications sent to Amazon S3, Amazon SQS, Webhook, Splunk, and email provide asset and remediation information including the asset name, cloud resource name, asset tags, account name, region, and evidence.
@@ -248,6 +248,10 @@ Email Subject: Issues: <first_highest_severity_issue> + x others
 ### **Slack channel, Splunk, Amazon S3, Amazon SQS, Webhook**
 
 You can send issue notifications to a single Slack contact or a Slack channel, or to Splunk, Amazon S3, Amazon SQS, or Webhook. Notifications are similar to the email format.
+
+### AWS Security Hub
+
+Issue notifications forwarded to AWS Security Hub are sent as findings in the AWS Security Finding Format (ASFF). For the field mapping and an example finding, see [aws-security-hub-finding-format](aws-security-hub-finding-format "mention").
 
 #### **Syslog receiver**
 

@@ -40,7 +40,6 @@ For cases that contain a single issue, the case title and description directly r
 
 ### Limitations
 
-* **Supported regions:** AI-generated case titles and summaries are available only in supported regions. For more information, see Cortex Agentic Assistant.
 * **Supported domains:** AI-generated case titles and summaries are only supported for cases assigned to the **Security** and **Posture** domains.
 * **Single-issue cases:** For cases that contain a single issue, AI-generated case summaries are not available. Instead, the case title and description directly reflect the issue’s title and description. If more issues are linked to the case, an AI case title and summary are generated.
 

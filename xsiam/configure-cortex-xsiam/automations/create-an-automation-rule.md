@@ -110,10 +110,11 @@ This feature is currently in preview and allows you to create an automation rule
 
 For example, if the **IF** condition is `severity=critical` and the **Then** action is the **Case Investigation** agent, the automation rule is triggered when a critical severity issue is detected, and then the agent runs using the provided prompt.
 
-{% hint style="info" %}
-This feature is currently in preview. If you would like to have this feature enabled on your tenant, contact [Cortex Product Management](mailto:dl-CortexAgentixDesignPartners@paloaltonetworks.com).
+When the rule triggers the agent on an issue, Cortex XSIAM creates a shared conversation for that issue. Analysts can open the shared conversation from the agent card on the **Resolution** tab of the issue to review the agent's work and continue the investigation with the agent. For more information, see [Agentic Response](agentic-response-preview).
 
-Only users with both the **Edit Public Playbooks** permission, located under the **Playbooks** component in the role configuration, and the **Interact with agents** permission, located under the **Cortex Agentic Assistant** → **Agents** component in the role configuration, can create automation rules that trigger agents.
+{% hint style="info" %}
+* This feature is currently in preview. If you would like to have this feature enabled on your tenant, contact [Cortex Product Management](mailto:dl-CortexAgentixDesignPartners@paloaltonetworks.com).
+* Only users with both the **Edit Public Playbooks** permission, located under the **Playbooks** component in the role configuration, and the **Interact with agents** permission, located under the **Cortex Agentic Assistant** → **Agents** component in the role configuration, can create automation rules that trigger agents.
 {% endhint %}
 
 1. Select **Investigation & Response** → **Automation** → **Automation Rules**.
@@ -141,7 +142,7 @@ Only users with both the **Edit Public Playbooks** permission, located under the
       * Expand the **Test Data** section and click **Edit** to manually enter sample issue data.
    8. Use the Agentic Assistant to **Run test**.
    9. Expand the **Plan** and scroll down if needed to view all steps and the outcome for full visibility into step-by-step reasoning, step outputs, artifacts, prompts, and execution plans.
-   10. (Optional) If the plan execution does not match your requirements, you can select a different prompt from the prompt library or edit the prompt or prompt input(s) as needed, and then **Run test** again. Note that there is no chat history saved and you cannot view the output of previous tests.
+   10. (Optional) If the plan execution does not match your requirements, you can select a different prompt from the prompt library or edit the prompt or prompt input(s) as needed, and then **Run test** again. You can't view the output of previous tests, and test runs don't create a shared conversation.
    11. Click **Add to rule**.
 7. Click **Create**.
 
@@ -150,7 +151,7 @@ Only users with both the **Edit Public Playbooks** permission, located under the
 * If the agent tries to execute an action that is marked as sensitive and requires manual approval, the pending task shows in the **Resolution Center** and must be approved or denied for the agent to continue.
 * Agent runs are logged in the **War Room** and appear in the `agentix_agents_actions` dataset.
 * If LLM capabilities are disabled in your tenant, the option to create automation rules to trigger agents is not available. If you have automation rules that trigger agents and then disable LLM capabilities, the rule will fail. If you have LLM capabilities disabled in your tenant, we recommend disabling any automation rule that uses an agent or changing to a Quick Action or playbook.
-* If an agent is disabled in the **Agents Hub** and was used as part of an automation rule, the rule will fail. The Automation Rules table will display **Agent Disabled** in the **Automation** column.
+* If an agent is disabled in the Agentic Assistant Hub and an automation rule uses it, the rule doesn't trigger the agent. The Automation Rules table displays **Agent Disabled** in the **Automation** column. Existing shared conversations with the disabled agent become read-only.
 {% endhint %}
 
 </details>

@@ -8,13 +8,14 @@ As you increasingly integrate AI agents—software powered by Large Language Mod
 
 Reference [Vendor specific data source and connectors](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors) to learn more about how to connect the following currently supported applications:
 
-* Atlassian Rovo
-* Box AI Agents
-* ChatGPT Enterprise
-* Cursor Enterprise
-* Gemini Enterprise
-* Microsoft 365 Copilot
-* Microsoft Copilot Studio
-* ServiceNow AI Platform
-
-<br>
+* [Atlassian Rovo](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/atlassian)
+* [Anthropic](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/anthropic)
+* [Box](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/box/box)
+* [ChatGPT Enterprise](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/chatgpt-enterprise/chatgpt-enterprise)
+* [Cursor](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/cursor/cursor)
+* [Gemini Enterprise](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/gemini-enterprise/gemini-enterprise)
+* [Glean](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/glean)
+* [Microsoft 365 Copilot](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365-copilot)
+* [Microsoft Copilot Studio](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-copilot-studio)
+* [Salesforce Agentforce](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/salesforce/salesforce-agentforce)
+* [ServiceNow](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow)

@@ -1,18 +1,18 @@
 ---
-description: Cortex XSIAM standards for structuring incident context data.
+description: Cortex XSIAM standards for structuring issue context data.
 ---
 
 # Context standards
 
-Cortex XSIAM organizes incident data in a tree of objects called the incident context. Any integration commands or scripts that run add data into the context at a predefined location. This also applies to commands that run within playbook execution.
+Cortex XSIAM organizes issue data in an object tree called the issue context. Integration commands and scripts add data to predefined context locations. This includes commands that run in playbooks.
 
-The context stores the results from every integration command and every automation script that runs. It is a JSON storage for each incident. Whether you run an integration command from the CLI or from a playbook task, the output result is stored into the JSON context in the incident or the playground. For example, a command like `!whois query="cnn.com"` returns the data and store the results into the context.
+The context stores results from every integration command and automation script. It is JSON storage for each issue. Whether you run a command from the command-line interface (CLI) or a playbook task, Cortex XSIAM stores the result in the issue or playground context. For example, `!whois query="cnn.com"` returns data and stores the result in context.
 
-When building new integrations the entry context should be returned according to this standard in addition to the vendor specific context.
+New integrations must return entry context that follows this standard, in addition to vendor-specific context.
 
-The structure should be:
+Use this structure:
 
-```programlisting
+```json
   {
   "Object": {
     ...
@@ -26,19 +26,19 @@ The structure should be:
 }
 ```
 
-Some standard objects are [mandatory](#UUID-57b3a4f0-fd98-9b0f-af6e-aa954c13889d) and enforced in the code, and some are [recommended](#UUID-eeb80244-d0a7-99b5-4ab6-2cdd8abedb2b).
+Some standard objects are [mandatory](#UUID-57b3a4f0-fd98-9b0f-af6e-aa954c13889d) and enforced in code. Others are [recommended](#UUID-eeb80244-d0a7-99b5-4ab6-2cdd8abedb2b).
 
 ### Mandatory Cortex XSIAM context standards
 
-There are standard context schema used for the system indicators and the DBot Score object. You do not need to manually output this in your code, instead, use the builtin classes as described in [context use cases](../context-and-outputs#UUID-9188567d-fe91-d5af-35ef-a049afb484a0_section-idm4610907117195233680815701264).
+Use the standard context schemas for system indicators and the DBot Score object. Do not create this output manually. Use the built-in classes described in [context use cases](../context-and-outputs#UUID-9188567d-fe91-d5af-35ef-a049afb484a0_section-idm4610907117195233680815701264).
 
 <details>
 
 <summary>File</summary>
 
-The following is the format for a File. File here refers to the file indicator or a binary file that could potentially be malicious, and might be checked for reputation or sent to a sandbox.
+Use this schema for a file indicator or binary file. The file can be checked for reputation or sent to a sandbox.
 
-```programlisting
+```json
 "File": {
         "Name": "STRING, The full file name (including file extension).",
         "EntryID": "STRING, The ID for locating the file in the War Room.",
@@ -111,7 +111,7 @@ The following is the format for a File. File here refers to the file indicator o
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: File.Name
   description: The full file name (including file extension).
@@ -271,9 +271,9 @@ outputs:
 
 <summary>IP</summary>
 
-The following is the format for an IP entity:
+Use this schema for an IP address entity:
 
-```programlisting
+```json
 "IP": {
     "Address": "STRING, IP address",
     "EntityA": "STRING, The source of the relationship.",
@@ -340,7 +340,7 @@ The following is the format for an IP entity:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: IP.Address
   description: IP address
@@ -479,9 +479,9 @@ outputs:
 
 <summary>Endpoint</summary>
 
-The following is the format for an Endpoint:
+Use this schema for an endpoint:
 
-```programlisting
+```json
 "Endpoint": {
     "Hostname": "STRING, The endpoint's hostname.",
     "EntityA": "STRING, The source of the relationship.",
@@ -510,7 +510,7 @@ The following is the format for an Endpoint:
 
 In YAML
 
-```programlisting
+```yaml
     outputs:
     - contextPath: Endpoint.Hostname
       description: The endpoint's hostname.
@@ -583,9 +583,9 @@ In YAML
 
 <summary>Email Object</summary>
 
-The following is the format for an Email Object:
+Use this schema for an email object:
 
-```programlisting
+```json
 "Email": {
     "To": "STRING, The recipient of the email.",
     "From": "STRING, The sender of the email.",
@@ -606,7 +606,7 @@ The following is the format for an Email Object:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Email.To
   description: The recipient of the email.
@@ -661,9 +661,9 @@ outputs:
 
 <summary>Domain</summary>
 
-The following is the format for a Domain. Please note that for WHOIS, the entity is a dictionary nested for the key "WHOIS".
+Use this schema for a domain. For WHOIS data, nest the entity under the `WHOIS` key.
 
-```programlisting
+```json
 "Domain": {
     "Name": "STRING, The domain name, for example: 'google.com'.",
     "EntityA": "STRING, The source of the relationship.",
@@ -765,7 +765,7 @@ The following is the format for a Domain. Please note that for WHOIS, the entity
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Domain.Name
   description: 'The domain name, for example: "google.com".'
@@ -979,9 +979,9 @@ outputs:
 
 <summary>URL</summary>
 
-The following is the format for a URL entity:
+Use this schema for a URL entity:
 
-```programlisting
+```json
 "URL": {
     "Data": "STRING, The URL",
     "EntityA": "STRING, The source of the relationship.",
@@ -1032,7 +1032,7 @@ The following is the format for a URL entity:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: URL.Data
   description: The URL
@@ -1138,9 +1138,9 @@ outputs:
 
 <summary>CVE</summary>
 
-The following is the format for a CVE:
+Use this schema for a common vulnerabilities and exposures (CVE) entry:
 
-```programlisting
+```json
 "CVE": {
     "ID": "STRING, The ID of the CVE, for example: CVE-2015-1653",
     "EntityA": "STRING, The source of the relationship.",
@@ -1157,7 +1157,7 @@ The following is the format for a CVE:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: CVE.ID
   description: 'The ID of the CVE, for example: CVE-2015-1653'
@@ -1197,9 +1197,9 @@ outputs:
 
 <summary>Rule</summary>
 
-The following is the format for a Rule:
+Use this schema for a rule:
 
-```programlisting
+```json
 "Rule": {
     "Name": "STRING, The name of the rule.",
     "Condition": "STRING, The condition for the rule."
@@ -1208,7 +1208,7 @@ The following is the format for a Rule:
 
 In YAML:
 
-```programlisting
+```yaml
 outputs:
     - contextPath: Rule.Name
       description: The name of the rule.
@@ -1222,9 +1222,9 @@ outputs:
 
 <summary>DBot Score</summary>
 
-The following is the format for a DBot Score entry:
+Use this schema for a DBot Score entry:
 
-```programlisting
+```json
 "DBotScore": {
     "Indicator": "The indicator that was tested.",
     "Type": "The indicator type.",
@@ -1236,7 +1236,7 @@ The following is the format for a DBot Score entry:
 
 In YAML
 
-```programlisting
+```yaml
 - contextPath: DBotScore.Indicator
   description: The indicator that was tested.
   type: String
@@ -1260,9 +1260,9 @@ In YAML
 
 <summary>Certificate</summary>
 
-The following is the format for an X509 certificate:
+Use this schema for an X.509 certificate:
 
-```programlisting
+```json
 "Certificate": {
         "Name": "STRING, Name (CN or SAN) appearing in the certificate.",
         "SubjectDN": "STRING,  The Subject Distinguished Name of the certificate. This field includes the Common Name of the certificate.",
@@ -1313,7 +1313,7 @@ The following is the format for an X509 certificate:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Certificate.Name
   description: Name (CN or SAN) appearing in the certificate.
@@ -1422,13 +1422,13 @@ outputs:
 
 ### Recommended Cortex XSIAM context standards
 
-The following are examples of how each entity should be formed in the entry context.
+Use these examples to structure recommended entities in the entry context.
 
 <details>
 
 <summary>Ticket</summary>
 
-```programlisting
+```json
 "Ticket": {
     "ID": "STRING, The ID of the ticket.",
     "Creator": "STRING, The user who created the ticket.",
@@ -1440,7 +1440,7 @@ The following are examples of how each entity should be formed in the entry cont
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Ticket.ID
   description: The ID of the ticket.
@@ -1465,7 +1465,7 @@ outputs:
 
 <summary>Account</summary>
 
-```programlisting
+```json
 "Account": {
     "Type": "STRING, The account type. The most common value is 'AD', but can be 'LocalOS', 'Google', 'AppleID', ... ",
     "ID": "STRING, The unique ID for the account (integration specific). For AD accounts this is the Distinguished Name (DN).",
@@ -1503,7 +1503,7 @@ outputs:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Account.Type
   description: The account type. The most common value is 'AD', but can be 'LocalOS', 'Google', 'AppleID'
@@ -1582,7 +1582,7 @@ outputs:
 
 <summary>Registry Key</summary>
 
-```programlisting
+```json
 "RegistryKey": {
     "Path": "STRING, The path to the registry key",
     "Name": "STRING, The name of registry key.",
@@ -1592,7 +1592,7 @@ outputs:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: RegistryKey.Path
   description: The path to the registry key
@@ -1611,7 +1611,7 @@ outputs:
 
 <summary>Event</summary>
 
-```programlisting
+```json
 "Event": {
     "Type": "STRING, The type of event, for example: "ePO", "Protectwise", "DAM".",
     "ID": "STRING, The unique identifier of the event.",
@@ -1623,7 +1623,7 @@ outputs:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Event.Type
   description: "The type of event, for example: "ePO", "Protectwise", "DAM"."
@@ -1648,7 +1648,7 @@ outputs:
 
 <summary>Service</summary>
 
-```programlisting
+```json
 "Service": {
     "Name": "STRING, The name of the service.",
     "BinPath": "STRING, The path of the /bin folder.",
@@ -1660,7 +1660,7 @@ outputs:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Service.Namee
   description: "The name of the service."
@@ -1685,7 +1685,7 @@ outputs:
 
 <summary>Process</summary>
 
-```programlisting
+```json
 "Process": {
     "Name": "STRING, The name of the process.",
     "PID": "STRING, The PID of the process.",
@@ -1704,7 +1704,7 @@ outputs:
 
 In YAML
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Process.Name
   description: "The name of the process."

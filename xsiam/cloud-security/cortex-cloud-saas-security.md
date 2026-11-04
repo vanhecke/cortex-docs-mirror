@@ -22,10 +22,6 @@ SaaS Security offers a robust framework that:
 
 <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FQBxyJ8Mv26SYFS7mYKn6%2Fsaas-horizontal-2.gif?alt=media&#x26;token=1d805f79-2814-40b5-b7ca-d50aa82ad41d" alt=""><figcaption></figcaption></figure>
 
-{% hint style="info" %}
-Note: SaaS Security is currently in Beta with limited availability. Contact your Customer Service Representative to activate SaaS Security in your environment.
-{% endhint %}
-
 \
 To deliver these outcomes, the platform utilizes the following components:
 

@@ -2,7 +2,7 @@
   "book": "developer",
   "title": "Cortex XSIAM Developer Guide",
   "section": "cortex-xsiam-developer-guide",
-  "page_count": 84,
+  "page_count": 94,
   "tree": [
     {
       "title": "Cortex XSIAM Development Guide",
@@ -60,7 +60,69 @@
                   "title": "Set up a local development environment",
                   "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment",
                   "type": "document",
-                  "children": []
+                  "children": [
+                    {
+                      "title": "Verify prerequisites",
+                      "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/verify-prerequisites",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Fork the GitHub repo",
+                      "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/fork-the-github-repo",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Clone the GitHub fork locally",
+                      "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/clone-the-github-fork-locally",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Set up environments",
+                      "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/set-up-environments",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Set up a remote environment",
+                          "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/set-up-environments/set-up-a-remote-environment",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Set up a local environment",
+                          "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/set-up-environments/set-up-a-local-environment",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Run linters and unit tests",
+                      "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/run-linters-and-unit-tests",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Create a branch",
+                      "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/create-a-branch",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Create your integration directory",
+                      "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/create-your-integration-directory",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Commit and push",
+                      "path": "cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/commit-and-push",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
                 },
                 {
                   "title": "Set up a GitHub Codespace environment",
@@ -277,7 +339,7 @@
                   "children": []
                 },
                 {
-                  "title": "Fetch missing incidents with generic lookback methods",
+                  "title": "Fetch missing cases with generic lookback methods",
                   "path": "cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/fetch-missing-incidents-with-generic-lookback-methods",
                   "type": "document",
                   "children": []

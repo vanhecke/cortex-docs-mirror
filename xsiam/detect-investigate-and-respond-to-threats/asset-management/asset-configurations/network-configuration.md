@@ -16,6 +16,8 @@ Navigate to **Inventory** → **Assets** → **Configurations** → **Network** 
 
 By default, Cortex XSIAM automatically populates private network ranges based on industry-approved reserved ranges. To define custom internal ranges, click **Add New Range**. You can manually enter a name and IP address, range, or CIDR notation, or you can upload a CSV file.
 
+You can choose to display the **Internal IP Ranges** column in the asset inventory table.
+
 {% hint style="info" %}
 ### Note
 

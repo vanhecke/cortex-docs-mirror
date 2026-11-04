@@ -4,64 +4,64 @@ description: Cortex XSIAM guidance for defining your content development scope.
 
 # Development scope
 
-Based on your use case, you can determine which content items to create.
+Use your use case to determine the content items to create.
 
-You can create individual content items for your own use, or package one or more content items together within a content pack. Contributions are content packs that you create for Marketplace which are submitted to Cortex XSIAM for review and approval. After approval, these content packs are uploaded to Marketplace, and can be installed by other users.
+Create individual content items for internal use. You can also package one or more items in a content pack. Contributions are content packs submitted to Cortex XSIAM for review and approval. After approval, they are available in Marketplace for other users to install.
 
 ### Playbooks
 
-If you have an end-to-end use case in mind, you likely need one or more playbooks. Think about the process that you want to automate and the steps and the decisions during the process. These steps and decisions become the playbook tasks. Check if any or all of these building blocks are already part of Cortex XSIAM by browsing Marketplace.
+An end-to-end use case usually requires one or more playbooks. Identify the process you want to automate, including its steps and decisions. These steps and decisions become playbook tasks. Browse Marketplace to check whether Cortex XSIAM already provides these building blocks.
 
-You can have multiple playbooks in the same content pack, as long as they are related to a similar end-to-end use case. If they are completely separate, consider splitting them in multiple content packs.
+You can include multiple playbooks in one content pack when they support a similar end-to-end use case. Create separate content packs for unrelated playbooks.
 
-Playbooks can use sub-playbooks from the same content pack or other content packs, with dependencies that can be set as mandatory or optional. Select the **Skip this branch if this script/playbook is unavailable** option in playbook task fields to enable the playbook to continue executing if an instance of the script, playbook, or sub-playbook is not available.
+Playbooks can use sub-playbooks from the same or other content packs. Set dependencies as mandatory or optional. Select **Skip this branch if this script/playbook is unavailable** in the playbook task fields. The playbook then continues if the required script, playbook, or sub-playbook is unavailable.
 
-Cortex XSIAM provides a number of [generic playbooks](../../playbooks/generic-playbooks) that can be used as sub-playbooks.
+Cortex XSIAM provides [generic playbooks](../../playbooks/generic-playbooks) for use as sub-playbooks.
 
 ### Integrations
 
 Create an integration if:
 
-* You have a use case in mind that requires communicating with a third-party system or API, but there is no integration available for it in the Cortex XSIAM Marketplace.
-* You are a vendor and you want Cortex XSIAM to be able to interact with your product or retrieve indicators from your threat intel feed.
+* Your use case requires communication with a third-party system or application programming interface (API), and Marketplace does not provide an integration.
+* You are a vendor who wants Cortex XSIAM to interact with your product or retrieve indicators from your threat intelligence feed.
 
-Integrations are the building blocks that enable external communications and form the foundations of playbooks.
+Integrations provide external communication and support playbooks.
 
-While you can include multiple integrations within a single content pack, we recommend in most cases including only one integration per content pack. If you are building two separate integrations to interact with two different third-party products, you should create a separate content pack for each product.
+You can include multiple integrations in one content pack. In most cases, include one integration per content pack. Create a separate content pack for each third-party product.
 
-### Data Model rules, alert fields, layouts, classifiers, mappers, and playbooks
+### Data Model rules, issue fields, layouts, classifiers, mappers, and playbooks
 
-If you are creating an integration that fetches incidents from a third-party system, in many cases additional items are required within the content pack.
+If an integration fetches cases from a third-party system, the content pack often needs additional items.
 
 *   Data model rules
 
-    You can map your logs into a single, unified data model that provides a consolidated schema and a simpler way to interact with your data, regardless of its source or dataset. Map your data to the data model using data model rules, either by using the default rules that are automatically added when installing content packs from the Marketplace, or by creating user-defined rules.
+    Map logs to a unified data model. The data model provides a consolidated schema across data sources and datasets. Use the default data model rules installed with content packs from Marketplace, or create custom rules.
 *   Parsing rules
 
-    Define patterns or regular expressions that specify how to identify and extract specific pieces of information from the incoming data. For example, you can create a parsing rule to extract IP addresses, URLs, or file names.
+    Define patterns or regular expressions to identify and extract information from incoming data. For example, extract IP addresses, URLs, or file names.
 *   Correlation rules
 
-    Analyze correlations of multi-events from multiple sources by using the Cortex Query Language (XQL) based engine for creating scheduled rules called Correlation Rules. Alerts can then be triggered based on these correlation rules with a defined time frame and set schedule, including every X minutes, once a day, once a week, or a custom time.
-*   Alert fields
+    Use the Cortex Query Language (XQL) engine to create scheduled correlation rules that analyze events across sources. These rules can trigger issues on a schedule, such as every specified number of minutes, daily, weekly, or at a custom time.
+*   Issue fields
 
-    [Create alert fields](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/AEIjuYE3RXcIfmuQnBbm/) for data specific to custom incident types. All of the alert fields should be associated only to the incident type you have created, and their names should be prefixed accordingly to indicate this association.
+    Create issue fields for data specific to custom case types. Associate each field only with its case type. Prefix field names to show the association.
 *   Layouts
 
-    As you create alert fields, they can be added to new alert layouts, making the most relevant information visible to your users.
+    Add issue fields to issue layouts to show users the most relevant information.
 *   Classifiers
 
-    Create a classifier that determines how incoming alerts are classified (by alert type) in Cortex XSIAM.
+    Create a classifier to assign incoming issues to an issue type in Cortex XSIAM.
 *   Mapper
 
-    A mapper determines how the raw data from the incoming alert JSON is mapped to alert fields.
+    A mapper defines how raw data from incoming issue JavaScript Object Notation (JSON) is mapped to issue fields.
 *   Playbooks
 
-    Playbooks can be associated with an alert type and run automatically on incoming alerts of that type. A playbook might enrich indicators within a playbook or perform additional triage of an alert. For an example, see the [Handle Hello World Alert](https://xsoar.pan.dev/docs/reference/playbooks/handle-hello-world-alert) playbook.
+    Associate playbooks with an issue type to run them automatically on incoming issues of that type. A playbook can enrich indicators or perform additional issue triage. For an example, see [Handle Hello World Alert](https://xsoar.pan.dev/docs/reference/playbooks/handle-hello-world-alert).
 
 ### Scripts (automations)
 
-Scripts work with data already within Cortex XSIAM, while integrations, by contrast, can communicate with external APIs. Scripts are often used to transform data, visualize it, trigger playbooks when certain conditions occur, etc. Often, you do not need to plan exactly which scripts you need early during the design process. As you progress with your content development, it can become clear, for example, that your playbook needs a particular script to transform incident data into a useable form.
+Scripts work with data in Cortex XSIAM. Integrations communicate with external APIs. Use scripts to transform or visualize data, or trigger playbooks when conditions occur. You do not need to identify every script early in the design process. As development progresses, you might identify a script needed to transform case data into a usable format.
 
 ### Dashboards & widgets
 
-If you want to visualize summarized and aggregated data about anything in Cortex XSIAM (for example, incidents, alerts, and indicators), you can create custom dashboards and widgets. Dashboards are collections of widgets that can be customized and included in content packs.
+Create custom dashboards and widgets to visualize summarized and aggregated Cortex XSIAM data, such as cases, issues, and indicators. Dashboards are collections of customizable widgets that you can include in content packs.

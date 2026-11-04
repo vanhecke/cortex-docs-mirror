@@ -28,14 +28,12 @@ In the **Basic** section, name the integration, add a description, choose a cate
 ![xsiam-yoda-speak-basic-settings.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-c389d979719c59d723c822190f75a4042f0b64f4%2Fee2c97eb8f35a28e98e7460aac8dce2c761f3822fb8fe9105824c9976ebdbbdc.png?alt=media)
 
 {% hint style="info" %}
-**Note**
-
-The **Fetches alerts** checkbox tells Cortex XSIAM that the integration runs periodically to ingest events and create alerts in Cortex XSIAM. Our Yoda Speak integration does not need to fetch incidents, so make sure this checkbox is empty. While we don’t need this feature for our Yoda Speak integration, fetching alerts is an essential part of many integrations. There are additional options available here including external schema support and long running integration, but these are less commonly used.
+The **Fetches issues** checkbox tells Cortex XSIAM that the integration runs periodically to ingest events and create alerts in Cortex XSIAM. Our Yoda Speak integration does not need to fetch incidents, so make sure this checkbox is empty. While we don’t need this feature for our Yoda Speak integration, fetching alerts is an essential part of many integrations. There are additional options available here including external schema support and long running integration, but these are less commonly used.
 {% endhint %}
 
 ### Configure sample integration parameters
 
-This section lets you set parameters that can be used across all commands in the integration. Some common parameters include the API key used for communicating with the product, your username, whether to use proxy, etc.
+This section lets you set parameters that can be used across all commands in the integration. Some common parameters include the API key used for communicating with the product, your username, whether to use a proxy, etc.
 
 For the Yoda Speak integration, we want to include the API key and proxy settings, and to allow for insecure requests. We also include a URL parameter, which tells the integration where to send requests. For each parameter, we include a display name that tells the user what the value is used for.
 
@@ -51,8 +49,6 @@ Enter the following values for the **apikey** parameter.
 For the Yoda Speak integration, the free service does not require an API key and allows up to 60 API calls a day with up to 5 calls an hour. If you require more API calls, FunTranslations offers a paid service that you can access with an API key. In this case, we provide the option for users with a paid subscription to enter their API key, but we don’t make it mandatory. The Authentication parameter type enables using Cortex XSIAM's built-in credential management system to save and use the API key, and ensures that the API key is not displayed to the user and is not stored in logs.
 
 {% hint style="info" %}
-**Note**
-
 Many integrations that connect to third-party services require an API key for authentication, which is sent with every request to the third party service. Since it’s used by every command that performs an API call, we add it as a global parameter and not an argument.
 {% endhint %}
 
@@ -69,8 +65,6 @@ Enter the following values for the **url** parameter.
 * **Display name**: API URL
 
 {% hint style="info" %}
-**Note**
-
 In some cases, the URL parameter may be used for third-party services that enable connecting to more than one server, such as servers in different geographic regions (https://login.example.de or https://login.example.com).
 {% endhint %}
 
@@ -106,16 +100,14 @@ When Use system proxy settings is set to true, the integration runs using the pr
 
 Create commands to be used in the integration code.
 
-1. Click **+Add command**.
+1. Click **Add command**.
 2. Enter the following values.
    * **Command name**: yoda-speak-translate
-   * **Description**: Translates a text from English to Yoda
+   * **Description**: Translates text from English to Yoda
 
 ![xsiam-yoda-speak-command.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-0621b68c8c25cef71ea9103e2df88fa02dd4e087%2F7f4e6a0a2ced34c6b5c1e851e6be285b8d822e648a951a1097289d4b8b0a2f87.png?alt=media)
 
 {% hint style="info" %}
-**Note**
-
 Command names should follow “brand-function” name formatting convention. For example, VirusTotal has a command named `vt-comments-add` that adds a comment to a scan. An exception to this rule is when creating commands that enrich indicators, the commands should be named according to the indicator, for example `!ip` and `!domain`. This naming convention allows commands from multiple integrations to be run together to enrich an indicator. For example, running `!ip ip=8.8.8.8` can trigger multiple integrations that gather information about the IP address. For more information, see [Generic reputation commands](../../developing/generic-commands#UUID-67e7ba5f-4f74-45fc-8f2f-1aab4ef77100).
 {% endhint %}
 

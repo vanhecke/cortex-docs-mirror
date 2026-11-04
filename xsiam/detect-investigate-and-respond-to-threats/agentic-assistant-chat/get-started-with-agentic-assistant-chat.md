@@ -4,7 +4,7 @@ description: Enable Agentic Assistant and access the chat interface in Cortex XS
 
 # Get started with Agentic Assistant chat
 
-The chat leverages your personal context (such as your name, email, and roles), the agent’s description, available actions, and conversation context to enable highly informed and personalized interactions. You can manage multiple chats simultaneously and easily switch between the agents you have access to. Before acting, the agent generates a plan, verifying each step while executing the sequence of actions that fulfill your request.
+The chat leverages your personal context (such as your name, email, and roles), the agent’s description, available actions, conversation context, and current screen context on supported pages, to enable highly informed and personalized interactions. You can manage multiple chats simultaneously and easily switch between the agents you have access to. Before acting, the agent generates a plan, verifying each step while executing the sequence of actions that fulfill your request.
 
 {% hint style="info" %}
 ### Note

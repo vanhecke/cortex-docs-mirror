@@ -4,7 +4,7 @@ description: >-
   and reports.
 ---
 
-# Investigate Indicators
+# Investigate XTI indicators
 
 The **Indicators** page lists domains, IP addresses, URLs, and file hashes.
 

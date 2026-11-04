@@ -178,10 +178,10 @@ The account you use to run the SQL script must be assigned to the `ACCOUNTADMIN`
 
 You must set up an egress configuration in Cortex Gateway to allow Cortex to send requests to your Snowflake account.
 
-1. Copy the **Account/Server URL** from your **Account Details** in Snowflake.
+1. Copy the **Account/Server URL** from your **Account Details** in Snowflake, and replace any underscores ( \_ ) with hyphens ( - ).
 2. Navigate to the Cortex gateway and go to **Permission Management → Egress Configuration**.
 3. Click **+Path** to add a new path.
-4. Set the **Flow** to Snowflake and the **Path** to your Snowflake **Account/Server URL**, then click **Add**.&#x20;
+4. Set the **Flow** to **Snowflake** and enter your formatted **Snowflake Account/Server URL** (using hyphens instead of underscores) in the **Path** field, then click **Add**.&#x20;
 
 #### Task 3: Connect Snowflake to Cortex XSIAM
 

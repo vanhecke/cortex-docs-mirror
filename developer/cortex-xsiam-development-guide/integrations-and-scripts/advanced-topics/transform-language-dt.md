@@ -12,7 +12,7 @@ Cortex XSIAM Transform Language (commonly referred to as DT) is used for various
 
 The following sample context data shows the various ways DT can access, aggregate, and mutate data.
 
-```programlisting
+```json
 {
     "URL": {
         "Data": "google.com"
@@ -124,8 +124,6 @@ Access the key values using the following DT statements:
 Access array values as you access any other dictionary (or JSON) key in dot notation, with an index.
 
 {% hint style="info" %}
-**Note**
-
 Indices start with 0, not 1.
 {% endhint %}
 
@@ -162,7 +160,7 @@ Selectors help avoid duplicate entries and can be used to add context to existin
 
 An example of how this can be used in your code:
 
-```programlisting
+```python
 ec = {
     "Data": "www.demisto.com",
     "Malicious": {
@@ -185,7 +183,7 @@ The code snippet `'URL(val.Data &amp;&amp; val.Data == obj.Data)'` will look for
 
 ### Transform context data with DT mutators
 
-Since DT is JavaScript based, it can also mutate a result if your integration needs a different result format. A classic use case for this is joining a server address obtained from another integration to an endpoint found by your integration to create a URL which may be used by your integration at a later time.
+Since DT is JavaScript-based, it can also mutate a result if your integration needs a different result format. A classic use case for this is joining a server address obtained from another integration to an endpoint found by your integration to create a URL which may be used by your integration at a later time.
 
 Following are a few examples:
 

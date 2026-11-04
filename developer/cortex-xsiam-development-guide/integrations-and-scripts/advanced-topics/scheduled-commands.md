@@ -20,8 +20,6 @@ The `polling_function` decorator can be used to avoid much of the code you would
 All functions implementing this decorator must always return a `PollResult` object.
 
 {% hint style="info" %}
-**Note**
-
 Args must be the first parameter in the function definition and call.
 {% endhint %}
 
@@ -29,7 +27,7 @@ Args must be the first parameter in the function definition and call.
 
 In the example below, we are polling against the `client.call_api` function. If the API has a successful response, we return our results wrapped in a `PollResult` object. If the response is not successful, we return whether to `continue_to_poll` according to the results of the `should_not_keep_polling` function. A Boolean or a predicate can be passed to `continue_to_poll`
 
-```programlisting
+```python
 @polling_function('cs-falcon-sandbox-result')
 def some_polling_command(args: Dict[str, Any], client: Client):
     key = get_api_id(args)
@@ -78,7 +76,7 @@ To ignore scheduled War Room entries, add `hide_polling_output` as a Boolean arg
 
 In this example, we are trying to implement a command that submits a URL for analysis and then polls for the result. The proper way to implement this is to split the flow into two commands, the `submit` command and the `find` command. The `find` command is a polling command, and is useful on its own without the context of `submit`. We want to perform the `submit` command once and poll on the `get_result` command until we have a response. We will then have the `submit-file` command call the `find-url` command.
 
-```programlisting
+```python
 @polling_function('find-url')
 def find_url_command(args: Dict[str, Any], client: Client):
     api_response = client.call_api(args.get('url')
@@ -135,7 +133,7 @@ For example: `return_results(CommandResults(scheduled_command=scheduled_command)
 
 In the following example, if the `status` is not `complete` then a result with `scheduled_command` is returned. After `interval_in_seconds` seconds (60 by default), the result schedules a poll for the search status and result. This is done in the next run as well, and repeats until the status is complete.
 
-```programlisting
+```python
 def run_polling_command(args: dict, cmd: str, search_function: Callable, results_function: Callable):
     interval_in_secs = int(args.get('interval_in_seconds', 60))
     if 'af_cookie' not in args:
@@ -193,7 +191,7 @@ Advanced users can extract the schedule metadata, and use it when scheduling the
 
 For the `autofocus-search-samples` command that may return a **schedule result** (if it has `Metadata.polling` in its fields and `af_cookie` in its `Contents`) or a non-scheduled result, the wrapping script `AutoFocusSearchScript` can handle it as follows.
 
-```programlisting
+```python
 args = demisto.args()
 samples_result = demisto.executeCommand('autofocus-search-samples', **args)
 script_results = []

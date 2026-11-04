@@ -11,3 +11,4 @@ Reports provide a static snapshot of system metrics and security analytics captu
 You can access your reports by navigating to **Dashboards & Reports > Reports.** On this page you can see generated reports and report templates.
 
 You can configure your report templates to run on a schedule and distribute to specific emails or slack channels, or you can run them instantly as a single instance. For more information, see [Reports](../manage-dashboards-and-reports/reports).
+

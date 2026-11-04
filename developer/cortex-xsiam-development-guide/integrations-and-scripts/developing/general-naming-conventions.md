@@ -23,7 +23,7 @@ When naming integrations, commands, arguments and outputs, use the following con
 
     After the Vendor and Object blocks, use the same format as your product's API, but do not include any spaces or dots in the key names, as dots are interpreted as object separators. For example, Cortex XSIAM correctly parses:
 
-    ````programlisting
+    ````json
     ```json
     {
       "HelloWorld": {
@@ -45,7 +45,7 @@ When naming integrations, commands, arguments and outputs, use the following con
 
     Cortex XSIAM does NOT correctly parse:
 
-    ````programlisting
+    ````json
     ```json
         {
       "HelloWorld": {

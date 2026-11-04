@@ -42,6 +42,70 @@ Auto-detection of controls is supported when certain constraints regarding topol
 
 Third-party or custom security controls can also be added by manual attestation as described in the next topic.
 
+## **Palo Alto Networks NGFW as a Control**
+
+**Security and Compensating Controls** such as Palo Alto Networks Next-Generation Firewalls (NGFW)) help you automatically adjust vulnerability risk scores based on how effectively the firewall mitigates a specific threat.
+
+#### Key Benefits:
+
+* **Identify Security Controls**: Automatically detect when a firewall rule is protecting an internet-exposed asset with a high-risk vulnerability.
+* **Prioritize Real Risks**: Filter and prioritize vulnerabilities that lack an effective compensating control, focusing remediation on truly exposed assets.
+* **Adjust Risk Scores**: The platform can lower the risk score of a vulnerability if a firewall is actively blocking exploitation attempts.
+* **Root Cause Analysis**: Identify the specific firewall rule associated with an exposure to instruct administrators on exactly what needs to be fixed.
+
+### Associate NGFW to a Control
+
+To use NGFW as a control, you must ensure the Cortex platform can ingest your firewall configuration, typically through an integration with NGFW. Follow the steps below to set your NGFW device as a [Security Contro](#create-a-security-control)l:
+
+1. To sync your NGFW firewall to Cortex you will need to identify the serial number for your firewall. Reference the steps outlined in this [article](https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA1Ki000000wkIHKAY\&lang=en_US) to locate your firewall serial number.&#x20;
+2. On the Cortex platform, navigate to **Modules > Vulnerability & Exposure > Security Controls > Create Security Contro**l.
+3. On the **Create Security Control** page, enter details for the following fields:
+   1. **Name**
+   2. **Description**&#x20;
+   3. **Control Category**: Select Network Security
+   4. **Control Type:** Next Generation Firewall
+   5. **Vendor**: Palo Alto Networks
+   6. **Firewall Serial Number**: Choose the serial number for your device from the drop-down
+   7. Click **Next**.
+4. On the **Control Effectiveness** tab, enter the following details:
+   1. **Issue Categories**: Vulnerability
+   2. **Associated Asset Groups**: Select an Asset Group that the control is protecting from the drop-down menu.
+   3. **Providers**: Select the cloud provider hosting the Asset.
+   4. **Associated Networks**: Select your tenant from the drop-down.
+   5. Click **Next** to save your Security Control.
+
+<div data-with-frame="true"><figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FnTJdUrhIJj8JZRH4A5KD%2Fimage.png?alt=media&#x26;token=904d5e58-19d9-4d64-8c6c-cebb29ea4a98" alt=""><figcaption><p><strong>Asset protected by deployed NGFW Compensating Control</strong></p></figcaption></figure></div>
+
+#### Determining Effectiveness
+
+The platform evaluates effectiveness based on several factors, resulting in specific status labels:
+
+| Status                                         | Condition for Effectiveness                                                                                                                        |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **EFFECTIVE**                                  | Threat signature exists in active content AND associated rule has Threat Prevention enabled and configured to **block** .                          |
+| **EFFECTIVE\_REQUIRES\_CONFIGURATION\_UPDATE** | Signature exists, but the rule/profile is not enabled or not set to block. Details on the specific rule and profile are provided for remediation . |
+| **EFFECTIVE\_REQUIRES\_CONTENT\_UPDATE**       | Signature is available in a newer content version than what is currently installed on the firewall .                                               |
+| **NOT\_EFFECTIVE**                             | No signature exists for the CVE in any content version .                                                                                           |
+| **UNKNOWN**                                    | A signature exists, but no specific firewall rule can be associated with the asset .                                                               |
+
+***
+
+#### Map a Firewall Rule
+
+To map a security rule to an Internet Exposed asset, Cortex Exposure Management uses a specific set of **Network Tuple Attributes**. These attributes allow the platform to identify which firewall rule is currently mediating traffic for an exposed service .
+
+#### Core Network Mapping Attributes
+
+The following attributes are used to create the association between the firewall configuration and the finding:
+
+| Attribute Name     | Mapping Value / Description                                           |
+| ------------------ | --------------------------------------------------------------------- |
+| **Source IP**      | Defaulted to **0.0.0.0/0** (representing the entire Internet) .       |
+| **Destination IP** | The **Internet Exposed IP** (the public-facing IP of the asset) .     |
+| **Private IP**     | The **internal asset IP** associated with the destination .           |
+| **Protocol/Port**  | The specific **exposed protocol and port** detected during the scan . |
+| **Application**    | Mapped based on the protocol/port (see Application Mapping below) .   |
+
 ## **Manually attested security control taxonomy**
 
 Before you proceed with creating security controls, it is important to review the taxonomy outlined below. to help you map your existing controls to this official schema.
@@ -147,7 +211,7 @@ Leverage the full potential of your security control by manually attesting its e
 
 Use the workflow below to manually set compensating control effectiveness:
 
-1. Navigate to **Vulnerability & Exposure Management** → **Vulnerability Issues** and sort the vulnerabilities listed by their CVRS score or **Compensating Control Effectiveness**. Select a a high-priority issue (e.g., a critical and exploitable vulnerability on a production and internet facing web server) to inspect further.
+1. Navigate to **Vulnerability & Exposure Management** → **Vulnerability Issues** or **Findings** and sort the vulnerabilities listed by their CVRS score or **Compensating Control Effectiveness**. Select a a high-priority issue (e.g., a critical and exploitable vulnerability on a production and internet facing web server) to inspect further.
 2. Click on an issue to open the detailed issue side-panel view. In the **Security Controls** section, you will find active security controls that are in effect mitigating the issue. You can also sort issues by **Control Effectiveness** and select all issues that are Effective for instance. From this list, right click on any issue to update the effectiveness level.
 3.  Examine the **Compensating Control Effectiveness** column. If the security control was automatically detected and the platform has access to its configuration, the effectiveness will be also automatically defined.
 

@@ -4,16 +4,16 @@ description: Cortex XSIAM design guidance for content and Marketplace packs.
 
 # Design
 
-Cortex XSIAM provides out-of-the-box content that contain most of the functionality you need. However, it also supports creating custom content, enabling you to develop unique functions to meet any specific need. You can create individual content items (playbooks, integrations, etc.) for your own use or create content packs that can be contributed to Marketplace.
+Cortex XSIAM includes out-of-the-box content for most use cases. You can also create custom content to meet specific needs. Create individual content items, such as playbooks and integrations, for internal use. You can also create content packs for contribution to Marketplace.
 
-Content packs include one or more content items, and facilitate integrating various data sources by packaging together predefined configurations such as parsers, rules, and dashboards, improving the accuracy and efficiency of security threat identification and analysis. All content contributed to Marketplace must be within a content pack.
+Content packs contain one or more content items. They package predefined configurations, such as parsers, rules, and dashboards, to integrate data sources. These configurations improve security threat identification and analysis. All content contributed to Marketplace must be part of a content pack.
 
-Before you begin to create content packs for contribution, you need to understand your goals, and review the design guidelines. Careful attention to the design process ensures that you achieve your desired use case and that the different components of your content pack function correctly together.
+Before you create a content pack for contribution, define your goals and review the design guidelines. A careful design process helps you meet your use case. It also helps the components in your content pack work together correctly.
 
-During the design process, we recommend the following stages:
+During the design process:
 
-* Understand your use case.
-* Identify which components you need to achieve your use case, such as playbooks, integrations, incident fields, etc. Determine what content, if any, you can reuse from existing content packs.
-* Review [documentation best practices](../documentation/documentation-best-practices).
+* Define your use case.
+* Identify the components needed for your use case, such as playbooks, integrations, and incident fields. Identify content you can reuse from existing content packs.
+* Review [Documentation best practices](../documentation/documentation-best-practices).
 
-While you do not need to complete your entire design before you begin coding, we recommend you return regularly to the design stage throughout the development process, to review whether you are achieving your use case, if your components have changed, and to verify you are implementing best practices.
+You do not need to complete the entire design before you begin coding. Return to the design stage throughout development. Confirm that you still meet your use case, account for component changes, and follow best practices.

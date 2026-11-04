@@ -26,7 +26,7 @@ Use the `demisto-sdk init --xsiam` command to automatically generate the necessa
 
 #### Event collector YAML example
 
-```programlisting
+```yaml
 script:
   isfetchevents: true
 fromversion: 6.8.0
@@ -38,7 +38,7 @@ marketplaces:
 
 For event collector integration instance settings, the event collector related parameters should be organized in one section by adding the `Collect` key to each relevant parameter in the integration YAML file:
 
-```programlisting
+```yaml
 sectionOrder:
 - Connect
 - Collect
@@ -51,7 +51,7 @@ configuration:
 
 For example, since the `first_fetch` and `fetch_limit` are event collector related parameters, add them to the `Collect` section:
 
-```programlisting
+```yaml
 - name: first_fetch
   defaultvalue: 3 days
   display: First fetch time
@@ -98,9 +98,9 @@ This command expects the following arguments:
 
 Example: `main()` function from an event collector integration:
 
-This example assumes the events are not in `cef` or `leef` formats, therefore the `data_format` argument is not used.
+This example assumes the events are not in `cef` or `leef` formats; therefore the `data_format` argument is not used.
 
-```programlisting
+```python
 def main():
     params = demisto.params()
 
@@ -123,7 +123,7 @@ def main():
         raise Exception(f'Error in {SOURCE_NAME} Integration [{e}]')
 ```
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Important**
 
 * The `send_events_to_xsiam()` function should only be used with a system integration. For custom data ingestion needs, use the [HTTP Log Collector](https://docs-cortex.paloaltonetworks.com/r/Cortex-XSIAM/Cortex-XSIAM-3.x-Documentation/Set-up-an-HTTP-log-collector-to-receive-logs) or contact support to request an official integration.
@@ -137,7 +137,7 @@ For more info on the `send_events_to_xsiam()` function, see the [API reference](
 
 If within `fetch-events` different API endpoints are called, then events may consist of multiple types with different structures. In this case, call `send_events_to_xsiam()` with an aggregated list of events from both endpoints. For example, for `detections: List[Dict[str, Any]]` and `audits: List[Dict[str, Any]]`, send them as:
 
-```programlisting
+```python
 audits, detections, last_run = fetch_events_command(client)
 send_events_to_xsiam(events=audits + detections, vendor='MyVendor', product='MyProduct')
 ```
@@ -156,7 +156,7 @@ Queries and parameters are configurable parameters in the integration settings t
 
 The following example uses the `First Run` `if` statement and `query`.
 
-```programlisting
+```python
 # usually there will be some kind of query based on event creation date, 
     # or get all the events with id greater than X id and their status is New
     query = 'status=New'
@@ -176,7 +176,7 @@ When developing an event collector integration, you can implement [parsing rules
 
 The most common parsing rule is the `_time` system property, which indicates the event time from the remote system. For example, using the following events:
 
-```programlisting
+```json
 {   "id": "1234",
     "message": "New user added 'root2'",
     "type": "audit",
@@ -190,7 +190,7 @@ The most common parsing rule is the `_time` system property, which indicates the
 
 The `created` event property is a `str` representation of a timestamp (without milliseconds). However, the `_time` system property expects the result to be an `str` in format `%Y-%m-%dT%H:%M:%S.000Z`. Transform it using the [`timestamp_to_datestring`](https://xsoar.pan.dev/docs/reference/api/common-server-python#timestamp_to_datestring) function from `CommonServerPython`:
 
-```programlisting
+```python
 from datetime import datetime
 from CommonServerPython import *
 #  ...  
@@ -202,24 +202,22 @@ for event in events:    
 
 To ensure the parsing rule has been applied and is working as expected, run an [XQL query](https://app.gitbook.com/s/FOhYBYLdbwpnbJgr6uaX/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries) to compare the `_time` and `created` fields:
 
-```programlisting
+```
 dataset = "MyVendor_MyProduct_raw" | fields  _time,  created
 ```
 
 ### View collected event data in Cortex XSIAM
 
-After events are received by Cortex XSIAM, they are stored in a dataset in the structure of \<vendor>\_\<product>\_raw. If it's the first time fetching events, this dataset will be created. For more information about dataset management, see [Dataset management](https://app.gitbook.com/s/FOhYBYLdbwpnbJgr6uaX/cortex-xdr-3.x-documentation/data-management/dataset-management).
+After events are received by Cortex XSIAM, they are stored in a dataset in the structure of `<vendor>_<product>_raw`. If it's the first time fetching events, this dataset will be created. For more information about dataset management, see [Dataset management](https://app.gitbook.com/s/FOhYBYLdbwpnbJgr6uaX/cortex-xdr-3.x-documentation/data-management/dataset-management).
 
 To see the events sent by the `send_events_to_xsiam()` function in your Cortex XSIAM instance:
 
-1. Go to the left toolbar and navigate to **Incident response** → **Investigation** → **Query Builder** .
-2. Click the **XQL** button.
-3.  In the query builder box, type a query to search for the events you want to view. For example, to view all events type the following and then click **Run**.
+1. Go to the left toolbar and navigate to **Investigation & Response** → **Search** → **Query Center**.
+2. Click **New XQL** **Query**.
+3.  In the **XQL Query** section, type a query to search for the events you want to view. For example, to view all events, type the following and then click **Run**.
 
-    ```programlisting
+    ```sql
     dataset = MyVendor_MyProduct_raw
     ```
 
     You should see the events sent by your integration in the table of results.
-
-    ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-c5e9ef2b23283c38fa2d92e9e1a212c2e3b7600d%2Fe150393ec08afb2d1de7976723d2e0ea37fd26b5e2676db4cc071017cea55751.png?alt=media)

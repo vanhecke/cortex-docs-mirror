@@ -199,7 +199,7 @@ For more information on any of these stages and functions, see [Cortex XQL Comma
 The following XQL stages are supported for use in ingestion filters:
 
 * filter
-* switch case
+* switch
 * fields
 
 #### Supported functions

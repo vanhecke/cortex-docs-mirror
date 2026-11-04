@@ -6,7 +6,7 @@ description: >-
 
 # Fetching credentials
 
-You can integrate with [third-party credential vaults](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/AEIjuYE3RXcIfmuQnBbm/) for Cortex XSIAM to use when authenticating with integrations. This topic provides an example of a vault integration.
+You can integrate with third-party credential vaults for Cortex XSIAM to use when authenticating with integrations. This topic provides an example of a vault integration.
 
 ### Credential vault integration requirements
 
@@ -28,14 +28,14 @@ When you configure an instance of this integration, the parameter appears:
 
 When Cortex XSIAM fetches credentials from vault integrations, it calls a command called `fetch-credentials`. This is where you implement the credentials retrieving logic:
 
-```programlisting
+```python
 if demisto.command() == 'fetch-credentials':
    fetch_credentials()
 ```
 
 In the `fetch_credentials` function, you retrieve the credentials from the vault and create new JSON objects in the format:
 
-```programlisting
+```json
 {
   "user": "username",
   "password": "password",
@@ -45,7 +45,7 @@ In the `fetch_credentials` function, you retrieve the credentials from the vault
 
 You should now have a credentials list that contains the above objects.
 
-```programlisting
+```json
 [
   {
     "user": "username_foo",
@@ -62,7 +62,7 @@ You should now have a credentials list that contains the above objects.
 
 When you're done creating the credentials objects, send them to the credentials store:
 
-```programlisting
+```python
 demisto.credentials(credentials)
 ```
 
@@ -72,7 +72,7 @@ With the `fetch_credentials` command, you can either fetch all credentials or fe
 
 To have all relevant credentials from a vault integration visible and usable in other integrations, the `fetch-credentials` command needs to support the logic of pulling multiple credentials. We recommend creating a dedicated parameter in the vault integration which allows the user to specify which credentials should be pulled. For our example, we name this parameter `credential_names`:
 
-```programlisting
+```python
 params: dict = demisto.params()
 credentials_str = params.get('credential_names')
 credentials_names_from_configuration = argToList(credentials_str)  # argToList is a wrapper to safely execute the str.split() function
@@ -85,7 +85,7 @@ demisto.credentials(credentials)
 
 You can now see the credentials in the Cortex XSIAM credentials store, found at **Settings** → **Configurations** → **Integrations** → **Credentials**.
 
-These credentials cannot be edited or deleted, they reflect exactly what's in the vault. You can stop fetching credentials by clearing the **Fetch Credentials** checkbox in the integration settings.
+These credentials cannot be edited or deleted; they reflect exactly what's in the vault. You can stop fetching credentials by clearing the **Fetch Credentials** checkbox in the integration settings.
 
 #### Fetch specific vault credentials
 
@@ -93,9 +93,9 @@ A user might choose to configure another integration using a set of credentials 
 
 ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-1e753263f4eca594d6b4e182a48f97431c00833a%2Fc9a02f98051062ad6655ed6d6c33e29a12d1f7516c677f821decdd33edee801d.png?alt=media)
 
-Since Cortex XSIAM does not store the credentials in its database, each time these credentials are used in the new configured integration, Cortex XSIAM queries the vault integration for it. To extract the specific credentials name use the identifier argument stored in `demisto.args()`:
+Since Cortex XSIAM does not store the credentials in its database, each time these credentials are used in the newly configured integration, Cortex XSIAM queries the vault integration for it. To extract the specific credential name, use the identifier argument stored in `demisto.args()`:
 
-```programlisting
+```python
 args: dict = demisto.args()
 credentials_name: str = args.get('identifier')
 try:
@@ -107,7 +107,7 @@ except Exception as e:
 demisto.credentials(credentials)
 ```
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Important**
 
 When working with a specific credentials name (the identifier key), always return a list containing up to one set of credentials. It is important to catch errors that are part of this flow, and instead of raising them, return an empty list. If no list or a list with more than one element is returned, the credentials tab will fail to load.
@@ -115,7 +115,7 @@ When working with a specific credentials name (the identifier key), always retur
 
 Both options together:
 
-```programlisting
+```python
 params: dict = demisto.params()
 args: dict = demisto.args()
 credentials_str = params.get('credential_names')
@@ -137,5 +137,5 @@ demisto.credentials(credentials)
 
 ### Troubleshoot credential fetching
 
-* If there is an error during the process, you can debug your code by adding a test command that calls the `fetch_credentials` function. Send a credentials list in the right format and as a valid JSON.
+* If there is an error during the process, you can debug your code by adding a test command that calls the `fetch_credentials` function. Send a credentials list in the right format and as valid JSON.
 * To save API calls every time a credential is used, Cortex XSIAM uses a short time caching mechanism for fetched credentials. This can cause issues when you are trying to debug fetching a specific set of credentials.

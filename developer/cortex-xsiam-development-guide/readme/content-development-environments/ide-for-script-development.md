@@ -7,33 +7,31 @@ description: >-
 
 # IDE for script development
 
-Use the Cortex XSIAM built-in IDE to create and edit automation scripts. Open the script editor from **Incident Response** → **Automation** → **Scripts**.
+Use the Cortex XSIAM built-in IDE to create and edit automation scripts. Open the script editor from **Investigation & Response** → **Automation** → **Scripts**.
 
-The Cortex XSIAM IDE differs from other development environments. For example, it has no interpreter, whereas Visual Studio Code does.
+The Cortex XSIAM IDE differs from other development environments. For example, it has no interpreter, unlike Visual Studio Code.
 
 {% hint style="info" %}
-### Note
-
-For more complex development needs, we recommend instead using the [Visual Studio Code extension](visual-studio-code-extension). It simplifies third-party integration and script development by enabling users to author Python content for Cortex XSIAM directly in Visual Studio Code. This is also the most efficient way to develop Python [Unit Tests](../../testing/unit-testing).
+For more complex development needs, we recommend using the [Visual Studio Code extension](visual-studio-code-extension). It simplifies third-party integration and script development by enabling users to author Python content for Cortex XSIAM directly in Visual Studio Code. This is also the most efficient way to develop Python [Unit Tests](../../testing/unit-testing).
 {% endhint %}
 
 ### Script Helper for Cortex XSIAM script development
 
-Script Helper provides commonly used functions for Cortex XSIAM automation script development.
+The Script Helper provides commonly used functions for Cortex XSIAM automation script development.
 
-To access the script helper, go to Cortex XSIAM under **Incident Response** → **Automation** → **Scripts** → **Script Helper**.
+To access the script helper, go to Cortex XSIAM under **Investigation & Response** → **Automation** → **Scripts** and click **Script Helper**.
 
 A list of the common server functions appears.
 
-![xsiam-script-helper-list-of-scripts.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-7e8dd7dd2b21c21eac294da88f41569749deae94%2Fcb1eb777f74341a7d7a00991e3a3f612d5e04f39b5ba965ede415a0355930175.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-7e8dd7dd2b21c21eac294da88f41569749deae94%2Fcb1eb777f74341a7d7a00991e3a3f612d5e04f39b5ba965ede415a0355930175.png?alt=media)
 
-**Script Settings**
+### Script Settings
 
 Clicking the **Settings** button opens the **Script Settings** dialog box, which contains configurations for **Basic**, **Arguments**, **Permissions**, **Advanced**, and **Depends on Commands** script settings.
 
-For more information about the script settings, see [Scripts](https://app.gitbook.com/s/gHZkkpS9tCAU2tRJlYSx/playbooks/scripts).
+For more information about the script settings, see [Scripts](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/configure-cortex-xsiam/automations/scripts).
 
-**Keyboard Shortcuts**
+#### **Keyboard Shortcuts**
 
 The following are some useful keyboard shortcuts supported in the IDE.
 
@@ -41,7 +39,7 @@ The following are some useful keyboard shortcuts supported in the IDE.
 
 <summary>Select</summary>
 
-| Action       | Windows/Linux | Mac         |
+| Action       | Windows/Linux | macOS       |
 | ------------ | ------------- | ----------- |
 | Select all   | Ctrl-A        | Command-A   |
 | Select left  | Shift-Left    | Shift-Left  |
@@ -53,7 +51,7 @@ The following are some useful keyboard shortcuts supported in the IDE.
 
 <summary>Go to</summary>
 
-| Action      | Windows/Linux | Mac                       |
+| Action      | Windows/Linux | macOS                     |
 | ----------- | ------------- | ------------------------- |
 | Go to start | Ctrl-Home     | Command-Home, Command-Up  |
 | Go to end   | Ctrl-End      | Command-End, Command-Down |
@@ -64,7 +62,7 @@ The following are some useful keyboard shortcuts supported in the IDE.
 
 <summary>Find/replace</summary>
 
-| Action        | Windows/Linux | Mac              |
+| Action        | Windows/Linux | macOS            |
 | ------------- | ------------- | ---------------- |
 | Find          | Ctrl-F        | Command-F        |
 | Replace       | Ctrl-H        | Command-Option-F |
@@ -77,7 +75,7 @@ The following are some useful keyboard shortcuts supported in the IDE.
 
 <summary>Fold</summary>
 
-| Action         | Windows/Linux              | Mac                                      |
+| Action         | Windows/Linux              | macOS                                    |
 | -------------- | -------------------------- | ---------------------------------------- |
 | Fold selection | Alt-L, Ctrl-F1             | Command-Option-L, Command-F1             |
 | Unfold         | Alt-Shift-L, Ctrl-Shift-F1 | Command-Option-Shift-L, Command-Shift-F1 |
@@ -90,7 +88,7 @@ The following are some useful keyboard shortcuts supported in the IDE.
 
 <summary>Other</summary>
 
-| Action         | Windows/Linux        | Mac                        |
+| Action         | Windows/Linux        | macOS                      |
 | -------------- | -------------------- | -------------------------- |
 | Indent         | Tab                  | Tab                        |
 | Outdent        | Shift-Tab            | Shift-Tab                  |

@@ -18,7 +18,7 @@ You can create a new control that is tailored to your own business needs, standa
 
 1. In the **Controls** catalog, click **+ Create Control**.
 2. Define control metadata, including:
-   * **Category**: You can select an existing category or create a new category by typing a new category name. To add a new category, type its name.
+   * **Category**: You can select an existing category or create a new category by typing a new category name. To add a new category, type its name. You can enter any text for categories and subcategories. We automatically trim extra spaces and save your input in title case (e.g., "my custom category" → "My Custom Category").
    * **Sub category** (optional): You can select an existing subcategory or create a new subcategory by typing a new subcategory name. To add a new subcategory, type its name.
    * **Control name**: Provide a name for the control.
    * **Description** (optional): Provide a description.

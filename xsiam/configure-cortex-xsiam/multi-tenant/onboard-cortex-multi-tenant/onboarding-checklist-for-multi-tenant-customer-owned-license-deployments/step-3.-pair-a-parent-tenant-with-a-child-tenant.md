@@ -6,9 +6,12 @@ description: >-
 
 # Step 3. Pair a parent tenant with a child tenant
 
-After you set up the correct access configurations and role permissions, you should pair the parent tenant with the child tenants.
+* After you set up the correct access configurations and role permissions, you should pair the parent tenant with the child tenants.
 
-Cortex enables parent-child pairing between tenants located in different geographical regions. To enable this capability, contact your support team.
+{% hint style="info" %}
+- Cortex provides parent-child pairing between tenants located in different geographical regions. To enable this capability, contact your support team.
+- Cortex provides pairing access control, a security model that gives child tenants control over access a paired parent tenant has into their environment. To enable this capability, contact your support team. For more information, see [pairing-accesss-control](../../child-tenant-management/pairing-accesss-control "mention").
+{% endhint %}
 
 ### **Pairing a Parent and Child Tenant in Cortex XSIAM**
 

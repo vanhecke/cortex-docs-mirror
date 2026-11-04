@@ -19,6 +19,20 @@ This unified approach provides several key benefits:
 * **Centralized vault credentials**: Authenticate your connectors directly with stored vault credentials instead of manually entering credentials, extending standard platform security across all capabilities.\
   You can configure and save vault credentials under **Settings** → **Configurations** → **Integrations** → **Credentials**.
 
+### Manage connectors and instances
+
+Cortex XSIAM provides a unified table to view and manage all your connectors, data sources, and integration instances. To manage your configurations, navigate to **Settings** → **Data Sources & Integrations**.
+
+* **Connector-based structure**: The main table follows a connector-based structure, allowing you to manage complex entities that run multiple use cases in parallel. For each connector, you can see the associated instances below it in an inner table.
+* **Accessing instances**: You can access instance details in two ways: using the side panel, or by clicking a connector to open its inner table. Note that for certain connectors, an inner table is not available, and you must use the side panel.
+* **Search capabilities**: You can search for specific instances by name across the entire catalog. Use the free search on the main table to find connectors, or search specifically for an instance name within an open inner table.
+* **Status monitoring**: To help you identify issues quickly, the instances table is sorted by default based on status severity:\
+  1\. **Error** (most critical)\
+  2\. **Authorization Failure**\
+  3\. **Warning**\
+  4\. **Connected** (healthy)
+* **Instance actions**: Perform actions directly from the table row, such as viewing **Fetch History**, showing **Classifiers**, or editing the configuration. You can also open the **Instances side panel** for a focused view of instances belonging to a specific connector.
+
 ### The connector configuration experience
 
 The configuration workflow depends on your onboarding date and the specific connector you are enabling. The transition to the unified experience is designed to support both existing and new customers within a single guide. Each connector topic specifies the license supported and whether it is available to all customers or only to those who received Cortex XSIAM starting July 26, 2026.

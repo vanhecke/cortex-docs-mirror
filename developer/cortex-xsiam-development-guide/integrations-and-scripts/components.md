@@ -6,12 +6,12 @@ description: >-
 
 # Components
 
-Integrations and scripts in Cortex XSIAM are stored in YAML files that include all the required information (metadata, code, images, etc.). All these files together are referred to as a Unified YAML file.
+Cortex XSIAM stores integrations and scripts in YAML files. These files include required metadata, code, images, and other artifacts. Together, they form a Unified YAML file.
 
-To better handle the files in the content repository, Python/Powershell scripts and integrations are stored in a directory structure, where the YAML files only contain the metadata and the code and artifacts live in separate files. This is required for running linting and unit testing of the code.
+The content repository stores Python and PowerShell integrations and scripts in directories. In this structure, YAML files contain metadata only. Code and artifacts are stored in separate files. This structure is required for linting and unit testing.
 
-When an integration or script is exported from Cortex XSIAM using `demisto-sdk download`, the Unified YAML is automatically split into its components. When other components (such as playbooks, alert fields, and layouts) are downloaded, they are exported as is and automatically added to their respective folders.
+When you export an integration or script from Cortex XSIAM with `demisto-sdk download`, Cortex XSIAM automatically separates the Unified YAML file into its components. Other components, such as playbooks, issue fields, and layouts, are exported unchanged to their respective folders.
 
-When an integration or script is imported into Cortex XSIAM using **demisto-sdk upload**, the integration/script directory files are automatically assembled in the Unified YAML file that is uploaded.
+When you import an integration or script with `demisto-sdk upload`, Cortex XSIAM automatically assembles the directory files into a Unified YAML file.
 
-Content developers usually work with the directory structure and not the unified file.
+Content developers usually work with the directory structure rather than the Unified YAML file.

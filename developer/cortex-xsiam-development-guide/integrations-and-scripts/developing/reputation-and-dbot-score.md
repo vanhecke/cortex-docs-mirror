@@ -8,7 +8,7 @@ DBot is the Cortex XSIAM machine learning bot, which ingests information about i
 
 ### DBot score context format
 
-```programlisting
+```json
 "DBotScore": {
   "Indicator" : "foo@demi.com",
   "Type": "email",
@@ -35,7 +35,7 @@ When merging indicators, the reliability of an intelligence data source influenc
 
 #### Add a reliability parameter to integration YAML
 
-```programlisting
+```yaml
 - name: integration_reliability
   display: Source Reliability
   additionalinfo: Reliability of the source providing the intelligence data.
@@ -53,9 +53,7 @@ When merging indicators, the reliability of an intelligence data source influenc
 ```
 
 {% hint style="info" %}
-**Note**
-
-The values are case sensitive.
+The values are case-sensitive.
 {% endhint %}
 
 ### DBot score values
@@ -78,9 +76,9 @@ An unknown score can be interpreted in the following ways:
 
 #### Malicious DBot score
 
-If the DBot score is returned as a `3` or `Malicious`, you need to add to the context that a malicious indicator was found. To do this, add an additional key to the `URL`, `IP`, or `File` context called `Malicious` as follows:
+If the DBot score is returned as a `3` or `Malicious`, you need to add to the context that a malicious indicator was found. To do this, add key to the `URL`, `IP`, or `File` context called `Malicious` as follows:
 
-```programlisting
+```python
 demisto.results({
      "Type": entryTypes["note"],
      "EntryContext": {
@@ -118,7 +116,7 @@ demisto.results({
 
 Malicious has two key values: `Vendor` and `Description`. The vendor is the entity reporting the malicious indicator. The description explains briefly what was found. For example:
 
-```programlisting
+```json
 "URL": {
     "Data": "http://viruswarehouse.com",
     "Malicious": {
@@ -129,11 +127,9 @@ Malicious has two key values: `Vendor` and `Description`. The vendor is the enti
 ```
 
 {% hint style="info" %}
-**Note**
-
 It is not possible to use the Cortex XSIAM Transformers (DT) within the DBot score context. For example, using the following in your DBot context, will not work:
 
-```programlisting
+```
 DBotScore(val.Indicator == obj.Indicator)
 ```
 {% endhint %}

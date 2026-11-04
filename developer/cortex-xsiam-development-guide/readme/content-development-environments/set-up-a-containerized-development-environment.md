@@ -6,54 +6,58 @@ description: >-
 
 # Set up a containerized development environment
 
-You can set up a fully functional [development environment in a Docker container](https://code.visualstudio.com/docs/remote/containers). The containerized development environment includes all the necessary tools and dependencies needed to develop content in the [demisto/content](https://github.com/demisto/content) repository.
+Set up a [development environment in a Docker container](https://code.visualstudio.com/docs/remote/containers) to develop content in the [demisto/content](https://github.com/demisto/content) repository. The environment includes the required tools and dependencies.
 
-**Requirements**
+### Requirements for a containerized development environment
 
-The following must be installed on the host machine as described in [System Requirements](https://code.visualstudio.com/docs/devcontainers/containers#_system-requirements).
+Install these components on the host machine. See [System Requirements](https://code.visualstudio.com/docs/devcontainers/containers#_system-requirements) for details.
 
 * [Docker](https://www.docker.com/get-started)
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
 
-Recommended hots requirements are specified in [devcontainer.json](https://github.com/demisto/content/blob/master/.devcontainer/devcontainer.json).
+The [devcontainer.json](https://github.com/demisto/content/blob/master/.devcontainer/devcontainer.json) file recommends this host configuration:
 
-* 4 CPUs
-* 8GB of memory
-* 32GB free disk space
+* Four CPUs
+* 8 GB of memory
+* 32 GB of free disk space
 
-You also need a forked/cloned [content repository](https://code.visualstudio.com/docs/devcontainers/containers#_installation) on the host machine.
+You also need a forked and cloned [content repository](https://code.visualstudio.com/docs/devcontainers/containers#_installation) on the host machine.
 
-**Installation**
+### Install a containerized development environment
 
-Install Docker, Visual Studio Code, and the Dev Containers extension, following the [installation instructions](https://code.visualstudio.com/docs/devcontainers/containers#_installation) on the Visual Studio Code website.
+Install Docker, Visual Studio Code, and the Dev Containers extension. Follow the [Visual Studio Code installation instructions](https://code.visualstudio.com/docs/devcontainers/containers#_installation).
 
-Open the repository in Visual Studio Code
+#### Open the repository
 
-1. In Visual Studio Code, go to **File** → **Open Folder**.
+1. In Visual Studio Code, select **File** → **Open Folder**.
 2. Select the cloned/forked repository.
-3. Create a new branch to use for your development.
+3. Create a branch for your development.
 
-Open the dev container in Visual Studio Code
+#### Open the development container
 
-1.  In Visual Studio Code, click the green button.
+1.  In Visual Studio Code, select the remote indicator.
 
     ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-f6b8560fd2e51df8bfcdf809a74b6066a1d0e68b%2F372e5547db9c48a08862a8512957fdfdb30aa5a4390a3cc250b26db48bb0f972.png?alt=media)
-2.  Click **Reopen in Container**. Alternatively, open the command prompt (CMD+SHIFT+P) and search for `Reopen in Container`.
+2.  Select **Reopen in Container**. Alternatively, open the Command Palette and search for `Reopen in Container`.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>It may take a few minutes until the dev container is ready for use.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>The development container can take several minutes to become ready.</p></div>
 
-**Usage**
+### Use a containerized development environment
 
-Once the dev container is ready, a new Visual Studio Code window opens and the content repository is available.
+When the development container is ready, Visual Studio Code opens a new window with the content repository.
 
 ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-ef8ab8d2c54802e8b0c1576c0dc45120c014c34f%2Fb50371a7b5428aa0e6ea0d541c302fc61b5cd5041e66dc8c6e5cc75b3018e7bf.png?alt=media)
 
-The environment contains `demisto-sdk`, `zsh`, `git`, `pyenv`, `poetry`, preinstalled system and Python dependencies, and recommended extensions, including the [Cortex XSOAR Visual Studio Code Extension](https://xsoar.pan.dev/docs/concepts/vscode-extension).
+The environment includes `demisto-sdk`, `zsh`, `git`, `pyenv`, and `poetry`. It also includes required system and Python dependencies, plus recommended extensions such as the [Cortex XSOAR Visual Studio Code Extension](https://xsoar.pan.dev/docs/concepts/vscode-extension).
 
-**Troubleshooting**
+### Troubleshoot containerized development environment errors
 
-If there are errors when opening the dev container, try the following:
+If the development container does not open, try these actions:
 
 * Update Docker
-* Run the following command to clean up Docker: `docker system prune -a --volumes`
+* Clean up Docker by running `docker system prune -a --volumes`
+
+{% hint style="warning" %}
+This command removes unused Docker data, including volumes. It can permanently delete local container data.
+{% endhint %}

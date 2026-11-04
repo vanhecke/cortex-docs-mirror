@@ -4,7 +4,7 @@ description: Cortex XSIAM context maps and outputs for integrations and playbook
 
 # Context and outputs
 
-The context is a map (dictionary) / JSON object that is created for each incident and is used to store structured results from integration commands and automation scripts. Context keys are strings and the values can be strings, numbers, objects, and arrays/lists.
+The context is a map (dictionary) / JSON object that is created for each case and is used to store structured results from integration commands and automation scripts. Context keys are strings and the values can be strings, numbers, objects, and arrays/lists.
 
 The main use of the context is to pass data between playbook tasks. One task stores its output in the context and another task reads that output from the context and uses it.
 
@@ -16,7 +16,7 @@ For example, the **ThreatStream** integration includes the `threatstream-analysi
 
 <summary>REST API response example</summary>
 
-```programlisting
+```json
 {
     "Category": "File",
     "Duration": 68,
@@ -59,7 +59,7 @@ For each output entry, there are three fields:
 
 #### YAML output definitions
 
-```programlisting
+```yaml
 outputs:
 - contextPath: ThreatStream.Analysis.ReportID
   description: The ID of the report submitted to the sandbox.
@@ -89,7 +89,7 @@ outputs:
 
 #### Return command outputs in code
 
-```programlisting
+```python
 report_id = '413336'
 
 response_from_api = {
@@ -126,8 +126,6 @@ return_results(command_result)
 ```
 
 {% hint style="info" %}
-**Note**
-
 * The code must match the context path outputs specified in the YAML file.
 * You can output the API response as is to the context as a raw value, under the brand name key. You do not need to modify the API response and map it to human-readable keys.
 * Avoid using dot and space characters in the context path keys.
@@ -137,7 +135,7 @@ return_results(command_result)
 
 ### Integration context output use cases
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Important**
 
 When setting `integration_name` with the vendor value, it must match the name of the integration as defined in the YAML file.
@@ -147,8 +145,8 @@ When setting `integration_name` with the vendor value, it must match the name of
 
 <summary>Return integration command data</summary>
 
-```programlisting
-alerts = [
+```python
+issue = [
     {
         'id': 100,
         'name': 'alert1'
@@ -162,7 +160,7 @@ alerts = [
 results = CommandResults(
     outputs_prefix='PrismaCompute.Alert',
     outputs_key_field='id',
-    outputs=alerts
+    outputs=issues
 )
 return_results(results)
 ```
@@ -173,10 +171,10 @@ return_results(results)
 
 <summary>YAML output definition</summary>
 
-```programlisting
+```yaml
 outputs:
 - contextPath: PrismaCompute.Alert.id
-  description: 'The alert id'
+  description: 'The alert ID'
   type: Number
 - contextPath: PrismaCompute.Alert.name
   description: 'The alert name'
@@ -200,9 +198,9 @@ Results
 
 <details>
 
-<summary>Incident context data</summary>
+<summary>Case context data</summary>
 
-```programlisting
+```json
 {
   "PrismaCompute": {
     "Alert": [
@@ -225,7 +223,7 @@ Results
 
 <summary>Return results with custom Markdown</summary>
 
-```programlisting
+```python
 alerts = [
     {
         'id': 100,
@@ -271,12 +269,10 @@ Table Title
 <summary>Return data with multiple unique identifier fields</summary>
 
 {% hint style="info" %}
-**Note**
-
-Key fields are used to determine whether the data is [updated or added as new](#UUID-9188567d-fe91-d5af-35ef-a049afb484a0_para-idm133368125374762).
+Key fields determine whether the data is [updated or added as new](#UUID-9188567d-fe91-d5af-35ef-a049afb484a0_para-idm133368125374762).
 {% endhint %}
 
-```programlisting
+```python
 alerts = [
     {
         'id': 100,
@@ -308,14 +304,14 @@ return_results(results)
 Potentially malicious file - e.g. email attachment
 {% endhint %}
 
-```programlisting
+```python
 file_entry = fileResult(filename='file.txt', data='file content')
 return_results(file_entry)
 ```
 
 YAML definition
 
-```programlisting
+```yaml
 outputs:
 - contextPath: File.Size
   description: The size of the file.
@@ -356,19 +352,17 @@ outputs:
 <summary>Return an informational file</summary>
 
 {% hint style="info" %}
-**Note**
-
-Non-malicious files - e.g. reports
+Non-malicious files - e.g., reports
 {% endhint %}
 
-```programlisting
+```python
 file_entry = fileResult(filename='file.txt', data='file content', file_type=EntryType.ENTRY_INFO_FILE)
 return_results(file_entry)
 ```
 
 YAML Definition
 
-```programlisting
+```yaml
 outputs:
 - contextPath: InfoFile.Name
   description: FileName
@@ -395,7 +389,7 @@ outputs:
 
 For an integration usage example of how the code implements the indicator reputation command, see [AutofocusV2](https://github.com/demisto/content/blob/master/Packs/AutoFocus/Integrations/AutofocusV2/AutofocusV2.py#L1381) integration.
 
-```programlisting
+```python
 ip_reputation_from_autofocus = {
     'indicator': '5.5.5.5',
     'asn': '12345',
@@ -432,9 +426,9 @@ results = CommandResults(
 return_results(results)
 ```
 
-Context data - as stored in the incident context data:
+Context data - as stored in the case context data:
 
-```programlisting
+```json
 {
     "Autofocus": {
         "IP": [
@@ -464,7 +458,7 @@ Context data - as stored in the incident context data:
 
 YAML definition:
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Autofocus.IP.indicator
   description: IP address
@@ -515,7 +509,7 @@ Results
 
 For an integration usage example of how the code implements the indicator reputation command, see [AutofocusV2](https://github.com/demisto/content/blob/master/Packs/AutoFocus/Integrations/AutofocusV2/AutofocusV2.py#L1381) integration.
 
-```programlisting
+```python
 domain_raw = get_domain_from_autofocus('google.com')
 
 if domain_raw.get('score') > 90:
@@ -558,7 +552,7 @@ return_results(results)
 
 YAML definition
 
-```programlisting
+```yaml
 # Reputation commands usually should return DBotScore object - https://xsoar.pan.dev/docs/integrations/context-standards-mandatory#dbot-score
 - contextPath: DBotScore.Indicator
   description: The indicator that was tested.
@@ -666,9 +660,9 @@ YAML definition
   type: Unknown
 ```
 
-Context data - as stored in the incident context data:
+Context data - as stored in the case context data:
 
-```programlisting
+```json
 {
     "Domain": {
         "CreationDate": [
@@ -793,7 +787,7 @@ Context data - as stored in the incident context data:
 
 For an integration usage example of how the code implements the indicator reputation command, see [AutofocusV2](https://github.com/demisto/content/blob/master/Packs/AutoFocus/Integrations/AutofocusV2/AutofocusV2.py#L1381) integration.
 
-```programlisting
+```python
 url_arg = 'https://www.ynetto.co.il'
 url_raw_response = {
     'url': 'https://www.ynetto.co.il',
@@ -832,7 +826,7 @@ return_results(results)
 
 YAML definition
 
-```programlisting
+```yaml
 # Reputation commands usually should return DBotScore object - https://xsoar.pan.dev/docs/integrations/context-standards-mandatory#dbot-score
 outputs:
 - contextPath: DBotScore.Indicator
@@ -879,9 +873,9 @@ outputs:
   type: Number
 ```
 
-Context data - as stored in the incident context data:
+Context data - as stored in the case context data:
 
-```programlisting
+```json
 {
     "URL": {
         "Data": "https://www.ynetto.co.il",
@@ -917,7 +911,7 @@ Context data - as stored in the incident context data:
 
 For an integration usage example of how the code implements the indicator reputation command, see [AutoFocus v2](https://github.com/demisto/content/blob/master/Packs/AutoFocus/Integrations/AutofocusV2/AutofocusV2.py#L1381) integration or [Crowd Strike Malquery](https://github.com/demisto/content/blob/master/Packs/CrowdStrikeMalquery/Integrations/CrowdStrikeMalquery/CrowdStrikeMalquery.py#L292).
 
-```programlisting
+```python
 md5 = '9498ff82a64ff445398c8426ed63ea5b'
 hash_reputation_response = {
     "md5": "9498ff82a64ff445398c8426ed63ea5b",
@@ -967,7 +961,7 @@ return_results(results)
 
 YAML definition
 
-```programlisting
+```yaml
 outputs:
 # Reputation commands usually should return DBotScore object - https://xsoar.pan.dev/docs/integrations/context-standards-mandatory#file
 - contextPath: File.Name
@@ -1038,9 +1032,9 @@ outputs:
   type: String
 ```
 
-Context data - as stored in the incident context data:
+Context data - as stored in the case context data:
 
-```programlisting
+```json
 {
     "File": {
         "MD5": "9498ff82a64ff445398c8426ed63ea5b",
@@ -1079,7 +1073,7 @@ Context data - as stored in the incident context data:
 
 For an integration usage example of how the code implements the indicator reputation command, see [CVE Search v2](https://github.com/demisto/content/blob/master/Packs/CVESearch/Integrations/CVESearchV2/CVESearchV2.py#L136).
 
-```programlisting
+```python
 cve_arg = 'CVE-2015-1653'
 
 cve_raw_response = {
@@ -1117,7 +1111,7 @@ return_results(results)
 
 YAML definition
 
-```programlisting
+```yaml
 outputs:
 - contextPath: CVE.ID
   description: 'The ID of the CVE, for example: CVE-2015-1653'
@@ -1136,9 +1130,9 @@ outputs:
   type: String
 ```
 
-Context data - as stored in the incident context data:
+Context data - as stored in the case context data:
 
-```programlisting
+```json
 {
     "CVE": {
         "ID": "CVE-2015-1653",
@@ -1174,7 +1168,7 @@ Context data - as stored in the incident context data:
 
 For more information, see [CustomIndicatorDemo](https://xsoar.pan.dev/docs/reference/integrations/custom-indicator-demo#this-integration-is-part-of-the-developer-tools-pack). For a usage example of the `CustomIndicator` helper class, see [CustomIndicatorDemo;](https://github.com/demisto/content/blob/2ae363a31f9ead0fce09d3c8b36bc02b7b21d89c/Packs/DeveloperTools/Integrations/CustomIndicatorDemo/CustomIndicatorDemo.py#L60).
 
-```programlisting
+```python
 score = Common.DBotScore.GOOD
  indicator_value = 'custom_value'
  dbot_score = Common.DBotScore(
@@ -1203,9 +1197,9 @@ score = Common.DBotScore.GOOD
  )
 ```
 
-Context data - as stored in the incident context data:
+Context data - as stored in the case context data:
 
-```programlisting
+```json
 {
     "DBotScore":
     [
@@ -1233,7 +1227,7 @@ Context data - as stored in the incident context data:
 
 YAML definition
 
-```programlisting
+```yaml
    outputs:
     - contextPath: Demo.Result.dummy
       description: The command's output
@@ -1269,7 +1263,7 @@ YAML definition
 
 For an integration usage example of how the code implements the indicator reputation command, see [MispV3](https://github.com/demisto/content/blob/b5342c522d44aec8f31f4ee0fc8ad269ac970903/Packs/MISP/Integrations/MISPV3/MISPV3.py#L578). In case you need to return multiple indicators (i.e. IPs) in the same call, you should return a list of `CommandResults`, as shown in the following example.
 
-```programlisting
+```python
 ip_reputations_from_autofocus = [
     {
       'indicator': '5.5.5.5',
@@ -1316,9 +1310,9 @@ for ip_reputation in ip_reputations_from_autofocus:
 return_results(command_results_list)
 ```
 
-Context data - as stored in the incident context data:
+Context data - as stored in the case context data:
 
-```programlisting
+```json
 {
     "Autofocus": {
         "IP": [
@@ -1363,7 +1357,7 @@ Context data - as stored in the incident context data:
 
 YAML definition
 
-```programlisting
+```yaml
 outputs:
 - contextPath: Autofocus.IP.indicator
   description: IP address
