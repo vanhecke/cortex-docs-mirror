@@ -9,7 +9,7 @@ Review the following topics:
 * [How to build XQL queries]()
 * [Create XQL query](create-xql-query)
 
-The results of a Cortex Query Language (XQL) query are displayed in the **Query Results** tab.
+The results of a Cortex Query Language (XQL) query are displayed in the **Query Results** tab. The results of queries are retained for 72 hours and then purged. To see the results, right click the query and select **Show results.**&#x20;
 
 {% hint style="info" %}
 ### Note

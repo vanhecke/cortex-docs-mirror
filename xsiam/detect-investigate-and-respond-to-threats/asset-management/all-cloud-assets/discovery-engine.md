@@ -12,17 +12,25 @@ The Discovery Engine performs three main functionalities:
 * **Event Assisted Ingestion (EAI):** Using the collection of audit logs (whether enabled as part of the onboarding process or collected separately using a data collector), Cortex XSIAM analyzes the audit logs and identifies specific events or changes to certain asset types. If a change is identified, it triggers the Discovery Engine to scan that specific resource. This enables near-real-time discovery for specific assets, including VMs and data assets across AWS and GCP.
 * **On-demand scans:** You can initiate a discovery scan for a specific CSP account or cloud instance using the **Discover Now** option. This option is available by right-clicking the account and selecting **Discover Now** . For a cloud instance, click the **More options** icon and select **Discovery Now**. Note that you can initiate an on-demand scan as long as there is no scan currently in progress. If a scan is already in progress, wait until it completes before initiating a new scan. A discovery scan can vary in duration based on the number of resources being scanned.
 
-**How does the Discovery Engine work?**
+### **How does the Discovery Engine work?**
 
 The Discovery Engine is an API collection engine that gathers information about your cloud environment. The engine executes resource ingestion templates (RIT) that define which CSP APIs and actions to call in order to collect, stitch, and normalize data. This process ensures the information is consistent. Once normalized, relevant assets are added or updated in the unified asset inventory. The specific APIs it calls are detailed in the [discovery catalog](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/591u1z0D6Xh615uQawYw/), organized according to RITs. The processed data collected by the RITs is used to maintain an up-to-date inventory of all your cloud assets in the unified asset inventory.
 
-**Technical details**
+### Discovery optimization and health monitoring
+
+For AWS, Azure, and GCP, the discovery engine includes optimization techniques to improve health monitoring and provide a cleaner troubleshooting experience.
+
+* Blocked service discovery errors: See exactly where your own cloud policies stop Cortex Cloud from scanning. When a service is blocked by policy, Cortex Cloud raises a Warning log prefixed by \[BLOCKED\_BY\_POLICY] in the side panel Errors tab and reflects it in the overall discovery status. To reduce system and environment load, the engine stops scanning the blocked service by default for 18 hours once the restriction is identified (this can be adjusted per tenant).
+* Improved regional discovery results: Spend less time chasing errors that are not real problems. The discovery engine now recognizes when a service is unavailable in a configured region and stops reporting those calls as connector failures. These regional limitations are ignored and are not added to auditing logs.
+* Unified health status: To provide a consistent view of cloud health, the organization-level status now directly affects the health status of the Asset Discovery Service (ADS). Organizational discovery status is aggregated into the overall health monitoring view, ensuring that account-level statuses accurately reflect the health of the entire organization.
+
+### **Technical details**
 
 * **API limits:** The Discovery Engine has no limit to the number of CSP APIs it calls; the goal is to provide a current and comprehensive view of your entire cloud environment. The number of API calls made by the Discovery Engine depends on the number of resources in your cloud environment, the frequency of changes to EAI-supported assets, and how often you run on-demand scans.
 * **Retry mechanism:** The Discovery Engine implements an exponential backoff mechanism with up to three retries, with a maximum of 1.5 minutes for retry attempts.
 * **Infrastructure:** The Discovery Engine always performs its functionality from the Cortex XSIAM tenant, regardless of whether you selected Cloud Scan or Scan with Outpost in the onboarding wizard.
 
-**Discovery catalog**
+### **Discovery catalog**
 
 The [discovery catalog](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/591u1z0D6Xh615uQawYw/) lists all of the resource ingestion templates (RIT). Each RIT has the following details:
 

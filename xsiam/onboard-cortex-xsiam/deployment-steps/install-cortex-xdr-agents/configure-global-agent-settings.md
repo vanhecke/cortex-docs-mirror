@@ -11,12 +11,16 @@ In addition to the customizable Agent Settings Profiles for each Operating Syste
 1. From Cortex XSIAM, select **Settings** → **Configurations** → **General** → **Agent Configurations**.
 2.  Set global uninstall password.
 
-    The uninstall password is required to remove a Cortex XDR agent and to grant access to the agent security component on the endpoint. You can use the default uninstall **`Password1`** defined in Cortex XSIAM or set a new one and Save. This global uninstall password applies to all the endpoints (excluding mobile) in your network. If you change the password later on, the new default password applies to all new and existing profiles to which it applied before. If you want to use a different password to uninstall specific agents, you can override the default global uninstall password by setting a different password for those agents in the Agent Settings profile. The selected password must satisfy the requirements enforced by **Password Strength** indicator.
+    The uninstall password is required to remove a Cortex XDR agent and to grant access to the agent security component on the endpoint. Change the default uninstall password **`Password1`** defined in Cortex XSIAM and **Save**. This global uninstall password applies to all the endpoints (excluding mobile) in your network. If you change the password later on, the new default password applies to all new and existing profiles to which it applied before. If you want to use a different password to uninstall specific agents, you can override the default global uninstall password by setting a different password for those agents in the Agent Settings profile. The selected password must satisfy the requirements enforced by **Password Strength** indicator to align with Cortex standardized security requirements.
 
-    A new password must satisfy the following **Password Strength** indicator requirements:
+    The password must contain:
 
-    * It must be 8 to 32 characters.
-    * It must contain at least one upper-case, at least one lower-case letter, at least one number, and at least one of the following characters: **`!@#%`**.
+    * 15 to 64 characters.
+    * At least one of the following:
+      * Lower-case letter
+      * Upper-case letter
+      * Number
+      * Special character: !@#%
 3. Manage the content updates bandwidth and frequency in your network.
    * **Enable bandwidth control**: Palo Alto Networks enables you to control your Cortex XDR agent network consumption by adjusting the bandwidth it is allocated. Based on the number of agents you want to update with content and upgrade packages, active or future agents, the Cortex XSIAM calculator configures the recommended amount of Mbps (Megabits per second) required for a connected agent to retrieve a content update over a 24 hour period or a week. Cortex XSIAM supports between 20 - 10000 Mbps, you can enter one of the recommended values or enter one of your own. For optimized performance and reduced bandwidth consumption, we recommend that you install and update new agents with the latest version, and include the content package built in using SCCM.
    * **Enable minor content version updates**: The Cortex XSIAM research team releases more frequent content updates in-between major content versions to ensure your network is constantly protected against the latest and newest threats in the wild. Enabled by default, the Cortex XDR agent receives minor content updates, starting with the next content releases. To learn more about the minor content numbering format, refer to the [About content updates](../../../protect-your-endpoints/endpoint-security/endpoint-protection/about-content-updates) topic.

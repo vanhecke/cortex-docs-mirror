@@ -10,7 +10,7 @@ View Cortex XSIAM issue exception rules on the **Issue Exception & Exclusion** p
 
 The navigation path depends on your RBAC permissions and tenant configuration. Take one of the following paths:
 
-* **Settings** →  **Issue Exception & Exclusion**
+* **Settings** → **Issue Exception & Exclusion**
 * **Settings** → **Exception Management** → **Issue Exception & Exclusion**
 * **Settings** → **Exception Configurations**
 

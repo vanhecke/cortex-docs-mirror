@@ -146,8 +146,8 @@ The following table describes how Cortex XSIAM handles various query scenarios w
     * **Partially Accelerated**: Portions of the query ran accelerated (for example, accelerated for some tables, accelerated for some fields, or mixed query configuration).
     * **Regular**: The query ran using standard on-read modeling (for example, acceleration not enabled/supported, unavailable for timeframe, unsupported fields, or manual query configuration).
     * **N/A**: No data modeling was applied.
-  * **Modeling Reasoning**: Provides the specific reason if a query falls back to `regular` mode or runs in partial acceleration, such as "Acceleration unavailable for the requested timeframe" or "Query includes fields not supported for acceleration."&#x20;
-* **Pre-query banner**:  A warning banner appears in XQL Search before running a query if it targets an accelerated dataset but cannot achieve full acceleration. This banner indicates that the query will execute in `regular` (not-accelerated) mode or in `partially accelerated`, even though the queried datasets have acceleration enabled. The banner also shows the reason.
+  * **Modeling Reasoning**: Provides the specific reason if a query falls back to `regular` mode or runs in partial acceleration, such as "Acceleration unavailable for the requested timeframe" or "Query includes fields not supported for acceleration."
+* **Pre-query banner**: A warning banner appears in XQL Search before running a query if it targets an accelerated dataset but cannot achieve full acceleration. This banner indicates that the query will execute in `regular` (not-accelerated) mode or in `partially accelerated`, even though the queried datasets have acceleration enabled. The banner also shows the reason.
 
 ### Enhanced default field return behavior
 

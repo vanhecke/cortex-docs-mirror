@@ -22,6 +22,7 @@ The following table lists all available XQL pipeline stages:
 | [`replacenull`](replacenull)                                                                              | Replace null values with a specified value                                                       |
 | [`search`](search)                                                                                        | Search for records matching a text query                                                         |
 | [`sort`](sort)                                                                                            | Sort rows by one or more fields                                                                  |
+| [`switch`](switch)                                                                                        | Apply different field selections to events based on conditions                                   |
 | [`tag`](tag)                                                                                              | Add tags to query results                                                                        |
 | [`target`](target)                                                                                        | Specify the target output for query results                                                      |
 | [`top`](top)                                                                                              | Return the top N rows by a specified field                                                       |
@@ -51,6 +52,7 @@ The following table lists all available XQL pipeline stages:
 | [`replacenull`](replacenull)                                                                              | Replace null values with a specified value                                                       |
 | [`search`](search)                                                                                        | Perform free-text searches across ingested data                                                  |
 | [`sort`](sort)                                                                                            | Sort rows by one or more fields                                                                  |
+| [`switch`](switch)                                                                                        | Apply different field selections to events based on conditions                                   |
 | [`tag`](tag)                                                                                              | Add tags to query results                                                                        |
 | [`target`](target)                                                                                        | Specify the target output for query results                                                      |
 | [`top`](top)                                                                                              | Return the top N rows by a specified field                                                       |

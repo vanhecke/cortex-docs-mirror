@@ -4,7 +4,7 @@ description: Use Microsoft Copilot Studio data with Cortex XSIAM.
 
 # Microsoft Copilot Studio
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
@@ -16,7 +16,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 To access Salesforce Microsoft Copilot Studio, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
 * **Global Administrator or Application Administrator** rights in Microsoft Entra ID. This is established using a downladable script in the data connection process.
-* **Tenant ID:** The tenant ID associated with your Microsoft Entra ID.&#x20;
+* **Tenant ID:** The tenant ID associated with your Microsoft Entra ID.
 * **Client ID:** The **Application (client) ID** of a registered app in Microsoft Entra ID (formerly Azure AD)
 * **Client Secret:** Generate a Client Secret for your registered app on the Microsoft Entra admin center or the Azure portal.
 
@@ -28,32 +28,32 @@ Perform the following procedures in the order that they appear below.
 2. Browse to **Microsoft Entra ID** (or search for it in the top search bar).
 3. Go to **Overview** or **Properties**.
 4. Look for the **Tenant ID** box to view and copy your GUID.
-5. Copy your tenant details for use later.&#x20;
+5. Copy your tenant details for use later.
 
-#### Task 2: Identify your Client ID&#x20;
+#### Task 2: Identify your Client ID
 
 1. Sign in to the Microsoft Entra admin center or the Azure Portal.
-2. In the left navigation pane, select **Microsoft Entra ID** (or search for it in the top search bar).&#x20;
-3. Under the **Manage** section on the left, click on **App registrations**.&#x20;
-4. Click on the **All applications** tab to see all registered apps in your tenant.&#x20;
-5. Select your specific application from the list.&#x20;
-6. On the **Overview** page, look for the **Application (client) ID** field. It is represented as a GUID (e.g., `12345678-abcd-1234-efgh-123456789abc`).&#x20;
+2. In the left navigation pane, select **Microsoft Entra ID** (or search for it in the top search bar).
+3. Under the **Manage** section on the left, click on **App registrations**.
+4. Click on the **All applications** tab to see all registered apps in your tenant.
+5. Select your specific application from the list.
+6. On the **Overview** page, look for the **Application (client) ID** field. It is represented as a GUID (e.g., `12345678-abcd-1234-efgh-123456789abc`).
 
 #### Task 3: Generate your Client Secret
 
-1. Sign in to the Azure Portal or the Microsoft Entra Admin Center. &#x20;
+1. Sign in to the Azure Portal or the Microsoft Entra Admin Center.
 2. Search for and select **Microsoft Entra ID** (formerly _Azure Active Directory_).
-3. On the left navigation pane, select **App registrations**.&#x20;
-4. Click on the **All applications** tab (if needed) and select your registered application from the list. &#x20;
-5. Under the **Manage** menu on the left, click on **Certificates & secrets**. &#x20;
-6. Select the **Client secrets** tab, then click on **+ New client secret**. &#x20;
+3. On the left navigation pane, select **App registrations**.
+4. Click on the **All applications** tab (if needed) and select your registered application from the list.
+5. Under the **Manage** menu on the left, click on **Certificates & secrets**.
+6. Select the **Client secrets** tab, then click on **+ New client secret**.
 7. In the pane that appears:
    * Enter a short **Description** (e.g., the name of the backend service using it).
-   * Select an **Expires** duration (Microsoft recommends 180 days/6 months for security). &#x20;
-8. Click **Add**. &#x20;
+   * Select an **Expires** duration (Microsoft recommends 180 days/6 months for security).
+8. Click **Add**.
 
 {% hint style="info" %}
-**Copy the value in the "Value" column immediately**. Do not copy the _Secret ID_. Once you refresh or navigate away from this screen, the secret value is hidden forever and cannot be retrieved.&#x20;
+**Copy the value in the "Value" column immediately**. Do not copy the _Secret ID_. Once you refresh or navigate away from this screen, the secret value is hidden forever and cannot be retrieved.
 {% endhint %}
 
 #### Task 4: Connect Microsoft Copilot Studio to Cortex XSIAM
@@ -67,7 +67,7 @@ Perform the following procedures in the order that they appear below.
 7. Under the **Connection** tab, enter the **Tenant ID**, **Client ID**, and **Client Secret** details.
 8. Under **Environment Setup Sript,** download the included script and run it in Azure Power Shell. Detailed instructions to run the script are provided below.
 9. Save and run the script and click **Next**.
-10. Under Summary, select **Create Instance** to complete the data connection process.&#x20;
+10. Under Summary, select **Create Instance** to complete the data connection process.
 
 <details>
 

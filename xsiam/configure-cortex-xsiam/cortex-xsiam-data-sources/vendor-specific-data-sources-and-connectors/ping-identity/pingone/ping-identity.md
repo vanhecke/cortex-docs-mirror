@@ -4,7 +4,7 @@ description: Use the Ping Identity data in Cortex XSIAM.
 
 # Ping Identity
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
@@ -16,7 +16,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 To access Ping Identity, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
 * **Client ID** and **Client Secret**
-* **Environment ID** and **Region**&#x20;
+* **Environment ID** and **Region**
 
 #### Task 1: Connect to the Ping Identity API
 
@@ -34,7 +34,7 @@ To access Ping Identity, Cortex XSIAM requires the following information, which 
 3. In the **Add Data Sources or Integrations** page, search for Ping Identity.
 4. Under **Recommended**, hover over the new Ping Identity integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**. Click **Next**.
+6. Select Security Posture under **Select Capabilities**. Click **Next**.
 7. Under **Connection**, provide the following:
    * **Environment ID**: Your Ping Identity Environment ID.
    * **Region**: Your Ping Identity region.

@@ -15,7 +15,7 @@ For more information about the different team roles and case access and visibili
 Before restricting access or assigning teams, keep the following rules in mind:
 
 * **Permissions required:** To change the access settings of a case, you must have the **Restrict Case Access** permission under **Cases & Issues**.
-* **Team management:** When case access is restricted to **Team Only**, only assigned team members have permission to add new team members to the case.
+* **Team management:** When case access is restricted to **Team Only**, only assigned team members have permission to add new team members to the case and dispatch agents on a case.
 * **Team access:** When case access is restricted to **Team Only**, assigned team members require the relevant RBAC and SBAC roles to view case data and take actions on the case. For more information see [Overview of case teams and roles](../../overview-of-cases/overview-of-case-teams-and-roles).
 * **Automatic reversion:** If a case has no assigned team members, the scope automatically reverts to **Case Scope**.
 * **Audit trail:** Any changes made to the case assignee or the case team are permanently recorded in the **Case Timeline**.
@@ -37,7 +37,11 @@ This is the primary owner responsible for managing and resolving the case.
 #### **Define the case team**
 
 1. Click **Manage case team**.
-2. Add users or user groups, and select their specific roles (Collaborator or Watcher).
+2. Add users or user groups, and select their specific roles (Contributor or Watcher).
+
+{% hint style="info" %}
+AI agents can also be members of a case team. Agents that you dispatch to a case, and agents triggered on the case's issues, are added to the case team automatically and are marked with an agent icon. You can't change an agent's role. For more information, see, see [Dispatch an agent on a case](dispatch-an-agent-on-a-case).
+{% endhint %}
 {% endstep %}
 
 {% step %}
@@ -46,7 +50,7 @@ This is the primary owner responsible for managing and resolving the case.
 Under **General access**, select **Team Only**.
 
 {% hint style="info" %}
-Restricting case access limits visibility exclusively to the main case assignee and any users or user groups assigned to the case team as **Collaborator** or **Watcher**.
+Restricting case access limits visibility exclusively to the main case assignee and any users or user groups assigned to the case team as **Contributor** or **Watcher**.
 {% endhint %}
 {% endstep %}
 

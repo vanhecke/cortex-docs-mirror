@@ -28,7 +28,7 @@ The UHI feature is available for customers using the following products:
 
 Cortex Identity Security creates and maintains Unified Human Identity assets automatically when a human identity is detected within the Cortex Data Lake.
 
-* **Correlation method:** Cloud Identity Security uses the user email as the primary identifier to link accounts.
+* **Correlation method:** Accounts are linked by [correlation rules](unified-human-identities/unified-human-identity-correlation-rules). Built-in system rules correlate accounts by email address. You can also create custom correlation rules that match on other attributes, using exact, partial, or regex matching.
 * **Asset model:** A Unified Human Identity serves as an umbrella container for every environment-specific identity belonging to a single person.
 * **Supported sources:** Correlation includes data from the following environments:
   * On-premises

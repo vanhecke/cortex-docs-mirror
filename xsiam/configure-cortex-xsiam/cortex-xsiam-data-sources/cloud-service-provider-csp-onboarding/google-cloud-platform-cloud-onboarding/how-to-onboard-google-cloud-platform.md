@@ -6,6 +6,14 @@ description: >-
 
 # How to onboard Google Cloud Platform
 
+{% hint style="info" %}
+#### License type
+
+This feature is included with a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM license that has the Cloud Runtime Security or Cloud Posture Security add-ons.
+
+For Cortex XSIAM NG SIEM, Cortex XSIAM Enterprise, and Cortex XSIAM Enterprise+ licenses, see [How to onboard GCP with foundational configuration](how-to-onboard-gcp-with-foundational-configuration).
+{% endhint %}
+
 After completing the prerequisites, follow these instructions to onboard your Google Cloud Platform (GCP) environment to Cortex XSIAM.
 
 ## Access the GCP onboarding wizard in Cortex XSIAM:

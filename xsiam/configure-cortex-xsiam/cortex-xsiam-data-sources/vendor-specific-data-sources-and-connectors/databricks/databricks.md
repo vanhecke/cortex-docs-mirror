@@ -13,12 +13,13 @@ This connector includes the following capabilities and sub-capabilities (if appl
   * **Roles:** Ingest roles from Databricks. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
   * **Service Principals:** Ingest service principals from Databricks. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
   * **Users:** Ingest users from Databricks. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
-* **Security Posture:** Detect, monitor and alert on settings of your SaaS application. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+* **Security Posture:** Detect, monitor and alert on settings of your SaaS application. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+* **Identity Posture:** Maintain visibility and control over Aha! identities, including users, groups, roles, and privileges.
 
 <details>
 
-<summary><strong>Security Posture</strong></summary>
+<summary><strong>Security Posture and Identity Posture</strong></summary>
 
 This page covers two onboarding methods. Use the method that matches your environment:
 
@@ -64,7 +65,7 @@ If you're using Azure Active Directory (AD) as your identity provider, you must 
 3. In the **Add Data Sources or Integrations** page, search for Databricks.
 4. Under **Recommended**, hover over the new Databricks integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Default Capabilities**, select Security Posture, Identity Posture, or both.
 7. Click **Next**.
 8. On the **Connections** tab, specify how you want Cortex XSIAM to connect: Log in with Okta or Log in with Azure.
 9. When prompted, provide the login credentials and the information needed for MFA.
@@ -159,7 +160,7 @@ Repeat the following steps for each of your workspaces:
 3. In the **Add Data Sources or Integrations** page, search for Databricks.
 4. Under **Recommended**, hover over the new Databricks integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Select Capabilities**, select Security Posture, Identity Posture, or both..
 7. Click **Next**.
 8. Under **Connections**, enter the Client ID, Client Secret, Account ID, and Warehouse ID.
 9. Under **Configurations**, select a Sync Interval. Choose a meaningful Tag to distinguish between various applications in different environments.

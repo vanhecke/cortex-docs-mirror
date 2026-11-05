@@ -4,12 +4,13 @@ description: Use Workday data in Cortex XSIAM.
 
 # Workday
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
 * **Security Posture:** Detect, monitor and alert on settings of your SaaS application.
   * `saas-posture-config-remediation`: Help remediate the misconfigured security settings of your SaaS application.
+* **Identity Posture:** Maintain visibility and control over Workday identities, including users, groups, roles, and privileges.
 
 ### How to configure the Workday connector <a href="#how-to-configure-the-aha-connector" id="how-to-configure-the-aha-connector"></a>
 
@@ -183,7 +184,7 @@ Do not proceed until you have copied the JSON web service URL.
 3. In the **Add Data Sources or Integrations** page, search for Workday.
 4. Under **Recommended**, hover over the new Workday integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Select Capabilities**, select Security Posture, Identity Posture, or both.
 7. Click **Next**.
 8. On the **Connections** tab, select Log in with Credentials.
 9. Enter the following values:

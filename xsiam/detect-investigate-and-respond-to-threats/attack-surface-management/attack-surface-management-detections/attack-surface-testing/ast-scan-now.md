@@ -30,20 +30,20 @@ If any of these conditions are not met, the **Rescan Now** button will be unavai
 
 Perform the following steps to initiate an attack surface test rescan from an issue.
 
-1. In XSIAM, navigate to **Modules** **> Attack Surface > Attack Surface Issues** and click on the AST issue you want to rescan. \
+1. In XSIAM, navigate to **Modules** **> Attack Surface > Attack Surface Issues** and click on the AST issue you want to rescan.\
    You can narrow the list to AST issues by filtering on **Finding Sources = Cortex Attack Surface Testing**.
 2. Click the more options icon on the top right of the issue details card, and select **Rescan Now**.
 
-The system submits an immediate rescan request for the attack surface test and service tied to this issue. The updated scan result will display in the Overview tab of the issue details card in the **Attack Surface Testing** and **Attack Surface Test History** sections.&#x20;
+The system submits an immediate rescan request for the attack surface test and service tied to this issue. The updated scan result will display in the Overview tab of the issue details card in the **Attack Surface Testing** and **Attack Surface Test History** sections.
 
 If you click the **Rescan Now** button while a rescan is running, the system displays a message indicating a scan is already in progress. The system will display a notification indicating when the rescan is complete.
 
 ### View AST rescan history for an issue
 
-The **Overview** tab of an issue details card provides information about AST scans and rescans.&#x20;
+The **Overview** tab of an issue details card provides information about AST scans and rescans.
 
 1. Navigate to **Modules** **> Attack Surface > Attack Surface Issues** and click on an AST issue.
-2. Select the **Overview** tab and scroll down to find the following sections:&#x20;
+2. Select the **Overview** tab and scroll down to find the following sections:
 
 * **Attack Surface Testing**: Provides the scan result and the date and time of the most recent scan.
 * **Attack Surface Test History:** Displays a list of all attack surface test results for this issue, including results from on-demand rescans.

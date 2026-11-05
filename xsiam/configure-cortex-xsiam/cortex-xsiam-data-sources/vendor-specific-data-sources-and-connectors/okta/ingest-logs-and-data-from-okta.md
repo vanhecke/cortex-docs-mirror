@@ -4,6 +4,17 @@ description: Configure Okta log and data collection for Cortex XSIAM.
 
 # Ingest logs and data from Okta
 
+{% hint style="warning" %}
+### Important
+
+This collection method is labeled as **Okta (Deprecated)** in the tenant, but it is in the deprecating soon phase. While you can still create and use instances of this collector, we strongly recommend using the [Okta connector ](okta-connector)for all new instances to ensure long-term support and access to modern authentication methods.
+
+The settings from this deprecating soon collector have been migrated to the Okta connector as follows:
+
+* **Collect Logs** settings are under the **Log Collection** capability in the wizard.
+* **Collect Configuration** settings are under the **Fetch Assets** capability in the wizard.
+{% endhint %}
+
 ### Product availability and licensing
 
 The options available in the UI depend on your specific product license:
@@ -13,8 +24,8 @@ The options available in the UI depend on your specific product license:
 | Collect Logs          | Enabled                | Enabled with Data Collection add-on | Enabled with Data Collection add-on                                  | Enabled                                                                 | Enabled                      |
 | Collect Configuration | Enabled                | Enabled                             | Enabled with Cloud Posture Security or Cloud Runtime Security add-on | Enabled with Cloud Posture Security or Cloud Runtime Security add-on    | Disabled                     |
 
-{% hint style="info" %}
-**Prerequisite**
+{% hint style="warning" %}
+### **Prerequisite**
 
 **Administrator privileges**: Your Okta user must have a role capable of creating API tokens, such as Read-only Administrator, Super Administrator, or Organization Administrator. For more information, see the [Okta Administrators Documentation](https://help.okta.com/en-us/Content/Topics/Security/Administrators.htm?cshid=ext_Security_Administrators).
 {% endhint %}

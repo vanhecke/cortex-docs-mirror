@@ -40,4 +40,3 @@ To configure a new threat intelligence integration:
 **Related links**
 
 Each threat intelligence integration may have unique parameters. Read the documentation for specific integration for more details. For example, if you are integrating Virus Total, see [Virus Total](https://xsoar.pan.dev/docs/reference/integrations/virus-total-api-v3) integration documentation. For a list of the most commonly occurring parameters, see [configure-threat-intelligence-feed-integrations](../../threat-intel-management/indicator-configuration/configure-threat-intelligence-feed-integrations "mention").
-

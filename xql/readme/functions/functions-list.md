@@ -5,11 +5,16 @@ The following table lists all available XQL functions:
 | Function                                                                               | Description                                                                                                    |
 | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
 | [`acos`](acos)                                                                         | Calculate the inverse cosine (arccosine) of a numerical expression                                             |
+| [`acosh`](acosh)                                                                       | Calculate the inverse hyperbolic cosine of a numeric value                                                     |
 | [`add`](add)                                                                           | Calculate the sum of two numbers                                                                               |
 | [`approx_count`](approx_count)                                                         | Return an approximate count of distinct values                                                                 |
 | [`approx_quantiles`](approx_quantiles)                                                 | Return approximate quantile boundaries                                                                         |
 | [`approx_top`](approx_top)                                                             | Return the approximate top values                                                                              |
 | [`asin`](asin)                                                                         | Calculate the inverse sine (arcsine) of a numerical expression                                                 |
+| [`asinh`](asinh)                                                                       | Calculate the inverse hyperbolic sine of a numeric value                                                       |
+| [`atan`](atan)                                                                         | Calculate the inverse tangent of a numeric value                                                               |
+| [`atan2`](atan2)                                                                       | Calculate the angle from two numeric coordinates                                                               |
+| [`atanh`](atanh)                                                                       | Calculate the inverse hyperbolic tangent of a numeric value                                                    |
 | [`array_all`](array_all)                                                               | Check if all elements in an array match a condition                                                            |
 | [`array_any`](array_any)                                                               | Check if any element in an array matches a condition                                                           |
 | [`array_length`](array_length)                                                         | Return the number of elements in an array                                                                      |
@@ -37,12 +42,15 @@ The following table lists all available XQL functions:
 | [`convert_from_base_64`](convert_from_base_64)                                         | Decode a Base64-encoded string                                                                                 |
 | [`convert_to_base_64`](convert_to_base_64)                                             | Encode a string to Base64                                                                                      |
 | [`cos`](cos)                                                                           | Calculate the cosine of a numeric value specified in radians                                                   |
+| [`cosh`](cosh)                                                                         | Calculate the hyperbolic cosine of a numeric value                                                             |
 | [`cosine_distance`](cosine_distance)                                                   | Calculate the cosine distance between two numeric vectors                                                      |
 | [`cot`](cot)                                                                           | Calculate the cotangent of a numeric value specified in radians                                                |
+| [`coth`](coth)                                                                         | Calculate the hyperbolic cotangent of a numeric value                                                          |
 | [`count` (with comp stage)](count_with_comp_stage)                                     | Count values using the comp stage                                                                              |
 | [`count` (with windowcomp stage)](count_with_windowcomp_stage)                         | Count values using the windowcomp stage                                                                        |
 | [`count_distinct`](count_distinct)                                                     | Count distinct values                                                                                          |
 | [`csc`](csc)                                                                           | Calculate the cosecant of a numeric value specified in radians                                                 |
+| [`csch`](csch)                                                                         | Calculate the hyperbolic cosecant of a numeric value                                                           |
 | [`current_time`](current_time)                                                         | Return the current timestamp                                                                                   |
 | [`date_floor`](date_floor)                                                             | Round a timestamp down to a specified time unit                                                                |
 | [`divide`](divide)                                                                     | Divide one number by another                                                                                   |
@@ -76,7 +84,7 @@ The following table lists all available XQL functions:
 | [`json_extract_scalar`](json_extract_scalar)                                           | Extract a scalar value from a JSON string                                                                      |
 | [`json_extract_scalar_array`](json_extract_scalar_array)                               | Extract a scalar array from a JSON string                                                                      |
 | [`json_path_extract`](json_path_extract)                                               | Extract a value from a JSON string using a JSONPath expression                                                 |
-| [`json_functions_reference`](json_functions_reference)                                 | Decide which JSON functions to use                                                                             |
+| [`json_functions_reference`](broken-reference)                                         | Decide which JSON functions to use                                                                             |
 | [`lag`](lag)                                                                           | Return the value of a field from a previous row in a window                                                    |
 | [`last`](last)                                                                         | Return the last value in a group                                                                               |
 | [`last_value`](last_value)                                                             | Return the last value in a window                                                                              |
@@ -91,11 +99,13 @@ The following table lists all available XQL functions:
 | [`ltrim`](ltrim)                                                                       | Remove leading whitespace from a string                                                                        |
 | [`max` (with comp stage)](max_with_comp_stage)                                         | Return the maximum value of a field within the comp stage                                                      |
 | [`max` (with windowcomp stage)](max_with_windowcomp_stage)                             | Compute the maximum value of a field over a window of rows within the windowcomp stage                         |
+| [`max_by`](max_by)                                                                     | Return the value associated with the maximum value in a group                                                  |
 | [`md5`](md5)                                                                           | Calculate the MD5 hash of a string                                                                             |
 | [`median` (with comp stage)](median_with_comp_stage)                                   | Return the median value of a numeric field within the comp stage                                               |
 | [`median` (with windowcomp stage)](median_with_windowcomp_stage)                       | Compute the median value of a numeric field over a window of rows within the windowcomp stage                  |
 | [`min` (with comp stage)](min_with_comp_stage)                                         | Return the minimum value of a field within the comp stage                                                      |
 | [`min` (with windowcomp stage)](min_with_windowcomp_stage)                             | Compute the minimum value of a field over a window of rows within the windowcomp stage                         |
+| [`min_by`](min_by)                                                                     | Return the value associated with the minimum value in a group                                                  |
 | [`mod`](mod)                                                                           | Calculate the remainder (modulus) of the division of two numeric values                                        |
 | [`multiply`](multiply)                                                                 | Multiply two numbers                                                                                           |
 | [`object_create`](object_create)                                                       | Create a JSON object from key-value pairs                                                                      |
@@ -120,11 +130,13 @@ The following table lists all available XQL functions:
 | [`safe_negate`](safe_negate)                                                           | Negate a numeric value with overflow protection, returning null on overflow                                    |
 | [`safe_subtract`](safe_subtract)                                                       | Perform subtraction with overflow protection, returning null on overflow                                       |
 | [`sec`](sec)                                                                           | Calculate the secant of a numeric value specified in radians                                                   |
+| [`sech`](sech)                                                                         | Calculate the hyperbolic secant of a numeric value                                                             |
 | [`sha1`](sha1)                                                                         | Calculate the SHA-1 hash of a string                                                                           |
 | [`sha256`](sha256)                                                                     | Calculate the SHA-256 hash of a string                                                                         |
 | [`sha512`](sha512)                                                                     | Calculate the SHA-512 hash of a string                                                                         |
 | [`sign`](sign)                                                                         | Determine the sign of a numeric value (-1, 0, or 1)                                                            |
 | [`sin`](sin)                                                                           | Calculate the sine of a numeric value specified in radians                                                     |
+| [`sinh`](sinh)                                                                         | Calculate the hyperbolic sine of a numeric value                                                               |
 | [`sla_time_remaining`](sla_time_remaining)                                             | Return the seconds remaining until an SLA breaches                                                             |
 | [`split`](split)                                                                       | Split a string into an array                                                                                   |
 | [`sqrt`](sqrt)                                                                         | Calculate the square root of a numeric value                                                                   |
@@ -137,6 +149,7 @@ The following table lists all available XQL functions:
 | [`sum` (with comp stage)](sum_with_comp_stage)                                         | Compute the sum of a numeric field within the comp stage                                                       |
 | [`sum` (with windowcomp stage)](sum_with_windowcomp_stage)                             | Compute the sum of a numeric field over a window of rows within the windowcomp stage                           |
 | [`tan`](tan)                                                                           | Calculate the tangent of a numeric value specified in radians                                                  |
+| [`tanh`](tanh)                                                                         | Calculate the hyperbolic tangent of a numeric value                                                            |
 | [`time_frame_end`](time_frame_end)                                                     | Return the end of a time frame                                                                                 |
 | [`timestamp_diff`](timestamp_diff)                                                     | Calculate the difference between two timestamps                                                                |
 | [`timestamp_seconds`](timestamp_seconds)                                               | Convert a timestamp to seconds                                                                                 |

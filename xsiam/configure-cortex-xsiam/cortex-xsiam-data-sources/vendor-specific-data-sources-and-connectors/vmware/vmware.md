@@ -4,7 +4,7 @@ description: Configure VMware security posture capabilities for Cortex XSIAM.
 
 # VMWare
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
@@ -37,7 +37,7 @@ To access VMware, Cortex XSIAM requires the following information, which you wil
 3. On the **Add Data Sources or Integrations** page, search for **VMware**.
 4. Under **Recommended**, hover over the VMware integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, enter a **Name** for your application.
-6. Select **Security Posture** under **Default Capabilities**. Click **Next**.
+6. Select **Security Posture** under **Select Capabilities**. Click **Next**.
 7. Under **Connection**, provide the following:
    * API token
    * Organization ID

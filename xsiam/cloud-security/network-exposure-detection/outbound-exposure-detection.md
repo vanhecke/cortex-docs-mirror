@@ -25,4 +25,3 @@ CNA can detect outbound internet exposure in the following cloud services and as
 |                              | AWS        | Azure | GCP |
 | ---------------------------- | ---------- | ----- | --- |
 | **Managed virtual machines** | Amazon EC2 | –     | –   |
-

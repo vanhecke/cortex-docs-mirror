@@ -72,7 +72,7 @@ echo "AUDIT_UAMI_CLIENT_ID=${AUDIT_UAMI_CLIENT_ID}"
 echo "AUDIT_UAMI_PRINCIPAL_ID=${AUDIT_UAMI_PRINCIPAL_ID}"
 ```
 
-3\. **Configure workload identity federation for the UAMI**. \
+3\. **Configure workload identity federation for the UAMI**.\
 Configure workload identity federation to allow the Cortex Collector's Google service account to authenticate as the UAMI.
 
 ```
@@ -85,7 +85,7 @@ az identity federated-credential create \
 --audiences "${AUDIENCE}"
 ```
 
-4\. **Grant the UAMI Storage Blob Data Contributor on the Storage Account**. \
+4\. **Grant the UAMI Storage Blob Data Contributor on the Storage Account**.\
 Grant the UAMI access to the Storage Account you provided, using its resource ID.
 
 ```
@@ -96,7 +96,7 @@ az role assignment create \
 --scope "${STORAGE_ACCOUNT_ID}"
 ```
 
-5. **Grant the UAMI Azure Event Hubs Data Receiver on the Event Hub**. \
+5. **Grant the UAMI Azure Event Hubs Data Receiver on the Event Hub**.\
    Grant the UAMI access to the specific Event Hub entity (not the whole namespace) by scoping the role assignment to the Event Hub's resource ID.
 
 ```

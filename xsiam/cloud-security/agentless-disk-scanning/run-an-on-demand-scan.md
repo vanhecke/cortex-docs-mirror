@@ -8,7 +8,7 @@ description: >-
 
 Run an on-demand scan to get current findings for a VM, for example after you patch a vulnerability or create a new VM.
 
-### Prerequisites&#x20;
+### Prerequisites
 
 Before you run an on-demand scan, make sure that you have the following:
 

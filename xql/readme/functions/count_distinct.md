@@ -32,7 +32,7 @@ The count\_distinct() function returns a single numerical count value representi
 
 ## Examples
 
-### Example 1: Counting Unique Values of a Specific Field Across the Entire Dataset (No Grouping)
+### Example 1: Counting unique values of a specific field across the entire dataset (no grouping)
 
 **Goal**: Calculate the total number of unique event\_description values in the sample\_xql\_raw dataset.
 
@@ -53,7 +53,7 @@ config timeframe = 1d\
 | --------------------------- |
 | 10                          |
 
-### \*\*Example 2: Counting Unique Values of a Specific Field, Grouped by Another Field
+### Example 2: Counting unique values of a specific field, grouped by another field
 
 **Goal**: Calculate the number of unique event\_description values separately for successful (true) and unsuccessful (false) events.
 
@@ -75,7 +75,7 @@ config timeframe = 1d\
 | true           | 7                                |
 | false          | 3                                |
 
-### Example 3: Counting Unique Values of a Derived Field (JSON Extraction and Conversion)
+### Example 3: Counting unique values of a derived field (JSON extraction and conversion)
 
 **Goal**: Calculate the count of unique numerical values (derived from code or error\_code fields within simple\_json\_data) after extraction and conversion.
 
@@ -97,7 +97,7 @@ config timeframe = 1d\
 | -------------------- |
 | 2                    |
 
-### Example 4: Counting Unique Numerical Values from an Array Element
+### Example 4: Counting unique numerical values from an array element
 
 **Goal**: Count the number of unique first elements from the numeric\_codes array.
 
@@ -119,7 +119,7 @@ config timeframe = 1d\
 | ------------------------------ |
 | 9                              |
 
-### Example 5: Counting Unique Values with Raw Data Inclusion (addrawdata=true)
+### Example 5: Counting unique values with raw data inclusion (addrawdata=true)
 
 **Goal**: Include the raw events that contribute to each unique count using the addrawdata = true option.
 

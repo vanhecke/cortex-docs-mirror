@@ -6,7 +6,7 @@ description: >-
 
 # Agentic Response (Preview)
 
-Agentic Response (preview) allows you to trigger AI agents directly from automation rules to handle non-linear security scenarios. While complex, highly deterministic workflows are still best suited for standard playbooks, Agentic Response provides a solution for less lengthy and less predictable workflows. By integrating AI intelligence directly into SOC workflows, agents can adapt to unpredictable scenarios without requiring you to program every condition. Agentic Response is effective for targeted, end-to-end flows where agents can reason through tasks, reducing the need to build and maintain highly extensive workflow configurations.&#x20;
+Agentic Response (preview) allows you to trigger AI agents directly from automation rules to handle non-linear security scenarios. While complex, highly deterministic workflows are still best suited for standard playbooks, Agentic Response provides a solution for less lengthy and less predictable workflows. By integrating AI intelligence directly into SOC workflows, agents can adapt to unpredictable scenarios without requiring you to program every condition. Agentic Response is effective for targeted, end-to-end flows where agents can reason through tasks, reducing the need to build and maintain highly extensive workflow configurations.
 
 {% hint style="info" %}
 ### Note
@@ -22,7 +22,7 @@ The Agentic Response preview feature is not enabled by default. To request acces
 
 ### Configure Agentic Response agents and prompts
 
-The foundation of Agentic Response is defining exactly what the agent should do when the automation rule is triggered. You initiate this workflow by selecting an appropriate agent and providing it with a dedicated prompt tailored to your specific use case.&#x20;
+The foundation of Agentic Response is defining exactly what the agent should do when the automation rule is triggered. You initiate this workflow by selecting an appropriate agent and providing it with a dedicated prompt tailored to your specific use case.
 
 The agent runs autonomously and requires user input only to approve sensitive actions. All of the inputs the agent needs at the start of the run must be provided in the prompt inputs or gathered from the issue.
 
@@ -36,7 +36,7 @@ Since agent execution is completely autonomous, thoroughly testing the prompt is
 
 ### Monitor Agentic Response activity and approvals
 
-After an agent is triggered, you can view its step-by-step reasoning, execution plan, and the full conversation directly from the **Resolution** tab on an issue, or from the side panel in the case **Resolution Center**. To ensure you maintain human-in-the-loop control over your environment, agents do not automatically execute any actions marked as sensitive. If an agent requires a sensitive action, it pauses execution and generates a pending task in the case **Resolution Center**. The approval request also appears in the shared conversation. Before the agent continues, a user must approve or decline the action from either location.&#x20;
+After an agent is triggered, you can view its step-by-step reasoning, execution plan, and the full conversation directly from the **Resolution** tab on an issue, or from the side panel in the case **Resolution Center**. To ensure you maintain human-in-the-loop control over your environment, agents do not automatically execute any actions marked as sensitive. If an agent requires a sensitive action, it pauses execution and generates a pending task in the case **Resolution Center**. The approval request also appears in the shared conversation. Before the agent continues, a user must approve or decline the action from either location.
 
 The **Issues** table includes the name of the agent running on an issue, as well as the status (Running, Pending, Completed, or Error). The **Resolution Center** for a case displays agent pending tasks, errors, and completed runs. Agent runs are logged in the **War Room** and also appear in audit logs.
 
@@ -56,6 +56,6 @@ The shared conversation behaves as follows:
 * To send messages or respond to approval requests in the shared conversation, you need the **Interact with agents** permission. Without this permission, you can read the conversation but you can't send messages or respond to approval requests.
 * The agent processes one message at a time. While the agent responds, other users can type a message but can't send it until the agent finishes.
 * If the agent is disabled, the shared conversation becomes read-only.
-* Shared conversations are created only by automation rules that trigger an agent.&#x20;
+* Shared conversations are created only by automation rules that trigger an agent.
 
 Automation rules can trigger AI agents when issues are created that meet your specific criteria. To implement Agentic Response capabilities, [Create an automation rule](create-an-automation-rule).

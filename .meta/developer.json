@@ -339,7 +339,7 @@
                   "children": []
                 },
                 {
-                  "title": "Fetch missing cases with generic lookback methods",
+                  "title": "Fetch missing issues with generic lookback methods",
                   "path": "cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/fetch-missing-incidents-with-generic-lookback-methods",
                   "type": "document",
                   "children": []

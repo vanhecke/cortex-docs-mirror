@@ -29,7 +29,7 @@ You can view the original results of an XQL query when it was originally run in 
 3.  Right-click anywhere in the XQL query row and select **Show results**.
 
     You have the option to **Show results in new tab** or **Show results in same tab**.
-4. (Optional) **Export to file** to export the results to a tab-separated values (TSV) file.
+4. (Optional) **Export to file** to export the results to a tab-separated values (TSV) file or to a JSON file. You can apply GZIP compression. Very large result sets are compressed automatically to allow the download to complete reliably.
 5.  (Optional) Perform additional investigation on the issues.
 
     Right-click a value in the results table to see the options for further investigation.

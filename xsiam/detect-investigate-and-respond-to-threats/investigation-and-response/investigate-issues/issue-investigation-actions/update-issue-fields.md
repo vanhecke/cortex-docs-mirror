@@ -10,6 +10,12 @@ You can update issue fields by running the `setIssue` and `setIssueStatus` comma
 
 You can run CLI commands in the **War Room**. When you start typing the CLI provides the available options and if you select an enum field, the CLI provides the available values.
 
+{% hint style="info" %}
+**RBAC permissions**
+
+To change issues fields, you must have **View/Edit** permission for **Cases and Issues** and the relevant sub permission. For example, to change the severity of an issue the **Change Severity** sub permission is required. This permission is enabled by default for roles with **View/Edit** permission for **Cases and Issues**.
+{% endhint %}
+
 ### setIssue
 
 Use the `setIssue` command to update the values of standard and custom issue fields, such as severity, tags, or custom drop downs. The supported fields are presented in the list of arguments.
@@ -35,7 +41,7 @@ Use the `core-update-issue` command for system-level updates, including assignin
 * **Assign an issue**\
   You can assign an issue to an analyst using the analyst's email address.\
   CLI example\
-  &#x20;`!core-update-issue ids=${issue.id} assigned_user_mail="analyst@abc.com"`
+  `!core-update-issue ids=${issue.id} assigned_user_mail="analyst@abc.com"`
 * **Link an issue**\
   You can link an unassigned issue to an existing case.\
   CLI example\

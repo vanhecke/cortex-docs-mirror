@@ -58,7 +58,7 @@ With these permissions, the application can read DLP policy and rule definitions
 
 </details>
 
-The script requests a client secret with a 24-month lifetime. If a credential lifetime policy in your directory rejects that, it retries with 12, 6, and then 3 months, and reports the lifetime it was granted along with the expiry date.&#x20;
+The script requests a client secret with a 24-month lifetime. If a credential lifetime policy in your directory rejects that, it retries with 12, 6, and then 3 months, and reports the lifetime it was granted along with the expiry date.
 
 {% hint style="warning" %}
 **Important:** The connector stops collecting data when the secret expires. You must keep track of the secret's remaining lifetime and update it when necessary.
@@ -170,8 +170,6 @@ The incomplete instance configuration is saved and you can reopen it to finish t
 5. Click **Next**.
 6.  On the **Summary** page, verify that the table lists the **DLP Orchestration** capability with a **Verified** status.
 
-
-
     If the connection can't be completed successfully, the interface shows a warning status for he connector, along with a description containing the reason and required remediation actions. Possible causes are a secret that was mistyped or has expired, a script run that ended with a permission error, and a role assignment that has not yet propagated. If you re-run the script to reissue a credential, it recreates the application. You'll need to enter the new **Application ID**, **Secret ID**, and **Secret Value** together, because all three change.
 7. Click **Create Instance**.
 
@@ -182,7 +180,7 @@ The incomplete instance configuration is saved and you can reopen it to finish t
 * A policy deleted in Purview disappears from the inventory on the next scan.
 {% endhint %}
 
-### AURL enrichment&#x20;
+### AURL enrichment
 
 Advanced URL (AURL) enrichment extends our internal link analysis capabilities by using real-time machine learning and redirect tracing to generate alerts with specific threat verdicts and defanged links. AURL enrichment is enabled by default, but you can disable it and rely exclusively on the baseline link checking by toggling Settings > Configuration > Cortex Analytics > "Enable phishing analysis for SaaS”.
 

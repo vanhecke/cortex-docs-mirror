@@ -73,6 +73,8 @@ To set up an HTTP log collector to receive logs from an external source.
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>Each record cannot exceed 5 MB in size.</p></div>
 
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><h4><strong>Important: Troubleshoot JSON Payloads</strong></h4><p>If your logs are being dropped or ingestion fails, ensure your JSON is well-formed. Common issues include unescaped backslashes and control characters. For more information, see <a href="set-up-an-http-log-collector-to-receive-logs/json-formatting-and-character-escaping-self-help">JSON formatting and character escaping (self-help)</a>.</p></div>
+
     c. Review the possible success and failure code responses to your HTTP Post requests.
 
     The following table provides the various success and failure code responses to your HTTP Post requests, which can help you troubleshoot any problems with your HTTP Collector configuration.

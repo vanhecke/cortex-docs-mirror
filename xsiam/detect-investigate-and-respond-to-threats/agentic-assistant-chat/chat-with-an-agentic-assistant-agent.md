@@ -77,7 +77,7 @@ The agent receives only data that is already displayed to you. If your conversat
   * If you return to a case with a previous chat history, the chat and the associated context automatically load.
   * If no chat history exists for the case, the agent automatically opens a new chat.
 * If you are in the middle of a chat and switch to a different case, the Agentic Assistant asks if you want to start a new chat for the case you are viewing. If you begin a new chat and send a prompt, the case context for the new case is provided to the agent.
-* Shared conversations created by Agentic Response don't appear in your chat history, and the Agentic Assistant doesn't open them automatically when you view an issue or case. Open a shared conversation from the agent card on the Resolution tab of the issue or from the agent task in the case Resolution Center.&#x20;
+* Shared conversations created by Agentic Response don't appear in your chat history, and the Agentic Assistant doesn't open them automatically when you view an issue or case. Open a shared conversation from the agent card on the Resolution tab of the issue or from the agent task in the case Resolution Center.
 
 | User action                        | Context status                                                                                                                   |
 | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -91,7 +91,7 @@ The agent receives only data that is already displayed to you. If your conversat
 
 * **Navigate long responses**: If an agent's response is long, you can jump directly to the last line of the response by clicking the anchor icon.
 * **Start over**: Sometimes an investigation takes a new direction, or you want to pivot to a different task. You can always open a new conversation or start a new investigation path with a new agent whenever needed.
-* **Processing time**: While an agent is processing a prompt, you can type a new prompt, but you can submit it only after the previous prompt finishes processing. In a shared conversation that Agentic Response creates for an issue, you also can't submit a prompt while the agent is processing a prompt from another analyst. \
+* **Processing time**: While an agent is processing a prompt, you can type a new prompt, but you can submit it only after the previous prompt finishes processing. In a shared conversation that Agentic Response creates for an issue, you also can't submit a prompt while the agent is processing a prompt from another analyst.\
   \
   For complex actions, the system may indicate that it's taking some time. An action that runs for more than five minutes fails with a timeout error.
 
@@ -115,7 +115,7 @@ Cortex Agentic Assistant implements the following safeguards to ensure agent pla
 
 * Agents are designed to intelligently validate their proposed plans, ensuring that all necessary permissions are in place before any action is taken.
 * Cortex Agentic Assistant clarifies ambiguous prompt intentions and blocks requests that may be exploitative or harmful, for example, to perform a malicious operation.
-* Agents always require explicit approval for sensitive actions. When an automation rule triggers an agent through Agentic Response, Cortex XSIAM creates a shared conversation for the issue. In a shared conversation, any user with access to the issue and the **Interact with agents** permission  can approve or decline a sensitive action.&#x20;
+* Agents always require explicit approval for sensitive actions. When an automation rule triggers an agent through Agentic Response, Cortex XSIAM creates a shared conversation for the issue. In a shared conversation, any user with access to the issue and the **Interact with agents** permission can approve or decline a sensitive action.
 * Conversations that you start in the Agentic Assistant chat are private. Conversations that Agentic Response creates for an issue are shared, and analysts who can open the issue can view them. Cortex XSIAM records all actions that agents perform in the **agentix\_agents\_actions** dataset, including who initiated each action, which action was taken, the prompt that led to it, and when it ran. For actions in a run that an automation rule triggers, the user is recorded as **Agentic Response**.
 
 {% hint style="info" %}

@@ -70,12 +70,12 @@ Cortex XSIAM performs a live verification of each tenant's approval status again
 2.  Download the authentication template:
 
     * For onboarding Azure tenants and management groups, click one of the following:
-      *   **Download Terraform** to download a Terraform file and proceed to [Finalize onboarding by applying the Terraform template's configuration](../finalize-microsoft-azure-onboarding-by-executing-the-authentication-template#finalize-onboarding-by-applying-the-terraform-templates-configuration).
+      *   **Download Terraform** to download a Terraform file and proceed to [Finalize onboarding by applying the Terraform template's configuration](finalize-microsoft-azure-onboarding-by-executing-the-authentication-template).
 
           To onboard all subscriptions within a management group or tenant, our authentication template uses Azure Resource Management (ARM) templates internally. The ARM templates are encoded with base64 and located inside the `template_params.tfvars` file as the `policy_template` variable.
-      * **Azure Resource Manager** to download a `tar.gz` file and proceed to [Finalize onboarding of tenants and management groups by deploying the Microsoft Azure Resource Manager (ARM) template](../finalize-microsoft-azure-onboarding-by-executing-the-authentication-template#finalize-onboarding-of-tenants-and-management-groups-by-deploying-the-microsoft-azure-resource-manag).
+      * **Azure Resource Manager** to download a `tar.gz` file and proceed to [Finalize onboarding of tenants and management groups by deploying the Microsoft Azure Resource Manager (ARM) template](finalize-microsoft-azure-onboarding-by-executing-the-authentication-template).
     * For onboarding Azure subscriptions, click one of the following:
-      * Download Terraform to download a Terraform file and proceed to [Finalize onboarding by applying the Terraform template's configuration](../finalize-microsoft-azure-onboarding-by-executing-the-authentication-template#finalize-onboarding-by-applying-the-terraform-templates-configuration).
+      * Download Terraform to download a Terraform file and proceed to [Finalize onboarding by applying the Terraform template's configuration](finalize-microsoft-azure-onboarding-by-executing-the-authentication-template).
       * Azure Resource Manager to download a JSON file and proceed to [Finalize onboarding of subscriptions by deploying the Microsoft Azure Resource Manager (ARM) template](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/finalize-microsoft-azure-onboarding-by-executing-the-authentication-template#finalize-onboarding-of-subscriptions-by-deploying-the-microsoft-azure-resource-manager-arm-template).
 
     The authentication template is reusable and can be executed as many times as you want to create new cloud instances with the settings you defined in the Microsoft Azure onboarding wizard. The Terraform authentication template is valid for seven days from when it was created.

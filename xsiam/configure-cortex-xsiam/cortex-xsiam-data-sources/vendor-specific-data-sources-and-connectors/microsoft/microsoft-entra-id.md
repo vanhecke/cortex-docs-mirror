@@ -9,8 +9,8 @@ Monitor identity risks and secure identity configurations across your Microsoft 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
 * **Identity Posture:** Maintain visibility and control over Microsoft Entra ID identities, including users, groups, roles, and granular permissions. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
-* **Security Posture:** Detect, monitor and alert on settings of your Microsoft Entra ID tenant. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
-  * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your Microsoft Entra ID tenant. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+* **Security Posture:** Detect, monitor and alert on settings of your Microsoft Entra ID tenant. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
+  * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your Microsoft Entra ID tenant. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
 
 ### How to configure the Microsoft Entra ID data connector <a href="#how-to-configure-the-asana-connector" id="how-to-configure-the-asana-connector"></a>
 
@@ -76,7 +76,7 @@ Configure your application to enable access only to the Microsoft Graph API scop
 3. In the **Add Data Sources or Integrations** page, search for Microsoft Entra ID.
 4. Under **Recommended**, hover over the new Microsoft Entra ID integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Select Capabilities**, select Security Posture, Identity Posture, or both.
 7. Click **Next**.
 8. Under **Connection**, select the Service Principal option, then enter the Client ID, Client Secret, and Tenant ID.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

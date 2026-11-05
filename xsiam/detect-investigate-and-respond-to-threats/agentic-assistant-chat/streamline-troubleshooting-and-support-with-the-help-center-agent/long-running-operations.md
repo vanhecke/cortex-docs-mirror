@@ -13,7 +13,7 @@ Long-running operations allow the Help Center agent to perform in-depth diagnost
 
 ### Approval for long-running operations and estimated timeframe
 
-When the agent determines that a diagnostic check or log collection task requires extended time, it presents a detailed plan and prompts you for explicit approval before executing the operation.&#x20;
+When the agent determines that a diagnostic check or log collection task requires extended time, it presents a detailed plan and prompts you for explicit approval before executing the operation.
 
 ### Locked state
 
@@ -25,4 +25,4 @@ If you click **Stop**, the agent stops executing the long-running operation. If 
 
 ### Completion notifications
 
-When the agent completes the long-running operation or encounters an error, an automated email notification is sent containing a link back to the specific chat session.&#x20;
+When the agent completes the long-running operation or encounters an error, an automated email notification is sent containing a link back to the specific chat session.

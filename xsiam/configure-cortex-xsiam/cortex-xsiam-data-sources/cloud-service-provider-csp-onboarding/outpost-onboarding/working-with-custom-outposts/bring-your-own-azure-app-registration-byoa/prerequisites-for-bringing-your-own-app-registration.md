@@ -1,38 +1,42 @@
 ---
 description: >-
-  You can customize your own Azure outpost by bringing your own app (BYOA). This
-  page lists the prerequisites that must be met before customizing your outpost
-  in this way.
+  For Azure outposts with your own app registration (BYOA): confirm the
+  identities, tools, and permissions that you need before you create the app
+  registration.
 ---
 
-# Task 1: Meet the prerequisites for Azure BYOA outposts
+# Prerequisites for bringing your own app registration
 
-This page lists the prerequisites and permission requirements for deploying an Azure outpost in Bring Your Own App registration (BYOA) mode.
+{% hint style="info" %}
+**Note:** This topic applies only to Azure outposts where you turn on **Bring Your Own App Registration**. If Cortex creates the app registration for you, skip this topic.
+{% endhint %}
+
+This topic lists the prerequisites and permissions that you need to deploy an Azure outpost with your own app registration.
 
 Complete the checks below before you start the deployment procedure, whether you use the recommended shell script or the manual Azure portal path.
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Important:** Before you begin, ensure that you have Cortex XSIAM console access with the outpost creation entitlement.
 {% endhint %}
 
-## Step 1. Recognize the identities involved in BYOA outpost deployment
+## Step 1. Recognize the identities involved
 
-The following distinct identities are involved in BYOA deployment.
+The following identities are involved when you bring your own app registration.
 
-* **App Registration Creator**: The user that initially sets up the app registration and service principal (either by [running a script](the-shell-script-for-azure-app-registration) or [manually using the Azure portal](../task-2-create-the-app-registration-for-the-azure-byoa-outpost#manually-in-the-azure-portal)).\
+* **App Registration Creator**: The user that initially sets up the app registration and service principal (either by running a script or manually using the Azure portal).\
   \
-  Ensure the identity that runs the setup script or performs the manual Azure portal steps holds the `Application Developer` role (or higher) on the tenant.
+  Ensure the identity that runs the setup script or performs the manual Azure portal steps holds the `Application Developer` role (or higher) on the tenant. (either by [running a script](the-shell-script-for-azure-app-registration) or [manually using the Azure portal](../create-the-azure-app-registration#manually-in-the-azure-portal)).
 * **Terraform Runner Identity**: The Azure identity that deploys the outpost by executing `terraform apply`, and the same identity used for all future outpost upgrades. This can be either a user account (for example, an administrator signed in via `az login`) or a service principal that an authorized user impersonates. In either case, the identity must have the required permissions to create and manage the outpost's Azure resources.\
   \
   Ensure you have the object ID of the Terraform Runner Identity that executes `terraform apply`. You can retrieve the ID by running this command: `az ad sp show --id <client-id> --query id -o tsv`
 
 {% hint style="info" %}
-**Tip**: Confusing which permissions are needed by which identity is the most common cause of deployment failure.
+**Note:** Confusing which permissions are needed by which identity is the most common cause of deployment failure.
 {% endhint %}
 
 ## Step 2. Meet the tooling and account prerequisites
 
-Confirm that the tooling and account requirements below are in place before you start any BYOA deployment path.
+Confirm that the tooling and account requirements below are in place before you start.
 
 * **Azure CLI**: Version 2.x or later (for the recommended shell script approach), or Azure Portal access (for manual setup)
 * **Terraform**: Version specified in the outpost bundle
@@ -64,11 +68,11 @@ The following permissions are persistent and must remain in place for the life o
 | User Access Administrator (or Owner, which also includes Contributor) | Azure subscription              | Create role assignments between UAMIs and scanned resources                                                                            |
 
 {% hint style="info" %}
-**Note**: BYOA mode leverages a least-privilege security model by eliminating the need for tenant-level Microsoft Graph permissions. The Terraform runner service principal modifies the app registration and writes federated identity credentials strictly through direct object ownership. This ownership-based approach ensures secure resource isolation, keeping the app registration strictly scoped to its own environment so it does not read or enumerate other tenant applications. By relying on ownership rather than directory permissions, BYOA bypasses the need for tenant-level admin consent (such as `Application.ReadWrite.OwnedBy`), offering a highly secure alternative to the `Application.ReadWrite.All` permission used by standard outposts.
+**Note:** Bringing your own app registration uses a least-privilege security model by eliminating the need for tenant-level Microsoft Graph permissions. The Terraform runner service principal modifies the app registration and writes federated identity credentials strictly through direct object ownership. This ownership-based approach ensures secure resource isolation, keeping the app registration strictly scoped to its own environment so it does not read or enumerate other tenant applications. By relying on ownership rather than directory permissions, this approach bypasses the need for tenant-level admin consent (such as `Application.ReadWrite.OwnedBy`), offering a highly secure alternative to the `Application.ReadWrite.All` permission used by standard outposts.
 {% endhint %}
 
 ## What's next?
 
-If you encounter issues, review the [outpost troubleshooting topic](../../outpost-troubleshooting#bring-your-own-app-byoa-troubleshooting---azure).
+If you encounter issues, see [Custom outpost troubleshooting](../../custom-outpost-troubleshooting#bring-your-own-app-registration-byoa-troubleshooting).
 
-Proceed to [Task 2: Create the app registration for the Azure BYOA outpost](task-2-create-the-app-registration-for-the-azure-byoa-outpost).
+When you meet the prerequisites, [create the Azure app registration](create-the-azure-app-registration).

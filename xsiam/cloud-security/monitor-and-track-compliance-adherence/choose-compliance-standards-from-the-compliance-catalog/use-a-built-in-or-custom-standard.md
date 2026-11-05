@@ -35,7 +35,7 @@ To organize controls within a custom compliance standard, you establish categori
    3. **Labels** (optional)
 3. Click **Next.**
 4. ​Under **Select Controls**, click **Create and Assign New Controls** to save the standard, and open the interface to create a new control for that standard.
-5. The **Create New Control** wizard appears:&#x20;
+5. The **Create New Control** wizard appears:
 
 <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FTPqNsYqubJGMeIiClega%2FCompliance-Create-New-Standard.png?alt=media&#x26;token=b4e524aa-077e-4203-8737-e83782c48cb2" alt="The screenshot shows a pop-up window with parameters for creating a new standard." height="419" width="421"><figcaption></figcaption></figure>
 
@@ -46,7 +46,7 @@ To organize controls within a custom compliance standard, you establish categori
    4. **​Description** (optional): Provide a description.
    5. **Select custom standards**: Select one or more custom standards with which the control should be associated.
 7. Click **Create** or, if you’d like to create and assign another control, click **Create and Add Another**.
-8. Assign a custom detection rule to all newly created controls, as described in [#associate-a-custom-control-to-a-detection-rule](../use-a-built-in-or-custom-control#associate-a-custom-control-to-a-detection-rule "mention").&#x20;
+8. Assign a custom detection rule to all newly created controls, as described in [#associate-a-custom-control-to-a-detection-rule](../use-a-built-in-or-custom-control#associate-a-custom-control-to-a-detection-rule "mention").
 
 ## Manage existing custom standards
 

@@ -4,7 +4,7 @@ description: Use Microsoft 365 Copilot data with Cortex XSIAM.
 
 # Microsoft 365 Copilot
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
@@ -14,9 +14,9 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 {% hint style="info" %}
 * To access M365 Copilot and start building custom agents, your organization must have a Microsoft 365 Copilot license.
-* To manage Microsoft 365 Copilot agents and settings, your account must be assigned an appropriate administrative role in Microsoft Entra ID. You can verify your current access level by viewing the agent list. Microsoft recommends using the AI Administrator role. This is a dedicated persona designed specifically for managing Copilot features and agent governance without granting unnecessary access to other parts of your system. \
+* To manage Microsoft 365 Copilot agents and settings, your account must be assigned an appropriate administrative role in Microsoft Entra ID. You can verify your current access level by viewing the agent list. Microsoft recommends using the AI Administrator role. This is a dedicated persona designed specifically for managing Copilot features and agent governance without granting unnecessary access to other parts of your system.\
   \
-  The Global Reader role provides "view-only" access, allowing you to see agent status and availability without the ability to make changes or upload new packages. If you encounter permission errors or need role elevation, contact your organization's IT department to request assignment of the AI Administrator or Global Reader role.&#x20;
+  The Global Reader role provides "view-only" access, allowing you to see agent status and availability without the ability to make changes or upload new packages. If you encounter permission errors or need role elevation, contact your organization's IT department to request assignment of the AI Administrator or Global Reader role.
 * Under Settings, select **Active** for assignment type and **Permanently assigned** for assignment duration. Add a justification for your settings and **Assign**.
 {% endhint %}
 
@@ -87,7 +87,7 @@ Ensure you have the Microsoft Authenticator app installed on your mobile device.
 3. In the **Add Data Sources or Integrations** page, search for Microsoft 365 Copilot.
 4. Under **Recommended**, hover over the new Microsoft 365 Copilot integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Select Security Posture under **Select Capabilities**.
 7. Click **Next**.
 8. Under **Connection**, enter your Instance URL, Admin Account Credentials, and provide the Secret Key (OATH TOTP Secret).
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

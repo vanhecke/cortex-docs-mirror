@@ -4,93 +4,93 @@ description: Cortex XSIAM integration command design, arguments, and outputs.
 
 # Integration commands
 
-In addition to fetching incidents or indicators, your integration can map product APIs in commands that you want to expose to Cortex XSIAM.
+Alongside issue and indicator fetching, integrations can expose product APIs as Cortex XSIAM commands.
 
-Every command takes inputs (arguments) and returns outputs.
+Every command accepts inputs, called arguments, and returns outputs.
 
-Command names follow a naming convention that makes it easy for users to understand their function: `!vendor-object-action`. Use [kebab-case](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841) for command names. For example, a command of an integration from vendor HelloWorld that performs an update action of an object of type issue should be named: `!helloworld-alert-update`.
+Use the naming convention `!vendor-object-action` for command names. Use [kebab-case](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841). For example, a HelloWorld command that updates an issue is named `!helloworld-alert-update`.
 
-Integration commands are used in two ways in Cortex XSIAM:
+Integration commands are used in the following ways in Cortex XSIAM:
 
-* Playbooks - integration commands can be used for playbook tasks.
-* CLI - users can manually run commands within an incident using the Cortex XSIAM CLI by typing `!commandname` and specifying the arguments.
+* **Playbooks:** Use integration commands in playbook tasks.
+* **Command-line interface (CLI):** Run commands manually in an issue from the War Room by entering `!commandname` and its arguments.
 
-Customers typically use a combination of both methods. They use commands to automate processes through playbooks. When they are conducting manual investigations, they run commands from the CLI to analyze the data.
+Users typically combine both methods. Use playbooks to automate processes. Use the CLI to investigate data manually.
 
-It is important to understand how arguments and outputs work in Cortex XSIAM and to understand design best practices.
+Design command arguments and outputs carefully. Follow the practices on this page.
 
 ### Cortex XSIAM integration command design
 
-Commands should ideally run a single API call to your product. This simplifies the handling of conditions where some calls fail, and others succeed. Whenever possible, such logic should be implemented in playbooks rather than in integrations.
+Each command should ideally make one API call to the product. This approach simplifies partial failures. Implement multi-step logic in playbooks when possible.
 
-Verify that commands run quickly and are non-blocking. A command should never take more than 2 to 3 seconds to run and return the information, or it can have significant performance impacts in Cortex XSIAM.
+Ensure commands are fast and non-blocking. Commands should return within two to three seconds. Longer execution can affect Cortex XSIAM performance.
 
 {% hint style="warning" %}
 **Important**
 
-Do not use sleep() in your code. If you have commands that need to run for longer periods of time, there are two options:
+Do not use sleep() in your code. For commands that take longer to run, use one of these options:
 
 * Make the commands asynchronous and implement a [generic polling](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/AEIjuYE3RXcIfmuQnBbm/) mechanism, as used in the [HelloWorld](https://github.com/demisto/content/blob/master/Packs/HelloWorld/Integrations/HelloWorld/HelloWorld.py) integration. For example, if you need to run a search across your endpoints, instead of a single command that waits until the search is completed, you should implement three separate commands.
   * A command that triggers the search and returns a job ID immediately as output. For example, `!helloworld-start-scan`.
   * A command that checks the status of the job, taking the job ID as input. For example, `!helloworld-scan-status`.
   * A command that retrieves the results of a job when it's complete, taking the job ID as input. For example, `!helloworld-scan-results`.
-* Use long-running[ containers](../advanced-topics/long-running-containers). This is suitable for services that need to keep a connection open for a long time or need to open a listening TCP port. For example, Slack.
+* Use [long-running containers](../advanced-topics/long-running-containers) for services that require persistent connections or listening TCP ports, such as Slack.
 {% endhint %}
 
-In some cases, you want to build commands that perform generic, well-known actions that are common across several use cases. For example, reputation commands that return enrichment and reputation information about indicators, such as IPs. For those scenarios, we have standardized ways to define command names, inputs and outputs that make interoperability easier. For more information, see [Generic commands](generic-commands) and [DBotScore](reputation-and-dbot-score).
+Some commands perform common actions across several use cases. For example, reputation commands return enrichment and reputation data for indicators such as IP addresses. Use the standardized names, inputs, and outputs for these commands. See [Generic commands](generic-commands) and [DBotScore](reputation-and-dbot-score).
 
 ### Cortex XSIAM integration command arguments
 
-Arguments are the inputs of your integration commands. They can be mandatory or optional, and can have default and predefined values. For more information, see the commands section of the [Metadata YAML file](../components/integration-metadata-yaml-file) documentation.
+Arguments are command inputs. They can be mandatory or optional, with default or predefined values. For details, see [Metadata YAML file](../components/integration-metadata-yaml-file).
 
 Command arguments should be named using [snake\_case](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841).
 
-When you design commands and their inputs, keep in mind how they are invoked. If a user, either manually or through a playbook, has to provide an input, where do they get that input data from? Is it an input they are likely to know? Or the output of another command?
+Consider how users invoke each command. When a user or playbook provides an input, ensure its value is easy to obtain. The value should be familiar to the user or come from another command's output.
 
-We recommend making the argument values consistent with what the user needs to provide in the user interface of the original product you are integrating with, not necessarily with what the API requires. For example, if in the product UI you have three options for an argument: `Low`, `Medium` and `High`, but the product API takes corresponding numbers (`1`, `2` and `3`), then your integration's command argument should support `Low`, `Medium` and `High` and you should convert the argument values to numbers in your integration code. The user experience of the integration should be consistent with what the user is already familiar with.
+Match argument values to the product user interface, not necessarily its API. For example, if the product uses `Low`, `Medium`, and `High`, but its API expects `1`, `2`, and `3`, accept the labels and convert them in the integration. This keeps the integration familiar to users.
 
-Another important design rule is to avoid having the SOC analyst waste time and focus by switching across multiple consoles to retrieve data from many different places. If they need to provide an input value in a command, there should be a way to get that information from within Cortex XSIAM.
+Avoid requiring security operations center (SOC) analysts to switch consoles for input values. Provide a way to retrieve required data from Cortex XSIAM.
 
-For example, imagine that you are designing a command that modifies an existing firewall policy. For simplicity, assume you have only two arguments: the ID of the policy and the action (allow or deny). The latter argument is obvious: depending on what the user wants to do, they will set the value to allow or deny (you can set predefined values so the user can only choose between these two options). But what about the ID of the policy? It may not be something that they know. They may know the policy name, but you don't want them to switch context and log in to a different console to find the ID that corresponds to the name. In this case, design your integration to include a command that returns a list of all policies and shows their IDs, or allows the user to retrieve the ID from the name, so that the user doesn't have to switch consoles.
+For example, a firewall-policy command might accept a policy ID and an allow-or-deny action. Set predefined action values. Users might know a policy name but not its ID. Provide another command that lists policies and IDs, or retrieves an ID from a name. This lets users stay in Cortex XSIAM.
 
 ### Cortex XSIAM integration command outputs
 
-Every automation script and integration command returns several types of outputs:
+Every automation script and integration command can return these output types:
 
 *   Human readable
 
-    Human-readable output is shown to the user in the War Room and is typically formatted in a way that is understandable by the SOC analyst. The human-readable data is usually a subset of the entire information returned by your command. In most cases, you show the most relevant data that is also present in the user interface of the product you are integrating with. The ordering is important; display the most relevant fields (and the ones the user is most familiar with) in the leftmost columns.
+    Human-readable output appears in the War Room. Show the subset of data most useful to the SOC analyst. Use the same familiar fields as the product interface. Put the most relevant fields in the leftmost columns.
 *   Context data
 
-    Outputs are also saved in a structured format (JSON-backed) within an incident, so they can be retrieved later and used as inputs of other tasks (either within playbooks or from the CLI).
+    Outputs are also stored as structured, JSON-backed data in an incident. Other playbook tasks and CLI commands can use this data as input.
 
-    The context stores the results from every integration command and every automation script that is run. Whether you run an integration command from the CLI or from a playbook task, the output result is stored in the JSON context in the incident or the playground. When you run a command such as `!whois query="cnn.com"` the data is returned and the results are stored in the context.
-* Additional outputs such as images or files.
+    The context stores results from every integration command and automation script. Whether a command runs from the CLI or a playbook task, its result is stored in the issue or playground context. For example, `!whois query="cnn.com"` returns data and stores the result in the context.
+* Additional outputs, such as images or files.
 
-When you design your outputs, the data must be properly formatted for both human consumption and machine consumption. The following are best practices for outputs:
+Format outputs for both people and machines. Follow these practices:
 
-* Keep human-readable information to the reasonable minimum. Remove data that is not relevant to a human analyst and present the remaining data in an orderly manner. We recommend using tableToMarkdown() to automatically format lists into tables. The tableToMarkdown() function also supports arguments that allow you to filter and order columns and improve the formatting of the column headers.
+* Keep human-readable data concise. Remove data that is not useful to analysts. Present the remaining data clearly. Use `tableToMarkdown()` to format lists as tables, filter and order columns, and improve column headers.
 * Keep context data organized:
-  * Return data using a prefix, such as `VendorName.Entitytype`. For example, if your Pack is called `HelloWorld` and you are returning a list of hosts, the prefix of the output should be `HelloWorld.Host`.
-  * Use the [CommandResults](python-code-conventions) class to return data to make sure it's properly formatted, and use the `outputs_key_field` parameter to identify the primary keys.
-  * Adhere to the [Standard Context](context-standards).
+  * Use a prefix such as `VendorName.Entitytype`. For example, a `HelloWorld` Pack returning hosts uses `HelloWorld.Host`.
+  * Use [CommandResults](python-code-conventions) to return formatted data. Use `outputs_key_field` to identify primary keys.
+  * Follow [Standard Context](context-standards).
 
 More information is available about [context and outputs](context-and-outputs).
 
-If you are returning files, it's important to understand the difference between `Files` and `InfoFiles`, as you should specify the right return type in your command output:
+When returning files, use the correct output type:
 
-* `Files` are potentially malicious files (i.e. attachments from potential phishing emails) that should be treated as such. They are automatically enriched (by checking their reputation against configured threat intel sources) and detonated in sandboxes. For more information, see the **File** section of the [Mandatory context standards](../context-standards#UUID-57b3a4f0-fd98-9b0f-af6e-aa954c13889d) topic.
-* `InfoFiles` are not malicious by definitions. They can be reports, CSVs, and other artifacts that your API returns. They are not automatically enriched and detonated. For more information, see the **InfoFile** section of the [Mandatory context standards](../context-standards#UUID-57b3a4f0-fd98-9b0f-af6e-aa954c13889d) topic.
+* `Files` are potentially malicious files, such as possible phishing attachments. Cortex XSIAM automatically enriches them using configured threat-intelligence sources and detonates them in sandboxes. See [Mandatory context standards](../context-standards#UUID-57b3a4f0-fd98-9b0f-af6e-aa954c13889d).
+* `InfoFiles` are non-malicious files, such as reports, CSV files, and other API artifacts. Cortex XSIAM does not automatically enrich or detonate them. See [Mandatory context standards](../context-standards#UUID-57b3a4f0-fd98-9b0f-af6e-aa954c13889d).
 
 ### Built-in Cortex XSIAM filters and commands
 
-Use the following built-in elements to facilitate your investigation and response.
+Use these built-in elements to support investigation and response.
 
 <details>
 
 <summary>getEntries filter</summary>
 
-When building a script, you can fetch entries from an incident. If you do not specify the incident ID number, the script fetches from the current incident. You can create a filter to limit the search results.
+Use this filter to fetch issue entries in a script. If you omit the issue ID, the script uses the current issue. Add filters to limit results.
 
 | Filter          | Description                                                                                                                                                                                                    |
 | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -202,13 +202,13 @@ Response
 
 <summary>taskComplete command</summary>
 
-Use this command to mark a playbook task as completed. For example, you might need to include the `taskComplete` command in a SLA breach script, to close a task and force the playbook to continue running after the SLA has been breached. You can also use the `taskComplete` command to add an action button in an incident layout, that can be used to mark a specific playbook task as complete.
+Use this command to mark a playbook task as complete. For example, include `taskComplete` in a service-level agreement (SLA) breach script. This closes the task and lets the playbook continue. You can also add it as an issue-layout action button for a specific task.
 
 | Argument         | Description                                                                                                                                                                                                                               |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | id               | Specify the task ID or tag to complete.                                                                                                                                                                                                   |
 | parentPlaybookID | Parent playbook task ID, limits task identification by tags to this sub-playbook only.                                                                                                                                                    |
-| incdientId       | Incident ID this task belongs to. Defaults to current incident.                                                                                                                                                                           |
+| incdientId       | Incident ID this task belongs to. Defaults to the current issue.                                                                                                                                                                          |
 | comment          | Task completion comment.                                                                                                                                                                                                                  |
 | input            | Conditional task completion selection.                                                                                                                                                                                                    |
 | allowSkipped     | Allow performing actions on skipped tasks (default is Yes).                                                                                                                                                                               |
@@ -221,10 +221,12 @@ Use this command to mark a playbook task as completed. For example, you might ne
 
 <summary>reopenInvestigation command</summary>
 
-Use this command to reopen a closed incident. For example, you can use the `reopenInvestigation` command to add an action button in the incident layout that can reopen a closed incident and take a specific action, such as rerunning the incident's playbook. You can also include the `reopenInvestigation` command in a loop in a script to reopen multiple incidents.
+Use this command to reopen a closed issue. Add `reopenInvestigation` as an issue-layout action button to reopen an issue and take an action, such as rerunning its playbook. You can also use it in a script loop to reopen multiple issues.
 
-| Argument | Description                                                                                |
-| -------- | ------------------------------------------------------------------------------------------ |
-| id       | Which incident to reopen. If no incident ID is provided, the current incident is reopened. |
+| Argument | Description                                                                |
+| -------- | -------------------------------------------------------------------------- |
+| id       | Which case to reopen. If no ID is provided, the current issue is reopened. |
+
+
 
 </details>

@@ -74,7 +74,7 @@ The following tables list the key fields for the datasets supporting monitoring 
 
 <details>
 
-<summary><code>playbook_runs</code>  dataset</summary>
+<summary><code>playbook_runs</code> dataset</summary>
 
 These fields provide summary details of the playbook run.
 
@@ -111,13 +111,11 @@ These fields provide summary details of the playbook run.
 | `playbook_state`          | Currently not used.                                                                                                                                      |
 | `playbook_priority`       | The priority of the playbook execution. Higher playbook priorities are executed before lower playbook priorities. Configured on the automation rule.     |
 
-
-
 </details>
 
 <details>
 
-<summary><code>playbook_tasks</code>  dataset</summary>
+<summary><code>playbook_tasks</code> dataset</summary>
 
 These fields provide details of what happened in each playbook task.
 
@@ -163,13 +161,11 @@ These fields provide details of what happened in each playbook task.
 | `errors`                          | A list of all the error messages from the task.                                                                                                                       |
 | `is_sub_section`                  | Whether a task is a sub-section.                                                                                                                                      |
 
-
-
 </details>
 
 <details>
 
-<summary><code>scripts_and_commands_metrics</code>  dataset</summary>
+<summary><code>scripts_and_commands_metrics</code> dataset</summary>
 
 These fields provide details of every command and script execution across the platform, including those triggered by playbook tasks, automation rules, jobs, and the Playground, to provide granular visibility into execution status, duration, and trigger sources.
 
@@ -192,8 +188,6 @@ These fields provide details of every command and script execution across the pl
 | `errors`            | List or collection of multiple errors, if applicable.                           |
 | `trigger_by_type`   | The type of trigger, such as playbook, automation rule, playground, job, agent. |
 | `trigger_by_name`   | The specific source (playbook name, job ID, automation rule ID, agent name).    |
-
-
 
 </details>
 

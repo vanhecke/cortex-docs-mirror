@@ -6,4 +6,4 @@ Use this section to:
 
 * [Start with the overview](functions/index)
 * [Scan the full function index](functions/functions-list)
-* [Jump to JSON functions](functions/json_functions_reference)
+* [Jump to JSON functions](functions/xql-json-functions-reference)

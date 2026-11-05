@@ -4,21 +4,21 @@ description: Cortex XSIAM guidance for running integrations and scripts with Doc
 
 # Using Docker
 
-Docker is a tool used by developers to package together dependencies into an image. Docker enables you to run Python scripts and integrations in a controlled environment, isolated from the server. By packaging libraries and dependencies together, a consistent environment is maintained. You are not required to run **pip install** to install all the required packages to use your integration. They are part of an image and the image contains all of the libraries you need. See the [Docker site](https://docs.docker.com/) for more information.
+Docker packages application dependencies into an image. It lets you run Python scripts and integrations in a controlled environment, isolated from the server. Images include the required libraries, so you do not need to run `pip install` for an integration. See the [Docker documentation](https://docs.docker.com/) for details.
 
 ### Configure Docker for Cortex XSIAM scripts and integrations
 
-When creating a script within the Cortex XSIAM IDE, you can specify the Docker image to use, within the script settings. If you don't specify a Docker image, a default Docker image using Python 3.9 is used.
+When creating a script in the Cortex XSIAM IDE, specify the Docker image in the script settings. If you do not specify an image, Cortex XSIAM uses the default Python 3.9 image.
 
-The selected Docker image is configured in the script/integration YAML file under the `dockerimage` key. See [Integration metadata YAML file](../components/integration-metadata-yaml-file).
+The script or integration YAML file stores the selected image under `dockerimage`. See [Integration metadata YAML file](../components/integration-metadata-yaml-file).
 
 ### Automatically update Docker images with pull requests
 
-Every integration/script that utilizes either `demisto/python` or `demisto/python3` Docker images is updated automatically whenever a newer tag is available. This happens via an automatic recurring job that updates the Docker image of the content item by a pull request in the content Git repository. The pack is then distributed in Marketplace.
+Integrations and scripts that use `demisto/python` or `demisto/python3` update automatically when a newer tag is available. A recurring job opens a pull request in the content repository to update the image. The Pack is then distributed through Marketplace.
 
 ### Enable or disable Docker image updates
 
-If your integration/script does not use either `demisto/python` or `demisto/python3` Docker images, you can still update it automatically by adding the `autoUpdateDockerImagekey` to the YAML file. For example, the following will update the integration `MyIntegration` docker image:
+If an integration or script does not use `demisto/python` or `demisto/python3`, enable automatic updates by adding `autoUpdateDockerImage` to its YAML file. The following example enables updates for `MyIntegration`:
 
 ```yaml
 commonfields:
@@ -31,7 +31,7 @@ script:
 autoUpdateDockerImage: true
 ```
 
-If your integration/script uses either `demisto/python` or `demisto/python3` Docker images and you don't want to automatically update it, you can set the `autoUpdateDockerImage` field to false.
+If an integration or script uses `demisto/python` or `demisto/python3` and should not update automatically, set `autoUpdateDockerImage` to `false`.
 
 ```yaml
 autoUpdateDockerImage: false
@@ -39,26 +39,28 @@ autoUpdateDockerImage: false
 
 ### Docker images
 
-Palo Alto Networks maintains a large repository of Docker images. All Docker images are available via [DockerHub under the Demisto organization](https://hub.docker.com/u/demisto/). The Docker image creation process is managed via [Dockerfiles repository](https://github.com/demisto/dockerfiles). Before trying to create a new Docker image, check if there is one available already. You can search [https://github.com/demisto/dockerfiles-info/blob/master/used\_packages.csv](https://github.com/demisto/dockerfiles-info/blob/master/used_packages.csv) which is updated nightly with image metadata and the `os/python` packages used in the images. To create a custom Docker image to use in your integration or script, follow the [Contributing](https://github.com/demisto/dockerfiles?tab=readme-ov-file#contributing) section.
+Palo Alto Networks maintains Docker images in the [Demisto Docker Hub organization](https://hub.docker.com/u/demisto/). The [Dockerfiles repository](https://github.com/demisto/dockerfiles) manages image creation.
+
+Before creating an image, check whether one already exists. Search the nightly updated [used packages list](https://github.com/demisto/dockerfiles-info/blob/master/used_packages.csv) for image metadata and installed `os/python` packages. To create a custom image for an integration or script, follow [Contributing](https://github.com/demisto/dockerfiles?tab=readme-ov-file#contributing).
 
 {% hint style="warning" %}
 **Important**
 
-For security reasons, we cannot accept images that are not part of the Docker hub Palo Alto Networks organization.
+For security reasons, only images in the Palo Alto Networks Docker Hub organization are accepted.
 {% endhint %}
 
 ### Docker package requirements
 
-Considerations when choosing a package to be used in an integration:
+Before using a package in an integration, consider:
 
 * Does the package have known security issues?
 * Is the package licensed? If so, what type of license is being used?
 
-You must perform due diligence on packages you choose to use. This includes verifying the package name is correct. For example, in the past, [scans of PyPI](https://bertusk.medium.com/detecting-cyber-attacks-in-the-python-package-index-pypi-61ab2b585c67) resulted in the detection of 11 "typo-squatted" packages which were found to be malicious.
+Evaluate every package carefully, including its exact name. For example, [PyPI scans](https://bertusk.medium.com/detecting-cyber-attacks-in-the-python-package-index-pypi-61ab2b585c67) identified 11 malicious typo-squatted packages.
 
 ### Docker image licensing
 
-The Cortex XSIAM content repository is produced with an MIT (Massachusetts Institute of Technology) license, which means that we use only packages that have a license compatible with the MIT license. As a rule, we only use `permissive` licenses. For a complete list of OSS licenses and their types, see: [https://en.wikipedia.org/wiki/Comparison\_of\_free\_and\_open-source\_software\_licenses](https://en.wikipedia.org/wiki/Comparison_of_free_and_open-source_software_licenses).
+The Cortex XSIAM content repository uses the MIT (Massachusetts Institute of Technology) license. Use packages with licenses compatible with MIT. As a rule, use only `permissive` licenses. For a complete list of open-source software (OSS) license types, see [Comparison of free and open-source software licenses](https://en.wikipedia.org/wiki/Comparison_of_free_and_open-source_software_licenses).
 
 {% hint style="info" %}
 Other licenses may be permitted with specific approval.
@@ -66,4 +68,4 @@ Other licenses may be permitted with specific approval.
 
 ### Add Dockerfiles to the Dockerfiles repository
 
-In most cases, if your integration is for public release, you need to push Docker files into the `dockerfiles` repository [located here](https://github.com/demisto/dockerfiles). Pushing into this repository adds the image (after an approval process) to the Docker Hub Palo Alto Networks organization. See the [README.md](https://github.com/demisto/dockerfiles/blob/master/README.md) for details.
+For most public integrations, add Dockerfiles to the [`dockerfiles` repository](https://github.com/demisto/dockerfiles). After approval, the image is added to the Palo Alto Networks Docker Hub organization. See the [repository README](https://github.com/demisto/dockerfiles/blob/master/README.md) for details.

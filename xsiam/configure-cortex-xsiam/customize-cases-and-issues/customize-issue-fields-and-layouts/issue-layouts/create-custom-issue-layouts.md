@@ -10,9 +10,15 @@ Custom issue layouts let you choose the specific fields and buttons that are dis
 
 You can import a custom issue layout by clicking **Import** and uploading the JSON file. You can also modify or task actions on an existing layout existing layout by right-clicking the layout in the layout table.
 
-<details>
+To control when and to whom a custom tab is shown, select **Display settings** from the tab settings. In the display settings, you can:
 
-<summary>Create a custom issue layout in Cortex XSIAM</summary>
+* Hide the tab or show empty fields. Empty fields are hidden by default.
+* Restrict the tab to specific users and user groups.
+* Add display filters so the tab appears only for cases that match conditions you define.
+
+You can also add display filters to individual fields. For details, see [Restrict and filter layout tabs and fields](../../customize-case-fields-and-layouts/case-layouts/restrict-and-filter-layout-tabs-and-fields).
+
+### Create a custom issue layout in Cortex XSIAM
 
 1. Go to **Settings** → **Configurations** → **Object Setup** → **Issues** → **Layouts** → **New Layout**.
 2. Enter a name for the layout.
@@ -20,7 +26,7 @@ You can import a custom issue layout by clicking **Import** and uploading the JS
 
     The **Issue Info** tab and any new tabs you create can be renamed, hidden, duplicated, or deleted. Hover over the tab name and click the settings button to see the available options. You cannot edit or delete the **War Room** and **Work Plan** tabs in the issue layout, but you can hide them by clicking the settings button, and selecting **Hide tab**.
 
-    By default, empty fields within the tab are hidden in the issue layout. To show empty fields, hover over the tab name, click the settings button, and select **Show empty fields**.
+    To control when and to whom a tab is shown, click the settings button and select **Display settings**. You can hide the tab, show empty fields (hidden by default), restrict the tab to specific users and user groups, and add display filters based on issue field values. For details, see [Restrict and filter layout tabs and fields](../../customize-case-fields-and-layouts/case-layouts/restrict-and-filter-layout-tabs-and-fields).
 4.  Add new sections to the **Issue Info** tab, or click **+New tab**.
 
     To add a new section, from the **Sections** tab of the **Library** drag a **New Section** into a tab. You can also add the predefined sections, such as **Malicious or Suspicious Indicators** and **War Room Entries**.
@@ -35,7 +41,7 @@ You can import a custom issue layout by clicking **Import** and uploading the JS
     The **General Purpose Dynamic Section** enables you to configure a section that displays the results of a script. Only scripts to which you have added the **`dynamic-section`** tag appear in the dropdown list. You can use the **General Purpose Dynamic Section** to display widgets, text, markdown, or HTML. For an example of how to add a widget with this section, see [Add a custom widget to an issue layout](add-a-custom-widget-to-an-issue-layout).
 6.  Add custom or out-of-the-box issue fields to the layout.
 
-    From the **Fields and Buttons** tab of the **Library**, drag fields into sections of the layout.
+    From the **Fields and Buttons** tab of the **Library**, drag fields into sections of the layout. To show a field only when conditions are met, select the field, click **More actions** (⋮), and select **Display filters**. For details, see [Restrict and filter layout tabs and fields](../../customize-case-fields-and-layouts/case-layouts/restrict-and-filter-layout-tabs-and-fields).
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Limit the number of issue fields to 50 in each section. You can create additional sections as needed.</p></div>
 7.  Add buttons to the layout.
@@ -51,14 +57,12 @@ You can import a custom issue layout by clicking **Import** and uploading the JS
         <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>The script that runs when an action button is clicked accepts only mandatory arguments through the pop up window and does not provide an option for any non-mandatory arguments to be filled in when the button is clicked. We recommend using a wrapper script to collect and validate arguments in scenarios where there can be a combination of mandatory and non-mandatory arguments for a button.</p></div>
 8. Save the layout.
 
-</details>
-
-<details>
-
-<summary>Export issue layouts in Cortex XSIAM</summary>
+### Export issue layouts in Cortex XSIAM
 
 You can export custom issue layouts and duplicates of system issue layouts
 
 To export a single issue layout, right-click on the layout in the layouts table, and select **Export**. To export all custom issue layouts and duplicates of system issue layouts in a single JSON file, click the **Export All** button above the layouts table.
 
-</details>
+{% hint style="info" %}
+Tab visibility permissions and display filters aren't included when you export a layout. After you import the layout, set them again. The **Hide tab** and **Show empty fields** settings are exported.
+{% endhint %}

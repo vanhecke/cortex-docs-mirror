@@ -16,7 +16,7 @@ XTI indicators are observables, structured representations of stateful propertie
 
 XTI currently supports the following indicator types:
 
-* Domains&#x20;
+* Domains
 * File hashes (SHA-256 only)
 * IP addresses (IPv4 only)
 * URLs
@@ -38,13 +38,13 @@ Indicators are assigned the following verdicts:
 * Suspicious
 * Malicious
 
-Users can modify the verdict.&#x20;
+Users can modify the verdict.
 
 When multiple sources with the same reliability score return different verdicts for the indicator, XTI uses the most severe verdict. When the most reliable source returns an Unknown verdict, the verdict from the second most reliable source is used. If a user changes the verdict, the user-created verdict is used.
 
 #### Review indicator verdict
 
-You can review all the contributing verdicts from different sources. To do this:&#x20;
+You can review all the contributing verdicts from different sources. To do this:
 
 1. Navigate to the side pane of the specific indicator.
 2. Position the cursor over the Verdict field until the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fn6aFErGoOMUv9ApHYlck%2FScreenshot%202026-10-29%20at%202.11.12%E2%80%AFPM.png?alt=media\&token=b0f7e107-ce17-41f1-904f-788242af8925) tooltip appears next to it.
@@ -58,8 +58,6 @@ You can review all the contributing verdicts from different sources. To do this:
 There are three primary sources for adding indicators to the XTI Indicators dataset:
 
 <table data-header-hidden><thead><tr><th width="283.95703125">Source</th><th>Description</th></tr></thead><tbody><tr><td><strong>Source</strong></td><td><strong>Description</strong></td></tr><tr><td>Unit 42 first-party data ingestion</td><td><p>First-party indicators are powered by high-fidelity Unit 42 data and are sourced from the entire Palo Alto Networks product suite.</p><p>Unit 42 indicators are added through periodic feed ingestion every 24 hours.</p></td></tr><tr><td>Automated extraction</td><td><p>Potential indicators are automatically extracted from Issue objects, enriched with Unit 42 and third-party intelligence, and added to the XTI Indicators dataset.</p><p>Indicators extracted from issues are added in near real-time as issues are processed.</p></td></tr><tr><td>Third party intelligence integration</td><td><p>Third-party indicators are sourced from external marketplace integrations.</p><p>XTI performs aggregation and normalization, seamlessly merging third party intelligence alongside Unit 42 data, extracted indicators, and user-created indicators, applying unified lifecycle controls and aggregation logic.</p></td></tr><tr><td>User creation</td><td>Users can manually create or import indicators, adding them to the XTI Indicators dataset.</td></tr></tbody></table>
-
-
 
 ## Indicator lifecycle
 

@@ -18,7 +18,7 @@ Before you enable ADS, make sure that you have the following:
   * [Microsoft Azure ADS permissions](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions#agentless-disk-scanning-a-ds)
   * [GCP ADS permissions](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions#agentless-disk-scanning)
   * [OCI ADS permissions](../../../configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions#a-ds)
-  * [Alibaba Cloud provider permissions](../../configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions)&#x20;
+  * [Alibaba Cloud provider permissions](../../configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions)
 * For **Outpost Scan** on AWS, Azure or GCP, an [outpost](../../configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding) that is connected to your tenant.
 
 ### How to enable ADS on a new cloud account
@@ -41,4 +41,3 @@ After the cloud instance and the **Agentless Disk Scanning** capability show the
 
 * Review the findings. See [View ADS findings for a VM](view-scan-findings-for-a-vm).
 * If ADS shows an error, see [Troubleshoot errors on cloud instances](../../configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/troubleshoot-errors-on-cloud-instances).
-

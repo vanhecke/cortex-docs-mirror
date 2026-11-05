@@ -38,30 +38,30 @@ If you determine you do need outpost scanning, consider the following difference
 
 This section presents outpost-related concepts and a high-level overview of how outposts perform scanning on your resources and data without putting them at risk. For a deeper understanding, contact your Palo Alto Networks representative.
 
-| Concept                                                 | Description                                                                                                                                                                                                                                          |
-| ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Trust model                                             | Cortex XSIAM interacts with your environment via dedicated IAM roles within the outpost. This establishes a secure trust relationship that adheres to the principle of least privilege.                                                              |
-| Data security and residency                             | Outposts utilize a regionally symmetric architecture, processing data locally within the same cloud region and provider where it resides. Only metadata is ever sent back to Cortex XSIAM.                                                           |
-| Scan operations                                         | Scanning is performed by task-specific, ephemeral VMs built from hardened and continuously patched images. These instances are automatically terminated and all temporary resources are purged immediately after a scan completes.                   |
-| Secure orchestration storage (such as buckets)          | Scanner VMs operate in isolated private subnets without direct internet or Cortex XSIAM access. They communicate exclusively through encrypted, cloud-native storage used for operational data and scan results, never raw customer data.            |
-| Temporary processing storage (such as artifact buckets) | For specific scans where direct data sharing is restricted, data is temporarily placed in encrypted regional storage for analysis. Cortex XSIAM has no read permissions on this storage, and all data is deleted immediately after the job finishes. |
-| Scanner isolation                                       | Each scanner VM is purpose-built with a strictly defined set of permissions and network access tailored to its specific job. This ensures complete compartmentalization between different scan types.                                                |
-| Data encryption                                         | Security is enforced through universal encryption at rest and in transit. Advanced egress filtering locks down external traffic to verified destinations, and secrets are managed via your own cloud-native secret management service.               |
+| Concept                                                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| ------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Trust model                                             | Cortex XSIAM interacts with your environment via dedicated IAM roles within the outpost. This establishes a secure trust relationship that adheres to the principle of least privilege.                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Data security and residency                             | Outposts utilize a regionally symmetric architecture, processing data locally within the same cloud region and provider where it resides. Only metadata is ever sent back to Cortex XSIAM.                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Scan operations                                         | Scanning is performed by task-specific, ephemeral VMs built from hardened and continuously patched images. These instances are automatically terminated and all temporary resources are purged immediately after a scan completes.                                                                                                                                                                                                                                                                                                                                                              |
+| Secure orchestration storage (such as buckets)          | Scanner VMs operate in isolated private subnets without direct internet or Cortex XSIAM access. They communicate exclusively through encrypted, cloud-native storage used for operational data and scan results, never raw customer data.                                                                                                                                                                                                                                                                                                                                                       |
+| Temporary processing storage (such as artifact buckets) | For specific scans where direct data sharing is restricted, data is temporarily placed in encrypted regional storage for analysis. Cortex XSIAM has no read permissions on this storage, and all data is deleted immediately after the job finishes.                                                                                                                                                                                                                                                                                                                                            |
+| Scanner isolation                                       | Each scanner VM is purpose-built with a strictly defined set of permissions and network access tailored to its specific job. This ensures complete compartmentalization between different scan types.                                                                                                                                                                                                                                                                                                                                                                                           |
+| Data encryption                                         | Security is enforced through universal encryption at rest and in transit. Advanced egress filtering locks down external traffic to verified destinations, and secrets are managed via your own cloud-native secret management service.                                                                                                                                                                                                                                                                                                                                                          |
+| Custom outposts                                         | A custom outpost lets you own parts of the outpost infrastructure that Cortex XSIAM creates for a standard outpost, such as your own network, your own Azure app registration, how the outpost reaches the internet, or turn off outbound internet access, which makes some capabilities unavailable. Cortex XSIAM creates the rest. When you plan, decide which parts you own, which teams manage them, and which permissions the deployment needs. You maintain the parts you own for the life of the outpost. For details, see [Working with custom outposts](working-with-custom-outposts). |
 
-### Deployment criteria for a standard outpost
+### Deployment criteria for choosing a standard outpost
 
 A basic, standard outpost is suitable for your organization if the following conditions apply to your environment:
 
-* Your organization is comfortable running Cortex-generated Terraform in your CSP account.
+* Your organization is comfortable running a Cortex XSIAM-generated template in your CSP account. For AWS, this is a CloudFormation or Terraform template. For other CSPs, this is a Terraform template.
 * Default naming conventions, network topology, and resource configurations meet your governance requirements.
 * You do not need to pre-create tenant-level identities, use your own VPC or VNet, or route egress through your own proxy.
 
 {% hint style="info" %}
-**Notes**:
-
-* Azure Entra ID app registration is supported.
-* For custom outpost configurations, contact your Palo Alto Network representative for available options.
+**Note**: Azure Entra ID app registration is supported, even for standard outposts.
 {% endhint %}
+
+If a standard outpost does not meet your requirements, you can create a custom outpost. For details, see [Working with custom outposts](working-with-custom-outposts).
 
 ## Outpost planning
 
@@ -71,7 +71,16 @@ Before creating outposts, we recommend you become familiar with how outposts wor
 * Each cloud account (AWS account, Azure subscription, GCP project) can host only one outpost.
 * An individual outpost instance is strictly bound to a single Cortex XSIAM tenant and cannot be used to scan resources belonging to a different tenant or organization.
 * Using an outpost requires additional cloud provider permissions and may incur additional cloud costs.
-* Familiarize yourself with the needed permissions and resources expected to be added to the outpost during creation.
+* Set up the required access and permissions for outpost scanning:
+  * **Allow egress from your outpost to the Cortex-managed image-source accounts.** During scanning, the Cortex backend launches scanner VMs inside your outpost. These VMs boot from a Cortex-owned image that contains only Cortex scanner software; it never contains your data. Your outpost must be able to reach the Cortex accounts listed below (one or more per CSP) to pull this boot image and start the scanner VMs. If egress is blocked, for example, by a network policy, the scanner VMs cannot launch and scanning stops. Allow egress to:
+    * AWS Commercial account: `686255949966`
+    * AWS GovCloud account: `622687710055`
+    * Azure subscription: `b69a91cb-d8fd-40cf-a396-219c0219b454`
+    * Azure Gov Prod subscription: `79a60f94-884a-4118-93e1-51c21de34a85`
+    * Azure gallery ID: `/CommunityGalleries/panoutposts-27aff7c6-2e68-49a3-b898-387b184b7614/Images`
+    * Azure Gov gallery ID: `/subscriptions/79a60f94-884a-4118-93e1-51c21de34a85/resourceGroups/outpost-vm-disks/providers/Microsoft.Compute/galleries/Palo_Alto_Networks_Outposts`
+    * GCP project: `xdr-shared-cicdvms-prod-eu-01` (`445665439087`)
+  * **Establish the outpost's trust and access configuration with the Cortex platform.** Beyond the image egress described above, the outpost relies on a small, consistent set of access controls across all clouds: a federated-identity trust that lets the Cortex platform operate the outpost's scanner identities, a cloud-native secret store for any private-registry credentials, and your own perimeter and egress controls configured to permit the required paths. The specific identities, endpoints, and services differ by cloud provider.
 
 For exact implementation details, contact your Palo Alto Networks representative.
 
@@ -85,4 +94,4 @@ For exact implementation details, contact your Palo Alto Networks representative
 ## What's next?
 
 * [Create your outpost](outpost-creation-workflow)
-* View and manage existing outposts by navigating to **Settings → Data Sources & Integrations → Outposts**
+* [View and manage outposts](view-and-manage-outposts)

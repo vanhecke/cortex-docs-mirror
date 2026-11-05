@@ -22,8 +22,21 @@ If creating a custom role, select **View/Edit** for **EDL** (**Roles** → **New
 You can set up an EDL on the Cortex XSIAM tenant or an engine.
 
 {% hint style="info" %}
+### Note
+
 * Configuring custom certificates or private API Keys in the EDL integration instance is supported only on engines, not on the Cortex XSIAM tenant.
-* For EDL integrations on the tenant, you must set a username and password. For long-running integrations running on an engine, we strongly recommend setting a username and password, but it is not required. You can set credentials for all EDL integrations or for a specific integration instance.
+*   For EDL integrations on the tenant, you must set a username and password.
+
+    The password must contain:
+
+    * 15 to 64 characters
+    * At least one of the following:
+      * Lower-case letter
+      * Upper-case letter
+      * Number
+      * Special character: !@#%
+
+    For long-running integrations running on an engine, we strongly recommend setting a username and password, but it is not required. You can set credentials for all EDL integrations or for a specific integration instance.
 * The legacy external dynamic list PAN-OS integration is deprecated. Use the EDL integration on the **Data Sources & Integrations** page (by clicking the **Automation & Feed Integration** link.
 {% endhint %}
 

@@ -13,3 +13,4 @@ Review the permissions required for each cloud service provider, located in that
 * [Google Cloud Platform (GCP)](google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions)
 * [Oracle Cloud Infrastructure (OCI)](oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions)
 * [Alibaba Cloud](alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions)
+* [IBM Cloud](ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions)

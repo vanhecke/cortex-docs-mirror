@@ -4,7 +4,7 @@ description: Use ChatGPT Enterprise data with Cortex XSIAM.
 
 # ChatGPT Enterprise
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
@@ -21,7 +21,7 @@ To access ChatGPT Enterprise, Cortex XSIAM requires the following information, w
 #### Task 1: ChatGPT Enterprise & OpenAI Configuration
 
 1. Sign in to your ChatGPT Enterprise instance.
-2. Fetch the Organization ID and Workspace ID from ChatGPT Settings (ChatGPT > Manage Workspace > Settings).&#x20;
+2. Fetch the Organization ID and Workspace ID from ChatGPT Settings (ChatGPT > Manage Workspace > Settings).
 3. To fetch the Secret Key, go to the OpenAI API-Keys site and click **+ Create new secret key**.
    1. On the Create new secret key page, enter the required details and click Create secret key.
    2. During key generation, ensure that the Permissions is set to All. (OpenAI will revoke it in the subsequent steps).
@@ -45,9 +45,8 @@ To access ChatGPT Enterprise, Cortex XSIAM requires the following information, w
 3. In the **Add Data Sources or Integrations** page, search for ChatGPT Enterprise.
 4. Under **Recommended**, hover over the new ChatGPT Enterprise integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Select Security Posture under **Select Capabilities**.
 7. Click **Next**.
 8. Under **Connection**, enter your Organization ID, Workspace ID, and API Key.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message indicates that ChatGPT Enterprise is successfully connected. Confirm the Summary details and click **Save instance**.
-

@@ -10,6 +10,10 @@ A pending cloud instance is created each time you complete the onboarding wizard
 
 A single pending instance can be leveraged to create multiple cloud instances, all sharing the same configurations defined during the cloud onboarding process. Pending instances are automatically deleted after 30 days.
 
+{% hint style="info" %}
+**IBM Cloud:** IBM Cloud instances stay pending after you run the Terraform template, until you connect them manually. See [Manually connect the cloud instance](../ibm-cloud-cloud-onboarding/deploy-the-terraform-authentication-template-in-ibm-cloud#manually-connect-the-cloud-instance).
+{% endhint %}
+
 ### **Manage pending cloud instances**
 
 There are some actions that can be performed specifically on cloud instances with a status of "pending".

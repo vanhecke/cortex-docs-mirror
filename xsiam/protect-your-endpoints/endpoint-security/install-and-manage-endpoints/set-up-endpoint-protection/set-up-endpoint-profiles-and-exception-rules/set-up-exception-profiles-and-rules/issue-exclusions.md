@@ -31,7 +31,7 @@ An Issue Exclusion is a rule that contains a set of issue match criteria for iss
 
 The navigation path depends on your tenant configuration. Take one of the following paths:
 
-* **Settings** →  **Issue Exception & Exclusion**
+* **Settings** → **Issue Exception & Exclusion**
 * **Settings** → **Exception Management** → **Issue Exception & Exclusion**
 
 Open the **Exclusion Rules** tab to see all configured issue exclusion rules.

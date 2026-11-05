@@ -4,12 +4,23 @@ description: Use Celonis data with Cortex XSIAM.
 
 # Celonis
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
 * SaaS Posture Configuration Monitoring: Detect, monitor and alert on settings of your SaaS application.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application.
+
+1. In Cortex XSIAM, navigate to **Settings** → **Data Sources & Integrations**.
+2. Click **+ Add new**.
+3. In the **Add Data Source** page, search for Celonis.
+4. Under **Recommended**, hover over the new Celonis integration and click **Add Instance** to launch the configuration wizard.
+5. Under the **Capabilities** tab, Enter a Name for your application.
+6. Select Security Posture under **Select Capabilities**.
+7. Click **Next**.
+8. Under the **Connection** tab, enter the Team Domain and API key details.
+9. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
+10. A confirmation message shows that your Celonis instance is successfully connected. Confirm the **Summary** details and click **Save instance**.
 
 ### How to configure the Celonis connector
 

@@ -109,7 +109,7 @@ When selecting All cases and issues or Select domains, you can separately config
 Set the Scope by selecting one of the following:
 
 * **No endpoints**: Defines access to no endpoints, with no ability to view their related agent management and enterprise policies.
-*   **All endpoints**: Defines access to all endpoints with the ability to view their related agent management and enterprise policies.&#x20;
+*   **All endpoints**: Defines access to all endpoints with the ability to view their related agent management and enterprise policies.
 
     Visibility of a case or issue is determined by the presence of associated entities:
 

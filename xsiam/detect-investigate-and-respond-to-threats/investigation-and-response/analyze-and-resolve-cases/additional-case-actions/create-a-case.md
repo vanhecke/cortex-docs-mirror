@@ -17,7 +17,7 @@ In Cortex XSIAM, you can create a case directly from the **Cases** page.
 
     The severity of a manually generated case cannot be low.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>You can assign a case to a single domain only, and you cannot change the assigned domain. For more information, see <a href="../../overview-of-cases/case-and-issue-domains">Case and issue domains</a>.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Notes</h3><ul><li>You can assign a case to a single domain only, and you cannot change the assigned domain. For more information, see <a href="../../overview-of-cases/case-and-issue-domains">Case and issue domains</a>.</li><li>If you are creating an initiative, see <a href="../../create-an-initiative">Create an initiative</a>.</li></ul></div>
 3.  (Optional) Under **Case Fields**, select custom case fields.
 
     Cortex XSIAM validates the **Host IP**, **Local IP**, and **Remote IP** fields.

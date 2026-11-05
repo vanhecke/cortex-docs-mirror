@@ -1,12 +1,17 @@
 ---
 description: >-
-  You can customize your own outpost for Azure by bringing your own app (BYOA).
-  This page describes the steps for creating the app registration.
+  For Azure outposts with your own app registration (BYOA): create the Entra ID
+  app registration and its service principal, with the shell script or in the
+  Azure portal, and record the IDs for the wizar
 ---
 
-# Task 2: Create the app registration for the Azure BYOA outpost
+# Create the Azure app registration
 
-This page describes how to create the Azure Entra ID app registration that a Bring Your Own App (BYOA) outpost uses to authenticate into your monitored Azure subscription. Complete this task after you confirm the prerequisites and before you deploy the outpost.
+{% hint style="info" %}
+**Note:** This topic applies only to Azure outposts where you turn on **Bring Your Own App Registration**. If Cortex creates the app registration for you, skip this topic.
+{% endhint %}
+
+This topic describes how to create the Microsoft Entra ID app registration that the outpost uses to authenticate into your monitored Azure subscription. Create it after you complete the prerequisites, and before you create the outpost.
 
 Create the app registration using one of the following methods:
 
@@ -14,8 +19,6 @@ Create the app registration using one of the following methods:
 * [Manually in the Azure portal](#manually-in-the-azure-portal): You click through the Microsoft Entra ID blade to create the app registration, copy its identifiers, and add the Terraform runner as an owner. Use this method when you cannot run the shell script (for example, in a portal-only environment) or when your organization requires a visual audit trail of each step. The manual method does not create scanner-managed identities, so Cortex creates them for you during outpost deployment.
 
 ## With a shell script (recommended)
-
-Start with this task to deploy a Cortex XSIAM Azure outpost using your own pre-created Entra ID app registration (BYOA).
 
 Run a [helper shell script](the-shell-script-for-azure-app-registration) called `setup-byo-app-registration.sh` that creates the app registration, creates its service principal, and grants the Terraform runner the ownership it needs to attach federated identity credentials later.
 
@@ -128,8 +131,7 @@ The script:
 
 * Creates a multi-tenant app registration.
 * Creates its service principal.
-* Adds the Terraform runner as an owner of the app registration. This is the production path. Without it, the `terraform apply` fails on the first FIC create with HTTP 403: "Insufficient privileges."
-* Adds the currently-signed-in user as Owner (best-effort for interactive portal debugging).
+* Adds the Terraform runner as an owner of the app registration. The Terraform runner is the identity that you pass to the script with the required `--tf-runner-object-id` argument each time you run it. This is the production path. Without it, the `terraform apply` fails on the first FIC create with HTTP 403: "Insufficient privileges."
 
 #### To also create the scanner managed identities
 
@@ -181,35 +183,35 @@ If any step fails, the script automatically rolls back everything it created in 
 
 For full details on flags, rollback behavior, manual rollback after a successful run, and troubleshooting, see:
 
-* [Outpost troubleshooting](../../outpost-troubleshooting#bring-your-own-app-byoa-troubleshooting---azure).
-* The `README.md` file that ships in the same directory as the script. The readme contains full details on flags, rollback behavior, manual rollback after a successful run, and additional troubleshooting.
+* [Custom outpost troubleshooting](../../custom-outpost-troubleshooting#bring-your-own-app-registration-byoa-troubleshooting).
+* The `README.md` file in the `.tar.gz` bundle that contains the script.
 
 ### Shell script step 6: Copy the script output (terminal, editor)
 
-When the script finishes, it prints a block of IDs to the terminal. In this step, you copy these IDs, which you will paste into the **Bring Your Own Scanner Managed Identities** section of the Cortex XSIAM outpost creation wizard when you deploy the outpost in the next task, [Task 3](#with-a-shell-script-recommended). Keep the terminal output open, or save the lines to a temporary file, until you complete the next task.
+When the script finishes, it prints a block of IDs to the terminal. In this step, you copy these IDs, which you will paste into the **Bring Your Own Scanner Managed Identities** fields of the outpost wizard when you create the outpost. Keep the terminal output open, or save the lines to a temporary file, until you create the outpost.
 
-These IDs from the link between your new app registration (and UAMIs, if you created them) and the outpost.
+These IDs form the link between your new app registration (and UAMIs, if you created them) and the outpost.
 
 <table><thead><tr><th width="275.6875">Returned ID</th><th width="277.5390625">Corresponding outpost creation wizard field</th><th width="141.1015625">When returned</th></tr></thead><tbody><tr><td><code>customer_app_client_id</code></td><td>Application (Client) ID</td><td>Yes</td></tr><tr><td><code>customer_sp_object_id</code></td><td>Service Principal Object ID</td><td>Yes</td></tr><tr><td><code>customer_uami_agentless_id</code></td><td>Agentless Disk Scanner Resource ID</td><td>Returned if you created scanner managed identities</td></tr><tr><td><code>customer_uami_dspm_id</code></td><td>DSPM Scanner Resource ID</td><td>Returned if you created scanner managed identities</td></tr><tr><td><code>customer_uami_registry_id</code></td><td>Registry Scanner Resource ID</td><td>Returned if you created scanner managed identities</td></tr><tr><td><code>customer_uami_serverless_id</code></td><td>Serverless Scanner Resource ID</td><td>Returned if you created scanner managed identities</td></tr><tr><td><code>customer_uami_proxy_id</code></td><td>Egress Proxy Resource ID</td><td>Returned if you created scanner managed identities</td></tr></tbody></table>
 
-### What's next, after creating the app registration with the script?
+### What's next?
 
 Your app registration is ready to use, along with your scanner managed identities if you created them.
 
-Proceed to [Task 3](../task-3-deploy-the-azure-byoa-outpost#step-1-create-the-azure-byoa-outpost-in-cortex) to map the IDs to, and deploy, the outpost.
+Next, create the outpost and enter the IDs in the wizard. For a custom outpost, see [Step 2. Configure global settings](../../create-a-custom-outpost#step-2-configure-global-settings) in **Create a custom outpost**. For a standard outpost, see [Use your own app registration with a standard outpost](..#use-your-own-app-registration-with-a-standard-outpost).
 
 ## Manually in the Azure portal
 
-This task is the manual alternative to the shell helper script approach, [Create app registration and scanner identities with a shell script](the-shell-script-for-azure-app-registration). You create the app registration, capture its identifiers, and add the Terraform runner as an owner by working through the Azure portal screens.
+This procedure is the manual alternative to the shell helper script approach, [Create app registration and scanner identities with a shell script](the-shell-script-for-azure-app-registration). You create the app registration, capture its identifiers, and add the Terraform runner as an owner by working through the Azure portal screens.
 
 {% hint style="info" %}
 **Note:** The shell script is the preferred path because it completes the same actions in a single command and prevents the most common deployment failures, but this manual procedure is available when you cannot or do not want to run the script.
 {% endhint %}
 
-The manual procedure creates only the app registration and its service principal. It does not create scanner managed identities (UAMIs). Later, when you [deploy the outpost](task-3-deploy-the-azure-byoa-outpost), Cortex creates the scanner managed identities for you.
+The manual procedure creates only the app registration and its service principal. It does not create scanner managed identities (UAMIs). Later, when you deploy the outpost, Cortex XSIAM creates the scanner managed identities for you.
 
 {% hint style="info" %}
-**Note:** To provide your own scanner managed identities, use the [shell script approach](the-shell-script-for-azure-app-registration) and add the `--add-uamis` flag instead of this manual task.
+**Note:** To provide your own scanner managed identities, use the [shell script approach](the-shell-script-for-azure-app-registration) and add the `--add-uamis` flag instead of this manual procedure.
 {% endhint %}
 
 ### Manual step 1: Before you begin
@@ -233,7 +235,7 @@ The app registration is the Entra ID identity that Cortex uses to authenticate i
 **Note:** Portal screens, field labels, and navigation paths reflect the cloud service provider's interface at the time of publication. Consult your cloud service provider's documentation for up-to-date instructions.
 {% endhint %}
 
-1. Sign in to the Azure portal.
+1. Sign in to the Azure portal at [https://portal.azure.com](https://portal.azure.com).
 2. Navigate to **Microsoft Entra ID** > **App registrations**. Confirm that the tenant selector in the top-right of the portal shows the correct Entra ID tenant. Click **+ New registration**.
 3. Configure the new registration with the following values:
    * **Name:** Choose a unique display name for the app registration, for example `cortex-cloud-outpost-primary`.
@@ -275,23 +277,23 @@ Select the service principal in the search results, and click **Select**.
 
 ### Manual step 6: Record the values (editor)
 
-In this step, you copy these IDs, which you will paste into the **Bring Your Own Scanner Managed Identities** section of the Cortex XSIAM outpost creation wizard when you deploy the outpost in the next task, Task 3. Keep the terminal output open, or save the lines to a temporary file, until you complete the next task.
+In this step, you copy these IDs, which you will paste into the **Bring Your Own Scanner Managed Identities** fields of the outpost wizard when you create the outpost. Save the values to a temporary file until you create the outpost.
 
-These IDs from the link between your new app registration (and UAMIs, if you created them) and the outpost.
+These IDs form the link between your new app registration (and UAMIs, if you created them) and the outpost.
 
-| ID                       | Where to find this value                                                                                                            | Where you use it next                                                           | Corresponding erraform variable (for reference only) |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| Tenant                   | Available on the app registration **Overview** page as **Directory (tenant) ID**, or under **Microsoft Entra ID** > **Overview**.   | The **Tenant ID** field in the outpost creation wizard.                         |                                                      |
-| App Client               | The **Application (client) ID** field on the app registration **Overview** page.                                                    | The **Application (Client) ID** field in the outpost creation wizard            | `customer_app_client_id`                             |
-| Service Principal Object | The **Object ID** field on the enterprise application **Properties** page.                                                          | The **Service Principal Object ID** field in the outpost creation wizard        | `customer_sp_object_id`                              |
-| Agentless Disk Scanner   | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your Agentless identity**_**] > Overview**.    | The **Agentless Disk Scanner Resource ID** field in the outpost creation wizard | `customer_uami_agentless_id`                         |
-| DSPM Scanner             | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your DSPM identity**_**] > Overview**.         | The **DSPM Scanner Resource ID** field in the outpost creation wizard           | `customer_uami_dspm_id`                              |
-| Registry Scanner         | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your Registry identity**_**] > Overview**.     | The **Registry Scanner Resource ID** field in the outpost creation wizard       | `customer_uami_registry_id`                          |
-| Serverless Scanner       | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your Serverless identity**_**] > Overview**.   | The **Serverless Scanner Resource ID** field in the outpost creation wizard     | `customer_uami_serverless_id`                        |
-| Egress Proxy             | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your Egress Proxy identity**_**] > Overview**. | The **Egress Proxy Resource ID** field in the outpost creation wizard           | `customer_uami_proxy_id`                             |
+| ID                       | Where to find this value                                                                                                            | Where you use it next                                                           | Corresponding Terraform variable (for reference only) |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| Tenant                   | Available on the app registration **Overview** page as **Directory (tenant) ID**, or under **Microsoft Entra ID** > **Overview**.   | The **Tenant ID** field in the outpost creation wizard.                         |                                                       |
+| App Client               | The **Application (client) ID** field on the app registration **Overview** page.                                                    | The **Application (Client) ID** field in the outpost creation wizard            | `customer_app_client_id`                              |
+| Service Principal Object | The **Object ID** field on the enterprise application **Properties** page.                                                          | The **Service Principal Object ID** field in the outpost creation wizard        | `customer_sp_object_id`                               |
+| Agentless Disk Scanner   | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your Agentless identity**_**] > Overview**.    | The **Agentless Disk Scanner Resource ID** field in the outpost creation wizard | `customer_uami_agentless_id`                          |
+| DSPM Scanner             | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your DSPM identity**_**] > Overview**.         | The **DSPM Scanner Resource ID** field in the outpost creation wizard           | `customer_uami_dspm_id`                               |
+| Registry Scanner         | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your Registry identity**_**] > Overview**.     | The **Registry Scanner Resource ID** field in the outpost creation wizard       | `customer_uami_registry_id`                           |
+| Serverless Scanner       | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your Serverless identity**_**] > Overview**.   | The **Serverless Scanner Resource ID** field in the outpost creation wizard     | `customer_uami_serverless_id`                         |
+| Egress Proxy             | If you created scanner managed identities, navigate to **Managed Identities > \[**_**Your Egress Proxy identity**_**] > Overview**. | The **Egress Proxy Resource ID** field in the outpost creation wizard           | `customer_uami_proxy_id`                              |
 
-### What's next, after creating the app registration manually?
+### What's next?
 
 Your app registration is ready to use.
 
-Continue to [Task 3](../task-3-deploy-the-azure-byoa-outpost#step-1-create-the-azure-byoa-outpost-in-cortex) to deploy the outpost by pasting the values from [Step 6](#step-6-record-the-values-editor) into the wizard and running `terraform apply` .
+Next, create the outpost and enter the IDs in the wizard. For a custom outpost, see [Step 2. Configure global settings](../../create-a-custom-outpost#step-2-configure-global-settings) in **Create a custom outpost**. For a standard outpost, see [Use your own app registration with a standard outpost](..#use-your-own-app-registration-with-a-standard-outpost). Enter the values that you recorded in [Manual step 6](#manual-step-6-record-the-values-editor).

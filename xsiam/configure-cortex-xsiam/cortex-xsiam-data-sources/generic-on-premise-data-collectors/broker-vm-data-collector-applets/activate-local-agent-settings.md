@@ -86,7 +86,7 @@ After you configure and register your Palo Alto Networks Broker VM, proceed to s
 
     c. In the **Activate Local Agent** configuration, set **Proxy** to **Enabled**. Specify the **Port**. You can also configure the **Listening Interface**. The default is **All**.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>When you install XDR agents, configure the Broker VM IP address and port number. You can use port <code>8888</code> or a custom port. You cannot use ports <code>0</code>–<code>1024</code>, <code>63000</code>–<code>65000</code>, <code>4369</code>, <code>5671</code>, <code>5672</code>, <code>5986</code>, <code>6379</code>, <code>8000</code>, <code>9100</code>, <code>15672</code>, or <code>25672</code>. You also cannot reuse ports assigned to the Syslog Collector applet.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>When you install XDR agents, configure the Broker VM IP address and port number. You can use port <code>8888</code> or a custom port. You cannot use ports <code>0</code>–<code>1024</code>, <code>63000</code>–<code>65000</code>, <code>4369</code>, <code>5671</code>, <code>5672</code>, <code>5986</code>, <code>6379</code>, <code>8000</code>, <code>9100</code>, <code>15672</code>, <code>25672</code>, or <code>4443,8989</code>. You also cannot reuse ports assigned to the Syslog Collector applet.</p></div>
 4.  (Optional) To set up Agent Installer and Content Caching:
 
     a. Ensure you uploaded your SHA256-based certificates.

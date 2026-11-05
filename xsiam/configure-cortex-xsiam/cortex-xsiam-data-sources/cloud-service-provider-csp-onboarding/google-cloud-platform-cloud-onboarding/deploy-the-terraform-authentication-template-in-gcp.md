@@ -49,10 +49,16 @@ tar -xzvf <your_template>.tar.gz
 terraform init
 ```
 
-6. Apply your Terraform configuration using the downloaded parameter file. When prompted, enter the project ID if you configured one in the onboarding wizard:
+6. If you want to preview the planned infrastructure changes:
 
 ```
-terraform apply --var-file=template_params.tfvars
+terraform plan
+```
+
+7. Apply your Terraform configuration using the downloaded parameter file. When prompted, enter the project ID if you configured one in the onboarding wizard:
+
+```
+terraform apply
 ```
 
 The Terraform template is deployed.

@@ -4,12 +4,13 @@ description: Use Cisco Meraki data with Cortex XSIAM.
 
 # Cisco Meraki
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
 * Security Posture: Detect, monitor and alert on settings of your SaaS application.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application.
+* Identity Posture: Maintain visibility and control over Cisco Meraki identities, including users, groups, roles, and privileges.
 
 ## How to configure the Cisco Meraki connector <a href="#how-to-configure-the-asana-connector" id="how-to-configure-the-asana-connector"></a>
 
@@ -40,7 +41,7 @@ To access a Cisco Meraki API, Cortex XSIAM requires an API key that an organizat
 3. In the **Add Data Source** page, search for Cisco Meraki .
 4. Under **Recommended**, hover over the new Cisco Meraki integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Select Capabilities**, select Security Posture, Identity Posture, or both.
 7. Click **Next**.
 8. Under the **Connection** tab, enter the **API key** details.
 9. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

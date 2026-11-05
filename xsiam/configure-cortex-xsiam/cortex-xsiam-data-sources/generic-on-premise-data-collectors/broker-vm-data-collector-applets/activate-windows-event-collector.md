@@ -54,7 +54,7 @@ Perform the following procedures in the followingorder
     * Event IDs Group: `All`
 
     By default, Cortex XSIAM collects Palo Alto Networks' predefined **Security** events that are used by Cortex XSIAM detectors. Removing the Security collector interferes with the Cortex XSIAM detection functionality. **Restore to Default** to reinstate the Security event collection.
-4. Click **Activate**. \
+4. Click **Activate**.\
    After a successful activation, the **APPS** field displays WEC with a green dot indicating a successful connection.
 
 ### Task 2. Configure the Windows Event Collector settings

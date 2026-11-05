@@ -26,9 +26,7 @@ You can view the original results of an XQL query when it was originally run in 
     The **Query Description** column displays the parameters that were defined for a query. If necessary, use the filter on the column to reduce the number of queries displayed.
 
     Queries that were created from a Query Builder template are prefixed with the template name.
-3.  Right-click anywhere in the XQL query row and select **Show results**.
-
-    You have the option to **Show results in new tab** or **Show results in same tab**.
+3. Right-click anywhere in the XQL query row and select **Show results**. The results of queries are retained for 72 hours and then purged. You have the option to **Show results in new tab** or **Show results in same tab**.
 4. (Optional) **Export to file** to export the results to a tab-separated values (TSV) file.
 5.  (Optional) Perform additional investigation on the issues.
 

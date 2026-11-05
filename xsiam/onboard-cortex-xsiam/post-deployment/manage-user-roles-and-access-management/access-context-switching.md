@@ -35,7 +35,7 @@ Access Context Switching is different from Support Impersonation. It operates so
 Access Context Switching is an optional feature that must be enabled by an Account or Instance Administrator. Before users can switch their access context, an administrator must enable the feature.
 
 1. Select **Settings** → **Configurations** → **General** → **Server Settings**.
-2. Locate the **Access Context Switching** section,  and enable the toggle.
+2. Locate the **Access Context Switching** section, and enable the toggle.
 3. Click **Save**. Once enabled or disabled, all active users will receive a **Configuration update available** notification and must refresh their page to apply the latest settings.
 {% endhint %}
 
@@ -43,8 +43,8 @@ Access Context Switching is an optional feature that must be enabled by an Accou
 
 1. In the Cortex XSIAM navigation bar, click on your active access context (displayed next to your profile icon, such as "Operating as: SOC Analyst").
 2. Select a different group from the **Assigned Groups** list.
-3. User Groups with administrator privileges  are visually indicated by a crown icon next to the user group name.
-4. If you belong to a large number of user groups, the dropdown may display a subset of your assigned groups.  If you do not see a specific user group that you are looking for in the dropdown menu, scroll through the list or use the search filter within the menu to locate it.
+3. User Groups with administrator privileges are visually indicated by a crown icon next to the user group name.
+4. If you belong to a large number of user groups, the dropdown may display a subset of your assigned groups. If you do not see a specific user group that you are looking for in the dropdown menu, scroll through the list or use the search filter within the menu to locate it.
 5. To return to your previous settings, select a different group or (if in validation mode) click **Exit Validation Mode**.
 
 ### Important considerations

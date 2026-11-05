@@ -12,7 +12,7 @@ Use this page for quick access to the main XQL reference sections.
 * [**Functions**](functions)
 * [**Functions overview**](functions/index)
 * [**Functions list**](functions/functions-list)
-* [**XQL JSON Functions Reference**](functions/json_functions_reference)
+* [**XQL JSON Functions Reference**](functions/xql-json-functions-reference)
 
 ### Stages
 

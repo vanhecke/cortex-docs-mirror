@@ -1,3 +1,7 @@
+---
+description: Returns the sum of two numeric values.
+---
+
 # add
 
 Use the `add()` function to calculate the sum of two numbers.

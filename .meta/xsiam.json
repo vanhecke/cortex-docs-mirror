@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2295,
+  "page_count": 2333,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -217,6 +217,12 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "title": "Global password requirements",
+                  "path": "onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/global-password-requirements",
+                  "type": "document",
+                  "children": []
                 }
               ]
             },
@@ -3382,7 +3388,14 @@
                       "title": "Set up an HTTP log collector to receive logs",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/http-log-collector/set-up-an-http-log-collector-to-receive-logs",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "JSON formatting and character escaping (self-help)",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/http-log-collector/set-up-an-http-log-collector-to-receive-logs/json-formatting-and-character-escaping-self-help",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
                     }
                   ]
                 },
@@ -4996,6 +5009,12 @@
                           "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/salesforce/ingest-and-run-salesforce-automation-and-remediation/automation-and-remediation-commands",
                           "type": "document",
                           "children": []
+                        },
+                        {
+                          "title": "Troubleshoot Salesforce connection issues",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/salesforce/ingest-and-run-salesforce-automation-and-remediation/troubleshoot-connection-issues",
+                          "type": "document",
+                          "children": []
                         }
                       ]
                     },
@@ -5171,7 +5190,14 @@
                       "title": "ServiceNow",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "ServiceNow Asset Enrichment details",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow/servicenow-asset-enrichment-details",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
                     }
                   ]
                 },
@@ -6167,7 +6193,7 @@
                     },
                     {
                       "title": "How to onboard GCP with foundational configuration",
-                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/how-to-onboard-microsoft-azure-with-foundational-configuration",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/how-to-onboard-gcp-with-foundational-configuration",
                       "type": "document",
                       "children": []
                     },
@@ -6296,6 +6322,85 @@
                   ]
                 },
                 {
+                  "title": "IBM Cloud cloud onboarding",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "IBM Cloud security capabilities and deployment planning",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-security-capabilities-and-deployment-planning",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "IBM Cloud resource inventory",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-resource-inventory",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "IBM Cloud security model and authentication",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-security-model-and-authentication",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Onboard IBM Cloud",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/onboard-ibm-cloud",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Prerequisites for onboarding IBM Cloud",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/prerequisites-for-onboarding-ibm-cloud",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "How to onboard IBM Cloud",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/how-to-onboard-ibm-cloud",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Deploy the Terraform authentication template in IBM Cloud",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/deploy-the-terraform-authentication-template-in-ibm-cloud",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "IBM Cloud post-deployment verification",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-post-deployment-verification",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Edit an IBM Cloud cloud instance",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/edit-an-ibm-cloud-cloud-instance",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Rotate the IBM Cloud API key",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/rotate-the-ibm-cloud-api-key",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Offboard IBM Cloud",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/offboard-ibm-cloud",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "IBM Cloud provider permissions",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
                   "title": "Outpost onboarding",
                   "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding",
                   "type": "document",
@@ -6326,41 +6431,116 @@
                       ]
                     },
                     {
-                      "title": "Working with Bringing your own Azure app (BYOA) outposts",
-                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-bringing-your-own-azure-app-byoa-outposts",
+                      "title": "Working with custom outposts",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts",
                       "type": "document",
                       "children": [
                         {
-                          "title": "Task 1: Meet the prerequisites for Azure BYOA outposts",
-                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-bringing-your-own-azure-app-byoa-outposts/task-1-meet-the-prerequisites-for-azure-byoa-outposts",
+                          "title": "Custom outpost concepts",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-concepts",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Outpost networking options",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-concepts/outpost-networking-options",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "What Cortex creates in a custom outpost",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-concepts/what-cortex-creates-in-a-custom-outpost",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Plan your custom outpost",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/plan-your-custom-outpost",
                           "type": "document",
                           "children": []
                         },
                         {
-                          "title": "Task 2: Create the app registration for the Azure BYOA outpost",
-                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-bringing-your-own-azure-app-byoa-outposts/task-2-create-the-app-registration-for-the-azure-byoa-outpost",
+                          "title": "Create a custom outpost",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/create-a-custom-outpost",
                           "type": "document",
                           "children": []
                         },
                         {
-                          "title": "Task 3: Deploy the Azure BYOA outpost",
-                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-bringing-your-own-azure-app-byoa-outposts/task-3-deploy-the-azure-byoa-outpost",
+                          "title": "Custom networking (BYON)",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon",
                           "type": "document",
-                          "children": []
+                          "children": [
+                            {
+                              "title": "Custom networking prerequisites",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/custom-networking-prerequisites",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "(Optional) Validate your network and proxy values",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/validate-your-network-and-proxy-values",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Outbound allow-list reference",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/outbound-allow-list-reference",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Terraform validation reference",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/terraform-validation-reference",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Maintain your network after deployment",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/maintain-your-network-after-deployment",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
                         },
                         {
-                          "title": "Task 4: Verify the BYOA outpost deployment",
-                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-bringing-your-own-azure-app-byoa-outposts/task-4-verify-the-byoa-outpost-deployment",
+                          "title": "Bring your own Azure app registration (BYOA)",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa",
                           "type": "document",
-                          "children": []
+                          "children": [
+                            {
+                              "title": "Prerequisites for bringing your own app registration",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa/prerequisites-for-bringing-your-own-app-registration",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Create the Azure app registration",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa/create-the-azure-app-registration",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "The shell script for Azure app registration",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa/the-shell-script-for-azure-app-registration",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
                         },
                         {
-                          "title": "The shell script for Azure app registration",
-                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-bringing-your-own-azure-app-byoa-outposts/the-shell-script-for-azure-app-registration",
+                          "title": "Custom outpost troubleshooting",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-troubleshooting",
                           "type": "document",
                           "children": []
                         }
                       ]
+                    },
+                    {
+                      "title": "View and manage outposts",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/view-and-manage-outposts",
+                      "type": "document",
+                      "children": []
                     },
                     {
                       "title": "Outpost troubleshooting",
@@ -7361,8 +7541,8 @@
                   "children": []
                 },
                 {
-                  "title": "Manage knowledge sources (preview)",
-                  "path": "configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/manage-knowledge-sources-preview",
+                  "title": "Bring your own knowledge",
+                  "path": "configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/bring-your-own-knowledge",
                   "type": "document",
                   "children": []
                 },
@@ -8262,6 +8442,12 @@
                       "path": "configure-cortex-xsiam/customize-cases-and-issues/customize-case-fields-and-layouts/case-fields/update-case-fields",
                       "type": "document",
                       "children": []
+                    },
+                    {
+                      "title": "Case field-triggered scripts",
+                      "path": "configure-cortex-xsiam/customize-cases-and-issues/customize-case-fields-and-layouts/case-fields/case-field-triggered-scripts",
+                      "type": "document",
+                      "children": []
                     }
                   ]
                 },
@@ -8279,6 +8465,12 @@
                     {
                       "title": "Create rules for case layouts",
                       "path": "configure-cortex-xsiam/customize-cases-and-issues/customize-case-fields-and-layouts/case-layouts/create-rules-for-case-layouts",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Restrict and filter layout tabs and fields",
+                      "path": "configure-cortex-xsiam/customize-cases-and-issues/customize-case-fields-and-layouts/case-layouts/restrict-and-filter-layout-tabs-and-fields",
                       "type": "document",
                       "children": []
                     }
@@ -9481,6 +9673,12 @@
                   "path": "detect-investigate-and-respond-to-threats/investigation-and-response/overview-of-cases/overview-of-case-teams-and-roles",
                   "type": "document",
                   "children": []
+                },
+                {
+                  "title": "Case initiatives",
+                  "path": "detect-investigate-and-respond-to-threats/investigation-and-response/overview-of-cases/case-initiatives",
+                  "type": "document",
+                  "children": []
                 }
               ]
             },
@@ -9699,8 +9897,8 @@
                       "children": []
                     },
                     {
-                      "title": "Merge a case",
-                      "path": "detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases/additional-case-actions/merge-a-case",
+                      "title": "Dispatch an agent on a case",
+                      "path": "detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases/additional-case-actions/dispatch-an-agent-on-a-case",
                       "type": "document",
                       "children": []
                     },
@@ -9716,6 +9914,12 @@
                           "children": []
                         }
                       ]
+                    },
+                    {
+                      "title": "Merge a case",
+                      "path": "detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases/additional-case-actions/merge-a-case",
+                      "type": "document",
+                      "children": []
                     },
                     {
                       "title": "Unified case view",
@@ -9913,6 +10117,19 @@
                       "children": []
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "title": "Create an initiative",
+              "path": "detect-investigate-and-respond-to-threats/investigation-and-response/create-an-initiative",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Review an initiative",
+                  "path": "detect-investigate-and-respond-to-threats/investigation-and-response/create-an-initiative/review-an-initiative",
+                  "type": "document",
+                  "children": []
                 }
               ]
             },
@@ -11663,8 +11880,8 @@
               "children": []
             },
             {
-              "title": "Malicious Email Inventory",
-              "path": "detect-investigate-and-respond-to-threats/cortex-advanced-email-security/malicious-email-inventory",
+              "title": "Threat Inbox",
+              "path": "detect-investigate-and-respond-to-threats/cortex-advanced-email-security/threat-inbox",
               "type": "document",
               "children": []
             },
@@ -12141,6 +12358,12 @@
               "children": []
             },
             {
+              "title": "How to use information protection labels",
+              "path": "cloud-security/cortex-cloud-data-classification/how-to-use-information-protection-labels-in-cortex-data-security",
+              "type": "document",
+              "children": []
+            },
+            {
               "title": "Topic classification",
               "path": "cloud-security/cortex-cloud-data-classification/topic-classification",
               "type": "document",
@@ -12187,7 +12410,14 @@
               "title": "Unified Human Identities",
               "path": "cloud-security/cortex-cloud-identity-security/unified-human-identities",
               "type": "document",
-              "children": []
+              "children": [
+                {
+                  "title": "Unified Human Identity Correlation Rules",
+                  "path": "cloud-security/cortex-cloud-identity-security/unified-human-identities/unified-human-identity-correlation-rules",
+                  "type": "document",
+                  "children": []
+                }
+              ]
             },
             {
               "title": "Achieve the principle of least privilege access",
@@ -12402,6 +12632,12 @@
                   ]
                 }
               ]
+            },
+            {
+              "title": "SaaS Identity Security",
+              "path": "cloud-security/cortex-cloud-saas-security/saas-identity-security",
+              "type": "document",
+              "children": []
             }
           ]
         },

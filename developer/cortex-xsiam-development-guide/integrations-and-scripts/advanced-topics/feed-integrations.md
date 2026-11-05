@@ -4,19 +4,19 @@ description: Cortex XSIAM guidance for developing feed integrations.
 
 # Feed Integrations
 
-Feed integrations allow fetching indicators from feeds, such as TAXII and Office 365.
+Feed integrations retrieve indicators from feeds such as TAXII and Office 365.
 
-An example feed integration can be seen [here](https://github.com/demisto/content/tree/master/Packs/FeedOffice365/Integrations/FeedOffice365).
+See the [Office 365 feed integration example](https://github.com/demisto/content/tree/master/Packs/FeedOffice365/Integrations/FeedOffice365).
 
-While feed integrations are developed the same as other integrations, they include several extra configuration parameters and APIs.
+Feed integrations follow the same development process as other integrations. They also require additional configuration parameters and APIs.
 
 ### Feed integration naming convention
 
-Feed integration names (id, name and display fields) should end with the word `Feed`. This consistent naming convention ensures that users can easily understand what the integration is used for.
+Feed integration `id`, `name`, and `display` fields must end with `Feed`. This convention helps users identify the integration's purpose.
 
 ### Required feed integration parameters
 
-Every feed integration should have the following parameters in the integration YAML file:
+Include these parameters in every feed integration YAML file:
 
 ```yaml
 - display: Fetch indicators
@@ -79,15 +79,15 @@ Every feed integration should have the following parameters in the integration Y
     list, the indicator might still be added to the system.
 ```
 
-The `defaultvalue` of the `feedReputation`, `feedReliability`, `feedExpirationPolicy`, and `feedFetchInterval` parameters should be set according to the qualities associated with the feed source for which you are developing a feed integration.
+Set `defaultvalue` for `feedReputation`, `feedReliability`, `feedExpirationPolicy`, and `feedFetchInterval` based on the feed source.
 
 ### Configure incremental feed integrations
 
-Incremental feeds pull only new or modified indicators that have been sent from the third party vendor. As the determination if the indicator is new or modified happens on the third-party vendor's side, and only indicators that are new or modified are sent to Cortex XSIAM, all indicators coming from these feeds are labeled new or modified.
+Incremental feeds retrieve only indicators that the third-party vendor identifies as new or modified. Cortex XSIAM labels all indicators from these feeds as new or modified.
 
-Examples of incremental feeds usually include feeds that fetch based on a time range. For example, a daily feed which provides new indicators for the last day or a feed which is immutable and provides indicators from a search date onwards.
+Incremental feeds often fetch by time range. For example, a daily feed can provide indicators from the previous day. An immutable feed can provide indicators from a specified search date.
 
-To indicate to Cortex XSIAM that a feed is incremental, add the configuration parameter: `feedIncremental`. If the user is not able to modify this setting, set the parameter to `hidden` with a `defaultValue` of `true`. For example:
+Add `feedIncremental` to identify an incremental feed. If users should not change this setting, set `hidden` to `true` and `defaultValue` to `true`.
 
 ```yaml
 - additionalinfo: Incremental feeds pull only new or modified indicators that have been sent from the integration. The determination if the indicator is new or modified happens on the third-party vendor's side, so only indicators that are new or modified are sent to Cortex XSIAM. Therefore, all indicators coming from these feeds are labeled new or modified.
@@ -99,24 +99,24 @@ To indicate to Cortex XSIAM that a feed is incremental, add the configuration pa
   type: 8
 ```
 
-If the feed supports both incremental and non-incremental modes, provide the configuration parameter as non-hidden. Thus, a user will be able to modify this settings as they see fit. In the feed code inspect the `feedIncremental` parameter to perform the proper fetch logic.
+If the feed supports incremental and non-incremental modes, make this parameter visible. In the feed code, inspect `feedIncremental` to apply the appropriate retrieval logic.
 
-Code example of incremental feeds:
+Examples of incremental feeds:
 
 * [AutoFocus Feed](https://github.com/demisto/content/blob/master/Packs/AutoFocus/Integrations/FeedAutofocus/FeedAutofocus.py)
 * [DHS Feed v2](https://github.com/demisto/content/blob/master/Packs/FeedDHS/Integrations/DHSFeedV2/DHSFeedV2.py)
 
 ### Feed integration commands
 
-Every feed integration has a minimum of three commands:
+Every feed integration requires at least three commands:
 
-* `test-module` - The command that is run when the **Test** button in the configuration panel of an integration is clicked.
-* `<product-prefix>-get-indicators` - Where `<product-prefix>` is replaced by the name of the Product or Vendor source providing the feed. For example, if you were developing a feed integration for Microsoft Intune, this command might be called msintune-get-indicators. This command should fetch a limited number of indicators from the feed source and display them in the War Room.
-* `fetch-indicators` - This command will initiate a request to the feed endpoint, format the data fetched from the endpoint to conform to Cortex XSIAM's expected input format, and create new indicators. If the integration instance is configured to fetch indicators, then this is the command that will be executed at the specified feed fetch Interval.
+* `test-module` — Runs when users select **Test** in the integration configuration panel.
+* `<product-prefix>-get-indicators` — Replace `<product-prefix>` with the product or vendor name. For example, a Microsoft Intune integration could use `msintune-get-indicators`. Fetch a limited set of indicators and display them in the War Room.
+* `fetch-indicators` — Requests feed data, formats it for Cortex XSIAM, and creates indicators. If indicator fetching is enabled, Cortex XSIAM runs this command at the configured fetch interval.
 
 ### Create indicators with `demisto.createIndicators()`
 
-Use the `demisto.createIndicators()` function when the `fetch-indicators` command is executed. Here is an example from an existing feed integration:
+Use `demisto.createIndicators()` in `fetch-indicators`. This example is from an existing feed integration:
 
 ```python
 def main():
@@ -145,11 +145,11 @@ def main():
         raise Exception(f'Error in {SOURCE_NAME} Integration [{e}]')
 ```
 
-The `batch` function is imported from `CommonServerPython`. We see that indicators are returned from calling `fetch_indicators_command` and are passed to `demisto.createIndicators` in batches.
+The `batch` function comes from `CommonServerPython`. `fetch_indicators_command` returns indicators, which are passed to `demisto.createIndicators` in batches.
 
 ### Feed indicator objects
 
-Indicator Objects are passed to `demisto.createIndicators`. An example:
+Pass indicator objects to `demisto.createIndicators`. For example:
 
 ```python
 {
@@ -161,10 +161,10 @@ Indicator Objects are passed to `demisto.createIndicators`. An example:
 }
 ```
 
-The object keys and values:
+The object keys and values are:
 
-* `"value"` - required. The indicator value, e.g., `"8.8.8.8"`.
-*   "`type"` - required. The indicator type (types as defined in Cortex XSIAM), e.g., `"IP"`. One can use the `FeedIndicatorType` class to populate this field. This class, which is imported from `CommonServerPython` has all of the indicator types that come out-of-the-box with Cortex XSIAM.
+* `"value"` — Required. The indicator value, for example, `"8.8.8.8"`.
+*   "`type"` — Required. The Cortex XSIAM indicator type, for example, `"IP"`. Use the `FeedIndicatorType` class from `CommonServerPython` to populate this field. The class includes the available Cortex XSIAM indicator types.
 
     ```python
     class FeedIndicatorType(object):
@@ -188,29 +188,29 @@ The object keys and values:
         SSDeep = "ssdeep"
         URL = "URL"
     ```
-* `"rawJSON"` - required. This dictionary should contain the `"value"` and `"type"` fields as well as any other unmodified data returned from the feed source about an indicator.
-* `"fields"` - optional. A dictionary that maps values to existing indicator fields defined in Cortex XSIAM where the key is the `cliname` of an indicator field. To see the full list of existing fields:
-  1. In Cortex XSIAM, go to **Settings** → **Configurations** → **Object Setup** → **Indicators** and click on the **Fields** tab.
-  2. To inspect a specific field, **Edit** the field. Note that the field's `cliname` is listed as `machinename`.
-*   `"relationships"` - optional. This list should contain a dictionary of values of the relationships. There are two ways to create relationships:
+* `"rawJSON"` — Required. Include `"value"`, `"type"`, and other unmodified indicator data from the feed source.
+* `"fields"` — Optional. Maps values to existing Cortex XSIAM indicator fields. Use the field's `cliname` as the key. To view existing fields:
+  1. In Cortex XSIAM, go to **Settings** → **Configurations** → **Object Setup** → **Indicators**, then select **Fields**.
+  2. To inspect a field, select **Edit**. Its `cliname` appears as `machinename`.
+*   `"relationships"` — Optional. Contains a dictionary of relationship values. Create relationships in either of these ways:
 
     * When creating an indicator.
-    * Creating relationships by themselves without indicators associated with the relationships.
+    * Separately, without an associated indicator.
 
-    For both ways, use `demisto.createIndicators`.
+    In both cases, use `demisto.createIndicators`.
 
     To create a relationship:
 
-    1.  Create an `EntityRelationship` object with the relationships data. If more than one relationship exists, create a list and append all of the `EntityRelationship` objects to it.
+    1.  Create an `EntityRelationship` object with relationship data. If multiple relationships exist, append each `EntityRelationship` object to a list.
 
-        The name of the relationships should be one of the existing [relationships](../../indicators/relationships):
+        Use one of the existing [relationship names](../../indicators/relationships).
 
-        For more information, see [entity relationship](../../indicators/relationships).
-    2. Use the `to_indicator()` function of the object to convert each object (or a list of objects) to the required format.
-    3.  If the relationship is part of an indicator, add the list to the relationship key of the indicator after running `to_indicator`.
+        For details, see [entity relationship](../../indicators/relationships).
+    2. Use `to_indicator()` to convert each object, or list of objects, to the required format.
+    3.  If the relationship belongs to an indicator, add the converted list to the indicator relationship key.
 
-        If the relationship is not attached to an indicator, create a dummy indicator with the value `$$DummyIndicator$$` and add the relationship key with the list after running `to_indicator`.
+        If the relationship is not attached to an indicator, create a dummy indicator with the value `$$DummyIndicator$$`. Add the converted list to its relationship key.
 
 {% hint style="info" %}
-In indicators of `File` type, if you have multiple hash types for the same file (i.e., MD5, SHA256, etc.), you can use the corresponding `fields` to associate all hashes to the same object. The supported fields are: `md5`, `sha1`, `sha256`, `sha512`, `ssdeep`. You can use any of the aforementioned hash types as the indicator value for an indicator of `File` type.
+For `File` indicators with multiple hashes, use the corresponding `fields` to associate every hash with one object. Supported fields are `md5`, `sha1`, `sha256`, `sha512`, and `ssdeep`. You can use any supported hash as the `File` indicator value.
 {% endhint %}

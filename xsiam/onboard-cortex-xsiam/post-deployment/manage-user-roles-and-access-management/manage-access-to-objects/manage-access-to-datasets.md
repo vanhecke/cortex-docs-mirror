@@ -15,8 +15,6 @@ The **Dataset Management** page serves as the central repository for your user-d
 {% hint style="warning" %}
 **Prerequisite**
 
-
-
 *   **Configure tenant-level settings**: An administrator must first establish the sharing framework under **Settings** → **Configurations** → **Access Management** → **Objects**.\
     The configuration of these settings defines the authorized sharing workflows for datasets in the **Dataset Management** page, including the options that appear to users when right-clicking a dataset in the table:
 
@@ -69,7 +67,7 @@ The permissions assigned to your role, combined with the ownership of specific d
 
 Setting up access involves enabling role capabilities and then defining the audience for individual dataset objects.
 
-**Step 1: Define role capabilities**&#x20;
+**Step 1: Define role capabilities**
 
 Role-level permissions act as the "master switch" and determine what actions a user can take in the Dataset Management page.
 
@@ -81,7 +79,7 @@ Role-level permissions act as the "master switch" and determine what actions a u
    * **Create Datasets**: Enables the user to create new supported dataset types. The user who performs this action becomes the **Owner** and the dataset is assigned an initial access state based on your tenant-level settings.
    * **Edit Public Datasets**: Allows the user to modify (append or overwrite) custom datasets set to **Public**, even if they are not the owner.
 
-**Step 2: Manage sharing for a specific dataset**&#x20;
+**Step 2: Manage sharing for a specific dataset**
 
 Once a dataset exists in the **Dataset Management** page, the **Owner** (or an authorized Editor) defines who can see or edit it.
 

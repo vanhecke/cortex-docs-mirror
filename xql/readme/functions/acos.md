@@ -1,3 +1,7 @@
+---
+description: Calculates the inverse cosine of a numeric value in radians.
+---
+
 # acos
 
 Use the `acos()` function to calculate the principal value of the inverse cosine (arccosine) of a numerical expression.

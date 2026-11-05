@@ -14,7 +14,7 @@ This includes information such as:
 * Version
 * Description
 * Created By
-* Controls&#x20;
+* Controls
 * Profiles
 * Labels
 * Is Custom

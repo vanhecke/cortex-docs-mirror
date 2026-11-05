@@ -25,15 +25,19 @@ Understanding what an AI prompt can and cannot do is essential for building effe
 To ensure the LLM provides reliable, accurate, and cost-effective results, use these strategies:
 
 * Provide clear instructions: Explicitly state the task, such as extracting Indicators of Compromise (IOCs) or analyzing a post.
-* Use precise context keys: To save on costs and prevent errors, map inputs to specific keys (for example, `${issue.creation_date}`) instead of passing the entire issue object.
+* Use dynamic inputs: Save on tokens and avoid passing the entire issue object. Enter $ in the prompt and search for only the specific keys needed for the task.
 * Use the optimizer: Click the **Optimize** button in the prompt editor to refine wording and improve consistency using research-backed logic.
 
 ### Bring live data to your prompts
 
-Connect your prompts to live playbook data to make them dynamic and contextual by doing the following.
+Connect your prompts to live playbook data to make them dynamic and contextual. By using dynamic inputs, you can weave specific variables directly into your prompt text to ensure the LLM has the precise incident context it needs to perform its task.
 
-* Weave variables inline: Add variables to your prompt text to provide context for the data, such as "Which issues were created before `${date}`?" or Analyze the following post: `${PostKey}`.
-* Map to context: The placeholders appear in the **Extracted Inputs** list. Click the **{ }** icon to map them to a specific existing playbook data path (for example, mapping `${PostKey}` to `${incident.raw_log_content}`).
+#### How to use dynamic inputs:
+
+* Inline entry: Type the $ symbol or click the +$ button directly in the prompt editor.
+* Search and select: A search bar will open. Type the "pretty name" of a field (e.g., "user name"). The system uses semantic matching to suggest the correct context key.
+* Auto-mapping: When you select a field, the system automatically sets the input name and maps it to the correct path (for example, user\_name maps to ${issue.user.name}).
+* Visual feedback: Inputs appear as colored labels (chips). If a mapping becomes invalid, the chip will show an error state so you can quickly redefine it.
 
 {% hint style="info" %}
 An AI prompt cannot create new context keys. It can only refer to existing keys. The output key is the only key an AI prompt can create. If a variable such as `${PostKey}` is not mapped to existing context data, it cannot be used in the prompt.

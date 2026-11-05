@@ -6,19 +6,23 @@ description: >-
 
 # Resolving cases with AI
 
-To simplify and accelerate case resolution, Cortex XSIAM integrates advanced generative intelligence directly into the case management lifecycle. By leveraging built-in machine learning and intelligent grouping logic, Cortex XSIAM shifts the focus from resolving isolated issues to a holistic approach that resolves the case as a whole:
+Cortex XSIAM builds AI into every stage of the case lifecycle. Instead of handling issues one at a time, you work on the case as a whole, and AI agents can join your case team to work alongside you.
 
-* **Intelligent case grouping:** Cortex XSIAM automatically consolidates related issues, assets and artifacts into a single unified case that reveals the full scope of an attack.
-* **SmartScore prioritization:** Each case is assigned a SmartScore based on its severity and calculated risk. This enables teams to focus on the most critical cases first, ensuring that high-impact security threats, posture gaps, or health issues are handled with appropriate urgency.
-* **AI summarization:** Agentic AI is integrated in the case resolution process to automatically summarize context, help you investigate entities, and suggest remediation actions.
-* **Guided resolution:** The Resolution Center guides you to resolution with actionable tasks that are designed to remediate the entire case as a single entity, significantly accelerating the path to resolution.
+### Prioritization
 
-### **Agentic AI**
+* **Intelligent case grouping:** Cortex XSIAM automatically groups related issues, assets, and artifacts into a single case that shows the full scope of an attack.
+* **SmartScore prioritization:** Each case gets a SmartScore based on its severity and calculated risk, so you can handle the most critical threats, posture gaps, and health issues first.
 
-Cortex XSIAM leverages Agentic AI to collaborate on investigations and actively accelerate the entire resolution lifecycle.
+### Investigation
 
-| Feature                     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| AI-generated case summaries | Instantly analyzes the case’s full scope and impact and accelerates triage.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| Agentic Assistant           | <p>The autonomous "brain" of Cortex XSIAM. It utilizes AI agents that plan, reason, and investigate complex threats, such as cloud identity theft or container breaches. These agents have access to case context and can create plans and perform actions such as running commands, playbooks, and scripts.</p><p>The Agentic Assistant chat provides an interactive and intelligent way to simplify and streamline complex security operations. Enter a prompt using natural language, and your agent plans and executes the most relevant actions to fulfill your request.</p> |
-| Resolution Center           | <p>Provides actionable remediation tasks, recommendations, and progress tracking to guide you step-by-step to a complete resolution.</p><p>With playbook task tracking across all issues and in-context links to the Workplan, you can manage tasks awaiting action, monitor work in progress, and review completed items.</p>                                                                                                                                                                                                                                                    |
+* **AI-generated case summaries:** Get an instant analysis of the case's full scope and impact to speed up triage.
+* **Agentic Assistant:** Chat with AI agents that understand the case context. Enter a prompt in natural language, and the agent plans and runs the most relevant actions, such as commands, playbooks, and scripts, to investigate complex threats like cloud identity theft or container breaches.
+
+For more information, see [Get started with Agentic Assistant chat](../../agentic-assistant-chat/get-started-with-agentic-assistant-chat).
+
+### Remediation
+
+* **Resolution Center:** Work through remediation tasks and recommendations that resolve the entire case. Track playbook and agent tasks across all issues, with in-context links to the Workplan, and see what is waiting for action, in progress, or completed.
+* **Agents as case collaborators:** Dispatch one or more agents to a case from the Cases table. Each dispatched agent joins the case team and is listed with the other team members. When you dispatch an agent, you give it a prompt that defines its task. The agent can run the task once or repeatedly at a set interval. Agents triggered on the case's issues are added to the case team automatically.
+
+Any case team member can follow an agent's progress in the Resolution Center and continue the conversation in the agent's session. When an agent needs a decision or approval, its task waits for you in the Resolution Center.

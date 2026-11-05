@@ -18,7 +18,7 @@ To add a new indicator to an exclusion list:
 2. Click on **New excluded indicator**.
 3. Provide the following information:
    1. **Value**: Add the indicator value. For example, “demisto.com” for a domain. Ensure you are using the correct syntax when defining the values for your exclusion lists.
-   2.  (Optional) **Use Regex**: Select whether to use Regex. A regular expression allows you to match character patterns in a string. The following example would identify "www.demisto.com": _\[A-Za-z0-9!@#$%\\.&]\*demisto\[A-Za-z0-9!@#$%\\.&]\*_&#x20;
+   2.  (Optional) **Use Regex**: Select whether to use Regex. A regular expression allows you to match character patterns in a string. The following example would identify "www.demisto.com": _\[A-Za-z0-9!@#$%\\.&]\*demisto\[A-Za-z0-9!@#$%\\.&]\*_
 
        Classless inter-domain routing (CIDR) enables you to define a range of IP addresses. For example, the IPv4 block 192.168.100.0/22 represents the 1024 IPv4 addresses from 192.168.100.0 to 192.168.103.255.
    3. (Optional) **Reason**: Add a reason as to why you are excluding the indicator.

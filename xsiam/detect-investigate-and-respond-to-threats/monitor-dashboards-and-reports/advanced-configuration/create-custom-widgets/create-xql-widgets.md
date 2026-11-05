@@ -6,6 +6,12 @@ description: Create Cortex XSIAM XQL widgets to visualize query results on dashb
 
 Custom XQL widgets allow you to build charts based on specific Cortex Query Language (XQL) queries. To create an XQL widget, from the **Widget Library** click **Create widget > XQL widget**.
 
+{% hint style="info" %}
+#### Tip
+
+If you don't want to create an XQL widget from scratch, you can use the AI agent to generate a widget and then edit the configuration. Click **Generate with AI** to get started.
+{% endhint %}
+
 {% stepper %}
 {% step %}
 ### Basic configuration
@@ -26,7 +32,7 @@ Custom XQL widgets allow you to build charts based on specific Cortex Query Lang
 1.  In the query editor, define your XQL query.
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Tip:</strong> Select <strong>XQL Helper</strong> to view commonly used commands with example syntax. For more information, see <a href="../../../investigation-and-response/build-xql-queries/how-to-build-xql-queries">How to build XQL queries</a>.</p></div>
-2. (Optional) Add parameters to your query to configure filters and drilldowns on your dashboard. For more information see [Add parameters to a custom XQL widget](add-parameters-to-a-custom-xql-widget).
+2. (Optional) Add parameters to your query to configure filters and drilldown actions on your dashboard. For more information see [Add parameters to a custom XQL widget](add-parameters-to-a-custom-xql-widget).
 3.  (Optional) Change the default time period using the time picker at the top right of the window. Select from the following options:
 
     * **Standard time frames:** Predefined ranges, such as _Last 24 hours_ or _Last 30 days_.
@@ -53,6 +59,7 @@ In the **Widget** tab, select **Graph** and use the **Chart Editor** to configur
 * **Group additional values (Optional):** Select **Group additional values as Others** and set the maximum number of values to display. This reduces clutter by limiting the number of data values to display and grouping additional values in an “Others” category.
 * **Apply default limit (Optional):** Select this to limit the number of returned results for optimal loading times. Alternatively, you can add the limit stage directly to your query.
 * **Baseline (Optional):** Add a baseline reference value to the graph (available for select graph types).
+* **Average (Optional):** Add an average line reference value to the graph (available for select graph types).
 * **Styling (Optional):** Customize colors, fonts, and legend placements as required.
 {% endstep %}
 

@@ -8,6 +8,12 @@ description: >-
 
 You can review the severity and score assigned to the case, and update them if necessary.
 
+{% hint style="info" %}
+**RBAC permissions**
+
+To change the severity of a case or issues, you must have the **Change Severity** sub permission for **Cases and Issues**. This permission is enabled by default for roles with **View/Edit** permission for **Cases and Issues**.
+{% endhint %}
+
 ### Review case severity
 
 In Cortex XSIAM the severity value indicates the urgency of a case. Possible values are **Critical**, **High**, **Medium**, and **Low**. Click on the assigned severity to change the value.

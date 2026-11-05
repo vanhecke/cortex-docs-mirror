@@ -6,11 +6,11 @@ description: >-
 
 # Transform Language (DT)
 
-Cortex XSIAM Transform Language (commonly referred to as DT) is used for various context related functions in Cortex XSIAM. DT is a query language for JSON objects, similar to JSONQuery.
+Cortex XSIAM Transform Language (DT) supports context-related functions. DT queries JSON objects, similarly to JSONQuery.
 
 ### Transform Language context example
 
-The following sample context data shows the various ways DT can access, aggregate, and mutate data.
+This sample context data demonstrates how DT accesses, aggregates, and mutates data.
 
 ```json
 {
@@ -103,15 +103,15 @@ The following sample context data shows the various ways DT can access, aggregat
 
 ### Access nested context values with DT
 
-DT can access keys from nested dictionaries as well as dictionaries.
+DT accesses keys in dictionaries, including nested dictionaries.
 
-Using the above context data sample, you can access the following key values:
+Using the sample context data, you can access:
 
-* The "Continent" key value, located in the "Geo" dictionary, which is located in the "MaxMind" dictionary.
-* The "Hostname" key value, located in the "IP" dictionary.
-* The "FirstSeen" key value, located in the "RecordedFuture" dictionary, which is located in the "IP" dictionary.
+* The `Continent` value in the `Geo` dictionary under `MaxMind`.
+* The `Hostname` value in the `IP` dictionary.
+* The `FirstSeen` value in the `RecordedFuture` dictionary under `IP`.
 
-Access the key values using the following DT statements:
+Use these DT statements to access the values:
 
 | Example                          | Result                         |
 | -------------------------------- | ------------------------------ |
@@ -121,15 +121,15 @@ Access the key values using the following DT statements:
 
 ### Access context arrays with DT
 
-Access array values as you access any other dictionary (or JSON) key in dot notation, with an index.
+Access array values with dot notation and an index, as you would other JSON keys.
 
 {% hint style="info" %}
 Indices start with 0, not 1.
 {% endhint %}
 
-Using the above context data sample:
+Using the sample context data:
 
-Under "URLScan", there is an array called "Certificates". If you want to access the "SubjectName" value of the first entry, use the following DT statement.
+`URLScan` contains a `Certificates` array. To access the first entry's `SubjectName`, use this DT statement:
 
 | Example                                     | Result                                                                                              |
 | ------------------------------------------- | --------------------------------------------------------------------------------------------------- |
@@ -137,15 +137,15 @@ Under "URLScan", there is an array called "Certificates". If you want to access 
 | `${URLScan.Certificates.[0].SubjectName}`   | www.google.com                                                                                      |
 | `${URLScan.Certificates.[0:2].SubjectName}` | \["www.google.com", "\*.google.com", "www.google.de"]                                               |
 
-If you want to retrieve a range of results, you can use **`[0:9]`** where "0" is the beginning of the array and "9" is the 9th position in the array.
+To retrieve a result range, use `[0:9]`, where `0` is the first array position and `9` is the ninth.
 
 ### Filter context data with DT selectors
 
-DT also allows for conditions within the statement itself and uses JavaScript to select the context items. This is a way to bind results together by embedding a selection into the DT string.
+DT supports conditions within statements. Use JavaScript selectors to filter context items and bind results in a DT string.
 
-Notice that `val` is used quite often in the DT string. This is a JavaScript method that exposes the value at the given context path.
+The `val` JavaScript method exposes the value at the current context path.
 
-The following are a few examples of selector methods:
+These examples use selector methods:
 
 | Example                                                                                           | Result                                                                               | Description                                                                                                                                                                                                            |
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -156,9 +156,9 @@ The following are a few examples of selector methods:
 | `${URLScan.Certificates(val.SubjectName.indexOf('de') == val.length-2).ValidTo}`                  | `2019-03-13 08:16:00`                                                                | Returns all ValidTo for certificates that have SubjectName ending with de. Notice that we tested a relative path to “SubjectName” (“de”) and returned a different path (“ValidTo”).                                    |
 | `${URLScan.Certificates(val.ValidFrom == val1---URLScan.Certificates.[0].ValidFrom).SubjectName}` | `["<span>www.google</span>.com", "<span>www.google</span>.de", "*.apis.google.com"]` | Returns all SubjectNames for certificates that have the same ValidTo time as the first certificate in the array. Note that the bind value (val1) does not start with ‘.’ and will DT the context from the top context. |
 
-Selectors help avoid duplicate entries and can be used to add context to existing entries.
+Selectors help avoid duplicate entries and add data to existing entries.
 
-An example of how this can be used in your code:
+For example:
 
 ```python
 ec = {
@@ -179,13 +179,13 @@ demisto.results({
 })
 ```
 
-The code snippet `'URL(val.Data &amp;&amp; val.Data == obj.Data)'` will look for entries in the context whose name found under "Data" are the same. If it finds a match, it will update the existing context, If it does not, it will create a new entry in the context because it views the entry as "unique" to the existing values.
+The `'URL(val.Data &amp;&amp; val.Data == obj.Data)'` expression finds context entries with matching `Data` values. When it finds a match, it updates the existing context. Otherwise, it creates a new context entry.
 
 ### Transform context data with DT mutators
 
-Since DT is JavaScript-based, it can also mutate a result if your integration needs a different result format. A classic use case for this is joining a server address obtained from another integration to an endpoint found by your integration to create a URL which may be used by your integration at a later time.
+Because DT is JavaScript-based, it can transform results into another format. For example, combine a server address from one integration with an endpoint from another to create a URL for later use.
 
-Following are a few examples:
+These examples use DT mutators:
 
 | Example                                                                                                                         | Result                                                    | Description                                                                                                    |
 | ------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |

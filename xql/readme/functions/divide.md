@@ -1,3 +1,7 @@
+---
+description: Divides two numeric values and returns the quotient.
+---
+
 # divide
 
 Use the `divide()` function to perform arithmetic division, calculating the quotient of two numbers.

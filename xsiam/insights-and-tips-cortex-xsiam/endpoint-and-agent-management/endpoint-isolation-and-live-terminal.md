@@ -18,7 +18,7 @@ Isolation blocks all network traffic on the endpoint except communication with C
 Isolate an endpoint manually from the endpoint, issue, or case, or automatically from a playbook or automation rule. The request reaches the XDR agent at its next heartbeat. Isolated endpoints can't receive XDR agent upgrades. See [Isolate an endpoint](../../detect-investigate-and-respond-to-threats/investigation-and-response/response-actions/isolate-an-endpoint).
 
 {% hint style="info" %}
-XDR agents can request endpoint isolation.&#x20;
+XDR agents can request endpoint isolation.
 
 Keep isolation actions sensitive so that an analyst approves each request.
 {% endhint %}

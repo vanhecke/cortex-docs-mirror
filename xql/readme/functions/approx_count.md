@@ -1,3 +1,7 @@
+---
+description: Estimates the number of distinct field values in a `comp` aggregation.
+---
+
 # approx\_count
 
 Use the `approx_count()` function to calculate an approximate count of distinct values in a specified field.

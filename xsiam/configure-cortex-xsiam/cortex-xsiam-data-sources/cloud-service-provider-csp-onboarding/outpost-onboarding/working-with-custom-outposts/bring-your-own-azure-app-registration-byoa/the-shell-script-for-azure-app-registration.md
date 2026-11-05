@@ -1,13 +1,17 @@
 ---
 description: >-
-  You can run this helper shell script to set up your resources and retrieve
-  their IDs for use while creating your Azure BYOA outpost. This page provides
-  technical, "read-me style" details about the scr
+  For Azure outposts with your own app registration (BYOA): run this helper
+  shell script to create the app registration and, optionally, the scanner
+  managed identities, and retrieve their IDs for the ou
 ---
 
 # The shell script for Azure app registration
 
-The script described and included on this page is an example of how to provision the Azure resources that the Bring Your Own App (BYOA) feature needs. You can run it as-is, or treat it as a reference and create the equivalent resources by hand or via your own IaC.
+{% hint style="info" %}
+**Note:** This topic applies only to Azure outposts where you turn on **Bring Your Own App Registration**. If Cortex creates the app registration for you, skip this topic.
+{% endhint %}
+
+The script described and included on this page is an example of how to provision the Azure resources that you need to bring your own app registration (BYOA). You can run it as-is, or treat it as a reference and create the equivalent resources by hand or via your own IaC.
 
 The script creates the Entra-side identities and delegates the minimum Azure RBAC the Terraform runner needs, so that the subsequent `terraform apply` can attach all Federated Identity Credentials (FICs) without ever holding a client secret or any Entra-level powers of its own.
 
@@ -329,7 +333,7 @@ The following notes describe security-relevant properties of what the script pro
 
 ## A sample shell script
 
-You can use this sample `setup-byo-app-registration.sh` script as a basis to set up the app registration for your Azure BYOA outpost.
+You can use this sample `setup-byo-app-registration.sh` script as a basis to set up your own app registration for an Azure outpost.
 
 {% hint style="info" %}
 **Important**! Because if you modify this script to suit your organization's needs, Palo Alto Networks won't be able to offer additional support.

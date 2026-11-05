@@ -17,7 +17,7 @@ For more information about managing report templates see [Manage dashboards and 
 You can use the following elements to build your reports:
 
 * **Widgets:** The modular building blocks of a dashboard. Drag widgets on to your blank canvas to start building your report. Choose from predefined system widgets or create custom widgets that analyze specific datasets using XQL, Scripts, or by using AI.
-* **Static elements:** Headers, titles, and free text blocks that can help you structure your report
+* **Static elements:** Headers, titles, logo, and free text blocks that can help you structure your report
 * **Templates:** Pre-configured layouts designed for specific use cases (such as SOC overviews or threat hunting) to help you deploy functional reports instantly.
 * **Filters:** Global filters that allow dashboard users to adjust the dashboard's scope by selecting predefined or dynamic values.
 

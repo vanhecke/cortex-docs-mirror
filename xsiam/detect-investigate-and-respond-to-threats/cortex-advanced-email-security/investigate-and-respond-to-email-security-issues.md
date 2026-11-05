@@ -96,7 +96,7 @@ When you open the causality card for multi-event issues, you can see all the ema
 
     Click the email envelope to see the email details in the **Events** table.<br>
 
-    Click the eye icon to view the email. In the **Email overview**, you can see the remediation status of the email, details of the email, remediation recommendations including highlighted sentiments, and the option to **View as image** a snapshot of the email.
+    Click the eye icon to view the email. In the **Email overview**, you can see the remediation status of the email, details of the email, remediation recommendations including highlighted sentiments, and the option to **View as image** a snapshot of the email. Each email that contains a QR code is marked with a small QR code symbol.
 *   Recipients: Number of users who received this email. A lightning symbol above the recipient indicates an automated remediation action was taken for this user.
 
     Click the number to see all the user names.

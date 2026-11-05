@@ -181,7 +181,7 @@ You must set up an egress configuration in Cortex Gateway to allow Cortex to sen
 1. Copy the **Account/Server URL** from your **Account Details** in Snowflake, and replace any underscores ( \_ ) with hyphens ( - ).
 2. Navigate to the Cortex gateway and go to **Permission Management → Egress Configuration**.
 3. Click **+Path** to add a new path.
-4. Set the **Flow** to **Snowflake** and enter your formatted **Snowflake Account/Server URL** (using hyphens instead of underscores) in the **Path** field, then click **Add**.&#x20;
+4. Set the **Flow** to **Snowflake** and enter your formatted **Snowflake Account/Server URL** (using hyphens instead of underscores) in the **Path** field, then click **Add**.
 
 #### Task 3: Connect Snowflake to Cortex XSIAM
 
@@ -196,7 +196,7 @@ You must set up an egress configuration in Cortex Gateway to allow Cortex to sen
 9. If you checked **My Snowflake is protected by network policies**, you will be provided with an **IPs List**. You must allow access from the listed IPs in Snowflake. (Create a new policy or update an existing policy to allow the IPs on the **Governance & Security → Network Policies** page.)
 10. Enter your **User Name** and **Login Name**. On the account details page, these are the values with the same names. If you use the `DESC USER <username>` query, the **User Name** is the `NAME` and the **Login Name** is the `LOGIN_NAME`.
 
-You can now generate a script to run in Snowflake.  To complete the setup now, proceed to task 4.
+You can now generate a script to run in Snowflake. To complete the setup now, proceed to task 4.
 
 If you want to run the script later, you can leave the setup in a pending state and return to it when you're ready. To do so:
 
@@ -210,12 +210,12 @@ The incomplete instance configuration is saved and you can reopen it to finish t
 #### Task 4: Generate and run the script
 
 1. Click **Generate Script.**
-2. Copy or download the script.&#x20;
+2. Copy or download the script.
 3. Open a web browser, navigate to the Snowflake login page, and log in with the administrator account you verified in Task 1.
 4. From the left navigation pane, select **Projects** → **Workspaces**.
 5. From the Workspaces navigation pane, select **+ Add new** → **SQL file**.
 6. Use the dropdown menus in the top-right corner of the query editor to select the `ACCOUNTADMIN` role, an active virtual warehouse, and the database (and associated schema) where the network rules will be created.
-7. Copy the script into the query editor.&#x20;
+7. Copy the script into the query editor.
 8. Click **Run** in the upper-left corner of the query editor to execute the SQL statements. (It can take some time for the script to run depending on the number of databases and amount of data in your Snowflake account.)
 9. Click **Save.**
 10. Click **Next**.

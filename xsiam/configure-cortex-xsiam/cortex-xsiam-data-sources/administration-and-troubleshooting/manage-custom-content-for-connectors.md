@@ -177,7 +177,7 @@ NAME                TYPE          PACK NAME     PACK VERSION
 MyIntegration.yml   Integration   My Pack       1.0.0
 ```
 
-&#x20;                                               \
+\
 **Step 6: Verify in Cortex XSIAM**
 
 1. Log in to Cortex XSIAM.

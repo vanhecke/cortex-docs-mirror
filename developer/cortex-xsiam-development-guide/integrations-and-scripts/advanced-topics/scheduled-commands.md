@@ -4,18 +4,18 @@ description: Cortex XSIAM guidance for scheduling commands in playbook tasks.
 
 # Scheduled Commands
 
-A command can schedule the future execution of another command. In playbook tasks using scheduled commands, the task does not proceed to the next task until it is done with all scheduled commands and there is no future execution scheduled. When a playbook waits for a command execution, it does not use a worker, since workers are only used at the time commands are executed.
+A command can schedule another command to run later. In playbook tasks, the task does not move on until all scheduled commands finish and no future execution remains. A waiting playbook does not use a worker. Workers are used only when commands run.
 
-You can use scheduled commands in a polling flow when a command cannot return the full result in a single execution (for example, when a remote process hasn't finished execution). Scheduled commands enable you to try the command again later and return the full results when available. For an example, see [Cortex XDRIR Endpoint Isolation](https://xsoar.pan.dev/docs/reference/integrations/cortex-xdr---ir#xdr-endpoint-isolate).
+Use scheduled commands for polling when a command cannot return a complete result in one execution. For example, a remote process may still be running. Schedule another execution to retrieve the complete result when it is available. For an example, see [Cortex XDRIR Endpoint Isolation](https://xsoar.pan.dev/docs/reference/integrations/cortex-xdr---ir#xdr-endpoint-isolate).
 
 ### Scheduled command YAML prerequisites
 
-* Integration - in the integration YAML, under the command root, add `polling: true`.
-* Script - in the script YAML, in the root of the file, add `polling: true`
+* **Integration:** Add `polling: true` under the command root in the integration YAML file.
+* **Script:** Add `polling: true` at the root of the script YAML file.
 
 ### Use the `polling_function` decorator
 
-The `polling_function` decorator can be used to avoid much of the code you would otherwise need to implement to write a polling function.
+Use the `polling_function` decorator to avoid implementing much of the polling logic yourself.
 
 All functions implementing this decorator must always return a `PollResult` object.
 
@@ -25,7 +25,7 @@ Args must be the first parameter in the function definition and call.
 
 #### `polling_function` decorator example
 
-In the example below, we are polling against the `client.call_api` function. If the API has a successful response, we return our results wrapped in a `PollResult` object. If the response is not successful, we return whether to `continue_to_poll` according to the results of the `should_not_keep_polling` function. A Boolean or a predicate can be passed to `continue_to_poll`
+The following example polls `client.call_api`. A successful API response returns results in a `PollResult` object. Otherwise, `should_not_keep_polling` determines the value of `continue_to_poll`. You can pass a Boolean or predicate to `continue_to_poll`.
 
 ```python
 @polling_function('cs-falcon-sandbox-result')
@@ -67,14 +67,12 @@ def some_polling_command(args: Dict[str, Any], client: Client):
 | partial\_result      | CommandResults          | `CommandResults` to return, even though we will poll again.                                                                                                                                                                                                                                                                                                                                                   |
 
 {% hint style="info" %}
-**Note**
-
 To ignore scheduled War Room entries, add `hide_polling_output` as a Boolean argument to the command in the YAML file. For an example, see the [cs-falcon-sandbox-scan](https://github.com/demisto/content/blob/849fee1dfe10907158e5c307dd367284accee2a0/Packs/CrowdStrikeFalconSandbox/Integrations/CrowdStrikeFalconSandboxV2/CrowdStrikeFalconSandboxV2.yml#L65) command.
 {% endhint %}
 
 ### Advanced scheduled command example
 
-In this example, we are trying to implement a command that submits a URL for analysis and then polls for the result. The proper way to implement this is to split the flow into two commands, the `submit` command and the `find` command. The `find` command is a polling command, and is useful on its own without the context of `submit`. We want to perform the `submit` command once and poll on the `get_result` command until we have a response. We will then have the `submit-file` command call the `find-url` command.
+This example submits a URL for analysis, then polls for its result. Implement this flow as two commands: `submit` and `find`. The `find` command polls independently and remains useful without `submit`. Run `submit` once, then poll `get_result` until it returns a response. The `submit-file` command then calls `find-url`.
 
 ```python
 @polling_function('find-url')
@@ -100,7 +98,7 @@ def submit_url_command(args: Dict[str, Any], client: Client):
 
 ### ScheduledCommand class
 
-For scenarios the `polling_function` decorator does not cover, you can use the `ScheduledCommand` class for more advanced control over polling. `ScheduledCommand` is an optional class that enables scheduling commands via the command results.
+For polling scenarios that the `polling_function` decorator does not cover, use `ScheduledCommand`. This optional class provides more control and schedules commands through command results.
 
 | Arg                             | Type | Description                                                                                                                                                                                 |
 | ------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -109,29 +107,31 @@ For scenarios the `polling_function` decorator does not cover, you can use the `
 | args (optional)                 | dict | Arguments to use when executing the command.                                                                                                                                                |
 | timeout\_in\_seconds (optional) | int  | Number of seconds until the polling sequence timeouts.                                                                                                                                      |
 
-When provided to `CommandResults` it transforms the result into a **schedule result**. After the next\_run\_in\_seconds delay, the command will be executed. The scheduled command can return another **schedule result** that schedules another scheduled command and so on.
+When you provide a `ScheduledCommand` to `CommandResults`, it becomes a **schedule result**. The command runs after the `next_run_in_seconds` delay. It can return another **schedule result** to schedule the next execution.
 
-The schedule sequence completes when any one of three terminating actions occur:
+The schedule sequence completes in one of these situations:
 
-* Done: The integration finishes a schedule sequence by not returning a schedule result. Otherwise, the sequence continues as long as a schedule result is returned.
-* Error: The schedule sequence finishes with an error when a command in the sequence returns an error result.
-* Timeout (automatically handled): The schedule sequence finishes execution with a timeout error when the timeout is reached. Cortex XSIAM returns the timeout error entry automatically.
+* **Done:** The integration stops returning a schedule result. Otherwise, the sequence continues.
+* **Error:** A command in the sequence returns an error result.
+* **Timeout:** The timeout is reached. Cortex XSIAM returns the timeout error entry automatically.
 
 ### Polling scripts and ScheduledCommand
 
-When a script with polling: true is re-run because it still has work to do (for example, `items_remaining > 0`), it ignores any new arguments you try to pass it. Instead, it re-runs with the original arguments from the very first time the script was executed in that sequence. This behavior is by design for polling scripts, which are meant to repeatedly check on a single, long-running task. The system assumes you want to keep checking on the same task with the same initial parameters. If you need to pass new information or manage different stages of a task, the best and most reliable way to do this is to store the data in the incident context. This ensures your script can access and update the necessary information throughout its different runs, regardless of the polling logic.
+When a script with `polling: true` runs again because work remains, such as `items_remaining > 0`, it ignores new arguments. It instead uses the original arguments from the first execution in that polling sequence.
+
+This behavior supports repeated checks of one long-running task with the same parameters. To pass new information or manage task stages, store the data in incident context. The script can then access and update that data throughout the polling sequence.
 
 ### Hide scheduled War Room entries
 
-You can prevent printing the `Scheduled Entries` to the War Room when there is no output. However, this is possible only for entries that are subsequent to the first entry, since the first entry is expected to provide context about the expected final result. This means the first entry is always expected to have a result, but the entries that come after it may be empty until a non-scheduled result is returned.
+You can prevent empty `Scheduled Entries` from appearing in the War Room. This applies only after the first entry. The first entry must provide context for the expected final result. Later entries can remain empty until a non-scheduled result is returned.
 
-It is recommended to prevent printing to the War Room until the final result is available, since the schedule icon provides the scheduling context via its tooltip . To prevent War Room entries while using a `ScheduledCommand`, return a `CommandResults` with just a `scheduled_command`.
+Avoid War Room output until the final result is available. The schedule icon provides scheduling context in its tooltip. To suppress War Room entries when using `ScheduledCommand`, return a `CommandResults` object containing only `scheduled_command`.
 
 For example: `return_results(CommandResults(scheduled_command=scheduled_command))`
 
 #### Polling script ScheduledCommand example
 
-In the following example, if the `status` is not `complete` then a result with `scheduled_command` is returned. After `interval_in_seconds` seconds (60 by default), the result schedules a poll for the search status and result. This is done in the next run as well, and repeats until the status is complete.
+In the following example, a status other than `complete` returns a result with `scheduled_command`. After `interval_in_seconds` seconds, which defaults to 60, the result schedules another poll for the search status and result. This continues until the status is complete.
 
 ```python
 def run_polling_command(args: dict, cmd: str, search_function: Callable, results_function: Callable):
@@ -181,15 +181,15 @@ def run_polling_command(args: dict, cmd: str, search_function: Callable, results
 
 ### Use scheduled commands with `demisto.executeCommand`
 
-When using `demisto.executeCommand()` a command or a script that returns a **schedule result** will not schedule a command execution. However, its result will contain the schedule metadata.
+When you use `demisto.executeCommand()`, a command or script that returns a **schedule result** does not schedule an execution. Its result still contains the schedule metadata.
 
-We recommend creating a new result with the `ScheduledCommand` class to schedule a future script execution.
+Create a new result with `ScheduledCommand` to schedule a future script execution.
 
-Advanced users can extract the schedule metadata, and use it when scheduling the future script execution. The schedule metadata fields are: `PollingCommand`, `NextRun`, `Timeout`, and `PollingArgs` (for more information, see `return_results` in [Python code conventions](../developing/python-code-conventions)).
+You can also extract schedule metadata to schedule the future script execution. The fields are `PollingCommand`, `NextRun`, `Timeout`, and `PollingArgs`. For more information, see `return_results` in [Python code conventions](../developing/python-code-conventions).
 
 #### `demisto.executeCommand` example
 
-For the `autofocus-search-samples` command that may return a **schedule result** (if it has `Metadata.polling` in its fields and `af_cookie` in its `Contents`) or a non-scheduled result, the wrapping script `AutoFocusSearchScript` can handle it as follows.
+The `autofocus-search-samples` command can return a **schedule result** when its fields include `Metadata.polling` , and its `Contents` includes `af_cookie`. Otherwise, it returns a non-scheduled result. The `AutoFocusSearchScript` wrapper can handle both results as follows.
 
 ```python
 args = demisto.args()

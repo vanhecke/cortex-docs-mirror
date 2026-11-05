@@ -27,8 +27,8 @@ To deliver these outcomes, the platform utilizes the following components:
 
 * SaaS Security Checks: provides continuous oversight of security configurations.
 * SaaS Agent Security: Provides automated enforcement and visibility of AI agents on platforms such as Salesforce and Microsoft Copilot.
-* Data Security:  Provides deep inspection and remediation of at-rest assets within sanctioned environments.
-* Identity Security: Provides tools to implement Zero Trust access controls to defend against malicious insiders and sophisticated threat actors.
+* Data Security: Provides deep inspection and remediation of at-rest assets within sanctioned environments.
+* [Identity Security](cortex-cloud-saas-security/saas-identity-security): Provides tools to implement Zero Trust access controls to defend against malicious insiders and sophisticated threat actors.
 * Threat Security: Proactively identifies anomalous behaviors and simplifies monitoring with user risk scores and predefined situational policies.
 
 <br>

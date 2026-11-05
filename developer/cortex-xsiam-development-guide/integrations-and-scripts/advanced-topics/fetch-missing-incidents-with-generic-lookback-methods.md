@@ -1,42 +1,48 @@
 ---
-description: Cortex XSIAM guidance for retrieving missing cases with generic lookback.
+description: >-
+  Use the generic lookback methods to retrieve issues that a fetch-incidents run
+  missed in Cortex XSIAM.
 ---
 
-# Fetch missing cases with generic lookback methods
+# Fetch missing issues with generic lookback methods
 
-During a `fetch-incidents` run, some edge case scenarios may cause you to miss cases from the third-party product.
+In Cortex XSIAM, the `fetch-incidents` command creates issues. Cortex XSIAM then groups related issues into cases. During a `fetch-incidents` run, some edge-case scenarios can cause you to miss issues from a third-party product.
 
 The most common scenarios are:
 
-* Indexing issues in the product: For example, if case A was created before case B and only B was indexed, `fetch-incidents` fetches only B and not A. If A was indexed after the fetch was called, the next fetch fetches only from the created time of B.
-* An update in the case information: Some implementations of `fetch-incidents` use a query filter to fetch only specific cases. If initially a case did not match the query (meaning, it was not fetched) but at some point it was updated so that it now matches the query, `fetch-incidents` does not pull the updated case because the time to fetch it already passed.
+* **Indexing issues in the product:** For example, issue A was created before issue B, but only issue B was indexed. The `fetch-incidents` command fetches only issue B. If issue A is indexed after the fetch runs, the next fetch starts from the creation time of issue B and skips issue A.
+* **An update to the issue information:** Some implementations of `fetch-incidents` use a query filter to fetch only specific issues. An issue that did not match the query was not fetched. If the issue is later updated so that it matches the query, `fetch-incidents` does not pull the updated issue because the fetch time window has already passed.
 
 ### Configure the `look_back` parameter
 
-The `look_back` parameter enables configuring how far back in time (in minutes) `fetch-incidents` will look to get cases created a while ago but indexed a few minutes ago. In addition, the `LastRun` object stores the following fields to be used by the lookback methods:
+The `look_back` parameter sets how far back in time, in minutes, `fetch-incidents` looks for issues. Use the `look_back` parameter to get issues that were created earlier but indexed only a few minutes ago.
 
-* `time` - The time to fetch the next fetch call (as in a regular fetch).
-* `limit` - The maximum number of cases retrieved in the next fetch. If the current fetch run has the same `start_time` as the last fetch (determined in `get_fetch_run_time_range()`), this field is increased by the limit instance parameter value, and then cases retrieved in the last fetch are filtered out.
-* `found_incident_ids` - The IDs of cases fetched in previous runs. Used for filtering duplicates in the next runs.
+The `LastRun` object stores the following fields for the lookback methods:
+
+* `time`: The start time for the next fetch call, as in a regular fetch.
+* `limit`: The maximum number of issues to retrieve in the next fetch. If the current fetch run has the same `start_time` as the last fetch, the `limit` field increases by the value of the `limit` instance parameter. Issues retrieved in the last fetch are then filtered out. The `get_fetch_run_time_range()` method determines the `start_time` value.
+* `found_incident_ids`: The IDs of issues fetched in previous runs. The lookback methods use these IDs to filter out duplicates in the next runs.
 
 ### Generic case lookback methods
 
-Lookback is implemented using the following generic methods. For more information about lookback generic methods, see [CommonServerPython](https://xsoar.pan.dev/docs/reference/api/common-server-python).
+The following generic methods implement lookback. For more information about the generic lookback methods, see [CommonServerPython](https://xsoar.pan.dev/docs/reference/api/common-server-python).
 
-* `get_fetch_run_time_range()` - Using the last run object and other parameters, this method calculates and retrieves the time range in which to fetch. If the `look_back` parameter is defined, then the start time will always be greater than or equal to `now - look_back`.
-*   `filter_incidents_by_duplicates_and_limit()` - After getting the cases using the third-party API call, you need to filter out duplicate cases. From the example above, after case A is indexed, the next fetch gets cases A and B, but B must be filtered out since it was already fetched.
+* `get_fetch_run_time_range()`: Calculates and returns the time range for the fetch, based on the last run object and other parameters. If the `look_back` parameter is defined, the start time is always greater than or equal to `now - look_back`.
+* `filter_incidents_by_duplicates_and_limit()`: Filters out duplicate issues after the third-party API call returns the issues. In the indexing scenario, after issue A is indexed, the next fetch gets issues A and B. The `filter_incidents_by_duplicates_and_limit()` method filters out issue B because issue B was already fetched.
+* `update_last_run_object()`: Updates the existing last run object and returns the updated object. The method gets the found IDs from the `get_found_incident_ids()` helper. The method gets the new time and limit from the `create_updated_last_run_object()` helper.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If after filtering duplicates you have more cases than the limit, <code>fetch-incidents</code> will get only up to the limit number of cases.</p></div>
-* `update_last_run_object()` - Updates the existing last run object. The function updates the found IDs from the `get_found_incident_ids` function and also updates the new time and limit from the `create_updated_last_run_object` function and returns the updated last run object.
+{% hint style="info" %}
+&#x20;If more issues than the limit remain after duplicates are filtered out, `fetch-incidents` gets only up to the limit number of issues.
+{% endhint %}
 
-### Case lookback helper methods
+### Lookback helper methods
 
-The following helpers are used in the above lookback methods, and should not be used when implementing `fetch-incidents` in the integration.
+The generic lookback methods use the following helpers internally. Do not call these helpers directly when you implement `fetch-incidents` in an integration.
 
-* `get_latest_incident_created_time()` - Given a list of cases and the created time field, this function returns the latest case creation time.
-* `remove_old_incidents_ids()` - Removes old case IDs from the last run object to avoid overloading.
-* `get_found_incident_ids()` - Returns a list of newly fetched case IDs. This is saved in the last run object and used to filter duplicates in the next `fetch-incidents` call.
-* `create_updated_last_run_object()` - Creates a new last run object with a new time and limit for the next fetch.
+* `get_latest_incident_created_time()`: Returns the latest creation time from a list of issues and the created time field.
+* `remove_old_incidents_ids()`: Removes old issue IDs from the last run object to keep the object from growing too large.
+* `get_found_incident_ids()`: Returns a list of newly fetched issue IDs. The last run object stores the list. The next `fetch-incidents` call uses the list to filter out duplicates.
+* `create_updated_last_run_object()`: Creates a new last run object with a new time and limit for the next fetch.
 
 ### Fetch cases with lookback example
 
@@ -74,8 +80,8 @@ def fetch_incidents(params: dict):
     demisto.setLastRun(last_run)
 ```
 
-### Case lookback notes
+### Lookback usage notes
 
-* Fetching cases is flexible, and you can use the various functions according to your needs.
-* You can also use the generic methods for regular `fetch-incidents` without lookback.
-* If the `look_back` value is increased by `k` minutes, you may get duplicate cases for the `k` minutes that overlap with the previous fetch.
+* Use the lookback methods in whatever combination your integration needs.
+* You can also use the generic methods for a regular `fetch-incidents` implementation without lookback.
+* If you increase the `look_back` value by `k` minutes, you can get duplicate issues for the `k` minutes that overlap with the previous fetch.

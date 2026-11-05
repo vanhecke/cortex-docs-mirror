@@ -4,12 +4,13 @@ description: Use Mural data with Cortex XSIAM.
 
 # Mural
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
 * SaaS Posture Configuration Monitoring: Detect, monitor and alert on settings of your SaaS application.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application.
+* Identity Posture: Maintain visibility and control over Mural identities, including users, groups, roles, and privileges.
 
 ### How to configure the Mural connector <a href="#how-to-configure-the-aha-connector" id="how-to-configure-the-aha-connector"></a>
 
@@ -40,7 +41,7 @@ Perform the following actions in the order specified.
 2. Select **Settings > Data Sources and Integrations > Add New**. You can use the Search bar to find the app you want to connect to.
 3. Click the Mural tile.
 4. Under **Capabilities**, enter a name for your application.
-5. Select Security Posture under Default Capabilities and click Next.
+5. Under **Select Capabilities**, select Security Posture, Identity Posture, or both.
 6. Under **Connections**, enter your API key.
 7. Under **Configurations**, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 8. A confirmation message indicates that Harness is successfully connected. Confirm the Summary details and click **Save instance**.

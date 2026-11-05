@@ -4,7 +4,7 @@ description: Use Cursor data with Cortex XSIAM.
 
 # Cursor
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
@@ -33,7 +33,7 @@ Due to Cursor Enterprise API restrictions, any discovery for Tools and Knowledge
 3. In the **Add Data Sources or Integrations** page, search for Cursor.
 4. Under **Recommended**, hover over the new Cursor integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Select Security Posture under **Select Capabilities**.
 7. Click **Next**.
 8. Under **Connection**, enter your Instance URL, and API Key.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

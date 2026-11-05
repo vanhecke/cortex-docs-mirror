@@ -4,7 +4,7 @@ description: Use Box data with Cortex XSIAM.
 
 # Box
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
@@ -16,7 +16,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 **Prerequisites**
 
 * Administrative privileges in your Box instance, including the ability to access the Admin and Dev console.
-* Box Enterprise Advanced license, to access Box AI Studio and build custom agents.&#x20;
+* Box Enterprise Advanced license, to access Box AI Studio and build custom agents.
 {% endhint %}
 
 To access Box, Cortex XSIAM requires the following information, which you will specify during the connection process.
@@ -71,7 +71,7 @@ To access Box, Cortex XSIAM requires the following information, which you will s
 3. In the **Add Data Sources or Integrations** page, search for Sentry.
 4. Under **Recommended**, hover over the new Sentry integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Select Security Posture under **Select Capabilities**.
 7. Click **Next**.
 8. Under **Connection**, enter your Enterprise ID, Client ID, and Client Secret.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

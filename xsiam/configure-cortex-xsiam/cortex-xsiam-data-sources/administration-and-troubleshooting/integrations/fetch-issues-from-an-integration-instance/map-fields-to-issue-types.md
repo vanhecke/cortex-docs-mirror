@@ -22,7 +22,7 @@ You can use this procedure for creating a classifier or duplicating an existing 
    * **Pull from instance:** Select an existing integration instance.
    * **Select schema:** When the integration supports this option, retrieve all integration fields from the database. You can view the fields available for each event type.
    * **Upload JSON:** Upload a formatted JSON file that contains the fields you want to map.
-4. Under **Issue Type**, start by mapping out the **Common Mapping**. \
+4. Under **Issue Type**, start by mapping out the **Common Mapping**.\
    This mapping includes fields common to all issue types and saves time by not having to define these fields individually in each issue type.
 5. Click the event attribute to which you want to map. You can further manipulate the field using filters and transformers.
 6. You can click **Auto Map** to automatically map fields with common or similar names to fields in Cortex XSIAM. For example, Severity to Importance or Description to Description.

@@ -4,7 +4,7 @@ description: Use Shopify SaaS posture monitoring data for Cortex XSIAM.
 
 # Shopify
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
@@ -71,7 +71,7 @@ Your store name is the subdomain of the default URL Shopify assigned when you cr
 3. In the **Add Data Sources or Integrations** page, search for Shopify.
 4. Under **Recommended**, hover over the new Shopify integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Select Security Posture under **Select Capabilities**.
 7. Click **Next**.
 8. Under **Connection**, enter the API Token and Store Name.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

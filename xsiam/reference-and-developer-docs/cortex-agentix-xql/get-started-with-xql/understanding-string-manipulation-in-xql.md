@@ -55,8 +55,6 @@ Example
 1\. Double quotes (`"*test"`): Matches strings containing the specified sequence, such as `adam.testadam`, where `test` appears within the string.\
 Example:
 
-
-
 ```
 string = adam.testadam
 operator = "*test"

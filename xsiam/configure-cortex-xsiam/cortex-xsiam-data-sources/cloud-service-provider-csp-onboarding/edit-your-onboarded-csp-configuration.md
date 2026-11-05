@@ -6,6 +6,10 @@ description: Update onboarded cloud configurations in Cortex XSIAM.
 
 In order to make changes to your onboarded CSP configuration, you first modify the cloud instance settings in Cortex XSIAM and download an updated authentication template. After uploading the updated template to the CSP environment, you execute the template and then the changes take effect.
 
+{% hint style="info" %}
+**IBM Cloud:** For the IBM Cloud procedure, including which edits require a Terraform run and how to apply them with **Manually apply edit**, see [Edit an IBM Cloud cloud instance](ibm-cloud-cloud-onboarding/edit-an-ibm-cloud-cloud-instance). To rotate the API key, see [Rotate the IBM Cloud API key](ibm-cloud-cloud-onboarding/rotate-the-ibm-cloud-api-key).
+{% endhint %}
+
 1. Navigate to **Settings → Data Sources & Integrations**.
 2. Identify the Cloud Service Provider you want to update and click **View Details**.
 3. In the **Cloud Instances** page, identify the cloud instance you want to edit and click the **Configuration** pencil icon to edit the instance.

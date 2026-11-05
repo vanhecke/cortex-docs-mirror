@@ -15,7 +15,7 @@ The `closeInvestigation` command supports the `closeReason` and `closeNotes` arg
 **Notes:**
 
 * When an issue is resolved, it remains linked to a case. Once all of the issues in a case are resolved, the case is automatically closed.
-* When you close an issue, you have the option to create an issue exclusion rule. This option requires **View/Edit** permission for **Exceptions Configuration > Issue Exclusions**.&#x20;
+* When you close an issue, you have the option to create an issue exclusion rule. This option requires **View/Edit** permission for **Exceptions Configuration > Issue Exclusions**.
 {% endhint %}
 
 ### Example of using the closeInvestigation command in the CLI

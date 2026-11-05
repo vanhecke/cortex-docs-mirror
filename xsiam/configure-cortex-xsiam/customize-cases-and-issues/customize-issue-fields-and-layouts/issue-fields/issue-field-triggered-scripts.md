@@ -6,6 +6,19 @@ description: >-
 
 # Issue field-triggered scripts
 
+{% hint style="info" %}
+**RBAC permissions**
+
+Configuring issue field-triggered scripts requires the following RBAC permissions:
+
+* Under **Configurations** → **Object Setup**, **View/Edit** permission for **Fields and Types**.
+* Under **Investigation & Response** → **Automations**, **Scripts** must be set to **Enabled**. Without this permission, the **Attributes** tab isn't available. In addition, if you want to create your own scripts, you must have the **Create Scripts** sub-permission selected.
+{% endhint %}
+
+{% hint style="info" %}
+This topic covers issue fields. Case fields use a separate tag, `field-change-triggered-case`, and receive different script arguments. See [Case field-triggered scripts](../../customize-case-fields-and-layouts/case-fields/case-field-triggered-scripts).
+{% endhint %}
+
 Configure Cortex XSIAM issue fields to run scripts when field values change. Field-change-triggered scripts automate issue workflows throughout the issue lifecycle. Use them to update field values, validate changes, or notify responders when issue severity changes. Scripts can include conditions, such as a required field value.
 
 Create issue automation scripts in Python, PowerShell, or JavaScript on the **Scripts** page. To use a script as a field trigger, add the `field-change-triggered` tag. Then add it from the **Attributes** tab when you create or edit an issue field. Scripts without this tag cannot be selected.
@@ -66,7 +79,7 @@ After you create an issue field-triggered script in Python, PowerShell, or JavaS
 
     Issue field-triggered scripts must have the `field-change-triggered` tag to appear in the list.
 
-    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>Issue field trigger scripts are not supported for all system fields. The following fields are not supported for issue field trigger scripts and may result in failing to populate the issue layout:</p><ul><li><strong>Cases</strong>: Case ID, Cases IDs</li><li><strong>Asset Fields</strong>: Asset IDs, Asset Names, Asset Classes, Asset Categories, Asset Groups, Asset Regions, Asset Providers, Asset Accounts, Asset Types</li><li><strong>Other</strong>: Business Application Names, Findings</li></ul></div>
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>Field-triggered scripts aren't supported for the following system fields. For these fields, <strong>Script to run when field changes</strong> isn't available.</p><ul><li><strong>Cases</strong>: Case ID, Case IDs</li><li><strong>Assets</strong>: Asset IDs, Asset Names, Asset Classes, Asset Categories, Asset Groups, Asset Regions, Asset Providers, Asset Accounts, Asset Types, Asset External Provider IDs, Asset Cloud Account Names, Asset Tags</li><li><strong>Other</strong>: External ID, Business Application Names, Findings, Indicator IDs</li></ul></div>
 
 </details>
 
@@ -132,6 +145,7 @@ You can use scripts to manipulate and populate data in a grid field. In this exa
    *   After creating a grid field, it is saved with the new values using the `setIssue` command.
 
        ```
+       var oldField = args.old ? JSON.parse(args.old) : [];
        var newField = args.new ? JSON.parse(args.new)  : [];
        //if line(s) added, set "datelogged" to now.
        if (oldField.length < newField.length) {
@@ -163,30 +177,10 @@ You can use scripts to manipulate and populate data in a grid field. In this exa
         Select Date picker with the Lock checkbox, so the script can populate the values for that column. If a column is unlocked (default), the column values can be entered manually (by users), or by a script.
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Verify that User can add rows is selected.</p></div>
+4. In the **Attributes** tab, under **Script to run when field changes**, select `ShiftSummariesChange`.
+5. Save the field and add it to an issue layout.
 
 **Add a row to a grid**
-
-During playbook execution, if a malicious finding is discovered, you can add that finding to a grid, using a script in a playbook task.
-
-This Python script requires two arguments:
-
-* `fieldCliName`: The machine name for the field for which you want to add a new row.
-* `Row`: The new row to add to the grid. This is a JSON object in lowercase characters, with no white space.
-
-```
-fieldCliName = demisto.args().get('field')
-currentValue = demisto.incidents()[0]["CustomFields"][fieldCliName];
-
-if currentValue is None:
-    currentValue = [json.loads(demisto.args().get('row'))]
-else:
-    currentValue.append(json.loads(demisto.args().get('row')))
-
-val = json.dumps({ fieldCliName: currentValue })
-demisto.results(demisto.executeCommand("setIssue", { 'customFields': val }))
-```
-
-<br>
 
 During playbook execution, if a malicious finding is discovered, you can add that finding to a grid, using a script in a playbook task.
 

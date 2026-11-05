@@ -13,7 +13,7 @@ You can create a maximum of 10 issue exceptions per day.
 {% endhint %}
 
 1. The navigation path depends on your RBAC permissions and tenant configuration. Take one of the following paths:
-   * **Settings** →  **Issue Exception & Exclusion**
+   * **Settings** → **Issue Exception & Exclusion**
    * **Settings** → **Exception Management** → **Issue Exception & Exclusion**
    * **Settings** → **Exception Configurations**
 2. Click + Add Exception, select Create new exception, and then click Next.

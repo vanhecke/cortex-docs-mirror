@@ -69,9 +69,7 @@ In the CLI, you can run various commands by typing the following:
 
 You can find relevant commands, scripts, and arguments with the CLI’s auto-complete feature. This also includes fuzzy searching to help you find relevant commands based on keywords. If you type the exclamation mark (**!**) and start typing, autocomplete populates with options that might suit your needs. For example, if you want to work with tasks, type`!task`, and all commands and scripts that include the `task` in their name will display.
 
-{% hint style="info" %}
-Use the up/down arrow keys in the CLI to search command history. This searches previous commands with the same prefix.
-{% endhint %}
+\{% hint style="info" %\} Use the up/down arrow keys in the CLI to search command history. This searches previous commands with the same prefix. \{% endhint %\}
 
 <details>
 

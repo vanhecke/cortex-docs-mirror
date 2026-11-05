@@ -30,7 +30,8 @@ The type of evidence displayed depends on the problem found and will differ betw
 You can use the causality chain to identify unapproved AI activity, data risks, or malicious AI deployments. For more information, see [Causality view](../../investigate-issues/causality-view).
 {% endhint %}
 
-* **Evidence events:** Individual security events that triggered or contributed to the issue.
+* **Evidence events:** Individual security events that triggered or contributed to the issue.\
+  Scheduled correlation rules capture evidence events immediately prior to the first `comp` or `union` stage in the query pipeline. Consequently, any fields created or modified during or after these aggregation and merging operations will not appear in the incident's readable evidence logs. To have specific fields appear in the evidence, position field-generating commands like `alter`, `extract`, or `eval` upstream before any grouping or merging.
 * **Standard evidence:** Engine-generated JSON payloads containing technical details and specific findings (e.g., process command lines, file hashes, or digital signatures). Within certain configuration issues, evidence highlights misconfigurations and often provides the expected configuration values to help you to remediate the issue.
 * **Timeline-based evidence:** You can mark any timeline record as evidence to centralize findings in the Evidence tab. This includes the following record types:
   * **System-generated records:** Specific events or signals captured automatically by the security engine.
@@ -62,7 +63,15 @@ Use playbooks and quick actions to support your investigation:
 You can export and retrieve evidence to support external analysis and compliance using the following methods:
 
 * **Direct download:** Manual attachments and files can be downloaded directly for offline use or specialized analysis.
-* **Table export:** Evidence and events can be exported via TSV or CSV formats from the console tables.
+*   **Table export:** Evidence and events can be exported via TSV or CSV formats from the case Timeline. The format is determined by your tenant settings.
+
+    **To download evidence from the Timeline:**
+
+    1. Switch from **Overview** to **Timeline**.
+    2. View the Timeline in **List view**.
+    3. Filter the **Evidence** column to **Yes**.
+    4. Click **Export to file**.
+* **API retrieval:** Run the request\_data command, as explained in [Retrieve case timeline records](https://cortex-docs.paloaltonetworks.com/xsiam-api/cases-apis/cases).
 
 #### **Evidence export use cases**
 

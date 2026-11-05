@@ -29,7 +29,7 @@ Select your CSP and your license tier to view the step-by-step onboarding instru
   * [Onboard Microsoft Azure (foundational)](microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure)
 * Google Cloud Platform (GCP):
   * [Onboard Google Cloud Platform (comprehensive)](google-cloud-platform-cloud-onboarding/how-to-onboard-google-cloud-platform)
-  * [Onboard Google Cloud Platform (foundational)](google-cloud-platform-cloud-onboarding/how-to-onboard-microsoft-azure-with-foundational-configuration)
+  * [Onboard Google Cloud Platform (foundational)](google-cloud-platform-cloud-onboarding/how-to-onboard-gcp-with-foundational-configuration)
 * Oracle Cloud Infrastructure (OCI)
   * [Onboard Oracle Cloud Infrastructure (comprehensive)](oracle-cloud-infrastructure-cloud-onboarding/how-to-onboard-oracle-cloud-infrastructure)
   * [Onboard Oracle Cloud Infrastructure (foundational)](oracle-cloud-infrastructure-cloud-onboarding/how-to-onboard-oracle-cloud-infrastructure-with-foundational-configuration)

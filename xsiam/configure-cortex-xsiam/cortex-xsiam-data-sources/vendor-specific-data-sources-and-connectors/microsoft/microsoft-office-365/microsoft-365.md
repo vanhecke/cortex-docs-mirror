@@ -9,13 +9,9 @@ Secure sensitive data, monitor configurations, and track identity risks across y
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
 * **Automation and Remediation:** Run automated workflows and remediation actions across Microsoft 365 services using Microsoft Graph. This capability is available with any active Cortex AgentiX, Cortex Cloud Runtime Security, Cortex XSIAM, Cortex XDR, or Cortex Cloud license.
-* **Data Security:** Scan and protect data across the selected services. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license. Microsoft content is classified into four exposure categories:
-  * **Internal**: Documents that are not shared or are shared only with specific members of the organization.
-  * **Organization-Wide**: Documents shared with all members of the organization, such as through a “People in your organization” link or tenant-wide permissions.
-  * **External**: Documents shared with one or more users outside the organization.
-  * **Public**: Documents with an anonymous sharing link enabled, allowing anyone with the link to access them.
+* **Data Security:** Scan and protect data across the selected services. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
 * **Identity Posture:** Maintain visibility and control over Microsoft Entra ID identities, including users, groups, roles, and granular permissions. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
-* **Security Posture:** Detect, monitor and alert on security settings across the selected services. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+* **Security Posture:** Detect, monitor and alert on security settings across the selected services. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings across the selected services. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
 
 To configure this connector, follow these steps:
@@ -87,7 +83,7 @@ After Cortex XSIAM connects to your Microsoft 365 instance, it performs an initi
 3. In the **Add Data Sources or Integrations** page, search for Microsoft 365.
 4. Under **Recommended**, hover over the new Microsoft 365 integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Select Security Posture under **Select Capabilities**.
 7. Click **Next**.
 8. Under **Connection**, enter the Tenant ID, Client ID, and Client Secret.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
@@ -115,7 +111,7 @@ Sign in to the [Microsoft Azure portal](https://portal.azure.com/) as a Global A
 
 #### Task 2. Configure the Office 365 data source in Cortex XSIAM
 
-Before configuring the new Microsoft 365 connector, you must configure the old **Office 365** data source to collect the Microsoft 365 Management Activity logs required for SharePoint Online and OneDrive scanning.&#x20;
+Before configuring the new Microsoft 365 connector, you must configure the old **Office 365** data source to collect the Microsoft 365 Management Activity logs required for SharePoint Online and OneDrive scanning.
 
 For detailed configuration steps, see [Ingest logs from Microsoft Office 365](ingest-logs-from-microsoft-office-365).
 
@@ -137,8 +133,6 @@ When configuring Microsoft Teams, this step is not required.
     *   **Microsoft Teams.**
 
         For detailed configuration steps for Microsoft Teams connector, see [Microsoft Teams](../microsoft-teams).
-
-
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>Select one or more services based on your requirements. You can onboard all three services or select only the services you need. Click <strong>Next.</strong></p></div>
 5. Click **Next.**

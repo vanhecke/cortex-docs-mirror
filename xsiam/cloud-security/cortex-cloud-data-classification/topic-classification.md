@@ -48,6 +48,21 @@ Each file is assigned a single, primary topic based on its content. To ensure yo
 | Corporate Filings                   | Official corporate registration documents, annual reports, and regulatory filings. These records are essential for legal compliance and corporate governance.                              | Sensitive           |
 | Business Continuity Plans           | Business continuity and disaster recovery plans. These strategic documents outline procedures for maintaining operations during disruptions.                                               | Sensitive           |
 
+## Custom topics
+
+In addition to the built-in topics, you can define your own topics to identify data that is specific to your organization, such as internal project names, proprietary intellectual property, or industry-specific terminology&#x20;
+
+You define a custom topic by providing example files that represent the data you want to find, together with an optional written description. Cortex combines these into a single representative signature, then compares that signature against files in your environment during standard scanning cycles.
+
+**To create a custom topic:**
+
+1. Go to **Modules → Data Security → Data Classification → Data Topics**.
+2. Select **Create custom topic**.
+3. Upload between 5 and 20 example files that represent the topic.
+4. (Optional) Add a description that explains what the topic covers in plain language. A description sharpens accuracy by focusing the signature on the aspect of the example files that matters to you.
+5. Review the suggested topic name and description. You can accept a suggestion, edit the description and regenerate, or combine several suggestions into a single topic.
+6. Save the topic. It is applied during subsequent scanning cycles.
+
 ## How scanning works
 
 To maximize efficiency and provide the most accurate risk assessment, file scanning follows a specific logic:

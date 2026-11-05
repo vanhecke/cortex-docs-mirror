@@ -6,12 +6,13 @@ description: >-
 
 # Configure drilldowns
 
-Enable users to dive deeper into data by configuring dashboard drilldowns on individual widgets. Clicking a configured widget can trigger contextual changes, or seamlessly link users to:
+Enable users to dive deeper into data by configuring drilldown actions on individual widgets that trigger actions when a dashboard user clicks on a data point in the widget. Clicking a widget can trigger contextual changes, or seamlessly link users to:
 
 * An XQL search
 * A custom URL
 * Another dashboard
 * A report
+* A filtered page
 
 Once configured, these drilldowns are instantly available to any authorized user.
 
@@ -27,9 +28,9 @@ Select a dashboard from the **Dashboard Manager** and click **Edit**.
 {% endstep %}
 
 {% step %}
-**Add the drilldown action.**
+**Select a widget.**
 
-Identify the widget on which you want to configure a drilldown, click its options menu (the three vertical dots in the widget frame), and select **Add drilldown**.
+Identify the widget on which you want to configure an action, click its options menu (the three vertical dots in the widget frame), and select **Configure action on click**.
 {% endstep %}
 
 {% step %}
@@ -37,10 +38,10 @@ Identify the widget on which you want to configure a drilldown, click its option
 
 Choose one of the following configuration options under **Action on Click**:
 
-* **In-Dashboard Drilldown:** Interactively filters the active dashboard using parameters defined in your custom XQL widgets.\
-  \&#xNAN;_(Requires parameters to be configured within the XQL widget query)._
+* **Filter this dashboard:** Interactively filters the active dashboard using parameters defined in your custom XQL widgets.\
+  _(Requires parameters to be configured within the XQL widget query)._
 
-<table><thead><tr><th width="145.9998779296875">Field</th><th>Action/Description</th></tr></thead><tbody><tr><td>Parameters</td><td>Select the parameter to filter by. You can choose any parameter defined in the widget's XQL query.</td></tr><tr><td>Value</td><td><p>Define the data point that will trigger the filter when a user clicks the widget. You can:</p><ul><li>Type a static value.</li><li>Select a variable to capture the clicked value dynamically (e.g., $y-axis.value in a chart).</li></ul></td></tr></tbody></table>
+<table><thead><tr><th width="145.9998779296875">Field</th><th>Action/Description</th></tr></thead><tbody><tr><td>Parameters</td><td>Select the parameter to filter by. You can choose any parameter defined in the widget's XQL query.</td></tr><tr><td>Value from</td><td><p>Define the data point that will trigger the filter when a user clicks the widget. You can:</p><ul><li>Type a static value.</li><li>Select a variable to capture the clicked value dynamically. The listed values are extracted from the widget (e.g., $y-axis.value in a chart or a $row.value in a table).</li></ul></td></tr></tbody></table>
 
 {% hint style="info" %}
 **Note:** Any other XQL widgets on the dashboard sharing this parameter will also filter automatically.
@@ -52,7 +53,7 @@ Choose one of the following configuration options under **Action on Click**:
 **Note:** If linking to a **Restricted** dashboard, users must have at least **Viewer** access to view it.
 {% endhint %}
 
-<table><thead><tr><th width="177">Field</th><th>Action/Description</th></tr></thead><tbody><tr><td>Dashboard</td><td>Select your target dashboard from the list.</td></tr><tr><td>Parameters (Optional)</td><td>Select parameters to filter the target dashboard. <em>(Available only if the target dashboard's widgets contain defined parameters.)</em></td></tr><tr><td>Value (Optional)</td><td><p>If configuring parameters, select values for filtering the target dashboard. You can:</p><ul><li>Type a static value.</li><li>Select a variable to capture the clicked value dynamically (e.g., <code>$y-axis.value</code>).</li></ul></td></tr></tbody></table>
+<table><thead><tr><th width="177">Field</th><th>Action/Description</th></tr></thead><tbody><tr><td>Dashboard</td><td>Select your target dashboard from the list.</td></tr><tr><td>Parameters (Optional)</td><td>Select parameters to filter the target dashboard. <em>(Available only if the target dashboard's widgets contain defined parameters.)</em></td></tr><tr><td>Value (Optional)</td><td><p>If configuring parameters, select values for filtering the target dashboard. You can:</p><ul><li>Type a static value.</li><li>Select a variable to capture the clicked value dynamically. The listed values are extracted from the widget (e.g., $y-axis.value in a chart or a $row.value in a table).</li></ul></td></tr></tbody></table>
 
 * **Open XQL Search:** Runs a specific XQL query based on the clicked value.
 
@@ -93,6 +94,23 @@ remote_ip, remote_hostname
 {% endhint %}
 
 * **Generate Report:** Instantly runs a report using data from the clicked value.
+*   **Open Filtered View:** Opens a target page filtered by a selected fields and values. (Available for specific view only)
+
+    <table><thead><tr><th width="145.9998779296875">Field</th><th>Action/Description</th></tr></thead><tbody><tr><td>Target view</td><td>Select the view you want to open on click</td></tr><tr><td>Field</td><td>Select a field on the target view by which to filter.</td></tr><tr><td>Value</td><td>Select a variable to capture the clicked value dynamically. The listed values are extracted from the widget (e.g., <code>$y-axis.value</code> in a chart or a <code>$row.value</code> in a table).</td></tr></tbody></table>
+
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>The drilldown will fail if a mapped value isn't a supported enum value for its field in the target view, such as <strong>Issue Domain</strong> mapped to <code>$row.xdm.issue.domain</code>. If you map <code>$clicked.value</code> it will work only when the clicked value is a supported enum value for the mapped field.</p></div>
+{% endstep %}
+
+{% step %}
+**(Optional) Define opening behavior**
+
+Select **Open in a new tab**, to open the target in a new tab while retaining the existing dashboard.
+{% endstep %}
+
+{% step %}
+**Define the widget timeframe**
+
+Leave this option blank if you want to use the dashboard timeframe, or select Apply the widget timeframe and define the timeframe in the widget menu.
 {% endstep %}
 
 {% step %}
@@ -104,7 +122,7 @@ Click **Save** on the widget dialog, and ensure you save your overall changes to
 
 ### **Variables in drilldowns**
 
-The following tabs are organized according to widget type and describes the widget variables that are available in drilldowns. The variable defines the value to capture in the drilldown, according to the element that is clicked. The captured value is then configured as a parameter by which to filter data on drilldown.
+The following tabs are organized according to widget type and describes the widget variables that are available to use in drilldown actions. The variable defines the value to capture in the drilldown, according to the element that is clicked. The captured value is then configured as a parameter by which to filter data on drilldown.
 
 {% tabs %}
 {% tab title="Chart" %}

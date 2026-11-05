@@ -1,7 +1,7 @@
 ---
 description: >-
   Create automation rules in Cortex XSIAM that trigger actions when issue
-  conditions are met.
+  conditions are met, including playbook execution priority.
 ---
 
 # Create an automation rule
@@ -50,6 +50,17 @@ If certain options are unavailable, contact your administrator. For more informa
 ### Manage automation rules
 
 In the **Automation Rules** page, you can create or edit an automation rule, use recommended automation rules, edit a playbook, and change the order of priority. You can also delete or disable/enable an automation rule. When you disable an automation rule, the automation does not run for the selected condition.
+
+#### Set playbook execution priority
+
+To ensure critical workflows are not delayed by a high volume of lower-priority alerts, you can assign a priority to playbook executions. Priority is set at the trigger level, meaning the same playbook can run with different priorities depending on the specific automation rule that triggered it.
+
+* **Critical**: Highest priority; reserved for customer-prioritized, high-impact response playbooks.
+* **High**: Priority for important operations.
+* **Medium** (Default): Standard balanced queue processing.
+* **Low**: Background priority; these run only when the queue is empty of Critical, High, and Medium playbooks.
+
+Manual analyst actions such as clicking Run Playbook from a case and scheduled jobs override these priorities and execute immediately.
 
 {% hint style="info" %}
 You can also define the conditions that trigger a specific playbook in the playbook editor. For more information, see [Playbooks](playbooks).
@@ -110,11 +121,10 @@ This feature is currently in preview and allows you to create an automation rule
 
 For example, if the **IF** condition is `severity=critical` and the **Then** action is the **Case Investigation** agent, the automation rule is triggered when a critical severity issue is detected, and then the agent runs using the provided prompt.
 
-When the rule triggers the agent on an issue, Cortex XSIAM creates a shared conversation for that issue. Analysts can open the shared conversation from the agent card on the **Resolution** tab of the issue to review the agent's work and continue the investigation with the agent. For more information, see [Agentic Response](agentic-response-preview).
-
 {% hint style="info" %}
-* This feature is currently in preview. If you would like to have this feature enabled on your tenant, contact [Cortex Product Management](mailto:dl-CortexAgentixDesignPartners@paloaltonetworks.com).
-* Only users with both the **Edit Public Playbooks** permission, located under the **Playbooks** component in the role configuration, and the **Interact with agents** permission, located under the **Cortex Agentic Assistant** → **Agents** component in the role configuration, can create automation rules that trigger agents.
+This feature is currently in preview. If you would like to have this feature enabled on your tenant, contact [Cortex Product Management](mailto:dl-CortexAgentixDesignPartners@paloaltonetworks.com).
+
+Only users with both the **Edit Public Playbooks** permission, located under the **Playbooks** component in the role configuration, and the **Interact with agents** permission, located under the **Cortex Agentic Assistant** → **Agents** component in the role configuration, can create automation rules that trigger agents.
 {% endhint %}
 
 1. Select **Investigation & Response** → **Automation** → **Automation Rules**.
@@ -131,7 +141,14 @@ When the rule triggers the agent on an issue, Cortex XSIAM creates a shared conv
 
        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Only public agents can be selected. If you create a custom agent, it must be set as a public agent to use it in an automation rule.</p></div>
    4. Click **Next**.
-   5.  Either select a saved prompt from the prompt library or write a new prompt. You can edit a prompt from the prompt library, but you cannot save the changes you make to the prompt library. Any edits are only applied to this automation rule.
+   5.  Either select a saved prompt from the prompt library or write a new prompt. You can edit a prompt from the prompt library, but you cannot save the changes you make to the prompt library. Any edits are only applied to this automation rule.\
+       **To include dynamic data from an issue in the prompt**:
+
+       1. Type the $ symbol to open a dropdown menu of available keys from the issue context.
+       2. Start typing a key name (such as "Affected Users") to filter the list. The dropdown uses semantic matching to suggest the correct context keys based on what you type.\
+          Once selected, the key appears as a colored label within the prompt text (such as affected\_users). The system automatically handles the underlying technical mapping to the issue data.
+       3. If a key isn't suggested, you can create a custom input and manually map it to a specific value or issue context path.\
+          If a label shows a red error state (such as "Value missing"), click it to redefine the mapping or edit the input name.
 
        For more information on writing prompts, see [Create a prompt](ai-prompts/create-a-prompt).
    6. Click **Test Prompt**.
@@ -142,7 +159,7 @@ When the rule triggers the agent on an issue, Cortex XSIAM creates a shared conv
       * Expand the **Test Data** section and click **Edit** to manually enter sample issue data.
    8. Use the Agentic Assistant to **Run test**.
    9. Expand the **Plan** and scroll down if needed to view all steps and the outcome for full visibility into step-by-step reasoning, step outputs, artifacts, prompts, and execution plans.
-   10. (Optional) If the plan execution does not match your requirements, you can select a different prompt from the prompt library or edit the prompt or prompt input(s) as needed, and then **Run test** again. You can't view the output of previous tests, and test runs don't create a shared conversation.
+   10. (Optional) If the plan execution does not match your requirements, you can select a different prompt from the prompt library or edit the prompt or prompt input(s) as needed, and then **Run test** again. Note that there is no chat history saved and you cannot view the output of previous tests.
    11. Click **Add to rule**.
 7. Click **Create**.
 
@@ -151,7 +168,7 @@ When the rule triggers the agent on an issue, Cortex XSIAM creates a shared conv
 * If the agent tries to execute an action that is marked as sensitive and requires manual approval, the pending task shows in the **Resolution Center** and must be approved or denied for the agent to continue.
 * Agent runs are logged in the **War Room** and appear in the `agentix_agents_actions` dataset.
 * If LLM capabilities are disabled in your tenant, the option to create automation rules to trigger agents is not available. If you have automation rules that trigger agents and then disable LLM capabilities, the rule will fail. If you have LLM capabilities disabled in your tenant, we recommend disabling any automation rule that uses an agent or changing to a Quick Action or playbook.
-* If an agent is disabled in the Agentic Assistant Hub and an automation rule uses it, the rule doesn't trigger the agent. The Automation Rules table displays **Agent Disabled** in the **Automation** column. Existing shared conversations with the disabled agent become read-only.
+* If an agent is disabled in the **Agents Hub** and was used as part of an automation rule, the rule will fail. The Automation Rules table will display **Agent Disabled** in the **Automation** column.
 {% endhint %}
 
 </details>

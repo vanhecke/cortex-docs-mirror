@@ -57,11 +57,11 @@ Third-party or custom security controls can also be added by manual attestation 
 
 To use NGFW as a control, you must ensure the Cortex platform can ingest your firewall configuration, typically through an integration with NGFW. Follow the steps below to set your NGFW device as a [Security Contro](#create-a-security-control)l:
 
-1. To sync your NGFW firewall to Cortex you will need to identify the serial number for your firewall. Reference the steps outlined in this [article](https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA1Ki000000wkIHKAY\&lang=en_US) to locate your firewall serial number.&#x20;
+1. To sync your NGFW firewall to Cortex you will need to identify the serial number for your firewall. Reference the steps outlined in this [article](https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA1Ki000000wkIHKAY\&lang=en_US) to locate your firewall serial number.
 2. On the Cortex platform, navigate to **Modules > Vulnerability & Exposure > Security Controls > Create Security Contro**l.
 3. On the **Create Security Control** page, enter details for the following fields:
    1. **Name**
-   2. **Description**&#x20;
+   2. **Description**
    3. **Control Category**: Select Network Security
    4. **Control Type:** Next Generation Firewall
    5. **Vendor**: Palo Alto Networks

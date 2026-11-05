@@ -4,12 +4,13 @@ description: Use Monday.com data with Cortex XSIAM.
 
 # Monday.com
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
 * Security Posture: Detect, monitor and alert on settings of your SaaS application.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application.
+* Identity Posture: Maintain visibility and control over Monday.com identities, including users, groups, roles, and privileges.
 
 ### How to configure the Monday.com connector <a href="#how-to-configure-the-aha-connector" id="how-to-configure-the-aha-connector"></a>
 
@@ -52,7 +53,7 @@ MFA provides an extra layer of security when accessing the monday.com administra
 3. In the **Add Data Sources or Integrations** page, search for Monday.com.
 4. Under **Recommended**, hover over the new Monday.com integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Select Capabilities**, select Security Posture, Identity Posture, or both.
 7. Click **Next**.
 8. Under **Connection**, enter the administrator login credentials, your account domain, and, optionally, the MFA secret key.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

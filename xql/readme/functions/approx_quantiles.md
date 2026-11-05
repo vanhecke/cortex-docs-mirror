@@ -1,3 +1,7 @@
+---
+description: Returns approximate quantile boundaries for a field in a `comp` aggregation.
+---
+
 # approx\_quantiles
 
 Use the `approx_quantiles()` function to calculate and return approximate boundaries for a specified field, producing an array of values that define the quantiles.

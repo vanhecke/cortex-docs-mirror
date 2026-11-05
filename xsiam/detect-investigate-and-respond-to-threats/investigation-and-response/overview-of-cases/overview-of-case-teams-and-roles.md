@@ -6,7 +6,7 @@ description: >-
 
 # Overview of case teams and roles
 
-You can assign individual users and entire user groups to a case team in Cortex XSIAM. For sensitive or high-risk cases, you can restrict access to a case so that only assigned case team members can see or take action.
+You can assign individual users and entire user groups to a case team in Cortex XSIAM. AI agents that you dispatch to a case also join the case team and are listed with the other team members. For sensitive or high-risk cases, you can restrict access to a case so that only assigned case team members can see or take action.
 
 ## Key benefits of case teams
 
@@ -21,9 +21,11 @@ Assigning a case team is beneficial for:
 
 You can assign the following roles within a case team. These roles serve as labels to indicate a team member's level of involvement and do not grant additional permissions or access.
 
-For the **Collaborator** and **Watcher** roles, you can assign individual users or user groups.
+For the **Contributor** and **Watcher** roles, you can assign individual users or user groups. Dispatched agents are added as contributors.
 
-<table><thead><tr><th width="173">Role</th><th>Description</th></tr></thead><tbody><tr><td><strong>Assignee</strong></td><td>The primary owner responsible for managing and resolving the case.</td></tr><tr><td><strong>Collaborator</strong></td><td>Team members actively assisting with specific case tasks.</td></tr><tr><td><strong>Watcher</strong></td><td>Users who need to monitor case updates but aren't directly assigned to tasks.</td></tr></tbody></table>
+<table><thead><tr><th width="123">Role</th><th>Description</th></tr></thead><tbody><tr><td><strong>Assignee</strong></td><td>The primary owner responsible for managing and resolving the case.</td></tr><tr><td><strong>Contributor</strong></td><td>Team members actively assisting with specific case tasks.</td></tr><tr><td><strong>Watcher</strong></td><td>Users who need to monitor case updates but aren't directly assigned to tasks.</td></tr></tbody></table>
+
+AI agents can also be members of a case team. Agents that you dispatch to a case, and agents triggered on the case's issues, are added to the case team automatically and are marked with an agent icon. You can't change an agent's role. For more information, see [Dispatch an agent on a case](../analyze-and-resolve-cases/additional-case-actions/dispatch-an-agent-on-a-case).
 
 ## Case access and visibility
 

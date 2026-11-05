@@ -2,7 +2,7 @@
   "book": "xql",
   "title": "Cortex XQL Command Reference",
   "section": "xql-command-reference-guide",
-  "page_count": 187,
+  "page_count": 200,
   "tree": [
     {
       "title": "Cortex XQL Command Reference",
@@ -41,6 +41,12 @@
             {
               "title": "acos",
               "path": "readme/functions/acos",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "acosh",
+              "path": "readme/functions/acosh",
               "type": "document",
               "children": []
             },
@@ -153,6 +159,30 @@
               "children": []
             },
             {
+              "title": "asinh",
+              "path": "readme/functions/asinh",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "atan",
+              "path": "readme/functions/atan",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "atan2",
+              "path": "readme/functions/atan2",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "atanh",
+              "path": "readme/functions/atanh",
+              "type": "document",
+              "children": []
+            },
+            {
               "title": "avg (comp)",
               "path": "readme/functions/avg_with_comp_stage",
               "type": "document",
@@ -237,6 +267,12 @@
               "children": []
             },
             {
+              "title": "cosh",
+              "path": "readme/functions/cosh",
+              "type": "document",
+              "children": []
+            },
+            {
               "title": "cosine_distance",
               "path": "readme/functions/cosine_distance",
               "type": "document",
@@ -249,8 +285,8 @@
               "children": []
             },
             {
-              "title": "count_distinct",
-              "path": "readme/functions/count_distinct",
+              "title": "coth",
+              "path": "readme/functions/coth",
               "type": "document",
               "children": []
             },
@@ -267,8 +303,20 @@
               "children": []
             },
             {
+              "title": "count_distinct",
+              "path": "readme/functions/count_distinct",
+              "type": "document",
+              "children": []
+            },
+            {
               "title": "csc",
               "path": "readme/functions/csc",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "csch",
+              "path": "readme/functions/csch",
               "type": "document",
               "children": []
             },
@@ -471,14 +519,14 @@
               "children": []
             },
             {
-              "title": "XQL JSON Functions Reference",
-              "path": "readme/functions/json_functions_reference",
+              "title": "json_path_extract",
+              "path": "readme/functions/json_path_extract",
               "type": "document",
               "children": []
             },
             {
-              "title": "json_path_extract",
-              "path": "readme/functions/json_path_extract",
+              "title": "XQL JSON Functions Reference",
+              "path": "readme/functions/xql-json-functions-reference",
               "type": "document",
               "children": []
             },
@@ -567,6 +615,12 @@
               "children": []
             },
             {
+              "title": "max_by",
+              "path": "readme/functions/max_by",
+              "type": "document",
+              "children": []
+            },
+            {
               "title": "md5",
               "path": "readme/functions/md5",
               "type": "document",
@@ -593,6 +647,12 @@
             {
               "title": "min (windowcomp)",
               "path": "readme/functions/min_with_windowcomp_stage",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "min_by",
+              "path": "readme/functions/min_by",
               "type": "document",
               "children": []
             },
@@ -741,6 +801,12 @@
               "children": []
             },
             {
+              "title": "sech",
+              "path": "readme/functions/sech",
+              "type": "document",
+              "children": []
+            },
+            {
               "title": "sha1",
               "path": "readme/functions/sha1",
               "type": "document",
@@ -767,6 +833,12 @@
             {
               "title": "sin",
               "path": "readme/functions/sin",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "sinh",
+              "path": "readme/functions/sinh",
               "type": "document",
               "children": []
             },
@@ -839,6 +911,12 @@
             {
               "title": "tan",
               "path": "readme/functions/tan",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "tanh",
+              "path": "readme/functions/tanh",
               "type": "document",
               "children": []
             },

@@ -12,10 +12,10 @@ With the Agentic Assistant Chat, security analysts can query system datasets wit
 
 The Cortex Agentic Assistant relies on the following actions to handle XQL requests:
 
-| Action                   | Description                                                                                                                                                                                                                                                       |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `TextToXQL`              | <p>Translates natural language prompts into valid XQL syntax. </p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>This is a hidden system action and cannot be removed or displayed in the Agentic Assistant Hub.</p></div> |
-| `Cortex - Run XQL Query` | Executes an XQL query against your datasets and returns the results.                                                                                                                                                                                              |
+| Action                   | Description                                                                                                                                                                                                                                                      |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `TextToXQL`              | <p>Translates natural language prompts into valid XQL syntax.</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>This is a hidden system action and cannot be removed or displayed in the Agentic Assistant Hub.</p></div> |
+| `Cortex - Run XQL Query` | Executes an XQL query against your datasets and returns the results.                                                                                                                                                                                             |
 
 {% hint style="info" %}
 System agents include `Cortex - Run XQL Query` by default. If you are using a custom agent, ensure the `Cortex - Run XQL Query` action is enabled; otherwise, the agent cannot run queries.

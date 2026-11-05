@@ -8,6 +8,7 @@ This connector includes the following capabilities and sub-capabilities, if appl
 
 * SaaS Posture Configuration Monitoring: Detect, monitor and alert on settings of your SaaS application.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application.
+* Identity Posture: Maintain visibility and control over Couchbase identities, including users, groups, roles, and privileges.
 
 ### How to configure the Couchbase connector <a href="#how-to-configure-the-asana-connector" id="how-to-configure-the-asana-connector"></a>
 
@@ -50,7 +51,7 @@ Although Cortex XSIAM prompts you for an API key during onboarding, the value yo
 3. In the **Add Data Source** page, search for Couchbase.
 4. Under **Recommended**, hover over the new Couchbase integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Select Capabilities**, select Security Posture, Identity Posture, or both.
 7. Click **Next**.
 8. Under the **Connection** tab, enter the API secret in the API key field.
 9. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

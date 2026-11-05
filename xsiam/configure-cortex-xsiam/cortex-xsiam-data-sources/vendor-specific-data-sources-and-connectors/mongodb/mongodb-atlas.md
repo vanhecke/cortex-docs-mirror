@@ -16,7 +16,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 <details>
 
-<summary><strong>SaaS Posture Configuration Monitoring</strong></summary>
+<summary><strong>SaaS Posture and Identity Posture Configuration Monitoring</strong></summary>
 
 ### How to configure the MongoDB Atlas connector <a href="#how-to-configure-the-aha-connector" id="how-to-configure-the-aha-connector"></a>
 
@@ -54,7 +54,7 @@ By following these steps, you onboard only one MongoDB Atlas organization to Cor
 3. In the **Add Data Sources or Integrations** page, search for MongoDB Atlas.
 4. Under **Recommended**, hover over the new MongoDB Atlas integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Select Capabilities**, select Security Posture, Identity Posture, or both.
 7. Click **Next**.
 8. Under **Connection**, enter the Client ID and Client Secret.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

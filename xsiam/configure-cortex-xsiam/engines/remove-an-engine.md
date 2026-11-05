@@ -10,6 +10,6 @@ You can remove an engine when it is no longer needed.
 
     | Installation | Command                                                                                                                                                                    |
     | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | RPM          | <p>Get the full package: <code>rpm -qa | grep -i ^d1_*</code></p><p>Remove the package: <code>rpm -evv d1_ </code><em><code>&#x3C;package name></code></em></p>            |
+    | RPM          | Get the full package: `rpm -qa`                                                                                                                                            |
     | DEB          | <p>Get the full package: <code>dpkg-query -W -f='${Package}' d1_*</code></p><p>Remove the package: <code>dpkg --purge </code><em><code>&#x3C;package name></code></em></p> |
-    | SH           | Remove an Engine: `sudo`` `_`<engine-file-path>`_` ``-- -purge`                                                                                                            |
+    | SH           | Remove an Engine: ` sudo`` `` `_`<engine-file-path>`_` `` ``-- -purge `                                                                                                    |

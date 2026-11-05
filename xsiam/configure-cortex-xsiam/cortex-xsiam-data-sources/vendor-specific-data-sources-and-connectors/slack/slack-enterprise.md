@@ -11,12 +11,12 @@ Secure configurations and monitor identity risks in Slack Enterprise.
 This connector includes the following capabilities and sub-capabilities, if applicable:
 
 * **Identity Posture**: Maintain visibility and control over Slack identities, including users, groups and roles. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
-* **SaaS Posture Configuration Monitoring**: Detect, monitor and alert on settings of your SAAS application. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
-  * **saas-posture-config-remediation**: Help remediate the misconfigured security settings of your SAAS application. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+* **SaaS Posture Configuration Monitoring**: Detect, monitor and alert on settings of your SAAS application. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
+  * **saas-posture-config-remediation**: Help remediate the misconfigured security settings of your SAAS application. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
 
 <details>
 
-<summary><strong>Security Posture</strong></summary>
+<summary><strong>Security Posture and Identity Posture</strong></summary>
 
 ### How to configure the Slack Enterprise connector
 
@@ -60,7 +60,7 @@ Required permissions: The account must be assigned to the Org Admin role or a ro
 2. Copy the User OAuth token and save it to a text file.
 
 {% hint style="info" %}
-**Note**: Do not proceed until you have copied the User OAuth Token. You must provide this token during onboarding when SaaS Security prompts you for an API Key.
+**Note**: Do not proceed until you have copied the User OAuth Token. You must provide this token during onboarding when th wizard prompts you for an API Key.
 {% endhint %}
 
 #### **Task 2: Connect** Slack Enterprise **to Cortex XSIAM**
@@ -70,7 +70,7 @@ Required permissions: The account must be assigned to the Org Admin role or a ro
 3. In the **Add Data Sources or Integrations** page, search for Slack Enterprise.
 4. Under **Recommended**, hover over the new Slack Enterprise integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Select Capabilities**, select Security Posture, Identity Posture, or both.
 7. Click **Next**.
 8. Under **Connection**, enter the User OAuth token in the API Key field.
 9. Under **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

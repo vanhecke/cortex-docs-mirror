@@ -53,9 +53,18 @@ You can create different types of conditional tasks.
   * Task SLA: Set the SLA in granularity of weeks, days, hours, and minutes.
   * Set task Reminder at: Set a reminder for the task in granularity of weeks, days, hours, and minutes.
 * Advanced: Includes the following fields:
-  * **Register as case timeline record**: If enabled, the results of the task execution appear as a record in the case timeline. If enabled, you must enter a **Record name.** You have the option of adding an **Effective time**, **Description**, **Tags**, and marking the record as evidence and adding an evidence comment.\
-    **NOTE**: Only enter an **Effective time** if you want the same exact time recorded every time the playbook task executes.
-  * **Quiet Mode:** Determines whether this task uses the playbook default setting for Quiet Mode. When in Quiet Mode, tasks do not display inputs and outputs or extract indicators. Errors and warnings are still documented. You can turn Quiet Mode on or off at the task or playbook level.
+  * Register as case timeline record: If enabled, the results of the task execution appear as a record in the case timeline. If enabled, you must enter a Record name. You have the option of adding an Effective time, Description, Tags, and marking the record as evidence and adding an evidence comment. NOTE: Only enter an Effective time if you want the same exact time recorded every time the playbook task executes.
+  * Using: Choose which product will execute the command.
+  * Extend Issue context: Append the extracted results of the action to the context. Example: "newContextKey1=path1::newContextKey2=path2" will return: { path1: 'aaa', path2: 'bbb', newContextKey1: 'aaa', newContextKey2: 'bbb' }.
+  * Ignore outputs: If set to true, will not store outputs into the context (besides the extended outputs).
+  * Execution timeout (seconds): Set the command execution timeout in seconds. This value overwrites the Timeout (seconds) field defined in the script settings
+  * Indicator extraction mode: Decide when to extract indicators:
+    * Inline: Before other playbook tasks.
+    * Out of band: While other tasks are running (default is Use system default).
+  * Mark results as note: Select to make the task results available as a note.
+  * Run without a worker: Select to run the task without a worker.
+  * Skip this branch if this script/playbook is unavailable: Skip the execution of this path if the required automation is missing.
+  * Quiet Mode: When in quiet mode, tasks create only warning and error entries. Entries are not auto-extracted, and task inputs and outputs are not saved.
 * Details: Includes the following fields.
   * Tag the result with: Add a tag to the task result. You can use the tag to filter entries in the War Room.
   * Task description (Markdown supported): Provide a description of what this task does. You can enter objects from the context data in the description. For example, in a communication task, you can use the recipient’s email address. The value for the object is based on what appears in the context every time the task runs.

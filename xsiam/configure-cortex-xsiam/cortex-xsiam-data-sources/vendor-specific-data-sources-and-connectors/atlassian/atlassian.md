@@ -10,7 +10,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 * **Agent Security Scanning (Atlassian Rovo):** This capability is available with any active Cortex Cloud Posture Security license.
 * **Identity Posture:** Maintain visibility and control over Atlassian identities, including users, groups, roles, and policies. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
-* **Security Posture:** Detect, monitor and alert on settings of your SaaS application. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+* **Security Posture:** Detect, monitor and alert on settings of your SaaS application. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
 
 #### How to configure the Atlassian connector <a href="#how-to-configure-the-salesforce-connector" id="how-to-configure-the-salesforce-connector"></a>
@@ -64,7 +64,7 @@ Perform the following procedures in the order that they appear below.
 
 <details>
 
-<summary><strong>Security Posture</strong></summary>
+<summary><strong>Security Posture and Identity Posture</strong></summary>
 
 To access Atlassian, Cortex XSIAM requires the following information, which you specify during the connection process.
 
@@ -104,7 +104,7 @@ Perform the following procedures in the order that they appear below.
 3. In the **Add Data Sources or Integrations** page, search for Atlassian.
 4. Under **Recommended**, hover over the new Atlassian integration and click **Add Instance** to launch the Atlassian wizard.
 5. Under the **Capabilities** tab, Enter a Name for your application.
-6. Select Security Posture under **Default Capabilities**.
+6. Under **Select Capabilities**, select Security Posture, Identity Posture, or both.
 7. Click **Next**.
 8. Under the **Connection** tab, enter the login email address of the Atlassian administrator who created the API token, and the API key.
 9. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.

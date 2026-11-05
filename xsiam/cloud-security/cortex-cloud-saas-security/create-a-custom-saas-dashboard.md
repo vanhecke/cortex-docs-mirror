@@ -13,7 +13,7 @@ Generate reports to share SaaS Security data with your team and executive leader
 5. From here you can configure templates to run on a recurring schedule or as a one-time instance.
 6. Reports can be automatically distributed to specific email addresses or Slack channels.
 7. By default, new templates are Restricted (visible only to the owner). You can change settings to make them Public or share them with specific users or groups.
-8. Generated reports are saved and can be downloaded from the **Generated Reports** tab under the Reports page.&#x20;
+8. Generated reports are saved and can be downloaded from the **Generated Reports** tab under the Reports page.
 
 ### Custom Dashboards and Reports
 

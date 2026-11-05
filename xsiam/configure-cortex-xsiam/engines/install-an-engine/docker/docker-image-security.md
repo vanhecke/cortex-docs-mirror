@@ -6,6 +6,23 @@ description: Secure and harden Docker images and containers used by Cortex XSIAM
 
 The project that contains the source Dockerfiles used to build the images and the accompanying files is fully open source and [available for review](https://github.com/demisto/dockerfiles). Cortex XSIAM uses the secure Docker Hub registry for its [Docker images](https://hub.docker.com/u/demisto). However, in an Engine environment, you can also use the [PANW registry](https://docs-cortex.paloaltonetworks.com/access?ft:baseId=UUID-4e9bb025-5de8-f83f-befc-b2e46a4a2dee) . You can view the Docker trust information for each image at the [image info branch](https://github.com/demisto/dockerfiles-info/blob/master/README.md).
 
+### Image signature verification
+
+Cortex XSIAM is transitioning from Docker Content Trust (DCT) to Cosign for image signature verification. Support for DCT (based on Notary v1) will end on December 8, 2026. After this date, images will be signed exclusively with Cosign.
+
+To ensure images are authentic and untampered with, you must switch to the Cosign workflow before the deprecation date. Unlike DCT, which runs as part of a docker pull command, Cosign requires a manual verification step before pulling the image.
+
+**Verification process**
+
+1. Install Cosign: Ensure the Cosign binary is installed in your environment.
+2. Get the public key: Save the[ Cortex Cosign public key](https://xsoar.pan.dev/docs/integrations/dockerimage-signature#get-the-public-key) as a file named cosign.pub.
+3. Verify the image: Run the verification command before pulling. Note that signatures are stored in a sibling repository (for example, demisto/sig-python3 for the demisto/python3 image).
+
+Example command\
+COSIGN\_REPOSITORY=demisto/sig-python3 cosign verify --key cosign.pub --insecure-ignore-tlog=true demisto/python3:\<tag>
+
+For more information, see [Docker Image Signature](https://xsoar.pan.dev/docs/integrations/dockerimage-signature).
+
 ### Vunerability management
 
 We automatically update our open-source Docker images and their accompanying dependencies (OS and Python). Examples of automatic updates can be viewed on [GitHub](https://github.com/demisto/dockerfiles/pull/700).

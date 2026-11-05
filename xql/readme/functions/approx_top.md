@@ -1,3 +1,7 @@
+---
+description: Returns approximate top values by frequency or weighted sum.
+---
+
 # approx\_top
 
 Use the `approx_top()` function to return the most frequently occurring elements or highest-sum elements for a specified field. This approximate aggregate function produces results that are highly scalable in terms of memory usage and time compared to exact results from regular aggregate functions.

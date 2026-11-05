@@ -30,7 +30,9 @@ Review [Outpost fundamentals and planning](outpost-fundamentals-and-planning) to
 {% step %}
 ### Phase 2: Creating the outpost
 
-Create your outpost running the outpost creation wizard in Cortex XSIAM to create an outpost authentication Terraform template. This template establishes trust with the CSP and grant the necessary permissions to Cortex XSIAM.
+Create your outpost by running the outpost creation wizard in Cortex XSIAM. The wizard generates an outpost authentication template that establishes trust with the CSP and grants the necessary permissions to Cortex XSIAM.
+
+For AWS, you choose to deploy with CloudFormation or Terraform. For other CSPs, the wizard generates a Terraform template.
 
 At this stage, the outpost is in **Pending** status.
 {% endstep %}
@@ -38,7 +40,7 @@ At this stage, the outpost is in **Pending** status.
 {% step %}
 ### Phase 3: Deploying the outpost
 
-Deploy your outpost by executing a Terraform template in the CSP.
+Deploy your outpost by executing the template in the CSP. For AWS with CloudFormation, you can launch the stack directly in the AWS Console from the wizard and track the deployment status in the wizard.
 
 At this stage, the outpost is still in **Pending** status.
 {% endstep %}

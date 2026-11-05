@@ -9,7 +9,7 @@ description: Configure Transporter applet for Cortex XSIAM.
 {% hint style="info" %}
 ### Notice
 
-This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.  If you plan to use the Transporter for Code Security scanning, you will also need the Code Security add-on license.
+This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license. If you plan to use the Transporter for Code Security scanning, you will also need the Code Security add-on license.
 {% endhint %}
 
 The Transporter over Broker VM enables secure communication between your self-hosted Version Control Systems (VCS) and Cortex XSIAM. This solution addresses the need for secure code scanning without exposing your internal network to the cloud.

@@ -37,6 +37,7 @@ Terraform does not have its own login; it uses the credentials for each cloud se
 * **Azure**: Log in to the [Azure CLI (az)](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest).
 * **GCP**: Initialize the [Google Cloud CLI (gcloud)](https://cloud.google.com/sdk/docs/install).
 * **OCI**: Configure the [OCI CLI](https://docs.oracle.com/en-us/iaas/Content/API/Concepts/cliconcepts.htm). We recommend you use [token based authentication](https://docs.oracle.com/en-us/iaas/Content/API/SDKDocs/clitoken.htm).
+* **IBM Cloud**: Export an IBM Cloud API key as the `IC_API_KEY` environment variable. The IBM Cloud Terraform provider reads the key from this variable. For details, see [Deploy the Terraform authentication template in IBM Cloud](ibm-cloud-cloud-onboarding/deploy-the-terraform-authentication-template-in-ibm-cloud).
 
 ### Core Terraform commands
 

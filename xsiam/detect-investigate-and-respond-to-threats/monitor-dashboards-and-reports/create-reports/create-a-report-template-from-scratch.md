@@ -46,7 +46,13 @@ If your report contains custom XQL widgets with defined parameters, you can add 
 
 1. **Name your report:** Enter a unique, descriptive name in the title field.
 2. _(Optional)_ **Add static text:** Click **Static Elements** to add headers, titles, or free text blocks.
-3. **Arrange the layout:** Reports are formatted in A4 pages. You can scroll all pages in the report in the navigation panel. To optimize the space in the report, select **Auto arrange layout** from the **Settings** menu, or arrange the widgets manually.
+3.  _(Optional)_ **Customize the report logo:** Select your own logo to be used in the report by clicking the pencil icon next to the logo.
+
+    1. Select a logo from the list or click **Upload new logo**.
+    2. Review the preview and click **Save**.
+
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>You can save up to 50 logos on a tenant. To remove logo from the saved list, click <strong>Manage list</strong>. </p><p>If you remove a logo that is currently in use, the report defaults to the system default Palo Alto logo.</p></div>
+4. **Arrange the layout:** Reports are formatted in A4 pages. You can scroll all pages in the report in the navigation panel. To optimize the space in the report, select **Auto arrange layout** from the **Settings** menu, or arrange the widgets manually.
 {% endstep %}
 
 {% step %}

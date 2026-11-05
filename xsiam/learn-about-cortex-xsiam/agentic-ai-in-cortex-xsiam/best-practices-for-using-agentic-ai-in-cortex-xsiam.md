@@ -10,7 +10,7 @@ Use these practices to roll out Agentic AI safely, build agents your team trusts
 * **Agent:** An AI persona that builds and runs a plan to complete your request.
 * **Action:** A playbook, script, integration command, or AI prompt that an agent can run.
 * **Plan:** The steps an agent chooses to complete a request. You can review the plan in the chat.
-* **Knowledge:** Your organization's documents, such as SOPs, that agents use for context.
+* **Knowledge:** Includes built-in Cortex knowledge as well as your organization's documents, such as SOPs, that agents use for context.
 
 For more information, see [Agentic Assistant components and concepts](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agentic-assistant-components-and-concepts).
 {% endhint %}
@@ -171,7 +171,7 @@ For more information, see [Autonomous playbooks](https://cortex-docs.paloaltonet
 Agentic Response lets an automation rule trigger an agent when matching issues are created. The agent reasons through the task on its own, without interactive chat.
 
 {% hint style="info" %}
-&#x20;The Agentic Response preview feature is not enabled by default. To request access, contact [Cortex Product Management](mailto:dl-CortexAgentixDesignPartners@paloaltonetworks.com).
+The Agentic Response preview feature is not enabled by default. To request access, contact [Cortex Product Management](mailto:dl-CortexAgentixDesignPartners@paloaltonetworks.com).
 {% endhint %}
 
 * **Use Agentic Response for short, less predictable workflows.** Keep long, highly deterministic workflows in playbooks. Good use cases include phishing forensics and blast-radius hunting, data exfiltration containment, and choosing which pre-approved playbook to run based on the root cause of a cloud misconfiguration.
@@ -193,12 +193,12 @@ For more information, see [Agentic Response (preview)](https://cortex-docs.paloa
 
 ## Give agents your organization's knowledge
 
-* **Ground agents in your procedures (preview).** In the **Knowledge Center**, upload SOPs, policies, frameworks, and analyst notes, or link pages from Confluence or Google Drive. Supported file types are MD, JSON, JSONL, CSV, DOC, and DOCX, up to 5 MB per file. The Knowledge Center is in preview and isn't enabled by default.
+* **Ground agents in your procedures.** In the **Knowledge Center**, upload SOPs, policies, frameworks, and analyst notes, or link pages from Confluence or Google Drive. Supported file types are MD, JSON, JSONL, CSV, DOC, and DOCX, up to 5 MB per file. The Knowledge Center is in preview and isn't enabled by default.
 * **Keep knowledge current.** Turn on **Auto sync** for linked sources so that agents use the latest version.
 * **Share knowledge only with the agents that need it.** Monitor your tenant's source limit in the Knowledge Center.
-* **Check the sources.** Agent responses include labels that show which knowledge was used.
+* **Check the sources.** Agent responses include references that show which knowledge was used.
 
-For more information, see [Manage knowledge sources (preview)](https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/manage-knowledge-sources-preview).
+For more information, see [Bring your own knowledge](../../configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/bring-your-own-knowledge).
 
 ## Extend agents with MCP integrations
 

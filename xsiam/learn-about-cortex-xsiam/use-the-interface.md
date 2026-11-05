@@ -24,46 +24,77 @@ From the interface, you can:
 - Some menu items only appear if you have the relevant license.
 {% endhint %}
 
-<details>
+### Filter page results
 
-<summary>Filter Cortex XSIAM page results</summary>
+Filter a table to narrow its results to the records you need. Active filter criteria is shown above the results table. You can also filter a single column by specific values using the icon to the right of the column heading.
 
-To reduce the number of results, you can filter by any heading and value. When you apply a filter, Cortex XSIAM displays the filter criteria above the results table. You can also filter individual columns for specific values using the icon to the right of the column heading.
+Filters are persistent. If you leave the page and return, your filters remain active.
 
-Some fields also support additional operators such as =, !=, Contains, not Contains, \*, !\*.Filters are persistent. When you navigate away from the page and return, any filter you added remains active.
+**Filter modes**
 
-To build a filter using one or more fields:
+Tables offer the following filter modes.
 
-1.  From a Cortex XSIAM page, select filter (<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a3eff1c41e4db05b2bd4375bc349b6e526524282%2F3dab14fce079683094a6f5f3328b684c18fb2b68e00d2374edf76b84563d863d.png?alt=media" alt="filter-icon.png" data-size="line">).
+<table><thead><tr><th width="127">Mode</th><th width="208">Use it to</th><th>Supports</th></tr></thead><tbody><tr><td><strong>Basic mode</strong></td><td>Filter table results quickly, without writing complex expressions.</td><td>Common field filters shown directly above the results. Each filter includes results that match its value. Results must match all filters.</td></tr><tr><td><strong>Advanced</strong></td><td>Build detailed filters with complex expressions.</td><td>All operators, including ones that exclude values, such as <strong>!=</strong>, <strong>not Contains</strong>, and <strong>!*</strong>. Combine criteria with <strong>AND</strong> and <strong>OR</strong>.</td></tr></tbody></table>
 
-    Cortex XSIAM adds the filter criteria above the top of the table.
-2. For each field you would like to filter by:
-   1. Select or search the field.
-   2.  Select the operator that matches the criteria.
+**Switching modes**
 
-       Use **=** to include results that match the value you specify, or **!=** to exclude results that match the value.
+To switch modes, select the option at the right of the filter area. You can switch from Basic mode to Advanced mode at any time. Your filters stay in place.
+
+Switching back to Basic mode is not possible if your filters use either of the following:
+
+* An operator that excludes values or sets a range, such as **!=**, **not Contains**, or **!\***.
+* **OR** between groups of criteria.
+
+In that case, the **Basic mode** option is disabled. To enable switching back to **Basic mode**, hover over the option name for details as to why it is blocked. One you remove the blocking criteria, the option should be available again.
+
+**How to filter in Basic mode**
+
+1. Above the results table, select **Add filter**.
+2. Select a field, or type to search in the list.
+3.  Enter or select a value.
+
+    The filter appears above the table, showing the field name and its value. The table results update to match.
+4. To filter by another field, select **+**. Results must match all the filters you add.
+
+To change a filter, select it and update the value. To remove a filter, select **X** on the filter. To remove all filters at once, select **Clear All** (the delete icon at the end of the filter row).
+
+{% hint style="info" %}
+* A filter with a lock icon is set by the page or view. You can't edit or remove it.
+* Some filters show a down arrow instead of an **X**. You can change their value but you can't remove them. **Clear All** resets them to their default value instead of removing them.
+{% endhint %}
+
+**How to filter in Advanced mode**
+
+Use Advanced mode to choose an operator for each field and combine criteria with **AND** and **OR**. Depending on the field, operators include **=**, **!=**, **Contains**, **not Contains**, **\***, and **!\***.
+
+1.  In the filter area, select **Advanced**.
+
+    The filter criteria appear above the table.
+2. For each field you want to filter by:
+   1. Select the field, or search for it.
+   2.  Select an operator.
+
+       Use **=** to include results that match the value. Use **!=** to exclude them.
    3.  Enter a value to complete the filter criteria.
 
        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>CMD fields have a 128-character limit. Shorten longer query strings to 127 characters and add an asterisk (*).</p></div>
 
-       Alternatively, you can select **Include empty values** to create a filter that excludes or includes results when the field has empty values.
-3. To add additional filters, click **+AND,** within the filter brackets to display results that must match all specified criteria, or **+OR** to display results that match any of the criteria.
-4. To see the results, click out of the filter area.
+       You can also select **Include empty values** to include or exclude results where the field is empty.
+3. To add more criteria, do one of the following:
+   * Select **+AND** inside the filter brackets to show results that match all the criteria.
+   * Select **+OR** to show results that match any of the criteria.
+4. To see the results, click outside the filter area.
 
-</details>
+### Save views and filters
 
-<details>
-
-<summary>Save Cortex XSIAM views and filters</summary>
-
-Cortex XSIAM allows you to save filter configurations so you can quickly return to commonly used data selections. Depending on the page you are working on, you can save either views or filters:
+You can save filter configurations so you can quickly return to commonly used data selections. Depending on the page you are working on, you can save either views OR filters:
 
 * **Saved views** store table configurations, including filters, so you can quickly switch between commonly used table perspectives.
 * **Saved filters** store only the filter criteria, allowing you to quickly apply the same filtering logic again.
 
 These options help you quickly focus on the data most relevant to your workflow.
 
-**Saved views**
+#### **Saved views**
 
 Saved views store filter configurations for table data, allowing you to quickly return to frequently used filters. You can filter table data by fields such as domain, context, or work queue, configure the columns you want to see, and save the configuration as a reusable view.
 
@@ -71,46 +102,49 @@ Saved views are available on most table-based pages, such as the **Cases** and *
 
 Select the arrow next to the view name to see all available views. If you modify filters in an existing view, you can update the view or save the configuration as a new view.
 
-Save a view
+**How to save a view**
 
 1. Apply one or more filters.
 2. Select **Save**.
 3. Enter a name for the view.
 4. Choose whether to share the view.
 
-Manage views
+**Manage views**
 
-* Use the three-dot **Actions** menu next to the view name to take the following actions:
-  * Set the view as the default.
-  * Share or unshare the view.
-  * Update the view after modifying filters.
-  * Delete the view.
+Use the three-dot **Actions** menu next to the view name to take the following actions:
+
+* Set the view as the default.
+* Share or unshare the view.
+* Update the view after modifying filters.
+* Delete the view.
 
 {% hint style="info" %}
-- Deleting a shared view removes it for all users.
-- You can delete your own saved views.
-- To delete views created by other users, you must have the Account administrator or Instance administrator role.
+**Notes:**
+
+* Deleting a shared view removes it for all users.
+* You can delete your own saved views.
+* To delete views created by other users, you must have the Account administrator or Instance administrator role.
 {% endhint %}
 
-**Saved filters**
+#### **Saved filters**
 
 Some pages allow you to save filters instead of views, such as the **IOC** and **BIOC** pages.
 
 Saved filters store filter criteria, allowing you to quickly apply the same filters again. Saved filters help standardize filtering and allow users to quickly apply commonly used search conditions.
 
-Apply a saved filter
+**Apply a saved filter**
 
 1. Open the three-dot **Actions** menu in the table filter row.
 2. Select **Saved filters** and choose a filter to apply.
 3. Click **Apply**.
 
-Create a filter
+**Create a filter**
 
 1. Remove all filters from the table.
 2. Click **Add filter** and define the filter values.
 3. Click **Save** and define a filter name.
 
-Share or delete a saved filter
+**Share or delete a saved filter**
 
 1. Open the three-dot **Actions** menu in the table filter row.
 2. Select **Saved filters**.
@@ -122,24 +156,45 @@ Share or delete a saved filter
 * To delete filters created by other users, you must have the Account administrator or Instance administrator role.
 {% endhint %}
 
-</details>
+### Share filtered table views
 
-<details>
+You can copy a link to a table with your filters applied. Any user who opens the link sees the table with the same filters, so they don't need to set the filters up again.
 
-<summary>Export Cortex XSIAM results</summary>
+Use a filtered table link to:
 
-You can export the page results for most pages in Cortex XSIAM to a tab-separated values (TSV) file.
+* Point other users to the exact data you want them to review, such as high-severity issues or the assets in a specific cloud account.
+* Bookmark a filtered view that you use often.
+* Add a filtered view to a dashboard, report, internal portal, chat message or email.
+
+#### How to share a filtered table
+
+1. Go to the table that you want to share.
+2. Apply one or more filters.
+3.  At the end of the filter row, click the more actions icon (⋮), and then select **Copy link to filtered view**.
+
+    The **Link copied to clipboard** message appears.
+4. Paste the link where you want to share it, or save it as a bookmark.
+
+When a user opens the link, the table opens with the same filters applied.
+
+{% hint style="info" %}
+**Notes:**
+
+* **Copy link to filtered view** appears only when at least one filter is applied. Some tables don't have this option.
+* Users you share the link with must have access to the page that the link opens. They see only the data that their permissions allow, so their results might differ from yours.
+* If the **Could not copy link** message appears, try again.
+{% endhint %}
+
+### Export results
+
+You can export the page results for most pages to a tab-separated values (TSV) file.
 
 1. (**Optional**) Filter page results to reduce the number of results for export.
 2.  Select export to file (<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2e7796360d71d97770146127e5a5ad1038b20fde%2F6992f55aca13ed26d2bc33ee3b53225ec10150bc0ef4eec957da801fa5c59ece.png?alt=media" alt="export-to-file-icon.png" data-size="line">).
 
     Cortex XSIAM exports any results matching your applied filters in TSV format. The TSV format requires a tab separator; automatic detection does not work in the case of multi-event exports.
 
-</details>
-
-<details>
-
-<summary>Cortex XSIAM system tools and services</summary>
+### System tools and services
 
 The following controls appear in the navigation bar and provide access to system tools, help resources, and tenant settings.
 
@@ -194,134 +249,69 @@ From the user menu, you can:
 * Switch between light and dark mode
 * Log out
 
-</details>
-
 <details>
 
 <summary>Cortex XSIAM navigation cheat sheet</summary>
 
 **Dashboards & Reports**
 
-| Component         | Description                                                                                                                                                 |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Dashboard         | Select a dashboard/command center to view your tenant's activities, enabling you to effectively monitor your cases and overall activity in your environment |
-| Reports           | View all the reports that Cortex XSIAM have run.                                                                                                            |
-| Dashboard Manager | Manage dashboards, including adding dashboards with customized widgets to surface the statistics that matter to you most.                                   |
-| Report Templates  | Build reports using pre-defined templates or customize a report. Reports can be generated on demand or scheduled.                                           |
-| Widget library    | Search, view, edit, and create widgets based on predefined widgets and user-created custom widgets.                                                         |
+<table><thead><tr><th width="173.2666015625">Component</th><th>Description</th></tr></thead><tbody><tr><td>Dashboard</td><td>Select a dashboard/command center to view your tenant's activities, enabling you to effectively monitor your cases and overall activity in your environment</td></tr><tr><td>Reports</td><td>View all the reports that Cortex XSIAM have run.</td></tr><tr><td>Dashboard Manager</td><td>Manage dashboards, including adding dashboards with customized widgets to surface the statistics that matter to you most.</td></tr><tr><td>Report Templates</td><td>Build reports using pre-defined templates or customize a report. Reports can be generated on demand or scheduled.</td></tr><tr><td>Widget library</td><td>Search, view, edit, and create widgets based on predefined widgets and user-created custom widgets.</td></tr></tbody></table>
 
 **Cases & Issues**
 
-| Component          | Description                                                                                                                                                                                                                                        |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cases              | Investigate cases, manually create new cases, manage case severity and status, assign cases, and merge cases.                                                                                                                                      |
-| Issues             | Investigate and manage individual issues. Run a playbook in the **Work Plan** for an individual issue or run the same playbook on multiple issues from the **Issues** table. Run commands in the **War Room**. Navigate to the **Findings** table. |
-| Case Configuration | Add case scoring rules, view starred issues, and add featured hosts, users, and IP addresses.                                                                                                                                                      |
+<table><thead><tr><th width="173.2666015625">Component</th><th>Description</th></tr></thead><tbody><tr><td>Cases</td><td>Investigate cases, manually create new cases, manage case severity and status, assign cases, and merge cases.</td></tr><tr><td>Issues</td><td>Investigate and manage individual issues. Run a playbook in the <strong>Work Plan</strong> for an individual issue or run the same playbook on multiple issues from the <strong>Issues</strong> table. Run commands in the <strong>War Room</strong>. Navigate to the <strong>Findings</strong> table.</td></tr><tr><td>Case Configuration</td><td>Add case scoring rules, view starred issues, and add featured hosts, users, and IP addresses.</td></tr></tbody></table>
 
 **Investigation & Response**
 
 **Search**
 
-| Component         | Description                                                                                                             |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Query Builder     | Build complex queries to investigate, identify connections, and expose the root cause of issues from your data sources. |
-| Query Center      | View and manage the results of all simple and complex queries created from the Query Builder.                           |
-| Scheduled Queries | View and manage all scheduled and recurring queries created from the Query Builder.                                     |
+<table><thead><tr><th width="178.599853515625">Component</th><th>Description</th></tr></thead><tbody><tr><td>Query Builder</td><td>Build complex queries to investigate, identify connections, and expose the root cause of issues from your data sources.</td></tr><tr><td>Query Center</td><td>View and manage the results of all simple and complex queries created from the Query Builder.</td></tr><tr><td>Scheduled Queries</td><td>View and manage all scheduled and recurring queries created from the Query Builder.</td></tr></tbody></table>
 
 **Automation**
 
-| Component        | Description                                                                                                                     |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Playbooks        | Manage playbooks, including viewing, creating, and editing.                                                                     |
-| Scripts          | Manage scripts. Use **Script Helper** to find relevant commands and scripts for your use case.                                  |
-| Jobs             | Create and manage jobs to run a specific playbook, triggered either by time or a delta in a feed.                               |
-| Playground       | Safely develop and test scripts, commands, and more, in a non-production environment not connected to a specific issue or case. |
-| Automation Rules | Automatically respond to events by defining trigger conditions and desired actions to perform once the condition is met.        |
+<table><thead><tr><th width="182.8665771484375">Component</th><th>Description</th></tr></thead><tbody><tr><td>Playbooks</td><td>Manage playbooks, including viewing, creating, and editing.</td></tr><tr><td>Scripts</td><td>Manage scripts. Use <strong>Script Helper</strong> to find relevant commands and scripts for your use case.</td></tr><tr><td>Jobs</td><td>Create and manage jobs to run a specific playbook, triggered either by time or a delta in a feed.</td></tr><tr><td>Playground</td><td>Safely develop and test scripts, commands, and more, in a non-production environment not connected to a specific issue or case.</td></tr><tr><td>Automation Rules</td><td>Automatically respond to events by defining trigger conditions and desired actions to perform once the condition is met.</td></tr></tbody></table>
 
 **Response**
 
-| Component     | Description                                                                                                                                            |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Action Center | Provides a central location from which you can track the progress of all investigation, response, and maintenance actions performed on your endpoints. |
-| Live Terminal | Initiate a remote connection to an endpoint, enabling you to remotely manage, investigate, and perform response actions on the endpoint.               |
-| EDL           | Add malicious domains and IP addresses to an external dynamic list enforceable on your Palo Alto Networks firewall.                                    |
+<table><thead><tr><th width="180.733154296875">Component</th><th>Description</th></tr></thead><tbody><tr><td>Action Center</td><td>Provides a central location from which you can track the progress of all investigation, response, and maintenance actions performed on your endpoints.</td></tr><tr><td>Live Terminal</td><td>Initiate a remote connection to an endpoint, enabling you to remotely manage, investigate, and perform response actions on the endpoint.</td></tr><tr><td>EDL</td><td>Add malicious domains and IP addresses to an external dynamic list enforceable on your Palo Alto Networks firewall.</td></tr></tbody></table>
 
 **Forensics**
 
-| Component | Description                                                                                                                                                                  |
-| --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| N/a       | Streamline your case response, data collection, threat hunting, and analysis of your endpoint data to find the source and scope of an attack. Requires the Forensics add-on. |
+<table><thead><tr><th width="178.5999755859375">Component</th><th>Description</th></tr></thead><tbody><tr><td>N/a</td><td>Streamline your case response, data collection, threat hunting, and analysis of your endpoint data to find the source and scope of an attack. Requires the Forensics add-on.</td></tr></tbody></table>
 
 **Notebooks**
 
-| Component | Description                                                                                                                                                                                                                                     |
-| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| N/a       | Use Jupyter tools to build machine learning models to visualize clusters, identify anomalies, and then feed your findings back into the Cortex XSIAM environment to generate security insights. You need a daily minimum of 1000 compute units. |
+<table><thead><tr><th width="179.666748046875">Component</th><th>Description</th></tr></thead><tbody><tr><td>N/a</td><td>Use Jupyter tools to build machine learning models to visualize clusters, identify anomalies, and then feed your findings back into the Cortex XSIAM environment to generate security insights. You need a daily minimum of 1000 compute units.</td></tr></tbody></table>
 
 **Threat Management**
 
 **Detection Rules**
 
-| Component       | Description                                                                                                                                                                        |
-| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| IOC             | Identify specific hashes, IP addresses, domains, file names, and paths that indicate a threat.                                                                                     |
-| BIOC            | Identify a specific network, process, file, or registry activity that indicates a threat.                                                                                          |
-| Correlations    | Analyze correlations of multiple events from multiple sources.                                                                                                                     |
-| Indicator Rules | Create rules based on filters that are applied as either SHA256 and MD5 prevention rules in specific Agent Prevention Profiles or as file, IP address, and domain detection rules. |
+<table><thead><tr><th width="172.199951171875">Component</th><th>Description</th></tr></thead><tbody><tr><td>IOC</td><td>Identify specific hashes, IP addresses, domains, file names, and paths that indicate a threat.</td></tr><tr><td>BIOC</td><td>Identify a specific network, process, file, or registry activity that indicates a threat.</td></tr><tr><td>Correlations</td><td>Analyze correlations of multiple events from multiple sources.</td></tr><tr><td>Indicator Rules</td><td>Create rules based on filters that are applied as either SHA256 and MD5 prevention rules in specific Agent Prevention Profiles or as file, IP address, and domain detection rules.</td></tr></tbody></table>
 
 **Threat Intelligence**
 
-| Component           | Description                                                                                                       |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Threat Intelligence | Requires Cortex XSIAM Premium or any other XSIAM license with the TIM add-on                                      |
-| Indicators          | Indicators database. Search, review, and interact with indicators including IPs, domains, URLs, hashes, and more. |
+<table><thead><tr><th width="169">Component</th><th>Description</th></tr></thead><tbody><tr><td>Threat Intelligence</td><td>Requires Cortex XSIAM Premium or any other XSIAM license with the TIM add-on</td></tr><tr><td>Indicators</td><td>Indicators database. Search, review, and interact with indicators including IPs, domains, URLs, hashes, and more.</td></tr></tbody></table>
 
 **Posture Management**
 
 Requires Cortex XSIAM Premium or any other XSIAM license with the Cloud Runtime Security add-on.
 
-| Component                | Description                                                                                                                                                                                                             |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Vulnerability Management | View vulnerability issues, vulnerable assets, vulnerabilities, and vulnerability intelligence.                                                                                                                          |
-| Compliance               | Determine asset vulnerabilities and risk by checking whether assets adhere to industry standards or your organization's best practices for compliance. You can select compliance standards from the compliance catalog. |
-| Rules & Policies         | Create and edit rules and policies for cloud workload, cloud security, and vulnerability management.                                                                                                                    |
+<table><thead><tr><th width="172.2000732421875">Component</th><th>Description</th></tr></thead><tbody><tr><td>Vulnerability Management</td><td>View vulnerability issues, vulnerable assets, vulnerabilities, and vulnerability intelligence.</td></tr><tr><td>Compliance</td><td>Determine asset vulnerabilities and risk by checking whether assets adhere to industry standards or your organization's best practices for compliance. You can select compliance standards from the compliance catalog.</td></tr><tr><td>Rules &#x26; Policies</td><td>Create and edit rules and policies for cloud workload, cloud security, and vulnerability management.</td></tr></tbody></table>
 
 **Inventory**
 
 **Assets**
 
-| Component             | Description                                                                                                         |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| All Assets            | Provides a central location from which you can view and investigate information relating to assets in your network. |
-| Groups                | Create and view groups of assets with shared attributes.                                                            |
-| Network configuration | Define your internal IP address ranges and domain names to identify and track your network assets.                  |
+<table><thead><tr><th width="171.1334228515625">Component</th><th>Description</th></tr></thead><tbody><tr><td>All Assets</td><td>Provides a central location from which you can view and investigate information relating to assets in your network.</td></tr><tr><td>Groups</td><td>Create and view groups of assets with shared attributes.</td></tr><tr><td>Network configuration</td><td>Define your internal IP address ranges and domain names to identify and track your network assets.</td></tr></tbody></table>
 
 **Endpoints**
 
-| Component                  | Description                                                                                                                                                                                                                                                             |
-| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| All Endpoints              | View and manage endpoints that have registered with your Cortex XSIAM instance.                                                                                                                                                                                         |
-| Groups                     | Create endpoint groups to which you can perform actions and assign the policy.                                                                                                                                                                                          |
-| Installations              | Create packages of the Cortex XSIAM agent software for deployment to your endpoints.                                                                                                                                                                                    |
-| Host Insights              | Access comprehensive insights into your system's components, including applications, services, users, and vulnerability assessments, to maintain visibility and security across your environment.                                                                       |
-| Policy Management          | Configure your endpoint security profiles and assign them to your endpoints.                                                                                                                                                                                            |
-| Host Firewall              | Control communications on your endpoints by applying sets of rules that allow or block internal and external traffic.                                                                                                                                                   |
-| Device Control Violations  | Monitor all instances where end users attempted to connect restricted USB-connected devices and Cortex XSIAM blocked them on the endpoint.                                                                                                                              |
-| Disk Encryption Visibility | View and manage endpoints that were encrypted using BitLocker.                                                                                                                                                                                                          |
-| File Integrity Monitoring  | A security control designed to detect unauthorized or anomalous modifications to files and folders in the file system. Any change, such as, a new file being created or an existing file being modified, will trigger an event that is sent to the Cortex XSIAM tenant. |
+<table><thead><tr><th width="166.86669921875">Component</th><th>Description</th></tr></thead><tbody><tr><td>All Endpoints</td><td>View and manage endpoints that have registered with your Cortex XSIAM instance.</td></tr><tr><td>Groups</td><td>Create endpoint groups to which you can perform actions and assign the policy.</td></tr><tr><td>Installations</td><td>Create packages of the Cortex XSIAM agent software for deployment to your endpoints.</td></tr><tr><td>Host Insights</td><td>Access comprehensive insights into your system's components, including applications, services, users, and vulnerability assessments, to maintain visibility and security across your environment.</td></tr><tr><td>Policy Management</td><td>Configure your endpoint security profiles and assign them to your endpoints.</td></tr><tr><td>Host Firewall</td><td>Control communications on your endpoints by applying sets of rules that allow or block internal and external traffic.</td></tr><tr><td>Device Control Violations</td><td>Monitor all instances where end users attempted to connect restricted USB-connected devices and Cortex XSIAM blocked them on the endpoint.</td></tr><tr><td>Disk Encryption Visibility</td><td>View and manage endpoints that were encrypted using BitLocker.</td></tr><tr><td>File Integrity Monitoring</td><td>A security control designed to detect unauthorized or anomalous modifications to files and folders in the file system. Any change, such as, a new file being created or an existing file being modified, will trigger an event that is sent to the Cortex XSIAM tenant.</td></tr></tbody></table>
 
 **Modules**
 
-| Component            | Description                                                                                                                                                                                                                                                                                                                                                       |
-| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| AI Security          | <p>Comprehensive overview of the AI assets within an organization. Designed to ensure AI security by offering tools to review and prioritize AI risks effectively.</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p>                                                                     |
-| Application Security | <p>Secures your applications by identifying and prioritizing them as a single, logical entity encompassing assets across the entire software development lifecycle (SDLC).</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p>                                                             |
-| Dats Security        | <p>Agentless multi-cloud data security platform that discovers, classifies, protects, and governs sensitive data.</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p>                                                                                                                      |
-| Identity Security    | <p>Runs a proprietary algorithm to calculate effective permissions and entitlements of the identities across your cloud service providers.</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p>                                                                                             |
-| Kubernetes Security  | <p>Automatically discovers assets, enforces policies, and scans for vulnerabilities, malware, secrets, and misconfigurations across the environment.</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p>                                                                                   |
-| Attack Surface       | ASM helps you discover and manage your public attack surface, providing visibility into all of your digital assets, including on-prem and cloud. Identify and remediate vulnerabilities, enforce compliance policies, and reduce the risk of cyberattacks. Included in Cortex XSIAM Premium or any other XSIAM license with the Attack Surface Management add-on. |
-| Email Security       | Provides a scalable detection, investigation, and response layer over cloud-hosted email environments. It connects directly to supported email platforms via secure API integrations to ingest rich message-level and identity-related telemetry. Requires the Email Security add-on.                                                                             |
-| Exposure Management  | A collection of features, capabilities, integrations, and content designed to help defenders holistically assess, consolidate, prioritize, and proactively respond to exposures in their organization. Requires the Exposure Management add-on.                                                                                                                   |
+<table><thead><tr><th width="159.3997802734375">Component</th><th>Description</th></tr></thead><tbody><tr><td>AI Security</td><td><p>Comprehensive overview of the AI assets within an organization. Designed to ensure AI security by offering tools to review and prioritize AI risks effectively.</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p></td></tr><tr><td>Application Security</td><td><p>Secures your applications by identifying and prioritizing them as a single, logical entity encompassing assets across the entire software development lifecycle (SDLC).</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p></td></tr><tr><td>Dats Security</td><td><p>Agentless multi-cloud data security platform that discovers, classifies, protects, and governs sensitive data.</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p></td></tr><tr><td>Identity Security</td><td><p>Runs a proprietary algorithm to calculate effective permissions and entitlements of the identities across your cloud service providers.</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p></td></tr><tr><td>Kubernetes Security</td><td><p>Automatically discovers assets, enforces policies, and scans for vulnerabilities, malware, secrets, and misconfigurations across the environment.</p><p>This feature is included with a Cloud Runtime Security, Cloud Posture Security, or Cortex XSIAM Premium license.</p></td></tr><tr><td>Attack Surface</td><td>ASM helps you discover and manage your public attack surface, providing visibility into all of your digital assets, including on-prem and cloud. Identify and remediate vulnerabilities, enforce compliance policies, and reduce the risk of cyberattacks. Included in Cortex XSIAM Premium or any other XSIAM license with the Attack Surface Management add-on.</td></tr><tr><td>Email Security</td><td>Provides a scalable detection, investigation, and response layer over cloud-hosted email environments. It connects directly to supported email platforms via secure API integrations to ingest rich message-level and identity-related telemetry. Requires the Email Security add-on.</td></tr><tr><td>Exposure Management</td><td>A collection of features, capabilities, integrations, and content designed to help defenders holistically assess, consolidate, prioritize, and proactively respond to exposures in their organization. Requires the Exposure Management add-on.</td></tr></tbody></table>
 
 **Agentic Assistant Hub**
 

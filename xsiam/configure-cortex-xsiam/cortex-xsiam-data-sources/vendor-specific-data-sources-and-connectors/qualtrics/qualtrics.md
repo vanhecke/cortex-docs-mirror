@@ -4,7 +4,7 @@ description: Configure Qualtrics SaaS security posture monitoring for Cortex XSI
 
 # Qualtrics
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
@@ -35,7 +35,7 @@ To access Qualtrics, Cortex XSIAM requires the following information, which you 
 3. On the **Add Data Sources or Integrations** page, search for **Qualtrics**.
 4. Under **Recommended**, hover over the Qualtrics integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, enter a **Name** for your application.
-6. Select **Security Posture** under **Default Capabilities**. Click **Next**.
+6. Select **Security Posture** under **Select Capabilities**. Click **Next**.
 7. Under **Connection**, provide the following:
    * **Organization ID**
    * **Datacenter ID**

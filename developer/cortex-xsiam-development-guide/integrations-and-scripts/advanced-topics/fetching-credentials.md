@@ -6,34 +6,34 @@ description: >-
 
 # Fetching credentials
 
-You can integrate with third-party credential vaults for Cortex XSIAM to use when authenticating with integrations. This topic provides an example of a vault integration.
+Integrate third-party credential vaults with Cortex XSIAM to authenticate integrations. This page uses a vault integration as an example.
 
 ### Credential vault integration requirements
 
-To fetch credentials to the Cortex XSIAM credentials store, the vault integration needs to retrieve credential objects in the format of a username and password `(key:value)`.
+To add credentials to the Cortex XSIAM credentials store, the vault integration must retrieve username and password credential objects as key-value pairs.
 
 ### Implement credential fetching
 
 #### Configure the `isFetchCredentials` parameter
 
-For this example we look at the **HashiCorp Vault** integration. The integration contains a Boolean parameter called `isFetchCredentials`. When this parameter is set to `true`, Cortex XSIAM fetches credentials from the vault integration.
+This example uses the **HashiCorp Vault** integration. It has a Boolean parameter named `isFetchCredentials`. When set to `true`, Cortex XSIAM fetches credentials from the vault.
 
-![hashicorp-parameter.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-7b0fefb07b8215ffcd019b16b3405375a594aa04%2F794ce8d20cc091d98ace0e6e9cf4a1d38deae947d256795a3a400aebc2d70c0d.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-7b0fefb07b8215ffcd019b16b3405375a594aa04%2F794ce8d20cc091d98ace0e6e9cf4a1d38deae947d256795a3a400aebc2d70c0d.png?alt=media)
 
-When you configure an instance of this integration, the parameter appears:
+The parameter appears when you configure an integration instance:
 
 ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-8970387f62521b2146a3d69065a0563b1fc4e886%2F08e2f962890f957e33f8abdcccc2a93b28caa32e2b41543bc0f522ab3c1993cf.png?alt=media)
 
 #### Implement the `fetch-credentials` command
 
-When Cortex XSIAM fetches credentials from vault integrations, it calls a command called `fetch-credentials`. This is where you implement the credentials retrieving logic:
+When Cortex XSIAM fetches credentials from a vault integration, it calls `fetch-credentials`. Implement the credential retrieval logic in this command:
 
 ```python
 if demisto.command() == 'fetch-credentials':
    fetch_credentials()
 ```
 
-In the `fetch_credentials` function, you retrieve the credentials from the vault and create new JSON objects in the format:
+In `fetch_credentials`, retrieve credentials from the vault and create JSON objects in this format:
 
 ```json
 {
@@ -43,7 +43,7 @@ In the `fetch_credentials` function, you retrieve the credentials from the vault
 }
 ```
 
-You should now have a credentials list that contains the above objects.
+The resulting credentials list contains these objects:
 
 ```json
 [
@@ -60,17 +60,17 @@ You should now have a credentials list that contains the above objects.
 ]
 ```
 
-When you're done creating the credentials objects, send them to the credentials store:
+After creating the credential objects, send them to the credentials store:
 
 ```python
 demisto.credentials(credentials)
 ```
 
-With the `fetch_credentials` command, you can either fetch all credentials or fetch a specific set of credentials.
+The `fetch_credentials` command can fetch all credentials or a specific credential.
 
 #### Fetch all vault credentials
 
-To have all relevant credentials from a vault integration visible and usable in other integrations, the `fetch-credentials` command needs to support the logic of pulling multiple credentials. We recommend creating a dedicated parameter in the vault integration which allows the user to specify which credentials should be pulled. For our example, we name this parameter `credential_names`:
+To make vault credentials available to other integrations, support fetching multiple credentials through `fetch-credentials`. Add a vault integration parameter that lets users select the credentials to fetch. This example uses `credential_names`:
 
 ```python
 params: dict = demisto.params()
@@ -83,17 +83,17 @@ for credentials_name in credentials_names_from_configuration:
 demisto.credentials(credentials)
 ```
 
-You can now see the credentials in the Cortex XSIAM credentials store, found at **Settings** → **Configurations** → **Integrations** → **Credentials**.
+View the credentials store at **Settings** → **Configurations** → **Integrations** → **Credentials**.
 
-These credentials cannot be edited or deleted; they reflect exactly what's in the vault. You can stop fetching credentials by clearing the **Fetch Credentials** checkbox in the integration settings.
+These credentials cannot be edited or deleted. They reflect the vault contents. Stop fetching credentials by clearing **Fetch Credentials** in the integration settings.
 
 #### Fetch specific vault credentials
 
-A user might choose to configure another integration using a set of credentials fetched by a vault integration:
+A user can configure another integration with credentials fetched from a vault:
 
-![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-1e753263f4eca594d6b4e182a48f97431c00833a%2Fc9a02f98051062ad6655ed6d6c33e29a12d1f7516c677f821decdd33edee801d.png?alt=media)
+![Integration configuration showing credentials fetched from a vault](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-1e753263f4eca594d6b4e182a48f97431c00833a%2Fc9a02f98051062ad6655ed6d6c33e29a12d1f7516c677f821decdd33edee801d.png?alt=media)
 
-Since Cortex XSIAM does not store the credentials in its database, each time these credentials are used in the newly configured integration, Cortex XSIAM queries the vault integration for it. To extract the specific credential name, use the identifier argument stored in `demisto.args()`:
+Cortex XSIAM does not store these credentials in its database. Each use queries the vault integration. To retrieve a specific credential, use the `identifier` argument from `demisto.args()`:
 
 ```python
 args: dict = demisto.args()
@@ -110,7 +110,7 @@ demisto.credentials(credentials)
 {% hint style="warning" %}
 **Important**
 
-When working with a specific credentials name (the identifier key), always return a list containing up to one set of credentials. It is important to catch errors that are part of this flow, and instead of raising them, return an empty list. If no list or a list with more than one element is returned, the credentials tab will fail to load.
+When retrieving a credential by name with the `identifier` key, always return a list with zero or one credential. Catch expected errors and return an empty list instead of raising them. Returning no list, or a list with multiple credentials, prevents the credentials tab from loading.
 {% endhint %}
 
 Both options together:
@@ -137,5 +137,5 @@ demisto.credentials(credentials)
 
 ### Troubleshoot credential fetching
 
-* If there is an error during the process, you can debug your code by adding a test command that calls the `fetch_credentials` function. Send a credentials list in the right format and as valid JSON.
-* To save API calls every time a credential is used, Cortex XSIAM uses a short time caching mechanism for fetched credentials. This can cause issues when you are trying to debug fetching a specific set of credentials.
+* To debug an error, add a test command that calls `fetch_credentials`. Return a properly formatted, valid JSON credentials list.
+* Cortex XSIAM caches fetched credentials briefly to reduce API calls. This can affect debugging for a specific credential.

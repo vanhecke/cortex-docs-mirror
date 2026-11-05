@@ -75,11 +75,11 @@ In the integration instance modal, it looks like this:
 
 Every event collector integration supports at least three commands:
 
-*   `fetch-events` - This command initiates a fetch events request to specific external product endpoint(s) using the relevant chosen parameters, and sends the fetched events to the Cortex XSIAM dataset. If the integration instance setting is configured to `Fetch events`, then this command is executed at the specified `Events Fetch Interval`. By default, it runs every minute to retrieve and import events into Cortex XSIAM.
+*   `fetch-events` : Initiates a fetch events request to specific external product endpoints using the relevant parameters, and sends the fetched events to the Cortex XSIAM dataset. If the integration instance setting is configured to `Fetch events`, this command is executed at the specified `Events Fetch Interval`. By default, it runs every minute to retrieve and import events into Cortex XSIAM.
 
     When creating an event collector integration with the `demisto-sdk init --xsiam` command, the `Packs/Integrations/${VENDOR_NAME}EventCollector/${VENDOR_NAME}EventCollector.yml` file includes the key `script.isfetchevents: true`, which indicates that the integration can fetch events.
-* `test-module` - This command runs when the `Test` button is clicked in the integration instance settings configuration.
-*   `<product-prefix>-get-events` - This command fetches a limited number of events from the external source and displays them in the War Room. Replace `<product-prefix>` with the name of the product or vendor source providing the events. For example, for an event collector integration for Microsoft Intune, the command might be called `msintune-get-events`.
+* `test-module` : Runs when the `Test` button is clicked in the integration instance settings configuration.
+*   `<product-prefix>-get-events` : Fetches a limited number of events from the external source and displays them in the War Room. Replace `<product-prefix>` with the name of the product or vendor source providing the events. For example, for an event collector integration for Microsoft Intune, the command might be called `msintune-get-events`.
 
     In the `Packs/Integrations/${VENDOR_NAME}EventCollector/${VENDOR_NAME}EventCollector.yml` file under the `script.commands` path, the SDK by default provides a `hello-world-get-events` command. This command is used primarily for debugging to retrieve the events that the `fetch-events` command would run. It includes an optional argument, `should_push_events` , that has the same functionality as `fetch-events` when set to `true`.
 
@@ -90,11 +90,11 @@ Call the `send_events_to_xsiam()` function from `CommonServerPython` when the `f
 This command expects the following arguments:
 
 * `events` The events to send to the Cortex XSIAM tenant. Should consist of one of the following:
-  * List of strings or dictionaries where each string or dictionary represents an event.
-  * String containing raw events separated by new lines.
+  * A list of strings or dictionaries where each string or dictionary represents an event.
+  * A string containing raw events separated by newlines.
 * `vendor` (string): The vendor represented by the event collector integration.
 * `product` (string): The specific product integrated in the event collector integration.
-* `data_format` (string) - Should only be included if the events parameter contains a string in the `leef` or `cef` format. Otherwise the `data_format` is set automatically.
+* `data_format` (string) - Should only be included if the events parameter contains a string in the `leef` or `cef` format. Otherwise, the `data_format` is set automatically.
 
 Example: `main()` function from an event collector integration:
 
@@ -126,7 +126,7 @@ def main():
 {% hint style="warning" %}
 **Important**
 
-* The `send_events_to_xsiam()` function should only be used with a system integration. For custom data ingestion needs, use the [HTTP Log Collector](https://docs-cortex.paloaltonetworks.com/r/Cortex-XSIAM/Cortex-XSIAM-3.x-Documentation/Set-up-an-HTTP-log-collector-to-receive-logs) or contact support to request an official integration.
+* The `send_events_to_xsiam()` function should only be used with a system integration. For custom data ingestion needs, use the [HTTP Log Collector](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/http-log-collector/set-up-an-http-log-collector-to-receive-logs) or contact support to request an official integration.
 * Always pass events to the `send_events_to_xsiam()` function, even if no events were fetched, because the `send_events_to_xsiam()` function also updates the UI for the number of events fetched, which could also be 0. Empty data will not be sent to the database.
 * Only call `demisto.setLastRun` after calling `send_events_to_xsiam()`.
 {% endhint %}
@@ -200,15 +200,15 @@ for event in events:    
 # ...
 ```
 
-To ensure the parsing rule has been applied and is working as expected, run an [XQL query](https://app.gitbook.com/s/FOhYBYLdbwpnbJgr6uaX/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries) to compare the `_time` and `created` fields:
+To ensure the parsing rule has been applied and is working as expected, run an [XQL query](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/fUtoMSNyY2P8jbK3cQsM/) to compare the `_time` and `created` fields:
 
-```
+```sql
 dataset = "MyVendor_MyProduct_raw" | fields  _time,  created
 ```
 
 ### View collected event data in Cortex XSIAM
 
-After events are received by Cortex XSIAM, they are stored in a dataset in the structure of `<vendor>_<product>_raw`. If it's the first time fetching events, this dataset will be created. For more information about dataset management, see [Dataset management](https://app.gitbook.com/s/FOhYBYLdbwpnbJgr6uaX/cortex-xdr-3.x-documentation/data-management/dataset-management).
+After events are received by Cortex XSIAM, they are stored in a dataset in the structure of `<vendor>_<product>_raw`. If it's the first time fetching events, this dataset will be created. For more information about dataset management, see [Dataset management](broken-reference).
 
 To see the events sent by the `send_events_to_xsiam()` function in your Cortex XSIAM instance:
 
@@ -220,4 +220,4 @@ To see the events sent by the `send_events_to_xsiam()` function in your Cortex X
     dataset = MyVendor_MyProduct_raw
     ```
 
-    You should see the events sent by your integration in the table of results.
+    View the events sent by your integration in the table of results.

@@ -41,7 +41,7 @@ To access Splunk, Cortex XSIAM requires the following information, which you wil
 3. On the **Add Data Sources or Integrations** page, search for **Splunk**.
 4. Under **Recommended**, hover over the Splunk integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, enter a **Name** for your application.
-6. Select **Security Posture** under **Default Capabilities**. Click **Next**.
+6. Select **Security Posture** under **Select Capabilities**. Click **Next**.
 7. Under **Connection**, provide the following:
    * Okta subdomain
    * Administrator credentials

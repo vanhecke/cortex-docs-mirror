@@ -8,7 +8,7 @@ description: >-
 
 After you receive your account details, enable and verify access to Cortex XSIAM communication servers, storage buckets, and other resources in your firewall configuration.
 
-Some required IP addresses are registered in the United States. GeoIP databases might not identify their actual usage location.&#x20;
+Some required IP addresses are registered in the United States. GeoIP databases might not identify their actual usage location.
 
 Data Residency & Transmission:
 

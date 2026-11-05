@@ -12,7 +12,9 @@ There are several scenarios when the instance should be connected manually:
 * You have executed the template, but the instance has not appeared in **Cloud Instances**. This is often due to connectivity or firewall issues.
 * You have a specific need to connect the instance manually.
 
-To manually connect a cloud instance, you need to identify the pending instance you want to connect. In **Cloud Instances**, remove the default filter that excludes pending instances. Right-click on a pending instance and select **View Details** to see the configuration details of that specific pending instance. After you have identified the pending instance you want to connect manually, right-click and select **Manually connect an instance**. For more information on pending instances, see [Pending cloud instances](https://app.gitbook.com/s/mxWuY3s7AUvWfzCV9p1A/administration-and-troubleshooting/manage-instances/pending-cloud-instances).
+To manually connect a cloud instance, you need to identify the pending instance you want to connect. In **Cloud Instances**, remove the default filter that excludes pending instances. Right-click on a pending instance and select **View Details** to see the configuration details of that specific pending instance. After you have identified the pending instance you want to connect manually, right-click and select **Manually connect an instance**. For more information on pending instances, see [Pending cloud instances](pending-cloud-instances).
+
+For IBM Cloud, you must always connect the instance manually. See [Manually connect the cloud instance](../ibm-cloud-cloud-onboarding/deploy-the-terraform-authentication-template-in-ibm-cloud#manually-connect-the-cloud-instance).
 
 {% tabs %}
 {% tab title="AWS" %}

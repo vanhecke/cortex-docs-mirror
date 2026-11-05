@@ -13,6 +13,7 @@ Cortex XSIAM currently supports onboarding the following cloud service providers
 * Google Cloud Platform (GCP)
 * Oracle Cloud Infrastructure (OCI)
 * Alibaba Cloud
+* IBM Cloud
 
 The onboarding process has the following main phases: configuring your template in Cortex XSIAM, deploying it in your CSP environment, and performing post-deployment tasks. This topic describes the high-level process of these phases and the considerations to consider before you start onboarding.
 
@@ -28,7 +29,7 @@ Choose the cloud partition that matches your environment. This option is availab
 
 * **AWS:** Choose **Commercial** (standard regions) or **Government** (GovCloud).
 * **Azure:** Choose **Commercial** (standard regions) or **Government.**
-* **Alibaba Cloud, GCP, OCI:** Currently only standard regions are supported.
+* **Alibaba Cloud, GCP, IBM Cloud, OCI:** Currently only standard regions are supported.
 {% endstep %}
 
 {% step %}
@@ -36,14 +37,18 @@ Choose the cloud partition that matches your environment. This option is availab
 
 Select the monitoring scope for your organization. Leverage your CSP hierarchy to onboard accounts individually or manage them collectively through a single administrative root (e.g., an OU, Folder, or Management Group). The available scope options vary by CSP:
 
-| **Scope level**     | **AWS**                  | **GCP**      | **Azure**                | **Alibaba Cloud** | **OCI** |
-| ------------------- | ------------------------ | ------------ | ------------------------ | ----------------- | ------- |
-| Entire organization | Organization             | Organization | Tenant and Entra ID-only | —                 | Tenancy |
-| Group of accounts   | Organizational unit (OU) | Folder       | Management Group         | —                 | —       |
-| Single account      | Account                  | Project      | Subscription             | Account           | —       |
+| **Scope level**     | **AWS**                  | **GCP**      | **Azure**                | **Alibaba Cloud** | **OCI** | **IBM Cloud** |
+| ------------------- | ------------------------ | ------------ | ------------------------ | ----------------- | ------- | ------------- |
+| Entire organization | Organization             | Organization | Tenant and Entra ID-only | —                 | Tenancy | —             |
+| Group of accounts   | Organizational unit (OU) | Folder       | Management Group         | —                 | —       | —             |
+| Single account      | Account                  | Project      | Subscription             | Account           | —       | Account       |
 
 {% hint style="info" %}
 **Alibaba Cloud:** Currently only single account onboarding is supported. You must create a separate cloud instance for each Alibaba Cloud account.
+{% endhint %}
+
+{% hint style="info" %}
+**IBM Cloud:** Currently only single account onboarding is supported. You must create a separate cloud instance for each IBM Cloud account.
 {% endhint %}
 
 {% hint style="info" %}
@@ -64,7 +69,7 @@ Cortex XSIAM supports two scan modes:
 * **Outpost scan**: The scanning is performed on infrastructure deployed to a CSP account owned by you. The CSP account should be a dedicated account for the outpost, free from other resources. Each CSP account can host only one outpost. This mode requires additional cloud provider permissions and may incur additional cloud costs.
 
 {% hint style="info" %}
-**Alibaba Cloud and OCI:** Outpost scanning is not supported. Use cloud scan mode for these CSPs.
+**Alibaba Cloud, IBM Cloud, and OCI:** Outpost scanning is not supported. Use cloud scan mode for these CSPs.
 {% endhint %}
 {% endstep %}
 
@@ -90,7 +95,7 @@ Organizational unit, folder, and management group filters let you include or exc
 You can apply both an organizational unit/folder/management group filter and an account filter at the same time, but both must use the same mode. They must either both include or both exclude,. as mixing modes is not supported. When both filters are active:
 
 * **Both set to include**: Cortex XSIAM monitors all accounts under the included organizational units, folders, or management groups, plus any individually included accounts.
-* **Both set to exlude:** Cortex XSIAM excludes any account that is either under an excluded organizational unit, folder, or management group, or in the excluded accounts list.
+* **Both set to exclude:** Cortex XSIAM excludes any account that is either under an excluded organizational unit, folder, or management group, or in the excluded accounts list.
 
 Excluding an account, organizational unit, folder, management group, or region does not remove any onboarding resources that were already deployed, and does not prevent data sources that operate at the parent scope (such as audit log collection) from continuing to collect data. The exact behavior of exclusions varies by cloud service provider. The behavior of exclusions during multi-account deployments varies by CSP:
 
@@ -99,6 +104,7 @@ Excluding an account, organizational unit, folder, management group, or region d
 * **GCP:** When deploying at the organization or folder scope, the Terraform template provisions resources across all projects in scope. Excluded projects and folders are not scanned or discovered by Cortex XSIAM.
 * **OCI:** Tenancy-level deployment applies to all compartments. Compartment-level exclusions prevent scanning but the identity policy is applied at the tenancy level. Organizational unit filtering is not supported for OCI.
 * **Alibaba Cloud:** Not applicable (single account scope only).
+* **IBM Cloud:** Not applicable (single account scope only). You can include or exclude regions.
 {% endstep %}
 
 {% step %}
@@ -138,6 +144,10 @@ For CSPs that support custom log collection, you can choose how Cortex XSIAM col
 
 {% hint style="info" %}
 **Alibaba Cloud and OCI:** Audit log collection options may be limited compared to AWS, GCP, and Azure. Refer to the CSP-specific onboarding documentation for details.
+{% endhint %}
+
+{% hint style="info" %}
+**IBM Cloud:** Audit log collection isn't supported.
 {% endhint %}
 {% endstep %}
 
