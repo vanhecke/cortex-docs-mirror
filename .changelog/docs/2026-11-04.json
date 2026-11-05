@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-04",
+  "source": "docs",
+  "sha": "b4358d00bcf2f438bfa513ea086e5d2cc2d0569a",
+  "headline": "IBM Cloud onboarding arrives, custom outposts replace BYOA, and XQL best practices becomes a tuning guide",
+  "summary_md": "- **IBM Cloud** joins the CSP onboarding set with 13 new pages, authenticating through a Terraform-built read-only service ID instead of keyless trust.\n- The Azure **BYOA outpost** section is replaced by **Working with custom outposts**, which also covers bring-your-own networking (BYON); three pages were deleted and three renamed.\n- **XQL Query best practices** grew from four bullet tips to a 1,400-line performance and cost guide, and 13 function pages were added.\n- The **Okta** and **ServiceNow** connectors each gained data collection capabilities, and cases gained **initiatives**.\n- A blanket \"Cortex\" to \"Cortex XSIAM\" relabel rewrote the Azure provider permissions page end to end.",
+  "highlights": [
+    {
+      "title": "IBM Cloud is now a supported cloud service provider",
+      "detail": "Because IBM Cloud doesn't support keyless trust between cloud providers, the wizard generates a Terraform template that creates a read-only service ID, its access policies and an API key, which you then paste back to connect the pending instance.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/how-to-onboard-ibm-cloud",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions"
+      ]
+    },
+    {
+      "title": "Custom outposts supersede the BYOA outpost pages, breaking bookmarks",
+      "detail": "The BYOA section was deleted and its surviving tasks renamed under a new custom-outpost tree that adds custom networking, an outbound allow list reference and Terraform validation.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/outbound-allow-list-reference"
+      ]
+    },
+    {
+      "title": "XQL Query best practices is now a performance and cost reference",
+      "detail": "The page replaces four tips with sections on stage order, filter and join optimization, widget queries and monitoring, and states that querying or thawing roughly 35 GB consumes one compute unit.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices"
+      ]
+    },
+    {
+      "title": "Okta and ServiceNow connectors gain collection capabilities",
+      "detail": "Okta adds Log Collection, Fetch Assets and Automation and Remediation; ServiceNow adds Data Collection of CMDB configuration items plus Asset Enrichment that applies CI attributes as tags.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/okta/okta-connector",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow"
+      ]
+    },
+    {
+      "title": "Initiatives extend cases to long-term security programs",
+      "detail": "An initiative collects Posture issues by filter rather than manual linking, holds up to 10,000 issues, tracks progress by snapshot, and needs both the Initiative and Posture case domains in scope.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/overview-of-cases/case-initiatives",
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/create-an-initiative"
+      ]
+    },
+    {
+      "title": "The Azure provider permissions relabel left a doubled product name",
+      "detail": "Substituting \"Cortex XSIAM\" for \"Cortex\" rewrote all 678 lines of the page and produced \"Cortex XSIAM XSIAM\" 42 times, including in the page description.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding": "New CSP: onboarding runs a Terraform authentication template that creates a read-only service ID, because IBM Cloud has no keyless cross-provider trust.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts": "Replaces the BYOA outpost section with a broader custom-outpost model covering bring-your-own networking and bring-your-own Azure app registration.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices": "Rewritten from four tips into a 1,400-line performance guide; states that querying or thawing about 35 GB consumes one compute unit.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/okta/okta-connector": "Gains Log Collection, Fetch Assets and Automation and Remediation; Advanced Server Access events still need the Okta Automation and Collection connector.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow": "Gains Data Collection of CMDB items into per-table servicenowv2 raw datasets refreshed every 6 hours, and Asset Enrichment applying CI attributes as tags.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/overview-of-cases/case-initiatives": "New case type for long-term programs: filter-based, Posture issues only, up to 10,000 issues, requiring XSIAM Premium or a Cloud Security licence.",
+    "xsiam/detect-investigate-and-respond-to-threats/cortex-advanced-email-security/threat-inbox": "Threat Inbox replaces the deleted Malicious Email Inventory page, triaging email threats across Malicious and User Reported tabs.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions": "A blanket product-name relabel rewrote all 678 lines and left the doubled string \"Cortex XSIAM XSIAM\" 42 times on the page.",
+    "xsiam/learn-about-cortex-xsiam/use-the-interface": "Table filtering is now documented as Basic and Advanced modes; switching back to Basic is blocked by excluding operators or OR between criteria groups.",
+    "xql/readme/functions/xql-json-functions-reference": "The XQL JSON functions reference moved to this path; the previous json_functions_reference page was deleted.",
+    "xql/readme/functions/max_by": "New aggregation returning one expression's value at another expression's maximum within a group; min_by was added alongside it.",
+    "xql/readme/functions/atan2": "New quadrant-aware inverse tangent, added with atan and the hyperbolic set sinh, cosh, tanh, coth, csch, sech, asinh, acosh and atanh.",
+    "xql/readme": "Dropped its inline function and stage index tables, leaving only links to the index pages.",
+    "xsiam/cloud-security/cortex-cloud-identity-security/unified-human-identities/unified-human-identity-correlation-rules": "New page documenting the correlation rules behind unified human identities.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/how-to-onboard-gcp-with-foundational-configuration": "Renamed with identical content from a filename that said Microsoft Azure while sitting in the GCP onboarding section."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
