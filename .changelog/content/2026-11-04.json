@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-04",
+  "source": "content",
+  "sha": "b18001f9026f736d374958526e55f9f248439ad7",
+  "headline": "Cortex XDR integration support lands on Platform XSIAM; Generic API Event Collector pagination crash fixed",
+  "summary_md": "- **CortexXDR** adds XDR integration support to Platform XSIAM (+296/-2), upstream #46297 — the one capability addition on the day.\n- **GenericAPIEventCollector** fixes a pagination crash, integer ID cursor handling and unresolved placeholders (+319/-10), upstream #46246 carrying XSUP-78726 — the largest pack, and on an ingestion path.\n- **ApiModules** fixes NGINXApiModule caching a 400 for requests sent without a Host header (+138/-6), upstream #46461 carrying XSUP-80151.\n- **CommonPlaybooks** takes a null-value fix for Domain Enrichment - Generic v2 (+131/-33), upstream #46465.\n- Eight packs moved at +908/-54, so the day is overwhelmingly additive; EDL, ExportIndicators, TAXIIServer and IBM_AIX moved by a line or two each, and no pack was added or withdrawn.",
+  "highlights": [
+    {
+      "title": "XDR integration support added to Platform XSIAM",
+      "detail": "Upstream #46297 at +296/-2 — almost nothing removed, so this reads as a new supported surface rather than a reworked one.",
+      "paths": ["Packs/CortexXDR"]
+    },
+    {
+      "title": "Generic API Event Collector fixes a pagination crash and an integer ID cursor",
+      "detail": "Upstream #46246, fix XSUP-78726 (+319/-10), the day's largest pack change and on the event-ingestion path, which also covered unresolved placeholders.",
+      "paths": ["Packs/GenericAPIEventCollector"]
+    },
+    {
+      "title": "NGINXApiModule no longer caches a 400 for requests without a Host header",
+      "detail": "Upstream #46461, fix XSUP-80151 (+138/-6) in the shared API module rather than in any one integration.",
+      "paths": ["Packs/ApiModules"]
+    },
+    {
+      "title": "Domain Enrichment - Generic v2 null-value fix",
+      "detail": "Upstream #46465 at +131/-33, the only playbook-side change named on the day.",
+      "paths": ["Packs/CommonPlaybooks"]
+    }
+  ],
+  "items": {
+    "Packs/GenericAPIEventCollector": "Fixes a pagination crash, integer ID cursor handling and unresolved placeholders, fix XSUP-78726, upstream #46246 (+319/-10).",
+    "Packs/CortexXDR": "Adds XDR integration support to Platform XSIAM, upstream #46297 (+296/-2); nearly pure additions.",
+    "Packs/ApiModules": "Fixes NGINXApiModule caching a 400 for requests sent without a Host header, fix XSUP-80151, upstream #46461 (+138/-6).",
+    "Packs/CommonPlaybooks": "Carries a null-value fix for the Domain Enrichment - Generic v2 playbook, upstream #46465 (+131/-33).",
+    "Packs/EDL": "Moved at +8/-1 with no commit in the snapshot's window naming the pack.",
+    "Packs/TAXIIServer": "Moved at +8/-1 with no commit in the snapshot's window naming the pack.",
+    "Packs/ExportIndicators": "Moved at +7/-1 with no commit in the snapshot's window naming the pack.",
+    "Packs/IBM_AIX": "A single added line; the only commit on the day naming no pack is titled just \"internal improvments\" (#46487)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
