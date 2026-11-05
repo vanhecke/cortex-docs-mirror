@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-03",
+  "source": "docs",
+  "sha": "22a9a09f2c7bcc94352d985806d79c0553bdb85c",
+  "headline": "Agentless disk scanning and FIM documented, plus AI Hub data residency and on-write data modeling",
+  "summary_md": "- **Agentless disk scanning (ADS)** and **agentless file integrity monitoring** arrive as two new page sets, both gated on Cloud Posture or Cloud Runtime Security.\n- **AI Hub** documents which tenant regions reach frontier models natively and which must opt in to cross-region routing.\n- **Accelerated Cortex Data Modeling** runs data model rules on write instead of on read, and the modeled data counts toward Analytics GB consumption.\n- New data sources: a **Strata Cloud Manager** connector for Prisma AIRS and ADNSR logs, and full setup steps for **Microsoft Copilot Studio**.\n- Across the Developer Guide, 199 `programlisting` code fences were relabelled to real language tags; the local development environment page was split into ten.",
+  "highlights": [
+    {
+      "title": "Agentless disk scanning and agentless FIM are now documented",
+      "detail": "ADS snapshots VM disks to find vulnerabilities, malware and exposed secrets without an agent, and agentless FIM builds on it by comparing consecutive scans; FIM additionally needs the FIM add-on.",
+      "paths": [
+        "xsiam/cloud-security/agentless-disk-scanning",
+        "xsiam/cloud-security/agentless-file-integrity-monitoring",
+        "xsiam/cloud-security/agentless-disk-scanning/ads-scan-modes"
+      ]
+    },
+    {
+      "title": "AI Hub sets out regional model availability and data residency",
+      "detail": "US and EU tenants reach frontier models in local data centers; nine listed regions and all others must opt in to AI Hub routing to the US or EU, which moves prompt text and attached document contents out of region.",
+      "paths": [
+        "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/ai-hub",
+        "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/ai-hub/opt-in-to-the-ai-hub"
+      ]
+    },
+    {
+      "title": "Accelerated data modeling shifts data model rules to ingestion time",
+      "detail": "Enabled per dataset, it executes existing data model rules on write rather than at query time, and the modeled data written counts toward Analytics GB license consumption and is shown separately in the Data Ingestion dashboard.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/data-management/data-model-rules/accelerated-cortex-data-modeling"
+      ]
+    },
+    {
+      "title": "Custom content for unified connectors moves out of the built-in editor",
+      "detail": "Connector sub-capabilities can no longer be duplicated in the built-in editor; you must read the source on GitHub or duplicate via the SDK, and tenants onboarded after 26 July 2026 have no legacy path at all.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/manage-custom-content-for-connectors"
+      ]
+    },
+    {
+      "title": "A switch stage lands for Data Pipeline filters only",
+      "detail": "It applies different fields stages per matching case condition, and is explicitly unsupported in XQL queries, parsing rules, data model rules and correlation rules; it requires the Data Pipeline add-on.",
+      "paths": [
+        "xql/readme/stages/switch"
+      ]
+    },
+    {
+      "title": "Two new ingestion paths for Palo Alto Networks and Microsoft sources",
+      "detail": "A dedicated Strata Cloud Manager connector ingests AI Runtime Security API logs for Prisma AIRS and the dns log type for ADNSR, while the Microsoft Copilot Studio stub gained 300 lines of Entra ID setup tasks.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-networks-integrations/strata-cloud-manager",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-copilot-studio"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/cloud-security/agentless-disk-scanning": "New page set for agentless disk scanning, which snapshots cloud VM disks to find vulnerabilities, malware and exposed secrets without an agent.",
+    "xsiam/cloud-security/agentless-file-integrity-monitoring": "New capability built on ADS that detects file and directory changes on cloud VMs by comparing successive scans; needs the FIM add-on on top of a cloud add-on.",
+    "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/ai-hub": "New page: US and EU tenants get frontier models locally, while nine named regions and all others must opt in to routing prompts to the US or EU.",
+    "xsiam/configure-cortex-xsiam/data-management/data-model-rules/accelerated-cortex-data-modeling": "Per-dataset modeling acceleration runs data model rules on write; the modeled data counts toward Analytics GB license consumption.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/manage-custom-content-for-connectors": "Connector sub-capabilities can no longer be duplicated in the built-in editor, and tenants onboarded after 26 July 2026 must use the SDK workflow.",
+    "xql/readme/stages/switch": "New stage applying different fields stages per case condition, supported only in Data Pipeline filters and requiring the Data Pipeline add-on.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-networks-integrations/strata-cloud-manager": "New connector ingesting AI Runtime Security API logs for Prisma AIRS and the dns log type for Advanced DNS Security Resolver.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-copilot-studio": "Replaces a one-line wizard pointer with 300 lines of Entra ID tasks; the intro still reads \"To access Salesforce Microsoft Copilot Studio\".",
+    "developer/cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment": "Cut from 499 lines to a 14-line landing page, with the steps split into ten new child pages from verifying prerequisites to commit and push.",
+    "developer/cortex-xsiam-development-guide/integrations-and-scripts/developing/python-code-conventions": "Code fences changed from programlisting to python, part of 199 such relabels across the Developer Guide; no guidance changed.",
+    "xsiam/configure-cortex-xsiam/data-management/broker-vm/manage-broker-vm/broker-vm-tui-administration-console": "New page documenting the Broker VM text-based administration console.",
+    "xsiam/configure-cortex-xsiam/multi-tenant/child-tenant-management/pairing-accesss-control": "New multi-tenant pairing access control pages, including managing the pairing API key; the path itself is misspelled \"accesss\".",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/investigate-xti-indicators": "Renamed from investigate-indicators, so existing links to the XTI indicator investigation page break.",
+    "xsiam/onboard-cortex-xsiam/post-deployment/data-and-log-forwarding/forward-logs-and-data-from-cortex-xsiam-to-external-services/configure-external-applications-for-forwarding/forward-notifications-to-aws-security-hub": "AWS Security Hub becomes a supported forwarding target, with its own finding format page.",
+    "xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/vm-instances-assets": "New asset class page for VM instances under compute assets."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
