@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-05",
+  "source": "content",
+  "sha": "b95f2375d53bc13844b23f6152469fa4c5152926",
+  "headline": "Two new KELA packs and a CertificateManagerSaaS API module; 8,430 insertions on an almost purely additive day",
+  "summary_md": "- **KELA BrandControl** (+1,769/-0, upstream #46483) and **KELA Identity Guard** (+2,082/-0, upstream #46337/#46490) both arrive as new packs — two additions to the catalogue on one day.\n- **ApiModules** adds CertificateManagerSaaSApiModule (+4,346/-1, upstream #46484), the day's largest change by a wide margin and a new shared module rather than an edit to an existing one.\n- **XSOARmirroring** keeps entry tags on incoming mirrored files (+47/-1, upstream #46495 carrying XSUP-79801), and **Palo_Alto_Networks_WildFire** clarifies the get-sample 403 message (+22/-8, upstream #46445 carrying XSUP-79958).\n- Seven packs moved at +8,430/-48, so 99.4% of the day is insertions and nothing was withdrawn; **Core** (+80/-35) and **CommonPlaybooks** (+84/-3) carry the remainder, named by no commit in the snapshot.",
+  "highlights": [
+    {
+      "title": "KELA BrandControl is a new pack",
+      "detail": "Upstream #46483 at +1,769/-0 — no deletions at all, the shape of a first import rather than a rework.",
+      "paths": ["Packs/KELABrandControl"]
+    },
+    {
+      "title": "KELA Identity Guard is a new pack",
+      "detail": "Upstream #46337, merged as #46490, at +2,082/-0 — the larger of the two KELA packs landing together.",
+      "paths": ["Packs/KELAIdentityGuard"]
+    },
+    {
+      "title": "CertificateManagerSaaSApiModule joins the shared API modules",
+      "detail": "Upstream #46484 at +4,346/-1, which is more than half the day's total churn and sits in the module every dependent integration loads.",
+      "paths": ["Packs/ApiModules"]
+    },
+    {
+      "title": "Mirrored files keep their entry tags",
+      "detail": "Upstream #46495, fix XSUP-79801 (+47/-1) — tags on an incoming mirrored entry now survive, which changes what a mirrored incident looks like on arrival.",
+      "paths": ["Packs/XSOARmirroring"]
+    },
+    {
+      "title": "WildFire's get-sample 403 message says why it failed",
+      "detail": "Upstream #46445, fix XSUP-79958 (+22/-8), the day's only change to a Palo Alto Networks integration.",
+      "paths": ["Packs/Palo_Alto_Networks_WildFire"]
+    },
+    {
+      "title": "Two upstream fixes name integrations the pack list does not",
+      "detail": "Commit subjects cover passing IAMUserDomain to Google Workspace account disable (XSUP-78239, #46383) and a Darktrace get-tags-for-device KeyError on a missing expiry (#46459/#46499), but no Google Workspace or Darktrace pack appears in this snapshot.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "Packs/ApiModules": "Adds CertificateManagerSaaSApiModule, upstream #46484 (+4,346/-1) — the day's largest change and a new shared module.",
+    "Packs/KELAIdentityGuard": "New pack, upstream #46337 merged as #46490 (+2,082/-0); no deletions, so a first import.",
+    "Packs/KELABrandControl": "New pack, upstream #46483 (+1,769/-0); no deletions, so a first import.",
+    "Packs/XSOARmirroring": "Keeps entry tags on incoming mirrored files, fix XSUP-79801, upstream #46495 (+47/-1).",
+    "Packs/Palo_Alto_Networks_WildFire": "Clarifies the get-sample 403 message, fix XSUP-79958, upstream #46445 (+22/-8).",
+    "Packs/Core": "Moved at +80/-35, the day's most deletion-heavy pack; no commit in the snapshot names it.",
+    "Packs/CommonPlaybooks": "Moved at +84/-3 with no commit in the snapshot naming the pack or a playbook inside it."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
