@@ -12,7 +12,7 @@ After creating a list in Cortex XSIAM, you can download it and add it to your co
 
     Your JSON file should include the following:
 
-    ```programlisting
+    ```json
     id: <name of your list>
     version: -1
     name: <name of your list>
@@ -20,14 +20,12 @@ After creating a list in Cortex XSIAM, you can download it and add it to your co
 4. Save your list in the lists directory: `Packs/<pack_name>/Lists/`.
 
 {% hint style="info" %}
-### Note
-
 If you download the list via the `demisto-sdk download` command, you do not need to change the file extension, as it downloads as `mylist.json`.
 {% endhint %}
 
 The following is an example of a list-checked\_integrations.json file.
 
-```programlisting
+```json
     {
         "allRead": false,
         "allReadWrite": false,

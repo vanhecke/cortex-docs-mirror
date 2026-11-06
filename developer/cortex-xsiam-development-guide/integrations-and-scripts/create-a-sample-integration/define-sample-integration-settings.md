@@ -4,20 +4,23 @@ description: Define integration settings for a sample integration in Cortex XSIA
 
 # Define sample integration settings
 
-When you click on the **BYOI** button, you enter the Cortex XSIAM IDE. By default, the HelloWorld integration template is loaded. You will replace it with the integration you create. This includes replacing the existing HelloWorld integration settings with new settings, and deleting unused parameters or arguments.
+When you create an integration from a template, it opens in the Cortex XSIAM IDE as **New Integration** with no settings. You configure the settings, parameters, and commands in the **Integration Settings** panel. This includes replacing the existing HelloWorld integration settings with new settings and deleting unused parameters or arguments.
 
-Behind the scenes, the settings you enter are saved in a YAML file which you can export and import. To learn more about Cortex XSIAM integration YAML files, see [Integration metadata YAML file](../components/integration-metadata-yaml-file).
+Behind the scenes, the settings you enter are saved in a YAML file, which you can export and import. To learn more about Cortex XSIAM integration YAML files, see [Integration metadata YAML file](../components/integration-metadata-yaml-file).
 
-As an example, we are going to create an English to Yoda translator, which translates normal English into the way Yoda, the Star Wars character, speaks. This is a simple integration that lets us explore important aspects of integration development. With our integration, we can try calling an API, parsing data, and posting it to the War Room. We will use the Yoda-Speak translate API available at [FunTranslations](https://funtranslations.com/api/yoda).
+In this example, create an English-to-Yoda translator that translates normal English into the way Yoda, the Star Wars character, speaks. This simple integration lets you explore important aspects of integration development. With this integration, you can call an API, parse data, and post it to the War Room. Use the Yoda-Speak translate API available at [FunTranslations](https://funtranslations.com/api/yoda).
 
 ### Configure basic sample integration settings
 
-In the **Basic** section, name the integration, add a description, choose a category, and set several additional options.
+In the **Basic** section, name the integration, add a description, choose a category, and add a logo.
 
-1. Under **Integration Name**, replace the `HelloWorld` integration name with `Yoda Speak`.
-2. Under **Description**, include basic information about the integration, common troubleshooting steps, and any required setup instructions. For the purposes of this tutorial, enter `Creating an Integration, we are`.
-3. Under **Category**, select `Utilities`. See the full list of available [categories](../../readme/design/design-best-practices).
-4.  Add a **Logo**. You can drag and drop the logo or click the box to open a file browser to select a file for upload.
+1. Under **Integration Name**, replace the `New Integration` integration name with `Yoda Speak`.
+2. Under **Description**, include basic information about the integration, common troubleshooting steps, and any required setup instructions. \
+   For this tutorial, enter `Creating an Integration, we are`.
+3. Under **Category**, select `Utilities`. \
+   See the full list of available [categories](../../readme/design/design-best-practices).
+4.  Add a **Logo**. \
+    Drag and drop the logo file into the box on the right side of the **Basic** section, or click **browse** to select a file.
 
     Logo requirements:
 
@@ -25,17 +28,23 @@ In the **Basic** section, name the integration, add a description, choose a cate
     * Transparent background
     * PNG format
 
-![xsiam-yoda-speak-basic-settings.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-c389d979719c59d723c822190f75a4042f0b64f4%2Fee2c97eb8f35a28e98e7460aac8dce2c761f3822fb8fe9105824c9976ebdbbdc.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-c389d979719c59d723c822190f75a4042f0b64f4%2Fee2c97eb8f35a28e98e7460aac8dce2c761f3822fb8fe9105824c9976ebdbbdc.png?alt=media)
 
 {% hint style="info" %}
-The **Fetches issues** checkbox tells Cortex XSIAM that the integration runs periodically to ingest events and create alerts in Cortex XSIAM. Our Yoda Speak integration does not need to fetch incidents, so make sure this checkbox is empty. While we don’t need this feature for our Yoda Speak integration, fetching alerts is an essential part of many integrations. There are additional options available here including external schema support and long running integration, but these are less commonly used.
+The **Basic** section includes checkboxes that define what the integration collects:
+
+* **Fetches issues**: The integration runs periodically to create issues from a third-party product.
+* **Fetches indicators**: The integration runs periodically to ingest indicators.
+* **Fetches events** and **Fetches assets**: The integration collects log events, or assets and vulnerabilities, and stores them in datasets.
+
+The Yoda Speak integration doesn't fetch anything, so leave all of these checkboxes cleared. Fetching issues is an essential part of many integrations. The section also includes less common options: **Can fetch samples**, **External schema support**, and **Long running integration**.
 {% endhint %}
 
 ### Configure sample integration parameters
 
-This section lets you set parameters that can be used across all commands in the integration. Some common parameters include the API key used for communicating with the product, your username, whether to use a proxy, etc.
+This section lets you set parameters that can be used across all commands in the integration. Some common parameters include the API key used for communicating with the product, your username, and whether to use a proxy.
 
-For the Yoda Speak integration, we want to include the API key and proxy settings, and to allow for insecure requests. We also include a URL parameter, which tells the integration where to send requests. For each parameter, we include a display name that tells the user what the value is used for.
+For the Yoda Speak integration, include the API key, proxy settings, and allow insecure requests. Include a URL parameter, which tells the integration where to send requests. For each parameter, we include a display name that tells the user what the value is used for.
 
 #### Add the API key parameter
 
@@ -94,7 +103,11 @@ Enter the following values for the **proxy** parameter:
 
 When Use system proxy settings is set to true, the integration runs using the proxy server (HTTP or HTTPS) defined in the server configuration. In most cases, a proxy is not required.
 
-![xsiam-yoda-speak-proxy.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-1d105c1c79d562a6ea9ee37400b3dfe1c180d92e%2F92fcd03628ca4338911db26478fef9aeb4b6a14c08209d16b3bfa23a43a1244b.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-1d105c1c79d562a6ea9ee37400b3dfe1c180d92e%2F92fcd03628ca4338911db26478fef9aeb4b6a14c08209d16b3bfa23a43a1244b.png?alt=media)
+
+### Add integration instructions (optional)
+
+In the **Enter integrations instructions and help here** section, add setup instructions or help for users who configure the integration. Markdown is supported. For the Yoda Speak integration, you can explain that an API key is needed only for a paid FunTranslations subscription.
 
 ### Configure the sample integration command
 
@@ -108,7 +121,7 @@ Create commands to be used in the integration code.
 ![xsiam-yoda-speak-command.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-0621b68c8c25cef71ea9103e2df88fa02dd4e087%2F7f4e6a0a2ced34c6b5c1e851e6be285b8d822e648a951a1097289d4b8b0a2f87.png?alt=media)
 
 {% hint style="info" %}
-Command names should follow “brand-function” name formatting convention. For example, VirusTotal has a command named `vt-comments-add` that adds a comment to a scan. An exception to this rule is when creating commands that enrich indicators, the commands should be named according to the indicator, for example `!ip` and `!domain`. This naming convention allows commands from multiple integrations to be run together to enrich an indicator. For example, running `!ip ip=8.8.8.8` can trigger multiple integrations that gather information about the IP address. For more information, see [Generic reputation commands](../../developing/generic-commands#UUID-67e7ba5f-4f74-45fc-8f2f-1aab4ef77100).
+Command names should follow the “brand-function” name formatting convention. For example, VirusTotal has a command named `vt-comments-add` that adds a comment to a scan. An exception to this rule is when creating commands that enrich indicators, the commands should be named according to the indicator, for example `!ip` and `!domain`. This naming convention allows commands from multiple integrations to be run together to enrich an indicator. For example, running `!ip ip=8.8.8.8` can trigger multiple integrations that gather information about the IP address. For more information, see [Generic reputation commands](../../developing/generic-commands#UUID-67e7ba5f-4f74-45fc-8f2f-1aab4ef77100).
 {% endhint %}
 
 #### Add the translation command argument
@@ -125,7 +138,7 @@ In Cortex XSIAM, the context is a JSON object that is created for each incident 
 
 To write the translation to context, add an output to the `yoda-speak-translate` command.
 
-1. Click **+Add output**.
+1. Click **Add output**.
 2. Enter the following values.
    *   **Context Path**: YodaSpeak.TheForce.Translation
 
@@ -133,4 +146,8 @@ To write the translation to context, add an output to the `yoda-speak-translate`
    * **Description**: Translation this is
    * **Type**: String
 
-![xsiam-yoda-speak-outputs.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-74f525527c249b7e1ec0c2f7a290e32c978284e1%2Fe947f9db6862c01452e9fc3e21db72256d623e486a127c92b6b1dcdec88abc47.png?alt=media)
+![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-74f525527c249b7e1ec0c2f7a290e32c978284e1%2Fe947f9db6862c01452e9fc3e21db72256d623e486a127c92b6b1dcdec88abc47.png?alt=media)
+
+### Review the script settings
+
+In the **Script** section, leave the default values: **Language type** is **Python**, **Version** is **3.x**, and **Docker image name** is the latest `demisto/python3` image. You write the integration code in the next step.

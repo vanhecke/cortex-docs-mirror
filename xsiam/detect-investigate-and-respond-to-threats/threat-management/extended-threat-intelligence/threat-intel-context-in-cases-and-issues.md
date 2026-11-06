@@ -79,7 +79,7 @@ BTA performs the following actions:
 
 ### BTA availability
 
-BTA is enabled by default for US and EU customers. Customers in other regions may need to opt into the AI Gateway Regional Hub by enabling the Agents & LLM Experience toggle to use BTA. For more information, see _Frontier model access and AI Hub_ documentation.
+BTA is enabled by default for US and EU users. Users in other regions may need to opt into the AI Hub by enabling the **Agents & LLM Experience** toggle to use BTA. For more information, see [ai-hub](../../../learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/ai-hub "mention").
 
 ### BTA eligibility
 

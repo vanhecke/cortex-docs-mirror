@@ -6,7 +6,7 @@ description: Cortex XSIAM guidance for creating indicator relationships during e
 
 The `create_relationships` parameter in integrations creates relationships between indicators.
 
-```programlisting
+```yaml
 - defaultvalue: 'true'
   additionalinfo: Create relationships between indicators as part of enrichment.
   display: Create relationships
@@ -19,7 +19,7 @@ The `create_relationships` parameter in integrations creates relationships betwe
 
 1.  Create an `EntityRelationship` object with the relationship's data. If more than one relationship exists, create a list and append all of the `EntityRelationship` objects to it.
 
-    ```programlisting
+    ```python
     EntityRelationship(
        name='contains',
        entity_a='1.1.1.1',

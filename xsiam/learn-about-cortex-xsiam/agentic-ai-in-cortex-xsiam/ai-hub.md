@@ -9,7 +9,7 @@ description: >-
 
 ### Overview and regional availability
 
-Model availability, processing routes, and configuration options in Cortex AgentiX depend on tenant region and LLM feature status. While EU and US tenants have direct native access to advanced frontier models, Palo Alto Networks provides tenants in all other regions the option to access these same models through the AI Hub. The AI Hub processes requests in either the EU or US region.
+Model availability, processing routes, and configuration options in Cortex XSIAM depend on tenant region and LLM feature status. While EU and US tenants have direct native access to advanced frontier models, Palo Alto Networks provides tenants in all other regions the option to access these same models through the AI Hub. The AI Hub processes requests in either the EU or US region.
 
 | **Region Type**         | **Eligible Regions**                                                                                                                  | **Available Processing Path**                 | **Local Model Option**                           |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | ------------------------------------------------ |

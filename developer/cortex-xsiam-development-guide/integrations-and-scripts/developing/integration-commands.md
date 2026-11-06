@@ -8,7 +8,7 @@ Alongside issue and indicator fetching, integrations can expose product APIs as 
 
 Every command accepts inputs, called arguments, and returns outputs.
 
-Use the naming convention `!vendor-object-action` for command names. Use [kebab-case](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841). For example, a HelloWorld command that updates an issue is named `!helloworld-alert-update`.
+Use the naming convention `!vendor-object-action` for command names. Use [kebab-case](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841). For example, a HelloWorld command that lists example issues is named `!helloworld-alert-list`.
 
 Integration commands are used in the following ways in Cortex XSIAM:
 
@@ -92,18 +92,18 @@ Use these built-in elements to support investigation and response.
 
 Use this filter to fetch issue entries in a script. If you omit the issue ID, the script uses the current issue. Add filters to limit results.
 
-| Filter          | Description                                                                                                                                                                                                    |
-| --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| pageSize        | The number of entries to return.                                                                                                                                                                               |
-| lastId          | Return entries starting from the specified entry ID and backward.                                                                                                                                              |
-| firstID         | Return entries starting from the specified entry ID and forward.                                                                                                                                               |
-| selectedEntryID | Return entries before and after the specified entry ID.                                                                                                                                                        |
-| categories      | Return entries with the specified categories (array). {commandAndResults, playbookTaskResult, playbookTaskStartAndDone, playbookErrors, justFound, deleted, incidentInfo, chats, evidence, notes, attachments} |
-| tags            | Return entries with the specified tags (array).                                                                                                                                                                |
-| users           | Return entries with the specified users (array).                                                                                                                                                               |
-| tagsAndOperator | Return entries that include all specified tags.                                                                                                                                                                |
-| fromTime        | Return entries from this time and forward.                                                                                                                                                                     |
-| parentID        | The ID of the parent entry.                                                                                                                                                                                    |
+| Filter          | Description                                                                                                                                                                                                      |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| pageSize        | The number of entries to return.                                                                                                                                                                                 |
+| lastId          | Return entries starting from the specified entry ID and backward.                                                                                                                                                |
+| firstID         | Return entries starting from the specified entry ID and forward.                                                                                                                                                 |
+| selectedEntryID | Return entries before and after the specified entry ID.                                                                                                                                                          |
+| categories      | Return entries with the specified categories (array). `{commandAndResults, playbookTaskResult, playbookTaskStartAndDone, playbookErrors, justFound, deleted, incidentInfo, chats, evidence, notes, attachments}` |
+| tags            | Return entries with the specified tags (array).                                                                                                                                                                  |
+| users           | Return entries with the specified users (array).                                                                                                                                                                 |
+| tagsAndOperator | Return entries that include all specified tags.                                                                                                                                                                  |
+| fromTime        | Return entries from this time and forward.                                                                                                                                                                       |
+| parentID        | The ID of the parent entry.                                                                                                                                                                                      |
 
 #### Get entries marked as notes
 

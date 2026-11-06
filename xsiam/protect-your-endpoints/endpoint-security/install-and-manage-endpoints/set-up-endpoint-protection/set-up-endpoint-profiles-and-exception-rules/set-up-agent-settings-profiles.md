@@ -8,7 +8,7 @@ description: >-
 
 Use agent settings profiles to customize Cortex XDR agent settings for different platforms and groups of users.
 
-The tasks below are organized according to the operating systems used by your organization's endpoints.
+The tasks below are organized according to the operating systems used by your organization's endpoints, and describe the settings on the **Standard** tab. Linux profiles have a **Cloud Optimized** tab for agents installed with the Cloud Optimized agent type. See [Settings by agent type](#settings-by-agent-type).
 
 <details>
 
@@ -338,6 +338,8 @@ If you are ready to apply your new profile to endpoints, you do this by adding i
 
 <summary>Linux</summary>
 
+To see which of these settings are available on the **Cloud Optimized** tab, see [Settings by agent type](#settings-by-agent-type).
+
 1. Add a new profile and define basic settings.
    1.  Select **Inventory** → **Endpoints** → **Policy Management** → **Prevention** → **Profiles**. Click **+Add Profile**, and select whether to create a new profile or import a profile from a file.
 
@@ -502,3 +504,23 @@ What to do next
 If you are ready to apply your new profile to endpoints, you do this by adding it to a policy rule. If you still need to define other profiles, you can do this later. During policy rule creation or editing, you select the endpoints to which to assign the policy. There are different ways of doing this, such as:
 
 </details>
+
+### Settings by agent type
+
+In Agent Settings profiles, each agent applies the settings on the tab for its agent type: Standard agents use the **Standard** tab and Cloud Optimized agents use the **Cloud Optimized** tab (Linux). **General Information** is above the tabs and applies to all agent types. The Standard tab includes every setting described in the platform sections above.
+
+#### Settings shared by agent types
+
+You set the following on the **Standard** tab, and they apply to both agent types. The Cloud Optimized tab shows these settings, but you can't change them there.
+
+* Content Configuration
+* Agent Auto-Upgrade
+* Download Source
+
+#### Cloud Optimized tab (Linux)
+
+On the Cloud Optimized tab, you set **Disk Quota**. Cloud Optimized agents use the **Agent Proxy Settings** from the Standard tab.
+
+
+
+For each setting, the matching step in the Linux sections describes the options available.

@@ -9,13 +9,10 @@ When creating playbooks to contribute, you need to following conventions and sta
 ### Cortex XSIAM playbook naming conventions
 
 * Names are Title Case.
-*   Playbook names cannot contain the following special characters:
-
-    ```programlisting
-    Punctuation marks: ! " # $ % & ' ( ) * + , . / : ; < = > ? @ [ \ ] ^ ` { | } ~    
-    Symbols: © ® ™ ° µ ± ß    
-    Formatting characters: ¶ §
-    ```
+* Playbook names cannot contain the following special characters:
+  * **Punctuation marks:** `! " # $ % & ' ( ) * + , . / : ; < = > ? @ [ \ ] ^ \` { | } \~\`
+  * **Symbols:** `© ® ™ ° µ ± ß`
+  * **Formatting characters:** `¶ §`
 *   After the playbook name, but before specifying a version number or integration name, use a dash (-).
 
     Example: `Endpoint Enrichment - Generic v2`.
@@ -40,7 +37,14 @@ When creating playbooks to contribute, you need to following conventions and sta
 
 ### Playbook design and configuration best practices
 
-* To automatically extract indicators from an output of a command, in the task **Advanced** tab, select one of the options provided: **Use system default**, **None, Inline, Out of Band.** See [Indicator extraction](../indicators) for more information about each option.
+* To automatically extract indicators from the output of a command, in the task **Advanced** tab, select one of the options provided:&#x20;
+  * **Use system default**
+  * **None**&#x20;
+  * **Inline**
+  * **Out of Band**
+
+See [Indicator extraction](../indicators) for more information about each option.
+
 * When outputting to context in integrations or scripts, use generic descriptions. For example, **Extract Indicators From File - Generic v2** has two different tasks outputting to `File.Text` but in the playbook outputs there is a description for only one.
 * Set defaults for playbook inputs as needed, by clicking **Playbook Triggered** at the top of the playbook.
 * Avoid programming terms, as playbooks can be used by non-programmers.
@@ -48,7 +52,7 @@ When creating playbooks to contribute, you need to following conventions and sta
 * Avoid using [DT](../integrations-and-scripts/advanced-topics/transform-language-dt) (Transform Language) if not required. Instead, use selectors (**Get** step), filters, and transformers. This is easier to work with and also prevents a common error where data is passed by value instead of reference. An exception to this rule is when using the `Set` script, which sets a value to an output. You can not "get" that key, as it does not exist.
 * Use the **Ignore case** option when checking user inputs, such as True/False in playbook inputs.
 * Confirm task changes in all relevant sub-windows. Do not cancel, switch tasks, or navigate to another page, as your changes will not be saved.
-* When editing a playbook that has a sub-playbook, if you changed the inputs/outputs of the sub-playbook, the changes are not reflected in the parent playbook, until you refresh the page. Saving the parent playbook and reopening the playbook may not show the changes until you refresh the page.
+* When editing a playbook that has a sub-playbook, if you changed the inputs/outputs of the sub-playbook, the changes are not reflected in the parent playbook until you refresh the page. Saving the parent playbook and reopening the playbook may not show the changes until you refresh the page.
 
 ### Design readable Cortex XSIAM playbooks
 

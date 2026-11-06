@@ -4,13 +4,13 @@ description: Create a sample integration for Cortex XSIAM.
 
 # Create a sample integration
 
-You can develop integrations using the built-in IDE in the Cortex XSIAM tenant or using Visual Studio Code with the Visual Studio extension.
+You can create an integration in Cortex XSIAM from a template, or by importing an integration YAML file that you created elsewhere, for example in Visual Studio Code with the Cortex XSOAR extension or with demisto-sdk. After you import a file, you can configure an instance of the integration on the **Data Sources** page, or edit the integration in the Cortex XSIAM IDE.
 
-In this example, we use the IDE in the Cortex XSIAM UI, which includes access to Script Helper (a library of many common server functions within Cortex XSIAM) as well as a graphical user interface for editing integration settings, commands, and arguments.
+This example creates the integration from a template and uses the Cortex XSIAM IDE, which includes Script Helper (a library of common server functions) and a graphical interface for editing integration settings, commands, and arguments.
 
 ### Use CommonServerPython and CommonServerUserPython
 
-The [CommonServerPython (CSP)](https://xsoar.pan.dev/docs/reference/api/common-server-python) and [CommonServerUserPython (CSUP)](https://xsoar.pan.dev/docs/reference/scripts/common-server-user-python) scripts are implicitly imported at the beginning of every Python script in Cortex XSIAM. CSP is imported first, enabling you to create your own common methods in CSUP to use across scripts and integrations.
+[CommonServerPython (CSP)](https://xsoar.pan.dev/docs/reference/api/common-server-python) and [CommonServerUserPython (CSUP)](https://xsoar.pan.dev/docs/reference/scripts/common-server-user-python) are implicitly imported at the start of every Python script in Cortex XSIAM. CSP loads first. You can use CSUP to create common methods for use across scripts and integrations.
 
 {% hint style="info" %}
 CSP and CSUP can’t be attached to integrations you create, so any changes you implement are not available for other users.
@@ -18,13 +18,15 @@ CSP and CSUP can’t be attached to integrations you create, so any changes you 
 
 ### Use Script Helper for common integration functions
 
-In many cases, there is already an existing script for common server functions. With the Script Helper, you can find tools, for example, to format a table, manipulate data, and post to the War Room. If a function you want to create seems like it could be used in many different scripts, there’s a good chance it already exists in Script Helper. If you do create a new function that you believe would be useful across many scripts, we encourage you to contribute that function to [CommonServerPython](https://github.com/demisto/content/blob/master/Packs/Base/Scripts/CommonServerPython/CommonServerPython.py) scripts.
+Script Helper includes functions for common server tasks. For example, you can format tables, manipulate data, and post to the War Room. Before creating a function for use across several scripts, check whether Script Helper already provides it. If you create a function that would help other scripts, consider contributing it to [CommonServerPython](https://github.com/demisto/content/blob/master/Packs/Base/Scripts/CommonServerPython/CommonServerPython.py).
 
-Follow these steps to create an integration from the IDE in the Cortex XSIAM tenant.
+Follow these steps to create an integration in the Cortex XSIAM IDE.
 
-1.  In Cortex XSIAM, navigate to **Settings** → **Data Sources & Integrations** and click **Create Integration** in the top right corner.
+1. In Cortex XSIAM, go to **Settings** → **Data Sources & Integrations** → **Add New** → **Create Integration**.
+2.  Select **Create from Template**.\
+    The Cortex XSIAM IDE opens with the **Integration Settings** panel, and the integration is named **New Integration**.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If you don’t see this button, it means you don’t have the correct permissions required for creating new integrations. Contact your admin for assistance.</p></div>
-2. [Define integration settings](create-a-sample-integration/define-sample-integration-settings).
-3. [Write the integration code](create-a-sample-integration/write-integration-code).
-4. [Test the integration](create-a-sample-integration/test-the-integration).
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If you don’t see this button, you don’t have permission to create integrations. Contact your admin for assistance.</p></div>
+3. [Define integration settings](create-a-sample-integration/define-sample-integration-settings).
+4. [Write the integration code](create-a-sample-integration/write-integration-code).
+5. [Test the integration](create-a-sample-integration/test-the-integration).

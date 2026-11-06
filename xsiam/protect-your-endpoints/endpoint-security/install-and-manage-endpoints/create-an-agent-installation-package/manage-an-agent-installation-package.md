@@ -8,7 +8,7 @@ description: >-
 
 You can manage agent installation packages on the Agent Installations page. To manage a specific package, right-click the agent version, and select the desired action:
 
-* **Edit** the package name or description.
+* **Edit** the package name or description. You can't change the package's agent type. To use a different agent type, create a new installation package.
 *   **Delete the installation package.** Deleting an installation package does not uninstall the Cortex XDR agent software from any endpoints.
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Since Cortex XSIAM relies on the installation package ID to approve agent registration during the installation, we recommend that you don't delete the installation package of active endpoints. If you install the Cortex XDR agent from a package after you delete it, Cortex XSIAM denies the registration request leaving the agent in an unprotected state. Hiding the installation package removes it from the default list of available installation packages, and can be useful for preventing confusion within the management console main view. The hidden installation can be viewed by removing the default filter.</p></div>

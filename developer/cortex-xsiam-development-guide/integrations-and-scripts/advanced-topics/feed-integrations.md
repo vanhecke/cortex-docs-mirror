@@ -163,53 +163,69 @@ Pass indicator objects to `demisto.createIndicators`. For example:
 
 The object keys and values are:
 
-* `"value"` — Required. The indicator value, for example, `"8.8.8.8"`.
-*   "`type"` — Required. The Cortex XSIAM indicator type, for example, `"IP"`. Use the `FeedIndicatorType` class from `CommonServerPython` to populate this field. The class includes the available Cortex XSIAM indicator types.
+#### `Value`
 
-    ```python
-    class FeedIndicatorType(object):
-        """Type of Indicator (Reputations), used in TIP integrations"""
-        Account = "Account"
-        CVE = "CVE"
-        Domain = "Domain"
-        DomainGlob = "DomainGlob"
-        Email = "Email"
-        File = "File"
-        FQDN = "Domain"
-        MD5 = "File MD5"
-        SHA1 = "File SHA-1"
-        SHA256 = "File SHA-256"
-        Host = "Host"
-        IP = "IP"
-        CIDR = "CIDR"
-        IPv6 = "IPv6"
-        IPv6CIDR = "IPv6CIDR"
-        Registry = "Registry Key"
-        SSDeep = "ssdeep"
-        URL = "URL"
-    ```
-* `"rawJSON"` — Required. Include `"value"`, `"type"`, and other unmodified indicator data from the feed source.
-* `"fields"` — Optional. Maps values to existing Cortex XSIAM indicator fields. Use the field's `cliname` as the key. To view existing fields:
-  1. In Cortex XSIAM, go to **Settings** → **Configurations** → **Object Setup** → **Indicators**, then select **Fields**.
-  2. To inspect a field, select **Edit**. Its `cliname` appears as `machinename`.
-*   `"relationships"` — Optional. Contains a dictionary of relationship values. Create relationships in either of these ways:
+Required. The indicator value, for example, `"8.8.8.8"`.
 
-    * When creating an indicator.
-    * Separately, without an associated indicator.
+#### `Type`
 
-    In both cases, use `demisto.createIndicators`.
+Required. The Cortex XSIAM indicator type, for example, `"IP"`. Use the `FeedIndicatorType` class from `CommonServerPython` to populate this field. The class includes the available Cortex XSIAM indicator types.
 
-    To create a relationship:
+```python
+class FeedIndicatorType(object):
+    """Type of Indicator (Reputations), used in TIP integrations"""
+    Account = "Account"
+    CVE = "CVE"
+    Domain = "Domain"
+    DomainGlob = "DomainGlob"
+    Email = "Email"
+    File = "File"
+    FQDN = "Domain"
+    MD5 = "File MD5"
+    SHA1 = "File SHA-1"
+    SHA256 = "File SHA-256"
+    Host = "Host"
+    IP = "IP"
+    CIDR = "CIDR"
+    IPv6 = "IPv6"
+    IPv6CIDR = "IPv6CIDR"
+    Registry = "Registry Key"
+    SSDeep = "ssdeep"
+    URL = "URL"
+```
 
-    1.  Create an `EntityRelationship` object with relationship data. If multiple relationships exist, append each `EntityRelationship` object to a list.
+#### `rawJson`
 
-        Use one of the existing [relationship names](../../indicators/relationships).
+Required. Include `"value"`, `"type"`, and other unmodified indicator data from the feed source.
 
-        For details, see [entity relationship](../../indicators/relationships).
-    2. Use `to_indicator()` to convert each object, or list of objects, to the required format.
-    3.  If the relationship belongs to an indicator, add the converted list to the indicator relationship key.
+#### `fields`
 
-        If the relationship is not attached to an indicator, create a dummy indicator with the value `$$DummyIndicator$$`. Add the converted list to its relationship key.
+Optional. Maps values to existing Cortex XSIAM indicator fields. Use the field's `cliname` as the key. To view existing fields:
+
+1. In Cortex XSIAM, go to **Settings** → **Configurations** → **Object Setup** → **Indicators**, then select **Fields**.
+2. To inspect a field, select **Edit**. \
+   Its `cliname` appears as `machinename`.
+
+#### `relationships`
+
+Optional. Contains a dictionary of relationship values. Create relationships in either of these ways:
+
+* When creating an indicator.
+* Separately, without an associated indicator.
+
+In both cases, use `demisto.createIndicators`.
+
+To create a relationship:
+
+1.  Create an `EntityRelationship` object with relationship data. If multiple relationships exist, append each `EntityRelationship` object to a list.
+
+    Use one of the existing [relationship names](../../indicators/relationships).
+
+    For details, see [entity relationship](../../indicators/relationships).
+2. Use `to_indicator()` to convert each object, or list of objects, to the required format.
+3.  If the relationship belongs to an indicator, add the converted list to the indicator relationship key.
+
+    If the relationship is not attached to an indicator, create a dummy indicator with the value `$$DummyIndicator$$`. Add the converted list to its relationship key.
 
 {% hint style="info" %}
 For `File` indicators with multiple hashes, use the corresponding `fields` to associate every hash with one object. Supported fields are `md5`, `sha1`, `sha256`, `sha512`, and `ssdeep`. You can use any supported hash as the `File` indicator value.

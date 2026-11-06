@@ -8,6 +8,10 @@ description: >-
 
 In Cortex XSIAM, the `fetch-incidents` command creates issues. Cortex XSIAM then groups related issues into cases. During a `fetch-incidents` run, some edge-case scenarios can cause you to miss issues from a third-party product.
 
+{% hint style="info" %}
+This command creates issues and not cases.
+{% endhint %}
+
 The most common scenarios are:
 
 * **Indexing issues in the product:** For example, issue A was created before issue B, but only issue B was indexed. The `fetch-incidents` command fetches only issue B. If issue A is indexed after the fetch runs, the next fetch starts from the creation time of issue B and skips issue A.
@@ -23,7 +27,7 @@ The `LastRun` object stores the following fields for the lookback methods:
 * `limit`: The maximum number of issues to retrieve in the next fetch. If the current fetch run has the same `start_time` as the last fetch, the `limit` field increases by the value of the `limit` instance parameter. Issues retrieved in the last fetch are then filtered out. The `get_fetch_run_time_range()` method determines the `start_time` value.
 * `found_incident_ids`: The IDs of issues fetched in previous runs. The lookback methods use these IDs to filter out duplicates in the next runs.
 
-### Generic case lookback methods
+### Generic issue lookback methods
 
 The following generic methods implement lookback. For more information about the generic lookback methods, see [CommonServerPython](https://xsoar.pan.dev/docs/reference/api/common-server-python).
 
@@ -44,7 +48,7 @@ The generic lookback methods use the following helpers internally. Do not call t
 * `get_found_incident_ids()`: Returns a list of newly fetched issue IDs. The last run object stores the list. The next `fetch-incidents` call uses the list to filter out duplicates.
 * `create_updated_last_run_object()`: Creates a new last run object with a new time and limit for the next fetch.
 
-### Fetch cases with lookback example
+### Fetch issues with lookback example
 
 ```python
 def fetch_incidents(params: dict):
@@ -77,6 +81,7 @@ def fetch_incidents(params: dict):
                                       created_time_field='created', id_field='incident_id')
 
     demisto.incidents(incidents)
+    # Each incident passed to demisto.incidents() is created as an issue in Cortex XSIAM.
     demisto.setLastRun(last_run)
 ```
 

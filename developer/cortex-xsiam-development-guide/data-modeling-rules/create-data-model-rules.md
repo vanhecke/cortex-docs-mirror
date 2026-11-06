@@ -6,7 +6,7 @@ description: >-
 
 # Create data model rules
 
-To create a local data model rule in the Cortex XSIAM UI, see [Data modeling rules](). Follow the steps in this topic to contribute the rule you created.
+To create a local data model rule in the Cortex XSIAM tenant, see [Data modeling rules](). Follow the steps in this topic to contribute the rule you created.
 
 Once events are ingested in the dataset, create data model rules in the repository and then map the ingested raw events to Cortex XSIAM system fields.
 
@@ -14,11 +14,11 @@ Once events are ingested in the dataset, create data model rules in the reposito
 
 Create a new directory named `Packs/MyVendorMyProduct/ModelingRules/MyVendorMyProduct_1_3` inside your content pack. Create the following files within this directory:
 
-* `MyVendorMyProduct_1_3.xif`: This file holds the XDM rule we created in the Data Model Editor in the Cortex XSIAM UI. . Copy and paste the rule directly into this file.
+* `MyVendorMyProduct_1_3.xif`: This file holds the XDM rule we created in the Data Model Editor in the Cortex XSIAM tenant. Copy and paste the rule directly into this file.
 *   `MyVendorMyProduct_1_3.yml`: This file contains additional metadata about the data model. The file has the following structure:
 
-    ```programlisting
-    fromversion: 6.10.0  
+    ```yml
+    fromversion: 4.0.0  
     id: MyVendorMyProduct
     name: MyVendorMyProduct Modeling Rules
     rules: ''  
@@ -27,7 +27,7 @@ Create a new directory named `Packs/MyVendorMyProduct/ModelingRules/MyVendorMyPr
     ```
 *   `MyVendorMyProduct_1_3_schema.json`: This file contains the fields that came directly from the raw response and were used in the development of the XDM rules. The file has the following structure:
 
-    ```programlisting
+    ```json
     {
         "MyVendor_MyProduct_raw": {
           "field_1": {
@@ -43,7 +43,7 @@ Create a new directory named `Packs/MyVendorMyProduct/ModelingRules/MyVendorMyPr
 
     If the raw response is not a JSON-formatted string, the schema has only a `_raw_log` attribute, for example:
 
-    ```programlisting
+    ```json
     {
       "MyVendor_MyProduct_raw": {
         "_raw_log": {
@@ -60,7 +60,7 @@ The next step is to map the data set of raw events to relevant data model rules.
 
 The data model definition begins with:
 
-```programlisting
+```json
 [MODEL: dataset="MyVendor_MyProduct_raw"]
 ```
 
@@ -68,9 +68,9 @@ Where `MyVendor` is the vendor name and `MyProduct` is the name of the vendor's 
 
 Under the data model definition, write a query that maps the fields in the raw event JSON to XDM (Cortex XSIAM data model) system fields. This mapping adds the out-of-the-box enrichment capability available to all XDM system fields.
 
-For example, the following events are sent to Cortex XSIAM and are currently in the data set `MyVendor_MyProduct_raw`:
+For example, the following events are sent to Cortex XSIAM and are currently in the dataset `MyVendor_MyProduct_raw`:
 
-```programlisting
+```json
 [  
   {
     "id": "1234",    
@@ -99,11 +99,11 @@ For example, the following events are sent to Cortex XSIAM and are currently in 
 ]
 ```
 
-Map each one of the JSON keys to XDM system fields. To find the relevant XDM system fields (which are prefixed with \`XDM\_CONST\`), either use the auto-completion offered by the data rules editor, or search for the fields in the [XDM field reference](https://docs-cortex.paloaltonetworks.com/r/Cortex-XSIAM/Cortex-Data-Model-Schema-Guide/Introduction).
+Map each one of the JSON keys to XDM system fields. To find the relevant XDM system fields (which are prefixed with \`XDM\_CONST\`), either use the auto-completion offered by the data rules editor or search for the fields in the [XDM field reference](https://docs-cortex.paloaltonetworks.com/r/Cortex-XSIAM/Cortex-Data-Model-Schema-Guide/Introduction).
 
 For example, the data model rules would be defined as below:
 
-```programlisting
+```json
 [MODEL: dataset="MyVendor_MyProduct_raw"]
 ALTER  
   xdm.event.id = id,  
@@ -129,8 +129,6 @@ ALTER  
 ```
 
 {% hint style="info" %}
-### Note
-
 * To map the `op` field to the appropriate XDM system field, in this case the `OPERATION_TYPE`, use the [XQL if](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/AEIjuYE3RXcIfmuQnBbm/) function. In the example above, set the `xdm.event.operation` field to the enum `XDM_CONST.OPERATION_TYPE_CREATE` if the value of the `op` field in the raw response is `add`.
 * When you use an `if` function, best practice is to have an additional argument which is used as default. You can see this additional argument at the end of the function, and it has the `field_name = null, null, to_string(field_name)` structure. You can see an example of this when defining the `op`, `result` and `os_family` fields.
 * When you need to access nested fields from within the JSON, use the [`json_extract_scalar`](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/AEIjuYE3RXcIfmuQnBbm/) function.

@@ -12,6 +12,7 @@ You can create granular exceptions to prevention actions defined for your endpoi
 * All applicable prevention actions are skipped for the files and process that match the properties defined in the rule.
 * Consider the consequences of disabling a prevention rule before you add the exception, and monitor it over time.
 * You can only apply a Disable Prevention Rule to endpoints running Cortex XDR agents version 7.9 and later.
+* On Linux, a disable prevention rule applies to agents installed with the Standard and Cloud Optimized agent types. You don't need to create a separate rule for each agent type.
 {% endhint %}
 
 1. Go to **Settings** → **Exception Configuration** → **Disable Prevention Rules**.

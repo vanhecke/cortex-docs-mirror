@@ -4,7 +4,7 @@ description: Cortex XSIAM guidance for indicator reputation and DBot scores.
 
 # Reputation and DBot score
 
-DBot is the Cortex XSIAM machine learning bot, which ingests information about indicators to determine if they are malicious. Since DBot requires a very specific dataset, you must format the data as follows. As described in [Generic reputation commands](../generic-commands#UUID-67e7ba5f-4f74-45fc-8f2f-1aab4ef77100), when developing an integration that implements a generic reputation command, it is necessary also to create a corresponding DBot score object.
+DBot is the Cortex XSIAM machine learning bot, which ingests information about indicators to determine if they are malicious. Since DBot requires a very specific dataset, you must format the data as follows. As described in [Generic reputation commands](../generic-commands#cortex-xsiam-generic-reputation-commands), when developing an integration that implements a generic reputation command, it is necessary also to create a corresponding DBot score object.
 
 ### DBot score context format
 
@@ -25,13 +25,13 @@ The DBot score must be at the root level of the context and contain all the foll
 | Indicator   | The indicator value.                                                                                               | Yes       |
 | Type        | The indicator type. Can be: ip, file, email, url, cve, account, cider, domainglob, certificate, or cryptocurrency. | Yes       |
 | Vendor      | The vendor reporting the score of the indicator.                                                                   | Yes       |
-| Score       | An integer regarding the status of the indicator. See Score Types below.                                           | Yes       |
-| Reliability | The reliability of the source providing the intelligence data. See Reliability Level below.                        | Yes       |
+| Score       | An integer regarding the status of the indicator.                                                                  | Yes       |
+| Reliability | The reliability of the source providing the intelligence data.                                                     | Yes       |
 | Message     | Optional message to show an API response. For example, `Not found`.                                                | Optional  |
 
 ### DBot score reliability level
 
-When merging indicators, the reliability of an intelligence data source influences the reputation of an indicator and the values assigned to indicator fields. An integration that outputs a DBotScore object and defines each indicator's reliability should allow the user to manually configure the default reliability for the created indicator's DBot Score. This is done by implementing a `Source Reliability` parameter (named `integration_reliability`) in the YAML file. This parameters is later used to determine the reliability level when creating the DBotScore object.
+When merging indicators, the reliability of an intelligence data source influences the reputation of an indicator and the values assigned to indicator fields. An integration that outputs a DBotScore object and defines each indicator's reliability should allow the user to manually configure the default reliability for the created indicator's DBot Score. This is done by implementing a `Source Reliability` parameter (named `integration_reliability`) in the YAML file. This parameter is later used to determine the reliability level when creating the DBotScore object.
 
 #### Add a reliability parameter to integration YAML
 
@@ -86,7 +86,7 @@ demisto.results({
             "Data": "STRING, The URL",
             "Malicious": {
                 "Vendor": "STRING, Vendor reporting the malicious status",
-                "Description": "STRING, Description of the malicious url"
+                "Description": "STRING, Description of the malicious URL"
             }
         },
          "File": {
@@ -100,7 +100,7 @@ demisto.results({
             "Address": "STRING, The IP",
             "Malicious":{
                 "Vendor": "STRING, Vendor reporting malicious",
-                "Description": "STRING, Description about why IP was determined malicious"
+                "Description": "STRING, Description about why an IP was determined malicious"
         },
         },
          "Domain": {
@@ -127,7 +127,7 @@ Malicious has two key values: `Vendor` and `Description`. The vendor is the enti
 ```
 
 {% hint style="info" %}
-It is not possible to use the Cortex XSIAM Transformers (DT) within the DBot score context. For example, using the following in your DBot context, will not work:
+It is not possible to use the Cortex XSIAM Transformers (DT) within the DBot score context. For example, using the following in your DBot context will not work:
 
 ```
 DBotScore(val.Indicator == obj.Indicator)

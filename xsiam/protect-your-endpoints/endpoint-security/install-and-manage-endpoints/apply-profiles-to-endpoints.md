@@ -6,7 +6,7 @@ description: Apply Cortex XSIAM profiles to endpoints using targeted policy rule
 
 Cortex XSIAM provides out-of-the-box protection for all registered endpoints with a default security policy customized for each supported platform type. To customize your security policy, create or edit one or more security profiles, and then attach the profiles to a new or existing policy.
 
-Each policy you create must apply to one or more endpoints or endpoint groups. The Prevention Policy Rules table lists all the policy rules per operating system. Rules associated with one or more targets that are beyond your defined user scope are locked and cannot be edited.
+Each policy you create must apply to one or more endpoints or endpoint groups. A policy rule applies to each agent type on the endpoints it targets: Standard and Cloud Optimized.. You don't need a separate policy rule for each agent type. Profiles have a tab for each agent type they support, and each agent applies the settings on the tab for its agent type. The Prevention Policy Rules table lists all the policy rules per operating system. Rules associated with one or more targets that are beyond your defined user scope are locked and cannot be edited.
 
 {% stepper %}
 {% step %}

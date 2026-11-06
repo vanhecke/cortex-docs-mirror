@@ -38,21 +38,26 @@ When the container starts, it calls the dedicated `long-running-execution` comma
 
 ### Interact with the Cortex XSIAM server
 
-A long-running container does not run in an incident context. Use these dedicated functions to interact with the server:
+A long-running container does not run in an issue context. Use these dedicated functions to interact with the server:
 
-* `addEntry` — Adds an entry to an incident War Room. See the [API reference](https://xsoar.pan.dev/docs/reference/api/demisto-class#addentry).
-* `createIncidents` — Creates incidents from provided JSON. See the [API reference](https://xsoar.pan.dev/docs/reference/api/demisto-class#createincidents).
-* `findUser` — Finds a Cortex XSIAM user by name or email. Use it when creating incidents. See the [API reference](https://xsoar.pan.dev/docs/reference/api/demisto-class#finduser).
-* `handleEntitlementForUser` — Adds an entry with entitlement to an investigation. See the [API reference](https://xsoar.pan.dev/docs/reference/api/demisto-class#handleentitlementforuser).
-*   `updateModuleHealth` — Updates the instance status to show container state. See the [API reference](https://xsoar.pan.dev/docs/reference/api/demisto-class#updatemodulehealth).
-
-    ![Integration instance status displayed by updateModuleHealth](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-f293bb1d262d484fabe62d8225a10729ae898038%2Fdace4e95f34dee15439d494e19a1f6daaf12aef04710c80b3ef2f91437270d14.png?alt=media)
-* `mirrorInvestigation` — For chat-based integrations, mirrors a Cortex XSIAM investigation to its chat module.
-* `directMessage` — For chat-based integrations, processes free text sent to the chat module.
+| Function                   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `addEntry`                 | Adds an entry to an incident War Room. See the [API reference](https://xsoar.pan.dev/docs/reference/api/demisto-class#addentry).                                                                                                                                                                                                                                                                                                                                                                                           |
+| `createIncidents`          | Creates incidents from provided JSON. See the [API reference](https://xsoar.pan.dev/docs/reference/api/demisto-class#createincidents).                                                                                                                                                                                                                                                                                                                                                                                     |
+| `findUser`                 | Finds a Cortex XSIAM user by name or email. Use it when creating incidents. See the [API reference](https://xsoar.pan.dev/docs/reference/api/demisto-class#finduser).                                                                                                                                                                                                                                                                                                                                                      |
+| `handleEntitlementForUser` | Adds an entry with entitlement to an investigation. See the [API reference](https://xsoar.pan.dev/docs/reference/api/demisto-class#handleentitlementforuser).                                                                                                                                                                                                                                                                                                                                                              |
+| `updateModuleHealth`       | <p>Updates the instance status to show container state. See the <a href="https://xsoar.pan.dev/docs/reference/api/demisto-class#updatemodulehealth">API reference</a>.<br><br><img src="https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-f293bb1d262d484fabe62d8225a10729ae898038%2Fdace4e95f34dee15439d494e19a1f6daaf12aef04710c80b3ef2f91437270d14.png?alt=media" alt="Integration instance status displayed by updateModuleHealth"></p> |
+| `mirrorInvestigation`      | For chat-based integrations, mirrors a Cortex XSIAM investigation to its chat module.                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| `directMessage`            | For chat-based integrations, processes free text sent to the chat module.                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 
 ### Manage long-running container states
 
-Use the integration context to store information and manage each container instance state. Use `demisto.setIntegrationContext(context)` and `demisto.getIntegrationContext()`. The context is a dictionary such as `{'key': 'value'}`. Values must be strings. Convert complex objects to JSON before storing them.
+Use the integration context to store information and manage each container instance state. Use:
+
+* `demisto.setIntegrationContext(context)`&#x20;
+* `demisto.getIntegrationContext()`.&#x20;
+
+The context is a dictionary such as `{'key': 'value'}`. Values must be strings. Convert complex objects to JSON before storing them.
 
 Use `demisto.info(str)` and `demisto.error(str)` to log process states. These messages appear in the server log.
 

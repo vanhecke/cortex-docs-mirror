@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2333,
+  "page_count": 2336,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -8909,6 +8909,12 @@
                   "children": []
                 },
                 {
+                  "title": "TAS Workloads",
+                  "path": "protect-your-endpoints/endpoint-security/endpoint-protection/caas-workloads-1",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "About content updates",
                   "path": "protect-your-endpoints/endpoint-security/endpoint-protection/about-content-updates",
                   "type": "document",
@@ -10823,6 +10829,12 @@
               "children": []
             },
             {
+              "title": "Asset ownership",
+              "path": "detect-investigate-and-respond-to-threats/asset-management/asset-ownership",
+              "type": "document",
+              "children": []
+            },
+            {
               "title": "All assets",
               "path": "detect-investigate-and-respond-to-threats/asset-management/all-assets",
               "type": "document",
@@ -10939,6 +10951,12 @@
                     {
                       "title": "VM images assets",
                       "path": "detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/vm-images-assets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Tanzu TAS assets",
+                      "path": "detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/tanzu-tas-assets",
                       "type": "document",
                       "children": []
                     }
@@ -12294,13 +12312,13 @@
               "type": "document",
               "children": [
                 {
-                  "title": "Review compliance assessments",
+                  "title": "View compliance assessment results",
                   "path": "cloud-security/monitor-and-track-compliance-adherence/view-and-manage-compliance-assessments-and-reports/assessments",
                   "type": "document",
                   "children": []
                 },
                 {
-                  "title": "Review compliance reports",
+                  "title": "View compliance assessment reports",
                   "path": "cloud-security/monitor-and-track-compliance-adherence/view-and-manage-compliance-assessments-and-reports/reports",
                   "type": "document",
                   "children": []

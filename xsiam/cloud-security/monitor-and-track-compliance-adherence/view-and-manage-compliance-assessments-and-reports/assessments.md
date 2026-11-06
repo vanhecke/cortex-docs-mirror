@@ -4,7 +4,7 @@ description: >-
   compliance details.
 ---
 
-# Review compliance assessments
+# View compliance assessment results
 
 The **Assessment** page shows the latest compliance assessment profile results. It provides an up to date high level compliance view.
 

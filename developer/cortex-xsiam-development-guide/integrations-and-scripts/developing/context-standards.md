@@ -1,12 +1,18 @@
 ---
-description: Cortex XSIAM standards for structuring issue context data.
+description: >-
+  Cortex XSIAM standards for structuring context data returned by integration
+  commands and scripts.
 ---
 
 # Context standards
 
-Cortex XSIAM organizes issue data in an object tree called the issue context. Integration commands and scripts add data to predefined context locations. This includes commands that run in playbooks.
+Cortex XSIAM stores command and script results as JSON context. In issues, results are stored in the issue’s investigation context; when commands run in the playground, results are stored in the playground context. For example, `!whois query="cnn.com"` returns data and stores the result in context.
 
-The context stores results from every integration command and automation script. It is JSON storage for each issue. Whether you run a command from the command-line interface (CLI) or a playbook task, Cortex XSIAM stores the result in the issue or playground context. For example, `!whois query="cnn.com"` returns data and stores the result in context.
+The context stores results from every integration command and automation script. It is JSON storage for each issue. Whether you run a command from the command-line interface (CLI) or a playbook task, Cortex XSIAM stores the result in the issue or playground context.&#x20;
+
+{% hint style="info" %}
+These context standards do not describe case fields or case context. An issue may be linked to a case, but the case has separate context.
+{% endhint %}
 
 New integrations must return entry context that follows this standard, in addition to vendor-specific context.
 
@@ -46,7 +52,7 @@ Use this schema for a file indicator or binary file. The file can be checked for
         "MD5": "STRING, The MD5 hash of the file.",
         "SHA1": "STRING, The SHA1 hash of the file.",
         "SHA256": "STRING, The SHA256 hash of the file.",
-        "SHA512": "STRING The SHA512 hash of the file.",
+        "SHA512": "STRING, The SHA512 hash of the file.",
         "SSDeep": "STRING, The ssdeep hash of the file (same as displayed in file entries).",
         "Extension": "STRING, The file extension, for example: 'xls'.",
         "Type": "STRING, The file type, as determined by libmagic (same as displayed in file entries).",
@@ -129,7 +135,7 @@ outputs:
   description: The SHA1 hash of the file.
   type: String
 - contextPath: File.SHA256
-  description: The SHA1 hash of the file.
+  description: The SHA256 hash of the file.
   type: String
 - contextPath: File.SHA512
   description: The SHA512 hash of the file.
@@ -558,7 +564,7 @@ In YAML
       description: The DHCP server of the endpoint.
       type: String
     - contextPath: Endpoint.OSVersion
-      description: The endpoint's operation system version.
+      description: The endpoint's operating system version.
       type: String
     - contextPath: Endpoint.BIOSVersion
       description: The endpoint's BIOS version.

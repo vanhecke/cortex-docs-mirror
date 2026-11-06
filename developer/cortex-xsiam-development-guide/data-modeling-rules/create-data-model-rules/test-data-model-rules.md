@@ -8,7 +8,7 @@ After writing data model rules, test them to ensure the rules work as expected.
 
 There are two ways to test the modeling rules:
 
-* Use an [XQL query](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/create-xql-query) in the Cortex XSIAM UI.
+* Use an [XQL query](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/create-xql-query) in the Cortex XSIAM tenant.
 * Create a data model test configuration and execute the test using `demisto-sdk`.
 
 ### **Example JSON and data modeling rules**
@@ -17,7 +17,7 @@ Use the sample JSON and data model rules as described in [Create data model rule
 
 The JSON file represents the ingested events:
 
-```programlisting
+```json
 [  
   {
     "id": "1234",    
@@ -48,7 +48,7 @@ The JSON file represents the ingested events:
 
 The following are sample data model rules:
 
-```programlisting
+```sql
 [MODEL: dataset="MyVendor_MyProduct_raw"]
 ALTER  
   xdm.event.id = id,  
@@ -73,7 +73,7 @@ ALTER  
   )
 ```
 
-**Test data model rules using the Cortex XSIAM UI**
+**Test data model rules using the Cortex XSIAM tenant**
 
 After creating the XDM rules and ensuring no errors were raised, construct a new XQL query with the fields mapped in the data model. Using the data model above, the query looks like this:
 
@@ -98,7 +98,5 @@ After creating the XDM rules and ensuring no errors were raised, construct a new
 `xdm.source.os_family`
 
 {% hint style="info" %}
-### Tip
-
 Only select fields are mapped in the data model to make it easier to review the actual and expected results.
 {% endhint %}

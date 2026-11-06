@@ -4,34 +4,32 @@ description: Cortex XSIAM steps for writing sample integration code.
 
 # Write integration code
 
-Once we've finished adding our parameters, command, argument, and outputs, we can write the integration code.
+After you add the parameters, command, arguments, and outputs, write the integration code.
 
 {% hint style="info" %}
-**Note**
+The sample code uses standard Python error handling, including `try`. For more information about Python errors and exceptions, see the [Python documentation](https://docs.python.org/3/tutorial/errors.html). Raise exceptions when errors occur. Use a main `try`/`except` block in `main()` to catch errors and call `return_error`.
 
-The sample code uses standard Python error handling mechanisms, such as `try`. For more information about errors and exceptions in Python, see the [Python documentation](https://docs.python.org/3/tutorial/errors.html). In our integration code, we raise exceptions when errors occur. The convention is to have a main try/except block on `main()` that catches errors and calls `return_error`.
-
-The `return_error` function ensures that playbooks calling these functions will fail and stop, alerting the user to a problem. In integrations and scripts, we refrain from calling `return_error` in other places in the code.
+The `return_error` function stops playbooks that call the function and reports the problem. In integrations and scripts, call `return_error` only from the main error-handling block.
 {% endhint %}
 
 ### Import Python libraries for the integration
 
-To begin, we have the option to import Python libraries, so that their commands are available for our integration. Every integration runs inside a Docker image, and our standard Docker image includes most of the common packages, such as JSON and collections. In our Yoda Speak integration, we don’t need to import any libraries, as it only uses the `BaseClient` class, implicitly imported from CommonServerPython.
+Import Python libraries when your integration requires them. Every integration runs in a Docker image. The standard Docker image includes common packages, such as JSON and collections. The Yoda Speak integration requires no additional libraries because CommonServerPython implicitly imports `BaseClient`.
 
-When working in Visual Studio Code, we recommend importing the following at the top of your code for [debugging](../../testing/debugging) purposes.
+For [debugging](../../testing/debugging) in Visual Studio Code, add the following imports at the top of your code.
 
 ```python
-# uncomment the import statements for debugging in PyCharm, VS Code or other IDEs.
+# Uncomment the import statements for debugging in PyCharm, VS Code, or other IDEs.
 # import demistomock as demisto
 # from CommonServerPython import *  # noqa # pylint: disable=unused-wildcard-import
 # from CommonServerUserPython import *  # noqa
 ```
 
-If you want to use Python libraries that are not included in the standard Cortex XSIAM Docker image, you can create a customized Docker image.
+Create a custom Docker image when you need Python libraries outside the standard Cortex XSIAM image.
 
 ### Define the output context key prefix
 
-Set the term Phrase as a prefix for the output context keys.
+Set `Phrase` as the prefix for output context keys.
 
 ```python
 TRANSLATE_OUTPUT_PREFIX = 'Phrase'
@@ -39,14 +37,14 @@ TRANSLATE_OUTPUT_PREFIX = 'Phrase'
 
 ### Disable insecure request warnings
 
-Next we prevent Python from raising a warning when accessing resources insecurely.
+Prevent Python from displaying warnings for insecure resource access.
 
 ```python
 # Disable insecure warnings
 requests.packages.urllib3.disable_warnings()  # pylint: disable=no-member
 ```
 
-Since we created the insecure parameter that allows the integration to ignore TLS/SSL certificate validation errors, we also need to disable the warning.
+The `insecure` parameter lets the integration ignore TLS/SSL certificate validation errors. Disable the related warning.
 
 ### Create the integration API client
 
@@ -64,11 +62,11 @@ class Client(BaseClient):
         return self._http_request(method='POST', url_suffix='yoda', data={'text': text}, resp_type='json',  ok_codes=(200,))
 ```
 
-The Client is an object that communicates with the API. We create a class called Client. When a Client object is created, it instantiates a parent BaseClient using the parameters we have set up (whether to use proxy, whether to allow insecure connections, and the base URL). If the user provided values to the `api_key` parameter, the Client sets the relevant headers it will use.
+The `Client` object communicates with the API. It creates a parent `BaseClient` with the configured proxy, certificate validation, and base URL settings. If the user provides an `api_key`, `Client` sets the required request headers.
 
-In this example, when using the [Yoda Speak API](https://funtranslations.com/api/yoda) with an API key, the API key is passed as a header.
+For the [Yoda Speak API](https://funtranslations.com/api/yoda), the API key is passed in a header.
 
-The number of methods our Client class has usually matches the number of commands in our integration. The Yoda Speak integration only has the translation command, so our Client object should have a matching method to the API request which returns its result.
+The number of `Client` methods usually matches the number of integration commands. Yoda Speak has one translation command, so `Client` has a method that sends the matching API request and returns its result.
 
 ### Implement the `test_module` command
 
@@ -98,11 +96,11 @@ def test_module(client: Client) -> str:
             raise e
 ```
 
-The `test_module` function is run whenever the **Test** integration button is clicked in the integration instance settings. The `test_module` function sends a hard coded preset string (here, it’s `I have the high ground`) to the Yoda-Speak translate API to test API connectivity and authentication. There are three possible results:
+The `test_module` function runs when you select **Test** in the integration instance settings. It sends the preset string `I have the high ground` to the Yoda Speak API to test API connectivity and authentication. The function can return these results:
 
-* HTTP response code is 200, which means the request is successful. We return the string `ok` per the convention for a successful test.
-* The request is not successful and the problem is related to authorization: `Authorization Error: make sure API Key is correctly set`.
-* The request is not successful for any other reason: The error text is displayed.
+* An HTTP `200` response indicates a successful request. Return `ok` for a successful test.
+* An authorization failure returns `Authorization Error: make sure API Key is correctly set`.
+* Any other failure displays the error text.
 
 ### Implement the translation command
 
@@ -127,22 +125,22 @@ def translate_command(client: Client, text: str) -> CommandResults:
                           readable_output=tableToMarkdown(name='Yoda Says...', t=output))
 ```
 
-The `translate_command` function uses the client that is provided as an argument for the function and it calls translate using the text provided. The client is created outside of the function (in `main()`). The function performs several steps.
+The `translate_command` function uses the provided client to translate the supplied text. `main()` creates the client. The function performs these steps:
 
 1. Confirms that there is a non-empty string to translate. If the string input is empty, it raises an exception.
-2. Tells the Client to send the appropriate API call. If the translation fails (for example due to an API rate limit, authentication, or connection error), an exception is raised.
-3. If the translation succeeds, we want to return it to Cortex XSIAM. To do that, we use a class called `CommandResult` (which is declared in CSP). We supply it with the following arguments:
-   * `outputs`: We create a dictionary called `outputs` where both the original text and the translation are stored.
-   * `outputs_prefix`: The first level of the output in the context data. It usually matches the name of the integration or service.
-   * `raw_response`: The argument used to attach the raw response received from the service, which can be useful when debugging unexpected behaviors.
-   * `outputs_key_field`: Since we can run the translation command multiple times, and possibly receive different results for the same string of text, the system needs to know where to update or append each result. In this example we tell the system that `Phrase.Original` is the key that represents the original text we translated, so that the next time the command is run on the same string of text, the translated values will update.
-   *   `readable_output`: This is what users see in the War Room when calling the command, so it should be formatted. We can use the `tableToMarkdown` function (from CSP) to turn the JSON into a user-friendly table. We provide `tableToMarkdown` with both the JSON values and a title for the table.
+2. Calls the API through `Client`. If translation fails because of a rate limit, authentication, or connection error, the function raises an exception.
+3. Returns the translation to Cortex XSIAM with `CommandResults`, which CSP defines. It uses these arguments:
+   * `outputs`: Stores the original text and translation in an `outputs` dictionary.
+   * `outputs_prefix`: Defines the first context data level. It usually matches the integration or service name.
+   * `raw_response`: Attaches the service response for troubleshooting unexpected behavior.
+   * `outputs_key_field`: Identifies the output to update or append when the command runs again. In this example, `Phrase.Original` identifies the original text. Later runs for the same text update its translation.
+   *   `readable_output`: Displays formatted output in the War Room. Use the CSP `tableToMarkdown` function to convert JSON into a table with a title.
 
        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Tip</strong></p><p>The Script Helper provides an easy way to insert common functions into your code. If you click the Script Helper button and search for the <code>tableToMarkdown</code> command, you have the option to insert it directly into the code with placeholders for its <code>name</code> (title) and <code>t</code> (JSON) arguments.</p></div>
 
 ### Implement the integration `main` function
 
-Everything actually runs within `main`. We pull in the integration parameters, arguments, and the translate command. The parameters are assigned to variables. Notice that the parameters are the same ones we set up in the integration settings earlier.
+`main` runs the integration. It retrieves the integration parameters, arguments, and command, then assigns parameters to variables. These parameters match the integration settings you configured earlier.
 
 ```python
 def main() -> None:
@@ -156,27 +154,27 @@ def main() -> None:
     proxy = params.get('proxy', False)
 ```
 
-When the function runs, the command will be logged for debugging purposes.
+The function logs the command for debugging.
 
 ```python
 demisto.debug(f'Command being called is {command}')
 ```
 
-We now create a Client using the given parameters. The Client is defined.
+Create `Client` with the configured parameters.
 
 ```python
 try:
     client = Client(api_key=api_key, base_url=base_url, verify=verify, proxy=proxy)
 ```
 
-There are two possible commands that can be passed to the main function in our integration.
+This integration passes one of these commands to `main`:
 
-1.  `test-module`: If the command name is `test-module`, it means the user has clicked the integration **Test** button while setting up or editing an integration instance.
+1.  `test-module`: The user selected **Test** while configuring or editing an integration instance.
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>We did not explicitly create a command called <code>test-module</code>. It is a built-in command.</p></div>
 
-    When returning `ok`, the user is shown a green `Success` message. If any value other than `ok` is returned, an error is displayed. Make sure you return errors that help the user understand what to change in the integration settings in order to fix connection issues.
-2. `yoda-speak-translate`: This is the primary command for our integration and lets us translate strings of text.
+    Returning `ok` displays a `Success` message. Any other value displays an error. Return errors that identify which integration setting needs correction.
+2. `yoda-speak-translate`: The primary integration command. It translates text.
 
 ```python
 if command == 'test-module':
@@ -190,7 +188,7 @@ else:
     raise NotImplementedError(f"command {command} is not implemented.")
 ```
 
-There is also an `else` option. This returns an error if someone tries to run a command that was created in the YAML file but does not exist in the Python (PY) file. For example, if you added a command `yoda-interpret` in the integration settings, but did not add it to this file, and then tried to run that command, you would see `Yoda-interpret is not implemented`.
+The `else` block returns an error when a command appears in the YAML file but not the Python file. For example, if you add `yoda-interpret` to the integration settings but not this file, the command returns `Yoda-interpret is not implemented`.
 
 ### Log and return integration errors
 
@@ -203,7 +201,7 @@ except Exception as e:
                             str(e))))
 ```
 
-If any errors occur during the execution of our code, show those errors to the user and also return an error.
+When code execution fails, log the error, show it to the user, and return an error.
 
 ### Run the integration `main` function
 
@@ -212,4 +210,4 @@ if __name__ in ('__main__', '__builtin__', 'builtins'):
     main()
 ```
 
-This line tells the system where to start running our code. By convention, we call the main function `main`.
+This line identifies where the system starts the code. By convention, the entry-point function is named `main`.

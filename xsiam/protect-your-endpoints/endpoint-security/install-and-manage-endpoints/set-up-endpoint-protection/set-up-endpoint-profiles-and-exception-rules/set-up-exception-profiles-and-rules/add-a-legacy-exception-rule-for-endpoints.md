@@ -14,6 +14,7 @@ Keep in mind the following:
 
 * Prior to Cortex XSIAM version 1.3, legacy exceptions were configured through profiles.
 * Starting with version 1.3, Cortex XSIAM enables you to manage the malware security exceptions from a central location and easily apply them across multiple profiles in the **Legacy Agent Exceptions Management** page.
+* On Linux, an exception applies to agents installed with the Standard and Cloud Optimized agent types. You don't need to create a separate exception for each agent type.
 
 To manage the prevention profile exceptions from **Exception Configuration**, you must first migrate your existing exceptions configured via the prevention profiles.
 

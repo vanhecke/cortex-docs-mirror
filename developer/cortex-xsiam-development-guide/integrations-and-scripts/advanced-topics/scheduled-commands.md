@@ -48,23 +48,23 @@ def some_polling_command(args: Dict[str, Any], client: Client):
 
 #### `polling_function` decorator arguments
 
-| Arg                    | Type | Description                                                               | Default           |
-| ---------------------- | ---- | ------------------------------------------------------------------------- | ----------------- |
-| name                   | str  | The name of the command.                                                  | Not applicable    |
-| interval               | int  | How many seconds until the next run.                                      | 30                |
-| timeout                | int  | How long to poll until timeout.                                           | 600               |
-| poll\_message          | str  | The message to display in the war room while polling.                     | Fetching Results: |
-| polling\_arg\_name     | str  | The name of the argument to indicate polling should be done.              | polling           |
-| requires\_polling\_arg | bool | Whether a polling argument should be expected as one of the demisto args. | True              |
+| Arg                    | Type   | Description                                                               | Default           |
+| ---------------------- | ------ | ------------------------------------------------------------------------- | ----------------- |
+| `name`                 | `str`  | The name of the command.                                                  | Not applicable    |
+| `interval`             | `int`  | How many seconds until the next run.                                      | 30                |
+| `timeout`              | `int`  | How long to poll until timeout.                                           | 600               |
+| `poll_message`         | `str`  | The message to display in the war room while polling.                     | Fetching Results: |
+| `polling_arg_name`     | `str`  | The name of the argument to indicate polling should be done.              | polling           |
+| `requires_polling_arg` | `bool` | Whether a polling argument should be expected as one of the demisto args. | True              |
 
 ### PollResult class
 
-| Arg                  | Type                    | Description                                                                                                                                                                                                                                                                                                                                                                                                   |
-| -------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| response             | any                     | The response of the command in the event of success, or in case of failure but Polling is false.                                                                                                                                                                                                                                                                                                              |
-| continue\_to\_poll   | union \[bool, Callable] | Whether to return a `ScheduledCommand` to the server to keep polling.                                                                                                                                                                                                                                                                                                                                         |
-| args\_for\_next\_run | dict                    | <p>The arguments to use in the next iteration. Will use the input args in case of <code>None</code>.</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>If you are using this argument, you must add it to the YAML file with the attribute "hidden: true", so that the polling command recognizes the argument for the next run.</p></div> |
-| partial\_result      | CommandResults          | `CommandResults` to return, even though we will poll again.                                                                                                                                                                                                                                                                                                                                                   |
+| Arg                 | Type                     | Description                                                                                                                                                                                                                                                                                                                                                                 |
+| ------------------- | ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `response`          | `any`                    | The response of the command in the event of success, or in case of failure but Polling is false.                                                                                                                                                                                                                                                                            |
+| `continue_to_poll`  | `union [bool, Callable]` | Whether to return a `ScheduledCommand` to the server to keep polling.                                                                                                                                                                                                                                                                                                       |
+| `args_for_next_run` | `dict`                   | <p>The arguments to use in the next iteration. Will use the input args in case of <code>None</code>.</p><div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If you use this argument, you must add it to the YAML file with the attribute "hidden: true", so that the polling command recognizes the argument for the next run.</p></div> |
+| `partial_result`    | `CommandResults`         | `CommandResults` to return, even though we will poll again.                                                                                                                                                                                                                                                                                                                 |
 
 {% hint style="info" %}
 To ignore scheduled War Room entries, add `hide_polling_output` as a Boolean argument to the command in the YAML file. For an example, see the [cs-falcon-sandbox-scan](https://github.com/demisto/content/blob/849fee1dfe10907158e5c307dd367284accee2a0/Packs/CrowdStrikeFalconSandbox/Integrations/CrowdStrikeFalconSandboxV2/CrowdStrikeFalconSandboxV2.yml#L65) command.
@@ -100,12 +100,12 @@ def submit_url_command(args: Dict[str, Any], client: Client):
 
 For polling scenarios that the `polling_function` decorator does not cover, use `ScheduledCommand`. This optional class provides more control and schedules commands through command results.
 
-| Arg                             | Type | Description                                                                                                                                                                                 |
-| ------------------------------- | ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| command                         | str  | The command that runs after `next_run_in_seconds` has passed.                                                                                                                               |
-| next\_run\_in\_seconds          | int  | <p>How long to wait before executing the command.</p><p>The interval between each run is determined by <code>next_run_in_seconds</code>, however it will never be less than 10 seconds.</p> |
-| args (optional)                 | dict | Arguments to use when executing the command.                                                                                                                                                |
-| timeout\_in\_seconds (optional) | int  | Number of seconds until the polling sequence timeouts.                                                                                                                                      |
+| Arg                             | Type   | Description                                                                                                                                                                                 |
+| ------------------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `command`                       | `str`  | The command that runs after `next_run_in_seconds` has passed.                                                                                                                               |
+| `next_run_in_seconds`           | `int`  | <p>How long to wait before executing the command.</p><p>The interval between each run is determined by <code>next_run_in_seconds</code>, however it will never be less than 10 seconds.</p> |
+| `args` (optional)               | `dict` | Arguments to use when executing the command.                                                                                                                                                |
+| `timeout_in_seconds` (optional) | `int`  | Number of seconds until the polling sequence timeouts.                                                                                                                                      |
 
 When you provide a `ScheduledCommand` to `CommandResults`, it becomes a **schedule result**. The command runs after the `next_run_in_seconds` delay. It can return another **schedule result** to schedule the next execution.
 

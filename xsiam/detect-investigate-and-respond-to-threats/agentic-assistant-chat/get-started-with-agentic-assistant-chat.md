@@ -9,8 +9,6 @@ The chat leverages your personal context (such as your name, email, and roles), 
 {% hint style="info" %}
 ### Note
 
-The Cortex Agentic Assistant is currently available in limited regions. For more information, see [Agentic AI in Cortex XSIAM](../../learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam). If your tenant is not within one of those regions, you have access to the [Cortex Assistant](../investigation-and-response/cortex-assistant).
-
 To enable the Cortex Agentic Assistant, go to **Settings** → **Configurations** → **General** → **Server Settings** → **AI Configuration**.
 {% endhint %}
 

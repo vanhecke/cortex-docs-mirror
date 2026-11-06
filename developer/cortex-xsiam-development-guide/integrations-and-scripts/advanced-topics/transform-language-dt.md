@@ -131,11 +131,11 @@ Using the sample context data:
 
 `URLScan` contains a `Certificates` array. To access the first entry's `SubjectName`, use this DT statement:
 
-| Example                                     | Result                                                                                              |
-| ------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| `${URLScan.Certificates.SubjectName}`       | \["www.google.com", "\*.google.com", "www.google.de", "\*.g.doubleclick.net", "\*.apis.google.com"] |
-| `${URLScan.Certificates.[0].SubjectName}`   | www.google.com                                                                                      |
-| `${URLScan.Certificates.[0:2].SubjectName}` | \["www.google.com", "\*.google.com", "www.google.de"]                                               |
+| Example                                     | Result                                                                                             |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `${URLScan.Certificates.SubjectName}`       | \[`"www.google.com", "*.google.com", "www.google.de", "*.g.doubleclick.net", "*.apis.google.com"]` |
+| `${URLScan.Certificates.[0].SubjectName}`   | `www.google.com`                                                                                   |
+| `${URLScan.Certificates.[0:2].SubjectName}` | \[`"www.google.com", "*.google.com", "www.google.de"]`                                             |
 
 To retrieve a result range, use `[0:9]`, where `0` is the first array position and `9` is the ninth.
 
