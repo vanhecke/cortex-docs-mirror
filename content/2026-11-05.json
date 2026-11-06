@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-05",
+  "sha": "00e5ae9aef192cae1486e7113202adc100a79ffe",
+  "committed_at": "2026-11-05T18:15:58+02:00",
+  "packs": [
+    {
+      "name": "ApiModules",
+      "insertions": 4346,
+      "deletions": 1
+    },
+    {
+      "name": "CommonPlaybooks",
+      "insertions": 84,
+      "deletions": 3
+    },
+    {
+      "name": "Core",
+      "insertions": 80,
+      "deletions": 35
+    },
+    {
+      "name": "KELABrandControl",
+      "insertions": 1769,
+      "deletions": 0
+    },
+    {
+      "name": "KELAIdentityGuard",
+      "insertions": 2082,
+      "deletions": 0
+    },
+    {
+      "name": "Palo_Alto_Networks_WildFire",
+      "insertions": 22,
+      "deletions": 8
+    },
+    {
+      "name": "XSOARmirroring",
+      "insertions": 47,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "d1661dd18310e0ddd285140a4a2ebc9c48140d80",
+      "subject": "Add KELA BrandControl pack (#46483)"
+    },
+    {
+      "sha": "25f297589d299469ce0f800bb3fdfe8a6a5b7686",
+      "subject": "Add KELA Identity Guard pack (#46337) (#46490)"
+    },
+    {
+      "sha": "83085fb2310fc5022232f51470a763ac2deea384",
+      "subject": "Add CertificateManagerSaaSApiModule (#46484)"
+    },
+    {
+      "sha": "5fd44a492d7b5de2c5c8c53d9bd8d8e040bc2271",
+      "subject": "internal improvments (#46493)"
+    },
+    {
+      "sha": "88045567c11704ceb0e7088693b9a693a7cf27b1",
+      "subject": "XSUP-79801: keep entry tags on incoming mirrored files (#46495)"
+    },
+    {
+      "sha": "12ae5e1f81fa705f17f5b0a06e04142a4a7c61aa",
+      "subject": "Fix/XSUP-79958: Clarify WildFire get-sample 403 message (#46445)"
+    },
+    {
+      "sha": "00e5ae9aef192cae1486e7113202adc100a79ffe",
+      "subject": "XSUP-78239: Pass IAMUserDomain to Google Workspace disable account (#46383)"
+    },
+    {
+      "sha": "d401bb9649161d8651bdccfe87d02e0c1c57bbeb",
+      "subject": "Darktrace: fix get-tags-for-device KeyError on missing expiry (#46459) (#46499)"
+    }
+  ]
+}
