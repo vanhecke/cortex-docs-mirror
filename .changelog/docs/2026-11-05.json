@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-05",
+  "source": "docs",
+  "sha": "a71d991320a72dc39893c28e9906c20fcfb96979",
+  "headline": "New Cloud Optimized Linux agent type and VMware Tanzu Application Service support",
+  "summary_md": "- A second Cortex XDR **agent type**, **Cloud Optimized**, is documented across the installer, the capability matrix, profiles, policy rules and exceptions.\n- **VMware Tanzu Application Service (TAS)** arrives as a new installer package type with two new pages, one for runtime protection and one for TAS assets.\n- A new **Asset ownership** page introduces an Owners field derived from cloud and ServiceNow CMDB tags.\n- The compliance **Reports** page is rewritten with report content, limits and retention; both compliance result pages are retitled from \"Review\" to \"View\".\n- Nineteen pages of the Cortex XSIAM Development Guide got an editorial pass — \"UI\" becomes \"tenant\", case becomes issue, and `programlisting` fences become real language tags.",
+  "highlights": [
+    {
+      "title": "A new Cloud Optimized agent type for Linux cloud workloads",
+      "detail": "It requires Cortex XDR agent 9.4 or later, is selected when the installation package is created, and cannot be changed afterwards — a different agent type means a new package.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints",
+        "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/create-an-agent-installation-package"
+      ]
+    },
+    {
+      "title": "Tanzu Application Service Tile joins the installer package types",
+      "detail": "A .pivotal Tile imported into Tanzu Ops Manager puts the agent on TAS 6.x or 10.x Linux Diego Cells, and each Diego Cell running it consumes one EP Cloud license.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/caas-workloads-1"
+      ]
+    },
+    {
+      "title": "Profiles and the capability matrix now split Linux by agent type",
+      "detail": "The endpoint protection matrix gained separate Linux (Standard) and Linux (Cloud Optimized) columns, and Agent Settings, Malware and Exploit profiles gained a Cloud Optimized tab while Identity and Restrictions did not.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities",
+        "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules"
+      ]
+    },
+    {
+      "title": "Tanzu TAS Apps is a new asset type with its own inventory page",
+      "detail": "TAS applications, instances, droplets and Diego Cells each map to an asset type, running droplets and Diego Cells are scanned for vulnerabilities, and droplets sitting in the Blobstore are neither inventoried nor scanned.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/tanzu-tas-assets",
+        "xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets"
+      ]
+    },
+    {
+      "title": "Asset ownership derives an Owners field from cloud and ServiceNow tags",
+      "detail": "The owner and owned_by cloud tags plus the ServiceNow:owned_by and ServiceNow:managed_by CMDB tags are read case-sensitively, split on commas, and merged into one multi-value Owners field you can filter the inventory by.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-ownership"
+      ]
+    },
+    {
+      "title": "Two capability gaps are now stated outright",
+      "detail": "On-demand malware scans are not available for Cloud Optimized agents, and analytics events from TAS endpoints are excluded from the analytics pipeline.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/investigate-endpoints/scan-an-endpoint-for-malware",
+        "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/caas-workloads-1"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints": "Adds an Agent types section: Standard for full coverage and Cloud Optimized for low-footprint runtime security on Linux cloud workloads, chosen per installation package.",
+    "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/caas-workloads-1": "New TAS Workloads page covering the .pivotal Tile, supported TAS versions, endpoint actions on Diego Cells, report-only Linux modules, and analytics pipeline exclusion.",
+    "xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/tanzu-tas-assets": "New page mapping TAS entities to assets, with Diego Cell metadata under VM Instances, droplet and Diego Cell scanning, and no Blobstore or TAS compliance coverage.",
+    "xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-ownership": "New page documenting the Owners field, the four supported ownership tag keys, comma splitting, case sensitivity, and how to filter the inventory by owner.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/create-an-agent-installation-package": "The installer wizard is rewritten into Package, Parameters and Metadata steps with an Agent Type setting, and adds the Tanzu Application Service Tile package type.",
+    "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities": "The platform capability matrix is replaced with a table that splits Linux into Standard and Cloud Optimized columns.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules": "Adds a table of which profiles have a Cloud Optimized tab: Agent Settings, Malware and Exploit do, while Identity and Restrictions do not.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-malware-prevention-profiles": "Adds a Modules by agent type section listing the nine malware modules available on the Linux Cloud Optimized tab.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-agent-settings-profiles": "Adds Settings by agent type: Disk Quota is set on the Cloud Optimized tab, while Content Configuration, Agent Auto-Upgrade and Download Source come from the Standard tab.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/apply-profiles-to-endpoints": "States that one policy rule covers both agent types on the endpoints it targets, so no separate rule per agent type is needed.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/investigate-endpoints/scan-an-endpoint-for-malware": "Notes that malware scans are not available for agents installed with the Cloud Optimized agent type.",
+    "xsiam/cloud-security/monitor-and-track-compliance-adherence/view-and-manage-compliance-assessments-and-reports/reports": "Rewritten and retitled, documenting PDF truncation at 5,000 rules, a 1,000,000-record CSV cap, and retention of six months for PDF and three days for CSV.",
+    "xsiam/detect-investigate-and-respond-to-threats/agentic-assistant-chat/get-started-with-agentic-assistant-chat": "Drops the note that the Cortex Agentic Assistant is available only in limited regions.",
+    "developer/cortex-xsiam-development-guide/data-modeling-rules/create-data-model-rules": "The modeling rules YAML template's fromversion drops from 6.10.0 to 4.0.0, and the programlisting code fences become json and yml.",
+    "developer/cortex-xsiam-development-guide/integrations-and-scripts/create-a-sample-integration": "The tutorial now starts from Settings, Data Sources & Integrations, Add New, Create Integration, Create from Template, replacing the BYOI button and HelloWorld template."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
