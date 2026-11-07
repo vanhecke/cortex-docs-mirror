@@ -73,7 +73,7 @@ Perform the following procedures in the order that they appear below.
 
 <summary>Detailed Environment Setup Script Instructions</summary>
 
-Run this script once to give Cortex XSIAM **read-only** access to your Microsoft Copilot Studio (Power Platform) environments.
+Run this script once to give Cortex Cloud **read-only** access to your Microsoft Copilot Studio (Power Platform) environments.
 
 The script does only three things and nothing else:
 

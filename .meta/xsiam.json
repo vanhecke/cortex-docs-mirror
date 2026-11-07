@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2336,
+  "page_count": 2337,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -5290,6 +5290,12 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "title": "Smartsheet",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/smartsheet",
+                  "type": "document",
+                  "children": []
                 },
                 {
                   "title": "Snowflake",

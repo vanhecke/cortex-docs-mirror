@@ -17,22 +17,7 @@ Before you proceed with implementation and rollout, it is important to understan
 Control changes do not occur in real time. Updates are triggered only when a Findings update takes place.
 {% endhint %}
 
-## **Automatically detect security controls**
-
 The Cortex platform can automatically detect current security controls you may already have in place. The effectiveness of these controls is calculated without any additional effort on your part. Based on your environment's current topology and configuration, Cortex can asses the effectiveness of security controls such as Cortex XDR Agent and VM-Series NGFW (Next-Generation Firewall).
-
-Using XDR Agent as an example, Cortex provides visibility into the efficacy of agent coverage and offers actionable steps to enhance this coverage. This is achieved by running the following checks for each vulnerability:
-
-* Is a Cortex XDR agent associated with the vulnerable asset?
-* Is the vulnerability associated with the asset exploitable?
-* Does the Cortex XDR agent have coverage for that particular exploitable vulnerability?
-* Is the vulnerable asset internet-exposed?
-* Is the vulnerable asset confirmed to be reachable from the internet by the Attack Surface Management scanner?
-* Is the vulnerable asset confirmed to be exploitable from the internet by the Attack Surface Testing scanner?
-* Is the Cortex XDR agent running the minimally required version and content release to be effective as a compensating control?
-* Does the agent's Exploit Protection Profile have the following settings set to Block, Report, or Disabled?
-  * Known Vulnerable Processes Protection
-  * Operating System Exploit Protection
 
 {% hint style="info" %}
 ### Note
@@ -40,11 +25,63 @@ Using XDR Agent as an example, Cortex provides visibility into the efficacy of a
 Auto-detection of controls is supported when certain constraints regarding topology and configuration are met. Learn more about [Network Exposure Detection](../../cloud-security/network-exposure-detection/internet-exposure-detection).
 {% endhint %}
 
-Third-party or custom security controls can also be added by manual attestation as described in the next topic.
+## **Cortex XDR as a Control**
 
-## **Palo Alto Networks NGFW as a Control**
+Cortex Exposure Management is designed to automatically detect current security controls, including the Cortex XDR Agent, without requiring additional manual effort.
 
-**Security and Compensating Controls** such as Palo Alto Networks Next-Generation Firewalls (NGFW)) help you automatically adjust vulnerability risk scores based on how effectively the firewall mitigates a specific threat.
+#### **How Automatic Detection Works**
+
+Cortex Exposure Management assesses the effectiveness of the Cortex XDR Agent based on your environment's topology and configuration . To ensure the platform can correctly identify and use the agent as a compensating control, it evaluates the following criteria:
+
+* **Association**: Whether a Cortex XDR agent is actively associated with the vulnerable asset.
+* **Coverage**: Whether the specific exploit or vulnerability is covered by the agent's protection modules.
+* **Version Check**: Whether the agent is running the minimum required version and content release necessary to be effective against a particular finding.
+
+#### **Manual Actions and Customization**
+
+If the agent is not detected or you need to manage its deployment:
+
+* **Vulnerability Actions**: In the Actions tab of a vulnerability issue, you can find direct links to the Cortex XSIAM page for installing the agent (e.g., clicking + Install the Cortex Security Agent).
+* **Custom Controls**: While XDR agents are detected automatically, you can also manually inform Cortex XSIAM about custom security controls or other risk mitigation devices to better reflect your unique business requirements .
+
+#### **Verifying Detection**
+
+To verify that the agent is being recognized as a control, check the **Compensating Control Effectiveness** column in your Issues or Posture dashboards. If detected, the platform automatically calculates its state (e.g., Effective, Partially Effective, or Not Effective).
+
+For **Cortex XDR**, the platform evaluates effectiveness by verifying the presence of the agent and the configuration of specific protection modules, such as **Virtual Patching** and **Exploit Prevention**.
+
+#### **Security Checks for Cortex XDR**
+
+The Exposure Management module performs the following checks at the agent level :
+
+* **Agent Deployment**: Is the Cortex XDR agent installed and active on the specific asset associated with the vulnerability?
+* **Configuration Status**: Is the required security feature (like Virtual Patching) **enabled** in the endpoint policy?
+* **Content Version**: Does the agent have the necessary **content updates** to recognize and block the specific CVE?
+
+#### **Effectiveness Values**
+
+The Compensating Control Effectiveness status for XDR is determined by matching the asset's vulnerability against the agent's state :
+
+| Effectiveness Value                        | Determination Logic                                                                                                                  |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| EFFECTIVE                                  | The agent is deployed, the required module  is **Enabled**, and it is configured to **Prevent/Block** the threat .                   |
+| PARTIALLY\_EFFECTIVE                       | The agent is deployed and the module is active, but it may only be in **Report/Alert** mode, or some sub-capabilities are disabled . |
+| EFFECTIVE\_REQUIRES\_CONFIGURATION\_UPDATE | The agent and module are present, but the feature is currently **Disabled** or not configured to block the specific vulnerability .  |
+| EFFECTIVE\_REQUIRES\_CONTENT\_UPDATE       | The agent requires a **newer content version** or signature update to effectively mitigate the identified CVE .                      |
+| NOT\_EFFECTIVE                             | No agent is detected on the asset, or the agent/module does not support a signature for that specific vulnerability .                |
+| EXPECTED\_TO\_DISRUPT                      | Agent may not disrupt the exploit but will disrupt the attack.                                                                       |
+
+#### **Visualizing and Resolving Gaps**
+
+In the **Resolution** tab of an issue, the platform will provide prescriptive steps if an XDR control is not "Effective":
+
+* **Deploy Agent**: If no agent is found on a vulnerable workload, you'll receive a recommendation to deploy one.
+* **Enable Features**: If a module like Virtual Patching is disabled, the UI provides a direct link to the XDR product page to update the policy.
+* **Content Guidance**: For **Update Required** states, the platform indicates exactly which content version needs to be pushed to the endpoint.
+
+## **NGFW as a Control**
+
+Security and Compensating Controls such as Palo Alto Networks Next-Generation Firewalls (NGFW) help you automatically adjust vulnerability risk scores based on how effectively the firewall mitigates a specific threat.
 
 #### Key Benefits:
 
@@ -80,33 +117,33 @@ To use NGFW as a control, you must ensure the Cortex platform can ingest your fi
 
 The platform evaluates effectiveness based on several factors, resulting in specific status labels:
 
-| Status                                         | Condition for Effectiveness                                                                                                                        |
-| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **EFFECTIVE**                                  | Threat signature exists in active content AND associated rule has Threat Prevention enabled and configured to **block** .                          |
-| **EFFECTIVE\_REQUIRES\_CONFIGURATION\_UPDATE** | Signature exists, but the rule/profile is not enabled or not set to block. Details on the specific rule and profile are provided for remediation . |
-| **EFFECTIVE\_REQUIRES\_CONTENT\_UPDATE**       | Signature is available in a newer content version than what is currently installed on the firewall .                                               |
-| **NOT\_EFFECTIVE**                             | No signature exists for the CVE in any content version .                                                                                           |
-| **UNKNOWN**                                    | A signature exists, but no specific firewall rule can be associated with the asset .                                                               |
+| Status                                     | Condition for Effectiveness                                                                                                                        |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| EFFECTIVE                                  | Threat signature exists in active content AND associated rule has Threat Prevention enabled and configured to **block** .                          |
+| EFFECTIVE\_REQUIRES\_CONFIGURATION\_UPDATE | Signature exists, but the rule/profile is not enabled or not set to block. Details on the specific rule and profile are provided for remediation . |
+| EFFECTIVE\_REQUIRES\_CONTENT\_UPDATE       | Signature is available in a newer content version than what is currently installed on the firewall .                                               |
+| NOT\_EFFECTIVE                             | No signature exists for the CVE in any content version .                                                                                           |
+| UNKNOWN                                    | A signature exists, but no specific firewall rule can be associated with the asset .                                                               |
 
 ***
 
-#### Map a Firewall Rule
+#### Map a firewall rule
 
 To map a security rule to an Internet Exposed asset, Cortex Exposure Management uses a specific set of **Network Tuple Attributes**. These attributes allow the platform to identify which firewall rule is currently mediating traffic for an exposed service .
 
-#### Core Network Mapping Attributes
+#### Core network mapping attributes
 
 The following attributes are used to create the association between the firewall configuration and the finding:
 
-| Attribute Name     | Mapping Value / Description                                           |
-| ------------------ | --------------------------------------------------------------------- |
-| **Source IP**      | Defaulted to **0.0.0.0/0** (representing the entire Internet) .       |
-| **Destination IP** | The **Internet Exposed IP** (the public-facing IP of the asset) .     |
-| **Private IP**     | The **internal asset IP** associated with the destination .           |
-| **Protocol/Port**  | The specific **exposed protocol and port** detected during the scan . |
-| **Application**    | Mapped based on the protocol/port (see Application Mapping below) .   |
+| Attribute Name | Mapping Value / Description                                           |
+| -------------- | --------------------------------------------------------------------- |
+| Source IP      | Defaulted to **0.0.0.0/0** (representing the entire Internet) .       |
+| Destination IP | The **Internet Exposed IP** (the public-facing IP of the asset) .     |
+| Private IP     | The **internal asset IP** associated with the destination .           |
+| Protocol/Port  | The specific **exposed protocol and port** detected during the scan . |
+| Application    | Mapped based on the protocol/port (see Application Mapping below) .   |
 
-## **Manually attested security control taxonomy**
+#### **Manually attested security control taxonomy**
 
 Before you proceed with creating security controls, it is important to review the taxonomy outlined below. to help you map your existing controls to this official schema.
 
@@ -129,6 +166,38 @@ Available values for control Category and Type
 
 Take an inventory of your top 10-15 security controls, check which ones need to be manually added into the Cortex Platform, and use the taxonomy to map them into the system.
 {% endhint %}
+
+### **Control Workflows**
+
+You can view NGFW and Cortex XDR agent control information under the Risk Details and the Resolution tab. Navigate to **Modules → Vulnerability & Exposure Management → Vulnerability Issues** or **Vulnerability Findings** and click on a specific issue to open its detailed side-panel view.
+
+**View Risk Details**
+
+On the Risk Details tab, the Cortex platform provides a contextual breakdown of how active defenses are influencing the vulnerability's risk level:
+
+* Active Security Controls: A dedicated section displays any detected security controls (such as an NGFW or Cortex XDR agent) that are currently in effect.
+* Inherent vs. Residual Risk: You can see the Cortex Vulnerability Risk Score (CVRS) and how it has been adjusted from its theoretical CVSS score based on the presence and effectiveness of these controls .
+* Compensating Control: This includes specific information about which control was detected and its current coverage status (e.g., Effective, Partially Effective, or Not Effective).
+
+**View Resolution Guidance**
+
+The Resolution tab serves as your operational dashboard for closing the exposure gap when a control is not fully effective:
+
+* Prescriptive guidance: If a control is marked as EFFECTIVE\_REQUIRES\_CONFIGURATION\_UPDATE, this tab will display the exact firewall rule and profile names that need to be adjusted .
+* Health-Check queues: A specific queue for Update Required surfaces misconfigurations that prevent an automatically detected control from being fully leveraged.
+* Remediation guidance: You can execute Quick Actions directly from this view, such as launching an automation playbook, deploying a missing XDR agent, or notifying users.
+* Playbook work plan: If a playbook is currently running to remediate the issue (e.g., pushing a content update to an NGFW), you can view the Work Plan to see the executed tasks and their outputs.
+
+**Filter by Control Effectiveness**
+
+You can use the platform's precision filtering to isolate findings based on their mitigation status:
+
+1. **Use the Table Filter**: On the **Vulnerability Issues** page, select the **filter icon** at the top of the table.
+2. **Filter by Effectiveness**: Choose the **Compensating Control Effectiveness** filter from the dropdown. You can select specific values to narrow your list, such as:
+   * **Effective**: To see issues that are already properly mitigated.
+   * **Requires Configuration Update**: To see issues where a firewall rule exists but isn't set to block.
+   * **Unknown** or **None**: To find high-risk vulnerabilities that have no verified protection.
+3. **Sort the List**: You can also **sort** the entire table by the **Compensating Control Effectiveness** column to quickly see which critical vulnerabilities are unprotected.
 
 ## **Establish security control roles**
 
