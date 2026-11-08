@@ -7,15 +7,13 @@ description: Cortex XSIAM guidance for preparing a content contribution demo.
 A demo is the last stage required before the contribution is merged into the content internal repo. To be as prepared as possible and to avoid post-demo change requests, review all of the steps below.
 
 {% hint style="info" %}
-**Note**
-
 A contribution demo is not required for community-supported content packs.
 {% endhint %}
 
 ### General notes
 
 * The purpose of the demo is to verify the contribution meets Cortex XSIAM standards and to check that features work as expected, while providing a satisfactory user experience.
-* The contributor, the PR reviewer, and in some cases a security reviewer, participate in the the demo.
+* The contributor, the PR reviewer, and in some cases a security reviewer, participate in the demo.
 * The demo can take up to one hour.
 
 ### Before the demo

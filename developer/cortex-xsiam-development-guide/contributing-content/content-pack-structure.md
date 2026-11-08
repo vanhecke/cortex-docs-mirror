@@ -14,13 +14,13 @@ To generate a new pack, use [demisto-sdk init --pack](https://app.gitbook.com/s/
 
 The directories within the pack represent all the possible content entities. Each pack is located in the Content repo under **`Packs/<Pack Name>`**.
 
-```programlisting
+```
 - Integrations
 - Scripts
 - Playbooks
 - Reports
 - Dashboards
-- IncidentTypes
+- IssueTypes
 - IncidentFields
 - Layouts
 - Classifiers
@@ -41,9 +41,7 @@ The directories within the pack represent all the possible content entities. Eac
 The pack directory contains multiple configuration files used for metadata and documentation.
 
 {% hint style="info" %}
-**Note**
-
-All ofthe following files are created using the `demisto-sdk init --pack` command, and some of them need to be manually populated.
+All of the following files are created using the `demisto-sdk init --pack` command, and some of them need to be manually populated.
 {% endhint %}
 
 ### `pack_metadata.json`
@@ -81,7 +79,7 @@ The following fields are populated in the pack metadata.
 
 <summary>Pack metadata file contents example</summary>
 
-```programlisting
+```json
 {
     "name": "Palo Alto Networks Cortex XDR - Investigation and Response",
     "description": "Cortex XDR is the world's first detection and response app that natively integrates network, endpoint and cloud data to stop sophisticated attacks.",
@@ -131,7 +129,7 @@ The following fields are populated in the pack metadata.
 
 <summary>Supported Partner pack metadata contents example</summary>
 
-```programlisting
+```json
 {
     "name": "Product name",
     "description": "Pack description",
@@ -162,11 +160,11 @@ The following fields are populated in the pack metadata.
 
 Pack versions have the format MAJOR.MINOR.REVISION:
 
-`Revision` when you make backward compatible bug fixes.
+`Revision` When you make backward-compatible bug fixes.
 
-`Minor` when you add functionality in a backward compatible manner.
+`Minor` When you add functionality in a backward-compatible manner.
 
-`Major` when you make incompatible API changes or revamp the pack by adding significant new backward compatible functionality.
+`Major` When you make incompatible API changes or revamp the pack by adding significant new backward-compatible functionality.
 
 ### `README.md`
 
@@ -197,7 +195,7 @@ By default, script/integration unit tests run without a Docker network.
 
 If one of the integrations/scripts inside a pack needs a network during the unit tests run, use this format:
 
-```programlisting
+```ini
 [tests_require_network]
 integration-id-1
 script-id-1
@@ -205,7 +203,7 @@ script-id-1
 
 Example: .pack-ignore
 
-```programlisting
+```ini
 [file:playbook-Special-Test-Not-To-Run-Directly.yml]
 ignore=auto-test
 
@@ -223,7 +221,7 @@ You can add an author image (logo of the contributing company) which is displaye
 
 For Partners, this image is mandatory and is validated as part of the build process. If the file is missing, the build fails with the following validationerror:
 
-```programlisting
+```
 - Issues with unique files in pack: $PACK_NAME
   Packs/$PACK_NAME/Author_image.png: [IM109] - Partners must provide a non-empty author image under the path Packs/$PACK_NAME/Author_image.png
 ```
@@ -236,7 +234,7 @@ If you are contributing to an existing pack, you can add a CONTRIBUTORS.json fil
 
 Example: CONTRIBUTORS.json file
 
-```programlisting
+```json
 [
     "Jane Doe",
     "John Smith"

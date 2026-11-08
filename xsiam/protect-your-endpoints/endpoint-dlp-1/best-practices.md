@@ -1,7 +1,5 @@
 ---
-description: >-
-  Apply Cortex XSIAM Endpoint DLP best practices to design effective
-  data-in-motion rules.
+description: Apply Endpoint DLP best practices to design effective data-in-motion rules.
 ---
 
 # Best Practices
@@ -59,7 +57,7 @@ Block files originating from the internal company portal (source) that are movin
 
 Refer to **Modules** → **Data Security** → **Data Security Issues** → **Threats**, to view the details of the alert or incident that the DLP system has flagged. The issue is raised when a user action or system event matches the conditions of the data-in-motion rule.
 
-![HITS\_DLP\_screen.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-f9f416b64ef3ba1b71298c56c6d8e8a4bf6671c5%2F00d0ec7467cf0014ca890e5e9fd45d2dccf406d0418496770168d7ef568b6a99.png?alt=media)
+![HITS\_DLP\_screen.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FJ2hUZm3dJOrAioIkq6BU%2F00d0ec7467cf0014ca890e5e9fd45d2dccf406d0418496770168d7ef568b6a99.png?alt=media\&token=ecf10f72-ac15-4300-950b-e8896ad21d65)
 
 A raised issue from DLP is an alert triggered by a DLP system. This alert indicates that someone has performed an action that violates a policy designed to protect sensitive data.
 

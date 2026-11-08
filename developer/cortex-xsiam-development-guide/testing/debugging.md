@@ -4,62 +4,60 @@ description: Cortex XSIAM debugging guidance for logs, War Room, and IDE tools.
 
 # Debugging
 
-During the development phase of integrations and scripts, debugging allows you to understand what is happening behind the scenes when your code exhibits unexpected behavior. There are a few strategies that you can implement to debug code in Cortex XSIAM, described in the following sections.
+Debug integrations and scripts to identify unexpected behavior. Use the following approaches to debug code in Cortex XSIAM.
 
 ### Printing to the War Room
 
-Seeing your statements in print is often useful when diagnosing issues. To do this, add the following to your integration/script code:
+Log messages to the War Room to help diagnose issues. Add the following code to an integration or script:
 
-```programlisting
+```python
 error_msg = "Here's your completely broken code"
 demisto.log(error_msg)
 ```
 
-This prints the statements in the War Room, for you to review. Remove the error messages when you are done debugging, so that they do not appear in the final code.
+This code prints the message in the War Room. Remove debugging messages before you finalize the code.
 
 ### Debugging using the IDE
 
-Sometimes debugging via printing or using the logs is not sufficient. In that case you might want to use the debugger and go through the code line by line or breakpoint by breakpoint. See [Debugging configurations for Python Apps in Visual Studio Code](https://code.visualstudio.com/docs/python/debugging).
+When messages and logs are insufficient, use a debugger to inspect code line by line or at breakpoints. See [Python debugging in Visual Studio Code](https://code.visualstudio.com/docs/python/debugging).
 
 {% hint style="info" %}
-**Note**
-
-We recommend using the [Visual Studio Code extension](../readme/content-development-environments/visual-studio-code-extension) when you are developing content.
+Use the [Cortex XSIAM Visual Studio Code extension](../readme/content-development-environments/visual-studio-code-extension) when developing content.
 {% endhint %}
 
 ### Python environment
 
-1. Prepare a Python environment with all the base dependencies. Follow the instructions in [Set up a local development environment](../readme/content-development-environments/set-up-a-local-development-environment).
-2. After the Python environment is prepared, [open the integration in a virtual environment](../../readme/content-development-environments/visual-studio-code-extension#UUID-d7fd8217-1650-6334-4962-493fce34f1af_section-idm461090704812003367092331445) using the Cortex XSIAM Visual Studio Code Extension in VS Code.
+1. Prepare a Python environment with the required base dependencies. Follow [Set up a local development environment](../readme/content-development-environments/set-up-a-local-development-environment).
+2. Open the integration in a virtual environment using the [Cortex XSIAM Visual Studio Code extension](../../readme/content-development-environments/visual-studio-code-extension#UUID-d7fd8217-1650-6334-4962-493fce34f1af_section-idm461090704812003367092331445).
 
 ### Using `demistomock`
 
-The content repository includes [**demistomock.py**](https://github.com/demisto/content/blob/master/Tests/demistomock/demistomock.py) file, which usually appears as the first import in an integration or script:
+The content repository includes the [`demistomock.py` file](https://github.com/demisto/content/blob/master/Tests/demistomock/demistomock.py). It usually appears as the first import in an integration or script:
 
-```programlisting
+```python
 import demistomock as demisto
 from CommonServerPython import *
 from CommonServerUserPython import *
 ```
 
-The **demistomock** module can be used to mock integration configuration, arguments and commands passed.
+Use the `demistomock` module to mock integration configuration, arguments, and commands.
 
-| Function            | Description                                                                 |
-| ------------------- | --------------------------------------------------------------------------- |
-| `demisto.params()`  | Returns the connection details inserted into the create instance in the UI. |
-| `demisto.command()` | Returns the name of the command you want to run.                            |
-| `demisto.args()`    | Returns the arguments for that command.                                     |
+| Function            | Description                                                        |
+| ------------------- | ------------------------------------------------------------------ |
+| `demisto.params()`  | Returns the connection details entered when creating the instance. |
+| `demisto.command()` | Returns the command name.                                          |
+| `demisto.args()`    | Returns the command arguments.                                     |
 
-In some cases, you might need to use other functions, and the following guidelines applies to those as well. In the `demistomock` file we can see a `params` function defined:
+Apply the same approach when you need other functions. For example, `demistomock` defines the following `params` function:
 
-```programlisting
+```python
 def params():
     return {}
 ```
 
-This is what is returned if we run the Python file. Instead, we can fill it with the connection credentials needed to connect to our instance.
+This function returns an empty dictionary when you run the Python file. Add the connection credentials needed to connect to the instance:
 
-```programlisting
+```python
 def params():
     return {
         "credentials":{
@@ -71,17 +69,17 @@ def params():
     }
 ```
 
-and now commands such as:
+Commands such as the following then retrieve those values:
 
-```programlisting
+```python
     params: dict = demisto.params()
     username = params.get('credentials').get('identifier')  # demisto
     password = params.get('credentials').get('password')  # password
     verify_certificate = not params.get('insecure', False)
 ```
 
-take their information from there.
+Retrieve their values from the mock.
 
-This is called mocking demisto.
+This process mocks `demisto`.
 
-Verify that all Cortex XSIAM functions used in the functions we are testing are mocked correctly. Now we can use the debugger from the IDE or ipdb to debug the code as we would any other simple Python file.
+Verify that every Cortex XSIAM function used by the tested functions is mocked correctly. Then use the IDE debugger or `ipdb` to debug the code as you would any Python file.

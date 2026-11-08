@@ -24,6 +24,19 @@ To understand a specific component of your AI ecosystem and identify any finding
 
 Detecting the AI security issues early is pivotal to safeguarding AI-powered applications and the sensitive data they handle. AI systems, due to their complexity, can often be opaque, making it difficult to identify vulnerabilities using traditional methods. To detect security issues in your AI ecosystem, use the **AI Security Issues** page.
 
+#### Identify inactive agents and model endpoints
+
+Agents and model endpoints that are no longer in use continue to hold entitlements and remain reachable, expanding the attack surface without delivering value. Cortex Cloud AI Security tracks invocation activity so you can find and retire them.
+
+For each agent and model endpoint, Cortex Cloud AI Security records the date it was last used and the number of times it was used in the last 30 days. Assets with no recent activity are flagged as inactive.
+
+* In the **Agents and Model Endpoints** inventories, use the **Last used** column, which shows an inactive indication for inactive assets.
+* On the asset card **Overview** tab, review the last used date and the number of times the asset was used in the last 30 days.
+* On the AI Security dashboard, use the **Top Active Agents** tab of the **AI Activity** widget to see the most frequently invoked agents.
+* GCP VERTEX\_AI\_REASONING\_ENGINE is supported.
+
+Where no activity information is available for an asset, its inactive status is shown as **Unknown** and the usage properties do not appear on the asset card.
+
 #### Secure the data for AI
 
 Securing the data utilized by AI systems is critical. Cloud AI Security helps you identify the data that is impacted by your AI ecosystem, whether it's training data, data used for RAG (Retrieval Augmented Generation) or any other related data such as prompt logs. It also classifies this data, using Cortex Cloud Data Security. Data classification across your AI ecosystem allows you to identify models that are trained on sensitive data and to prioritize all identified risks and issues based on their data impact. For example, missing guardrails on a sensitive model should be treated differently due to its context.
@@ -35,6 +48,14 @@ Cloud AI Security helps organizations discover self-managed AI models.
 Self-managed AI models refer to AI models that are deployed and operated on self-managed cloud infrastructure, rather than through cloud providers' managed services. These models are often sourced from public repositories like Hugging Face, and can lead to the proliferation of shadow AI.
 
 The growing use of AI in business workflows makes it increasingly important to manage and secure all AI models, whether deployed through managed services or self-managed infrastructures. Self-managed AI models, in particular, introduce unique risks, such as security vulnerabilities and compliance gaps. Tracking and securing these models is essential to reducing risks and ensuring that AI applications remain safe, secure, and compliant.
+
+#### Discover MCP servers
+
+Cortex Cloud AI Security discovers Model Context Protocol (MCP) servers on compute assets and in SaaS applications. MCP servers give AI agents access to tools and data outside the model. An MCP server that is unmanaged or has excessive entitlements can give an agent access to systems and data beyond its intended scope. Discovering your MCP servers lets you see this access and govern it.
+
+To review the MCP servers in your environment, click **MCP Servers** under **AI Inventory**. To investigate an MCP server, open its asset card and review the **Overview** and **AI Ecosystem** tabs. To see how MCP servers relate to agents and other assets, use **Graph Search**.
+
+MCP server discovery requires Agentless Disk Scanning (ADS) and DSPM. For more information, see [Supported services in Cortex Cloud AI Security](supported-services-in-cortex-cloud-ai-security).
 
 #### Comply with AI regulations
 

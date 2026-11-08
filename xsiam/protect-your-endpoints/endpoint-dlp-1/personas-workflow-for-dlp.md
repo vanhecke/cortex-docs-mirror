@@ -1,8 +1,8 @@
 ---
 description: >-
-  The data security administrator and data security viewer in Cortex XSIAM are
-  responsible for identifying DLP requirements for creating data-in-motion rules
-  and investigating issues and cases.
+  The data security administrator and data security viewer are responsible for
+  identifying DLP requirements for creating data-in-motion rules and
+  investigating issues and cases.
 ---
 
 # Personas workflow for DLP
@@ -15,13 +15,13 @@ The workflow outlines the responsibilities of the data security administrator an
 
 The data security administrator views and manages all data security information, including objects and data patterns.
 
-They are responsible for creating and managing [data-in-motion rules](../configure-dlp-end-to-end#create-data-in-motion-rules) and identifying and investigating DLP-type threats and attacks within an organization.
+They are responsible for creating and managing [data-in-motion rules](configure-dlp-end-to-end/create-data-in-motion-rules) and identifying and investigating DLP-type threats and attacks within an organization.
 
 **Steps**:
 
 1. Configuring Endpoint DLP Settings: Configure the settings according to your organization's needs.
 2. Configuring sensitive data definitions: Identify and classify sensitive data (Data Profiles and Data Patterns).
-3. Configuring policies: Set rules to apply for sensitive data.
+3. Configuring policies: Set rules to apply to sensitive data.
 4. Investigate: Review and analyze DLP-related issues to gather information to reduce false positives, refine policies, and improve incident response and auditing.
 5. Refine policies: Adjust DLP rules to improve accuracy, reduce false positives, and address new risks.
 

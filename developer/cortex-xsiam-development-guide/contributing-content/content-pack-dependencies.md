@@ -30,28 +30,54 @@ Fixing a dependency usually involves three stages:
 
 ### Example: Slack pack dependency on Active Directory Query
 
-![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-cf970644dd70ec31cd638e9b3c6b1ce7ee2f7f0a%2F44ba0cc2f6c3a92cbb4a16873fc7f685224b1aa38db8847d1fe9c672e2b1eef4.png?alt=media)
+{% code overflow="wrap" %}
+```json
+{
+    "MicrosoftTeams": {
+        "mandatory": false,
+        "display_name": "Microsoft Teams"
+    },
+    "Syslog": {
+        "mandatory": false,
+        "display_name": "Syslog Sender"
+    },
+    "Active_Directory_Query": {
+        "mandatory": true,
+        "display_name": "Active Directory Query"
+    },
+    "CommonTypes": {
+        "mandatory": true,
+        "display_name": "Common Types"
+    }
+}
+```
+{% endcode %}
 
-1. Understand the dependencies. We have two optional dependencies which do not cause an issue. We also have two required dependencies. The first is the **CommonTypes** content pack. This is a core pack, and does not cause an issue. The Active Directory Query content pack, however, should not be required for the Slack content pack to work.
+1. Understand the dependencies. We have two optional dependencies that do not cause an issue. We also have two required dependencies. The first is the **CommonTypes** content pack. This is a core pack and does not cause an issue. The Active Directory Query content pack, however, should not be required for the Slack content pack to work.
 2. Locate the reason for the dependency. In this case, we find that the playbook Slack - General Failed Logins v2.1 uses the command `ad-expire-password` in the **Expire Password** task.
 3. Solve the problem. In this case, we can add a condition before the **Expire Password** task, that checks if Active Directory is enabled. If not, a different path is taken and the Active Directory content pack is no longer required for the Slack content pack to work.
 4. Change the `mandatory` value to `false` in `pack_metadata.json`.
 
 ### Example: Cortex XDR Pack dependency on PortScan Pack
 
-![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-4d31b840ed95fb557adfc416fa486b0d6c75e924%2F36ec26f03a54f420523b77f77ee1169e9e2485f3c1d835452ac6eba77b3457a9.png?alt=media)
+{% code overflow="wrap" %}
+```
+"PortScan": {
+    "mandatory": true,
+    "display_name": "Port Scan"
+}
+```
+{% endcode %}
 
 1. Reviewing the content of the Cortex XDR pack shows that the `Cortex XDR Port Scan` incident type is configured to run the `Port Scan - Generic` playbook from the PortScan pack, creating a dependency. This is a bug, as the correct playbook should be `Cortex XDR - Port Scan` and not the generic port scan playbook.
-2. Change the playbook that the incident type is associated with.
+2. Change the playbook that the issue type is associated.
 3. Change the `mandatory` value to `false` in `pack_metadata.json`.
 
 {% hint style="info" %}
-**Note**
-
 You should use a conditional task to check if an integration is available when a playbook uses a task that is tied to a specific integration. The **Skip this branch if this script/playbook is unavailable** option should be used to check for sub-playbooks.
 {% endhint %}
 
-{% hint style="info" %}
+{% hint style="warning" %}
 **Important**
 
 Any content from the Core pack should not be changed to `"mandatory": false"`.

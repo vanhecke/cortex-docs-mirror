@@ -4,7 +4,7 @@ description: "A checklist of all the files you need to\_contribute\_to the Corte
 
 # File checklist
 
-Before contributing and opening a pull request, verify you prepared all the files you need to contribute to the Cortex XSIAM content repository. Note that content packs can contain multiple types of entities, such as integrations, scripts, playbooks, incident types, and incident fields.
+Before contributing and opening a pull request, verify that you have prepared all the files you need to contribute to the Cortex XSIAM content repository. Note that content packs can contain multiple types of entities, such as integrations, scripts, playbooks, incident types, and incident fields.
 
 ### Content pack checklist
 
@@ -16,14 +16,12 @@ All content packs must include the following:
 If you are updating an existing content pack, the content pack must include [release notes](../documentation/content-pack-release-notes). For example, `Packs/YourPackName/ReleaseNotes/1_0_1.md`.
 
 {% hint style="info" %}
-### Note
-
 Use PascalCase (e.g. YourPackName) for the name of the pack, its directories and its entities (integrations, scripts, playbooks, etc.) For reference, view the tree of the [Hello World](https://github.com/demisto/content/tree/master/Packs/HelloWorld) pack on GitHub.
 {% endhint %}
 
 ### How do I create these files?
 
-To create a new content pack directory tree and structure, you should use the [demisto-sdk init command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/init) , as described in the tutorial for [setting up your development environment](../readme/content-development-environments/set-up-a-local-development-environment).
+To create a new content pack directory tree and structure, you should use the [demisto-sdk init command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/init), as described in the tutorial for [setting up your development environment](../readme/content-development-environments/set-up-a-local-development-environment).
 
 Integrations and scripts should be written with your favorite IDE.
 
@@ -43,12 +41,10 @@ If your pack contains an integration, the integration directory must contain the
 | Command Examples                                             | <p><code>Packs/YourPackName/Integrations/YourIntegrationName/command_examples</code></p><p>Required to <a href="../documentation/readme-files-for-content-entities">autogenerate</a> the documentation.</p>                                                                                                                                                                                                                 |
 | Unit Tests                                                   | <p><code>Packs/YourPackName/Integrations/YourIntegrationName/YourIntegrationName_test.py</code></p><p>This file must be included to automatically <a href="../testing/unit-testing">test</a> the code during the review phase. Although we encourage extensive testing, we do not enforce testing each and every function in the code. We recommend you focus on the most important functions and the helper functions.</p> |
 | Unit Tests Data                                              | <p><code>Packs/YourPackName/Integrations/YourIntegrationName/test_data/*.json</code></p><p>Contains example responses from your product API, to be used in <a href="../testing/unit-testing">unit tests</a>. See <a href="https://github.com/demisto/content/tree/master/Packs/HelloWorld/Integrations/HelloWorld/test_data">examples</a> from Hello World.</p>                                                             |
-| Custom Alert Types, Fields, Classifiers, Mappers and Layouts | If your integration has the ability to fetch alerts, you usually need to provide custom alert types and related entities. You should plan for this during the design phase, and speak with your Palo Alto Networks Alliance contact person if you have any questions.                                                                                                                                                       |
+| Custom Issue Types, Fields, Classifiers, Mappers and Layouts | If your integration has the ability to fetch Issues, you usually need to provide custom alert types and related entities. You should plan for this during the design phase and speak with your Palo Alto Networks Alliance contact person if you have any questions.                                                                                                                                                        |
 
 {% hint style="info" %}
-### Note
-
-If you use PowerShell instead of Python, the code files extension will be .ps1 instead of .py.
+If you use PowerShell instead of Python, the code file extension will be .ps1 instead of .py.
 {% endhint %}
 
 ### Playbooks
@@ -60,31 +56,29 @@ If you use PowerShell instead of Python, the code files extension will be .ps1 i
 | Image    | <p><code>Packs/YourPackName/doc_files/YourPlaybookName.png</code></p><p>Image of the playbook as exported from the Cortex XSIAM UI. Its link should be added to the <a href="../documentation/readme-files-for-content-entities">README file</a>.</p> |
 
 {% hint style="info" %}
-### Note
-
 The playbook README file must be updated with the correct image link after the pull request is opened, as explained in [README files for content entities](../documentation/readme-files-for-content-entities).
 {% endhint %}
 
-### Incident or indicator fields
+### Issue or indicator fields
 
-If your pack contains at least one custom incident or indicator field, it must contain a incident field or indicator field JSON file. For example, `Packs/YourPackName/IncidentTypes/YourIncidentTypeName.json` or `Packs/YourPackName/IndicatorType/YourIndicatorTypeName.json`. If the file is exported directly from the Cortex XSIAM UI, it must be formatted with `demisto-sdk format`.
+If your pack contains at least one custom incident or indicator field, it must contain an issue field or indicator field JSON file. For example, `Packs/YourPackName/IssueTypes/YourIssueTypeName.json` or `Packs/YourPackName/IndicatorType/YourIndicatorTypeName.json`. If the file is exported directly from the Cortex XSIAM UI, it must be formatted with `demisto-sdk format`.
 
-### Incident or indicator types
+### Issue or indicator types
 
-If your pack contains at least one custom incident or indicator type, it must contain a incident type or indicator type JSON file. For example, `Packs/YourPackName/IncidentFields/YourIncidentFieldName.json` or `Packs/YourPackName/IndicatorFields/YourIndicatorFieldName.json`. If the file is exported directly from the Cortex XSIAM UI, it must be formatted with `demisto-sdk format`.
+If your pack contains at least one custom incident or indicator type, it must contain an issue type or indicator type JSON file. For example, `Packs/YourPackName/IssueFields/YourIssueFieldName.json` or `Packs/YourPackName/IndicatorFields/YourIndicatorFieldName.json`. If the file is exported directly from the Cortex XSIAM tenant, it must be formatted with `demisto-sdk format`.
 
-If you have a custom incident or indicator type, in most situations you also need to include corresponding classifiers, mappers and layouts.
+If you have a custom incident or indicator type, in most situations you also need to include corresponding classifiers, mappers, and layouts.
 
 ### Classifiers and mappers
 
 | File       | Sample Path and Description                                                                                                                                                                                                        |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Classifier | <p><code>Packs/YourPackName/Classifiers/classifier-YourIntegrationName.json</code></p><p>If the file is exported directly from the Cortex XSIAM UI, it must be formatted with <code>demisto-sdk format</code>.</p>                 |
+| Classifier | <p><code>Packs/YourPackName/Classifiers/classifier-YourIntegrationName.json</code></p><p>If the file is exported directly from the Cortex XSIAM tenant, it must be formatted with <code>demisto-sdk format</code>.</p>             |
 | Mapper     | <p><code>Packs/YourPackName/Classifiers/classifier-mapper-incoming-YourIntegrationName.json</code></p><p>If the file is exported directly from the Cortex XSIAM UI, it must be formatted with <code>demisto-sdk format</code>.</p> |
 
-### Incident or indicator layouts
+### Issue or indicator layouts
 
-If your pack contains at least one custom incident or indicator layout, it must contain a incident layout or indicator layout JSON file. For example, `Packs/YourPackName/Layouts/layoutscontainer-YourIncidentTypeName.json.` If the file is exported directly from the Cortex XSIAM UI, it must be formatted with `demisto-sdk format`.
+If your pack contains at least one custom incident or indicator layout, it must contain an issue layout or indicator layout JSON file. For example, `Packs/YourPackName/Layouts/layoutscontainer-YourIssueTypeName.json.` If the file is exported directly from the Cortex XSIAM tenant, it must be formatted with `demisto-sdk format`.
 
 ### Scripts
 
@@ -99,14 +93,10 @@ If your content pack contains at least one automation script, the scripts direct
 | Unit Tests Data | <p><code>Packs/YourPackName/Scripts/YourScriptName/test_data/*.json</code></p><p>Contains example responses from your product API, to be used in <a href="../testing/unit-testing">unit tests</a>.</p>              |
 
 {% hint style="info" %}
-### Note
-
-If you use PowerShell instead of Python, the code files extension will be .ps1 instead of .py.
+If you use PowerShell instead of Python, the code file extension will be .ps1 instead of .py.
 {% endhint %}
 
 {% hint style="info" %}
-### Note
-
 If your pack contains both integrations and scripts, you can use a single test playbook to test both.
 {% endhint %}
 

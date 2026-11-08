@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2337,
+  "page_count": 2345,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -9304,6 +9304,18 @@
                   "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/true-file-type-detection",
                   "type": "document",
                   "children": []
+                },
+                {
+                  "title": "File share channel",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-share-channel",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "File retrieval for Block and Report issues",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-block-and-report-issues",
+                  "type": "document",
+                  "children": []
                 }
               ]
             },
@@ -9323,19 +9335,56 @@
               "title": "Configure DLP end-to-end",
               "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end",
               "type": "document",
-              "children": []
-            },
-            {
-              "title": "DLP status in all endpoints",
-              "path": "protect-your-endpoints/endpoint-dlp-1/dlp-status-in-all-endpoints",
-              "type": "document",
-              "children": []
-            },
-            {
-              "title": "Cortex DLP threat detection and issues",
-              "path": "protect-your-endpoints/endpoint-dlp-1/cortex-dlp-threat-detection-and-issues",
-              "type": "document",
-              "children": []
+              "children": [
+                {
+                  "title": "Configure endpoint DLP settings",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/configure-endpoint-dlp-settings",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Install the DLP browser extension on your endpoint",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/install-the-dlp-browser-extension-on-your-endpoint",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Create endpoint applications",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-endpoint-applications",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Create endpoint application groups",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-endpoint-application-groups",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Create data-in-motion rules",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-data-in-motion-rules",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "DLP status in all endpoints",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/dlp-status-in-all-endpoints",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Cortex DLP threat detection and issues",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/cortex-dlp-threat-detection-and-issues",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Endpoint DLP dashboard",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/endpoint-dlp-dashboard",
+                  "type": "document",
+                  "children": []
+                }
+              ]
             }
           ]
         }

@@ -13,8 +13,6 @@ demisto-sdk update-release-notes -i Packs/PACK_NAME -u [major|minor|revision]
 ```
 
 {% hint style="info" %}
-**Note**
-
 Changes that have not been committed are not detected automatically by the `update-release-notes` command.
 {% endhint %}
 
@@ -64,17 +62,17 @@ For example, if changes are detected in the Cortex XDR pack for the items `Incid
 
 ### Use Markdown formatting in release notes
 
-For single line RNs, follow this format:
+For single-line RNs, follow this format:
 
-```programlisting
+```markdown
 #### Integrations
 ##### Cortex XDR - IR
 Release note here.
 ```
 
-For single line RNs with a nested list, follow this format:
+For single-line RNs with a nested list, follow this format:
 
-```programlisting
+```markdown
 #### Integrations
 ##### Cortex XDR - IR
 Release note here.
@@ -84,7 +82,7 @@ Release note here.
 
 For multiline RNs, follow this format:
 
-```programlisting
+```md
 #### Integrations
 ##### Cortex XDR - IR
   - Release note 1 here.
@@ -94,7 +92,7 @@ For multiline RNs, follow this format:
 
 For multiline RNs with nested content, follow this format:
 
-```programlisting
+```markdown
 #### Integrations
 ##### Cortex XDR - IR
   - Release note 1 here.
@@ -119,8 +117,8 @@ Log the following in the corresponding release notes file:
 
 #### Content pack release note writing guidelines
 
-* Release notes should be simple, informative, and clearly written. Consider the impact of changes on the user and what they need to know about this version. A poorly written release note with inadequate information can lead to a Customer Support ticket. For example, instead of writing `Added a timeout parameter`, we recommend adding additional detail explaining the new parameter, such as `Added a timeout parameter, that enables you to define the amount of time (in minutes) that the integration tries to execute commands before it throws an error`.
-* Single line release notes do not need a bullet point.
+* Release notes should be simple, informative, and clearly written. Consider the impact of changes on the user and what they need to know about this version. Poorly written release notes with inadequate information can lead to a Customer Support ticket. For example, instead of writing `Added a timeout parameter`we recommend adding additional detail explaining the new parameter, such as `Added a timeout parameter, that enables you to define the amount of time (in minutes) that the integration tries to execute commands before it throws an error`.
+* Single-line release notes do not need a bullet point.
 *   Release notes must start with one of the following prefixes:
 
     * Added support for
@@ -145,13 +143,13 @@ Log the following in the corresponding release notes file:
 
 * Command names should be wrapped with three stars - \*\*\*command\_name\*\*\*
 * Content pack names, integrations, scripts, playbooks, and other content entities (incident fields, dashboards, etc.) should be wrapped with two stars - \*\*entity\_name\*\*
-* Parameters, arguments, functions, and outputs names should be wrapped with one star - \*parameter\_name\*
+* Parameters, arguments, functions, and output names should be wrapped with one star - \*parameter\_name\*
 
 #### Content pack release note examples
 
 **Enhancement release note example**
 
-````
+````markdown
 ```programlisting
 - **MISP V2**  
 You can now filter an event by attribute data fields.
@@ -169,7 +167,7 @@ Added 3 commands:
 
 **Bug fix release note example**
 
-````
+````markdown
 ```programlisting
 - **Slack v2**  
     - Fixed an issue where mirrored investigations contained mismatched user names.
@@ -188,7 +186,7 @@ Improved implementation of the default value for the *fetch_time* parameter.
 
 **Docker update release note example**
 
-````
+````markdown
 ```programlisting
 - Updated the Docker image to: *demisto/python3:3.9.1.15759*.
 ```
@@ -196,7 +194,7 @@ Improved implementation of the default value for the *fetch_time* parameter.
 
 **General change release note example**
 
-````
+````markdown
 <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>Use this type only if the change has no clear or visible impact on the user.</p></div>
 
 ```programlisting
@@ -210,7 +208,7 @@ Release notes must contain all changed items included in the generated file. Val
 
 However, you may encounter a scenario where certain changes are not necessary to document in the release notes. In this case, to pass validation, comment out the entries using the following syntax:
 
-```programlisting
+```markdown
 <!--
 #### Integrations
 ##### Cortex XDR - IR
@@ -224,7 +222,7 @@ demisto-sdk includes the [doc-review](https://app.gitbook.com/s/nozw5MT5S8KZD2eF
 
 ### Create release notes for breaking changes
 
-In some cases, a new version is introduced which breaks backward compatibility. You can mark a new version as a breaking changes version. Marking a version as a breaking changes version provides the user with an alert before installation.
+In some cases, a new version breaks backward compatibility. You can mark a new version as a breaking changes version. Marking a version as a breaking changes version provides the user with an alert before installation.
 
 To mark a new version as a breaking changes version, run the `demisto-sdk update-release-notes` command with the `-bc` flag. For example:
 
@@ -239,7 +237,7 @@ The configuration JSON file is generated with the following fields:
 * `breakingChanges`: Indicates whether the version has breaking changes or not, is created with `true` value when using the `-bc` flag.
 *   `breakingChangesNotes`: Contains the text to be displayed to the customer before installation. If `breakingChangesNotes` is not specified, the default is to present the entire release notes text to the user prior to the content pack installation. The field can be in Markdown format. For example, to add a list of changes:
 
-    ```programlisting
+    ```markdown
     {
         "breakingChanges": true,
         "breakingChangesNotes": "<ul><li>The `ip` command returns a list/array of IPs in the `HelloWorld.IP` context path (instead of a single IP).</li><li>The `ip` command context output paths `HelloWorld.IP.Objects`, `HelloWorld.IP.Names` were stripped of the leading whitespace (e.g. `HelloWorld.IP. Objects` -> `HelloWorld.IP.Objects`).</li><li>The `ip` command will now return a maximum of 50 results.</li></ul>Make sure to check and update any Playbooks/Scripts that use the above context paths."
@@ -254,7 +252,7 @@ Remove the `%%UPDATE_RN%%` from the generated file and leave the other generated
 
 #### `update-release-notes` does not find changes
 
-First check you have committed your files. Then verify that the type of file you changed requires a release notes entry. TestPlaybooks, Images, READMEs, and TestData do not require release notes.
+First check that you have committed your files. Then verify that the type of file you changed requires a release notes entry. TestPlaybooks, Images, READMEs, and TestData do not require release notes.
 
 #### Completed release notes fail validation
 

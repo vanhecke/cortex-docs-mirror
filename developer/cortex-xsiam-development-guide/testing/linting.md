@@ -4,19 +4,17 @@ description: Cortex XSIAM guidance for linting content and finding code issues.
 
 # Linting
 
-As part of the build process, we run linters to catch common programming errors, stylistic errors, and possible security issues. Linters are run only when working with the package (directory) structure.
+The build process runs linters to detect common programming, style, and security issues. Linters run only with the package directory structure.
 
-All linters are run via the [pre-commit](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/pre-commit) command.
+Run all linters with the [pre-commit](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/pre-commit) command.
 
 {% hint style="info" %}
-**Note**
-
-This script is also used to run pytest. See: [Unit Testing](unit-testing)
+This script also runs pytest. See [Unit Testing](unit-testing).
 {% endhint %}
 
 An example of the result from running pre-commit checks on the HelloWorld package:
 
-```programlisting
+```
 Running pre-commit using template /Users/sfainberg/dev/demisto/content/.pre-commit-config_template.yaml
 Running pre-commit with Python 3.11 on:
 Packs/HelloWorld/Integrations/HelloWorld/HelloWorld.py
@@ -56,37 +54,37 @@ coverage-pytest-analyze..................................................Passed
 
 ### Flake8
 
-[Flake8](https://flake8.pycqa.org/en/latest/) is a basic linter. It can be run without having all the dependencies available and will catch common errors. We also use this linter to enforce the standard python pep8 formatting style. On rare occasions you may encounter a need to disable an error/warning returned from this linter. To disable, add an inline comment on the line where you want to disable the error:
+[Flake8](https://flake8.pycqa.org/en/latest/) is a basic linter that runs without all dependencies and detects common errors. It also enforces the standard Python PEP 8 formatting style. In rare cases, disable an error or warning by adding an inline comment on the affected line:
 
-```programlisting
+```python
 #  noqa: <error-id>
 ```
 
 For example:
 
-```programlisting
+```python
 example = lambda: 'example'  # noqa: E731
 ```
 
-When adding an inline comment always also include the error code you are disabling for. If there are other errors on the same line they will be reported. For more information, see [In-line Ignoring Errors](https://flake8.pycqa.org/en/latest/user/violations.html#in-line-ignoring-errors).
+Always include the disabled error code in an inline comment. Other errors on the same line are still reported. For more information, see [In-line Ignoring Errors](https://flake8.pycqa.org/en/latest/user/violations.html#in-line-ignoring-errors).
 
 ### Pylint
 
-[Pylint](https://pypi.org/project/pylint/) is similar to flake8 but is able to catch additional errors. We run this linter with error reporting only. It requires access to dependent modules and thus we run it within a Docker image similar with all dependencies (similar to how we run pytest unit tests). On rare occasions you may encounter a need to disable an error/warning returned from this linter. Disable by adding an inline comment on the line where you want to disable the error:
+[Pylint](https://pypi.org/project/pylint/) is similar to Flake8 but detects additional errors. It runs with error reporting only. Pylint requires dependent modules, so it runs in a Docker image with all dependencies, like pytest unit tests. In rare cases, disable an error or warning by adding an inline comment on the affected line:
 
-```programlisting
+```python
 # pylint: disable=<error-name>
 ```
 
 For example:
 
-```programlisting
+```python
 a, b = ... # pylint: disable=unbalanced-tuple-unpacking
 ```
 
-You can also disable and then enable a block of code. For example (taken from `CommonServerPython.py`):
+You can also disable and enable an entire code block. For example, `CommonServerPython.py` includes:
 
-```programlisting
+```python
 # pylint: disable=undefined-variable
 if IS_PY3:
     STRING_TYPES = (str, bytes)  # type: ignore
@@ -98,36 +96,34 @@ else:
 ```
 
 {% hint style="info" %}
-**Note**
-
-Pylint can take both the error name and error code when doing inline comment disables. We recommend using the name, which is clearer to understand.
+Pylint accepts the error name and error code in inline disable comments. Use the error name because it is easier to understand.
 {% endhint %}
 
 For more information, see [messages control](https://pylint.readthedocs.io/en/latest/user_guide/messages/message_control.html).
 
-For classes that generate members dynamically (such as goolgeapi classes) pylint generates multiple `no-member` errors as it can't detect the members of the class. In this case, we recommend adding a `.pylintrc` file which includes the following:
+For classes that generate members dynamically, such as Google API classes, Pylint can generate multiple `no-member` errors because it cannot detect the class members. Add a `.pylintrc` file with the following configuration:
 
-```programlisting
+```ini
 [TYPECHECK]
 
 ignored-classes=<Class Name List>
 ```
 
-For an example of ignored-classes, see [here](https://github.com/demisto/content/blob/fe2bd5cddc6e521e08ef65fcd456a4214f8c4d93/Integrations/Gmail/.pylintrc).
+For an example, see the [Gmail `.pylintrc` file](https://github.com/demisto/content/blob/fe2bd5cddc6e521e08ef65fcd456a4214f8c4d93/Integrations/Gmail/.pylintrc).
 
 ### mypy
 
-[mypy](https://mypy-lang.org/) uses type annotations to check code for common errors. It contains type information for many popular libraries (via typeshed project). Additionally, it allows you to define type annotations for your own functions and data structures. Type annotations are fully supported as a language feature in Python 3.6 and above. In earlier versions, type annotations are provided via the use of comments.
+[mypy](https://mypy-lang.org/) uses type annotations to detect common code errors. It includes type information for many popular libraries through the typeshed project. You can also define annotations for your own functions and data structures. Python 3.6 and later support type annotations as a language feature. Earlier versions use comments for type annotations.
 
-We run mypy in a relatively aggressive mode, and it also type checks functions which don't contain type definitions. In some cases, this may cause additional errors. You can ignore errors, if needed, with an inline comment:
+mypy runs in a relatively aggressive mode and checks functions without type definitions. This can cause additional errors. If needed, ignore an error with an inline comment:
 
-```programlisting
+```python
 # type: ignore[<error-name>]
 ```
 
 For example:
 
-```programlisting
+```python
 a = 1
 b = "2"
 a = b  # type: ignore[assignment]
@@ -136,52 +132,50 @@ a = b  # type: ignore[assignment]
 {% hint style="info" %}
 **Note**
 
-Mypy introduced the ignore\[\<error-name>] syntax in version 0.730. See [Error code docs](https://mypy.readthedocs.io/en/latest/error_codes.html). You might also see in the code ignores such as `type: ignore` without the `error-name`. This is usually from older code written before the support for `error-name` ignores. We do not recommend using this ignore style as it ignores all errors and increases the risk of ignoring unexpected serious errors.
+mypy introduced the `ignore[<error-name>]` syntax in version 0.730. See [Error code docs](https://mypy.readthedocs.io/en/latest/error_codes.html). Older code can contain `type: ignore` without an error name. Do not use this style because it ignores all errors, including unexpected serious errors.
 {% endhint %}
 
-If you receive a `Need type annotation error`, we recommend defining the type of the variable which is missing type annotation, instead of adding an `ignore` comment. This error is usually received when an empty dict or list is defined and mypy can not infer the type of the object. In this case, it is better to define the type as **dict** or **list**:
+If you receive a `Need type annotation` error, define the missing variable type instead of adding an `ignore` comment. This usually occurs when mypy cannot infer the type of an empty dictionary or list. Define the type as `dict` or `list`:
 
-```programlisting
+```python
 my_list: list = []
 ```
 
-If you know the type that the list will hold, use the type constructor `list` that can specify also what type it holds. For example a list that we know that will hold strings:
+If you know the list item type, specify it with the `list` type constructor. For example, use the following for a list of strings:
 
-```programlisting
+```python
 my_list: list[str] = []
 ```
 
 {% hint style="info" %}
-**Note**
-
-When using type besides `list`, `dict`, `str`, `int`, `tuple`, you need to import the type from the `typing` module.
+Import types other than `list`, `dict`, `str`, `int`, and `tuple` from the `typing` module.
 {% endhint %}
 
 Read more about [mypy](https://mypy.readthedocs.io/en/latest/index.html).
 
 ### Bandit
 
-[Bandit](https://github.com/PyCQA/bandit) is a tool designed to find common security issues in Python code.
+[Bandit](https://github.com/PyCQA/bandit) detects common security issues in Python code.
 
-We run bandit with a confidence level of HIGH. In the rare case that it reports a false positive, you can exclude the code by adding a comment: `# nosec`. For more information, see: [https://github.com/PyCQA/bandit#exclusions](https://github.com/PyCQA/bandit#exclusions).
+Bandit runs with a `HIGH` confidence level. If it reports a false positive, exclude the code with the `# nosec` comment. For more information, see [Bandit exclusions](https://github.com/PyCQA/bandit#exclusions).
 
 ### XSOAR linter
 
-This is a custom linter, based on pylint, whose main purpose is to catch errors regarding Cortex XSIAM code standards. The linter is activated using the pylint load plugins ability. We run this linter only with custom Cortex XSIAM error and warning messages (all other messages are disabled). On rare occasions, you may encounter a scenario in which you need to disable an error or warning message from being returned by the XSOAR linter. To do this add an inline comment, as shown below, on the line where you want to disable the error:
+The XSOAR linter is a custom linter based on Pylint. It detects violations of Cortex XSIAM code standards. The linter uses the Pylint plug-in loading capability and reports only custom Cortex XSIAM errors and warnings. In rare cases, disable an error or warning with an inline comment on the affected line:
 
-```programlisting
+```python
 # pylint: disable=<error-name>
 ```
 
 For example:
 
-```programlisting
+```python
 print('Success!') # pylint: disable=print-exists
 ```
 
-You can also disable and then enable a block of code. The following example is taken from `CommonServerPython.py`:
+You can also disable and enable an entire code block. The following example is from `CommonServerPython.py`:
 
-```programlisting
+```python
 # pylint: disable=sys-exit-exists
 if IS_PY3:
     pass
@@ -191,7 +185,5 @@ else:
 ```
 
 {% hint style="info" %}
-**Note**
-
-Pylint can take both the error name and error code when using an inline comment disable message. We recommend using the error name instead of the error code, as it is easier to understand.
+Pylint accepts the error name and error code in inline disable comments. Use the error name because it is easier to understand.
 {% endhint %}

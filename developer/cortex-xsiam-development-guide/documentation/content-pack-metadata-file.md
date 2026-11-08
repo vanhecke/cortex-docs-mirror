@@ -12,13 +12,13 @@ When displayed in Marketplace, content packs contain the following documentation
 
     Example: Content pack card
 
-    ![xsiam-content-pack-description-card.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-fca5a386db500edb835859878f981ac591187be4%2F4709bbe07180456aafa575e3364e0aec4f936eb2e22fa3ea375e7fac8177029a.png?alt=media)
+    ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-fca5a386db500edb835859878f981ac591187be4%2F4709bbe07180456aafa575e3364e0aec4f936eb2e22fa3ea375e7fac8177029a.png?alt=media)
 
     Example: **Details** tab with Description and README
 
-    ![xsiam-content-pack-description-and-readme.png](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-aea57edbcace1a4a8b8784f8a437176f2edbe7e8%2F1394fef6aebb542b8be27a544f0a220dbb67753a6cacf3b58987d6724974f238.png?alt=media)
+    ![](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-aea57edbcace1a4a8b8784f8a437176f2edbe7e8%2F1394fef6aebb542b8be27a544f0a220dbb67753a6cacf3b58987d6724974f238.png?alt=media)
 * **Videos**: Displayed in the main display area and in the middle of the **Details** tab.
-* **README**: The content pack README file, if it exists, is displayed in the main display area and in the bottom of the **Details** tab.
+* **README**: The content pack README file, if it exists, is displayed in the main display area and at the bottom of the **Details** tab.
 
 ### Write a Marketplace content pack description
 

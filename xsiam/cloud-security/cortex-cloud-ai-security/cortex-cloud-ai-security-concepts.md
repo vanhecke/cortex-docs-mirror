@@ -56,6 +56,21 @@ A weather plugin integrated with an AI chatbot that allows the chatbot to fetch 
 
 <details>
 
+<summary>MCP server</summary>
+
+A Model Context Protocol (MCP) server exposes tools, data sources, and capabilities to AI agents through a standardized interface. Agents call an MCP server to retrieve context or invoke actions outside the model itself. Because an MCP server sits between an agent and the systems it reaches, it is a control point for what an agent can access, and an entry point for risks such as excessive entitlements or unvetted third-party tools.
+
+\
+Examples
+
+An MCP server registered in Google Agent Registry that exposes an internal ticketing API to a managed agent.
+
+A self-hosted MCP server running as a container on a Kubernetes workload, discovered on a compute asset.
+
+</details>
+
+<details>
+
 <summary>Training datasets</summary>
 
 Training is a fundamental stage in the AI development process where the model learns to perform its tasks by processing large amounts of data. During this phase, the model is exposed to various examples and adjusts its internal parameters to minimize errors in predictions or classifications. The dataset is an integral part of the process, with the insights learned by the model influenced by the training data.

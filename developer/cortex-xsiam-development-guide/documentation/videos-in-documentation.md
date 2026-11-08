@@ -16,7 +16,7 @@ All videos should be included with absolute URLs. To obtain a URL to a video fro
 
 Include the video using the HTML `<video>` tag, such as:
 
-```programlisting
+```html
 <video controls>
     <source src="https://github.com/demisto/content-assets/raw/7982404664dc68c2035b7c701d093ec026628802/Assets/FeedJSON/Json_generic_feed_demo.mp4"
             type="video/mp4"/>
@@ -25,14 +25,12 @@ Include the video using the HTML `<video>` tag, such as:
 ```
 
 {% hint style="info" %}
-**Note**
-
-GitHub markdown preview does not display the video (it shows the `browser not supported` message). The xsoar.pan.dev site does display the video properly. You can see [an example](https://xsoar.pan.dev/docs/reference/integrations/json-feed#demo-video) video in the JSON Feed integration documentation.
+GitHub Markdown preview does not display the video (it shows the `browser not supported` message). The xsoar.pan.dev site does display the video properly. You can see [an example](https://xsoar.pan.dev/docs/reference/integrations/json-feed#demo-video) video in the JSON Feed integration documentation.
 {% endhint %}
 
 ### Add documentation videos larger than 50 MB with Git LFS
 
-For files larger than 50MB, we require using [git-lfs](https://git-lfs.com/) to add these files to the content repo. See the [GIT LFS Tutorial](https://github.com/git-lfs/git-lfs/wiki/Tutorial) at the GithHub site for more details.
+For files larger than 50MB, we require using [git-lfs](https://git-lfs.com/) to add these files to the content repo. See the [GIT LFS Tutorial](https://github.com/git-lfs/git-lfs/wiki/Tutorial) on the GitHub site for more details.
 
 To add a large file:
 
@@ -48,7 +46,7 @@ To add a large file:
 
 ### Embed externally hosted documentation videos from YouTube
 
-You can also embed videos from external services such as YouTube via an iframe. From the external service choose to share the video and choose the **Embed** option. Then choose to **Copy** the embed snippet.
+To embed an externally hosted video, such as a YouTube video, use an iframe. In the external service, select **Share**, then **Embed**, and then **Copy** to copy the embed snippet.
 
 Share Dialog
 
@@ -60,7 +58,7 @@ Embed Dialog
 
 Paste the embed snippet in the README file. Change the `allowfullscreen` option to include `allowfullscreen="true"`. For example:
 
-```programlisting
+```html
 <iframe width="560" height="315" src="https://www.YouTube.com/embed/s9lRtJltTGI" frameborder="0" 
 allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
 allowfullscreen="true"></iframe>

@@ -16,5 +16,4 @@ Use these topics to plan, configure, monitor, and investigate Endpoint DLP:
 * [personas-workflow-for-dlp](endpoint-dlp-1/personas-workflow-for-dlp "mention")
 * [best-practices](endpoint-dlp-1/best-practices "mention")
 * [configure-dlp-end-to-end](endpoint-dlp-1/configure-dlp-end-to-end "mention")
-* [dlp-status-in-all-endpoints](endpoint-dlp-1/dlp-status-in-all-endpoints "mention")
-* [cortex-dlp-threat-detection-and-issues](endpoint-dlp-1/cortex-dlp-threat-detection-and-issues "mention")
+
