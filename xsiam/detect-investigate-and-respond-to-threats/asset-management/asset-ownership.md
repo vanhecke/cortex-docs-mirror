@@ -35,7 +35,7 @@ Cortex XSIAM reads the tags on each asset when it ingests or updates the asset, 
 These rules apply to ownership tags:
 
 * **Case-sensitive keys:** Tag keys must match exactly. Owners are not derived from keys such as **Owner** or **OWNED\_BY**.
-* **Multiple owners in one tag:** Tag values are split at each comma and a separate owner is created for each part. Leading and trailing spaces are removed and empty parts are ignored.&#x20;
+* **Multiple owners in one tag:** Tag values are split at each comma and a separate owner is created for each part. Leading and trailing spaces are removed and empty parts are ignored.
 * **Any value:** Tag values are not validated. An owner can be a person's name, a team name, or an email address.
 * **No duplicates:** Each owner is listed one time, even if the same name appears in more than one tag or data source. Owner names are case-sensitive, so **Alice** and **alice** are two different owners.
 * **Tag removal:** When a data source reports the asset without its ownership tags, owners that came from that source are removed. Owners from other sources stay on the asset.

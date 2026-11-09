@@ -132,7 +132,7 @@ The package is created and ready to be deployed.
 
 </details>
 
-4. On the **Parameters** step, define the settings for the package type, and then click **Next**.&#x20;
+4. On the **Parameters** step, define the settings for the package type, and then click **Next**.
    1. For a **Standalone** package:
       1. Select the **Platform**.
       2.  If **Agent Type** is shown, select the agent type. The default is **Standard**. The options depend on the platform and your license:

@@ -34,4 +34,4 @@ The Cortex agent keeps backup copies for up to 186 days, with a maximum of 50 ve
 * If saving the backup copy fails and the original file later changes, the file can't be retrieved.
 {% endhint %}
 
-For more information about DLP issues, see [Cortex DLP threat detection and issues](../configure-dlp-end-to-end/cortex-dlp-threat-detection-and-issues).
+For more information about DLP issues, see [DLP issues](../configure-dlp-end-to-end/cortex-dlp-threat-detection-and-issues).

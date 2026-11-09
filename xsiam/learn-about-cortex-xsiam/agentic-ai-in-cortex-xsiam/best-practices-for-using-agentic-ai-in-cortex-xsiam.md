@@ -198,7 +198,7 @@ For more information, see [Agentic Response (preview)](https://cortex-docs.paloa
 * **Share knowledge only with the agents that need it.** Monitor your tenant's source limit in the Knowledge Center.
 * **Check the sources.** Agent responses include references that show which knowledge was used.
 
-For more information, see [Bring your own knowledge](../../configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/bring-your-own-knowledge).
+For more information, see [Bring your own knowledge](../../configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/manage-knowledge-sources-preview).
 
 ## Extend agents with MCP integrations
 

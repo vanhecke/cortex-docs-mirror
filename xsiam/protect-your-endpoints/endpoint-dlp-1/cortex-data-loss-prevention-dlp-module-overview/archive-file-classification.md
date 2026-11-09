@@ -1,7 +1,7 @@
 ---
 description: >-
-  Learn how Cortex Data Loss Prevention in Cortex XSIAM inspects archive files
-  and applies data-in-motion rules to protect sensitive data.
+  Learn how Cortex Data Loss Prevention in Cortex inspects archive files and
+  applies data-in-motion rules to protect sensitive data.
 ---
 
 # Archive file classification
@@ -14,7 +14,7 @@ Archive file classification allows DLP to inspect the contents of archive files 
 
 #### **How it works**
 
-* **Archive-Level Enforcement**: DLP evaluates the archive as a single entity. If any supported file within the archive matches a data profile in a data-in-motion rule, the rule's designated action (**Block**, **Report**, or **Allow**) is applied to the entire archive. Files inside the archive are not enforced individually.
+* **Archive-Level Enforcement**: DLP evaluates the archive as a single entity. If any supported file within the archive matches a data profile in a data-in-motion rule, the rule's designated action (**Block**, **Report**, or **Allow**) is applied to the entire archive. DLP does not enforce files inside the archive individually.
 * **Deep Inspection**: DLP inspects nested archives up to 50 levels deep. There is no limit on folder depth within the archive.
 * **Unsupported Files**: Any files inside the archive that are not supported for classification are safely skipped and do not impact the overall result.
 
@@ -25,7 +25,7 @@ Archive file classification supports common archive formats that vary between op
 {% hint style="info" %}
 **Note**:
 
-Archive inspection is subject to standard file size constraints. The total archive size must remain within the maximum supported file size detailed in the Agent-side limitations.
+Archive inspection is subject to standard file size constraints. The total archive size must remain within the maximum supported file size detailed in the [Agent limitations](..#agent-limitations).
 {% endhint %}
 
 #### **Partial classification**

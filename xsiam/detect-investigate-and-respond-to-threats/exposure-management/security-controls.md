@@ -64,7 +64,7 @@ The Compensating Control Effectiveness status for XDR is determined by matching 
 
 | Effectiveness Value                        | Determination Logic                                                                                                                  |
 | ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
-| EFFECTIVE                                  | The agent is deployed, the required module  is **Enabled**, and it is configured to **Prevent/Block** the threat .                   |
+| EFFECTIVE                                  | The agent is deployed, the required module is **Enabled**, and it is configured to **Prevent/Block** the threat .                    |
 | PARTIALLY\_EFFECTIVE                       | The agent is deployed and the module is active, but it may only be in **Report/Alert** mode, or some sub-capabilities are disabled . |
 | EFFECTIVE\_REQUIRES\_CONFIGURATION\_UPDATE | The agent and module are present, but the feature is currently **Disabled** or not configured to block the specific vulnerability .  |
 | EFFECTIVE\_REQUIRES\_CONTENT\_UPDATE       | The agent requires a **newer content version** or signature update to effectively mitigate the identified CVE .                      |

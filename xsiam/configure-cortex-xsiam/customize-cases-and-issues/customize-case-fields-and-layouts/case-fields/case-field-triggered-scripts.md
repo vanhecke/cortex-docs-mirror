@@ -24,11 +24,11 @@ When a case field that has a script changes:
 * Cortex XSIAM saves the field change first, and then runs the script. The update doesn't wait for the script to finish. If the script fails, the field change is still saved.
 * If a single update changes several fields that have scripts, the script assigned to each changed field runs.
 * During a bulk update, a field-triggered script runs in every case where its assigned field changes.
-* A script can update the case by using the `setCase` command.&#x20;
+* A script can update the case by using the `setCase` command.
 * Changes that a script makes with `setCase` don't trigger other field-triggered scripts. If a script triggered by field A uses `setCase` to change field B, Cortex XSIAM doesn't run the script assigned to field B.
 
 {% hint style="info" %}
-Case and issue field-triggered scripts use different tags, arguments, and update behavior. Scripts tagged only `field-change-triggered`, are issue field triggers and don't appear in the list for case fields.&#x20;
+Case and issue field-triggered scripts use different tags, arguments, and update behavior. Scripts tagged only `field-change-triggered`, are issue field triggers and don't appear in the list for case fields.
 {% endhint %}
 
 {% hint style="warning" %}

@@ -6,7 +6,7 @@ description: >-
 
 # Forward notifications to Amazon S3
 
-### Create the S3 Bucket
+### Create the S3 bucket
 
 1. Log in to your AWS Management Console.
 2. Navigate to S3 and click **Create bucket**.
@@ -33,7 +33,7 @@ To configure egress, you must enter the bucket name. For example, if the full pa
 4. After verification is successful, an authorized party ID is generated. Copy this ID for your AWS configuration.
 5. Leave this page open to complete the application configuration after configuring the IAM role and permissions in AWS.
 
-Configure the IAM Role and permissions in AWS
+### Configure the IAM role and permissions in AWS
 
 Cortex XSIAM needs permission to assume a role in your account.
 
@@ -85,7 +85,7 @@ Cortex XSIAM needs permission to assume a role in your account.
 3. Enter the AWS region. The region you select must exactly match the bucket's region in AWS.
 4.  Select the file rollup time to collect data (cases or issues) before sending. The default is one hour. This is the maximum duration the system collects data before writing to a new file in Amazon S3.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>The first message is always sent immediately, and the selected rollup time applies to all subsequent data</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>The first message is always sent immediately, and the selected rollup time applies to all subsequent data.</p></div>
 5. Click **Test** to verify Cortex XSIAM can write a test object, then click **Connect**.
 
 ### Configure notification forwarding

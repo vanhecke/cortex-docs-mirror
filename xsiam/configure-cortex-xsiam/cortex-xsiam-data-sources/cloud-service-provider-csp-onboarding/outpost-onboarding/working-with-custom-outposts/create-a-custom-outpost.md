@@ -145,7 +145,7 @@ You provide your own network in each region. Only the regions you add here are e
 
 ## Step 4. Review the summary and get the template
 
-On the **Summary** page, you review your settings and choose how to deploy the template. Cortex XSIAM saves the outpost in **Pending** status and generates the outpost template.
+On the **Summary** page, you review your settings and choose how to deploy the template. Cortex XSIAM generates the outpost template.
 
 1. Review the **Account Details**, **Outpost networking**, **Outbound proxy**, and **Cloud Tags** sections. To change a setting, click **Back**.
 2.  Under **Outpost deployment**, choose how to deploy the template.
@@ -157,7 +157,7 @@ On the **Summary** page, you review your settings and choose how to deploy the t
 3. Click **Done**.
 
 {% hint style="info" %}
-**Note:** If you leave the wizard before you deploy or download the template, the **Don't Forget** dialog appears. Click **Stay** to return to the wizard, or **Leave** to exit. The outpost remains in **Pending** status until you deploy the template.
+**Note:** If you leave the wizard before you deploy or download the template, the **Don't Forget** dialog appears. Click **Stay** to return to the wizard, or **Leave** to exit. The outpost does not appear on the **All Outposts** page until you deploy the template.
 {% endhint %}
 
 ## Step 5. Execute the template in the CSP to deploy the outpost
@@ -189,7 +189,7 @@ In the previous step, you chose how to deploy the outpost template. Now, deploy 
 6. Return to Cortex XSIAM. The dialog shows the status **Connecting**. Click **Close**.
 7. To check the progress of the deployment, in the AWS CloudFormation console, open the **Stacks** list. Wait until the stack status is **CREATE\_COMPLETE**.
 
-The template is deployed, and your outpost is created in **Pending** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
+The template is deployed, and your outpost is created in **Connected** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
 
 </details>
 
@@ -211,7 +211,7 @@ The template is deployed, and your outpost is created in **Pending** status. To 
 6. Select **I acknowledge that AWS CloudFormation might create IAM resources with custom names**, and click **Submit**.
 7. Wait until the stack status is **CREATE\_COMPLETE**.
 
-The template is deployed, and your outpost is created in **Pending** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
+The template is deployed, and your outpost is created in **Connected** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
 
 </details>
 
@@ -283,7 +283,7 @@ The template is deployed, and your outpost is created in **Pending** status. To 
     * Create copies of the `terraform.tfstate` and `terraform.tfstate.backup` files. When you need to upgrade or destroy the outpost resources, move the copies to the working folder.
     * Use a backend block in your Terraform configuration to save the state. For more information, see [Backend block configuration overview](https://developer.hashicorp.com/terraform/language/backend).
 
-The template is deployed, and your outpost is created in **Pending** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
+The template is deployed, and your outpost is created in **Connected** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
 
 </details>
 
@@ -291,7 +291,7 @@ The template is deployed, and your outpost is created in **Pending** status. To 
 
 After the template deployment completes, verify that the outpost is created and that it connects to Cortex XSIAM.
 
-* **Check Cortex XSIAM:** The outpost appears on the **All Outposts** page at **Settings > Data Sources and Integrations > Outposts**. The status changes from **Pending** to **Connected** after the outpost registers with Cortex XSIAM.
+* **Check Cortex XSIAM:** The outpost appears on the **All Outposts** page at **Settings > Data Sources and Integrations > Outposts**. The outpost status is **Connected** after the outpost registers with Cortex XSIAM.
 * **(Azure) Check federated credentials:** In the Azure portal, go to your **App Registration > Certificates & secrets > Federated credentials**. The list shows federated identity credentials that Cortex XSIAM created. If you brought your own app registration, the credentials are on your app registration.
 * **Check scanning:** Cortex XSIAM begins discovery and scanning after you onboard the CSP. The first scan can take some time to start. If no scan starts after a reasonable interval, see [Custom outpost troubleshooting](custom-outpost-troubleshooting).
 

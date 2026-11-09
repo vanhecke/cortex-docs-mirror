@@ -19,7 +19,7 @@ NOTE: Use the default AWS SQS message queue depth (256KB) or higher when creatin
 
 Before forwarding cases or issues to Amazon SQS, you need to configure egress. Only a user with Account Admin or Instance Admin permissions can configure egress.
 
-To configure egress, to enter the queue name. For example, if the full URL is https://sqs.region.amazonaws.com/account-id/queue-name, enter only `queue-name`.
+To configure egress, enter the queue name. For example, if the full URL is https://sqs.region.amazonaws.com/account-id/queue-name, enter only `queue-name`.
 
 1. In the Cortex Gateway, go to **Permission Management** → **Egress Configurations** → **Path**.
 2. Select the account name and tenant.

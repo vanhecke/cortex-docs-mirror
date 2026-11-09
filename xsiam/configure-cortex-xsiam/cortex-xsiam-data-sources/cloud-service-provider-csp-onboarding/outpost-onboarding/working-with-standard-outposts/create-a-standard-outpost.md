@@ -45,7 +45,7 @@ Perform the steps according to your CSP.
 3. Enter an **Instance Name** for the outpost. The instance name can be up to 255 characters.
 4. (Optional) To limit the outpost to specific regions, toggle **Modify Scope by Regions** on, and then select one or more regions from the **Choose region** list. The outpost resources are deployed only in the selected regions, and only assets in those regions are scanned. When the toggle is off, all regions are included.
 5. (Optional) Define tags and tag values to be added to any new resource created by Cortex XSIAM in the cloud environment. The `managed_by: paloaltonetworks` tag is defined by default and cannot be edited or removed.
-6. Click **Next**. Cortex XSIAM creates the outpost (as **Pending**) and generates the outpost template.
+6. Click **Next**. Cortex XSIAM generates the outpost template.
 7.  Choose how to deploy the template.
 
     <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> Choose your IaC tool carefully before you click an option. When you edit the outpost later, you can only download a template for the same IaC tool that you chose when you created it. For an outpost created with CloudFormation, either with <strong>Execute in AWS</strong> or <strong>Download CloudFormation</strong>, you can only download a CloudFormation template. For an outpost created with <strong>Download Terraform</strong>, you can only download a Terraform template.</p></div>
@@ -85,7 +85,7 @@ When creating an outpost for a specific Azure subscription, the outpost account 
       * **Registry Scanner Resource ID:** The identity that the registry scanner VM uses to pull and scan container images stored in Azure Container Registry. Supplying your own identity lets you grant pull access only to the registries that you want Cortex XSIAM to scan. This is the `customer_uami_registry_id` value.
       * **Serverless Scanner Resource ID:** The identity that the serverless scanner VM uses to scan Azure Function Apps and other serverless code for vulnerabilities. Supplying your own identity lets you control which function apps Cortex XSIAM can read. This is the `customer_uami_serverless_id` value.
       * **Egress Proxy Resource ID:** The identity attached to the egress proxy VM. Scanner VMs route their outbound traffic, to Cortex XSIAM and to external services, through this proxy. Supplying your own identity keeps the outpost's single outbound path under an identity that your organization governs. This is the `customer_uami_proxy_id` value.
-7. Click **Next**. Cortex XSIAM creates the outpost (as **Pending**) and generates the outpost template.
+7. Click **Next**. Cortex XSIAM generates the outpost template.
 8. Click **Download Terraform** to download the Terraform template file, and then click **Close**.
 
 </details>
@@ -101,7 +101,7 @@ When creating an outpost for a specific Azure subscription, the outpost account 
 3. Enter an **Instance Name** for the outpost, and the **Project ID** of the GCP project.
 4. (Optional) To limit the outpost to specific regions, toggle **Modify Scope by Regions** on, and then select one or more regions from the **Choose region** list. The outpost resources are deployed only in the selected regions, and only assets in those regions are scanned. When the toggle is off, all regions are included.
 5. (Optional) Define tags and tag values to be added to any new resource created by Cortex XSIAM in the cloud environment. The `managed_by: paloaltonetworks` label is defined by default and cannot be edited or removed. GCP labels must use lowercase letters. Each key and value can be up to 63 characters, and you can add up to 64 labels.
-6. Click **Next**. Cortex XSIAM creates the outpost (as **Pending**) and generates the outpost template.
+6. Click **Next**. Cortex XSIAM generates the outpost template.
 7. Click **Download Terraform** to download the Terraform template file, and then click **Close**.
 
 </details>
@@ -136,7 +136,7 @@ Now, deploy the template in your CSP by performing the following.
 6. Return to Cortex XSIAM. The **Create AWS Outpost** dialog shows the status **Connecting**. Click **Close**.
 7. To check the progress of the deployment, in the AWS CloudFormation console, open the **Stacks** list. Wait until the stack status is **CREATE\_COMPLETE**.
 
-The template is deployed, and your outpost is created in **Pending** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
+The template is deployed, and your outpost is created in **Connected** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
 
 </details>
 
@@ -157,7 +157,7 @@ The template is deployed, and your outpost is created in **Pending** status. To 
 6. Select **I acknowledge that AWS CloudFormation might create IAM resources with custom names**, and click **Submit**.
 7. Wait until the stack status is **CREATE\_COMPLETE**.
 
-The template is deployed, and your outpost is created in **Pending** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
+The template is deployed, and your outpost is created in **Connected** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
 
 </details>
 
@@ -203,7 +203,7 @@ The template is deployed, and your outpost is created in **Pending** status. To 
     ```
 8. When prompted, review the actions Terraform will perform and approve them by entering **yes**.
 
-The template is deployed, and your outpost is created in **Pending** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
+The template is deployed, and your outpost is created in **Connected** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
 
 </details>
 
@@ -266,7 +266,7 @@ The template is deployed, and your outpost is created in **Pending** status. To 
     * Create copies of the `terraform.tfstate` and `terraform.tfstate.backup` files. When you need to upgrade or destroy the outpost resources, move the copies to the working folder.
     * Use a backend block in your Terraform configuration to save the state. For more information, see [Backend block configuration overview](https://developer.hashicorp.com/terraform/language/backend).
 
-The template is deployed, and your outpost is created in **Pending** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
+The template is deployed, and your outpost is created in **Connected** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
 
 </details>
 
@@ -310,7 +310,7 @@ The template is deployed, and your outpost is created in **Pending** status. To 
     ```
 8. When prompted, review the actions Terraform will perform and approve them by entering **yes**.
 
-The template is deployed, and your outpost is created in **Pending** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
+The template is deployed, and your outpost is created in **Connected** status. To view the outpost and its status, see [View and manage outposts](../view-and-manage-outposts).
 
 </details>
 
@@ -319,7 +319,7 @@ The template is deployed, and your outpost is created in **Pending** status. To 
 After the template deployment completes:
 
 * **(Azure) Check FICs**: In the Azure portal, go to your **App Registration → Certificates & secrets → Federated credentials**. You should see federated identity credentials created by Cortex XSIAM.
-* **Check Cortex XSIAM**: The outpost should appear as **Pending** on the **All Outposts** page at **Settings → Data Sources & Integrations → Outposts**.
+* **Check Cortex XSIAM**: The outpost appears in **Connected** status on the **All Outposts** page at **Settings → Data Sources & Integrations → Outposts**.
 
 The necessary permissions are granted and a notification is sent to Cortex XSIAM with the execution details.
 

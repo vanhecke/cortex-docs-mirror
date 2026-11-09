@@ -40,16 +40,12 @@ When creating a custom data profile, you need to define various parameters that 
         * **Endpoints**: Includes only data patterns.
         * **APIs**: Includes only data patterns.
 
-
-
         When you add a **Data Pattern** condition, you can also set an occurrence condition: how many times the pattern must appear in a data object for it to fit the profile. After selecting the data pattern type (for example, **Credit Card Number**), you can define an occurrence condition by:
 
         1. Selecting an operator (for example, **More than or equal to**) and entering a number.
         2. Optionally, selecting **Unique occurrences** to count only distinct values. For example, the same email address repeated 50 times is only counted once.
 
         If you don't set an occurrence condition, the profile cover any data object with one or more occurrence of the pattern.
-
-
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>If you choose two data locations, only the filters they have in common will be included in the possible filter options.</p></div>
 5.  Click **Create**.

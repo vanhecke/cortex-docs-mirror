@@ -8,7 +8,7 @@ description: >-
 
 Apply data-in-motion rules to files that users copy from an endpoint to a network file share.
 
-The file share channel adds network file shares as a data-in-motion destination, alongside web, local application, and USB. When a user copies a file to a share, DLP inspects the file and applies the rule action: Block, Report, or Allow. Each issue records the destination path, so you can see which share the user targeted.
+The file share channel adds network file shares as a data-in-motion destination, alongside web, local application, and USB. When a user copies a file to a share, DLP inspects the file and applies the rule action: **Block**, **Report**, or **Allow**. Each issue records the destination path, so you can see which share the user targeted.
 
 The file share channel is available with Cortex agent 9.4 and later on Windows and macOS, and covers the following locations:
 
@@ -20,7 +20,7 @@ When DLP blocks a transfer, the user can select **Override** in the end-user dia
 {% hint style="warning" %}
 **Important**
 
-A file share rule applies to every network file share, including approved corporate shares. You can't limit the rule to specific shares or exclude shares. Before you use Block, create the rule with Report on a few endpoints, review the hits to see which shares receive sensitive files, and then change the action to Block.
+A file share rule applies to every network file share, including approved corporate shares. You can't limit the rule to specific shares or exclude shares. Before you use **Block**, create the rule with **Report** on a few endpoints, review the hits to see which shares receive sensitive files, and then change the action to **Block**.
 {% endhint %}
 
 {% hint style="info" %}

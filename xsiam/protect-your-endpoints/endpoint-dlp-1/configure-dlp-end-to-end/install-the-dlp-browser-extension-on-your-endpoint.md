@@ -173,6 +173,3 @@ The following steps describe how to create a new configuration profile in JAMF t
 5. Click **Save**.
 
 </details>
-
-
-

@@ -64,7 +64,7 @@ Hover over a process node to display a **Process Information** pop-up listing us
 
 <summary>Causality Summary</summary>
 
-The **Causality Summary** tab gives you a short, AI-generated summary of the causality chain. It covers the host and user, the order in which processes ran, any suspicious activity, and how Cortex XSIAM responded to each detection.&#x20;
+The **Causality Summary** tab gives you a short, AI-generated summary of the causality chain. It covers the host and user, the order in which processes ran, any suspicious activity, and how Cortex XSIAM responded to each detection.
 
 You can rate each summary. Click 👍 if the summary was helpful. Click 👎 to open the **Send Feedback** dialog and tell us more.
 

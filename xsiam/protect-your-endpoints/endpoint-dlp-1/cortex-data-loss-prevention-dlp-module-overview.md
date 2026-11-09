@@ -1,7 +1,7 @@
 ---
 description: >-
-  Learn about the Cortex Data Loss Prevention (DLP) module in Cortex XSIAM,
-  which provides a solution to prevent sensitive data exfiltration.
+  Learn about the Cortex Data Loss Prevention (DLP) module in Cortex, which
+  provides a solution to prevent sensitive data exfiltration.
 ---
 
 # Cortex Data Loss Prevention (DLP) module overview
@@ -58,7 +58,7 @@ This capability proactively safeguards sensitive information. Future enhancement
 
 <summary><strong>Key capabilities</strong></summary>
 
-The Cortex Data Loss Prevention (DLP) module includes the following capabilities, which extend how DLP inspects files, where DLP enforces data-in-motion rules, and what evidence DLP keeps for investigation.
+The DLP module includes the following capabilities, which extend how DLP inspects files, where it enforces data-in-motion rules, and what evidence it keeps for investigation.
 
 | Capability                                                                                                                               | What the capability does                                                                                                                                       | Availability                                  |
 | ---------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
@@ -84,7 +84,6 @@ The Cortex Data Loss Prevention (DLP) module includes the following capabilities
 * AI coding tools on macOS: DLP doesn't follow the helper processes of Claude Code or Cursor. For example, if a user asks the AI agent to read a sensitive file with the `cat` command, the read succeeds.
 * Supported file size: up to 300 MB.
 * Classification depth: DLP extracts text from the first 50 MB of a file and classifies the first 10 MB of that text.
-* Minimum number of occurrences: DLP issues don't show the configured minimum or the number of matches found. DLP counts occurrences only in the first 10 MB of extracted text.
 * Minimum number of occurrences: DLP issues don't show the configured minimum or the number of matches found. DLP counts occurrences only in the first 10 MB of extracted text.
 * Unclassified files: A file that DLP can't classify isn't blocked, even if the rule is set to follow the main action (Block).
 * File retrieval: Backup copies for **Block** and **Report** issues require Cortex agent 9.4 and later. On earlier agent versions, you can retrieve only the current file on disk.

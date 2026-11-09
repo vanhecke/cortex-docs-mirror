@@ -71,7 +71,7 @@ For more information, see the [Okta Documentation](https://developer.okta.com/do
    3. **(Optional) Define an Event Filter** to configure collection for events of your choosing.
       * All events are collected by default unless you define an Okta API Filter expression, such as `filter=eventType eq “user.session.start”`.
       * For Okta information to be woven into authentication stories, `“user.authentication.sso”` events must be collected.
-   4. **Collect Configuration**: This option is disabled and can't be configured.
+   4. **Collect Configuration**: Depending on your license (see the [licensing table above](#product-availability-and-licensing)), this option may be available. Select this option to provide deep visibility into identities and permissions, offering comprehensive insights into users, user groups, and applications. It specifically highlights the permissions granted to Okta users in cloud environments, centralizing group memberships to secure your identity landscape.
    5. Test the connection.
    6. Click **Enable**.
 

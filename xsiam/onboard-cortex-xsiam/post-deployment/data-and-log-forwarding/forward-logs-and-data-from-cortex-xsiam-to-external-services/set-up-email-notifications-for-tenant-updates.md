@@ -17,7 +17,7 @@ Ensure you have the following:
 
 * Admin privileges on the tenant.
 * The email distribution list that will receive the notifications.
-* Your tenant name (for example., acme-corp.us) to include in the email subject for easy identification.
+* Your tenant name (for example, acme-corp.us) to include in the email subject for easy identification.
 {% endhint %}
 
 ### How audit events are structured

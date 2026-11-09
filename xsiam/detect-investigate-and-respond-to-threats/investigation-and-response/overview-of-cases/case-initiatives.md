@@ -14,7 +14,7 @@ description: >-
 * Your access scope must include both the **Initiative** and the **Posture** case domains under **Settings** → **Configurations** → **Access Management** → **Scope** → **Case domain**. If either is missing, you can view initiatives but you cannot create them.
 {% endhint %}
 
-An **initiative** is a type of case for tracking a long-term security programs, where progress is measured as a trend over weeks or quarters. For example, you can use an initiative to reduce critical vulnerabilities on internet-facing hosts by the end of the quarter, or to eliminate publicly readable storage buckets across your cloud accounts.&#x20;
+An **initiative** is a type of case for tracking a long-term security programs, where progress is measured as a trend over weeks or quarters. For example, you can use an initiative to reduce critical vulnerabilities on internet-facing hosts by the end of the quarter, or to eliminate publicly readable storage buckets across your cloud accounts.
 
 Initiatives differ from standard cases in the following ways:
 
@@ -26,7 +26,7 @@ Initiatives differ from standard cases in the following ways:
 {% hint style="info" %}
 #### Note
 
-An initiative is a case in the **Initiative** domain. As with any case, you can create it under a single domain only, and you cannot change the domain after creation.&#x20;
+An initiative is a case in the **Initiative** domain. As with any case, you can create it under a single domain only, and you cannot change the domain after creation.
 {% endhint %}
 
 #### Filter-based association
@@ -57,7 +57,7 @@ An initiative can legitimately contain zero issues. An initiative with no matche
 
 Initiatives are restricted to the Posture domain, and the issues they can reach are restricted by your own access scope (SBAC).
 
-When you save an initiative, Cortex XSIAM applies your access scope to the filter. From that point on, every recalculation applies the same scope, so the initiative only ever contains issues that were within the permitted scope at the time it was saved.&#x20;
+When you save an initiative, Cortex XSIAM applies your access scope to the filter. From that point on, every recalculation applies the same scope, so the initiative only ever contains issues that were within the permitted scope at the time it was saved.
 
 If a user edits the filter, the original scope is replaced by the access scope of the user who made the edit. If that user's scope differs from the creator's, the initiative is rescoped accordingly.
 

@@ -7396,7 +7396,7 @@
                       "children": []
                     },
                     {
-                      "title": "Forward Requests to Long-Running Integrations",
+                      "title": "Forward requests to long-running integrations",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/integrations/forward-requests-to-long-running-integrations",
                       "type": "document",
                       "children": []
@@ -7548,7 +7548,7 @@
                 },
                 {
                   "title": "Bring your own knowledge",
-                  "path": "configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/bring-your-own-knowledge",
+                  "path": "configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub/manage-knowledge-sources-preview",
                   "type": "document",
                   "children": []
                 },
@@ -9373,7 +9373,7 @@
                   "children": []
                 },
                 {
-                  "title": "Cortex DLP threat detection and issues",
+                  "title": "View the DLP issue card panel",
                   "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/cortex-dlp-threat-detection-and-issues",
                   "type": "document",
                   "children": []

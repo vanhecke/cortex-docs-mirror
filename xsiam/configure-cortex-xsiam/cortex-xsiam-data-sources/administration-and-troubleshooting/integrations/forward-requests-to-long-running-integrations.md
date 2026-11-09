@@ -2,7 +2,7 @@
 description: Forward requests to long-running integrations in Cortex XSIAM.
 ---
 
-# Forward Requests to Long-Running Integrations
+# Forward requests to long-running integrations
 
 Some long-running integrations provide internal data via API calls to your third-party software, such as a firewall. You can set up Cortex XSIAM to allow third-party software to access long-running integrations installed either on the Cortex XSIAM tenant or on an engine.
 
@@ -11,6 +11,13 @@ Some long-running integrations provide internal data via API calls to your third
 * When running on the tenant, you can only use long-running integrations provided by Cortex XSIAM, you cannot create custom ones. Custom long-running integrations are supported only on engines at this time.
 * Configuring custom certificates or private API Keys in the long-running integration instance is supported only on engines, not on the Cortex XSIAM tenant.
 * If you have configured a range of **Approved IP Ranges** under **Allowed Sessions** on the **Security Settings** page, any incoming communication must be from approved IP addresses.
+*   When Cortex XSIAM cannot deliver a request to the long-running integration, it returns a retryable HTTP status code. Configure the sending service to retry on 502 and 503:
+
+    * **503 Service Unavailable:** The integration is not accepting connections (for example, it is stopped, restarting, or starting up). The request was not delivered; it is safe to retry without creating duplicates.
+    * **502 Bad Gateway:** The connection to the integration failed after the request was sent. The integration may have already processed the request; retrying can create duplicates (for example, a duplicate incident).
+    * **400 Bad Request:** The instance is disabled or not configured to receive requests. Do not retry until the configuration is fixed.
+
+    Rely on the HTTP status code only. The response body can be an HTML page instead of JSON.
 {% endhint %}
 
 Long-running integrations provide internal data via API calls such as:

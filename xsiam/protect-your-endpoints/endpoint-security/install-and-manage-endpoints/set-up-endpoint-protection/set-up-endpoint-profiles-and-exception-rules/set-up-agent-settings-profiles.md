@@ -521,6 +521,4 @@ You set the following on the **Standard** tab, and they apply to both agent type
 
 On the Cloud Optimized tab, you set **Disk Quota**. Cloud Optimized agents use the **Agent Proxy Settings** from the Standard tab.
 
-
-
 For each setting, the matching step in the Linux sections describes the options available.

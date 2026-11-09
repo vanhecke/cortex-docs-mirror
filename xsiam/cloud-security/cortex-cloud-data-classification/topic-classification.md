@@ -50,7 +50,7 @@ Each file is assigned a single, primary topic based on its content. To ensure yo
 
 ## Custom topics
 
-In addition to the built-in topics, you can define your own topics to identify data that is specific to your organization, such as internal project names, proprietary intellectual property, or industry-specific terminology&#x20;
+In addition to the built-in topics, you can define your own topics to identify data that is specific to your organization, such as internal project names, proprietary intellectual property, or industry-specific terminology
 
 You define a custom topic by providing example files that represent the data you want to find, together with an optional written description. Cortex combines these into a single representative signature, then compares that signature against files in your environment during standard scanning cycles.
 

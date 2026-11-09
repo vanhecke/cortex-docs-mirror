@@ -12,9 +12,9 @@ Issue Exclusions permissions control access to the following:
 * Excluding individual or bulk issues when working with cases and issues via the **Issues** or **Cases** pages.
 
 {% hint style="info" %}
-The following permissions are also controlled by the the **Exclude Single Issues** sub-permission under **Cases and Issues** permissions.&#x20;
+The following permissions are also controlled by the the **Exclude Single Issues** sub-permission under **Cases and Issues** permissions.
 
-* Excluding issues from the **Cases** and **Issues** pages right-click menu&#x20;
+* Excluding issues from the **Cases** and **Issues** pages right-click menu
 * Excluding issues from the **Issues & Insights** table in a case.
 
 The **Exclude Single Issues** sub-permission is selected by default for all built-in and custom roles that have **View/Edit** permission for **Cases & Issues**. To restrict these actions, deselect the sub-permission. For more information, see [Cases and Issues permissions](../cases-and-issues-permissions).

@@ -34,7 +34,7 @@ Create your outpost by running the outpost creation wizard in Cortex XSIAM. The 
 
 For AWS, you choose to deploy with CloudFormation or Terraform. For other CSPs, the wizard generates a Terraform template.
 
-At this stage, the outpost is in **Pending** status.
+At this stage, the outpost is not yet deployed.
 {% endstep %}
 
 {% step %}
@@ -42,7 +42,7 @@ At this stage, the outpost is in **Pending** status.
 
 Deploy your outpost by executing the template in the CSP. For AWS with CloudFormation, you can launch the stack directly in the AWS Console from the wizard and track the deployment status in the wizard.
 
-At this stage, the outpost is still in **Pending** status.
+At this stage, the outpost is in **Connected** status.
 {% endstep %}
 
 {% step %}

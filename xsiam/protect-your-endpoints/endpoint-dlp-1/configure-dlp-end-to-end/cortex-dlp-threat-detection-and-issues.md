@@ -1,51 +1,43 @@
 ---
 description: >-
-  Investigate Cortex DLP issues in Cortex XSIAM triggered by data-in-motion rule
-  violations and sensitive data exfiltration attempts.
+  Investigate Cortex DLP issues, review evidence, and retrieve files that
+  triggered rule violations.
 ---
 
-# Cortex DLP threat detection and issues
+# View the DLP issue card panel
 
-The Cortex DLP module prevents sensitive data exfiltration. If instances of data-in-motion rules have been violated, a DLP issue is generated. To view the DLP Issues, go to **Data Security** → **Data Security Issues** → **Threats**. The **Detection Method** is set to DLP.
+### View the DLP issue card panel
 
-DLP issues provide visibility into instances where [data-in-motion rules](..#create-data-in-motion-rules) have been violated.
+To investigate a DLP issue, select the issue in the issues table. The DLP issue card opens with the details you need to triage the issue, take action, and fix the rule or user behavior that caused it.
 
-From **Data Security** → **Data Security Issues** → **Threats**, you can view the DLP issues. The **Detection Method** is set to DLP.
+The header of the DLP issue card shows the issue name, issue ID, domain (**DATA**), detection method (**DLP**), and how long the issue has been open. The header also includes the following tabs:
 
-{% hint style="info" %}
-### Note
+* **Overview**
+* **Resolution**
+* **Issue Info**
+* **War Room**
+* **Work Plan**
 
-Access to this page is restricted to users with the roles: Data Security Admin, Instance Administrator, and Account Admin.
-{% endhint %}
+#### Manage the issue
 
-The parameters configured during rule creation are shown as issue attributes on this page. These include:
+The side panel of the DLP issue card shows the issue properties. Change the following properties directly in the side panel:
 
-* **Name**: Taken from the **Raised Issue Name** field defined when creating the rule.
-* **Severity**: The assigned severity level of the Issue.
-* **Description**: The predefined description from the rule.
-* **Detection method**: When an issue arises from a data-in-motion rule violation, its **Detection Method** is **DLP**.
-* **Action**: How the rule responded to the issue: **Prevented (Blocked)**, **Allow**, or **Report**.
+* **Severity**
+* **Status**
+* **Assignee**
 
-{% hint style="info" %}
-### Note
+The side panel also shows the following read-only properties:
 
-If the default action configured in **Endpoint DLP Settings** is set to **Block file movement (fail-close)**, an issue is raised where the assigned severity is set to low, and includes the **Name** Data movement blocked by Endpoint DLP default action
-{% endhint %}
+* **Created at** and **Updated at**. When the issue was raised and last updated.
+* **Action**. How the rule responded to the file, for example **Prevented (Blocked)**.
+* **Tags**. The tags assigned to the issue, for example **PANW/Data Loss Prevention**.
 
-**View the DLP issue card panel**
+#### Retrieve the file
 
-Click a DLP issue to open the DLP security card, where you can investigate the issue, take any required actions, and view remediation suggestions.
-
-From the three-dot menu, you can open the issue in a new tab, copy the issue URL, retrieve the file, or view raw data (JSON).
-
-Some other important actions:
-
-* **Retrieve File**: From the asset card, click <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-9534f1ee31f1a8751a0fb0f662578180bf73e338%2F97c719ce63b9056ce450d5238a1768931c58170d844ae516aa0147e042afa5aa.jpg?alt=media" alt="Image_20-01-2026_at_10_16.jpeg" data-size="line"> to obtain a copy of the file that triggered the security alert.
+To get a copy of the file that triggered the issue, select **Retrieve file** under the file **Name** in the side panel.
 
 {% hint style="info" %}
-### Note
-
-For **Prevented (Blocked)** and **Report** issues on endpoints running Cortex agent 9.4 and later, **Retrieve File** returns the file version that triggered the issue, even if the user modified or deleted the original file:
+For **Prevented (Blocked)** and **Report** issues on endpoints that run Cortex agent 9.4 and later, **Retrieve file** returns the file version that triggered the issue, even if the user modified or deleted the original file:
 
 * If the original file is unchanged, Cortex retrieves the original file.
 * If the original file was modified or deleted, Cortex retrieves the backup copy that the Cortex agent saved when the issue was raised.
@@ -53,53 +45,65 @@ For **Prevented (Blocked)** and **Report** issues on endpoints running Cortex ag
 
 The endpoint must be connected to Cortex to retrieve a file.
 
-For **Allow** issues and earlier agent versions, files remain available for retrieval only until they are deleted. A modified file is retrieved with a hash mismatch error.
+For **Allow** issues and earlier agent versions, files remain available for retrieval only until they're deleted. A modified file is retrieved with a hash mismatch error.
 
 For more information, see File retrieval for Block and Report issues.
 {% endhint %}
-
-* Click <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0a65872034d34d225ad43942a3f8674ba4ac4203%2F2fb16d6f22f1891d6b64f8385088a354388308e42bb3e8c94fccb2b07cac373e.jpg?alt=media" alt="Image_22-01-2026_at_16_43.jpeg" data-size="line"> to open the related rule that triggered the issue.
-
-At the top of the card, you can view information about the issue, including the severity, detection tags, category, and detection method. In the tabs, you can see more information about the cause of the issue, take any required actions, and view remediation suggestions.
-
-You can also see the details of the user who logged into the browser.
 
 <details>
 
 <summary>Overview</summary>
 
-Displays a description of the issue and provides key information, such as the assignee, status, action taken, and the time that the issue was created and updated.
+The **Overview** tab shows what data left, or tried to leave, the endpoint, who sent the data, and where the data was going.
 
-You can also see the following:
+**Issue summary**
 
-*   **Evidence**: which includes data classification details such as **Data Profiles**, **Data Patterns**, **Classification Status,** and **Profile Indicators**.
+The top of the **Overview** tab shows the issue name, the endpoint name, and the name of the user who was signed in to the endpoint.
 
-    Click the **Profile Indicators** link to view the list of sensitive data contained in the file.
+**Evidence**
 
-    The graph enables you to view information on the relevant file and logged-in user details. For file share issues, the graph shows the destination as **File share destination**.
-* **File**, which includes the **Name**, **Hash**, **Path**, **Data Volume**, **Creation Time**, **Modification Time**, and **Original File Type** of the file. A field appears only when a value is available.
-  * **Path** shows the full path of the uploaded file.
-  * **Creation Time** and **Modification Time** show when the file was created and last modified, in the endpoint's time zone.
-  * **Original File Type** shows the file type that DLP detects from the file content, regardless of the file name extension. Use this field to identify files whose extension was changed to hide the real file type. For more information, see [True-file type detection](../cortex-data-loss-prevention-dlp-module-overview/true-file-type-detection).
-  * To see **Creation Time**, **Modification Time**, and **Original File Type**, the endpoint must run Cortex agent 9.4 or later.
-* **Local Applications**, which include **Process Name**, **Signer**, **Application Name**, and **Application Group Name**.
-* **File Share**, which includes **Destination path**: the network path that the user tried to copy the file to. This section appears only for issues on the file share channel.
-* **User Interaction**, which includes **User Response**.
+The **Evidence** section shows a graph of the flow of data, from the source IP address and the user to the file and the destination. Use the search and zoom controls to navigate the graph. For file share issues, the graph shows the destination as **File share destination**.
 
-</details>
+Under the graph, the **Evidence** section shows the following details:
 
-<details>
+* **Data Profiles**. The data profiles that matched the file content, for example, **Sensitive** or **PCI**.
+* **Data Patterns**. The data patterns detected in the file, for example, **Credit Card Number (Mastercard)**. When the file matches more patterns than the card can show, select **+**_**n**_**&#x20;More** to see all of them.
+* **Classification Status**. Whether the classification of the file content succeeded.
+* **Browser User**. The account that was signed in to the browser. Appears only for the web application channel.
+* **Destination Channel**. The channel through which the user tried to send the file, for example, **Web Application**.
+* **Profile Indicators**. The masked values in the file that matched the data profile. Select **View Profile Indicators** to see the full list of indicators.
 
-<summary>War Room</summary>
+**Web Destination**
 
-A comprehensive collection of all investigation actions, artifacts, and collaboration. It is a chronological journal of the issue investigation. For information, see [Use the War Room in an investigation](../../../detect-investigate-and-respond-to-threats/investigation-and-response/investigate-issues/use-the-war-room-in-an-investigation).
+Appears only for the web application channel. Includes the **URL** that the user tried to upload the file to and the URL **Category**.
 
-</details>
+**File Share**
 
-<details>
+Appears only for the file share channel. Includes the **Destination path**, which is the network path that the user tried to copy the file to.
 
-<summary>Work Plan</summary>
+**Local Applications**
 
-A visual representation of the running playbook that is assigned to the issue. For more information, see [Use the Work Plan in an investigation](../../../detect-investigate-and-respond-to-threats/investigation-and-response/investigate-issues/use-the-work-plan-in-an-investigation).
+Includes the **Process Name**, **Signer**, **Application Name**, and **Application Group Name** of the application that accessed the file.
+
+**User Interaction**
+
+Includes the **User Response** to the end-user notification, for example **Confirm**.
+
+**Agent details**
+
+Includes the **Agent ID** of the Cortex agent that raised the issue.
+
+**File details in the side panel**
+
+The side panel shows the following details about the file that triggered the issue:
+
+* **Name**
+* **Hash**
+* **Path**. The full path of the file on the endpoint.
+* **Data Volume**
+* **Creation Time** and **Modification Time**. When the file was created and last modified, in the endpoint time zone.
+* **Original File Type**. The file type that DLP detects from the file content, regardless of the file name extension. Use **Original File Type** to identify files whose extension was changed to hide the real file type. For more information, see True-file type detection.
+
+A field appears only when it has a value. To see **Creation Time**, **Modification Time**, and **Original File Type**, the endpoint must run Cortex agent 9.4 or later.
 
 </details>

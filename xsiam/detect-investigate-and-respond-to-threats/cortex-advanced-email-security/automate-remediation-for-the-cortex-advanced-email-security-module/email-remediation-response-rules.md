@@ -39,7 +39,7 @@ Create a remediation rule that will be applied automatically to all received ema
     * Send warning email: sends an email with descriptions of the actions taken.
     * Move email to folder: moves the email to a designated folder.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><ul><li>You can't configure automatic remediation actions for issues with severity that are lower than <strong>Medium</strong>. </li><li>For automated actions not yet supported by the response engine, use the playbooks, scripts, and commands in the Cortex XSIAM automation engine. For more information, see <a href="broken-reference">Automation in Cortex XDR</a>.</li></ul></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><ul><li>You can't configure automatic remediation actions for issues with severity that are lower than <strong>Medium</strong>.</li><li>For automated actions not yet supported by the response engine, use the playbooks, scripts, and commands in the Cortex XSIAM automation engine. For more information, see <a href="broken-reference">Automation in Cortex XDR</a>.</li></ul></div>
 4. Change the rule activation toggle as necessary. The default is **Enable Rule**.
 5. Click **Next**.
 6. Select to which users to apply the rule.

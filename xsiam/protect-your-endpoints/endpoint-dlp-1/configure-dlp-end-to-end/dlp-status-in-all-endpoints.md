@@ -1,12 +1,12 @@
 ---
 description: >-
   View Cortex Data Loss Prevention status and browser extension status for
-  managed endpoints in Cortex XSIAM.
+  managed endpoints in Cortex.
 ---
 
 # DLP status in all endpoints
 
-The **All Endpoints** page provides a central location from which you can view and manage the endpoints on which the agent is installed. In addition to the extensive information that Cortex XSIAM offers on all its endpoints, you can now view **DLP Status** and **DLP Extension Status**. This enables you to track information about the DLP browser extension and its status.
+The **All Endpoints** page provides a central location from which you can view and manage the endpoints on which the agent is installed. In addition to the extensive information that Cortex offers on all its endpoints, you can now view **DLP Status** and **DLP Extension Status**. This enables you to track information about the DLP browser extension and its status.
 
 By default, this option is hidden. If you are using DLP, you need to add the fields DLP Status and DLP Extension Status when analyzing the status of endpoints with DLP.
 
@@ -23,7 +23,7 @@ It is recommended to work with the latest security content.
 * **Active (Compatible)**
 * **Update required**: Indicates that the system's engine version does not match the version defined in the policy, and an update is necessary.
 * **Failed to start**: Indicates that there was an initialization error. This could occur because of the DLP policy, or the DLP engine on the machine is not working.
-* **Degraded**: Indicates that there are specific issues, such as custom detector patterns that require pattern fixes, that is causing DLP not to function.
+* **Degraded**: Indicates that there are specific issues, such as custom detector patterns that require pattern fixes, that are causing DLP not to function.
 
 </details>
 

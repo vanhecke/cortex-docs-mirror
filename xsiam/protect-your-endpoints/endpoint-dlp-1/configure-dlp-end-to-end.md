@@ -1,7 +1,7 @@
 ---
 description: >-
-  Set up Cortex Data Loss Prevention in Cortex XSIAM, including endpoint
-  settings, browser extensions, applications, and data-in-motion rules.
+  Set up Cortex Data Loss Prevention in Cortex, including endpoint settings,
+  browser extensions, applications, and data-in-motion rules.
 ---
 
 # Configure DLP end-to-end
@@ -70,11 +70,11 @@ See [DLP status in all endpoints](configure-dlp-end-to-end/dlp-status-in-all-end
 {% endstep %}
 
 {% step %}
-### Step 8. Review threats
+### Step 8. Investigate DLP issues
 
-Track and investigate issues triggered when a data-in-motion rule is violated.
+Open the DLP issue card to review the evidence for a data-in-motion rule violation, retrieve the file that triggered the issue, and manage the issue.
 
-See [Cortex DLP threat detection and issues](configure-dlp-end-to-end/cortex-dlp-threat-detection-and-issues).
+See [View the DLP issue card panel](configure-dlp-end-to-end/cortex-dlp-threat-detection-and-issues).
 {% endstep %}
 
 {% step %}

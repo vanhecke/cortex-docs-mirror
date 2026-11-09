@@ -14,15 +14,7 @@ You can either configure Amazon S3 with SQS notification manually on your own or
 **Note:** For more information on configuring data collection from Amazon S3, see the Amazon S3 Documentation.
 {% endhint %}
 
-When Cortex XSIAM begins receiving logs, the app automatically creates an Amazon S3 Cortex Query Language (XQL) dataset (`aws_s3_raw`). This enables you to search the logs with XQL Search using the dataset. For example, queries refer to the in-app XQL Library. For enhanced cloud protection, you can also configure Cortex XSIAM to ingest network flow logs as Cortex XSIAM network connection stories, which you can query with XQL Search using the `xdr_data` dataset with the preset called `network_story`. Cortex XSIAM can also generate Cortex XSIAM issues (Analytics, Correlation Rules, IOC, and BIOC) when relevant from Amazon S3 logs. While Correlation Rules issues are generated on non-normalized and normalized logs, Analytics, IOC, and BIOC issues are only generated on normalized logs.
-
-Enhanced cloud protection provides the following:
-
-* Normalization of cloud logs
-* Cloud logs stitching
-* Enrichment with cloud data
-* Detection based on cloud analytics
-* Cloud-tailored investigations
+When Cortex XSIAM begins receiving logs, the app automatically creates an Amazon S3 Cortex Query Language (XQL) dataset (`aws_s3_raw`). This enables you to search the logs with XQL Search using the dataset. For example queries refer to the in-app XQL Library.
 
 Be sure you do the following tasks before you begin configuring data collection from Amazon S3 using the AWS CloudFormation Script.
 
@@ -155,9 +147,7 @@ Configure Cortex XSIAM to receive network flow logs from Amazon S3 using the Clo
       * When setting an STS AssumeRole, set these parameters.
         * Role ARN: Specify the Role ARN for the assumed role you created for Cortex XSIAM in AWS.
         * External ID: Specify the External ID for the assumed role you created for Cortex XSIAM in AWS.
-      *   Log Type: Select Flow Logs to configure your log collection to receive network flow logs from Amazon S3. When configuring network flow log collection, the following additional field is displayed for Enhanced Cloud Protection.
-
-          You can Normalize and enrich flow logs by selecting the checkbox. If selected, Cortex XSIAM ingests the network flow logs as network connection stories, which you can query using XQL Search from the `xdr_data` dataset using the preset called `network_story`.
+      * Log Type: Select Flow Logs to configure your log collection to receive network flow logs from Amazon S3.
    4.  Click **Test** to validate access, and then click **Enable**. For Workload Federated Identity, the **Test** button isn't available, so click **Enable**.
 
        When events start to come in, a green check mark appears underneath the Amazon S3 configuration with the number of logs received.

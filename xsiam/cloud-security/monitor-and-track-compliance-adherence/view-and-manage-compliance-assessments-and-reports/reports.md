@@ -10,7 +10,7 @@ When creating a compliance assessment profile, you can optionally generate a com
 
 Once generated, these reports can be viewed, downloaded, or deleted from the **Reports** page available from **Posture Management → Compliance → Reports.**
 
-&#x20;The table listing reports displays report details, including:
+The table listing reports displays report details, including:
 
 * **Standard Name**: The name of the standard for which the report was generated.
 * **Assessment Profile**: The name of the assessment profile for which the report was generated.
@@ -18,7 +18,7 @@ Once generated, these reports can be viewed, downloaded, or deleted from the **R
 * **Score:** The overall compliance scope for the asset group.
 * **Controls Status**: The breakdown of passed and failed controls.
 * **Failed Controls by Severity**: The breakdown of failed controls by severity.
-* **Evaluation Time (UTC)**: The time when the assessment was created, adjusted to Coordinated Universal Time (UTC).&#x20;
+* **Evaluation Time (UTC)**: The time when the assessment was created, adjusted to Coordinated Universal Time (UTC).
 * **Assessment Profile ID**: The ID of the assessment profile for which the report was generated.
 
 {% hint style="info" %}
@@ -61,7 +61,7 @@ Here are the unique sections found in a compliance report PDF:
 * **Specific rules**: Under each control, the report lists the specific technical rules executed by the scanner to verify compliance. Each rule includes a description of the risk, the severity, and the number of assets evaluated.
 * **Failed assets and remediations**: When a rule is violated, the report lists the specific assets that failed and provides actionable remediation instructions to fix the misconfiguration.
 
-### CSV report content&#x20;
+### CSV report content
 
 Each row in a CSV report represents a single compliance check, detailing a specific asset, the security rule applied to it, whether it passed or failed, and how to remediate any violations.
 

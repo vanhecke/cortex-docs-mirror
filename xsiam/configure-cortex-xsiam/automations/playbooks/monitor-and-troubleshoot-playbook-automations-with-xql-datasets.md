@@ -94,7 +94,7 @@ These fields provide summary details of the playbook run.
 | `incident_id`             | The ID of the issue the playbook ran on.                                                                                                                 |
 | `is_sub_playbook`         | Whether this playbook is a sub playbook.                                                                                                                 |
 | `parent_playbooks`        | The name of the top-level playbook that started this playbook's execution. If this is the main playbook, this field is empty.                            |
-| `net_duration`            | The execution time in seconds, not counting waiting time.                                                                                                |
+| `net_duration`            | The execution time in milliseconds, not counting waiting time.                                                                                           |
 | `pack_version`            | Currently not used.                                                                                                                                      |
 | `pack_id`                 | Currently not used.                                                                                                                                      |
 | `source_playbook_id`      | Currently not used.                                                                                                                                      |

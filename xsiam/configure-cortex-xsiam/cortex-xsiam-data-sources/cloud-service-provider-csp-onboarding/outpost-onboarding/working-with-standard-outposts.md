@@ -23,7 +23,7 @@ A standard outpost deployment covers the full outpost lifecycle end to end:
 
 * **Provisioning.** The Cortex XSIAM-generated template creates all outpost infrastructure in your CSP account, including networking, storage, secret vault, IAM roles, scanner managed identities, and (for Azure) the Entra ID app registration and its federated identity credentials.
 * **Trust establishment.** The template configures the trust relationship between your CSP account and Cortex XSIAM automatically, using federated identity credentials rather than long-lived secrets.
-* **Registration.** Once the template deployment completes for both the outpost and then the CSP onboarding, your cloud environment sends a registration callback to Cortex XSIAM, and the outpost transitions from **Pending** to **Connected**.
+* **Registration.** When the outpost template deployment completes, your cloud environment sends a registration callback to Cortex XSIAM, and the outpost appears in **Connected** status.
 * **Ongoing scanning.** After the outpost reaches **Connected**, Cortex schedules scans against the resources you onboard.
 
 ### Outpost deployment criteria

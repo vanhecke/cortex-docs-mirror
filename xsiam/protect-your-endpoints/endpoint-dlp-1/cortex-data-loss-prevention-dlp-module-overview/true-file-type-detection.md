@@ -4,7 +4,7 @@ description: Learn how Endpoint DLP detects true file types in Cortex.
 
 # True-file type detection
 
-True-file type detection identifies a file by its content instead of its file extension. This means you can't get sensitive files past data loss prevention (DLP) rules by renaming them.
+True-file type detection identifies a file by its content instead of its file extension. This means you can't get sensitive files past DLP rules by renaming them.
 
 {% hint style="info" %}
 **Note**
@@ -14,7 +14,7 @@ True-file type detection is available on Windows and macOS endpoints running Cor
 
 ### How true-file type detection works
 
-When Cortex DLP inspects a file, it reads the internal format of the file to identify the file type. For example, if a user renames `report.pdf` to `report.log`, Cortex DLP still identifies the file as a PDF, scans the sensitive data inside the file, and applies the matching data-in-motion rule.
+When Cortex DLP inspects a file, it reads the internal format of the file to identify the file type. For example, if a user renames `report.pdf` to `report.log,`Cortex DLP still identifies the file as a PDF, scans the sensitive data inside, and applies the matching data-in-motion rule.
 
 True-file type detection doesn't add data profiles, actions, or channels. Your data-in-motion rules still decide whether Cortex DLP blocks, reports, or allows the file.
 
@@ -35,4 +35,4 @@ When a DLP issue involves a classified file, the **File** section of the issue c
 * On Windows, large directory copies or heavy use of removable media can increase CPU load.
 {% endhint %}
 
-For the list of supported file types, see Supported file scans on Windows and macOS.
+For the list of supported file types, see [Supported file scans on Windows and macOS](..#windows-macos-supported-file-types-and-extensions).

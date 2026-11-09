@@ -32,7 +32,7 @@ To avoid a misconfiguration, ensure that you complete the following steps EXACTL
 
 {% stepper %}
 {% step %}
-#### Task 1: Configure OATH Token Authentication Methods in Microsoft&#x20;
+#### Task 1: Configure OATH Token Authentication Methods in Microsoft
 
 To ensure a standardized login experience and support automated data extraction, configure Microsoft Entra ID to use Open Authentication (OATH) Time-based One-Time Password (TOTP) methods for the dedicated administrative account.
 {% endstep %}

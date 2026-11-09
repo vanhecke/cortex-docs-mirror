@@ -9,7 +9,7 @@ description: >-
 When the Autonomous Playbooks feature is enabled, new, fully managed incident response content is installed.
 
 {% hint style="info" %}
-This feature is enabled by default for all new tenants created on or after May 31st, 2026. Existing tenants can request access to autonomous playbooks by contacting Customer Support.&#x20;
+This feature is enabled by default for all new tenants created on or after May 31st, 2026. Existing tenants can request access to autonomous playbooks by contacting Customer Support.
 
 To enable or disable the Autonomous Playbooks feature, you must be an Account Admin or Instance Administrator.
 {% endhint %}

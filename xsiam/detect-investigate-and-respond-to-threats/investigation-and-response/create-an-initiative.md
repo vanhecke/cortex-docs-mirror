@@ -38,12 +38,12 @@ An initiative is a type of case for tracking a long-term security program over w
 
     In practice, this means the following:
 
-    * **The domain is fixed.** Every initiative filter is evaluated against the Posture domain.&#x20;
+    * **The domain is fixed.** Every initiative filter is evaluated against the Posture domain.
     * **Your asset groups are applied.** The filter is limited to the asset groups in your scope.
-    * **Your scope is captured at save time.** The scope that applies to the initiative is the one you had when you saved it. If your scope is widened or narrowed later, the initiative continues to use the scope captured at save time, and its issue membership does not change as a result. However, after creation, if you (or another user) edit the filter  initiative is rescoped to match the updated scope. For more information, see [Edit an initiative](#edit-an-initiative).
+    * **Your scope is captured at save time.** The scope that applies to the initiative is the one you had when you saved it. If your scope is widened or narrowed later, the initiative continues to use the scope captured at save time, and its issue membership does not change as a result. However, after creation, if you (or another user) edit the filter initiative is rescoped to match the updated scope. For more information, see [Edit an initiative](#edit-an-initiative).
     * **Scope is reapplied on every snapshot.** Because the captured scope is part of the stored filter, each snapshot matches issues against the same scope, so the initiative cannot drift outside it.
 
-    Two users who build an identical filter can therefore end up with different initiatives, because each initiative is scoped to the user who saved it.&#x20;
+    Two users who build an identical filter can therefore end up with different initiatives, because each initiative is scoped to the user who saved it.
 
     An initiative can track up to 10,000 issues. If the filter matches more, the grid shows **Issues exceed the 10K limit**. Cortex XSIAM still lets you save, but the first snapshot fails. Narrow the filter before you save, for example by restricting the severity, the asset group, or the issue subcategory.
 

@@ -14,12 +14,12 @@ Add the IP addresses for your tenant region to your firewall. For more informati
 
 Before forwarding cases or issues to Splunk, you need to configure egress. Only a user with Account Admin or Instance Admin permissions can configure egress.
 
-To configure egress, enter the FQDN (fully qualified domain name), without including the port or the path. For example, if the full URL is `https://splunk..mycompany.com:8088/services/collector`, you would enter `splunk.mycompany.com`.
+To configure egress, enter the FQDN (fully qualified domain name), without including the port or the path. For example, if the full URL is `https://splunk.mycompany.com:8088/services/collector`, you would enter `splunk.mycompany.com`.
 
 1. In the Cortex Gateway, go to **Permission Management** → **Egress Configurations** → **Path**.
 2. Select the account name and tenant.
 3. In the Flow field, select **Splunk**.
-4. Enter the FQDN (full qualified domain name) of the Splunk instance. For example, `splunk.mycompany.com`. Note that the path does not include HTTP or HTTPS.
+4. Enter the FQDN (fully qualified domain name) of the Splunk instance. For example, `splunk.mycompany.com`. Note that the path does not include HTTP or HTTPS.
 5. Add the configuration.
 
 ### Complete external application configuration in Cortex XSIAM

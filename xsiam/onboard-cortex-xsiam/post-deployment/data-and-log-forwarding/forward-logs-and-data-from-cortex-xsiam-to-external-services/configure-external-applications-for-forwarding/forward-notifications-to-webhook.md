@@ -18,9 +18,9 @@ Add the IP addresses for your tenant region to your firewall. For more informati
 
 ### Configure egress in Cortex Gateway
 
-Before forwarding cases or issues to Splunk, you need to configure egress. Only a user with Account Admin or Instance Admin permissions can configure egress.
+Before forwarding cases or issues to a webhook, you need to configure egress. Only a user with Account Admin or Instance Admin permissions can configure egress.
 
-To configure egress, enter the FQDN (fully qualified domain name), without including the port or the path. For example, if the full URL is `https://webhook..mycompany.com/target_resource`, you would enter `webhook.mycompany.com`.
+To configure egress, enter the FQDN (fully qualified domain name), without including the port or the path. For example, if the full URL is `https://webhook.mycompany.com/target_resource`, you would enter `webhook.mycompany.com`.
 
 1. In the Cortex Gateway, go to **Permission Management** → **Egress Configurations** → **Path**.
 2. Select the account name and tenant.
@@ -35,7 +35,7 @@ To configure egress, enter the FQDN (fully qualified domain name), without inclu
 3. Click **Verify**. If egress has not been configured in the Cortex Gateway, verification will fail.
 4. After verification is successful, enter the instance name and optional description.
 5. Show advanced settings to add HTTPS headers if required.
-6. Enter the authentication token for secure access to your Splunk instance.
+6. Enter the authentication token for secure access to your webhook endpoint.
 7. Click **Test** to verify the connection, then click **Connect**.
 
 ### Configure notification forwarding

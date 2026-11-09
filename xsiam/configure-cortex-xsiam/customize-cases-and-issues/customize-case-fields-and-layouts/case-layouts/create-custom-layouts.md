@@ -8,7 +8,7 @@ description: >-
 
 Create custom Cortex XSIAM case layouts to control the fields, tabs, sections, and action buttons shown for different case types. Layouts can include custom and out-of-the-box case fields.
 
-Custom tabs can be renamed, hidden, duplicated, or deleted. Hover over a tab name, click the settings button, and select an option. Drag and drop tabs to change their order.&#x20;
+Custom tabs can be renamed, hidden, duplicated, or deleted. Hover over a tab name, click the settings button, and select an option. Drag and drop tabs to change their order.
 
 To control when and to whom a custom tab is shown, select **Display settings** from the tab settings. In the display settings, you can:
 
@@ -53,7 +53,7 @@ Tab visibility permissions and display filters aren't included when you export a
         <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>The script that runs when an action button is clicked accepts only mandatory arguments through the pop up window and does not provide an option for any non-mandatory arguments to be filled in when the button is clicked. We recommend using a wrapper script to collect and validate arguments in scenarios where there can be a combination of mandatory and non-mandatory arguments for a button.</p></div>
 
     For information on **Filters and Transformers**, refer to [Filter and transform data](../../../automations/playbooks/build-your-playbook/customize-your-playbook/filter-and-transform-data).
-6. (Optional) Control when tabs and fields appear.&#x20;
+6. (Optional) Control when tabs and fields appear.
    * For a custom tab, hover over the tab name, click the settings button, and select **Display settings**.
    * For a field, select the field in the layout, click **More actions** (⋮), and select **Display filters**.
    * For details, see [Restrict and filter layout tabs and fields](restrict-and-filter-layout-tabs-and-fields).

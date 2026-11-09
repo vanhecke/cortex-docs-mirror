@@ -71,7 +71,7 @@ The **Grouping Timeframe** defines the time frame, in minutes, of how often Cort
 
 1. Enable the Slack option and click **Slack** to expand the form.
 2. Enter the Slack channel name and select from the list of available channels. Slack channels are managed independently of Cortex XSIAM in your Slack workspace. After integrating your Slack account with your Cortex XSIAM tenant, Cortex XSIAM displays a list of specific Slack channels associated with the integrated Slack workspace.
-3. Choose the format you want to send the syslog. If you choose **Alert**, you can choose the **Standard** or **Legacy** format. For more information about the legacy format, see [Log format for IOC and BIOC issues](../data-and-log-notification-formats/log-format-for-ioc-and-bioc-issues).
+3. Choose the format you want to send to Slack. If you choose **Alert**, you can choose the **Standard** or **Legacy** format. For more information about the legacy format, see [Log format for IOC and BIOC issues](../data-and-log-notification-formats/log-format-for-ioc-and-bioc-issues).
 
 </details>
 

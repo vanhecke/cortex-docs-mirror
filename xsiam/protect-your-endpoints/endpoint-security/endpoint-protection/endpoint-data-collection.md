@@ -10,6 +10,16 @@ When the Cortex XDR agent generates an issue on endpoint activity, a minimum set
 
 When you enable behavioral threat protection or EDR data collection in your endpoint security policy, the Cortex XDR agent can also continuously monitor endpoint activity for malicious event chains identified by Palo Alto Networks. The endpoint data that the Cortex XDR agent collects when you enable these capabilities varies by platform type.
 
+{% hint style="info" %}
+Note
+
+Cortex XDR agents apply limits and filters on network, file, and registry logs. To expand these limits and filters requires the Extended Threat Hunting Data (XTH) add-on.
+
+The tables below note whether specific logs require the XTH add-on.
+
+XDR collectors should be used to collect all event logs required for audits or correlation rules.
+{% endhint %}
+
 <details>
 
 <summary>Metadata collected for Cortex XDR agent issues</summary>

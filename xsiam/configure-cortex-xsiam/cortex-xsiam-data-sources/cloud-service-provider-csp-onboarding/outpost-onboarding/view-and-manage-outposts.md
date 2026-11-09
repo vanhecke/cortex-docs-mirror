@@ -25,7 +25,7 @@ The **Status** column shows the overall health of each outpost. An icon next to 
 | Error     | Red X            | The outpost has errors that you need to resolve. |
 | Disabled  | Gray minus sign  | The outpost is disabled.                         |
 
-A newly deployed outpost appears in **Pending** status until you complete CSP onboarding. For details, see [Outpost creation workflow](outpost-creation-workflow).
+A newly deployed outpost appears in **Connected** status after the outpost template deployment completes. For details, see [Outpost creation workflow](outpost-creation-workflow).
 
 To investigate an outpost that is not connected, right-click the outpost and select **View Outpost errors**.
 
