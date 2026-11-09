@@ -38,19 +38,6 @@
       "description": "First SSO access from ASN for user that shows suspicious characteristics.",
       "attackers_goals": "Use an account that was possibly compromised to gain access to the network.",
       "investigative_actions": "Confirm that the activity is benign (e.g. the user has switched locations and providers). Verify if the ASN is an approved ASN to authenticate from. Follow further actions done by the user."
-    },
-    {
-      "name": "Google Workspace - First SSO access from ASN for user",
-      "severity": "Informational",
-      "attack_tactics": [
-        "Initial Access (TA0001)"
-      ],
-      "attack_techniques": [
-        "Valid Accounts: Domain Accounts (T1078.002)"
-      ],
-      "description": "A user successfully authenticated via SSO with a new ASN.",
-      "attackers_goals": "Use an account that was possibly compromised to gain access to the network.",
-      "investigative_actions": "Confirm that the activity is benign (e.g. the user has switched locations and providers). Verify if the ASN is an approved ASN to authenticate from. Follow further actions done by the user."
     }
   ]
 }

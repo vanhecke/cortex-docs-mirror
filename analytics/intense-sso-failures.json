@@ -30,6 +30,22 @@
   "test_period": "10 Minutes",
   "variations": [
     {
+      "name": "Intense SSO failures via a suspicious IP",
+      "severity": "Low",
+      "attack_tactics": [
+        "Credential Access (TA0006)",
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Valid Accounts (T1078)",
+        "Brute Force: Password Spraying (T1110.003)",
+        "Brute Force: Password Guessing (T1110.001)"
+      ],
+      "description": "An abnormally high amount of SSO authentication attempts were seen within a short period of time. This could be the outcome of a brute-force login attempt.",
+      "attackers_goals": "An attacker is attempting to gain access to an account secured with MFA.",
+      "investigative_actions": "Check the legitimacy of this activity and determine whether it is malicious or not. Check whether a successful login was made after unsuccessful attempts."
+    },
+    {
       "name": "Intense SSO failures with suspicious characteristics",
       "severity": "Low",
       "attack_tactics": [

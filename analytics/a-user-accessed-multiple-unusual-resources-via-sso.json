@@ -45,6 +45,22 @@
       "investigative_actions": "Investigate the resources that were accessed to determine if they were used for legitimate purposes or malicious activity."
     },
     {
+      "name": "A user accessed multiple unusual resources via SSO with at least one IP tagged as a suspicious IP",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Valid Accounts (T1078)",
+        "Cloud Service Dashboard (T1538)",
+        "Cloud Service Discovery (T1526)"
+      ],
+      "description": "A user accessed multiple resources via SSO that are unusual for this user. This may be indicative of a compromised account.",
+      "attackers_goals": "Unusual resources may be accessed for various purposes, including exfiltration, lateral movement, etc.",
+      "investigative_actions": "Investigate the resources that were accessed to determine if they were used for legitimate purposes or malicious activity."
+    },
+    {
       "name": "Suspicious user access to multiple resources via SSO",
       "severity": "Low",
       "attack_tactics": [
