@@ -79,41 +79,27 @@ The DLP module includes the following capabilities, which extend how DLP inspect
 * USB channel on Windows:
   * Before Windows 11 version 22H2, DLP tracks only files copied to USB drives through File Explorer, Command Prompt, PowerShell, robocopy, or xcopy.
   * On Windows 11 version 22H2 and later, DLP tracks files copied by any application that uses the Windows copy API. Third-party copy applications aren't supported.
-* File share channel: Requires Cortex agent 9.4 and later. A data-in-motion rule applies to all external file shares. You can't limit the rule to specific shares or exclude approved shares.
-* Email: Direct email channel monitoring isn't supported. DLP inspects files that Microsoft Outlook accesses as a local application. To monitor browser-based email, use web upload rules.
-* AI coding tools on macOS: DLP doesn't follow the helper processes of Claude Code or Cursor. For example, if a user asks the AI agent to read a sensitive file with the `cat` command, the read succeeds.
+* File share channel: Requires Cortex agent 9.4 and later. A data-in-motion rule applies to all external file shares. You can't limit the rule to specific shares or exclude approved shares.&#x20;
+  * Limitation on macOS: File Share requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
+* Email: DLP inspects the content of both local Microsoft email clients and web-based email, but it does not evaluate the recipient. For example, if a user sends financial information, DLP will block the email based solely on the restricted content, regardless of who the recipient is.
+* AI coding tools on macOS: DLP at the moment doesn't track the child/helper processes of Claude Code or Cursor. So if the file is not directly uploaded into these tools, it will not be inspected. A fix is planned for the upcoming release.
 * Supported file size: up to 300 MB.
-* Classification depth: DLP extracts text from the first 50 MB of a file and classifies the first 10 MB of that text.
-* Minimum number of occurrences: DLP issues don't show the configured minimum or the number of matches found. DLP counts occurrences only in the first 10 MB of extracted text.
-* Unclassified files: A file that DLP can't classify isn't blocked, even if the rule is set to follow the main action (Block).
-* File retrieval: Backup copies for **Block** and **Report** issues require Cortex agent 9.4 and later. On earlier agent versions, you can retrieve only the current file on disk.
-* Archive files:
-  * DLP classifies up to 1,000 inner files per archive.
-  * DLP traverses up to 50 levels of nested archives. Content nested deeper isn't classified.
-  * tar.gz and tgz files aren't supported.
-  * Single-file .bz2, .bz, .zst, and .xz files aren't classified. Tar archives with these compressions, such as .tar.bz2, are supported.
-  * Highly compressed Office documents, such as .docx files, might not be classified inside an archive. The same documents are classified outside an archive.
+* Enhanced file retrieval that supports deleted or backup copies for **Block** and **Report** issues requires Cortex agent 9.4 and later. On earlier agent versions, you can retrieve only the current file on disk.
+* Archive file support: The system can scan up to 50 levels of nested archives.&#x20;
 * True file-type detection:
-  * Text-based files, such as CSV, source code, and plain text files, have no file signature, so DLP identifies them by file extension.
   * On Windows, content-based detection doesn't apply to files saved directly to a USB drive.
-  * On Windows, DLP identifies a file by its extension when a local application or command-line tool opens or copies the file for the first time.
-  * DLP keeps the detected file type until the file is modified, even after a policy change.
 * Handwritten text: Detection of handwritten text, such as in screenshots uploaded to AI applications, isn't supported.
 * OCR: OCR doesn't run on images embedded in other files, such as Office documents.
-* Exact data matching (EDM) and indexed document matching (IDM) aren't available for Endpoint DLP.
-* Sensitivity labels: Supported through the Azure integration. Filtering might be limited to whether a file has a label.
-* Data-in-motion rules: The **Action for Partial Classification** option isn't available.
+* Sensitivity Labels: Configuring Microsoft Office data integration is required to read specific labels. If left unconfigured, the system can only detect whether a label is present on a file, but cannot identify the specific label itself.&#x20;
 * Issue card file details: File Creation Time, Last Modified, and Original File Type require Cortex agent 9.4 and later.
 * Issue card: **Username** and **Hostname** appear only on issues with Medium severity and higher.
 * Browser extension:
   * The endpoint must be joined to a domain, and Chrome and Edge must be managed browsers.
   * The extension always detects the account signed in to the browser. On Google and Microsoft websites, Cortex agent 9.4 and later detects the account signed in to the browser tab.
-  * Extensions aren't enabled in Incognito or InPrivate mode by default.
+  * Extensions aren't enabled in Incognito or InPrivate mode by default. It is recommended to disable Incognito or InPrivate mode with browser policies.&#x20;
   * The Cortex data security extension and the Prisma Browser extension (PBX) can't be installed together. Installing both can cause repeated scanning when users upload files.
-  * Only custom web URLs can be a rule source. The predefined web application catalog can't be used as a source.
+  * Only custom web application groups are supported as the rule's source. Predefined web applications cannot be selected.
 * Performance on Windows:
-  * The DLP sandbox process uses about 200 MB of memory on average, and the agent uses less than 600 MB in total.
-  * CPU usage can briefly reach 100% of one core during file uploads to supported applications.
   * Copying large folders or heavy use of removable media can increase CPU load.
 
 </details>

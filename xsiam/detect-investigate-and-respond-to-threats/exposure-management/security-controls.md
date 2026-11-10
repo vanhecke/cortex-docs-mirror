@@ -41,22 +41,22 @@ Cortex Exposure Management assesses the effectiveness of the Cortex XDR Agent ba
 
 If the agent is not detected or you need to manage its deployment:
 
-* **Vulnerability Actions**: In the Actions tab of a vulnerability issue, you can find direct links to the Cortex XSIAM page for installing the agent (e.g., clicking + Install the Cortex Security Agent).
-* **Custom Controls**: While XDR agents are detected automatically, you can also manually inform Cortex XSIAM about custom security controls or other risk mitigation devices to better reflect your unique business requirements .
+* **Vulnerability Actions**: In the Actions tab of a vulnerability issue, you can find direct links to the Cortex XSIAM page for installing the agent (e.g., clicking **+ Install the Cortex Security Agen**t).
+* **Custom Controls**: While XDR agents are detected automatically, you can also manually inform Cortex XSIAM about custom security controls or other risk mitigation devices to better reflect your unique business requirements.
 
 #### **Verifying Detection**
 
 To verify that the agent is being recognized as a control, check the **Compensating Control Effectiveness** column in your Issues or Posture dashboards. If detected, the platform automatically calculates its state (e.g., Effective, Partially Effective, or Not Effective).
 
-For **Cortex XDR**, the platform evaluates effectiveness by verifying the presence of the agent and the configuration of specific protection modules, such as **Virtual Patching** and **Exploit Prevention**.
+For **Cortex XDR**, the platform evaluates effectiveness by verifying the presence of the agent and the configuration of specific protection modules, such as [Virtual Patching](https://cortex-docs.paloaltonetworks.com/cortex-xdr-virtual-patch/) and Exploit Prevention.
 
 #### **Security Checks for Cortex XDR**
 
 The Exposure Management module performs the following checks at the agent level :
 
 * **Agent Deployment**: Is the Cortex XDR agent installed and active on the specific asset associated with the vulnerability?
-* **Configuration Status**: Is the required security feature (like Virtual Patching) **enabled** in the endpoint policy?
-* **Content Version**: Does the agent have the necessary **content updates** to recognize and block the specific CVE?
+* **Configuration Status**: Is the required security feature enabled in the endpoint policy?
+* **Content Version**: Does the agent have the necessary content updates to recognize and block the specific CVE?
 
 #### **Effectiveness Values**
 
@@ -69,14 +69,14 @@ The Compensating Control Effectiveness status for XDR is determined by matching 
 | EFFECTIVE\_REQUIRES\_CONFIGURATION\_UPDATE | The agent and module are present, but the feature is currently **Disabled** or not configured to block the specific vulnerability .  |
 | EFFECTIVE\_REQUIRES\_CONTENT\_UPDATE       | The agent requires a **newer content version** or signature update to effectively mitigate the identified CVE .                      |
 | NOT\_EFFECTIVE                             | No agent is detected on the asset, or the agent/module does not support a signature for that specific vulnerability .                |
-| EXPECTED\_TO\_DISRUPT                      | Agent may not disrupt the exploit but will disrupt the attack.                                                                       |
+| EXPECTED\_TO\_DISRUPT                      | Agent may not disrupt the exploit, but will disrupt the attack.                                                                      |
 
 #### **Visualizing and Resolving Gaps**
 
-In the **Resolution** tab of an issue, the platform will provide prescriptive steps if an XDR control is not "Effective":
+In the **Resolution** tab of an issue, the platform will provide prescriptive steps if an XDR control is not Effective:
 
 * **Deploy Agent**: If no agent is found on a vulnerable workload, you'll receive a recommendation to deploy one.
-* **Enable Features**: If a module like Virtual Patching is disabled, the UI provides a direct link to the XDR product page to update the policy.
+* **Enable Features**: If a feature like Virtual Patching is disabled, the UI provides a direct link to the XDR product page to update the policy.
 * **Content Guidance**: For **Update Required** states, the platform indicates exactly which content version needs to be pushed to the endpoint.
 
 ## **NGFW as a Control**
@@ -328,16 +328,13 @@ Follow the steps below to create an effectiveness rule:
 2. Enter the required rule details in the fields as shown below:
    * **Name**: e.g., NGFW-Effective-Rule
    * **Description**: Automatically marks all NGFW-protected vulnerabilities findings as Effective.
-   * **Issue Category**: Vulnerability (A rule is restricted to a single Issue Category).
-   *   **Source Risk**: This is the "IF" condition. You can select CVE-ID, PRISMA-ID, GHSA-ID, or All.
+   * **Security Controls**: Select one or more Security Controls this rule applies to (e.g., Prod-Datacenter-NGFW).
+   * **Vulnerability IDs**: Enter the vulnerability IDs to include in the rule.
+   *   **Effectiveness Level**: Set to **Effective** if the Controls address the vulnerability.\
+       <br>
 
-       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Tip</h3><p>Use All, rather than selecting individual CVEs, unless you explicitly only want to mark specific CVEs as Effectively Mitigated.</p></div>
-   * **Security Controls**: Select one or more Security Controls this rule applies to (e.g., Prod-Datacenter-NGFW, Staging-NGFW).
-   * **Compensating Control Effectiveness**: This is the "THEN" action. Set to **Effective**.
-
-![effectiveness-rules.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b1367724bd5593c204be71e9c191a28da76c012d%2Fb07f57baefb4c8687f967f8a2dbe5ad24f874d0b0db5bc4152d34cc307e7426e.png?alt=media)
-
-Save the rule. After it is in effect, any new finding that matches these criteria will automatically have its effectiveness set to **Effective**.
+       <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fp4vXbuIl8rnsb3Xfnbjf%2Fimage.png?alt=media&#x26;token=c7bc1c24-037d-4f09-b5aa-bc1aa049f575" alt=""><figcaption></figcaption></figure>
+3. **Review and Save** the rule. After it is in effect, any new finding that matches these criteria will automatically have its effectiveness set to **Effective**.
 
 ## **Manage effectiveness rules**
 

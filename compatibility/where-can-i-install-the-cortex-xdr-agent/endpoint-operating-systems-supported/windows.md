@@ -46,32 +46,33 @@ Cortex XDR agent 7.9 was the last version to support Windows 7. Release 7.9.103-
 
 ### Windows 8
 
-All Windows 8 variants were supported until January 2023 (Microsoft EOL + 3 years). Release 7.9-CE, up to release 7.9.102-CE, offered support for Windows 8.1 until March 19, 2025. No new capabilities will be developed for these OS versions.
+All Windows 8 variants were supported until January 2023 (Microsoft EOL + 3 years). Release 7.9-CE, up to release 7.9.103-CE, supports Windows 8.1
 
-The extended-life agent 7.9.103-CE does not support Windows 8.1
+No new capabilities will be developed for this OS versions.
 
 ### Windows 10
 
 The Enterprise edition is tested for compatibility. Unless specifically stated otherwise, assume that all sub-editions are also compatible.
 
-|                                                            | Cortex XDR agent |     |        |     |     |        |
-| ---------------------------------------------------------- | ---------------- | --- | ------ | --- | --- | ------ |
-|                                                            | 9.3              | 9.2 | 9.1-CE | 9.1 | 9.0 | 8.7-CE |
-| 19H2, 20H1, 20H2, 21H1                                     | —                | —   | —      | —   | —   | ✓      |
-| Threshold LTSB, Redstone LTSB, Redstone 5 LTSB, 21H2, 22H2 | ✓                | ✓   | ✓      | ✓   | ✓   | ✓      |
-| <p>Windows 10 IoT Core<br>Windows 10 IoT Enterprise</p>    | ✓                | ✓   | ✓      | ✓   | ✓   | ✓      |
+|                                                            | Cortex XDR agent |     |     |        |     |        |
+| ---------------------------------------------------------- | ---------------- | --- | --- | ------ | --- | ------ |
+|                                                            | 9.4              | 9.3 | 9.2 | 9.1-CE | 9.1 | 8.7-CE |
+| 19H2, 20H1, 20H2, 21H1                                     | —                | —   | —   | —      | —   | ✓      |
+| Threshold LTSB, Redstone LTSB, Redstone 5 LTSB, 21H2, 22H2 | ✓                | ✓   | ✓   | ✓      | ✓   | ✓      |
+| <p>Windows 10 IoT Core<br>Windows 10 IoT Enterprise</p>    | ✓                | ✓   | ✓   | ✓      | ✓   | ✓      |
 
 ### Windows 11
 
 The Enterprise edition is tested for compatibility. Unless specifically stated otherwise, assume that all sub-editions are also compatible.
 
-|                               | Cortex XDR agent |     |        |     |     |        |
-| ----------------------------- | ---------------- | --- | ------ | --- | --- | ------ |
-|                               | 9.3              | 9.2 | 9.1-CE | 9.1 | 9.0 | 8.7-CE |
-| <p>25H2<br>x86_64 and ARM</p> | ✓                | ✓   | ✓      | ✓   | ✓   | —      |
-| <p>24H2<br>x86_64 and ARM</p> | ✓                | ✓   | ✓      | ✓   | ✓   | ✓      |
-| <p>23H2<br>x86_64 and ARM</p> | ✓                | ✓   | ✓      | ✓   | ✓   | ✓      |
-| <p>22H2<br>x86_64</p>         | ✓                | ✓   | ✓      | ✓   | ✓   | ✓      |
+|                                   | Cortex XDR agent |     |     |        |     |        |
+| --------------------------------- | ---------------- | --- | --- | ------ | --- | ------ |
+|                                   | 9.4              | 9.3 | 9.2 | 9.1-CE | 9.1 | 8.7-CE |
+| <p>26H2<br>x86_64 and aarch64</p> | ✓                | ✓   | —   | —      | —   | —      |
+| <p>25H2<br>x86_64 and aarch64</p> | ✓                | ✓   | ✓   | ✓      | ✓   | —      |
+| <p>24H2<br>x86_64 and aarch64</p> | ✓                | ✓   | ✓   | ✓      | ✓   | ✓      |
+| <p>23H2<br>x86_64 and aarch64</p> | ✓                | ✓   | ✓   | ✓      | ✓   | ✓      |
+| <p>22H2<br>x86_64</p>             | ✓                | ✓   | ✓   | ✓      | ✓   | ✓      |
 
 {% hint style="info" %}
 ### Note
@@ -91,4 +92,4 @@ Release 7.9-CE, up to release 7.9.102-CE, was supported Windows Server until Mar
 The extended-life agent 7.9.103-CE supports Windows Server 2008 R2 SP1 until December 31, 2027.
 {% endhint %}
 
-<table data-search="false"><thead><tr><th></th><th width="138.5">Cortex XDR agent</th><th width="109.25"></th><th width="108"></th><th width="109.25"></th><th width="105.5"></th><th width="108"></th><th width="110"></th></tr></thead><tbody><tr><td></td><td>9.3</td><td>9.2</td><td>9.1-CE</td><td>9.1</td><td>9.0</td><td>8.7-CE</td><td>7.9.103-CE</td></tr><tr><td>2025</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2022</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2019 LTSC<br>2019 Core</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2016</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2012 (Support until Oct 2027)<br>2012 R2 (Support until Oct 2027)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2012 Core</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2008 R2 SP1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>✓</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th></th><th width="138.5">Cortex XDR agent</th><th width="109.25"></th><th width="108"></th><th width="109.25"></th><th width="105.5"></th><th width="110"></th><th width="110"></th></tr></thead><tbody><tr><td></td><td>9.4</td><td>9.3</td><td>9.2</td><td>9.1-CE</td><td>9.1</td><td>8.7-CE</td><td>7.9.103-CE</td></tr><tr><td>2025</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2022</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2019 LTSC<br>2019 Core</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2016</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2012 (Support until Oct 2027)<br>2012 R2 (Support until Oct 2027)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2012 Core</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2008 R2 SP1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>✓</td></tr></tbody></table>

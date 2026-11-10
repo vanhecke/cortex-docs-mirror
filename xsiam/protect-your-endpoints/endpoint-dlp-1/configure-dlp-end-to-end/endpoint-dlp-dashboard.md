@@ -47,8 +47,3 @@ The **Endpoint DLP** dashboard combines three types of data that Cortex agents r
 | **Data-in-Motion daily volume**  | The total file size in DLP issues for each day.                                                                                                                                                                            | Shows spikes that can indicate bulk data movement. Review issues from spike days in the **Issues** table.                                                                                                     |
 | **Total blocked actions**        | The number of DLP issues where Endpoint DLP blocked the transfer, whether resolved or unresolved, in the selected timeframe. A percentage indicator shows the change in blocked actions.                                   | Shows the effect of DLP enforcement. Use the total to report how many transfers of sensitive data Endpoint DLP stopped.                                                                                       |
 | **Blocked actions**              | The number of blocked transfers for each day.                                                                                                                                                                              | Shows how enforcement changes over time. A rise after a rule change confirms blocking. A sudden spike without a rule change can indicate unusual user activity that needs investigation.                      |
-
-### Empty states
-
-* If no endpoints report DLP coverage, the whole **Endpoint DLP** dashboard shows an empty state with an action to start using Endpoint DLP.
-* Each widget shows its own empty state when it has no data for the selected timeframe.

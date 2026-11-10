@@ -84,7 +84,7 @@ Configuring a filter may remove data required by built-in detectors for security
 
 The following table highlights how the Data Pipeline relates to other data management options in Cortex XSIAM:
 
-| Point of Comparison    | Analytics Tier                             | Cortex Data Lake Tier                       | Data Pipeli                                                     |
+| Point of Comparison    | Analytics Tier                             | Cortex Data Lake Tier                       | Data Pipelines                                                  |
 | ---------------------- | ------------------------------------------ | ------------------------------------------- | --------------------------------------------------------------- |
 | **Primary Goal**       | Real-time Detection and Response           | Cost-effective Investigation and Compliance | Filtering and sampling data before ingestion to optimize costs. |
 | **Data Storage**       | Ingested and stored in Cortex XSIAM        | Ingested and stored in Cortex XSIAM         | None (filters data)                                             |

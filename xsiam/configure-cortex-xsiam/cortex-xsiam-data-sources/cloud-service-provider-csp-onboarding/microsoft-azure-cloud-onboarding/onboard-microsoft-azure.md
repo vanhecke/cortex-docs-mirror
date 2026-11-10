@@ -27,7 +27,6 @@ A service principal is an identity that an application uses to authenticate and 
 Cortex XSIAM uses the service principal to:
 
 * Authenticate to your Azure tenant without requiring interactive user sign-in during ongoing operations.
-* Perform the role assignments and resource provisioning defined in the authentication template you execute during onboarding.
 * Operate within the custom roles and scoped permissions you grant, following the principle of least privilege.
 
 When you onboard an Azure tenant for the first time, Cortex XSIAM checks automatically whether the Cortex service principal already exists in your tenant when you enter your tenant ID in the onboarding wizard. If the Cortex service principal does not yet exist in your tenant, you must create it before you can proceed with onboarding. Cortex XSIAM displays the Azure CLI command to run in the onboarding wizard. The user who runs this command must have the Application Administrator built-in Entra ID role. The Application Administrator role is required only to create the Cortex service principal. After the service principal exists in your tenant, you do not need this role to complete the rest of the onboarding process.

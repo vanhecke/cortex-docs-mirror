@@ -38,11 +38,7 @@ In these regions, enabling the Agents & LLM Experience and opting in to frontier
 5. Select the checkbox to confirm you understand the terms.
 6. Click **Confirm**.
 
-#### Enable the Agents & LLM Experience in a supported local region
-
-Use this procedure if your tenant is in a supported local region and the Agents & LLM Experience is currently disabled.
-
-If your organization requires data to remain strictly within your region, contact Customer Support to request local model access before you start this procedure. After Customer Support enables local model access for your tenant, you can select **Local model configuration** in step 3 to enable the Agents & LLM Experience with local models instead of opting in to the AI Hub.
+### Opt in to the AI Hub when the Agents & LLM Experience is disabled and the tenant is in region with supported local models&#x20;
 
 1. Go to **Settings > Configuration > General > Server Settings > AI Configuration**.
 2. Turn on the **Agents & LLM Experience** toggle.
@@ -51,6 +47,16 @@ If your organization requires data to remain strictly within your region, contac
 5. Scroll to the bottom of the terms to proceed with confirmation.
 6. Select the checkbox to confirm you understand the terms.
 7. Click **Confirm**.
+
+### Use local models
+
+If you currently have the Agents & LLM Experience enabled and your organization requires data to remain strictly within your region, you can continue to use local models without any configuration steps.
+
+For new tenants created after November 1, 2026, contact Customer Support to request local model access. After Customer Support enables local model access for your tenant, you can select **Local model configuration** instead of opting in to the AI Hub.
+
+* Go to **Settings > Configuration > General > Server Settings > AI Configuration**.
+* Turn on the **Agents & LLM Experience** toggle.
+* If the **Leverage advanced models** and **Local model configuration** options appear, select **Local model configuration.**
 
 ### After you opt in to the AI Hub
 
