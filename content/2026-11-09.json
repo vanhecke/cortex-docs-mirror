@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-09",
+  "sha": "3a3a2721d5ab43a102772461396146c51aa02f91",
+  "committed_at": "2026-11-09T21:10:55+02:00",
+  "packs": [
+    {
+      "name": "CommunityCommonScripts",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "ComputerVisionEngine",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Core",
+      "insertions": 956,
+      "deletions": 93
+    },
+    {
+      "name": "CyberChef",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DB2",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DeveloperTools",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "ExodusIntelligence",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleBigQuery",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCloudTranslate",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleKeyManagementService",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleVisionAPI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ImageOCR",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Infocyte",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Lacework",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftECM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OTRS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OnboardingIntegration",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PhishLabs",
+      "insertions": 91,
+      "deletions": 6
+    },
+    {
+      "name": "PolySwarm",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PowershellRemoting",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "QRCodeReader",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ReversingLabs_A1000",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ReversingLabs_TitaniumScale",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ReversingLabs_Titanium_Cloud",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SentinelOne",
+      "insertions": 49,
+      "deletions": 3
+    },
+    {
+      "name": "Snowflake",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TAXIIServer",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Tidy",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TrendMicroApex",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "UnifiVideoNVR",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Workday",
+      "insertions": 299,
+      "deletions": 28
+    },
+    {
+      "name": "XMatters",
+      "insertions": 8,
+      "deletions": 2
+    },
+    {
+      "name": "dnstwist",
+      "insertions": 9,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "fef38ba0cdf13563b7590702b87220a7739a1be3",
+      "subject": "fix: skip directory entries in SentinelOne fetched-file zip extraction (#46203) (#46518)"
+    },
+    {
+      "sha": "28eef462fc147b290a31e4bf57e24ac52b5ec8c4",
+      "subject": "Auto Updated Docker PR from 2026-11-08 GitLab Pipeline ID 14521148 [Success] (#46525)"
+    },
+    {
+      "sha": "76abd258e69d44bd40fd77c79197a2f873ede6f5",
+      "subject": "CIAC-18880: Add cloud and cloud_runtime_security modules to xMatters … (#46435)"
+    },
+    {
+      "sha": "fb825366933e6a2d49ac4f94e3cd2b632f6cb10a",
+      "subject": "[AUD Isolation] ImageOCR - from 2026-11-04 (#46473)"
+    },
+    {
+      "sha": "3494f4e742676c9e18cda49d86e8926c87beadb2",
+      "subject": "PhishLabs - Extended Attachments (#46516)"
+    },
+    {
+      "sha": "ff4a8f7ee870499a73807b538cdbf42ee9f6c8f1",
+      "subject": "Fix / XSUP-78452 / Workday escape XML special characters in credentials. (#46421)"
+    },
+    {
+      "sha": "3a3a2721d5ab43a102772461396146c51aa02f91",
+      "subject": "CRTX-289366: Migrate SearchIndicatorInEvents and DiagnoseSyslogCollector to Cortex built-in commands (#46448)"
+    },
+    {
+      "sha": "fc6fc91470c8b52e3b7c761fea265bc57fd406b9",
+      "subject": "Auto Updated Docker PR from 2026-11-05 GitLab Pipeline ID 14442813 [Success] (#46501)"
+    }
+  ]
+}
