@@ -4,7 +4,7 @@ description: >-
   and emerging trends.
 ---
 
-# Threat Intel Dashboard
+# Threat Intel dashboard
 
 The **Threat Intel Dashboard** visualizes threat intelligence data, such as threat objects and indicators, within your environment to help you understand data distribution and identify trends.
 

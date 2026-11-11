@@ -4,13 +4,13 @@ description: >-
   addresses, URLs, and file hashes.
 ---
 
-# XTI Indicators
+# XTI indicators
 
 XTI indicators help you identify and investigate suspicious or malicious activity.
 
 ## Indicator concepts
 
-XTI indicators are observables, structured representations of stateful properties or measurable events within a cyber environment, such as IP addresses and file hashes. Unlike the threat objects in the Threat Intel Library, indicators are high-volume, and, in some cases, frequently changing items that are used to identify malicious or suspicious activity, or other activity associated with security issues. XTI indicators include Indicators of Compromise (IOCs) and other non-malicious indicators.
+XTI indicators are observables, structured representations of stateful properties or measurable events within a cyber environment, such as IP addresses and file hashes. Unlike the threat objects in the Threat Intel Library, indicators are high-volume, and, in some cases, frequently changing items that are used to identify malicious or suspicious activity, or other activity associated with security issues. XTI indicators include indicators of compromise (IOCs) and other non-malicious indicators.
 
 ### Indicator types
 
@@ -23,9 +23,7 @@ XTI currently supports the following indicator types:
 
 ### Common indicator data model
 
-XTI Indicators share a set of common fields, such as _Verdict_, _Creation Method_, _Tags_, _First Seen_, and _Last Seen_.
-
-Additionally, each indicator type includes unique fields; for example, _File Type_ and _File Size_ are specific to file hashes.
+XTI indicators share a set of common fields, such as _Verdict_, _Creation Method_, _Tags_, _First Seen_, and _Last Seen_. Additionally, each indicator type includes unique fields; for example, _File Type_ and _File Size_ are specific to file hashes.
 
 ### Indicator verdict
 
@@ -41,17 +39,6 @@ Indicators are assigned the following verdicts:
 Users can modify the verdict.
 
 When multiple sources with the same reliability score return different verdicts for the indicator, XTI uses the most severe verdict. When the most reliable source returns an Unknown verdict, the verdict from the second most reliable source is used. If a user changes the verdict, the user-created verdict is used.
-
-#### Review indicator verdict
-
-You can review all the contributing verdicts from different sources. To do this:
-
-1. Navigate to the side pane of the specific indicator.
-2. Position the cursor over the Verdict field until the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fn6aFErGoOMUv9ApHYlck%2FScreenshot%202026-10-29%20at%202.11.12%E2%80%AFPM.png?alt=media\&token=b0f7e107-ce17-41f1-904f-788242af8925) tooltip appears next to it.
-3. Click on the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fn6aFErGoOMUv9ApHYlck%2FScreenshot%202026-10-29%20at%202.11.12%E2%80%AFPM.png?alt=media\&token=b0f7e107-ce17-41f1-904f-788242af8925) tooltip.
-4. The **Verdict Details** information appears:
-
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FELLl8Lyl1rSsBoD7w2e1%2Funknown.png?alt=media&#x26;token=ed033891-4ce4-4f5b-8ed7-24428b7fe89d" alt="" height="287" width="624">
 
 ### Indicator input sources
 
@@ -136,7 +123,7 @@ When you select an indicator, a side pane opens, providing highlights designed f
 
 * **Overview**: Shows highlights such as description, summary, and tags.
 * **Detections**: Lists cases and issues associated with the specific indicator, including cases based on direct IOC observation and cases based on Behavioral Threat Analysis (BTA). Select a **Cases** or **Issues** grouping to view cases or issues in a tabular view.
-* **Associations**: Lists related Threat Actors and Malware Families.
+* **Associations**: Lists related threat actors and malware families.
 * **Reports**: Shows reports related to the indicator.
 
 \

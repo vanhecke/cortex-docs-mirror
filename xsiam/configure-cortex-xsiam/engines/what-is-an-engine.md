@@ -13,16 +13,16 @@ While the Cortex XSIAM tenant includes a user interface that allows security ana
 You can install multiple engines on the same machine (Shell installation only), which is useful in a dev-prod environment where you do not want to have numerous engines in different environments and to manage those machines.
 
 {% hint style="info" %}
-You cannot share a multiple-engine installation with a single-engine installation.
+You cannot share a multi-engine installation with a single-engine installation.
 {% endhint %}
 
-**Engine architecture**
+### **Engine architecture**
 
 ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b0304600f73006f80c2e99e3266f11d356895c91%2F84bc2be2aebb0f69603b3215944bb0d9664960968d414a30076debc2f2c15079.png?alt=media)
 
 Within the network, you need to allow the engine to access the Cortex XSIAM’s IP address and listening port (by default, TCP 443). The engine always initiates the communication to Cortex XSIAM.
 
-**Engine use cases**
+### **Engine use cases**
 
 An engine can be used for the following purposes:
 

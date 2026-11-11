@@ -36,13 +36,7 @@ If upgrading from a 7.5-CE release line, even without explicitly providing the i
 Cortex XDR agent 7.9 was the last version to support Windows 7. Release 7.9.103-CE gives extended support until December 31, 2026. No new capabilities will be developed for these OS versions.
 {% endhint %}
 
-| Windows 7 Operating System                                | 8.0 and later versions | 7.9.103‑CE |
-| --------------------------------------------------------- | ---------------------- | ---------- |
-| Windows 7 Operating System                                | 8.0 and later versions | 7.9.103‑CE |
-| RTM                                                       | —                      | —          |
-| <p>Windows 7 SP1</p><p>(All editions except Home)</p>     | —                      | ✓          |
-| Embedded Standard 7 SP1                                   | —                      | ✓          |
-| <p>Embedded POSReady 7</p><p>(Based on Windows 7 SP1)</p> | —                      | ✓          |
+<table><thead><tr><th>Windows 7 Operating System</th><th width="322">8.0 and later versions</th><th>7.9.103‑CE</th></tr></thead><tbody><tr><td>Windows 7 Operating System</td><td>8.0 and later versions</td><td>7.9.103‑CE</td></tr><tr><td>RTM</td><td>—</td><td>—</td></tr><tr><td><p>Windows 7 SP1</p><p>(All editions except Home)</p></td><td>—</td><td>✓</td></tr><tr><td>Embedded Standard 7 SP1</td><td>—</td><td>✓</td></tr><tr><td><p>Embedded POSReady 7</p><p>(Based on Windows 7 SP1)</p></td><td>—</td><td>✓</td></tr></tbody></table>
 
 ### Windows 8
 

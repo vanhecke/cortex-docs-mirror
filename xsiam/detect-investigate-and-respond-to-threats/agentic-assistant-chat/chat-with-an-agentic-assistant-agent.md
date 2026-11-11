@@ -95,25 +95,21 @@ The agent receives only data that is already displayed to you. If your conversat
   \
   For complex actions, the system may indicate that it's taking some time. An action that runs for more than five minutes fails with a timeout error.
 
-**Review the plan and execution**
+**Review the execution**
 
-Cortex Agentic Assistant operates with transparency. The agent's proposed plan or steps for any action are always visible.
-
-Click **Plan** and expand the chevron to review the detailed breakdown of what the agent intends to do.
-
-JSON artifacts are created when agents create objects or retrieve information. JSON artifacts are available directly in the agent’s plan view to provide technical context for results.
+JSON artifacts are created when agents create objects or retrieve information. JSON artifacts are available to provide technical context for results.
 
 {% hint style="info" %}
 ### Note
 
-An agent's proposed plans and results may contain inaccuracies or errors. Always review the results carefully to ensure you fully understand the proposed action before proceeding.
+An agent's plans and results may contain inaccuracies or errors. Always review the results carefully to ensure you fully understand before proceeding.
 {% endhint %}
 
 **Safeguards for chat security and control**
 
 Cortex Agentic Assistant implements the following safeguards to ensure agent plans and executions are secure, approved, and maintains your control over critical system changes.
 
-* Agents are designed to intelligently validate their proposed plans, ensuring that all necessary permissions are in place before any action is taken.
+* Agents are designed to intelligently validate their plans, ensuring that all necessary permissions are in place before any action is taken.
 * Cortex Agentic Assistant clarifies ambiguous prompt intentions and blocks requests that may be exploitative or harmful, for example, to perform a malicious operation.
 * Agents always require explicit approval for sensitive actions. When an automation rule triggers an agent through Agentic Response, Cortex XSIAM creates a shared conversation for the issue. In a shared conversation, any user with access to the issue and the **Interact with agents** permission can approve or decline a sensitive action.
 * Conversations that you start in the Agentic Assistant chat are private. Conversations that Agentic Response creates for an issue are shared, and analysts who can open the issue can view them. Cortex XSIAM records all actions that agents perform in the **agentix\_agents\_actions** dataset, including who initiated each action, which action was taken, the prompt that led to it, and when it ran. For actions in a run that an automation rule triggers, the user is recorded as **Agentic Response**.

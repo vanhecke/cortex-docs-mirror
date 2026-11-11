@@ -16,4 +16,4 @@ Long-running integrations should not run on load-balancing groups.
 
 **Command Example**
 
-**`!url url="www.cnn.com" using=urlscan.io_instance_1`**
+`!url url="www.cnn.com" using=urlscan.io_instance_1`

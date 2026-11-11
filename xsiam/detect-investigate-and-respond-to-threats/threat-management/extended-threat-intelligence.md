@@ -6,14 +6,14 @@ description: >-
 
 # Extended Threat Intelligence
 
-Extended Threat Intelligence (XTI) offers operationalized Threat Intelligence (TI) seamlessly integrated across the Cortex platform.
+Extended Threat Intelligence (XTI) offers operationalized threat intelligence (TI) seamlessly integrated across the Cortex platform.
 
 <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FfgqohfZlHMei5r9mobRS%2Funknown.png?alt=media&#x26;token=d63be7a9-dc9a-4afe-b999-2ec139433e8e" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page listing threat actors." height="411" width="624"><figcaption></figcaption></figure>
 
 XTI offers the following core capabilities:
 
 * **Threat Intel Library:** Powered by Unit 42 threat intel data, the Threat Intel Library provides a unified catalog of curated threat objects (threat actors, malware families, vulnerabilities, and reports), helping you understand the broader threat landscape.
-* **XTI Indicators:** XTI indicators include first-party indicators, as well as observables extracted from detections, third-party intel normalization and aggregation, and customer-managed indicators.
+* **XTI indicators:** XTI indicators include first-party indicators, as well as observables extracted from detections, third-party intel normalization and aggregation, and customer-managed indicators.
 * **TI context in case and issue investigations:** Cases and issues are enriched with the XTI threat intelligence, providing SOC analysts with threat intel context during case and issue investigations.
 * **AI-driven Behavioral Threat Analysis (BTA):** XTI correlates observed behaviors and evidence from security cases and issues with known threat actor Tactics, Techniques, and Procedures (TTPs).
 * **TI investigations through XQL:** Build investigations and hunt queries, and correlate threat intel data with issues data through Cortex Query Language (XQL) using the full depth of XTI intelligence library.

@@ -9,7 +9,7 @@ description: >-
 {% hint style="info" %}
 **License**
 
-This feature is included with Enterprise Runtime Security, Cortex XSIAM Enterprise, Cortex XSIAM Premium, or Cloud Runtime Security.
+This feature is included with any Cortex XSIAM license, Enterprise Runtime Security, or Cloud Runtime Security.
 {% endhint %}
 
 The Local Agent Settings applet on the Palo Alto Networks Broker VM enables you to:

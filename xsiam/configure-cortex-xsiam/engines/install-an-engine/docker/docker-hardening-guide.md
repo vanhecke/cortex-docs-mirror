@@ -8,7 +8,16 @@ The following describes the engine settings we recommend for securely running Do
 
 When editing the configuration file, you can limit container resources, open file descriptors, limit available CPU, and more. For example, add the following keys to the configuration file:
 
-`{"docker.run.internal.asuser": true,"limit.docker.cpu": true,"limit.docker.memory": true,"python.pass.extra.keys": "--pids-limit=256##--ulimit=nofile=1024:8192"}`
+{% code overflow="wrap" %}
+```json
+{
+  "docker.run.internal.asuser": true,
+  "limit.docker.cpu": true,
+  "limit.docker.memory": true,
+  "python.pass.extra.keys": "--pids-limit=256##--ulimit=nofile=1024:8192"
+}
+```
+{% endcode %}
 
 {% hint style="info" %}
 We recommend reviewing _Docker network hardening_ below before changing any parameters in the configuration file.

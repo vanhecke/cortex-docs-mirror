@@ -10,18 +10,18 @@ description: >-
 
 <summary>dbus-daemon process leak</summary>
 
-Podman version 3.4.1 and lower has a [known issue](https://github.com/containers/podman/issues/9727) that dbus-daemon processes may leak when running in an environment containing the dbus-x11 OS package. The issue occurs when the dbus-x11 OS package is installed, for example, when installing an X11 desktop environment like GNOME desktop on the host machine. If you experience this issue, you see a large number of dbus-daemon processes owned by the demisto OS user. To check if you are affected by the issue, run the following command:
+Podman version 3.4.1 and lower has a [known issue](https://github.com/containers/podman/issues/9727) where dbus-daemon processes may leak when running in an environment containing the dbus-x11 OS package. The issue occurs when the dbus-x11 OS package is installed, for example, when installing an X11 desktop environment like GNOME on the host machine. If you experience this issue, you will see a large number of dbus-daemon processes owned by the demisto OS user. To check if you are affected by the issue, run the following command:
 
-**`ps -fe | grep demisto | grep dbus-daemon`**
+`ps -fe | grep demisto | grep dbus-daemon`
 
 To fix this issue:
 
 1.  Remove the dbus-x11 OS package and dependent packages by running the following command:
 
-    **`sudo yum remove dbus-x11`**
-2.  After removal you can kill the leaked dbus-daemon processes by running the following OS command:
+    `sudo yum remove dbus-x11`
+2.  After removal, you can kill the leaked dbus-daemon processes by running the following OS command:
 
-    **`pgrep -u demisto dbus-daemon | xargs sudo kill`**
+    `pgrep -u demisto dbus-daemon | xargs sudo kill`
 
 </details>
 
@@ -31,10 +31,12 @@ To fix this issue:
 
 When Podman fails to run with an “Invalid argument” error, such as:
 
+{% code overflow="wrap" %}
 ```
 ERRO[0000] running `/usr/bin/newuidmap 15936 0 1029 1 1 165536 65536 65537 200000 65536`: newuidmap: write to uid_map failed: Invalid argument
 Error: cannot set up namespace using "/usr/bin/newuidmap": exit status 1
 ```
+{% endcode %}
 
 This can be caused by duplicate lines for Cortex XSIAM in `/etc/subuid` and `/etc/subgid`.
 
@@ -48,7 +50,7 @@ To fix this issue:
     demisto:200000:65536
     splunk:331072:65536
     ```
-2.  If this is the case, edit the file as root, and remove the extra line(s) for Cortex XSIAM. The line you should keep is the one that ends with 200000:65536. Continuing with the above example, here is the end result:
+2.  If this is the case, edit the file as root, and remove the extra line(s) for Cortex XSIAM. The line you should keep is the one that ends with 200000:65536. Continuing with the above example, here is the result:
 
     ```
     alice:100000:65536
@@ -65,26 +67,26 @@ To fix this issue:
 
 When encountering errors in Cortex XSIAM that are Podman related, such as:
 
-* **`failed to run "docker ps". stderr: [], err: [Timeout. Process killed (1400)`**
-* **`Timeout while waiting for pong response [error 'Read timed out (15s)`**
-* **`Error: error joining network namespace of container 06b8aec6eabe2e735128e3a72cb06c8ae2d97ade60a56ab555034442ea4e2a84: error retrieving network namespace at /tmp/podman-run-989/netns/cni-86dca01c-bd84-1aaf-85fb-72b659a8e42a: unknown FS magic on "/tmp/podman-run-993/netns/cni-86dca01c-bd84-1aaf-85fb-72b659a8e42a": 58465342`**
+* `failed to run "docker ps". stderr: [], err: [Timeout. Process killed (1400)`
+* `Timeout while waiting for pong response [error 'Read timed out (15s)`
+* `Error: error joining network namespace of container 06b8aec6eabe2e735128e3a72cb06c8ae2d97ade60a56ab555034442ea4e2a84: error retrieving network namespace at /tmp/podman-run-989/netns/cni-86dca01c-bd84-1aaf-85fb-72b659a8e42a: unknown FS magic on "/tmp/podman-run-993/netns/cni-86dca01c-bd84-1aaf-85fb-72b659a8e42a": 58465342`
 
-1.  Verify that Podman is running properly with the **`demisto`** OS user by performing the following steps:
+1.  Verify that Podman is running properly with the `demisto` OS user by performing the following steps:
 
-    *   Change the OS user to **`demisto`** by running the following command:
+    *   Change the OS user to `demisto` by running the following command:
 
-        **`sudo su - -s /bin/bash demisto`**
+        `sudo su - -s /bin/bash demisto`
     *   Check that your system complies with the minimum requirements, and view general system information such as host architecture, CPU, OS, registries, container storage path, etc., by running the following command:
 
-        **`podman info`**
+        `podman info`
     *   Check all active running containers, container names, and IDs by running the following command:
 
-        **`podman ps`**
+        `podman ps`
     *   Check that Podman can run a container by running the following command:
 
-        **`podman run --rm -t demisto/python3:3.10.4.29342 echo "podman is working"`**
+        `podman run --rm -t demisto/python3:3.10.4.29342 echo "podman is working"`
 
-    If any of the Podman commands are not working, try running with the **`--log-level=debug`** to receive additional details as to why it is failing. For example:
+    If any of the Podman commands are not working, try running with the `--log-level=debug` to receive additional details as to why it is failing. For example:
 
     `podman --log-level=debug ps`
 
@@ -97,25 +99,25 @@ When encountering errors in Cortex XSIAM that are Podman related, such as:
 
     1.  Stop the engine by running the following command:
 
-        **`sudo systemctl stop d1`**
-    2.  Ensure that all Podman containers of the **`demisto`** user are stopped by running the following command:
+        `sudo systemctl stop d1`
+    2.  Ensure that all Podman containers of the `demisto` user are stopped by running the following command:
 
-        **`ps -fe | grep demisto | grep 'podman run'`**
+        `ps -fe | grep demisto | grep 'podman run'`
 
         If required, kill the running containers.
-    3.  Delete the following directories (assuming the **`demisto`** OS user's home directory is at: /home/demisto)
+    3.  Delete the following directories (assuming the `demisto` OS user's home directory is at: /home/demisto)
 
-        * **`sudo rm -rf /home/demisto/.cache/containers/`**
-        * **`sudo rm -rf /home/demisto/.local/share/containers/`**
-        * **`sudo rm -rf /tmp/podman-run-$(id -u demisto)`**
-        * **`sudo rm -rf /tmp/containers-user-$(id -u demisto)`**
-        * **`sudo rm -rf /tmp/tmp/run-$(id -u demisto)`**
+        * `sudo rm -rf /home/demisto/.cache/containers/`
+        * `sudo rm -rf /home/demisto/.local/share/containers/`
+        * `sudo rm -rf /tmp/podman-run-$(id -u demisto)`
+        * `sudo rm -rf /tmp/containers-user-$(id -u demisto)`
+        * `sudo rm -rf /tmp/tmp/run-$(id -u demisto)`
 
-        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong><code>$(id -u demisto)</code></strong> is used to get the <strong><code>demisto</code></strong> user ID, which is part of the directory name. For example, <strong><code>/tmp/podman-run-993</code></strong></p><p>Not all the directories above may be present.</p></div>
+        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><code>$(id -u demisto)</code> is used to get the <strong><code>demisto</code></strong> user ID, which is part of the directory name. For example, <strong><code>/tmp/podman-run-993</code></strong></p><p>Not all the directories above may be present.</p></div>
     4.  Start the engine by running the following command:
 
-        **`sudo systemctl start d1`**
-    5. Verify that Podman is working properly with the **`demisto`** OS user by following step 1.
+        `sudo systemctl start d1`
+    5. Verify that Podman is working properly with the `demisto` OS user by following step 1.
 
 </details>
 
@@ -163,16 +165,16 @@ If the container storage directory is not owned AND exclusively used by the demi
 If the procedure set out in the Verify Podman installation section above does not solve the Podman issue and you require assistance from Support, do the following:
 
 1. Include the following files as part of the support case:
-   * **`/etc/containers/storage.conf`**
-   *   **`/home/demisto/.config/containers/storage.conf`**
+   * `/etc/containers/storage.conf`
+   *   `/home/demisto/.config/containers/storage.conf`
 
        If the file does not exist, indicate that there is no such file.
-   *   **`/home/demisto/.config/containers/registries.conf`**
+   *   `/home/demisto/.config/containers/registries.conf`
 
        If the file does not exist, indicate that there is no such file.
 2.  Include the output of the following commands as the **`demisto`** user.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>To change to the <strong><code>demisto</code></strong> OS user, run the following command:</p><p><strong><code>sudo su - -s /bin/bash demisto</code></strong></p><ul><li><strong><code>podman info</code></strong></li><li><strong><code>podman images</code></strong></li><li><strong><code>podman --log-level=debug ps</code></strong></li><li><strong><code>podman --log-level=debug run --rm -t demisto/python3:3.10.4.29342 echo "podman is working</code></strong></li></ul></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>To change to the <code>demisto</code> OS user, run the following command:</p><p><code>sudo su - -s /bin/bash demisto</code></p><ul><li><code>podman info</code></li><li><code>podman images</code></li><li><code>podman --log-level=debug ps</code></li><li><code>podman --log-level=debug run --rm -t demisto/python3:3.10.4.29342 echo "podman is working</code></li></ul></div>
 
 </details>
 

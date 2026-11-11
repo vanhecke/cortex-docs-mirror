@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2345,
+  "page_count": 2349,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -8219,6 +8219,12 @@
                           "children": []
                         }
                       ]
+                    },
+                    {
+                      "title": "Use the Cortex Container Registry",
+                      "path": "configure-cortex-xsiam/engines/install-an-engine/docker/use-the-cortex-xsoar-container-registry",
+                      "type": "document",
+                      "children": []
                     }
                   ]
                 },
@@ -9674,6 +9680,12 @@
                     {
                       "title": "Data Ingestion",
                       "path": "detect-investigate-and-respond-to-threats/monitor-dashboards-and-reports/dashboard-reference/system-dashboards/data-ingestion",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Identity Security",
+                      "path": "detect-investigate-and-respond-to-threats/monitor-dashboards-and-reports/dashboard-reference/system-dashboards/identity-security",
                       "type": "document",
                       "children": []
                     }
@@ -11399,7 +11411,7 @@
                   "children": []
                 },
                 {
-                  "title": "XTI Indicators",
+                  "title": "XTI indicators",
                   "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators",
                   "type": "document",
                   "children": [
@@ -11426,6 +11438,12 @@
                       "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/indicator-field-structure",
                       "type": "document",
                       "children": []
+                    },
+                    {
+                      "title": "Event fields used for extracting indicators from issues",
+                      "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/event-fields-used-for-extracting-indicators-from-issues",
+                      "type": "document",
+                      "children": []
                     }
                   ]
                 },
@@ -11448,7 +11466,7 @@
                   "children": []
                 },
                 {
-                  "title": "Threat Intel Dashboard",
+                  "title": "Threat Intel dashboard",
                   "path": "detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/threat-intel-dashboard",
                   "type": "document",
                   "children": []
@@ -12026,6 +12044,12 @@
               "children": []
             }
           ]
+        },
+        {
+          "title": "Managed Services in Cortex XSIAM",
+          "path": "detect-investigate-and-respond-to-threats/managed-services-in-cortex-xsiam",
+          "type": "document",
+          "children": []
         }
       ]
     },

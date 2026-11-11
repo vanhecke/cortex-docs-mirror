@@ -12,14 +12,14 @@ The XTI Threat Intel Library is powered by high-fidelity Unit 42 data.
 
 The following types of threat objects are part of the library:
 
-* Threat Actors
-* Malware Families
+* Threat actors
+* Malware families
 * Vulnerabilities
 * Reports
 
 To access the Threat Intel Library, go to **Threat Management → Threat Intelligence → Threat Intel Library**.
 
-## Threat Actors
+## Threat actors
 
 Use the **Threat Actors** tab to research threat actors. It can display listings in card view with a graphical representation for each threat object or in list view. You can search for specific threat actors in the search box.
 
@@ -38,7 +38,7 @@ When you select a threat actor, a side pane opens and the following tabs provide
 * **IOCs**: Lists indicators of compromise linked to the threat actor.
 * **Reports**: Lists reports related to the threat actor. Select a specific report category to view all related reports that fall in that category.
 
-## Malware Families
+## Malware families
 
 Use the **Malware Families** tab to research malware families. You can set filters, such as malware family name, aliases, and associated threat actors, to search for malware families.
 
@@ -81,9 +81,12 @@ You can access the reports as follows:
 * From **Threat Actors** and **Malware Families** tabs in **Threat Intel Library**
 * From Behavioral Threat Analysis (BTA) citations and publication lists available for BTA-eligible cases
 
-#### Accessing reports from Threat Actors and Malware Families tabs in Threat Intel Library
+#### Accessing reports from Threat Intel Library
 
-You can access reports associated with a specific threat actor or malware family through the **Reports** tab available for that threat object in the **Threat Intel Library**.
+You can access reports associated with a specific threat actor or malware family through the **Reports** tab available for that threat object in the **Threat Intel Library:**
+
+* To access reports associated with a specific threat actor, navigate to the **Threat Intel Library**, click on the threat actor, and then navigate to the **Reports** tab.&#x20;
+* To access reports associated with a specific malware family, navigate to the **Threat Intel Library**, click on the malware family, and then navigate to the **Reports** tab.&#x20;
 
 <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FnZxrrfvAIHfElfQXP4WR%2Funknown.png?alt=media&#x26;token=f78b63a7-0d44-4584-8a9c-352c6fc3c1f7" alt="This screenshot from Cortex UI shows the page listing reports for a specific threat object." height="269" width="624"><figcaption></figcaption></figure>
 
@@ -106,7 +109,7 @@ There is detailed information available for each report available from XTI.
 The following information is available about each report:
 
 * **Overview:** Includes the link to the report (if the report is publicly available), the name of its publisher, the date of publishing, and the summary of the report content.
-* **Associations:** Lists Threat Actors and Malware Families associated with the content of the report.
+* **Associations:** Lists threat actors and malware families associated with the content of the report.
 * **IOCs:** Lists indicators of compromise associated with the content of the report.
 
 \

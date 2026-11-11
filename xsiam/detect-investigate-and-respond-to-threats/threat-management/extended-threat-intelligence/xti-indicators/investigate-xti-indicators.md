@@ -31,5 +31,16 @@ When you select an indicator, a side pane opens, providing highlights designed f
 * The **Overview** tab shows highlights such as sources, description, tags, verdict (and contributing verdicts), and associated threat objects.
 * The **Details** tab displays both default and custom indicator fields. Cortex manages default fields and maps similar third-party attributes to them. The remaining fields are directly populated from third-party intelligence and shown as custom fields. Consequently, indicators from first-party Unit 42 intelligence contain only default fields, while third-party indicators contain both default and custom fields.
 * The **Detections** tab lists cases and issues associated with the specific indicator, including cases based on direct IOC observation and cases based on Behavioral Threat Analysis (BTA). Select a **Cases** or **Issues** grouping to view cases or issues in a tabular view.
-* The **Associations** tab lists related Threat Actors and Malware Families.
+* The **Associations** tab lists related threat actors and malware families.
 * The **Reports** tab shows reports related to the indicator.
+
+### Review indicator verdict
+
+You can review all the contributing verdicts from different sources. To do this:&#x20;
+
+1. Navigate to the side pane of the specific indicator.
+2. Position the cursor over the Verdict field until the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fn6aFErGoOMUv9ApHYlck%2FScreenshot%202026-10-29%20at%202.11.12%E2%80%AFPM.png?alt=media\&token=b0f7e107-ce17-41f1-904f-788242af8925) tooltip appears next to it.
+3. Click on the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fn6aFErGoOMUv9ApHYlck%2FScreenshot%202026-10-29%20at%202.11.12%E2%80%AFPM.png?alt=media\&token=b0f7e107-ce17-41f1-904f-788242af8925) tooltip.
+4. The **Verdict Details** information appears:
+
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FELLl8Lyl1rSsBoD7w2e1%2Funknown.png?alt=media&#x26;token=ed033891-4ce4-4f5b-8ed7-24428b7fe89d" alt="" height="287" width="624">

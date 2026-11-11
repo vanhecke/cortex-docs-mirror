@@ -6,128 +6,152 @@ description: >-
 
 # Install an engine
 
-When you install the engine, the `d1.conf` is installed on the engine machine, which contains engine properties such as proxy, log level, and log files. If Docker/Podman is already installed, the **`python.engine.docker`** and **`powershell.engine.docker`** keys are set to **`true`**. If Docker or Podman is not available when the engine is installed, the key is set to **`false`**. If so, you need to set the key to **`true`** after installing Docker and Podman. Verify that **`python.engine.docker`** and **`powershell.engine.docker`** configuration keys are present in the **`d1.conf`** file.
+When you install the engine, the `d1.conf` is installed on the engine machine, which contains engine properties such as proxy, log level, and log files.
+
+If Docker/Podman is already installed, the `python.engine.docker` and `powershell.engine.docker` keys are set to `true`.
+
+If Docker or Podman is not available when the engine is installed, the key is set to `false`. If so, you need to set the key to `true` after installing Docker and Podman. Verify that `python.engine.docker` and **`powershell.engine.docker`** configuration keys are present in the **`d1.conf`** file.
 
 {% hint style="info" %}
-If you are using DEB, RPM, or Zip installation, install Docker or Podman.
+If you are using DEB, RPM, or ZIP installation, install Docker or Podman.
 
 Natively running Python or PowerShell integrations/scripts on Windows or Linux is not supported on Cortex XSIAM engines.
 {% endhint %}
 
-<details>
-
-<summary>Installation types</summary>
+### Cortex XSIAM engine installation types
 
 Cortex XSIAM supports the following file types for installation on the engine machine:
 
-*   **Shell:** For all Linux deployments, including Ubuntu and SUSE. Automatically installs Docker/Podman, downloads Docker/Podman images, enables remote engine upgrade, and allows installation of multiple engines on the same machine.
-
-    The installation file is selected for you. Shell installation supports the purge flag, which by default is false. To uninstall an engine, run the installer with the purge flag enabled.
-
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>When upgrading an engine that was installed using the Shell installation, you can use the <strong>Upgrade Engine</strong> feature in the <strong>Engines</strong> page. For Amazon Linux 2-type engines, you need to upgrade these engine types using a zip-type engine and not use the <strong>Upgrade Engine</strong> feature.</p><p>If you use the shell installer, Docker/Podman is automatically installed. We recommend using Linux and not Windows to be able to use the shell installer, which installs all dependencies.</p></div>
-* **DEB:** For Ubuntu operating systems.
-*   **RPM:** RHEL operating systems.
-
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Use DEB and RPM installation when the shell installation is not available. You need to manually install <a href="install-an-engine/docker/install-docker">Docker</a> or <a href="install-an-engine/podman/install-podman">Podman</a> and any dependencies.</p></div>
-* **Zip:** Used for Amazon Linux 2 machines.
-* **Configuration:** Configuration file for download. When you install one of the other options, this configuration file (`d1.conf` ) is installed on the engine machine.
+| Operating system | Details                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shell            | <p>For all Linux deployments, including Ubuntu and SUSE.</p><p>Automatically installs Docker/Podman, downloads Docker/Podman images, enables remote engine upgrades, and allows installation of multiple engines on the same machine.</p><p>The installation file is selected for you. Shell installation supports the purge flag, which is false by default. To uninstall an engine, run the installer with the purge flag enabled.</p> |
+| DEB              | For Ubuntu operating systems.                                                                                                                                                                                                                                                                                                                                                                                                            |
+| RPM              | For RHEL operating systems.                                                                                                                                                                                                                                                                                                                                                                                                              |
+| ZIP              | Used for Amazon Linux 2 machines.                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Configuration    | Configuration file for download. When you install one of the other options, this `d1.conf` file is installed on the engine machine.                                                                                                                                                                                                                                                                                                      |
 
 {% hint style="info" %}
-For DEB/RPM engines, Python (including 3.x) and the containerization platform (Docker/Podman) must be installed and configured. For Docker or Podman to work correctly on an engine, [IPv4 forwarding](https://docs.docker.com/network/bridge/#enable-forwarding-from-docker-containers-to-the-outside-world) must be enabled.
+* When upgrading an engine installed using the Shell installation, use **Upgrade Engine** on the **Engines** page.
+* For Amazon Linux 2 engines, use a zip-type engine and do not use **Upgrade Engine**.
+* For DEB and RPM installations, manually install [install-docker](install-an-engine/docker/install-docker "mention") or [install-podman](install-an-engine/podman/install-podman "mention") and all dependencies.
+* For DEB/RPM engines, Python (including 3.x) and the containerization platform (Docker/Podman) must be installed and configured. For Docker or Podman to work correctly on an engine, [IPv4 forwarding](https://docs.docker.com/network/bridge/#enable-forwarding-from-docker-containers-to-the-outside-world) must be enabled.
 {% endhint %}
 
-</details>
+### Install an engine
 
-<details>
+{% stepper %}
+{% step %}
+### Create an engine
 
-<summary>How to install an engine</summary>
+1. Select **Settings** → **Configurations** → **Data Broker** → **Engines** → **Create New Engine**.
+2. In the **Engine Name** field, add a meaningful name for the engine.
+3. Select an installer type.
+4.  (Optional) (Shell only) Select the checkbox to enable multiple engines on the same machine.
 
-1. Create an engine.
-   1. Select **Settings** → **Configurations** → **Data Broker** → **Engines** → **Create New Engine**.
-   2. In the **Engine Name** field, add a meaningful name for the engine.
-   3. Select one of the installer types from the list.
-   4.  (Optional) (Shell only) Select the checkbox to enable multiple engines to run on the same machine.
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>If you have an existing engine and you did not select the checkbox, and now you want to install another engine on the same machine, you need to delete the existing engine.</p></div>
+5. (Optional) Add any required configuration in JSON format.
+6. Click **OK** to create the engine.
+{% endstep %}
 
-       If you have an existing engine, and you did not select the checkbox, and now you want to install another engine on the same machine, you need to delete the existing engine.
-   5. (Optional) Add any required configuration in JSON format.
-   6. Click **OK** to create the engine.
-2.  For shell installation, do the following:
+{% step %}
+### Shell installation
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Tip</h3><p>For Linux systems, we recommend using the shell installer. If using Amazon Linux 2, use the zip installer (see step 4).</p></div>
+For Linux systems, use the Shell installer. For Amazon Linux 2, use the ZIP installer.
 
-    1. Move the `.sh` file to the engine machine using a tool such as SSH or PuTTY.
-    2.  On the engine machine, grant execution permission by running the following command:
+1. Move the `.sh` file to the engine machine using a tool such as SSH or PuTTY.
+2. On the engine machine, grant execution permission by running the following command:\
+   `chmod +x /<engine-file-path>`
+3. Install the engine by typing one of the following commands:
+   * With tools: ` sudo`` `` `_`<engine-file-path>`_
+   * Without tools: ` sudo`` `` `_`<engine-file-path> -- -tools=false`_
 
-        **`chmod +x /<engine-file-path>`**
-    3.  Install the engine by typing one of the following commands:
+{% hint style="info" %}
+If you receive a `permissions denied` error, it is likely that you do not have permission to access the **`/tmp`** directory.
 
-        With tools: **` sudo`` `` `**_**`<engine-file-path>`**_
+If the installer fails to start due to a permissions issue, even if running as root, add one of the following two arguments when running the installer:
 
-        Without tools: **` sudo`` `` `**_**`<engine-file-path> -- -tools=false`**_
+* `--target <path>` - Extracts the installer files into the specified custom path.
+* `--keep` - Extracts the installer files into the current working directory (without cleaning at the end).
 
-        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>If you receive a <strong><code>permissions denied</code></strong> error, it is likely that you do not have permission to access the <strong><code>/tmp</code></strong> directory.</p><p>If the installer fails to start due to a permissions issue, even if running as root, add one of the following two arguments when running the installer:</p><ul><li><code>--target &#x3C;path></code> - Extracts the installer files into the specified custom path.</li><li><code>--keep</code> - Extracts the installer files into the current working directory (without cleaning at the end).</li></ul><p>If using installer options such as <code>-- -tools=false</code>, the option should come after the <code>--target</code> or <code>--keep</code> arguments. For example:</p><p><code>sudo ./d1-installer.sh --target /some/temp/dir -- -tools=false</code></p><p>If you set a custom path when you run the installer, you must also set a custom path for upgrading your engine or the upgrade will fail. For more information, see <a href="upgrade-an-engine">Upgrade an engine</a>.</p></div>
-3. For RPM/DEB installation, do the following:
-   1. Move the file to the required machine using a tool such as SSH or PuTTY.
-   2.  Type one of the following installation commands:
+If using installer options such as `-- -tools=false`, the option should come after the `--target` or `--keep` arguments. For example:
 
-       | Machine Type | Install Command                               |
-       | ------------ | --------------------------------------------- |
-       | RHEL (RPM)   | **`sudo rpm -Uvh d1-2.5_15418-1.x86_64.rpm`** |
-       | Ubuntu (DEB) | **`sudo dpkg --install d1_xxx_amd64.deb`**    |
-   3.  Start the engine by running one of the following commands:
+`sudo ./d1-installer.sh --target /some/temp/dir -- -tools=false`
 
-       | Machine Type | Start Command                 |
-       | ------------ | ----------------------------- |
-       | RHEL (RPM)   | **`sudo systemctl start d1`** |
-       | Ubuntu (DEB) | **`sudo service d1 restart`** |
-4. For Zip installation on Amazon Linux 2, run the following commands:
-   1.  Create the engine folder.
+If you set a custom path when you run the installer, you must also set a custom path for upgrading your engine, or the upgrade will fail. For more information, see [Upgrade an engine](upgrade-an-engine).
+{% endhint %}
+{% endstep %}
 
-       **`mkdir /usr/local/demisto`**
-   2.  Unzip the engine files to the folder created in the previous step.
+{% step %}
+### RPM/DEB installation
 
-       **`unzip ./d1.zip -d /usr/local/demisto`**
-   3.  Allow the process to bind to low-numbered ports.
+1. Move the file to the required machine using a tool such as SSH or PuTTY.
+2. Type one of the following installation commands:
+   * RHEL (RPM): `sudo rpm -Uvh d1-2.5_15418-1.x86_64.rpm`
+   * Ubuntu (DEB): `sudo dpkg --install d1_xxx_amd64.deb`
+3. Start the engine by running one of the following commands:
+   * RHEL (RPM): `sudo systemctl start d1`
+   * Ubuntu (DEB): `sudo service d1 restart`
+{% endstep %}
 
-       **`setcap CAP_NET_BIND_SERVICE=+eip /usr/local/demisto/d1_linux_amd64`**
-   4.  Change the owner of `/usr/local/demisto` to the demisto user.
+{% step %}
+### ZIP installation
 
-       **`chown -R demisto:demisto /usr/local/demisto`**
-   5.  In `/etc/systemd/system` edit the `d1.service` file as follows (adjust the directory and the name of the binary file if needed).
+For ZIP installation on Amazon Linux 2, run the following commands:
 
-       ```programlisting
-        [Unit]
-       Description=Demisto Engine Service
-       After=network.target
-       [Service]
-       Type=simple
-       User=demisto
-       WorkingDirectory=/usr/local/demisto
-       ExecStart=/usr/local/demisto/d1_linux_amd64
-       EnvironmentFile=/etc/environment
-       Restart=always
-       [Install]
-       WantedBy=multi-user.target
-       ```
-   6.  Run the following commands:
+1. Create the engine folder.\
+   `mkdir /usr/local/demisto`
+2. Unzip the engine files to the folder created in the previous step.\
+   `unzip ./d1.zip -d /usr/local/demisto`
+3. Allow the process to bind to low-numbered ports.\
+   `setcap CAP_NET_BIND_SERVICE=+eip /usr/local/demisto/d1_linux_amd64`
+4. Change the owner of `/usr/local/demisto` to the demisto user.\
+   `chown -R demisto:demisto /usr/local/demisto`
+5. In `/etc/systemd/system` edit the `d1.service` file as follows (adjust the directory and the name of the binary file if needed).
 
-       `chown root:root /etc/systemd/system/d1.service`
+```programlisting
+ [Unit]
+Description=Demisto Engine Service
+After=network.target
+[Service]
+Type=simple
+User=demisto
+WorkingDirectory=/usr/local/demisto
+ExecStart=/usr/local/demisto/d1_linux_amd64
+EnvironmentFile=/etc/environment
+Restart=always
+[Install]
+WantedBy=multi-user.target
+```
 
-       `chmod 644 /etc/systemd/system/d1.service`
-   7.  Run the engine process.
+6. Run the following commands:\
+   `chown root:root /etc/systemd/system/d1.service` \
+   `chmod 644 /etc/systemd/system/d1.service`&#x20;
+7. Run the engine process.\
+   `systemctl start d1`&#x20;
+8. Verify that the engine is running.\
+   `systemctl status d1`
+{% endstep %}
 
-       **`systemctl start d1`**
-   8.  Verify that the engine is running.
+{% step %}
+### Verify that the engine is connected
 
-       **`systemctl status d1`**
-5. Verify that the engine you created is connected.
-   1. Select **Settings** → **Configurations** → **Data Broker** → **Engines**.
-   2. Locate your engine on the **Engines** page and check that it is connected.
-6.  When the engine is connected, you can add the engine to a load-balancing group by clicking **Load-Balancing Group** on the Engines page.
+1. Select **Settings** → **Configurations** → **Data Broker** → **Engines**.
+2. Locate your engine on the **Engines** page and verify that it is connected.
+{% endstep %}
 
-    If you want to add the engine to a new group, click **Add to new group** from the list.
+{% step %}
+### (Optional) Add the engine to a load-balancing group
 
-    When the engine is in the load-balancing group, it cannot be used as an individual engine and does not appear when configuring an engine from the list.
-7. (Optional) After installing the engine, you may want to set up a proxy, set up Docker hardening, or perform other related engine configurations. For more information, see [Configure Engines](configure-engines). You can also configure an integration instance to run on the engine you created.
+When the engine is connected, you can add an engine to a load-balancing group by clicking **Load-Balancing Group** on the Engines page.
 
-</details>
+If you want to add the engine to a new group, click **Add to new group** from the list.
+
+When the engine is in the load-balancing group, it cannot be used as an individual engine and does not appear when configuring an engine from the list.
+{% endstep %}
+
+{% step %}
+### (Optional) Set up a proxy
+
+After installing the engine, you may want to set up a proxy, set up Docker hardening, or perform other related engine configurations. For more information, see [configure-engines](configure-engines "mention"). You can also configure an integration instance to run on the engine you created.
+{% endstep %}
+{% endstepper %}

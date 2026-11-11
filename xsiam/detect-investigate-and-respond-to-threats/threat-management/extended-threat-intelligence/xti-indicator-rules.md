@@ -6,9 +6,9 @@ description: >-
 
 # XTI indicator rules
 
-Use XTI indicator rules to monitor your environment for known threat indicators—such as malicious IPs, domains, and file hashes. Configure an indicator rule to scan collected log data and generate an issue for investigation upon a match.
+Use indicator rules to monitor your environment for known threat indicators—such as malicious IPs, domains, and file hashes. Configure an indicator rule to scan collected log data and generate an issue for investigation upon a match.
 
-XTI indicator rules offer smart, dynamic targeting. In addition to manually selecting static lists of indicators, you can build dynamic, attribute-based filters using rich threat intelligence context. For example, you can create a rule that automatically targets "all indicators linked to a specific threat actor with a malicious verdict". As new intel is ingested that matches your filters, the rule dynamically updates its scope without manual intervention. Historical lookback through recurring retrohunting enables ongoing scanning of past log data.
+Indicator rules offer smart, dynamic targeting. In addition to manually selecting static lists of indicators, you can build dynamic, attribute-based filters using rich threat intelligence context. For example, you can create a rule that automatically targets "all indicators linked to a specific threat actor with a malicious verdict". As new intel is ingested that matches your filters, the rule dynamically updates its scope without manual intervention. Historical lookback through recurring retrohunting enables ongoing scanning of past log data.
 
 ## Out-of-the box indicator rules
 
@@ -26,7 +26,7 @@ You can create a detection rule using a static list of manually selected indicat
 
 ## Indicator rule limits
 
-* Each tenant is limited to a maximum of 4 million indicators flagged by indicator rules.
+* Each tenant is limited to a maximum of 4,000,000 indicators flagged by indicator rules.
 * The maximum number of indicators allowed per rule depends on the scoping mechanism used (static list or dynamic filter). Rules using static lists support up to 1,000 indicators, while rules using dynamic filters can support up to 1,000,000 indicators. If you require a higher limit, reach out to Palo Alto Networks.
 * Retrohunting evaluates 200 events per indicator, processing the earliest 200 events ingested.
 

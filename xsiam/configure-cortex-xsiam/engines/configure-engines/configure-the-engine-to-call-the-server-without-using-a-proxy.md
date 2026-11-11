@@ -9,8 +9,16 @@ In some cases, due to specific environment architecture, you may need to configu
 1.  On the computer where you have installed the engine, go to the directory for `d1.conf` file.
 
     For RPM, DEB, Shell go to `/usr/local/demisto`.
-2.  Add the following configuration:
+2. Add the following configuration:
 
-    | Key                          | Value                               |
-    | ---------------------------- | ----------------------------------- |
-    | **`engine.to.server.proxy`** | **`false`** (default is **`true`**) |
+{% code overflow="wrap" %}
+```json
+{
+  "engine.to.server.proxy": "false"
+}
+```
+{% endcode %}
+
+{% hint style="info" %}
+Default is `true`.
+{% endhint %}

@@ -1,7 +1,5 @@
 ---
-description: >-
-  Salesforce Automation and Remediation commands for playbooks and the War Room
-  for Cortex XSIAM.
+description: Salesforce Automation and Remediation commands for playbooks and the War Room.
 ---
 
 # Automation and remediation commands

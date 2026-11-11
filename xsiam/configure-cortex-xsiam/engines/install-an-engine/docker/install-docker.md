@@ -14,7 +14,7 @@ Cortex XSIAM supports the latest Docker Engine release and these corresponding L
 
 Older Docker Engine releases from the past 12 months are also supported. Known compatibility issues may require an upgrade before Support can assist.
 
-#### Docker installation by operating system
+### Docker installation by operating system
 
 * [Red Hat](#install-docker-distribution-for-red-hat-on-an-engine-server)
 * [Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
@@ -27,13 +27,13 @@ Red Hat Docker deployments need Mirantis Container Runtime (formerly Docker Engi
 To use the Mirantis Container Runtime (formerly Docker Engine - Enterprise) follow the [deployment guide](https://docs.mirantis.com/welcome/mcr) for your operating system distribution.
 {% endhint %}
 
-#### Verify Docker user and permissions
+### Verify Docker user and permissions
 
 Verify Docker user
 
 If you installed an engine before installing Docker, verify the `demisto` operating system user is part of the Docker operating system group.
 
-1.  Run **`id demisto`** verify. For example:
+1.  Run `id demisto` verify. For example:
 
     ```
     id demisto
@@ -58,6 +58,6 @@ Verify user permissions
 
 To verify that the operating system user (demisto) has the necessary permissions and can run Docker containers, run the following command from the OS command line.
 
-**`sudo -u demisto docker run --rm -it demisto/python:1.3-alpine python --version`**
+`sudo -u demisto docker run --rm -it demisto/python:1.3-alpine python --version`
 
 If everything is configured properly, you will receive the following output. `Python 2.7.14`.

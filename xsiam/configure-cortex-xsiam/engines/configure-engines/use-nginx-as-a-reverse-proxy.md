@@ -12,14 +12,14 @@ If you want to use an engine (d1) through the reverse proxy, you need to modify 
 
 <summary>Install NGINX</summary>
 
-You can install NGINX on the Red Hat/Amazon (yum) and Ubuntu Linux distributions. For full instructions and available distributions, see [NGINX documentation](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/).
+You can install NGINX on Red Hat/Amazon (yum) and Ubuntu Linux distributions. For full instructions and available distributions, see [NGINX documentation](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/).
 
 1. On the engine, run one of the following commands according to your Linux system:
-   * **RedHat/Amazon:** **`sudo yum install nginx`**
-   * **Ubuntu:** **`sudo apt-get install nginx`**
+   * RedHat/Amazon: `sudo yum install nginx`
+   * Ubuntu: `sudo apt-get install nginx`
 2.  (Optional) Verify the NGINX installation by running the following command:
 
-    **`sudo nginx -v`**
+    `sudo nginx -v`
 
 </details>
 
@@ -31,7 +31,7 @@ You should not use self-signed certificates for production systems. It is recomm
 
 1.  To use OpenSSL to generate a self-signed certificate, on the engine machine, run the following command:
 
-    **`sudo openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -keyout /etc/nginx/cert.key -out /etc/nginx/cert.crt`**
+    `sudo openssl req -x509 -nodes -days 3650 -newkey rsa:2048 -keyout /etc/nginx/cert.key -out /etc/nginx/cert.crt`
 2. When prompted, complete the on-screen instructions to complete the required fields.
 
 </details>
@@ -47,7 +47,7 @@ You should not use self-signed certificates for production systems. It is recomm
 
     Replace **`DEMISTO_ENGINE`** with the appropriate hostname.
 
-    ```programlisting
+    ```json
     # Replace DEMISTO_ENGINE with the appropriate hostname. If needed, change port 443 to the port on which the engine is listening.
 
     upstream demisto {
@@ -100,10 +100,10 @@ You should not use self-signed certificates for production systems. It is recomm
     }
     ```
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>For multi-tenant deployments, replace <strong><code>location ~ ^/(websocket|d1ws|d2ws) {</code></strong> with <strong><code>location ~ ^/(acc_\S+/)?(websocket|d1ws|d2ws)</code></strong></p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>For multi-tenant deployments, replace <code>location ~ ^/(websocket|d1ws|d2ws) {</code> with <code>location ~ ^/(acc_\S+/)?(websocket|d1ws|d2ws)</code></p></div>
 3.  Restart the NGINX server by typing the following command:
 
-    **`sudo service nginx restart`**
-4. Verify you can access the engine by browsing to the NGINX server host.
+    `sudo service nginx restart`
+4. Verify that you can access the engine by browsing to the NGINX server host.
 
 </details>

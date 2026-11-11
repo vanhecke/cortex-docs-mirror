@@ -1,10 +1,10 @@
 # MacOS Bluetooth MDM profile
 
-Follow these steps to deploy the MDM profile for macOS endpoints running Cortex XDR agent with the device control Bluetooth feature, using the Palo Alto Networks Bluetooth configuration profile file. This configuration is only needed if you are using the Mac Bluetooth device control feature.
+Follow these steps to deploy the MDM profile for macOS endpoints running the Cortex XDR agent with the device control Bluetooth feature, using the Palo Alto Networks Bluetooth configuration profile file. This configuration is only needed if you are using the Mac Bluetooth device control feature.
 
 1. If this has not been done previously, follow the instructions for installing the unified configuration profile to your MDM tool. [Install with a unified configuration profile for MDMs](install-with-a-unified-configuration-profile-for-mdms)
 2. Download the signed or unsigned configuration profile.
-   *   [Download the Signed Bluetooth profile](https://docs-cortex.paloaltonetworks.com/v/u/YGNa_1xtKUlLJjnjs93J2A) (CortexXDR\_Bluetooth\_Profile\_V1\_Signed.zip)
+   *   [Download the Signed Bluetooth profile](#signed-bluetooth-profile) (CortexXDR\_Bluetooth\_Profile\_V1\_Signed.zip)
 
        SHA256: 4a57adc67db69f176acf8b57dcb8b5ba38f6b584eef3383f1ed7b559b8b47111
 

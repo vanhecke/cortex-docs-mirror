@@ -6,26 +6,26 @@ description: Configure Docker memory limits to manage resources for Cortex XSIAM
 
 We recommend limiting available memory for each container to 1 GB.
 
-If **`swap limit capabilities`** is enabled (see **How to check if your system supports swap limit capabilities** above), in Cortex XSIAM configure the memory limitation using the following advanced parameters.
+If **`swap limit capabilities`** is enabled (see **How to check if your system supports swap limit capabilities** above), in Cortex XSIAM, configure the memory limitation using the following advanced parameters.
 
-1. Edit the engine configuration file either by editing the `d1.conf` file, or If you installed via Shell, you can edit the configuration in the UI as well as editing the file directly. For details, see [Configure engines](../../../configure-engines).
+1. Edit the engine configuration file either by editing the `d1.conf` file, or if you installed via Shell, you can edit the configuration in the UI as well as editing the file directly. For details, see [Configure engines](../../../configure-engines).
 2.  Add the following keys.
 
-    **`"limit.docker.memory": true, "docker.memory.limit": "1g"`**
+    `"limit.docker.memory": true, "docker.memory.limit": "1g"`
 
-    If you do not want to apply Docker memory limitations, you should explicitly set the advanced parameter: **`limit.docker.memory`** to **`false`**.
+    If you do not want to apply Docker memory limitations, you should explicitly set the advanced parameter: `limit.docker.memory` to `false`.
 3. Save the changes.
 4.  Restart the demisto service on the engine machine.
 
-    **`sudo systemctl start d1`**
+    `sudo systemctl start d1`
 
-    (Ubuntu) **`sudo service d1 restart`**
+    (Ubuntu) `sudo service d1 restart`
 5. Test the memory limit.
    1. Go to Investigation & Response → Automation → Scripts → New Script.
-   2. In the Script Name file, type **`TestMemory`**.
+   2. In the Script Name file, type `TestMemory`.
    3.  Add the following script:
 
-       ```
+       ```python
        from multiprocessing import Process
        import os
 

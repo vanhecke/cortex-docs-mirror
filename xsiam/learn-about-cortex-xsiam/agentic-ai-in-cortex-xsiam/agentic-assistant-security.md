@@ -48,7 +48,7 @@ All prompts and responses stay inside that region’s compute boundary, aligning
 
 ### **Transparency**
 
-You can see how the agent reaches its answer. Click the down arrow next to the **Plan**, to view how the user input was interpreted, the planned steps, and the actions used. You can view JSON artifacts created during plan execution, when data was retrieved, or when an object was created.
+You can view JSON artifacts created during plan execution, when data was retrieved, or when an object was created.
 
 ### Auditing
 
