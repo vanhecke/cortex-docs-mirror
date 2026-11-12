@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-11",
+  "sha": "3f520e6ca708b725cc92f4bd8aa4c8c9215259b5",
+  "committed_at": "2026-11-11T19:41:51+02:00",
+  "packs": [
+    {
+      "name": "AggregatedScripts",
+      "insertions": 52,
+      "deletions": 1
+    },
+    {
+      "name": "ApiModules",
+      "insertions": 28,
+      "deletions": 1
+    },
+    {
+      "name": "Armis",
+      "insertions": 177,
+      "deletions": 13
+    },
+    {
+      "name": "BmcHelixRemedyForce",
+      "insertions": 342,
+      "deletions": 37
+    },
+    {
+      "name": "BmcITSM",
+      "insertions": 292,
+      "deletions": 66
+    },
+    {
+      "name": "Censys",
+      "insertions": 523,
+      "deletions": 148
+    },
+    {
+      "name": "GithubMaltrailFeed",
+      "insertions": 10,
+      "deletions": 5
+    },
+    {
+      "name": "UrlScan",
+      "insertions": 88,
+      "deletions": 4
+    }
+  ],
+  "commits": [
+    {
+      "sha": "fecba7a95a02c406ed9f7488765e234428c314c8",
+      "subject": "CIAC-19045: add cloud and cloud_runtime_security licenses to BMC Heli… (#46521)"
+    },
+    {
+      "sha": "27fa829a1fe2d3c0ec502c5b31f19fbf1786ba32",
+      "subject": "[XSUP-80287] Armis Event Collector - save fetch progress when an event type fails (#46515)"
+    },
+    {
+      "sha": "3876d20dbc17f1cef4b740edbcb2fcb07a4ece01",
+      "subject": "Censys Release v3.2.4 (#46396) (#46551)"
+    },
+    {
+      "sha": "fca453db9ce42824ea430a20e50c2789a1a975f9",
+      "subject": "*-enrichment script: Skip enrichment flow on Cortex XDR tenants (#46492)"
+    },
+    {
+      "sha": "3f520e6ca708b725cc92f4bd8aa4c8c9215259b5",
+      "subject": "URLScan.io - Extend Outputs (#46553)"
+    }
+  ]
+}
