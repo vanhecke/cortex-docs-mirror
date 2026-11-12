@@ -18,7 +18,7 @@ We recommend following these steps to ensure all requirements for setting up DLP
 
 Configure endpoint DLP settings to define your organization's DLP setup.
 
-See [Configure endpoint DLP settings](configure-endpoint-dlp-settings#configure-endpoint-dlp-settings-in-cortex-xsiam).
+See [Configure endpoint DLP settings](configure-dlp-end-to-end/configure-endpoint-dlp-settings).
 {% endstep %}
 
 {% step %}
@@ -74,7 +74,7 @@ See [DLP status in all endpoints](configure-dlp-end-to-end/dlp-status-in-all-end
 
 Open the DLP issue card to review the evidence for a data-in-motion rule violation, retrieve the file that triggered the issue, and manage the issue.
 
-See [View the DLP issue card panel](configure-dlp-end-to-end/cortex-dlp-threat-detection-and-issues).
+See [View the DLP issue card panel](configure-dlp-end-to-end/view-the-dlp-issue-card-panel).
 {% endstep %}
 
 {% step %}

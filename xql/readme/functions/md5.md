@@ -152,4 +152,3 @@ config timeframe = 1d
 
 * **Stages**: [`alter`](../stages/alter)
 * **Functions**: [`sha1`](sha1), [`sha256`](sha256), [`sha512`](sha512)
-* **Datasets**: [`xdr_data`](https://www.google.com/search?q=%5Bhttps://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction%5D\(https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction\))

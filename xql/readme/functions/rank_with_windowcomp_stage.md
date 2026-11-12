@@ -104,5 +104,4 @@ dataset = xdr_data
 ## Related articles
 
 * **Stages**: [`windowcomp`](../stages/windowcomp), [`comp`](../stages/comp), [`sort`](../stages/sort)
-* **Functions**: [`row_number()`](row_number_with_windowcomp_stage), `dense_rank()`
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`row_number`](row_number_with_windowcomp_stage), `dense_rank`

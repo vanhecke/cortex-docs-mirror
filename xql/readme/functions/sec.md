@@ -105,5 +105,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`alter`](../stages/alter), [`fields`](../stages/fields), [`limit`](../stages/limit)
-* **Functions**: [`cos()`](cos), [`csc()`](csc), `sech()`, [`cot()`](cot)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`cos`](cos), [`csc`](csc), `sech`, [`cot`](cot)

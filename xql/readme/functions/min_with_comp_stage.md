@@ -94,5 +94,4 @@ dataset = xdr_data
 ## Related articles
 
 * **Stages**: [`comp`](../stages/comp), [`fields`](../stages/fields), [`limit`](../stages/limit)
-* **Functions**: [`max()`](max_with_comp_stage), [`min (windowcomp)`](min_with_windowcomp_stage), [`least()`](least)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`max`](max_with_comp_stage), [`min windowcomp`](min_with_windowcomp_stage), [`least`](least)

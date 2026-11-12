@@ -60,12 +60,12 @@ This capability proactively safeguards sensitive information. Future enhancement
 
 The DLP module includes the following capabilities, which extend how DLP inspects files, where it enforces data-in-motion rules, and what evidence it keeps for investigation.
 
-| Capability                                                                                                                               | What the capability does                                                                                                                                       | Availability                                  |
-| ---------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
-| [Archive file classification](cortex-data-loss-prevention-dlp-module-overview/archive-file-classification)                               | Inspects the files inside archives, including compressed and nested archives up to 50 levels deep, and applies the matching rule action to the entire archive. | Cortex agent 9.3 and later                    |
-| [True-file type detection](cortex-data-loss-prevention-dlp-module-overview/true-file-type-detection)                                     | Identifies binary files by their content instead of their file extension, so renaming a file doesn't bypass data-in-motion rules.                              | Cortex agent 9.4 and later                    |
-| [File share channel](cortex-data-loss-prevention-dlp-module-overview/file-share-channel)                                                 | Applies data-in-motion rules to files that users copy or save from an endpoint to a network file share.                                                        | Cortex agent 9.4 and later, Windows and macOS |
-| [File retrieval for Block and Report issues](cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-block-and-report-issues) | Retrieves the exact file version that triggered a Block or Report issue, even after the user changes or deletes the original file.                             | Cortex agent 9.4 and later                    |
+| Capability                                                                                                     | What the capability does                                                                                                                                       | Availability                                  |
+| -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
+| [Archive file classification](cortex-data-loss-prevention-dlp-module-overview/archive-file-classification)     | Inspects the files inside archives, including compressed and nested archives up to 50 levels deep, and applies the matching rule action to the entire archive. | Cortex agent 9.3 and later                    |
+| [True-file type detection](cortex-data-loss-prevention-dlp-module-overview/true-file-type-detection)           | Identifies binary files by their content instead of their file extension, so renaming a file doesn't bypass data-in-motion rules.                              | Cortex agent 9.4 and later                    |
+| [File share channel](cortex-data-loss-prevention-dlp-module-overview/file-share-channel)                       | Applies data-in-motion rules to files that users copy from an endpoint to a network file share.                                                                | Cortex agent 9.4 and later, Windows and macOS |
+| [File retrieval for DLP issues](cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-dlp-issues) | Retrieves the exact file version that triggered a DLP issue, even after the user changes or deletes the original file.                                         | Cortex agent 9.4 and later                    |
 
 </details>
 
@@ -79,13 +79,13 @@ The DLP module includes the following capabilities, which extend how DLP inspect
 * USB channel on Windows:
   * Before Windows 11 version 22H2, DLP tracks only files copied to USB drives through File Explorer, Command Prompt, PowerShell, robocopy, or xcopy.
   * On Windows 11 version 22H2 and later, DLP tracks files copied by any application that uses the Windows copy API. Third-party copy applications aren't supported.
-* File share channel: Requires Cortex agent 9.4 and later. A data-in-motion rule applies to all external file shares. You can't limit the rule to specific shares or exclude approved shares.&#x20;
+* File share channel: Requires Cortex agent 9.4 and later. A data-in-motion rule applies to network file shares. You can't limit the rule to specific shares or exclude approved shares.&#x20;
   * Limitation on macOS: File Share requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
 * Email: DLP inspects the content of both local Microsoft email clients and web-based email, but it does not evaluate the recipient. For example, if a user sends financial information, DLP will block the email based solely on the restricted content, regardless of who the recipient is.
 * AI coding tools on macOS: DLP at the moment doesn't track the child/helper processes of Claude Code or Cursor. So if the file is not directly uploaded into these tools, it will not be inspected. A fix is planned for the upcoming release.
 * Supported file size: up to 300 MB.
 * Enhanced file retrieval that supports deleted or backup copies for **Block** and **Report** issues requires Cortex agent 9.4 and later. On earlier agent versions, you can retrieve only the current file on disk.
-* Archive file support: The system can scan up to 50 levels of nested archives.&#x20;
+* Archive file support: The system can scan up to 50 levels of nested archives.
 * True file-type detection:
   * On Windows, content-based detection doesn't apply to files saved directly to a USB drive.
 * Handwritten text: Detection of handwritten text, such as in screenshots uploaded to AI applications, isn't supported.

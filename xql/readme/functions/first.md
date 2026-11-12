@@ -77,5 +77,4 @@ config timeframe = 1d
 ## **Related Articles**
 
 * **Stages**: [comp](../stages/comp), [filter](../stages/filter), [fields](../stages/fields), [limit](../stages/limit)
-* **Functions**: [earliest()](earliest), [last()](last), [latest()](latest)
-* **Datasets**: [xdr\_data](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [earliest](earliest), [last](last), [latest](latest)

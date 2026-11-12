@@ -616,4 +616,3 @@ config timeframe = 1d
 
 * **Stages**: [`alter`](alter), [`fields`](fields), [`config`](config), [`limit`](limit)
 * **Functions**: [`to_number`](../functions/to_number), [`json_extract_scalar`](../functions/json_extract_scalar)
-* **Datasets**: [`xdr_data`](https://www.google.com/search?q=%5Bhttps://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction%5D\(https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction\))

@@ -75,4 +75,3 @@ dataset = xdr_data
 
 * **Stages**: [`comp`](../stages/comp), [`sort`](../stages/sort), [`fields`](../stages/fields)
 * **Functions**: [`values()`](values), [`count()`](count_with_comp_stage)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)

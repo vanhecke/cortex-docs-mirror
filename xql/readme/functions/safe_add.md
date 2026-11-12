@@ -105,5 +105,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`alter`](../stages/alter), [`fields`](../stages/fields), [`limit`](../stages/limit)
-* **Functions**: [`add()`](add), [`safe_subtract()`](safe_subtract), [`safe_multiply()`](safe_multiply), [`coalesce()`](coalesce)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`add`](add), [`safe_subtract`](safe_subtract), [`safe_multiply`](safe_multiply), [`coalesce`](coalesce)

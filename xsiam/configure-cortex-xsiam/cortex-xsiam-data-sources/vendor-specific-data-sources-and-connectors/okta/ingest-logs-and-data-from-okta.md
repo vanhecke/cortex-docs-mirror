@@ -82,4 +82,7 @@ Data is routed differently depending on which collection option is enabled:
 * Activity Data (using **Collect Logs**)
   * **XQL**: Searchable using the `okta_sso_raw` dataset.
   * **Normalization**: Depending on the event type, data is normalized to either `xdr_data` or `saas_audit_logs` datasets.
+  * **Enabled with a Cloud Posture Security or Cloud Runtime Security add-on**: Searchable using advanced Identity Security queries using Cortex Query Language (XQL). For more information, see [Perform advanced Identity Security investigations using XQL](../../../../cloud-security/cortex-cloud-identity-security/perform-advanced-identity-security-investigations-using-xql).
 * Configuration data (using **Collect Configuration**)
+  * **Identity inventory**: Access the data in the Identity Asset Inventory within the Cortex Cloud Identity Security module (**Identity Security** → **Identity Asset Inventory**).
+  * **XQL**: Use the following dataset for CIEM (Cloud Infrastructure Entitlements Management) visibility: `ciem_permissions_with_last_access`

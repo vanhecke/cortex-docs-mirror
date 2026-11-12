@@ -143,4 +143,3 @@ dataset = sample_xql_raw
 
 * **Stages**: [`limit`](limit), [`join`](join), [`union`](union)
 * **Functions**: [`to_number`](../functions/to_number), [`to_integer`](../functions/to_integer)
-* **Datasets**: [`xdr_data`](https://www.google.com/search?q=%5Bhttps://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction%5D\(https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction\))

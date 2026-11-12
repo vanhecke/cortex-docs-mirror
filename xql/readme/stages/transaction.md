@@ -159,4 +159,3 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`filter`](filter), [`fields`](fields), [`config`](config)
-* **Datasets**: [`xdr_data`](https://www.google.com/search?q=%5Bhttps://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction%5D\(https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction\))

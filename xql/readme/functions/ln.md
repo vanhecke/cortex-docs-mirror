@@ -107,5 +107,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter), [`fields`](../stages/fields), [`limit`](../stages/limit)
-* **Functions**: [`exp()`](exp), [`log()`](log), [`log10()`](log10)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`exp`](exp), [`log`](log), [`log10`](log10)

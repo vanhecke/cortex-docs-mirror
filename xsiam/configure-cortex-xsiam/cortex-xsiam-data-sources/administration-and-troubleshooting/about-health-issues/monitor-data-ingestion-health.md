@@ -24,5 +24,5 @@ Related topics
 
 * [Overview of data ingestion metrics](../overview-of-data-ingestion-metrics)
 * [Creating correlation rules to monitor data ingestion health](../overview-of-data-ingestion-metrics/creating-correlation-rules-to-monitor-data-ingestion-health)
-* [Measuring data freshness](../overview-of-data-ingestion-metrics/measuring-data-freshness)
+* [Measuring data freshness](broken-reference)
 * [About health issues]()

@@ -163,4 +163,3 @@ config timeframe = 1d
 
 * **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter)
 * **Functions**: [`current_time`](current_time), [`parse_timestamp`](parse_timestamp)
-* **Datasets**: [`xdr_data`](https://www.google.com/search?q=%5Bhttps://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction%5D\(https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction\))

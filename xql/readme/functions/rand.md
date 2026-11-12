@@ -107,4 +107,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: \[`alter`, [`filter`](../stages/filter), [`fields`](../stages/fields), [`limit`](../stages/limit)
-* **Functions**: [`multiply()`](multiply), [`add()`](add), [`to_integer()`](to_integer), [`floor()`](floor)
+* **Functions**: [`multiply`](multiply), [`add`](add), [`to_integer`](to_integer), [`floor`](floor)

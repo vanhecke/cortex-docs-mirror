@@ -53,5 +53,4 @@ dataset \= xdr_data
 ## Related Articles
 
 * **Stages**: [windowcomp](../stages/windowcomp), [filter](../stages/filter), [fields](../stages/fields), [sort](../stages/sort)
-* **Functions**: lead(), [first\_value()](first_value), [last\_value()](last_value)
-* **Datasets**: [xdr\_data](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: lead, [first\_value](first_value), [last\_value](last_value)

@@ -112,5 +112,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter), [`fields`](../stages/fields), [`sort`](../stages/sort), [`limit`](../stages/limit)
-* **Functions**: [`euclidean_distance()`](euclidean_distance), [`arraycreate()`](arraycreate), [`array_length()`](array_length)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`euclidean_distance`](euclidean_distance), [`arraycreate`](arraycreate), [`array_length`](array_length)

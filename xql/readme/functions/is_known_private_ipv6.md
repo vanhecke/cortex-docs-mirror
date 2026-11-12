@@ -74,5 +74,4 @@ dataset = ips_test_raw
 ## Related Articles
 
 * **Stages**: [alter](../stages/alter), [filter](../stages/filter), [fields](../stages/fields), [limit](../stages/limit)
-* **Functions**: [is\_ipv6()](is_ipv6), [is\_known\_private\_ipv4()](is_known_private_ipv4), [incidr6()](incidr6)
-* **Datasets**: [ips\_test\_raw](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [is\_ipv6](is_ipv6), [is\_known\_private\_ipv4](is_known_private_ipv4), [incidr6](incidr6)

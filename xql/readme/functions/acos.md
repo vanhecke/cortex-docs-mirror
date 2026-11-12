@@ -76,5 +76,5 @@ dataset = sample_xql_raw
 ## Related Articles
 
 * **Stages**: [alter](../stages/alter), [fields](../stages/fields), [limit](../stages/limit)
-* **Functions**: [cos](cos), [asin](asin), atan
-* **Datasets**: [xdr\_data](https://www.google.com/search?q=%5Bhttps://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction%5D\(https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction\))
+* **Functions**: [cos](cos), [asin](asin), [atan](atan)
+

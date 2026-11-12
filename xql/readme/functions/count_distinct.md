@@ -144,4 +144,4 @@ config timeframe = 1d\
 ## **Related Articles**
 
 * **Stages**: [comp](../stages/comp), [alter](../stages/alter)
-* **Functions**: [count()](count_with_comp_stage), [approx\_count()](approx_count)
+* **Functions**: [count](count_with_comp_stage), [approx\_count](approx_count)

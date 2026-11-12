@@ -218,5 +218,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`filter`](broken-reference), [`alter`](broken-reference), [`fields`](broken-reference)
-* **Functions**: [`arraycreate()`](broken-reference), [`wildcard_match`](broken-reference), [`coalesce()`](broken-reference)
-* **Datasets**: [`asset_inventory`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`arraycreate`](broken-reference), [`wildcard_match`](broken-reference), [`coalesce`](broken-reference)

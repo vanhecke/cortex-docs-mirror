@@ -20,7 +20,7 @@ Archive file classification allows DLP to inspect the contents of archive files 
 
 #### **Supported archive formats**
 
-Archive file classification supports common archive formats that vary between operating systems. For a complete list of supported file types, refer to the [Supported files](..#supported-file-types-and-extensions) documentation.
+Archive file classification supports common archive formats that vary between operating systems. For a complete list of supported file types, refer to the [Supported files](..#windows-macos-supported-file-types-and-extensions) documentation.
 
 {% hint style="info" %}
 **Note**:

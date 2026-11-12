@@ -74,4 +74,4 @@ config timeframe = 1d
 ## Related Articles
 
 * **Stages**: [comp](../stages/comp), [windowcomp](../stages/windowcomp), [config](../stages/config), [dataset](../stages/dataset)
-* **Functions**: [earliest()](earliest), [first()](first), [last()](last)
+* **Functions**: [earliest](earliest), [first](first), [last](last)

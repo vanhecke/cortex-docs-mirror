@@ -95,5 +95,4 @@ dataset = xdr_data
 ## Related articles
 
 * **Stages**: [`comp`](../stages/comp), [`fields`](../stages/fields), [`limit`](../stages/limit)
-* **Functions**: [`stddev_population()`](stddev_population_with_comp_stage), [`stddev_sample()`](stddev_sample_with_comp_stage), [`avg()`](avg_with_comp_stage)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`stddev_population`](stddev_population_with_comp_stage), [`stddev_sample`](stddev_sample_with_comp_stage), [`avg`](avg_with_comp_stage)

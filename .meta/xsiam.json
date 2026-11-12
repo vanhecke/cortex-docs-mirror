@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2349,
+  "page_count": 2350,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -7415,14 +7415,14 @@
                   "type": "document",
                   "children": [
                     {
-                      "title": "Creating correlation rules to monitor data ingestion health",
-                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics/creating-correlation-rules-to-monitor-data-ingestion-health",
+                      "title": "Understanding data freshness metrics vs. ingestion latency",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics/understanding-data-freshness-metrics-vs.-ingestion-latency",
                       "type": "document",
                       "children": []
                     },
                     {
-                      "title": "Measuring data freshness",
-                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics/measuring-data-freshness",
+                      "title": "Creating correlation rules to monitor data ingestion health",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics/creating-correlation-rules-to-monitor-data-ingestion-health",
                       "type": "document",
                       "children": []
                     }
@@ -9318,8 +9318,8 @@
                   "children": []
                 },
                 {
-                  "title": "File retrieval for Block and Report issues",
-                  "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-block-and-report-issues",
+                  "title": "File retrieval for DLP issues",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-dlp-issues",
                   "type": "document",
                   "children": []
                 }
@@ -9380,7 +9380,7 @@
                 },
                 {
                   "title": "View the DLP issue card panel",
-                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/cortex-dlp-threat-detection-and-issues",
+                  "path": "protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/view-the-dlp-issue-card-panel",
                   "type": "document",
                   "children": []
                 },
@@ -11280,6 +11280,12 @@
                   ]
                 }
               ]
+            },
+            {
+              "title": "YARA rules",
+              "path": "detect-investigate-and-respond-to-threats/threat-management/yara-rules",
+              "type": "document",
+              "children": []
             },
             {
               "title": "Analytics",
@@ -14791,7 +14797,7 @@
       "type": "group",
       "children": [
         {
-          "title": "Learn more about migrating to the latest broker VM image",
+          "title": "Learn more about migrating to the latest Broker VM image",
           "path": "migrating-to-a-new-broker-vm-image/migrating-to-a-new-broker-vm-image",
           "type": "document",
           "children": []

@@ -109,5 +109,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`alter`](../stages/alter), [`comp`](../stages/comp), [`fields`](../stages/fields), [`sort`](../stages/sort)
-* **Functions**: [`arraycreate()`](arraycreate), [`if()`](if), [`floor()`](floor)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`arraycreate`](arraycreate), [`if`](if), [`floor`](floor)

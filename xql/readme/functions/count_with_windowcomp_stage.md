@@ -165,4 +165,4 @@ config timeframe = 1d
 ## Related Articles
 
 * **Stages**: [windowcomp](../stages/windowcomp), [comp](../stages/comp), [alter](../stages/alter)
-* **Functions**: [count()](count_with_windowcomp_stage)
+* **Functions**: [count](count_with_windowcomp_stage)

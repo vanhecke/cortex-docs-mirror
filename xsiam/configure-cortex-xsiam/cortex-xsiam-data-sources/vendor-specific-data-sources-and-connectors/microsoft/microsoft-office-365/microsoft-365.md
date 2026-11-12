@@ -14,7 +14,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 * **Security Posture:** Detect, monitor and alert on security settings across the selected services. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings across the selected services. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
 
-To configure this connector, follow these steps:
+
 
 <details>
 
@@ -91,6 +91,12 @@ After Cortex XSIAM connects to your Microsoft 365 instance, it performs an initi
 
 </details>
 
+<details>
+
+<summary><strong>Data Security</strong></summary>
+
+To configure this connector, follow these steps:
+
 {% hint style="warning" %}
 **Prerequisite**
 
@@ -138,9 +144,7 @@ When configuring Microsoft Teams, this step is not required.
 5. Click **Next.**
 6. Set up your Microsoft 365 instance by following the wizard steps in the following tabs.
 
-<details>
-
-<summary>Capabilities tab</summary>
+**Capabilities tab:**
 
 1. Enter a unique name for the new connector instance.
 2. Review the available capabilities and select **Data Security** to enable scanning and inventory collection across the selected repositories.
@@ -154,11 +158,7 @@ When configuring Microsoft Teams, this step is not required.
 
 4. Click **Next**.
 
-</details>
-
-<details>
-
-<summary>Connection tab</summary>
+**Connection tab:**
 
 1. Enter the **Tenant ID** and click **Apply**.
 2. After the Tenant ID is validated, enter the **Client ID** and **Client Secret** in their respective fields.
@@ -173,17 +173,11 @@ If validation fails because of incorrect field values, close the wizard and rest
 
 5\. Click **Next** to proceed.
 
-</details>
+**Summary tab:**
 
-<details>
-
-<summary>Summary tab</summary>
-
-1. Verify that each selected capability displays a **Connected** status.
-2. If validation succeeds, the wizard displays a **Verification Success** message.
-3. Click **Create Instance** to create the Microsoft 365 connector.
-
-</details>
+* Verify that each selected capability displays a **Connected** status.
+* If validation succeeds, the wizard displays a **Verification Success** message.
+* Click **Create Instance** to create the Microsoft 365 connector.
 
 #### Task 4. (Optional) Post verification
 
@@ -228,3 +222,5 @@ If the connector health status shows a **Warning** or **Error**, follow the inst
    2. Verify that all application permissions specified in the documentation are configured and have been granted admin consent.
    3. Confirm that the Office 365 data source was onboarded with the SharePoint Online option selected.
    4. Ensure that the Microsoft Entra application’s client secret or certificate has not expired and that the enterprise application remains authorized.
+
+</details>

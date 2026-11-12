@@ -104,4 +104,3 @@ config timeframe between "2023-10-26 09:00:00 UTC" and "2023-10-26 11:00:00 UTC"
 
 * **Stages**: [`alter`](../stages/alter), [`config`](../stages/config), [`fields`](../stages/fields)
 * **Functions**: [`current_time`](current_time), [`timestamp_diff`](timestamp_diff)
-* **Datasets**: [`xdr_data`](https://www.google.com/search?q=%5Bhttps://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction%5D\(https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction\))

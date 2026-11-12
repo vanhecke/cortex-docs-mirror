@@ -351,7 +351,6 @@ dataset = xdr_data
 
 * **Stages**: [`comp`](comp), [`sort`](sort), [`fields`](fields), [`filter`](filter), [`dedup`](dedup)
 * **Functions**: [`avg`](../functions/avg_with_windowcomp_stage), [`count`](../functions/count_with_windowcomp_stage), [`max`](../functions/max_with_windowcomp_stage), [`median`](../functions/median_with_windowcomp_stage), [`min`](../functions/min_with_windowcomp_stage), [`sum`](../functions/sum_with_windowcomp_stage), [`rank`](../functions/rank_with_windowcomp_stage), [`row_number`](../functions/row_number_with_windowcomp_stage), [`stddev_population`](../functions/stddev_population_with_windowcomp_stage), [`stddev_sample`](../functions/stddev_sample_with_windowcomp_stage), [`first_value`](../functions/first_value), [`last_value`](../functions/last_value), [`lag`](../functions/lag)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
 
 ```
 ```

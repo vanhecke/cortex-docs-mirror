@@ -95,5 +95,7 @@ dataset = xdr_data
 ## Related articles
 
 * **Stages**: [`comp`](../stages/comp), [`fields`](../stages/fields), [`limit`](../stages/limit)
-* **Functions**: [`list()`](list_with_comp_stage), [`count()`](count_with_comp_stage), [`count_distinct()`](count_distinct)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`list`](list_with_comp_stage), [`count`](count_with_comp_stage), [`count_distinct`](count_distinct)
+
+
+

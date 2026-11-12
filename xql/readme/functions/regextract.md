@@ -98,5 +98,4 @@ dataset = xdr_data
 ## Related articles
 
 * **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter), [`fields`](../stages/fields)
-* **Functions**: `regextract_all()`, [`replace()`](replace), `contains()`
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: `regextract_all`, [`replace`](replace), `contains`

@@ -145,4 +145,3 @@ dataset = sample_xql_raw
 
 * **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter)
 * **Functions**: [`timestamp_diff`](timestamp_diff), [`date_floor`](date_floor), [`extract_time`](extract_time)
-* **Datasets**: [`xdr_data`](https://www.google.com/search?q=%5Bhttps://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction%5D\(https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction\))

@@ -78,5 +78,4 @@ dataset = xdr_data
 ## Related Articles
 
 * **Stages**: [windowcomp](../stages/windowcomp), [filter](../stages/filter), [fields](../stages/fields), [limit](../stages/limit)
-* **Functions**: [last\_value()](last_value), [first()](first), [lag()](lag)
-* **Datasets**: [xdr\_data](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [last\_value](last_value), [first](first), [lag](lag)

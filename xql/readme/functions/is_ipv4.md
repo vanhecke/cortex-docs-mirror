@@ -78,4 +78,4 @@ config timeframe = 1d
 ## Related Articles
 
 * **Stages**: [alter](../stages/alter), [filter](../stages/filter), [fields](../stages/fields), [limit](../stages/limit)
-* **Functions**: [incidr()](incidr), [int\_to\_ip()](int_to_ip), [ip\_to\_int()](ip_to_int)
+* **Functions**: [incidr](incidr), [int\_to\_ip](int_to_ip), [ip\_to\_int](ip_to_int)

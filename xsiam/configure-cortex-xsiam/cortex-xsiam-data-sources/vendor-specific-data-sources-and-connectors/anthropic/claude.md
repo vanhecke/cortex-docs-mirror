@@ -14,14 +14,6 @@ This connector includes the following capabilities and sub-capabilities (if appl
 * **Identity Posture:** Maintain visibility and control over Claude identities, including users, groups, roles, and granular permissions.
 * Agent Security Scanning
 
-To configure this connector, follow these steps:
-
-{% hint style="warning" %}
-**Prerequisite**
-
-**RBAC permissions**: Requires **View/Edit** permissions for **Log Collections**, **Data Sources**, and **Integrations** (under **Configurations > Data Collections**).
-{% endhint %}
-
 <details>
 
 <summary>Agent Security</summary>
@@ -69,7 +61,19 @@ Perform the following procedures in the order that they appear below.
 
 </details>
 
-### How to configure the Claude connector
+<details>
+
+<summary>Data Security</summary>
+
+To configure this connector, follow these steps:
+
+{% hint style="warning" %}
+**Prerequisite**
+
+**RBAC permissions**: Requires **View/Edit** permissions for **Log Collections**, **Data Sources**, and **Integrations** (under **Configurations > Data Collections**).
+{% endhint %}
+
+#### How to configure the Claude connector
 
 Perform the following procedures in the order listed below.
 
@@ -101,9 +105,7 @@ Perform the following procedures in the order listed below.
 3. On the **Add Data Sources or Integrations** page, search for **Claude**, hover over it, and click **Add**.
 4. Set up your Claude instance by following the wizard steps in the following tabs.
 
-<details>
-
-<summary>Capabilities tab</summary>
+**Capabilities tab**
 
 * Enter a unique name for the new connector instance.
 *   Under **Select Capabilities**, select the capabilities that you want to enable.
@@ -114,11 +116,7 @@ Perform the following procedures in the order listed below.
     **Note:** **Identity Posture** is automatically enabled when **Data Security** is selected and cannot be disabled during setup. Identity Posture is required for user and group validation and cross-tenant exposure analysis.
 * Click **Next**.
 
-</details>
-
-<details>
-
-<summary>Connection tab</summary>
+**Connection tab**
 
 * Select your preferred authentication method:
   * **Recommended:** Paste your Anthropic Claude organization API key into the API key field.
@@ -128,17 +126,11 @@ Perform the following procedures in the order listed below.
 * Click **Save** to save the connection settings.
 * Click **Next**.
 
-</details>
-
-<details>
-
-<summary>Summary tab</summary>
+**Summary tab**
 
 * Verify that each selected capability displays a **Connected** status.
 * If validation succeeds, the wizard displays a **Verification Success** message.
 * Click **Create Instance** to create the Claude connector.
-
-</details>
 
 #### Task 4. (Optional) Post verification
 
@@ -161,3 +153,5 @@ After configuration is complete, verify asset discovery and data security findin
   * API keys or secrets
   * Credit card numbers
   * Unauthorized data sharing
+
+</details>

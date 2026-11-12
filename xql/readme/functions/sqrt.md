@@ -108,5 +108,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter), [`fields`](../stages/fields), [`limit`](../stages/limit)
-* **Functions**: [`power()`](power), [`cbrt()`](cbrt), [`euclidean_distance()`](euclidean_distance), [`multiply()`](multiply)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`power`](power), [`cbrt`](cbrt), [`euclidean_distance`](euclidean_distance), [`multiply`](multiply)

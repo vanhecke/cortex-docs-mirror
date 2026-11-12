@@ -20,6 +20,12 @@ This connector includes the following capabilities and sub-capabilities (if appl
   * **Roles:** Ingest roles from Google Workspace. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
   * **Users:** Ingest users from Google Workspace. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
 
+<details>
+
+<summary>Data Security</summary>
+
+
+
 To configure this connector, follow these steps:
 
 {% hint style="warning" %}
@@ -66,21 +72,19 @@ Perform the following procedures in the order listed below.
 4. Click on **Add new**.
 5. Provide the new **Service Account UniqueId** created above, add all the below scopes, and click **AUTHORIZE**:
 
-<details>
+**Scopes required by Identity and Data Security:**
 
-<summary>Scopes required by Identity and Data Security:</summary>
+* [https://www.googleapis.com/auth/admin.directory.customer.readonly](https://www.googleapis.com/auth/admin.directory.customer.readonlyhttps://www.googleapis.com/auth/admin.directory.user.readonlyhttps://www.googleapis.com/auth/admin.directory.group.readonlyhttps://www.googleapis.com/auth/admin.directory.group.member.readonlyhttps://www.googleapis.com/auth/admin.directory.rolemanagement.readonlyhttps://www.googleapis.com/auth/drive)
+* [https://www.googleapis.com/auth/admin.directory.user.readonly](https://www.googleapis.com/auth/admin.directory.customer.readonlyhttps://www.googleapis.com/auth/admin.directory.user.readonlyhttps://www.googleapis.com/auth/admin.directory.group.readonlyhttps://www.googleapis.com/auth/admin.directory.group.member.readonlyhttps://www.googleapis.com/auth/admin.directory.rolemanagement.readonlyhttps://www.googleapis.com/auth/drive)
+* [https://www.googleapis.com/auth/admin.directory.group.readonly](https://www.googleapis.com/auth/admin.directory.customer.readonlyhttps://www.googleapis.com/auth/admin.directory.user.readonlyhttps://www.googleapis.com/auth/admin.directory.group.readonlyhttps://www.googleapis.com/auth/admin.directory.group.member.readonlyhttps://www.googleapis.com/auth/admin.directory.rolemanagement.readonlyhttps://www.googleapis.com/auth/drive)
+* [https://www.googleapis.com/auth/admin.directory.group.member.readonly](https://www.googleapis.com/auth/admin.directory.customer.readonlyhttps://www.googleapis.com/auth/admin.directory.user.readonlyhttps://www.googleapis.com/auth/admin.directory.group.readonlyhttps://www.googleapis.com/auth/admin.directory.group.member.readonlyhttps://www.googleapis.com/auth/admin.directory.rolemanagement.readonlyhttps://www.googleapis.com/auth/drive)
+* [https://www.googleapis.com/auth/admin.directory.rolemanagement.readonly](https://www.googleapis.com/auth/admin.directory.customer.readonlyhttps://www.googleapis.com/auth/admin.directory.user.readonlyhttps://www.googleapis.com/auth/admin.directory.group.readonlyhttps://www.googleapis.com/auth/admin.directory.group.member.readonlyhttps://www.googleapis.com/auth/admin.directory.rolemanagement.readonlyhttps://www.googleapis.com/auth/drive)
+* [https://www.googleapis.com/auth/drive](https://www.googleapis.com/auth/admin.directory.customer.readonlyhttps://www.googleapis.com/auth/admin.directory.user.readonlyhttps://www.googleapis.com/auth/admin.directory.group.readonlyhttps://www.googleapis.com/auth/admin.directory.group.member.readonlyhttps://www.googleapis.com/auth/admin.directory.rolemanagement.readonlyhttps://www.googleapis.com/auth/drive)
 
-[`https://www.googleapis.com/auth/admin.directory.customer.readonly`](https://www.googleapis.com/auth/admin.directory.customer.readonly)[`https://www.googleapis.com/auth/admin.directory.user.readonly`](https://www.googleapis.com/auth/admin.directory.user.readonly)[`https://www.googleapis.com/auth/admin.directory.group.readonly`](https://www.googleapis.com/auth/admin.directory.group.readonly)[`https://www.googleapis.com/auth/admin.directory.group.member.readonly`](https://www.googleapis.com/auth/admin.directory.group.member.readonly)[`https://www.googleapis.com/auth/admin.directory.rolemanagement.readonly`](https://www.googleapis.com/auth/admin.directory.rolemanagement.readonly)[`https://www.googleapis.com/auth/drive`](https://www.googleapis.com/auth/drive)
+**Scopes required by Logs Ingestion:**
 
-</details>
-
-<details>
-
-<summary>Scopes required by Logs Ingestion:</summary>
-
-[`https://www.googleapis.com/auth/admin.reports.audit.readonly`](https://www.googleapis.com/auth/admin.reports.audit.readonly)[`https://www.googleapis.com/auth/admin.reports.usage.readonly`](https://www.googleapis.com/auth/admin.reports.usage.readonly)
-
-</details>
+* [https://www.googleapis.com/auth/admin.reports.audit.readonly](https://www.googleapis.com/auth/admin.reports.audit.readonlyhttps://www.googleapis.com/auth/admin.reports.usage.readonly)
+* [https://www.googleapis.com/auth/admin.reports.usage.readonly](https://www.googleapis.com/auth/admin.reports.audit.readonlyhttps://www.googleapis.com/auth/admin.reports.usage.readonly)
 
 #### Task 4. Configure the Google Workspace logs and data Ingestion
 
@@ -95,39 +99,27 @@ For detailed configuration steps, see [Configure the Google workspace logs inges
 3. On the **Add Data Source** **& Integrations** page, search for **Google Workspace**, hover over it, and click **Add**.
 4. Set up your Google Workspace instance by following the wizard steps in the following tabs.
 
-<details>
+**Capabilities tab:**
 
-<summary>Capabilities tab</summary>
+* Enter a unique name for the new connector instance.
+* Select **Data Security** and **Identity Posture**.
+* Click **Next**.
 
-1. Enter a unique name for the new connector instance.
-2. Select **Data Security** and **Identity Posture**.
-3. Click **Next**.
+**Connection tab:**
 
-</details>
+* Locate the **Google Workspace Admin Email** field.
+* Enter your Google Workspace administrator email address.
+* Click **Apply**.
+* Upload the JSON credentials file that you generated earlier.
+* Click **Test** to validate the connection.
+* If the connection is successful, the status displays a green **Verified** indicator.
+* Click **Next**.
 
-<details>
+**Summary tab:**
 
-<summary>Connection tab</summary>
-
-1. Locate the **Google Workspace Admin Email** field.
-2. Enter your Google Workspace administrator email address.
-3. Click **Apply**.
-4. Upload the JSON credentials file that you generated earlier.
-5. Click **Test** to validate the connection.
-6. If the connection is successful, the status displays a green **Verified** indicator.
-7. Click **Next**.
-
-</details>
-
-<details>
-
-<summary>Summary tab</summary>
-
-1. Verify that all selected capabilities display a **Connected** status.
-2. If validation succeeds, the wizard displays a **Verification Success** message.
-3. Click **Create Instance** to create the Google Workspace connector.
-
-</details>
+* Verify that all selected capabilities display a **Connected** status.
+* If validation succeeds, the wizard displays a **Verification Success** message.
+* Click **Create Instance** to create the Google Workspace connector.
 
 #### Task 6. (Optional) Post verification
 
@@ -159,3 +151,5 @@ If the connector health status shows a **Warning** or **Error**, follow the inst
 2. **Forward Scan / Real-Time Events**
 
 Customer needs to make sure that Google Workspace logs and data Ingestion is onboarded with the same credentials as the connector.
+
+</details>

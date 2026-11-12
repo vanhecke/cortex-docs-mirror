@@ -103,5 +103,4 @@ dataset = xdr_data
 ## Related articles
 
 * **Stages**: [`windowcomp`](../stages/windowcomp), [`dedup`](../stages/dedup), [`sort`](../stages/sort)
-* **Functions**: [`rank()`](rank_with_windowcomp_stage)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`rank`](rank_with_windowcomp_stage)

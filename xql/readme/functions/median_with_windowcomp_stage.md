@@ -84,5 +84,4 @@ dataset = xdr_data
 ## Related articles
 
 * **Stages**: [`windowcomp`](../stages/windowcomp), [`comp`](../stages/comp), [`sort`](../stages/sort)
-* **Functions**: [`median (comp)`](median_with_comp_stage), [`avg()`](avg_with_windowcomp_stage), [`max()`](max_with_windowcomp_stage)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`median comp`](median_with_comp_stage), [`avg`](avg_with_windowcomp_stage), [`max`](max_with_windowcomp_stage)

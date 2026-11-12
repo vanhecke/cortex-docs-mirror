@@ -27,7 +27,7 @@ See [Overview of data ingestion metrics](../../configure-cortex-xsiam/cortex-xsi
 
 ### Ingestion latency (data freshness)
 
-Data freshness is the delay between when a log is created at the source (`_time`) and when it's ingested (`_insert_time`). Freshness metrics include the maximum, median, and 90th-percentile delay, so you can spot slow sources. See [Measuring data freshness](../../configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics/measuring-data-freshness).
+Data freshness is the delay between when a log is created at the source (`_time`) and when it's ingested (`_insert_time`). Freshness metrics include the maximum, median, and 90th-percentile delay, so you can spot slow sources. See [Measuring data freshness](broken-reference).
 
 ### Create custom ingestion alerts
 

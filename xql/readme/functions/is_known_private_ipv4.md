@@ -78,4 +78,4 @@ config timeframe = 1d
 ## Related Articles
 
 * **Stages**: [alter](../stages/alter), [filter](../stages/filter), [fields](../stages/fields), [limit](../stages/limit)
-* **Functions**: [is\_ipv4()](is_ipv4), [is\_ipv6()](is_ipv6), [incidr()](incidr)
+* **Functions**: [is\_ipv4](is_ipv4), [is\_ipv6](is_ipv6), [incidr](incidr)

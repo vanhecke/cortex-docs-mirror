@@ -19,6 +19,10 @@ This connector includes the following capabilities and sub-capabilities (if appl
 * **Security Posture:** Detect, monitor and alert on settings of your Microsoft Teams application. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your Microsoft Teams application. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
 
+<details>
+
+<summary><strong>Data Security</strong></summary>
+
 To configure this connector, follow these steps:
 
 {% hint style="warning" %}
@@ -46,19 +50,13 @@ Sign in to the [Microsoft Azure portal](https://portal.azure.com/) as a Global A
 3. On the **Add Data Sources or Integrations** page, search for **Microsoft Teams**, hover over it, The new Microsoft Teams connector has the description: **Microsoft Teams integration for data security across channel messages, chats, and shared files | Microsoft Teams integration for security posture management**.
 4. Click **Add.**
 
-<details>
+**Capabilities tab:**
 
-<summary>Capabilities tab</summary>
+* Enter a unique name for the new connector instance.
+* **Data Security** is selected automatically to scan and protect Microsoft Teams data across channel messages, chats, and shared files.
+* Click **Next**.
 
-1. Enter a unique name for the new connector instance.
-2. **Data Security** is selected automatically to scan and protect Microsoft Teams data across channel messages, chats, and shared files.
-3. Click **Next**.
-
-</details>
-
-<details>
-
-<summary>Connection tab</summary>
+**Connection tab:**
 
 1. Enter the **Tenant ID**, then select **Apply**.
 2. After the Tenant ID is validated, enter the **Client ID** and **Client Secret** in their respective fields.
@@ -73,17 +71,11 @@ If validation fails because of incorrect field values, close the wizard and rest
 
 5\. Click **Next** to proceed.
 
-</details>
+**Summary tab:**
 
-<details>
-
-<summary>Summary tab</summary>
-
-1. Verify that each selected capability displays a **Connected** status.
-2. If validation succeeds, the wizard displays a **Verification Success** message.
-3. Select **Create Instance** to create the Microsoft Teams connector.
-
-</details>
+* Verify that each selected capability displays a **Connected** status.
+* If validation succeeds, the wizard displays a **Verification Success** message.
+* Select **Create Instance** to create the Microsoft Teams connector.
 
 #### Task 3. (Optional) Post verification
 
@@ -111,3 +103,5 @@ After onboarding is complete, verify asset discovery and other findings.
 * ACLs for messages sent before a user is added to or removed from a Microsoft Teams group chat are not updated to reflect the membership change.
 * After onboarding a connector, Cortex Cloud may take **24 hours to 7 days** to fully process the data and generate findings. If you attempt to re-onboard the same connector using the same credentials during this transition period, previously generated findings and other data may temporarily reappear.
 {% endhint %}
+
+</details>

@@ -111,5 +111,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter), [`fields`](../stages/fields), [`sort`](../stages/sort), [`limit`](../stages/limit)
-* **Functions**: [`cosine_distance()`](cosine_distance), [`arraycreate()`](arraycreate), [`array_length()`](array_length), [`sqrt()`](sqrt)
-* **Datasets**: [`xdr_data`](https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction)
+* **Functions**: [`cosine_distance`](cosine_distance), [`arraycreate`](arraycreate), [`array_length`](array_length), [`sqrt`](sqrt)

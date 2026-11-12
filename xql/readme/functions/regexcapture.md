@@ -145,4 +145,3 @@ config timeframe = 1d
 
 * **Stages**: [`alter`](../stages/alter)
 * **Functions**: [`regextract`](regextract), [`json_extract`](json_extract), [`object_create`](object_create)
-* **Datasets**: [`xdr_data`](https://www.google.com/search?q=%5Bhttps://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction%5D\(https://docs-cortex.paloaltonetworks.com/r/Cortex-XQL-Schema-Reference-Guide/Introduction\))
