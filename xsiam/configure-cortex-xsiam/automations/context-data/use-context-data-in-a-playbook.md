@@ -13,7 +13,7 @@ In Cortex XSIAM you can use context data (from an issue or case) in playbooks, a
 
       To access the `status` value in the issue context data, use the following syntax:
 
-      ```programlisting
+      ```json
       ${issue.status}
       ```
   *   To access data that is stored in the parent case context data, use the keyword `parentIncidentContext`.
@@ -22,7 +22,7 @@ In Cortex XSIAM you can use context data (from an issue or case) in playbooks, a
 
       To access the `hostname` value in the case context data, use the following syntax:
 
-      ```programlisting
+      ```json
       ${parentIncidentContext.hostname}
       ```
 *   Set a breakpoint in a playbook that reviews context data after a specific task.
@@ -47,7 +47,7 @@ By default, the context data for sub-playbooks is stored in a separate context k
 * If the sub-playbook has been configured to share globally, the sub-playbook context data is available to the main playbook and vice versa.
 
 {% hint style="info" %}
-Generic polling does not work if a playbook’s context data is shared globally. For more information, see [Playbook polling](https://app.gitbook.com/s/1BTuP6WlLsNzo2wlKa5w/customize-cortex-xsoar/customize-and-configure-cortex-xsoar/playbooks/playbook-polling).
+Generic polling does not work if a playbook’s context data is shared globally. For more information, see [Playbook polling](../playbooks/build-your-playbook/customize-your-playbook/configure-a-sub-playbook-loop).
 {% endhint %}
 
 ### **Use case: Use context data in a Jira ticketing system**
@@ -56,7 +56,7 @@ In this use case, a Jira ticketing system is used to manage issues and reduce du
 
 **Issue:** When an action is taken on an endpoint, some cases contain multiple issues for the same endpoint. If each issue runs a playbook on the same endpoint, duplicate tickets are created for each case.
 
-**Solution:** This playbook checks existing endpoints and Case IDs and decides whether to create a new ticket or to add the data to an existing ticket, and therefore, reduces duplicate tickets in the case.
+**Solution:** This playbook checks existing endpoints and Case IDs and decides whether to create a new ticket or to add the data to an existing ticket, and therefore reduces duplicate tickets in the case.
 
 ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-6890cdc9dff58267f3ab1c8aec2f3ee5ddac67ce%2F40124db1498b5fd0c1eece239d4a1edca0dc1ab5266bb420648fa4ea6019d46b.png?alt=media)
 

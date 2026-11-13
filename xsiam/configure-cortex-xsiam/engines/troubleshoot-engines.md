@@ -161,7 +161,7 @@ The following provides instructions for troubleshooting connectivity issues from
 
        `docker run -it --rm --network=host demisto/netutils:1.0.0.6138 curl -kvv <endpointURL>`
 
-       If this succeeds, add `"python.pass.extra.keys": "--network=host" to /usr/local/demisto/d1.conf`  and retest the integration.
+       If this succeeds, add `"python.pass.extra.keys": "--network=host" to /usr/local/demisto/d1.conf` and retest the integration.
 
        If you see a Docker or SELinux issue, see [Troubleshoot Docker Issues](install-an-engine/docker/troubleshoot-docker-issues).
 5. If the installation issue remains, open a support case with logs from the engine.

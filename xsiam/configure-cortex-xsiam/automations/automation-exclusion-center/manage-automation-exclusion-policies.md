@@ -19,7 +19,7 @@ Admin users and all roles with read/write permissions to the Automation Exclusio
 
        Clicking the list icon opens a new browser tab for the **Lists** page, where you can create and edit lists.
 
-       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>For the <strong>IAM User Hard Remediation</strong> and <strong>User Soft Remediation</strong> policies, we recommend including username, email, and ID for each user you want to exclude. Example: <code>username1, user@example.com, userID112</code>.</p></div>
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>For the <strong>IAM User Hard Remediation</strong> and <strong>User Soft Remediation</strong> policies, we recommend including username, email, and ID for each user you want to exclude. Example: <code>username1, user@example.com, userID112</code>.</p></div>
 
        Each list can be filtered by conditions, such as `Equals`, `Ends with`, and `Doesn't include`. For example, you can exclude all email addresses with your company's domain using the `Ends with` filter.
    * For **IAM User Hard Remediation** and **User Soft Remediation** policies, you can also select asset groups. These policies can include only lists, only asset groups, or a combination of asset groups and lists.
@@ -27,9 +27,7 @@ Admin users and all roles with read/write permissions to the Automation Exclusio
 4. **Save** your changes.
 
 {% hint style="info" %}
-### Note
-
-You can also right click on a policy from the main **Automation Exclusion Center** page to disable or enable the policy.
+You can also right-click on a policy from the main **Automation Exclusion Center** page to disable or enable the policy.
 
 If you click on a list name in the **Exclude** column, that list opens in the **Lists** page.
 {% endhint %}

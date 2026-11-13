@@ -24,8 +24,6 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 <summary>Data Security</summary>
 
-
-
 To configure this connector, follow these steps:
 
 {% hint style="warning" %}

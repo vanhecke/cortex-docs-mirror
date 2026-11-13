@@ -8,6 +8,6 @@ List data supports several structures, including JSON. A valid JSON list is auto
 
 JSON list workflows can:
 
-* Extract an object or subset.
-* Filter extracted data.
-* Apply transformers.
+* [Extract an object](use-cases-json-lists/extract-data-from-a-json-object)&#x20;
+* [Extract a subset](use-cases-json-lists/extract-a-subset-of-the-data)
+* [Filter extracted data](use-cases-json-lists/filter-extracted-data)

@@ -11,7 +11,7 @@ Create a JSON list and use the **Set** automation to create a context key from i
    2. Select **Settings** → **Configurations** → **Object Setup** → **Lists** → **Add a List**.
    3.  In the **Content Type** field, select **JSON** and add the following content:
 
-       ```programlisting
+       ```json
        {    
            "domain": {
                "name": "mwidomain",
@@ -65,7 +65,7 @@ Create a JSON list and use the **Set** automation to create a context key from i
    1. Select **Investigation & Response** → **Automation** → **Playbooks** → **New Playbook**.
    2. Name the playbook, and click Save.
    3. Click Create Task and provide a task name.
-   4.  In the **Choose Script** field, select **Set** .
+   4.  In the **Choose Script** field, select **Set**.
 
        The **Set** script sets a value in context under the key entered.
    5.  In the **key** field, define a context key name for the data. For example, JSONData.
@@ -82,7 +82,7 @@ Create a JSON list and use the **Set** automation to create a context key from i
        ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-9ae84c84914b65b741e20f58379213d7f1bf9e81%2F096ce4f2cadf1185c5bc65456694eddedaa245c9fb9c7249841bf4109a1ff417.png?alt=media)
    11. When the test completes, click **Save**.
    12. Save the task and playbook.
-3. Check all the data is stored in the context key you defined by testing the playbook using the debugger:
+3. Check that all the data is stored in the context key you defined by testing the playbook using the debugger:
    1. Click **Run**.
    2.  Open the **Debugger Panel**.
 

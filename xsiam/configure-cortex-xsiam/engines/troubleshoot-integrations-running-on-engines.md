@@ -50,7 +50,7 @@ These errors may indicate that the engine is not using Docker.
 
 <summary>Troubleshoot permission denied</summary>
 
-A common error message you may see when running integrations on engines is something like:&#x20;
+A common error message you may see when running integrations on engines is something like:
 
 `Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get http://%2Fvar%2Frun%2Fdocker.sock/v1.35/images/json?t.`
 

@@ -14,8 +14,6 @@ This connector includes the following capabilities and sub-capabilities (if appl
 * **Security Posture:** Detect, monitor and alert on security settings across the selected services. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime, or Cortex Cloud Posture Security license.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings across the selected services. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
 
-
-
 <details>
 
 <summary><strong>Security Posture</strong></summary>

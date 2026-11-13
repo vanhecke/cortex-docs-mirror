@@ -54,13 +54,19 @@ Run the command in the case War Room
 
 In any script that runs in an issue, the data is written to the issue context data. If you want to add the data to the case context from your script, run the `setParentIncidentContext` using the `demisto.executeCommand` key, as follows:
 
-`demisto.executeCommand("setParentIncidentContext", {"key":"<key>", "value":"<value>"})`
+{% code overflow="wrap" %}
+```json
+demisto.executeCommand("setParentIncidentContext", {"key":"", "value":""})
+```
+{% endcode %}
 
-The following example creates a new key name `AuditID` with a `90210` value to your script.
+The following example creates a new key name `AuditID` with a `90210` value into your script.
 
-```programlisting
+{% code overflow="wrap" %}
+```json
 demisto.executeCommand("setParentIncidentContext", {"key":"AuditID", "value":"90210"})
 ```
+{% endcode %}
 
 </details>
 

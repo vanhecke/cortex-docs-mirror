@@ -38,7 +38,7 @@ In these regions, enabling the Agents & LLM Experience and opting in to frontier
 5. Select the checkbox to confirm you understand the terms.
 6. Click **Confirm**.
 
-### Opt in to the AI Hub when the Agents & LLM Experience is disabled and the tenant is in region with supported local models&#x20;
+### Opt in to the AI Hub when the Agents & LLM Experience is disabled and the tenant is in region with supported local models
 
 1. Go to **Settings > Configuration > General > Server Settings > AI Configuration**.
 2. Turn on the **Agents & LLM Experience** toggle.

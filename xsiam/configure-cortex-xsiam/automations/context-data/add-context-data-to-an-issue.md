@@ -17,8 +17,6 @@ Run the `!Set` command in the issue **War Room**.
 1. Open an issue and select the **War Room** tab.
 2.  Run the `!Set` command.
 
-    **Example**
-
     The following example adds the key and value `hello:world` to the issue context data.
 
     ```programlisting
@@ -33,11 +31,9 @@ Run the `!Set` command in the issue **War Room**.
 
 In the JSON file, add `Set` to the `demisto.executeCommand` key.
 
-Example
-
 The following example adds the key and value `hello:world` to the issue context data.
 
-```programlisting
+```json
 demisto.executeCommand("Set", {"key":"hello", "value":"world"})
 ```
 
@@ -53,7 +49,7 @@ Example
 
 An issue's context data contains the following values:
 
-```programlisting
+```json
 {   
    "Account":
     {
@@ -63,13 +59,13 @@ An issue's context data contains the following values:
 }
 ```
 
-For an automation, you need to use the full name value. You can use the `Set` script to add an new `fullName` value to the JSON:
+For an automation, you need to use the full name value. You can use the `Set` script to add a new `fullName` value to the JSON:
 
-![addcontextdata.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-82986a33c7b8e46910c5963c09d5811b6be8f566%2F779c2f7fdb309c1925c0d54779d76838e7a38f47c110e44cf7d2506dfebdd26c.png?alt=media)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-82986a33c7b8e46910c5963c09d5811b6be8f566%2F779c2f7fdb309c1925c0d54779d76838e7a38f47c110e44cf7d2506dfebdd26c.png?alt=media)
 
 Result:
 
-```programlisting
+```json
 {   
    "Account":
     {

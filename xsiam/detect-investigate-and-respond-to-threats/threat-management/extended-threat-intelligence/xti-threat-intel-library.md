@@ -85,8 +85,8 @@ You can access the reports as follows:
 
 You can access reports associated with a specific threat actor or malware family through the **Reports** tab available for that threat object in the **Threat Intel Library:**
 
-* To access reports associated with a specific threat actor, navigate to the **Threat Intel Library**, click on the threat actor, and then navigate to the **Reports** tab.&#x20;
-* To access reports associated with a specific malware family, navigate to the **Threat Intel Library**, click on the malware family, and then navigate to the **Reports** tab.&#x20;
+* To access reports associated with a specific threat actor, navigate to the **Threat Intel Library**, click on the threat actor, and then navigate to the **Reports** tab.
+* To access reports associated with a specific malware family, navigate to the **Threat Intel Library**, click on the malware family, and then navigate to the **Reports** tab.
 
 <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FnZxrrfvAIHfElfQXP4WR%2Funknown.png?alt=media&#x26;token=f78b63a7-0d44-4584-8a9c-352c6fc3c1f7" alt="This screenshot from Cortex UI shows the page listing reports for a specific threat object." height="269" width="624"><figcaption></figcaption></figure>
 

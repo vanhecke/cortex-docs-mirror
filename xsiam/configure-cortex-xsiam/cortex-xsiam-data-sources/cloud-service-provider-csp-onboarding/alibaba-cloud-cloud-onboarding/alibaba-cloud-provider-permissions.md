@@ -42,6 +42,10 @@ This custom Alibaba Cloud RAM role contains the read-only permissions needed for
 
 The Terraform template provisions a custom RAM policy with read-only permissions grouped by Alibaba Cloud service. All permissions are scoped to `Resource: "*"` within the onboarded account, and every action is read-only (`Describe*`, `List*`, `Get*`).
 
+{% hint style="info" %}
+**Note:** `yundun-sas` is the RAM authorization prefix that Alibaba Cloud uses for Security Center actions. It differs from the Security Center API product code (`Sas`), but it is the correct prefix for RAM policies. Alibaba Cloud system policies for Security Center, such as `AliyunYundunSASReadOnlyAccess`, use the same prefix.
+{% endhint %}
+
 | Permission                                       | Description                                                                                                                                                                     |
 | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `actiontrail:DescribeTrails`                     | Read ActionTrail trail configurations. Cortex XSIAM uses this to verify audit-logging coverage and trail destinations as part of security posture assessment.                   |
@@ -89,6 +93,8 @@ The Terraform template provisions a custom RAM policy with read-only permissions
 | `vpc:DescribeVpcs`                               | Read VPC metadata. Cortex XSIAM uses this for comprehensive network asset discovery and security posture assessment.                                                            |
 | `vpc:DescribeVpnConnection`                      | Read detailed configuration of a specific VPN connection. Cortex XSIAM uses this to assess IPsec configurations and security posture.                                           |
 | `vpc:DescribeVpnConnections`                     | List VPN connections in the account. Cortex XSIAM uses this to inventory hybrid-connectivity resources.                                                                         |
+
+\| `yundun-sas:DescribeCloudCenterInstances` | List the assets that Security Center protects in your account (Cloud Center instances), including their agent and risk status. Cortex XSIAM uses this to inventory your Security Center protected assets, so you can evaluate them with custom policies and rules. This read-only list action does not change Security Center settings or the protected assets. | | `yundun-sas:DescribeSecurityCheckScheduleConfig` | Read the baseline check schedule that is configured in Security Center for your account. Cortex XSIAM uses this to report how often baseline checks run, so you can verify that they run as often as your security requirements call for. This read-only, account-level action does not change the schedule or any other Security Center settings. |
 
 ## Capabilities not currently supported
 

@@ -52,10 +52,10 @@ If file system operations become unresponsive during isolation, such as being un
 
 ### Cancel endpoint isolation in Cortex XSIAM
 
-After you remediate the endpoint, cancel endpoint isolation to resume normal communication.&#x20;
+After you remediate the endpoint, cancel endpoint isolation to resume normal communication.
 
-1. Do one of the following:&#x20;
-   1. Go to I**nvestigation & Response → Response → Action Center → Isolated Endpoints**, right-click the endpoint, and select **Cancel endpoint isolation.**&#x20;
+1. Do one of the following:
+   1. Go to I**nvestigation & Response → Response → Action Center → Isolated Endpoints**, right-click the endpoint, and select **Cancel endpoint isolation.**
    2. In **Inventory → Endpoints → All Endpoints**, right-click the endpoint and select **Security operations → Cancel endpoint isolation**.
 
 The endpoint shows a pending status until the agent receives the request in the next heartbeat. After the agent carries out the request, the endpoint no longer shows the **Isolated** status.

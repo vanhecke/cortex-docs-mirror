@@ -36,7 +36,7 @@ When you select an indicator, a side pane opens, providing highlights designed f
 
 ### Review indicator verdict
 
-You can review all the contributing verdicts from different sources. To do this:&#x20;
+You can review all the contributing verdicts from different sources. To do this:
 
 1. Navigate to the side pane of the specific indicator.
 2. Position the cursor over the Verdict field until the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fn6aFErGoOMUv9ApHYlck%2FScreenshot%202026-10-29%20at%202.11.12%E2%80%AFPM.png?alt=media\&token=b0f7e107-ce17-41f1-904f-788242af8925) tooltip appears next to it.

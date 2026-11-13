@@ -8,7 +8,7 @@ You can use Query to search within the context data JSON for specific items and 
 
 Example context:
 
-```programlisting
+```json
 {
   "HelloWorld": {
     "Alerts": [

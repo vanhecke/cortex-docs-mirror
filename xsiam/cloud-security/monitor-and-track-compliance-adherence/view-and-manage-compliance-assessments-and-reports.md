@@ -34,11 +34,10 @@ The status of controls is determined by the evaluation of the associated rules. 
 
 ### Control statuses
 
-The compliance scoring system evaluates assets against assessment rules and assigns one of three statuses:
+The compliance scoring system evaluates assets against assessment rules and assigns one of two statuses:
 
 * _**Passed**_: Asset meets compliance requirements
 * _**Failed**_: Asset does not meet compliance requirements
-* _**Not Assessed**_: Asset was not evaluated against this control
 
 ### How compliance score is calculated
 

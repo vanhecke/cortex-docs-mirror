@@ -12,7 +12,7 @@ To deploy and configure the Identity Threat Detection and Response module featur
 2. Activate and onboard the [Cloud Identity Engine](https://docs.paloaltonetworks.com/identity/activation-and-onboarding/get-started-with-the-cloud-identity-engine).
 3. Set up the dedicated Identity permissions and roles in **Settings → Configurations → Access Management → Roles → Identity Security**. For more information, see [RBAC in ITDR](manage-role-based-access-control-rbac-in-itdr).
 4. Set up the [CyberArk ISP integration](https://xsoar.pan.dev/docs/reference/integrations/cyber-ark-isp) which collects the audit events for the analytics detectors.
-5. For identity insights, alerts, policies, or group hierarchies specific to cloud infrastructure platforms such as AWS, GCP, or Azure, onboard these cloud providers in **Settings → Configurations → Data Collection → Data Sources & Integrations.**&#x20;
+5. For identity insights, alerts, policies, or group hierarchies specific to cloud infrastructure platforms such as AWS, GCP, or Azure, onboard these cloud providers in **Settings → Configurations → Data Collection → Data Sources & Integrations.**
 6. Configure Identity Profiles to unify AD-SPM, Conditional Access, and LDAP Protection controls in one centralized hub.
 
 ## Set up Identity Profiles

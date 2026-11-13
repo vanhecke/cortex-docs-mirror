@@ -8,7 +8,7 @@ description: >-
 
 Automation enables you to improve efficiency and response times by performing actions on one or more issues, either automatically in response to predetermined conditions or manually triggered during your investigation workflow. In Cortex XSIAM, you can use playbooks, agents, scripts, commands, and Quick Actions to streamline operations, accelerate triage, and boost productivity.
 
-The **Automation Insights** dashboard provides a high level overview of your automations.
+The **Automation Insights** dashboard provides a high-level overview of your automations.
 
 *   **Playbooks**
 
@@ -18,7 +18,7 @@ The **Automation Insights** dashboard provides a high level overview of your aut
 
     Playbooks can run automatically on issues based on automation rules, run automatically by jobs on a schedule or based on a delta, or can be run manually on one or more issues.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>You can build end-to-end automation workflows from within the playbook editor, including creating automation rules, configuring integration instances, and creating and editing tasks. For more information, see <a href="playbooks">Playbooks</a>.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>You can build end-to-end automation workflows from within the playbook editor, including creating automation rules, configuring integration instances, and creating and editing tasks. For more information, see <a href="playbooks">Playbooks</a>.</p></div>
 *   **Scripts and commands**
 
     Cortex XSIAM includes built-in commands, as well as commands and scripts from the core content packs. In addition, when you adopt playbooks, any necessary scripts and integrations for the playbook are automatically downloaded. You can also write your own scripts or edit existing scripts.
@@ -35,9 +35,7 @@ The **Automation Insights** dashboard provides a high level overview of your aut
 Automation rules enable you to run playbooks, Quick Actions, or agents automatically on issues, based on preset criteria. Automation rules follow a WHEN / IF / THEN structure. For example, WHEN an issue is created, IF the severity is critical, THEN set the case assignee to a specific analyst. For more information, see [Create an automation rule](create-an-automation-rule).
 
 {% hint style="info" %}
-### Note
-
-In addition to the Automation Rules feature, the **XDR Automation** menu item is available if you migrated from Cortex XDR 3.x to Cortex XSIAM 5.x and had rules configured in your previous environment.
+In addition to the Automation Rules feature, the **XDR Automation** menu item is available if you migrated from Cortex XDR 3.x to Cortex XSIAM and had rules configured in your previous environment.
 
 * **Location:** These legacy rules are located under **Investigation & Response** → **Automation** → **XDR Automation**.
 * **Operational but read-only:** Existing rules from your Cortex XDR 3.x environment continue to function as originally configured, but they are now read-only. You cannot edit existing legacy rules or create new rules within this section.

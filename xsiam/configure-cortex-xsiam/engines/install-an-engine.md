@@ -124,10 +124,10 @@ WantedBy=multi-user.target
 ```
 
 6. Run the following commands:\
-   `chown root:root /etc/systemd/system/d1.service` \
-   `chmod 644 /etc/systemd/system/d1.service`&#x20;
+   `chown root:root /etc/systemd/system/d1.service`\
+   `chmod 644 /etc/systemd/system/d1.service`
 7. Run the engine process.\
-   `systemctl start d1`&#x20;
+   `systemctl start d1`
 8. Verify that the engine is running.\
    `systemctl status d1`
 {% endstep %}

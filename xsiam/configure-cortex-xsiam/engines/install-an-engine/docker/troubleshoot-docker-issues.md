@@ -34,7 +34,7 @@ If you have Docker networking issues when using an engine, modify the `d1.conf` 
     ```
 3. Save the file.
 4. Restart the engine using either:
-   * `systemctl restart d1`&#x20;
+   * `systemctl restart d1`
    * `service d1 restart`
 
 ### Troubleshoot Docker performance issues

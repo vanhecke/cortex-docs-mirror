@@ -79,7 +79,7 @@ The DLP module includes the following capabilities, which extend how DLP inspect
 * USB channel on Windows:
   * Before Windows 11 version 22H2, DLP tracks only files copied to USB drives through File Explorer, Command Prompt, PowerShell, robocopy, or xcopy.
   * On Windows 11 version 22H2 and later, DLP tracks files copied by any application that uses the Windows copy API. Third-party copy applications aren't supported.
-* File share channel: Requires Cortex agent 9.4 and later. A data-in-motion rule applies to network file shares. You can't limit the rule to specific shares or exclude approved shares.&#x20;
+* File share channel: Requires Cortex agent 9.4 and later. A data-in-motion rule applies to network file shares. You can't limit the rule to specific shares or exclude approved shares.
   * Limitation on macOS: File Share requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
 * Email: DLP inspects the content of both local Microsoft email clients and web-based email, but it does not evaluate the recipient. For example, if a user sends financial information, DLP will block the email based solely on the restricted content, regardless of who the recipient is.
 * AI coding tools on macOS: DLP at the moment doesn't track the child/helper processes of Claude Code or Cursor. So if the file is not directly uploaded into these tools, it will not be inspected. A fix is planned for the upcoming release.
@@ -90,13 +90,13 @@ The DLP module includes the following capabilities, which extend how DLP inspect
   * On Windows, content-based detection doesn't apply to files saved directly to a USB drive.
 * Handwritten text: Detection of handwritten text, such as in screenshots uploaded to AI applications, isn't supported.
 * OCR: OCR doesn't run on images embedded in other files, such as Office documents.
-* Sensitivity Labels: Configuring Microsoft Office data integration is required to read specific labels. If left unconfigured, the system can only detect whether a label is present on a file, but cannot identify the specific label itself.&#x20;
+* Sensitivity Labels: Configuring Microsoft Office data integration is required to read specific labels. If left unconfigured, the system can only detect whether a label is present on a file, but cannot identify the specific label itself.
 * Issue card file details: File Creation Time, Last Modified, and Original File Type require Cortex agent 9.4 and later.
 * Issue card: **Username** and **Hostname** appear only on issues with Medium severity and higher.
 * Browser extension:
   * The endpoint must be joined to a domain, and Chrome and Edge must be managed browsers.
   * The extension always detects the account signed in to the browser. On Google and Microsoft websites, Cortex agent 9.4 and later detects the account signed in to the browser tab.
-  * Extensions aren't enabled in Incognito or InPrivate mode by default. It is recommended to disable Incognito or InPrivate mode with browser policies.&#x20;
+  * Extensions aren't enabled in Incognito or InPrivate mode by default. It is recommended to disable Incognito or InPrivate mode with browser policies.
   * The Cortex data security extension and the Prisma Browser extension (PBX) can't be installed together. Installing both can cause repeated scanning when users upload files.
   * Only custom web application groups are supported as the rule's source. Predefined web applications cannot be selected.
 * Performance on Windows:

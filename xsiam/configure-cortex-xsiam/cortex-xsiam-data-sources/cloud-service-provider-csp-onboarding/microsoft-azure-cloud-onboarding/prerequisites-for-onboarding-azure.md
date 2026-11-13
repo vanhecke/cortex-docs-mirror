@@ -59,7 +59,6 @@ Microsoft.Resources/deployments/whatIf/action
 Microsoft.Resources/deployments/write
 Microsoft.Resources/subscriptions/resourceGroups/delete
 Microsoft.Resources/subscriptions/resourceGroups/read
-Microsoft.Resources/subscriptions/resourceGroups/write
 Microsoft.Authorization/roleAssignments/delete
 Microsoft.Authorization/roleAssignments/read
 Microsoft.Authorization/roleAssignments/write

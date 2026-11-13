@@ -82,7 +82,7 @@ For example, if the **IF** condition is `severity=critical` and the **Then** act
 6. Define the rule conditions:
    1.  For **If**, click **Add Condition** and from the **Issues** table, use the filter to set the criteria for the rule, and then click **Save**.
 
-       For example, filter the field **Severity**, and then select the value **Critical**. The **Issues** table returns all issues where the severity=critical.
+       For example, filter the field **Severity**, and then select the value **Critical**. The **Issues** table returns all issues where the severity is Critical.
    2. For **Then**, click **Add Automation**.
    3. Choose the playbook or Quick Action to which you have access from the **Select Automation** window. You can search for an automation or click on any of the Quick Actions and playbooks shown.
       *   **Quick Actions**: After selecting a Quick Action, you can set action parameters. For the **Create Jira Ticket** Quick Action, for example, you can enter the Description, Issue Type, Project Key, and Summary.
@@ -90,7 +90,7 @@ For example, if the **IF** condition is `severity=critical` and the **Then** act
           <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Quick Actions, by default, run using all available integration instances that contain the command. When selecting a Quick Action for an automation rule, you can instead choose one specific integration instance to use.</p></div>
 
           For more information on Quick Actions, see [Quick Actions](quick-actions).
-      *   **Playbooks**: Click ![playbooks\_automation\_view.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a1f82d3809c3457d64ca4524263cb13ce09f6fe7%2F1170821aad5ced23b8bb93936cc3d065b53722aebde1ba9a761c918845cfc060.png?alt=media) to view the description and playbook preview.
+      *   **Playbooks**: Click <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a1f82d3809c3457d64ca4524263cb13ce09f6fe7%2F1170821aad5ced23b8bb93936cc3d065b53722aebde1ba9a761c918845cfc060.png?alt=media" alt="playbooks_automation_view.png" data-size="line"> to view the description and playbook preview.
 
           If you want to use a playbook that is not part of your **Org Playbooks**, show **Playbook Catalog** for a full list of available playbooks. For more information, see [Choose from existing playbooks or create your own](playbooks/build-your-playbook/choose-from-existing-playbooks-or-create-your-own).
 
@@ -190,14 +190,14 @@ You can add automation rules recommended by Cortex XSIAM.
 
 </details>
 
-After you create an automation rule, the rule is added to the **Automation Rules** table. In the **Automation Rules** table, you can do the following:
+After you create an automation rule, it is added to the **Automation Rules** table. In the **Automation Rules** table, you can do the following:
 
 *   Set the priority of the automation rules, so when an issue is created, the first rule takes priority, then the second, third, etc. Only the first matching rule is executed.
 
     New rules created manually are added to the bottom of the table.
 *   View details of the automation rules that have been created.
 
-    By default, you can see the condition, automation, and the creation dates and source. You can add columns and filters as required. To edit, disable, or delete an automation rule, right-click on the rule.
+    By default, you can see the condition, automation, and the creation date and source. You can add columns and filters as required. To edit, disable, or delete an automation rule, right-click on the rule.
 
 <details>
 
