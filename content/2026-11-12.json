@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-12",
+  "sha": "219f64fe21f0a11638486af19d0e559e024cd9ea",
+  "committed_at": "2026-11-12T22:02:55+02:00",
+  "packs": [
+    {
+      "name": "AWS",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Active_Directory_Query",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AggregatedScripts",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Azure",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Base",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "CortexDataLake",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GCP",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "GenericSQL",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MISP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnline",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Palo_Alto_Networks_Enterprise_DLP",
+      "insertions": 233,
+      "deletions": 19
+    },
+    {
+      "name": "Phishing",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ServiceNow",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "SplunkPy",
+      "insertions": 161,
+      "deletions": 7
+    },
+    {
+      "name": "ThreatMon",
+      "insertions": 7348,
+      "deletions": 437
+    },
+    {
+      "name": "ThreatMonThreatFeed",
+      "insertions": 38,
+      "deletions": 20
+    },
+    {
+      "name": "VaronisDataSecurityPlatform",
+      "insertions": 93,
+      "deletions": 14
+    },
+    {
+      "name": "Whois",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "XSOARmirroring",
+      "insertions": 118,
+      "deletions": 4
+    }
+  ],
+  "commits": [
+    {
+      "sha": "e9fd026c1f18868bb92c48aa4d4428c5a56f41e1",
+      "subject": "SplunkPy v2: send Mission Control v2 JSON bodies as application/json (XSUP-80754) (#46562)"
+    },
+    {
+      "sha": "140ca18165145fdad15a9f85942a4998e4646087",
+      "subject": "Auto Updated Docker PR from 2026-11-08 GitLab Pipeline ID 14488826 [Success] (#46511)"
+    },
+    {
+      "sha": "788d6f237ea278446f3c56f2a63c263d92725f88",
+      "subject": "[AUD Isolation] GenericSQL - from 2026-11-08 (#46526)"
+    },
+    {
+      "sha": "44bdfc482924670ace2a7d12f70b5015a88fb403",
+      "subject": "CIAC-19125: add cloud and cloud_runtime_security licenses to Varonis … (#46563)"
+    },
+    {
+      "sha": "1ce55a03fc4ae1d1f1f8a37fc6069d246dd53e1a",
+      "subject": "Docs(PaloAltoDLP): Correct 2.4.0 breaking change notes for v4 incident fetch (#46456) (#46576)"
+    },
+    {
+      "sha": "a486cea2187aefe4119f5af21cd35c91be4e30e0",
+      "subject": "ThreatMon Incident Management 2.0.0 and ThreatMon Threat Feed 1.1.1 (#46550) (#46568)"
+    },
+    {
+      "sha": "4141c23da3e02ed1bae07689ae07735a8876c533",
+      "subject": "[AUD Isolation] PAN-OS - from 2026-11-08 (#46514)"
+    },
+    {
+      "sha": "944a51d012d3796998dee901f7e07f0a9b7d52cc",
+      "subject": "[AUD Isolation] MISP - from 2026-11-08 (#46513)"
+    },
+    {
+      "sha": "bb53a9c42680154007579714e2eda6b9152e5cf7",
+      "subject": "[AUD Isolation] Active_Directory_Query - from 2026-11-08 (#46512)"
+    },
+    {
+      "sha": "31d3a1350475d69ea85d156182653dbbf0358747",
+      "subject": "[AUD Isolation] ServiceNow - from 2026-11-04 (#46482)"
+    },
+    {
+      "sha": "a45269009af7526db389330772d925fa114b1fb9",
+      "subject": "[AUD Isolation] Phishing - from 2026-11-04 (#46481)"
+    },
+    {
+      "sha": "659b6d997c3d8beb6fc7b282e8df1e845b228e67",
+      "subject": "[AUD Isolation] AggregatedScripts - from 2026-11-04 (#46476)"
+    },
+    {
+      "sha": "4b4e480ead2cd6258bf71c76b42f7e70939a08cb",
+      "subject": "Enterprise DLP: fix pan-dlp-update-incident failures (2.4.1) (#46457) (#46577)"
+    },
+    {
+      "sha": "a0902bad62413f3eb69a76450ff673f1da82d618",
+      "subject": "Initial release notes for remove-cspm-action-skills-from-cloud-packs (#46580)"
+    },
+    {
+      "sha": "219f64fe21f0a11638486af19d0e559e024cd9ea",
+      "subject": "Fix / XSUP-80346 / XSOAR mirror keep entry tags on outgoing mirrored files and notes (#46582)"
+    }
+  ]
+}
