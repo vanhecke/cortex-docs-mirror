@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-13",
+  "sha": "9db3182b2743f5b7be0bf88227b0a7f1ad5c2932",
+  "committed_at": "2026-11-13T11:01:44+02:00",
+  "packs": [
+    {
+      "name": "McAfee_ESM",
+      "insertions": 274,
+      "deletions": 11
+    }
+  ],
+  "commits": [
+    {
+      "sha": "9db3182b2743f5b7be0bf88227b0a7f1ad5c2932",
+      "subject": "Fix / XSUP-80724 / McAfee ESM v2 alarms fetch stuck on the same last run (#46549)"
+    }
+  ]
+}
