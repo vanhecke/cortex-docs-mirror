@@ -46,6 +46,10 @@ In all modes, the supporting infrastructure is deployed in a single AWS region -
 
 The following table details the scanning capabilities available during cloud onboarding. The table specifies the IAM roles and resources created and the purpose of each capability. Use this reference to understand the infrastructure footprint and coverage of each scanning capability deployed by Cortex XSIAM. All scanning capabilities operate across all AWS regions in the onboarded account.
 
+{% hint style="info" %}
+**Note:** To reduce the scanning scope, you can limit scanning by region, account, OU, or tag. You can also onboard the environment with **Environment Scanning** turned off and turn it on later. For details, see [How to onboard Amazon Web Services](how-to-onboard-amazon-web-services).
+{% endhint %}
+
 | Capability                           | Purpose                                                  | Resources created                                                                                                                                                                                                                        |
 | ------------------------------------ | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Agentless Disk Scanning (ADS)        | Agentless disk scanning for vulnerabilities.             | Custom managed policy **Cortex-ADS-Policy** added to **CortexPlatformRole**                                                                                                                                                              |

@@ -62,7 +62,7 @@ tar -xzvf <your_template>.tar.gz.
 
 6. When prompted, review the actions the Terraform will perform and approve them by entering yes.
 
-The Terraform template is executed.
+The Terraform template is executed. If the Cortex service principal does not exist in your tenant, the template creates it before it deploys the remaining resources.
 
 </details>
 
@@ -84,24 +84,31 @@ Before you begin, ensure you have:
 * Authorization to create management group policies.
 {% endhint %}
 
+The file that you download at the end of the onboarding wizard is a `tar.gz` file that contains the ARM template (`template.json`), a parameters file, and the `onboard_subscription.sh` script. To deploy the template, extract the files and run the script.
+
 1. In your local terminal or CloudShell, log in to your Azure account using the Azure CLI:
 
-`az login`
+`az login --tenant <TENANT_ID>`
 
-2. Deploy the template file.
+2. Create a directory, navigate to it, and extract the files. If you have more than one Azure connector, you need a separate directory for each one.
 
 ```
-az deployment sub create \
-   --location <LOCATION> \
-   --subscription <SUBSCRIPTION_ID> \
-   --template-file <JSON_TEMPLATE> 
+mkdir -p ~/azure-connector-1
+cd ~/azure-connector-1
+tar -xzvf <your_template>.tar.gz
 ```
 
-where:
+3. Deploy the template: `bash onboard_subscription.sh`
 
-* \<LOCATION> is the location of the management group, such as eastus or westus.
-* \<SUBSCRIPTION\_ID> is the ID of the subscription you want to onboard.
-* \<JSON\_TEMPLATE> is the JSON template file that you downloaded at the end of the onboarding wizard.
+When prompted, enter the following values:
+
+* The tenant ID. It must match the tenant you are logged in to.
+* The ID of the subscription you want to onboard.
+* The Azure region where you want the onboarding resources to be created, such as `eastus` or `westus`. The default is `eastus`.
+
+If you collect audit logs through an existing Event Hub, the script also prompts for the Event Hub namespace name, the Event Hub name, and the Event Hub resource group name.
+
+If the Cortex service principal does not exist in your tenant, the script creates it before it deploys the remaining resources. The script then validates the deployment (`az deployment sub what-if`) and deploys the template to the subscription.
 
 To verify the deployment was successful, check the Azure Portal under the "Deployments" section of the targeted subscription.
 
@@ -137,6 +144,8 @@ Before you begin, ensure you have:
     * The Azure region where you want the resources to be created, such as `eastus` or `westus`.
     * The ID of the management group or tenant that you want to onboard.
     * The ID of the subscription where the deployment script will run.
+
+    If the Cortex service principal does not exist in your tenant, the script creates it before it deploys the remaining resources.
 
     To verify the deployment was successful, check the Azure Portal under the **Deployments** section of the targeted management group, or tenant.
 

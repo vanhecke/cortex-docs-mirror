@@ -18,12 +18,11 @@ IBM Cloud onboarding has a fixed scope and scan mode. You don't select either on
 
 ## Security capabilities
 
-IBM Cloud onboarding supports the Discovery and Permissions capabilities. These capabilities are mandatory and Cortex XSIAM deploys them automatically when you onboard an IBM Cloud account.
+IBM Cloud onboarding supports the Discovery capability. This capability is mandatory and Cortex XSIAM deploys it automatically when you onboard an IBM Cloud account.
 
-| Capability  | Identity created                                    | Purpose                                                                                                                                                                                |
-| ----------- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Discovery   | Read-only service ID (`cortex-<suffix>-service-id`) | Read-only discovery and inventory of IBM Cloud resources and their configuration, including Key Protect, Secrets Manager, Cloud Object Storage, Activity Tracker, and resource groups. |
-| Permissions | Read-only service ID (`cortex-<suffix>-service-id`) | IAM permission analysis across users, access groups, service IDs, access policies, and custom roles.                                                                                   |
+| Capability | Service ID created                                  | Purpose                                                                                                                                                                                |
+| ---------- | --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Discovery  | Read-only service ID (`cortex-<suffix>-service-id`) | Read-only discovery and inventory of IBM Cloud resources and their configuration, including Key Protect, Secrets Manager, Cloud Object Storage, Activity Tracker, and resource groups. |
 
 The following capabilities aren't currently supported for IBM Cloud:
 
@@ -54,7 +53,7 @@ Cortex XSIAM discovers resources in the following IBM Cloud regions. When you on
 | Chennai       | `in-che`   |
 | Mumbai        | `in-mum`   |
 
-IAM resources, such as users, access groups, service IDs, and access policies, are global in IBM Cloud. Region scope modifications don't affect them.
+Account-level resources are global in IBM Cloud. Region scope modifications don't affect them.
 
 ## Deployment planning checklist
 

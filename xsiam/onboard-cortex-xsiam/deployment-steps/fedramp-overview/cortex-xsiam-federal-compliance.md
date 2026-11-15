@@ -14,7 +14,7 @@ FedRAMP Cortex XSIAM environments use the following compliance safeguards:
 
 * **Isolation**: Dedicated single-tenant instances that are physically and logically isolated from the commercial user base.
 * **Data sovereignty**: All logs and ingested data remain strictly within the United States.
-* **Infrastructure**: Usage of government-specific infrastructure, such as AWS GovCloud or Azure Government.
+* **Infrastructure**: Usage of government-specific infrastructure, such as AWS GovCloud, Azure Government, or GCP Assured Workloads.
 * **Secure egress**: Implementation of federal FQDNs, such as `p-proxy.federal.paloaltonetworks.com`, to secure all egress traffic paths.
 * **Scanning rights:** FedRAMP instances are authorized to scan both secure government and standard commercial cloud accounts, whereas commercial instances are strictly prohibited from accessing government-authorized environments.
 

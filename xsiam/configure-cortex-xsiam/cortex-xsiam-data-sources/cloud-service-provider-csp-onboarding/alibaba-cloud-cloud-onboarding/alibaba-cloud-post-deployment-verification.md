@@ -7,7 +7,7 @@ description: >-
 
 # Alibaba Cloud post-deployment verification
 
-After you have deployed the authentication template in Alibaba Cloud, verify that it was successfully deployed. InCortex Cloud, select **Data Sources & Integrations → Cloud Accounts**. Verify the following:
+After you have deployed the authentication template in Alibaba Cloud, verify that it was successfully deployed. In Cortex XSIAM, select **Data Sources & Integrations → Cloud Accounts**. Verify the following:
 
 * The original cloud instance remains in "Pending" state. For more details on pending instances, see Understand pending instances.
 * A new cloud instance appears in the cloud accounts list (separate from the pending instance).

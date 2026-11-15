@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2350,
+  "page_count": 2349,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -7306,12 +7306,6 @@
                     {
                       "title": "Manage cloud instances",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/manage-instances/manage-cloud-instances",
-                      "type": "document",
-                      "children": []
-                    },
-                    {
-                      "title": "Update cloud permissions after Cortex release updates",
-                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/manage-instances/update-cloud-permissions-after-cortex-release-updates",
                       "type": "document",
                       "children": []
                     },

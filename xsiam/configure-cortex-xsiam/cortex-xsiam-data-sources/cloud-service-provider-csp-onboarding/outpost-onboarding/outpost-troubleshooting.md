@@ -24,6 +24,10 @@ If Terraform execution fails on a non-approved tenant, such as if you change an 
 
 The outpost template is older than the current template. Hover over the indicator to see the version details. For details, see [View and manage outposts](../view-and-manage-outposts#outpost-updates).
 
+**(Azure) Serverless scanning fails with an HTTP 403 error when the outpost downloads Azure Function code**
+
+The scan fails with an error similar to `failed to download Azure function code: HTTP 403` and `Error 403 - Forbidden`. This error can occur when the access restrictions of the Azure Function allow only specific IP addresses, and the outpost connects from an IP address that is not on the allow list. In Cortex XSIAM, edit the Azure cloud instance, turn on **Static IP Access**, select the region, and add the static IP address that Cortex XSIAM retrieves to the access restrictions of the Azure Function. For details, see [Configure advanced settings](../../microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure#configure-advanced-settings-optional). If the function is reachable only over a private network, such as through VNet integration or private endpoints, use **Allow connection to private serverless functions** instead.
+
 ## Standard outpost troubleshooting
 
 Standard outposts handle most of the infrastructure and identity provisioning automatically. Issues in this deployment mode might stem, for example, from broad permission gaps, restrictive policy definitions, or quota limits that prevent Cortex from deploying necessary resources.

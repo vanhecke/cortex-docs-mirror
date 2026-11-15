@@ -29,44 +29,69 @@ Cortex XSIAM uses the service principal to:
 * Authenticate to your Azure tenant without requiring interactive user sign-in during ongoing operations.
 * Operate within the custom roles and scoped permissions you grant, following the principle of least privilege.
 
-When you onboard an Azure tenant for the first time, Cortex XSIAM checks automatically whether the Cortex service principal already exists in your tenant when you enter your tenant ID in the onboarding wizard. If the Cortex service principal does not yet exist in your tenant, you must create it before you can proceed with onboarding. Cortex XSIAM displays the Azure CLI command to run in the onboarding wizard. The user who runs this command must have the Application Administrator built-in Entra ID role. The Application Administrator role is required only to create the Cortex service principal. After the service principal exists in your tenant, you do not need this role to complete the rest of the onboarding process.
+When you onboard an Azure tenant for the first time, Cortex XSIAM checks automatically whether the Cortex service principal already exists in your tenant when you enter your tenant ID in the onboarding wizard. If the Cortex service principal does not yet exist in your tenant, the authentication template creates it when you execute the template. Alternatively, you can create it before you deploy the template by running the Azure CLI command that Cortex XSIAM displays in the onboarding wizard. The user who creates the service principal must have the Cloud Application Administrator Entra ID role or higher. The Cloud Application Administrator role is required only to create the Cortex service principal. After the service principal exists in your tenant, you do not need this role to complete the rest of the onboarding process. If you onboard with the manual deployment method, you must create the service principal before you save the configuration in the onboarding wizard.
 
-### Automated deployment per subscription with Azure policy <a href="#automated-deployment-per-subscrpition-with-azure-policy" id="automated-deployment-per-subscrpition-with-azure-policy"></a>
+If your tenant is already onboarded to Cortex XSIAM, the Cortex service principal already exists in your tenant. You don't need to create it again.
 
-When you onboard an Azure Management Group or Tenant, Cortex XSIAM uses a native Azure Policy with the `deployIfNotExists` effect to keep every subscription under that scope covered automatically, including subscriptions created after onboarding.
+### Automated deployment per subscription with Azure policy
 
-**Why Cortex XSIAM deploys into each subscription**
+Cortex XSIAM deploys resources into each subscription only when a capability that you enable requires them. The following capabilities require per-subscription resources:
 
-Cortex XSIAM creates a dedicated resource group (`cortex-{suffix}`) in every in-scope subscription. Two Azure constraints drive this:
+* Agentless Disk Scanning (ADS)
+* Data Security Posture Management (DSPM)
+* Kubernetes Security Posture Management (KSPM)
+* Secret Security Posture and Correlation (Azure Key Vault discovery)
 
-* **Ephemeral scan resource containment:** Capabilities like DSPM and Agentless Disk Scanning (ADS) generate short-lived artifacts during scans. A dedicated resource group limits write/delete permissions to that group rather than the whole subscription, and gives you a single container for auditing, cost attribution, and cleanup.
-* **Scoped role placement:** Some permissions (such as data actions for reading blob or file data) cannot be assigned at the Management Group level due to Azure RBAC constraints. They must be granted at the subscription level, scoped to the Cortex XSIAM resource group where possible.
+When you onboard an Azure management group or tenant and enable at least one of these capabilities, Cortex XSIAM uses a native Azure policy with the `deployIfNotExists` effect to deploy the resources. The policy keeps every subscription under that scope covered, including subscriptions that you create after onboarding.
 
-**How it works**
+If you enable none of these capabilities, Cortex XSIAM does not create the policy, the managed identity, or the per-subscription resource group. Registry scanning, serverless scanning, and automation use roles that Cortex XSIAM assigns once at the management group, so they do not need per-subscription resources. Cortex XSIAM never deploys the policy when you onboard Microsoft Entra ID only. If you onboarded with an earlier authentication template, see [Remove legacy per-subscription Azure roles](../../update-cloud-permissions-after-cortex-release-updates#remove-legacy-per-subscription-azure-roles-optional).
 
-Cortex XSIAM uses Azure Policy with the `deployIfNotExists` (DINE) effect, a standard first-party Azure capability. During onboarding, Cortex XSIAM creates one custom policy definition and assigns it to your selected Management Group (or Tenant Root Management Group). Azure then evaluates all current and future subscriptions under that scope on its own schedule and deploys any missing Cortex XSIAM resources through its own control plane.
+#### Why Cortex XSIAM needs resources in each subscription
 
-The deployment flow:
+The following Azure constraints require Cortex XSIAM to deploy resources into each in-scope subscription:
+
+* **Ephemeral scan resource containment:** ADS and DSPM create short-lived artifacts during scans. Cortex XSIAM creates a dedicated resource group (`cortex-{suffix}`) in each subscription for these artifacts. The resource group limits write and delete permissions to that group rather than the whole subscription, and gives you a single container for auditing, cost attribution, and cleanup.
+* **Scoped role placement:** DSPM, KSPM, and Secret Security Posture and Correlation use roles with data actions, such as reading blob or file data, reading Kubernetes resources in AKS clusters, and reading Key Vault keys and certificates. Azure doesn't allow custom roles with data actions at the management group level, so Cortex XSIAM defines and assigns these roles in each subscription.
+
+#### How it works
+
+Cortex XSIAM uses Azure Policy with the `deployIfNotExists` (DINE) effect, a standard first-party Azure capability. Cortex XSIAM creates the policy only when you enable ADS, DSPM, KSPM, or Secret Security Posture and Correlation. During onboarding, the authentication template creates the following components at your selected management group (or tenant root management group):
+
+* **Policy definition and assignment:** A custom policy definition and its assignment. The assignment applies to subscriptions only.
+* **Managed identity:** A user-assigned managed identity (`cortex-mi-{suffix}`) that is attached to the policy assignment, and its custom role (`cortex-mi-role-{suffix}`). Azure Policy uses this identity to deploy the per-subscription resources.
+* **Remediation role:** A custom role (`cortex-policy-{suffix}`) that is assigned to the Cortex XSIAM service principal. The role allows only reading and creating policy remediation tasks.
+
+Azure then evaluates all current and future subscriptions under that scope on its own schedule, and deploys any missing Cortex XSIAM resources through its own control plane.
+
+The deployment flow is as follows:
 
 1. Azure Policy detects a non-compliant subscription.
-2. Azure's Policy control plane launches the embedded deployment using the managed identity (`cortex-mi-{suffix}`) in Incremental mode, adding or updating only Cortex XSIAM resources.
-3. The managed identity creates the `cortex-{suffix}` resource group and any per-subscription resources for the enabled capabilities.
+2. The Azure Policy control plane launches the embedded deployment with the managed identity in Incremental mode, adding or updating only Cortex XSIAM resources.
+3. The managed identity creates the `cortex-{suffix}` resource group and the per-subscription resources for the enabled capabilities.
 
-`cortex-mi-{suffix}` is a User-Assigned Managed Identity attached only to the policy. It holds the privileged write/delete permissions needed for deployment and is used exclusively by Azure's Policy control plane. Cortex XSIAM has no access to it.
+The managed identity holds the privileged write and delete permissions needed for deployment, and only the Azure Policy control plane uses it. Cortex XSIAM has no access to it.
 
-On first onboarding, Cortex XSIAM uses the Service Principal's `remediations/write` permission to trigger an initial re-evaluation. This re-runs the existing remediation logic only and cannot change what gets deployed.
+On first onboarding, Cortex XSIAM uses the service principal's `remediations/write` permission to trigger an initial re-evaluation. This only re-runs the existing remediation logic and cannot change what gets deployed.
 
-**Microsoft reference documentation:**
+For more information, see the following Microsoft documentation:
 
 * [Azure Policy deployIfNotExists effect](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deploy-if-not-exists)
 * [Remediate non-compliant resources with Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/remediate-resources)
 * [Get Azure Policy compliance data](https://learn.microsoft.com/en-us/azure/governance/policy/how-to/get-compliance-data)
 
-#### **What gets created, and when**
+#### What Cortex XSIAM creates in each subscription
 
-* **Base onboarding (always):** An empty resource group named `cortex-{suffix}` is created in every in-scope subscription.
-* **Agentless Disk Scanning (when ADS is enabled):** In addition to the ADS roles and permissions, Cortex XSIAM creates a Compute Gallery named `cortex_ads_{suffix}` inside the `cortex-{suffix}` resource group. This is an empty, no-cost container to hold temporary image versions during scans.
+Cortex XSIAM creates the following resources in each in-scope subscription, depending on the capabilities that you enable. Resources are created in the `cortex-{suffix}` resource group or assigned at the subscription. If you enable none of these capabilities, Cortex XSIAM creates no per-subscription resources.
 
-#### **Roles and permissions reference**
+* **ADS:** A Compute Gallery named `cortex_ads_{suffix}` inside the `cortex-{suffix}` resource group, and a role for ephemeral scan resources that is scoped to the resource group. The Compute Gallery is an empty, no-cost container that holds temporary image versions during scans. Cortex XSIAM assigns the other ADS roles once at the management group.
+* **DSPM:** Roles that read data in storage accounts and other supported data services, assigned at the subscription, and a role for ephemeral scan resources that is scoped to the `cortex-{suffix}` resource group.
+* **KSPM:** A read-only role for Kubernetes resources in AKS clusters, assigned at the subscription.
+* **Secret Security Posture and Correlation:** A read-only role for Key Vault keys, certificates, and key rotation policies, assigned at the subscription.
 
-For the complete list of permissions and roles created for each capability, see the [Cortex XSIAM Azure Permissions documentation](microsoft-azure-provider-permissions).
+{% hint style="info" %}
+**Note:** If you onboarded with an earlier authentication template, your existing resources keep their names. When you deploy the updated template, Cortex XSIAM updates the existing deployment in place.
+{% endhint %}
+
+#### Roles and permissions reference
+
+For the complete list of permissions and roles for each capability, see [Microsoft Azure provider permissions](microsoft-azure-provider-permissions).

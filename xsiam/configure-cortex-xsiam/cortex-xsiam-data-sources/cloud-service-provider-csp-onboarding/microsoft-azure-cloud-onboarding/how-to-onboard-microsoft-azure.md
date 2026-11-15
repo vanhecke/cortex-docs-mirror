@@ -46,27 +46,41 @@ This option is not available when you are onboarding Microsoft Entra ID only.
 
       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4>Note</h4><p>Scanning with an outpost may require additional Azure permissions and may incur additional CSP costs.</p></div>
 
-## Verify the service principal in your Azure tenant
+## Check the service principal in your Azure tenant
 
-Before Cortex XSIAM can proceed with onboarding, the Cortex XSIAM service principal must be present in your Azure tenant. Cortex XSIAM checks the status of the service principal automatically when you enter your tenant ID.
+When you enter your Azure tenant ID, Cortex XSIAM checks whether the Cortex service principal already exists in your tenant. Cortex XSIAM uses the service principal to discover your Azure resources and to perform actions for the security capabilities that you enable.
 
 1.  Enter your Azure tenant ID in the **Tenant ID** field.
 
-    Cortex XSIAM checks whether the Cortex XSIAM service principal already exists in your tenant and displays one of the following results:
+    Cortex XSIAM displays one of the following results:
 
-    * **Service principal found** (green checkmark): The Cortex XSIAM service principal is already registered in your tenant. Click **Next** to continue with the onboarding wizard.
-    * **Service principal not found**: The Cortex service principal does not yet exist in your tenant. Cortex XSIAM displays the Azure CLI command you must run to create it.
-2.  If the Cortex service principal is not found, copy the Azure CLI command displayed in the wizard and run it in your terminal or in Azure Cloud Shell:
+    * **Cortex service principal verified** (green checkmark): The Cortex service principal already exists in your tenant. Continue with the onboarding wizard.
+    * The tenant ID format is valid, but Cortex XSIAM couldn't connect because the required configuration is missing: The Cortex service principal doesn't exist in your tenant yet. Cortex XSIAM displays the steps and the Azure CLI command to create it, and a **Verify** button.
+2. If the Cortex service principal doesn't exist, do one of the following:
+   * **IaC deployment method:** Continue with the onboarding wizard. You can skip the manual steps that the wizard displays. When you execute the authentication template, it checks for the service principal and creates it if it doesn't exist. The user who executes the template must have the **Cloud Application Administrator** Entra ID role or higher.
+   *   **Manual deployment method, or if a different team manages Entra ID in your organization:** Create the service principal before you continue:
 
-    ```bash
-    az ad sp create --id <cortex-tenant-id>
-    ```
+       1. Make sure that the user who creates the service principal has the **Cloud Application Administrator** Entra ID role or higher in the tenant that you onboard.
+       2. Open Azure Cloud Shell in the tenant that you onboard, or open a local terminal with the Azure CLI installed and sign in to the tenant.
+       3.  Copy the command that the wizard displays and run it. The command includes the Cortex application ID:
 
-    The user who runs this command must hold the **Application Administrator** Entra ID role.
-3. After the command completes successfully, return to the Cortex XSIAM onboarding wizard and click **Verify** to verify that the Cortex service principal is now present in your tenant.
+           ```bash
+           az ad sp create --id <cortex-application-id>
+           ```
+       4. In the onboarding wizard, click **Verify** to confirm that the service principal exists.
+
+       If your organization doesn't use the Azure CLI, create the service principal for the Cortex application ID in the Azure portal or with the tool that your organization uses to manage Entra ID, and then click **Verify**.
 
 {% hint style="info" %}
-Cortex XSIAM performs a live verification of each tenant's approval status against Azure each time the list is displayed. If a previously approved tenant no longer shows a green checkmark, the Cortex XSIAM service principal may have been removed from the Azure tenant. Run the Azure CLI command again to re-create the service principal, then click **Validate**.
+**Note:** The manual deployment method requires the Cortex service principal to exist in your tenant. If you select **Manual** as the deployment method, create the service principal and click **Verify** before you save the configuration.
+{% endhint %}
+
+{% hint style="info" %}
+**Note:** If the service principal doesn't exist and the user who executes the template doesn't have permission to create it, the deployment fails with an error. Ask a user with the Cloud Application Administrator Entra ID role or higher to create the service principal, and then execute the template again.
+{% endhint %}
+
+{% hint style="info" %}
+**Note:** Cortex XSIAM checks the service principal against Azure each time you select a tenant ID. If a tenant that was verified before no longer shows a green checkmark, the Cortex service principal may have been removed from the tenant. Run the Azure CLI command again to re-create the service principal, and then click **Verify**.
 {% endhint %}
 
 ## Configure advanced settings (optional)
@@ -75,9 +89,19 @@ Cortex XSIAM performs a live verification of each tenant's approval status again
   * **Instance Name:** Enter a unique instance name or leave it empty to be automatically populated. The automatic naming convention is `Azure-<tenantID>` or `Azure-<subscriptionID>`. Cortex XSIAM does not prevent you from reusing instance names, but it is best practice to use a unique name for every cloud instance.
   * **Deployment Method:** Select whether you want to onboard with a Cortex-generated IaC template or to perform a manual deployment:
     * **Infrastructure as Code:** (Recommended) Automatically provisions all required cloud resources and permissions using an IaC template.
-    * **Manual:** Select this option if your organization requires manual provisioning to meet internal security and compliance policies. If you choose to onboard manually, follow the [manual onboarding instructions](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/EGgPqu5Pm2LdBLfMWLeZ/).
-  * **Scope Modifications:** Use these settings to fine-tune your Microsoft Azure scope. You can modify the scope by including or excluding specific regions. If you selected a Government environment, only Microsoft Azure Government regions are displayed. Additionally, if you selected a tenant or management group as the scope, you can modify the scope by including or excluding specific management groups or subscriptions. For more details, see [Apply region or account filters](../..#step-5-apply-region-or-account-filters-optional). Scope modifications are not available when you are onboarding Microsoft Entra ID only.
-  * **Additional Security Capabilities:** Choose which security capabilities you want to benefit from. Some security capabilities are enabled by default and can be modified. Adding security capability typically requires additional cloud provider permissions. For detailed information on the permissions required, see [Cloud service provider permissions](../cloud-service-provider-permissions). When you are onboarding Microsoft Entra ID only, only XSIAM analytics is supported as an additional security capability.
+    * **Manual:** Select this option if your organization requires manual provisioning to meet internal security and compliance policies. The manual deployment method requires the Cortex service principal to exist in your tenant before you save the configuration. For details, see [Check the service principal in your Azure tenant](#check-the-service-principal-in-your-azure-tenant). If you choose to onboard manually, follow the [manual onboarding instructions](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/EGgPqu5Pm2LdBLfMWLeZ/).
+  *   **Environment Scanning:** Turns active scanning for this environment on or off. Environment scanning is available for all cloud service providers and all scope types. When you onboard an environment with environment scanning turned off, Cortex XSIAM creates the cloud instance and you can deploy the template to grant permissions, but Cortex XSIAM doesn't run permission checks, subscription discovery, asset discovery, or security capability scans for the instance. Turning off environment scanning also turns off **Agentless Disk Scanning** and **Data Security Scanning**. The cloud instance shows a **Connected** status, and its security capabilities show a **Disabled** status. Use this option to grant permissions first and start scanning later, for example during a phased rollout.
+
+      * **Discovery scope:** Use these settings to fine-tune your Microsoft Azure scope. For more details, see [Apply region or account filters](../..#step-5-apply-region-or-account-filters-optional). Scope modifications are not available when you are onboarding Microsoft Entra ID only.
+        * **Modify Scope by Management Group/Subscription:** If you selected a tenant or management group as the scope, you can modify the scope by including or excluding specific management groups or subscriptions.
+        * **Modify Scope by Regions:** You can modify the scope by including or excluding specific regions. If you selected a Government environment, only Microsoft Azure Government regions are displayed.
+      * **Agentless Disk Scanning:** Turns agentless disk scanning on or off for this cloud instance. You can modify the scope by Management Group/Subscription or by tags.
+      * **Data Security Scanning:** Turns data security scanning on or off for this cloud instance. You can modify the scope by Management Group/Subscription or by regions.
+
+      <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> After you turn on environment scanning, either during onboarding or later by editing the cloud instance, you can't turn it off again.</p></div>
+
+      <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> The scanning toggles control whether Cortex XSIAM scans. To scan, the capability must also be provisioned under <strong>Capability Provisioning</strong>.</p></div>
+  * **Capability Provisioning:** Choose which security capabilities you want to benefit from. Some security capabilities are enabled by default and can be modified. Adding security capabilities typically requires additional cloud provider permissions. For detailed information on the permissions required, see [Microsoft Azure provider permissions](microsoft-azure-provider-permissions). When you are onboarding Microsoft Entra ID only, only XSIAM analytics is supported as an additional security capability.
     * **Data security posture management:** An agentless data security scanner that discovers, classifies, protects, and governs sensitive data. DSPM is not currently available in Microsoft Azure Government environments.
     * **Registry scanning:** A container registry scanner that scans registry images for vulnerabilities, malware, and secrets. For more details, see [Configure registry scanning for cloud accounts](../../../../cloud-security/container-registry-scanning/configure-registry-scanning-for-cloud-accounts).
     *   **Serverless functions scanning:** Implement serverless scanning to detect and remediate vulnerabilities within serverless functions during the development lifecycle. Seamless integration into CI/CD pipelines enables automated security scans for a continuously secure pre-production environment.
@@ -91,6 +115,7 @@ Cortex XSIAM performs a live verification of each tenant's approval status again
         * Debug
         * Verbose
     * **Agentless disk scanning:** (Recommended) Implement agentless disk scanning to remotely detect and remediate vulnerabilities during the development lifecycle.
+    * **Secret Security Posture and Correlation:** Assesses the security posture of secrets stored in Azure Key Vault, detects misconfigurations, and correlates secrets across cloud resources, source code, and runtime environments. This capability is off by default. When you enable it, Cortex XSIAM discovers Azure Key Vault resources and deploys the per-subscription Azure policy. For details, see [Automated deployment per subscription with Azure policy](../onboard-microsoft-azure#automated-deployment-per-subscription-with-azure-policy).
   * **Cloud Tags:** Define tags and tag values to be added to any new resource created by Cortex XSIAM in Microsoft Azure. Note: The `managed_by = paloaltonetworks` tag is automatically added to all resources. This tag is mandatory. You cannot edit or remove this tag.
 * **Log Collection Configuration:** To maximize security coverage, include the collection of audit logs using Event Hub. Select the collection method:
   * **Automated collection:** Cortex XSIAM provisions the resource group, Event Hub namespace, Event Hub, consumer group, storage account, user-assigned managed identity (UAMI), federated identity credential, diagnostic settings, and role assignment resources in your Azure environment to collect audit logs.
@@ -118,9 +143,21 @@ Cortex XSIAM performs a live verification of each tenant's approval status again
 * Your cloud provider may charge standard outbound data transfer (egress) fees when scanning with an [Outpost](../outpost-onboarding).
 {% endhint %}
 
+*   **Static IP Access:** (Optional) Use this option when your Azure Functions restrict inbound access by IP address. When these access restrictions block the outpost, Cortex XSIAM discovers the functions but cannot download their code for serverless scanning. Turn on **Static IP Access** to retrieve a static IP address that you add to your Azure Functions allow list, so that the outpost can reach your serverless resources.
+
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> Provisioning a static IP address may incur additional Azure charges for setup and maintenance.</p></div>
+
+    1. Turn on **Static IP Access**.
+    2. Select a **Region**. Cortex XSIAM retrieves the static IP address for the selected region.
+    3. Copy the IP address and add it to the access restrictions of your Azure Functions.
+
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> Cortex XSIAM assigns the static IP address per region. There is no fixed, published list of IP addresses. If you change the scan mode or the outpost, Cortex XSIAM clears the selected region and IP address, and you must select the region again.</p></div>
+
 ## Save the configuration and download the template
 
-1. Click **Save**. Cortex XSIAM generates a Terraform or ARM authentication template based on the settings you configured in the Microsoft Azure onboarding wizard. Cortex XSIAM creates an instance in the pending state. For details on pending instances, see [Pending cloud instances](../pending-cloud-instances).
+1.  Click **Save**. Cortex XSIAM generates a Terraform or ARM authentication template based on the settings you configured in the Microsoft Azure onboarding wizard. Cortex XSIAM creates an instance in the pending state. For details on pending instances, see [Pending cloud instances](../pending-cloud-instances).
+
+    If you turned off **Environment Scanning**, Cortex XSIAM doesn't scan the cloud instance until you turn on scanning. For more information, see [Edit your onboarded CSP configuration](../../edit-your-onboarded-csp-configuration#start-scanning-an-environment-that-you-onboarded-without-scanning).
 2.  Download the authentication template:
 
     * For onboarding Azure tenants and management groups, click one of the following:

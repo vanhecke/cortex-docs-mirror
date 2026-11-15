@@ -27,17 +27,17 @@ The survey question and the first response is recorded in the issue context data
 
 For all ask conditional tasks, a link is generated for each possible answer the recipient can select. If the survey is sent to more than one user, a unique link is created for each possible answer for each individual recipient. These links are visible in the context data of the issue's Work Plan. The links appear under Ask.Links in the context data.
 
-In this example, the message and survey will be sent to recipients every hour for six hours, until a reply is received (it is repeated every 60 minutes, 6 times). The SLA is six hours. If the SLA is breached, the playbook will proceed according to the Yes condition.
+In this example, the message and survey will be sent to recipients every hour for six hours, until a reply is received (it is repeated every 60 minutes, 6 times).
 
-The SLA is six hours. If the SLA is breached, the playbook will proceed
+The SLA is six hours. If the SLA is breached, the playbook will proceed according to the Yes condition.
 
-![ask-timer.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/yeqUDjXQYR7A1CLYidWTZA-5CAbsl8idaK8R43ZLhoTOw/content?v=1a7ca3cd9c24b294\&Ft-Calling-App=ft/turnkey-portal)<br>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fc4j8oSIbfnxONTOaCTbh%2Fimage.png?alt=media&#x26;token=18dfa3b6-feb7-46e9-b091-82ae8169e840" alt=""><figcaption></figcaption></figure>
 
 In this example, a message and survey are sent by email to all users with the Analyst role. We are not including a message body because the message subject is the survey question we want recipients to answer. There are three reply options, Yes, No, and Not sure. In the playbook, we will only add conditions for the Yes and No replies. We require recipient authentication, which first involves setting up authentication.
 
 We require recipient authentication, which first involves setting up authentication.
 
-![ask-task-example-email-8-4.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/loHWMiMUko2aguwYgiuPRQ-5CAbsl8idaK8R43ZLhoTOw/content?v=fd28f60fe02fcbad\&Ft-Calling-App=ft/turnkey-portal)
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fry3EEY4vvEaYxlBPzPF2%2Fimage.png?alt=media&#x26;token=b9cafbd6-c20a-4812-bb0c-3fbf2b5bdab1" alt=""><figcaption></figcaption></figure>
 
 </details>
 

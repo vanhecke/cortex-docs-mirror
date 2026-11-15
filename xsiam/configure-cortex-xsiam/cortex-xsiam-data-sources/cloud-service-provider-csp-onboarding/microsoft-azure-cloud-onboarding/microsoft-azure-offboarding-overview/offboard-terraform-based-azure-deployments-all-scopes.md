@@ -39,7 +39,7 @@ az login --tenant <tenant-id>
 1.  In the same Terraform directory used to deploy, run the destruction command. This removes all core Terraform-managed resources, including the deployment stack, onboarding resource group, managed identity, and diagnostic settings:
 
     ```bash
-    terraform destroy
+    terraform destroy --var-file=template_params.tfvars
     ```
 2. Review the destruction plan carefully, then enter `yes` to confirm the removal.
 {% endtab %}
@@ -60,20 +60,22 @@ This step must be performed before destroying any resources. Once `terraform des
     ```
 2. Copy and save the output string. It is referred to as `<ext-value>` in the steps below.
 
-### 2. Run `terraform destory`
+### 2. Run `terraform destroy`
 
 This removes all core Terraform-managed resources, including the deployment stack, onboarding resource group, managed identity, diagnostic settings, and Graph API roles.
 
 1.  In the same Terraform directory used in Step 1, run the destruction command:
 
     ```bash
-    terraform destroy
+    terraform destroy --var-file=template_params.tfvars
     ```
 2. Review the destruction plan carefully, then enter `yes` to confirm the removal.
 
 ### 3. Run `offboard_policy_deployment.sh`
 
 Certain policy-deployed resources are created per-subscription by a `deployIfNotExists` policy and exist outside the Terraform lifecycle, so `terraform destroy` cannot remove them. The `offboard_policy_deployment.sh` script must be executed to finalize the offboarding.
+
+The policy-deployed resources exist only if a capability that uses the Azure policy was enabled: agentless disk scanning, data security posture management, Kubernetes security posture management, or secret security posture and correlation. If none of these capabilities was enabled, the script finds nothing to delete.
 
 For your reference, the following flags are used in the script:
 

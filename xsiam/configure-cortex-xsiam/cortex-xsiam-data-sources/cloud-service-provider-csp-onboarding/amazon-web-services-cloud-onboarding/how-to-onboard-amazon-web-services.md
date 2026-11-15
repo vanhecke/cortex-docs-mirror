@@ -35,6 +35,10 @@ After completing the prerequisites, follow these instructions to onboard your Am
   * **Organizational Unit:** A group of AWS accounts within an organization. An organizational unit can also contain other organizational units.
   * **Account:** A single AWS account.
 
+{% hint style="info" %}
+**Note:** When you onboard an organization with CloudFormation, you can limit the creation of member account resources to specific organizational units. You set the target OUs when you deploy the template, and you can add OUs later. For details, see [Deploy the authentication template in AWS](../deploy-the-authentication-template-in-aws#expand-the-deployment-to-more-organizational-units-optional).
+{% endhint %}
+
 ## Choose the scan mode
 
 * Specify the scanning infrastructure for your cloud instance by selecting one of the following scan modes:
@@ -53,8 +57,18 @@ After completing the prerequisites, follow these instructions to onboard your Am
     * **Deployment Method:** Select whether you want to onboard with a Cortex-generated IaC template or to perform a manual deployment:
       * **Infrastructure as Code:** (Recommended) Automatically provisions all required cloud resources and permissions using an IaC template.
       * **Manual:** Select this option if your organization requires manual provisioning to meet internal security and compliance policies. If you choose to onboard manually, follow the [manual onboarding instructions](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/YOG2ZkRhgdY7TNEijOzL/).
-    * **Scope Modifications:** Use these settings to fine-tune your AWS scope, you can modify the scope by including or excluding specific regions. If you selected a Government environment, only AWS GovCloud regions are displayed. Additionally, if you selected an organization or organizational unit as the scope, you can modify the scope by including or excluding specific organizational units or accounts. For more details, see [Apply region or account filters](../..#step-5-apply-region-or-account-filters-optional).
-    * **Additional Security Capabilities:** Choose which security capabilities you want to benefit from. Some security capabilities are enabled by default and can be modified. Adding security capability typically requires additional cloud provider permissions. For detailed information on the permissions required, see [Cloud service provider permissions](../cloud-service-provider-permissions).
+    *   **Environment Scanning:** Turns active scanning for this environment on or off. Environment scanning is available for all cloud service providers and all scope types. When you onboard an environment with environment scanning turned off, Cortex XSIAM creates the cloud instance and you can deploy the template to grant permissions, but Cortex XSIAM doesn't run permission checks, account discovery, asset discovery, or security capability scans for the instance. Turning off environment scanning also turns off **Agentless Disk Scanning** and **Data Security Scanning**. The cloud instance shows a **Connected** status, and its security capabilities show a **Disabled** status. Use this option to grant permissions first and start scanning later, for example during a phased rollout.
+
+        * **Discovery scope:** Use these settings to fine-tune your AWS scope. For more details, see [Apply region or account filters](../..#step-5-apply-region-or-account-filters-optional).
+          * **Modify Scope by OU/Account:** If you selected an organization or organizational unit as the scope, you can modify the scope by including or excluding specific organizational units or accounts.
+          * **Modify Scope by Regions:** You can modify the scope by including or excluding specific regions. If you selected a Government environment, only AWS GovCloud regions are displayed.
+        * **Agentless Disk Scanning:** Turns agentless disk scanning on or off for this cloud instance. You can modify the scope by OU/Account or by tags.
+        * **Data Security Scanning:** Turns data security scanning on or off for this cloud instance. You can modify the scope by OU/Account or by regions.
+
+        <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> After you turn on environment scanning, either during onboarding or later by editing the cloud instance, you can't turn it off again.</p></div>
+
+        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> The scanning toggles control whether Cortex XSIAM scans. To scan, the capability must also be provisioned under <strong>Capability Provisioning</strong>.</p></div>
+    * **Capability Provisioning:** Choose which security capabilities you want to benefit from. Some security capabilities are enabled by default and can be modified. Adding security capability typically requires additional cloud provider permissions. For detailed information on the permissions required, see [Cloud service provider permissions](https://github.com/iKettles/palo-alto-networks-gitbook/tree/iain/import/xsiam/cortex-xsiam-documentation/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/cloud-service-provider-permissions.md).
       * **Data security posture management:** An agentless data security scanner that discovers, classifies, protects, and governs sensitive data. DSPM is not currently available in AWS GovCloud environments.
       * **Registry scanning:** A container registry scanner that scans registry images for vulnerabilities, malware, and secrets. For more details, see [Configure registry scanning for cloud accounts](../../../../cloud-security/container-registry-scanning/configure-registry-scanning-for-cloud-accounts).
       * **Serverless functions scanning:** Implement serverless scanning to detect and remediate vulnerabilities within serverless functions during the development lifecycle. Seamless integration into CI/CD pipelines enables automated security scans for a continuously secure pre-production environment.
@@ -90,7 +104,9 @@ After completing the prerequisites, follow these instructions to onboard your Am
 
 ## Save the configuration
 
-* Click **Save**. Cortex XSIAM generates an authentication template based on the settings you configured in the AWS onboarding wizard. Cortex XSIAM creates an instance in the pending state. For details on pending instances, see Pending cloud instances.
+*   Click **Save**. Cortex XSIAM generates an authentication template based on the settings you configured in the AWS onboarding wizard. Cortex XSIAM creates an instance in the pending state. For details on pending instances, see Pending cloud instances.
+
+    If you turned off **Environment Scanning**, Cortex XSIAM doesn't scan the cloud instance until you turn on scanning. For more information, see [Edit your onboarded CSP configuration](../../edit-your-onboarded-csp-configuration#start-scanning-an-environment-that-you-onboarded-without-scanning).
 
 ## Deploy the template
 

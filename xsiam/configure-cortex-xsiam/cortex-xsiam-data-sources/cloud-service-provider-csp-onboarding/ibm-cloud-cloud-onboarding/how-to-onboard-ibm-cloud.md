@@ -32,7 +32,11 @@ In **Instance Name**, enter a unique name for the cloud instance, or leave it em
 
 Click **Show advanced settings** to define the following settings:
 
-* **Scope Modifications:** Turn on **Modify Scope by Regions** to limit discovery to specific IBM Cloud regions. Select **Exclude** or **Include**, and then choose the regions. For the list of supported regions, see [IBM Cloud security capabilities and deployment planning](ibm-cloud-security-capabilities-and-deployment-planning).
+* **Scope Modifications:**
+  * **Modify Scope by Regions:** Turn on to limit discovery to specific IBM Cloud regions. Select **Exclude** or **Include**, and then choose the regions. For the list of supported regions, see [IBM Cloud security capabilities and deployment planning](ibm-cloud-security-capabilities-and-deployment-planning).
+  *   **Disable environment scanning:** Select to onboard the account with environment scanning turned off. Environment scanning is available for all cloud service providers and all scope types. When you onboard an account with environment scanning turned off, Cortex XSIAM creates the cloud instance and you can deploy the template to grant permissions, but Cortex XSIAM doesn't run permission checks, asset discovery, or security capability scans for the instance. The cloud instance shows a **Connected** status, and its security capabilities show a **Disabled** status. Use this option to grant permissions first and start scanning later, for example during a phased rollout.
+
+      <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> After you turn on environment scanning, either during onboarding or later by editing the cloud instance, you can't turn it off again. When you clear <strong>Disable environment scanning</strong>, you can't select it again.</p></div>
 *   **Cloud Tags:** Define tags and tag values that Cortex XSIAM attaches to the service ID it creates in your IBM Cloud account. IBM Cloud applies each tag as a `key:value` user tag.
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> The <code>managed_by:paloaltonetworks</code> tag is added automatically and is mandatory. You can't edit or remove it.</p></div>

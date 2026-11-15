@@ -26,10 +26,36 @@ When you select to manually deploy the authentication template, you must connect
    * `SnsTopicOuId`: (Only for custom Control Tower BYOB) OU containing the SNS topic account.
    * `LoggingAccountOuId`: (Only for custom Control Tower BYOB) OU containing the Log Archive account.
    * `OrganizationalUnitId`: (Only for organization or organizational unit scope) Organizational root ID.
-8. Click **Next** and **Next** again.
-9. In **Review**, in the **Capabilities** section, acknowledge that CloudFormation might create IAM resources with custom names and click Submit. (This is required because the template creates the IAM roles Cortex XSIAM uses to access your account.) The stack is complete when it appears in the Stacks list with status of **CREATE\_COMPLETE**.
+8.  In **Parameters**, if you are onboarding an organization, you can optionally set the following parameters:
+
+    * `DeploymentTargetOUs`: (Optional) A comma-separated list of organizational unit IDs that start with `ou-`, with no spaces after the commas. For example, `ou-abc1-11111111,ou-abc1-22222222`. Cortex XSIAM deploys the member account resources only to accounts under the specified OUs. Accounts that you add to a target OU later receive the resources automatically. Leave the parameter empty to deploy to all accounts under the organization root. If you later remove an OU from the parameter, CloudFormation deletes the Cortex XSIAM resources from the accounts in that OU. To deploy in stages, see [Expand the deployment to more organizational units](#expand-the-deployment-to-more-organizational-units-optional).
+    * `MaxConcurrentPercentage`: (Optional) The maximum percentage of accounts that CloudFormation StackSets deploys to at the same time. Enter a value from 1 to 100. The default is 50. Increase the value to onboard a large organization faster.
+
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> If you set <code>DeploymentTargetOUs</code>, make sure the scope you selected in the onboarding wizard matches the target OUs. Accounts that are in the wizard scope but outside the target OUs show missing permissions, and the <strong>Permissions</strong> capability shows a <strong>Warning</strong> status. To align the scope, use <strong>Modify Scope by OU/Account</strong> in the onboarding wizard.</p></div>
+9. Click **Next** and **Next** again.
+10. In **Review**, in the **Capabilities** section, acknowledge that CloudFormation might create IAM resources with custom names and click Submit. (This is required because the template creates the IAM roles Cortex XSIAM uses to access your account.) The stack is complete when it appears in the Stacks list with status of **CREATE\_COMPLETE**.
 
 When the template is successfully uploaded to AWS and the stack creation is complete, a Lambda function notifies Cortex XSIAM and the cloud instance will appear as **Connected**. The initial discovery scan is then started. When the scan is complete, you can view the discovered assets in **Asset Inventory**.
+
+#### Expand the deployment to more organizational units (optional)
+
+If you onboarded an organization and set `DeploymentTargetOUs`, you can provision the member account resources in stages. Start with a few OUs, check that the resources are deployed, and then add more OUs. When you're ready, clear the parameter to deploy to all accounts under the organization root. You don't need to download a new template from Cortex XSIAM.
+
+1. In AWS Management Console, navigate to [CloudFormation](https://console.aws.amazon.com/cloudformation/).
+2. On the **Stacks** page, select the stack that you created for the Cortex XSIAM organization instance.
+3. Select **Update stack → Make a direct update**.
+4. On the **Update stack** page, select **Use existing template**, and then click **Next**.
+5.  In **Parameters**, update `DeploymentTargetOUs`. Add the IDs of the OUs to deploy to, or clear the value to deploy to all accounts under the organization root. Don't change the other parameters.
+
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> If you remove an OU from <code>DeploymentTargetOUs</code>, CloudFormation deletes the Cortex XSIAM resources from all accounts in that OU, and Cortex XSIAM can no longer access those accounts.</p></div>
+6. Click **Next** and **Next** again.
+7. In **Review**, acknowledge that CloudFormation might create IAM resources with custom names, and then click **Submit**. The update is complete when the stack shows a status of **UPDATE\_COMPLETE**.
+8. To check the deployment, on the **StackSets** page, open the `CortexPlatformRoleStackSetMember-<stack name>` StackSet, and then check that the stack instances for the accounts in the new OUs show a **CURRENT** status.
+9. In Cortex XSIAM, open the cloud instance, and then check that the **Permissions** capability doesn't show missing permissions.
+
+{% hint style="warning" %}
+**Important:** Make sure the scope you selected in the onboarding wizard matches the target OUs. To align the scope, edit the cloud instance and use **Modify Scope by OU/Account**. For details, see [Edit your onboarded CSP configuration](../edit-your-onboarded-csp-configuration).
+{% endhint %}
 {% endtab %}
 
 {% tab title="Terraform" %}

@@ -81,8 +81,10 @@ All resources created during the onboarding deployment follow a deterministic na
 Where:
 
 * **\<scan-mode>** is **m** for cloud scan or **o** for outpost scan.
-* **\<scope>** is **a** for account scope or **o** for organization/OU-scope deployments. The scope is fixed at template generation time.
+* **\<scope>** is **a** for account scope, **ag** for organizational unit (OU) scope, or **o** for organization scope. The scope is fixed at template generation time.
 * **\<tenant-id>** is the unique numeric identifier of your Cortex XSIAM tenant.
+
+For OU scope deployments, Cortex XSIAM adds the ID of the OU to the end of each resource name. For example, `CortexPlatformRole-<scan-mode>-ag-<tenant-id>-<ou-id>`.
 
 Most Cortex XSIAM-managed resources are tagged `managed_by=paloaltonetworks` for inventory and lifecycle tracking. Resources that do not support AWS tagging (such as S3 bucket policies, SNS subscriptions, and SQS queue policies) are not tagged but are managed under the parent resource's lifecycle. The same naming pattern applies to audit-log resources (`cortex-ct-logs-`…), KMS keys, and SQS queues created by the stack.
 
@@ -95,4 +97,4 @@ Because role names are deterministic, you cannot deploy two cloud instances of t
 The two custom audit log collection modes create resources with different names and in different accounts:
 
 * **Custom (BYOB):** The SQS queue is named `cortex-ct-logs-queue-byob-<AccountId>` and the IAM role is named `cortex-logs-ingestion-access-<resource-suffix>`. Both resources are created in the management account.
-* **Custom Control Tower (BYOB):** The SQS queue is named `cortex-ct-logs-byoct-<tenant-id>`. The IAM role is named `cortex-logs-ingestion-access-ingestion-access-<resource-suffix>` and is deployed into the dedicated logging account.
+* **Custom Control Tower (BYOB):** The SQS queue is named `cortex-ct-logs-byoct-<tenant-id>`. The IAM role is named `cortex-logs-ingestion-access-<resource-suffix>` and is deployed into the dedicated logging account.

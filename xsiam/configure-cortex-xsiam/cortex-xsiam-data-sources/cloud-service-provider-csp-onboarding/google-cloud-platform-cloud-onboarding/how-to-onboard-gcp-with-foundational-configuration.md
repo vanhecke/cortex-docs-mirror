@@ -14,13 +14,19 @@ Onboarding Google Cloud Platform (GCP) using the foundational configuration is i
 
 This procedure describes foundational onboarding, which includes support of asset discovery and audit log collection. For the procedure describing comprehensive onboarding, see [How to onboard Google Cloud Platform](how-to-onboard-google-cloud-platform).
 
-After completing the [prerequisites](prerequisites-for-onboarding-gcp), follow these instructions to onboard your Microsoft Azure environment to Cortex XSIAM.
+After completing the [prerequisites](prerequisites-for-onboarding-gcp), follow these instructions to onboard your Google Cloud Platform (GCP) environment to Cortex XSIAM.
 
-### Access the Azure onboarding wizard in Cortex XSIAM:
+### Access the GCP onboarding wizard in Cortex XSIAM
 
 1. In Cortex XSIAM, select **Settings → Data Sources & Integrations**.
 2. On the **Data Sources & Integrations** page, click **+ Add New**.
 3. On the **Add Data Sources or Integrations** page, search for **Google Cloud Platform (GCP)**, then hover over it and click **Add**.
+
+### Select the environment (FedRAMP tenants only)
+
+* If you use a FedRAMP-certified tenant, select the type of environment in the onboarding wizard:
+  * **Government:** GCP Assured Workloads for compatibility with FedRAMP-certified tenants.
+  * **Commercial:** (Default) Standard cloud deployment typically used for private and public sector organizations that do not require isolated government-specific infrastructure.
 
 ### Select the scope
 

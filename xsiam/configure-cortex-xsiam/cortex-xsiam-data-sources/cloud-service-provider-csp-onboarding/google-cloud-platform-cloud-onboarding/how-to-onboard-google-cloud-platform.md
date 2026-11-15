@@ -25,7 +25,7 @@ After completing the prerequisites, follow these instructions to onboard your Go
 ## Select the GCP environment
 
 * In the GCP onboarding wizard, select the type of GCP environment:
-  * **Government:** GCP GovCloud environments for compatibility with FedRAMP-certified tenants.
+  * **Government:** GCP Assured Workloads for compatibility with FedRAMP-certified tenants.
   * **Commercial:** (Default) Standard cloud deployment typically used for private and public sector organizations that do not require isolated government-specific infrastructure.
 
 ## Select the scope
@@ -51,8 +51,18 @@ After completing the prerequisites, follow these instructions to onboard your Go
     * **Deployment Method:** Select whether you want to onboard with a Cortex-generated IaC template or to perform a manual deployment:
       * **Infrastructure as Code:** (Recommended) Automatically provisions all required cloud resources and permissions using an IaC template.
       * **Manual:** Select this option if your organization requires manual provisioning to meet internal security and compliance policies. If you choose to onboard manually, follow the [manual onboarding instructions](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/0gvymnCiCbsv2coOZcc7/).
-    * **Scope Modifications:** Use these settings to fine-tune your GCP scope. You can modify the scope by including or excluding specific regions. Additionally, if you selected an organization or folder as the scope, you can modify the scope by including or excluding specific folders or projects. For more details, see [Apply region or account filters](..).
-    * **Additional Security Capabilities:** Choose which security capabilities you want to benefit from. Some security capabilities are enabled by default and can be modified. Adding security capability typically requires additional cloud provider permissions. For detailed information on the permissions required, see [Cloud service provider permissions](../cloud-service-provider-permissions).
+    *   **Environment Scanning:** Turns active scanning for this environment on or off. Environment scanning is available for all cloud service providers and all scope types. When you onboard an environment with environment scanning turned off, Cortex XSIAM creates the cloud instance and you can deploy the template to grant permissions, but Cortex XSIAM doesn't run permission checks, project discovery, asset discovery, or security capability scans for the instance. Turning off environment scanning also turns off **Agentless Disk Scanning** and **Data Security Scanning**. The cloud instance shows a **Connected** status, and its security capabilities show a **Disabled** status. Use this option to grant permissions first and start scanning later, for example during a phased rollout.
+
+        * **Discovery scope:** Use these settings to fine-tune your GCP scope. For more details, see [Apply region or account filters](../..#step-5-apply-region-or-account-filters-optional).
+          * **Modify Scope by Folder/Project:** If you selected an organization or folder as the scope, you can modify the scope by including or excluding specific folders or projects.
+          * **Modify Scope by Regions:** You can modify the scope by including or excluding specific regions. If you selected a Government environment, standard GCP regions are displayed.
+        * **Agentless Disk Scanning:** Turns agentless disk scanning on or off for this cloud instance. You can modify the scope by Folder/Project or by tags.
+        * **Data Security Scanning:** Turns data security scanning on or off for this cloud instance. You can modify the scope by Folder/Project or by regions.
+
+        <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> After you turn on environment scanning, either during onboarding or later by editing the cloud instance, you can't turn it off again.</p></div>
+
+        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> The scanning toggles control whether Cortex XSIAM scans. To scan, the capability must also be provisioned under <strong>Capability Provisioning</strong>.</p></div>
+    * **Capability Provisioning:** Choose which security capabilities you want to benefit from. Some security capabilities are enabled by default and can be modified. Adding security capability typically requires additional cloud provider permissions. For detailed information on the permissions required, see [Google Cloud Platform (GCP) provider permissions](google-cloud-platform-gcp-provider-permissions).
       * **Data security posture management:** An agentless data security scanner that discovers, classifies, protects, and governs sensitive data.
       * **Registry scanning:** A container registry scanner that scans registry images for vulnerabilities, malware, and secrets. For more details, see [Configure registry scanning for cloud accounts](../../../../cloud-security/container-registry-scanning/configure-registry-scanning-for-cloud-accounts).
       * **Serverless functions scanning:** Implement serverless scanning to detect and remediate vulnerabilities within serverless functions during the development lifecycle. Seamless integration into CI/CD pipelines enables automated security scans for a continuously secure pre-production environment.
@@ -75,7 +85,9 @@ After completing the prerequisites, follow these instructions to onboard your Go
 
 ## Save the configuration and download the template
 
-1. Click Save. Cortex XSIAM generates a Terraform authentication template based on the settings you configured in the GCP onboarding wizard. Cortex XSIAM creates an instance in the pending state. For details on pending instances, see [Pending cloud instances](../pending-cloud-instances).
+1.  Click Save. Cortex XSIAM generates a Terraform authentication template based on the settings you configured in the GCP onboarding wizard. Cortex XSIAM creates an instance in the pending state. For details on pending instances, see [Pending cloud instances](../pending-cloud-instances).
+
+    If you turned off **Environment Scanning**, Cortex XSIAM doesn't scan the cloud instance until you turn on scanning. For more information, see [Edit your onboarded CSP configuration](../../edit-your-onboarded-csp-configuration#start-scanning-an-environment-that-you-onboarded-without-scanning).
 2.  Click Download Terraform to download the template file and then click Close.
 
     The Terraform authentication template is reusable and can be applied as many times as you want to create new instances with the settings you defined in the GCP onboarding wizard. The Terraform authentication template is valid for seven days from when it was created.

@@ -25,12 +25,18 @@ After completing the prerequisites, follow these instructions to onboard your Al
 ### Configure advanced settings (optional)
 
 * Click **Show advanced settings** to define the following advanced settings:
-  * **Scope Modifications:** Use these settings to fine-tune your Alibaba Cloud scope, you can modify the scope by including or excluding specific regions.
+  *   **Environment Scanning:** Turns active scanning for this environment on or off. Environment scanning is available for all cloud service providers and all scope types. When you onboard an environment with environment scanning turned off, Cortex XSIAM creates the cloud instance and you can deploy the template to grant permissions, but Cortex XSIAM doesn't run permission checks, asset discovery, or security capability scans for the instance. The cloud instance shows a **Connected** status, and its security capabilities show a **Disabled** status. Use this option to grant permissions first and start scanning later, for example during a phased rollout.
+
+      * **Modify Scope by Regions:** Use this setting to fine-tune your Alibaba Cloud scope, you can modify the scope by including or excluding specific regions.
+
+      <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> After you turn on environment scanning, either during onboarding or later by editing the cloud instance, you can't turn it off again.</p></div>
   * **Cloud Tags:** Define tags and tag values to be added to any new resource created by Cortex XSIAM in Alibaba Cloud. Note: The `managed_by = paloaltonetworks` tag is automatically added to all resources. This tag is mandatory. You cannot edit or remove this tag.
 
 ### Save the configuration
 
-1. Click **Save**. Cortex XSIAM generates a Terraform authentication template based on the settings you configured in the Alibaba Cloud onboarding wizard.
+1.  Click **Save**. Cortex XSIAM generates a Terraform authentication template based on the settings you configured in the Alibaba Cloud onboarding wizard.
+
+    If you turned off **Environment Scanning**, Cortex XSIAM doesn't scan the cloud instance until you turn on scanning. For more information, see [Edit your onboarded CSP configuration](../../edit-your-onboarded-csp-configuration#start-scanning-an-environment-that-you-onboarded-without-scanning).
 
 {% hint style="info" %}
 Note: If the following error appears, contact support: "Validation failed: No valid managed outpost found for cloud provider ALIBABA\_CLOUD".
@@ -79,4 +85,4 @@ Before you begin, ensure you have:
     ```
 6. When prompted, review the actions the Terraform will perform and approve them by entering yes.
 
-The Terraform template is deployed. To complete the onboarding of your Alibaba Cloud environment, proceed to [manually connect the pending cloud instance](../manually-connect-a-cloud-instance).
+The Terraform template is deployed. When the deployment completes, the template notifies Cortex XSIAM, and Cortex XSIAM connects the cloud instance automatically. If the cloud instance doesn't appear in **Cloud Instances**, for example because Cortex XSIAM didn't receive the notification, [manually connect the pending cloud instance](../manually-connect-a-cloud-instance).

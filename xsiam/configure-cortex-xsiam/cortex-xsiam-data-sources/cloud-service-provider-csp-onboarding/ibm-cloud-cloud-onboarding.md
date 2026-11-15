@@ -6,7 +6,7 @@ description: >-
 
 # IBM Cloud cloud onboarding
 
-Cortex XSIAM onboarding is the process of connecting your IBM Cloud account to Cortex XSIAM so it can continuously monitor your cloud resources. You gain visibility into your IBM Cloud infrastructure through resource discovery and IAM permission analysis.
+Cortex XSIAM onboarding is the process of connecting your IBM Cloud account to Cortex XSIAM so it can continuously monitor your cloud resources. You gain visibility into your IBM Cloud infrastructure through resource discovery.
 
 IBM Cloud doesn't support keyless trust between cloud providers, so IBM Cloud onboarding works differently from the other cloud service providers. The Terraform authentication template creates a read-only service ID in your IBM Cloud account and an API key for it. You then provide the API key to Cortex XSIAM, which stores it encrypted and uses it to read your account configuration.
 

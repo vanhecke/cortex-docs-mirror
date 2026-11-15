@@ -6,6 +6,14 @@ description: Learn about onboarding your cloud service provider to Cortex XSIAM.
 
 Onboard your cloud service provider (CSP) from the Data Source page. Cortex XSIAM provides a unified, normalized asset inventory for cloud assets. This capability provides deeper visibility into all your assets and superior context for incident investigation.
 
+{% hint style="warning" %}
+### Prerequisite
+
+Onboarding and scanning cloud environments requires a Cortex XSIAM Premium license or a Cloud Posture Security or Cloud Runtime Security add-on.
+
+You must ensure your license capacity for protected workloads is sufficient to cover the total number of cloud resources you intend to secure. If the number of resources in your environment exceeds your licensed workload count, the full scope of your cloud environment will not be scanned or protected.
+{% endhint %}
+
 Cortex XSIAM currently supports onboarding the following cloud service providers (CSPs):
 
 * Amazon Web Services (AWS)
@@ -28,8 +36,8 @@ In this phase, you use the Cortex XSIAM onboarding wizard to define the scope of
 Choose the cloud partition that matches your environment. This option is available only in supported environments. Support varies by provider:
 
 * **AWS:** Choose **Commercial** (standard regions) or **Government** (GovCloud).
-* **Azure:** Choose **Commercial** (standard regions) or **Government.**
-* **Alibaba Cloud, GCP, IBM Cloud, OCI:** Currently only standard regions are supported.
+* **Azure, GCP:** Choose **Commercial** (standard regions) or **Government**.
+* **Alibaba Cloud, IBM Cloud, OCI:** Currently only standard regions are supported.
 {% endstep %}
 
 {% step %}
@@ -99,7 +107,7 @@ You can apply both an organizational unit/folder/management group filter and an 
 
 Excluding an account, organizational unit, folder, management group, or region does not remove any onboarding resources that were already deployed, and does not prevent data sources that operate at the parent scope (such as audit log collection) from continuing to collect data. The exact behavior of exclusions varies by cloud service provider. The behavior of exclusions during multi-account deployments varies by CSP:
 
-* **AWS:** The CloudFormation StackSet deploys IAM roles to all accounts within the selected organization or organizational unit scope, even if you exclude specific accounts or organizational units from scanning. Exclusions only prevent Cortex XSIAM from scanning or discovering the account; exclusions do not prevent role deployment. Additionally, audit log collection applies to all accounts in scope; exclusions do not apply to log collection.
+* **AWS:** By default, the CloudFormation StackSet deploys IAM roles to all accounts within the selected organization or organizational unit scope, even if you exclude specific accounts or organizational units from scanning. Exclusions only prevent Cortex XSIAM from scanning or discovering the account; exclusions do not prevent role deployment. When you onboard an organization with CloudFormation, you can limit role deployment to specific organizational units with the `DeploymentTargetOUs` parameter. For details, see [Deploy the authentication template in AWS](amazon-web-services-cloud-onboarding/deploy-the-authentication-template-in-aws#expand-the-deployment-to-more-organizational-units-optional). Additionally, audit log collection applies to all accounts in scope; exclusions do not apply to log collection.
 * **Azure:** When deploying at the tenant or management group scope, Azure Policy definitions are applied across all subscriptions in scope. Excluded subscriptions and management groups are not scanned or discovered by Cortex XSIAM, but the policy definition may still be present.
 * **GCP:** When deploying at the organization or folder scope, the Terraform template provisions resources across all projects in scope. Excluded projects and folders are not scanned or discovered by Cortex XSIAM.
 * **OCI:** Tenancy-level deployment applies to all compartments. Compartment-level exclusions prevent scanning but the identity policy is applied at the tenancy level. Organizational unit filtering is not supported for OCI.
@@ -143,11 +151,11 @@ For CSPs that support custom log collection, you can choose how Cortex XSIAM col
 * **Automated**: Cortex XSIAM sets up everything needed to collect audit logs on your behalf, including the log trail, storage, and notifications.
 
 {% hint style="info" %}
-**Alibaba Cloud and OCI:** Audit log collection options may be limited compared to AWS, GCP, and Azure. Refer to the CSP-specific onboarding documentation for details.
+**OCI:** Audit log collection options may be limited compared to AWS, GCP, and Azure. Refer to the CSP-specific onboarding documentation for details.
 {% endhint %}
 
 {% hint style="info" %}
-**IBM Cloud:** Audit log collection isn't supported.
+**Alibaba Cloud and IBM Cloud:** Audit log collection isn't supported.
 {% endhint %}
 {% endstep %}
 

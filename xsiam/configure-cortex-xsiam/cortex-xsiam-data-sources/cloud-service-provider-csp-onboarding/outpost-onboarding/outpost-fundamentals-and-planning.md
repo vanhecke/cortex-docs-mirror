@@ -81,6 +81,7 @@ Before creating outposts, we recommend you become familiar with how outposts wor
     * Azure Gov gallery ID: `/subscriptions/79a60f94-884a-4118-93e1-51c21de34a85/resourceGroups/outpost-vm-disks/providers/Microsoft.Compute/galleries/Palo_Alto_Networks_Outposts`
     * GCP project: `xdr-shared-cicdvms-prod-eu-01` (`445665439087`)
   * **Establish the outpost's trust and access configuration with the Cortex platform.** Beyond the image egress described above, the outpost relies on a small, consistent set of access controls across all clouds: a federated-identity trust that lets the Cortex platform operate the outpost's scanner identities, a cloud-native secret store for any private-registry credentials, and your own perimeter and egress controls configured to permit the required paths. The specific identities, endpoints, and services differ by cloud provider.
+  * **(Azure) Allow the outpost's static IP address in your Azure Functions access restrictions.** If your Azure Functions restrict inbound access by IP address, turn on **Static IP Access** when you onboard your Azure cloud instance, and add the IP address that Cortex XSIAM retrieves to the allow list of your Azure Functions. Otherwise, the outpost cannot download the function code, and serverless scanning fails. For details, see [Configure advanced settings](../../microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure#configure-advanced-settings-optional).
 
 For exact implementation details, contact your Palo Alto Networks representative.
 

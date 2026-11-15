@@ -7,11 +7,11 @@ description: >-
 
 # IBM Cloud provider permissions
 
-When you onboard IBM Cloud with the onboarding wizard, Cortex XSIAM requests only the read-only access it needs for discovery and permissions analysis, following the principle of least privilege. IBM Cloud onboarding is performed at the account scope with a single Terraform authentication template. The template creates a read-only service ID, assigns it built-in and custom roles through access policies, and creates an API key for it.
+When you onboard IBM Cloud with the onboarding wizard, Cortex XSIAM requests only the read-only access it needs for discovery, following the principle of least privilege. IBM Cloud onboarding is performed at the account scope with a single Terraform authentication template. The template creates a read-only service ID, assigns it built-in and custom roles through access policies, and creates an API key for it.
 
 Permissions fall into the following categories:
 
-* **Required for all onboarding:** Base and Discovery Engine permissions. These provide the asset visibility and identity analysis that all Cortex XSIAM features depend on, and you can't deselect them.
+* **Required for all onboarding:** Base and Discovery Engine permissions. These provide the asset visibility that all Cortex XSIAM features depend on, and you can't deselect them.
 * **Conditional upon selected capabilities:** Not currently applicable. Additional capabilities aren't currently supported for IBM Cloud. For details, see [Capabilities not currently supported](#capabilities-not-currently-supported).
 
 The following reference tables are organized by identity, access policy, and custom role, with the IBM Cloud actions that Cortex XSIAM requests and their purpose:
@@ -21,7 +21,7 @@ The following reference tables are organized by identity, access policy, and cus
 
 ## Base (including Discovery Engine)
 
-Base and Discovery Engine permissions are the mandatory access policies required to onboard your IBM Cloud account to Cortex XSIAM. They provide read-only inventory of IBM Cloud resources (Discovery) and read-only analysis of IAM identities and access policies (Base).
+Base and Discovery Engine permissions are the mandatory access policies required to onboard your IBM Cloud account to Cortex XSIAM. They provide read-only inventory of IBM Cloud resources and account configuration.
 
 {% hint style="warning" %}
 **Important:** The Base and Discovery Engine capabilities are mandatory. Cortex XSIAM deploys them automatically when you onboard an IBM Cloud account. This onboarding includes no other capabilities.
@@ -36,8 +36,8 @@ This IBM Cloud service ID is the identity that Cortex XSIAM authenticates as. Co
 | Created when      | Account onboarding only.                                                                                                                                                    |
 | Assigned to       | Cortex XSIAM, through the service ID API key that you provide when you manually connect the cloud instance.                                                                 |
 | Assignment scope  | IBM Cloud account.                                                                                                                                                          |
-| Used by           | Cortex XSIAM asset discovery to read resource configuration, and Cortex XSIAM permissions analysis to read users, access groups, service IDs, access policies, and roles.   |
-| Regional scope    | All supported IBM Cloud regions for resource discovery. Global for IAM resources.                                                                                           |
+| Used by           | Cortex XSIAM asset discovery to read resource and account configuration.                                                                                                    |
+| Regional scope    | All supported IBM Cloud regions for resource discovery. Global for account-level resources.                                                                                 |
 | Resources created | Service ID, API key (`cortex-{suffix}-api-key`, plus `cortex-{suffix}-api-key-2` after the first rotation), custom roles, access policies, and user tags on the service ID. |
 
 ### Access policies
@@ -48,10 +48,10 @@ The template assigns the following access policies to the service ID. Each polic
 | ------------------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | All IAM-enabled services in the account     | Viewer, Reader                  | Read the configuration and metadata of resources across all IAM-enabled services in the account. Cortex XSIAM uses this for asset discovery and security posture assessment. The Viewer and Reader roles are read-only, and can't change any resource or read the data stored in your resources beyond configuration metadata. |
 | Resource groups                             | Viewer                          | Read resource groups in the account. Cortex XSIAM uses this to map resources to their resource groups for asset inventory.                                                                                                                                                                                                     |
-| IAM Access Management service, custom roles | Viewer                          | Read the custom roles defined in the account. Cortex XSIAM uses this to evaluate the actions that custom roles grant for permissions analysis.                                                                                                                                                                                 |
-| IAM Access Groups service                   | Viewer                          | Read access groups and their members and policies. Cortex XSIAM uses this for identity inventory and permissions analysis.                                                                                                                                                                                                     |
-| IAM Identity service                        | Viewer, `CortexIamRole{SUFFIX}` | Read service IDs, trusted profiles, and API key metadata, plus the identity reports and MFA status that the custom role grants. Cortex XSIAM uses this for identity posture assessment.                                                                                                                                        |
-| User Management service                     | Viewer                          | Read the users in the account. Cortex XSIAM uses this for identity inventory and permissions analysis.                                                                                                                                                                                                                         |
+| IAM Access Management service, custom roles | Viewer                          | Read the custom roles defined in the account. Cortex XSIAM uses this for asset inventory.                                                                                                                                                                                                                                      |
+| IAM Access Groups service                   | Viewer                          | Read access groups and their members and policies. Cortex XSIAM uses this for asset inventory.                                                                                                                                                                                                                                 |
+| IAM Identity service                        | Viewer, `CortexIamRole{SUFFIX}` | Read service IDs, trusted profiles, and API key metadata, plus the account activity reports and MFA settings that the custom role grants. Cortex XSIAM uses this for asset inventory and account configuration assessment.                                                                                                     |
+| User Management service                     | Viewer                          | Read the users in the account. Cortex XSIAM uses this for asset inventory.                                                                                                                                                                                                                                                     |
 | Activity Tracker Event Routing service      | Viewer                          | Read Activity Tracker targets and routes. Cortex XSIAM uses this to verify that audit events are routed and retained.                                                                                                                                                                                                          |
 | Key Protect service                         | `CortexKmsRole{SUFFIX}`         | Read Key Protect policies and governance configuration through the custom role.                                                                                                                                                                                                                                                |
 | Secrets Manager service                     | `CortexSmRole{SUFFIX}`          | List secrets and read secret policies through the custom role.                                                                                                                                                                                                                                                                 |
@@ -85,14 +85,14 @@ This custom role lets Cortex XSIAM list secrets and read secret policies in Secr
 
 #### `CortexIamRole{SUFFIX}` (IAM Identity)
 
-This custom role lets Cortex XSIAM read identity activity reports, MFA status, and service ID details.
+This custom role lets Cortex XSIAM read account activity reports, MFA settings, and service ID details.
 
-| Permission                    | Purpose                                                                                                                                                                                                                             |
-| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `iam-identity.report.create`  | Generate an IAM Identity activity report for the account. Cortex XSIAM uses the report to identify inactive identities and unused API keys. Generating a report doesn't change any identity, key, or access policy in your account. |
-| `iam-identity.report.get`     | Read IAM Identity activity reports. Cortex XSIAM uses this to retrieve the reports it generates for identity and access analysis.                                                                                                   |
-| `iam-identity.mfa-status.get` | Read the MFA enrollment status of users. Cortex XSIAM uses this to assess multi-factor authentication posture across the account.                                                                                                   |
-| `iam-identity.serviceid.get`  | Read service ID details. Cortex XSIAM uses this for identity inventory and permissions analysis of service IDs.                                                                                                                     |
+| Permission                    | Purpose                                                                                                                                                                                                              |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `iam-identity.report.create`  | Generate an IAM Identity activity report for the account. Cortex XSIAM uses the report for account configuration assessment. Generating a report doesn't change any identity, key, or access policy in your account. |
+| `iam-identity.report.get`     | Read IAM Identity activity reports. Cortex XSIAM uses this to retrieve the reports that it generates.                                                                                                                |
+| `iam-identity.mfa-status.get` | Read the MFA settings of users in the account. Cortex XSIAM uses this for account configuration assessment.                                                                                                          |
+| `iam-identity.serviceid.get`  | Read service ID details. Cortex XSIAM uses this for asset inventory.                                                                                                                                                 |
 
 #### `CortexCosRole{SUFFIX}` (Cloud Object Storage)
 

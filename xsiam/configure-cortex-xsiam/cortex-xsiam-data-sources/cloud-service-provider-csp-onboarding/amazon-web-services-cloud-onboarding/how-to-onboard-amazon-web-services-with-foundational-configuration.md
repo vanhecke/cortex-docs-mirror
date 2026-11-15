@@ -16,6 +16,12 @@ After completing the [prerequisites](prerequisites-for-onboarding-aws), follow t
 2. On the Data Sources & Integrations page, click **+ Add New**.
 3. On the Add Data Sources or Integrations page, search for Amazon Web Services (AWS), then hover over it and click **Add** or **Add Another Instance**.
 
+### Select the environment (FedRAMP tenants only)
+
+* If you use a FedRAMP-certified tenant, select the type of environment in the onboarding wizard:
+  * **Government:** AWS GovCloud environments for compatibility with FedRAMP-certified tenants.
+  * **Commercial:** (Default) Standard cloud deployment typically used for private and public sector organizations that do not require isolated government-specific infrastructure.
+
 ### Select the scope
 
 Select the scope for this cloud instance:

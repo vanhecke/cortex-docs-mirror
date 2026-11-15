@@ -42,9 +42,12 @@ After you have downloaded the updated CloudFormation authentication template, co
 3. In the stack details pane, select **Update stack → Make a direct update.**
 4. On the **Update stack** page, select **Replace existing template**.
 5. Under **Specify template**, select **Upload a template file**. Select the updated authentication template you downloaded from Cortex Cloud.
-6. Click **Next** and **Next** again.
-7. Select to acknowledge that AWS CloudFormation might create IAM resources with custom names. Click **Next**.
-8. Click **Submit**. The stack update is complete when it appears in the Stacks list with status of **UPDATE\_COMPLETE**.
+6.  Click **Next**. If you onboarded an organization and set `DeploymentTargetOUs`, in **Parameters**, enter the OU IDs again. The updated template resets `DeploymentTargetOUs` to empty. For details, see [Deploy the authentication template in AWS](../amazon-web-services-cloud-onboarding/deploy-the-authentication-template-in-aws#expand-the-deployment-to-more-organizational-units-optional).
+
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> If you leave <code>DeploymentTargetOUs</code> empty, CloudFormation deploys the Cortex XSIAM resources to all accounts under the organization root. If you leave out an OU that you deployed to before, CloudFormation deletes the Cortex XSIAM resources from the accounts in that OU.</p></div>
+7. Click **Next** again.
+8. Select to acknowledge that AWS CloudFormation might create IAM resources with custom names. Click **Next**.
+9. Click **Submit**. The stack update is complete when it appears in the Stacks list with status of **UPDATE\_COMPLETE**.
 {% endtab %}
 
 {% tab title="AWS Terraform" %}
@@ -156,26 +159,64 @@ After you have downloaded the updated authentication template file, use the same
 
 #### Deploy the authentication template in Azure Resource Manager
 
+The authentication template that you download is a `tar.gz` file that contains the ARM template and the `onboard_subscription.sh` script. To deploy the updated template, extract the files and run the script.
+
 1. Open your local terminal.
-2.  Log in to your Azure account using the Azure CLI:
+2.  Log in to the Azure tenant that contains the subscription:
 
     ```
-    az login
+    az login --tenant <TENANT_ID>
     ```
-3.  Deploy the updated template file:
+3.  Go to the folder that contains the downloaded file, and extract it:
 
     ```
-    az deployment sub create  --location <LOCATION>  --subscription <SUBSCRIPTION_ID> --template-file <JSON_TEMPLATE> 
+    tar -xzvf <your_template>.tar.gz
+    ```
+4.  Run the onboarding script:
+
+    ```
+    bash onboard_subscription.sh
     ```
 
-    where:
-
-    * `<LOCATION>` is the location of the resource group. (For example, eastus or westus.)
-    * `<SUBSCRIPTION_ID>` is the ID of the subscription you want to onboard.
-    * `<JSON_TEMPLATE>` is the JSON template file that you downloaded at the end of the onboarding wizard.
+    When prompted, enter the tenant ID, the subscription ID, and the Azure region for the onboarding resources. If you collect audit logs through an existing Event Hub, also enter the Event Hub namespace name, the Event Hub name, and the Event Hub resource group name.
 
     The updated template is deployed.
+
+For more information, see [Finalize Microsoft Azure onboarding by executing the authentication template](microsoft-azure-cloud-onboarding/finalize-microsoft-azure-onboarding-by-executing-the-authentication-template).
 
 <br>
 {% endtab %}
 {% endtabs %}
+
+#### Start scanning an environment that you onboarded without scanning
+
+To start scanning a cloud instance that you onboarded with **Environment Scanning** turned off, edit the cloud instance.
+
+{% hint style="warning" %}
+**Important:** After you turn on environment scanning, you can't turn it off again.
+{% endhint %}
+
+1. Navigate to **Settings → Data Sources & Integrations**.
+2. Identify the cloud service provider and click **View Details**.
+3. In the **Cloud Instances** page, identify the cloud instance and click the **Configuration** pencil icon.
+4. Turn on **Environment Scanning**.
+5. (Optional) Change the discovery scope, and turn on **Agentless Disk Scanning** or **Data Security Scanning** where available.
+6. Click **Save**. Cortex XSIAM starts account discovery, a permission check, and scanning. You don't need to redeploy the authentication template unless you also changed cloud tags, security capabilities, or log collection.
+
+#### Override the scanning configuration for a single account
+
+You can override the instance-level scanning settings for one or more accounts. In the cloud instance, select one or more accounts from the accounts list and edit their settings:
+
+* **Agentless Disk Scanning:** Turn agentless disk scanning on or off for the selected accounts. Optionally, select **Modify scope by tags** to include or exclude resources by tag.
+* **Kubernetes Security (Agentless KSPM) scope:** Optionally, select **Modify cluster exclusions by tags**.
+* **Registry Scanning scope:** Optionally, select **Modify scanning scope**.
+* **Data security management:** Turn data asset classification on or off for the selected accounts. Under **Data assets classification options**, choose the managed services and self-managed assets to classify, and how often to classify them.
+  * **Managed Services:** Native cloud services that are managed directly by your cloud provider.
+  * **Self-Managed Assets:** Databases that you run on your cloud virtual machines.
+  * **Scan every:** How often Cortex classifies the selected assets.
+
+Click **Save**.
+
+{% hint style="warning" %}
+**Important:** When you save account-level settings, they override the settings configured at the cloud instance level for those accounts. When you edit several accounts at once, the bulk edit overrides all existing settings, except settings that you keep as **Unchanged**.
+{% endhint %}
