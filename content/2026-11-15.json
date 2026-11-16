@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-15",
+  "sha": "06f88876a36f7fe294f62ad276b1824de98b2606",
+  "committed_at": "2026-11-15T19:16:58+02:00",
+  "packs": [
+    {
+      "name": "CommonScripts",
+      "insertions": 18,
+      "deletions": 8
+    },
+    {
+      "name": "HashiCorpTerraform",
+      "insertions": 115,
+      "deletions": 2
+    },
+    {
+      "name": "PaloAltoNetworks_PAN_OS_EDL_Management",
+      "insertions": 135,
+      "deletions": 11
+    },
+    {
+      "name": "PanoraysMCP",
+      "insertions": 662,
+      "deletions": 0
+    },
+    {
+      "name": "SimpleAPIProxy",
+      "insertions": 256,
+      "deletions": 5
+    }
+  ],
+  "commits": [
+    {
+      "sha": "1078ce456aa1deba02e630075f36460d32cad52e",
+      "subject": "[Panorays Axis MCP] Add Panorays Axis MCP integration (#46578)"
+    },
+    {
+      "sha": "91ec0d425c3c4eb55e7a3a7b26a5e3f9f9d02ca0",
+      "subject": "Simple API Proxy - harden request target validation (#46575)"
+    },
+    {
+      "sha": "a4e7699feb8dbb56c4ac73cc7e23991d7befc0c0",
+      "subject": "CIAC-18997: PAN-OS EDL Management - escape remote command arguments (#46574)"
+    },
+    {
+      "sha": "5a00fc3cafb6201a6e36dcaf82e370dc789ed4f9",
+      "subject": "ExtractHyperlinksFromOfficeFiles: skip xlsx internal links with no target (XSUP-81071) (#46601)"
+    },
+    {
+      "sha": "06f88876a36f7fe294f62ad276b1824de98b2606",
+      "subject": "[CRTX-189626] HashiCorp Terraform Modeling Rule (#46537)"
+    }
+  ]
+}
