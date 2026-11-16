@@ -14,7 +14,7 @@ description: >-
 * **Cortex agent on Domain Controllers** : Deploy the Cortex agent on all Domain Controllers where you want to enforce Conditional Access Policy rules. Conditional Access Policy (CAP) requires agent version 9.3 or later, and takes effect after agent restart.\
   **Note:** The CAP agent requires a minimum of 200 MB of RAM and 10 GB of storage.
 * **Cortex Identity Engine (CIE)** : Connect your Active Directory (AD) integration and MFA Provider via CIE.
-* **MFA provider** : Configure Okta or Entra ID as the MFA provider in your environment.
+* **MFA provider** : Configure Okta or Entra ID as the MFA provider in your environment. For more information see [Configure MFA provider for CAP](conditional-access-policy/configure-your-multifactor-authentication-app-for-cap).
 {% endhint %}
 
 Conditional Access Policy (CAP) provides context-driven access control by evaluating real-time authentication requests against user-centric security contexts, risk levels, and protocol data. Leveraging Cortex XSIAM-enriched telemetry, it enables you to dynamically enforce access decisions such as allowing, blocking, or triggering multi-factor authentication (MFA) challenges.

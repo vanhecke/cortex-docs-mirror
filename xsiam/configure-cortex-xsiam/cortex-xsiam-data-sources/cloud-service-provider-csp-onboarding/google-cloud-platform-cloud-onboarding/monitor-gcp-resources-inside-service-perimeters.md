@@ -33,7 +33,7 @@ Include the following projects that you own:
 
 #### Cortex XSIAM-owned projects <a href="#cortex-owned-projects" id="cortex-owned-projects"></a>
 
-Include the following Cortex XSIAM-managed GCP projects. The exact project numbers for your tenant are listed in the **Authorization Details** dialog box in Cortex XSIAM (see [Obtain Cortex XSIAM identity details](#obtain-cortex-cloud-identity-details) below).
+Include the following Cortex XSIAM-managed GCP projects. The exact project numbers for your tenant are listed in the **Authorization Details** dialog box in Cortex XSIAM (see [Obtain Cortex XSIAM identity details](#obtain-cortex-xsiam-identity-details) below).
 
 | Project                 | Description                                                                                                                                                   | Scan mode                   |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |

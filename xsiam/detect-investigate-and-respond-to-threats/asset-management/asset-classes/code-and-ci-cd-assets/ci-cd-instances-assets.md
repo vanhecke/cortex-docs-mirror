@@ -11,12 +11,12 @@ The CI/CD instance asset enables security teams to answer three questions about 
 {% hint style="info" %}
 ### Note
 
-Scope:&#x20;
+Scope:
 
-* The CI/CD instance asset represents a CI/CD platform instance discovered through an active CI/CD integration.&#x20;
+* The CI/CD instance asset represents a CI/CD platform instance discovered through an active CI/CD integration.
 * The CI/CD instance asset captures the platform identity, version, and aggregated security posture across all pipelines hosted on the instance.
-* The CI/CD instance asset does not represent individual CI/CD pipelines, pipeline runs, or build logs; individual pipelines are managed as a separate asset category (CI/CD Pipeline), and pipeline runs are tracked as scan events.&#x20;
-* The CI/CD instance asset does not represent VCS organizations; VCS organizations are managed under the VCS Organization asset category.&#x20;
+* The CI/CD instance asset does not represent individual CI/CD pipelines, pipeline runs, or build logs; individual pipelines are managed as a separate asset category (CI/CD Pipeline), and pipeline runs are tracked as scan events.
+* The CI/CD instance asset does not represent VCS organizations; VCS organizations are managed under the VCS Organization asset category.
 {% endhint %}
 
 The CI/CD instance asset is the foundational unit of platform-level CI/CD governance in Application Security. The CI/CD instance inventory provides the identity, provider context, platform version, aggregated security health, and pipeline visibility needed to manage every CI/CD platform as a governed asset, from discovery through remediation.

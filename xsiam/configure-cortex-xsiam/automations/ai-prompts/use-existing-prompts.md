@@ -8,33 +8,35 @@ Using an existing prompt allows you to quickly achieve reliable results by lever
 
 {% stepper %}
 {% step %}
-1. Navigate to **Investigation & Response** → **Automation** → **AI Prompts** and in the **Prompts Library** search for the prompt you want to use.
-   * Use free text in the search box to find an existing prompt. From the **Basic** dropdown, you can search for a prompt by **Basic** (name and tag), **Name**, or **Tag**.
-   * To search for an exact match of the prompt name, put quotation marks around the search text. For example, searching for **`"VulnerabilityReportSummary"`** returns the prompt with that name. You can search for more than one exact match by including the logical operator "or" in between your search texts in quotation marks. For example, searching for **`"IssueSummaryAndRemediation" or "VulnerabilityReportSummary"`** returns the two prompts with those names. Wildcards are not supported in free text search.
-   * You can sort the prompts in the library alphabetically, by modified date, by system, or by custom order, and filter for disabled or deprecated prompts.
+### Search for the prompt
+
+Navigate to **Investigation & Response** → **Automation** → **AI Prompts** and in the **Prompts Library** search for the prompt you want to use.
+
+* Use free text in the search box to find an existing prompt. From the **Basic** dropdown, search for a prompt by **Basic** (name and tag), **Name**, or **Tag**.
+* To search for an exact match of the prompt name, put quotation marks around the search text.\
+  For example, searching for `"VulnerabilityReportSummary"` returns the prompt with that name. You can search for more than one exact match by including the logical operator "or" between your search texts in quotation marks.\
+  For example, searching for `"IssueSummaryAndRemediation" or "VulnerabilityReportSummary"` returns the two prompts with those names. Wildcards are not supported in free text search.
+* You can sort the prompts in the library alphabetically, by modified date, by system, or by custom order, and filter for disabled or deprecated prompts.
 {% endstep %}
 
 {% step %}
-2.  Click **Edit**. If the prompt you want to use is locked, Click <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAjCAYAAAD17ghaAAAACXBIWXMAABJ0AAASdAHeZh94AAAAB3RJTUUH6QsCDQAEL/NOOgAAApxJREFUWIXtVzFrpEAYfXPIoOIMBq1clmUk2N2vuCK/5ur7CYH8lTTpUh6Brba9zkIJi1spBkdUjOAVYWVvV129y7Ep8irRb973+ObNN59ktVq1uCC+XDL5p4APIUCZGmgYBq6ursAYg6ZpUJS3pU3ToCxLSCmRpinyPH9fAaZpwnEcUEqRJAmiKEJRFGia5o1AUaDrOjjnuL6+Rl3X2O12eHl5mSSAjB1DIQQ454iiCHEcTyK0bRuLxQJZliEMw78ToCgKPM9DVVUIwxBtO69VEEIghICqqvB9v6tWH3pN6HkepJQIgmB2cgBo2xZBEEBKCc/zRmNPBAghUFUVttvt7MTH2G63qKoKQohpAkzTBOf87N7d3D1is9lgs9ng8e5mNDYMQ3DOYZrmeQGO4yCKorNltxntnimzR2PbtkUURXAcZ1yAYRiglE5ye33oqaY+Gx/HMSilMAzj5Ft3CpbLJQC8y973YYi/qwBjDFmW/ZfkAJBlGRhjJ+87AZqmoSiKSWRzTLhHURTQNG1YgKIoow3jEHNMuEfTNN390StgDuaacAydpL3C19fXs4vuv3/D/dxEAxXuKlCWJXRdn0k7HbquoyzLYQFSSnDOJ5Hd3D5g/bTG+mmNh9tpJuScQ0o5LCBNU1iWNYnMNhmoRkE1CmZOM6FlWUjTdFhAnueo6xq2fZ5wrglt20Zd173T0h/nYrfbYbVaIUmS0fvg/u4H4q8WKGokv36OJieEYLFY4Pn5uf/78UAihAAhBEEQjBJPheu6aNt28IY96QNhGEJV1a53/wuWyyVUVR293nsbke/7YIzBdV0QQmYnJoTAdV0wxuD7/njshxxKD3E8lmdZNjiWW5b1vmP5IS72Y7JHnuezyafg4v+GnwJ+AxX2QhQiVAHvAAAAAElFTkSuQmCC" alt="three-dots-dark.png" data-size="line"> and then select **Duplicate Prompt**.
+### Edit the prompt
 
-    System prompts are, by default, locked, which means they are not editable. To edit a system prompt, you need to make a copy.
+Click **Edit**. If the prompt you want to use is locked, click it and then select **Duplicate Prompt**.\
+System prompts are, by default, locked, which means they are not editable. To edit a system prompt, make a copy.\
+For details about prompt settings, see [Create a prompt](create-a-prompt).\
+For help writing effective prompts, see [Write effective prompts](write-effective-prompts).\
+The **Prompt Helper** also provides a list of prompt writing tips, including:
 {% endstep %}
 
 {% step %}
-3.  Edit the prompt and settings as needed.
-
-    For details about prompt settings, see [Create a prompt](create-a-prompt).
-
-    * For help writing effective prompts, see [Write effective prompts](write-effective-prompts).
-    * The **Prompt Helper** also provides a list of prompt writing tips, including:
-
 <details>
 
 <summary>Be clear and specific</summary>
 
 Tell the AI exactly what you need.
 
-Imagine you're asking a new team member for help – the more precise you are, the better they can assist. The same goes for our AI!
+Imagine you're asking a new team member for help. The more precise you are, the better they can assist.
 
 * What to do: Instead of vague questions like "Tell me about malware," try to be very specific. Think about:
   * The goal: What do you want to achieve? (for example, "Summarize," "Identify," "Explain," "Generate ideas")
@@ -60,7 +62,7 @@ Our AI doesn't know everything about your specific situation. Giving it backgrou
   * Key Information: What specific data points or previous steps are relevant? (for example, "Based on the recent network scan results," "Considering the new compliance regulations").
 * Examples:
   * Bad prompt: "Write a report."
-  * Good prompt:"You are a cybersecurity consultant. Write a brief executive summary report for our CEO detailing the top three critical vulnerabilities identified in our recent penetration test report from ${Path} and suggest immediate actions."
+  * Good prompt: "You are a cybersecurity consultant. Write a brief executive summary report for our CEO detailing the top three critical vulnerabilities identified in our recent penetration test report from ${Path} and suggest immediate actions."
 
 </details>
 
@@ -107,40 +109,47 @@ Use few-shot prompting when you need the AI prompt to learn a new pattern or for
 {% endstep %}
 
 {% step %}
-4.  (Recommended) Click **Optimize** to improve prompt edits using predefined system guidelines.
+### (Recommended) Improve prompt edits
 
-    The suggested prompt replaces the existing one. You can undo the optimization if needed.
+Click **Optimize** to improve prompt edits using predefined system guidelines.
+
+The suggested prompt replaces the existing one. You can undo the optimization if needed.
 {% endstep %}
 
 {% step %}
-5. Save the prompt version.
+### Save the prompt version
 {% endstep %}
 
 {% step %}
-6. (Recommended) Click **Test** to validate your prompt.
-   1.  In the Arguments section, provide values for any inputs your prompt requires. These inputs are used to simulate how the prompt will behave in a live playbook, or how the prompt as an Action for an Agent will run as part of an executed plan.
+### (Recommended) Validate your prompt
 
-       You can add input values manually.
-   2.  Click Run.
+Click **Test** to validate your prompt.
 
-       The tests are executed in a Playground environment. Review the output generated by the AI to validate the prompt's behavior and ensure it produces the expected results. The output is typically a text summary or another structured format that you have defined.
+1.  In the **Arguments** section, provide values for any inputs your prompt requires. These inputs are used to simulate how the prompt will behave in a live playbook, or how the prompt as an Action for an Agent will run as part of an executed plan.
 
-       In each run result, you can take the following actions:
+    You can add input values manually.
+2.  Click **Run**.
 
-       | Action                   | Description                                                                                                                                                                                                                                    |
-       | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-       | Mark as note             | <p>Marks the entry as a note, which can help you understand why certain action was taken and assist future decisions.</p><p>When marked as a note, it is highlighted, so you can easily find it in the War Room or the Issue Overview tab.</p> |
-       | View artifact in new tab | Opens a new tab for the artifact.                                                                                                                                                                                                              |
-       | Download artifact        | Downloads the run details to a text file, including the AI task name,, the prompt name, user name and password, and the result.                                                                                                                |
-       | Add tags                 | Add any relevant tags to use that help you find relevant information.                                                                                                                                                                          |
+    The tests are executed in a Playground environment. Review the output generated by the AI to validate the prompt's behavior and ensure it produces the expected results. The output is typically a text summary or another structured format that you have defined.
+
+    In each run result, you can take the following actions:
+
+    | Action                   | Description                                                                                                                                                                                                                                    |
+    | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | Mark as note             | <p>Marks the entry as a note, which can help you understand why certain action was taken and assist future decisions.</p><p>When marked as a note, it is highlighted, so you can easily find it in the War Room or the Issue Overview tab.</p> |
+    | View artifact in new tab | Opens a new tab for the artifact.                                                                                                                                                                                                              |
+    | Download artifact        | Downloads the run details to a text file, including the AI task name,, the prompt name, user name and password, and the result.                                                                                                                |
+    | Add tags                 | Add any relevant tags to use that help you find relevant information.                                                                                                                                                                          |
 {% endstep %}
 
 {% step %}
-7. (Optional) Click <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAjCAYAAAD17ghaAAAACXBIWXMAABJ0AAASdAHeZh94AAAAB3RJTUUH6QsCDQAEL/NOOgAAApxJREFUWIXtVzFrpEAYfXPIoOIMBq1clmUk2N2vuCK/5ur7CYH8lTTpUh6Brba9zkIJi1spBkdUjOAVYWVvV129y7Ep8irRb973+ObNN59ktVq1uCC+XDL5p4APIUCZGmgYBq6ursAYg6ZpUJS3pU3ToCxLSCmRpinyPH9fAaZpwnEcUEqRJAmiKEJRFGia5o1AUaDrOjjnuL6+Rl3X2O12eHl5mSSAjB1DIQQ454iiCHEcTyK0bRuLxQJZliEMw78ToCgKPM9DVVUIwxBtO69VEEIghICqqvB9v6tWH3pN6HkepJQIgmB2cgBo2xZBEEBKCc/zRmNPBAghUFUVttvt7MTH2G63qKoKQohpAkzTBOf87N7d3D1is9lgs9ng8e5mNDYMQ3DOYZrmeQGO4yCKorNltxntnimzR2PbtkUURXAcZ1yAYRiglE5ye33oqaY+Gx/HMSilMAzj5Ft3CpbLJQC8y973YYi/qwBjDFmW/ZfkAJBlGRhjJ+87AZqmoSiKSWRzTLhHURTQNG1YgKIoow3jEHNMuEfTNN390StgDuaacAydpL3C19fXs4vuv3/D/dxEAxXuKlCWJXRdn0k7HbquoyzLYQFSSnDOJ5Hd3D5g/bTG+mmNh9tpJuScQ0o5LCBNU1iWNYnMNhmoRkE1CmZOM6FlWUjTdFhAnueo6xq2fZ5wrglt20Zd173T0h/nYrfbYbVaIUmS0fvg/u4H4q8WKGokv36OJieEYLFY4Pn5uf/78UAihAAhBEEQjBJPheu6aNt28IY96QNhGEJV1a53/wuWyyVUVR293nsbke/7YIzBdV0QQmYnJoTAdV0wxuD7/njshxxKD3E8lmdZNjiWW5b1vmP5IS72Y7JHnuezyafg4v+GnwJ+AxX2QhQiVAHvAAAAAElFTkSuQmCC" alt="three-dots-dark.png" data-size="line"> and select Register new Action to register the prompt as an Action and make it available for Agents. For more information, see [Manage actions](../../configure-the-cortex-agentic-assistant-1/agents-hub/manage-actions).
+### (Optional) Register a new action
+
+Click <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAjCAYAAAD17ghaAAAACXBIWXMAABJ0AAASdAHeZh94AAAAB3RJTUUH6QsCDQAEL/NOOgAAApxJREFUWIXtVzFrpEAYfXPIoOIMBq1clmUk2N2vuCK/5ur7CYH8lTTpUh6Brba9zkIJi1spBkdUjOAVYWVvV129y7Ep8irRb973+ObNN59ktVq1uCC+XDL5p4APIUCZGmgYBq6ursAYg6ZpUJS3pU3ToCxLSCmRpinyPH9fAaZpwnEcUEqRJAmiKEJRFGia5o1AUaDrOjjnuL6+Rl3X2O12eHl5mSSAjB1DIQQ454iiCHEcTyK0bRuLxQJZliEMw78ToCgKPM9DVVUIwxBtO69VEEIghICqqvB9v6tWH3pN6HkepJQIgmB2cgBo2xZBEEBKCc/zRmNPBAghUFUVttvt7MTH2G63qKoKQohpAkzTBOf87N7d3D1is9lgs9ng8e5mNDYMQ3DOYZrmeQGO4yCKorNltxntnimzR2PbtkUURXAcZ1yAYRiglE5ye33oqaY+Gx/HMSilMAzj5Ft3CpbLJQC8y973YYi/qwBjDFmW/ZfkAJBlGRhjJ+87AZqmoSiKSWRzTLhHURTQNG1YgKIoow3jEHNMuEfTNN390StgDuaacAydpL3C19fXs4vuv3/D/dxEAxXuKlCWJXRdn0k7HbquoyzLYQFSSnDOJ5Hd3D5g/bTG+mmNh9tpJuScQ0o5LCBNU1iWNYnMNhmoRkE1CmZOM6FlWUjTdFhAnueo6xq2fZ5wrglt20Zd173T0h/nYrfbYbVaIUmS0fvg/u4H4q8WKGokv36OJieEYLFY4Pn5uf/78UAihAAhBEEQjBJPheu6aNt28IY96QNhGEJV1a53/wuWyyVUVR293nsbke/7YIzBdV0QQmYnJoTAdV0wxuD7/njshxxKD3E8lmdZNjiWW5b1vmP5IS72Y7JHnuezyafg4v+GnwJ+AxX2QhQiVAHvAAAAAElFTkSuQmCC" alt="three-dots-dark.png" data-size="line"> and select Register new Action to register the prompt as an Action and make it available for Agents. For more information, see [Manage actions](../../configure-the-cortex-agentic-assistant-1/agents-hub/manage-actions).
 {% endstep %}
 
 {% step %}
-8. (Optional) Add the prompt to a playbook.
+8. ### (Optional) Add the prompt to a playbook
    1. Edit or create a playbook.
    2.  In the playbook editor, expand the Task Library and select AI Prompts.
 

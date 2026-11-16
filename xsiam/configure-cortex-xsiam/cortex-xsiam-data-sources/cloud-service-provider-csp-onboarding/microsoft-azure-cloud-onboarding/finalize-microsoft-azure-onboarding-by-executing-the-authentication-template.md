@@ -28,7 +28,7 @@ Before you begin, ensure you have:
 * A user with the required permissions for the relevant scope (subscription, management group, tenant). We recommend you create a dedicated role.
 * Tenant ID and subscription ID. You can view these in Microsoft Azure Portal in **Management groups**.
 * Installed Terraform on your local machine. You can download Terraform from the official [Terraform website](https://www.terraform.io/downloads.html) and follow the installation instructions for your operating system.
-* Review the [Introduction to Terraform for Cloud service provider (CSP) onboarding](https://app.gitbook.com/s/mxWuY3s7AUvWfzCV9p1A/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/introduction-to-terraform-for-cloud-service-provider-csp-onboarding) to get familiar with how Cortex works with Terraform for cloud onboarding.
+* Review the [Introduction to Terraform for Cloud service provider (CSP) onboarding](../introduction-to-terraform-for-cloud-service-provider-csp-onboarding) to get familiar with how Cortex works with Terraform for cloud onboarding.
 * Installed the [Azure CLI tool](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest).
 {% endhint %}
 

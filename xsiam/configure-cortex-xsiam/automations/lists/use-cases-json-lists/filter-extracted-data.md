@@ -14,4 +14,4 @@ Filter an extracted data subset to analyze a specific information set. This exam
     In this example, retrieve the list of machines named `Box1` from `Test1` list by setting the filter `lists.Test1.domain.servers.machine Equals Box1`.
 
     1. Click Test.
-    2. Check whether the data subset was accessed successfully by selecting the data source from an issue. You can see the results returned **`machine:`**` ``Box1`.
+    2. Check whether the data subset was accessed successfully by selecting the data source from an issue. You can see the results returned **`machine:`**` `` ``Box1 `.

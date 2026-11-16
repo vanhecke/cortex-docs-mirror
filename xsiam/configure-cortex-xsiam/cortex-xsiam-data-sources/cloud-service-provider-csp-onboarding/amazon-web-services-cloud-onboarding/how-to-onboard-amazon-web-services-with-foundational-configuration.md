@@ -6,7 +6,7 @@
 Onboarding Amazon Web Services (AWS) using the foundational configuration is included with Cortex XSIAM NG SIEM, Cortex XSIAM Enterprise, and Cortex XSIAM Enterprise+ licenses. For more details on the CSP onboarding tiers and licensing, see [Understand CSP onboarding tiers and licensing](../understand-csp-onboarding-tiers-and-licensing).
 {% endhint %}
 
-This procedure describes foundational onboarding, which includes support of asset discovery and audit log collection. For the procedure describing comprehensive onboarding, see [How to onboard Amazon Web Services](https://app.gitbook.com/s/Hpcayc1yGiwVhvGJ7DK1/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/how-to-onboard-amazon-web-services).
+This procedure describes foundational onboarding, which includes support of asset discovery and audit log collection. For the procedure describing comprehensive onboarding, see [How to onboard Amazon Web Services](how-to-onboard-amazon-web-services).
 
 After completing the [prerequisites](prerequisites-for-onboarding-aws), follow these instructions to onboard your Amazon Web Services (AWS) environment to Cortex XSIAM.
 

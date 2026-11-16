@@ -112,9 +112,24 @@ Depending on your integrations, you can have the following datasets available fo
 
 <summary>Presets</summary>
 
-Presets offer groupings of `xdr_data` fields that are useful for analyzing specific areas of network and endpoint activity. All of the fields available for a preset are also available on the larger `xdr_data` dataset, but by using the preset your query can run more efficiently. Presets are sorted at random by the first one million results found.
+Presets provide predefined collections of `xdr_data` fields organized for specific use cases, such as authentication, network traffic, or file operations. Presets act as predefined views or "stories" (for example, `authentication_story` and `network_story`) that combine disparate events and logs into a common, easy-to-read schema.
 
-Two of the available presets are stories. These contain information stitched together from Cortex XSIAM agent events and log files to form a common schema. They are `authentication_story` and `network_story`.
+#### Preset optimization principles
+
+While presets offer convenience by pre-grouping fields, they are designed to provide "well-decorated" results rather than prioritized performance.
+
+* **Performance vs. convenience**: For specific use cases where performance is the priority, it is often better to query `| dataset = xdr_data` directly with explicit filters (such as `filter event_type = ...`).
+* **Best practices**: To optimize any query, always apply `filter` stages as early as possible and use the `fields` stage to select only the necessary columns.
+* **Sorting**: Presets are sorted at random by the first one million results found.
+
+#### Available story presets
+
+Story presets stitch together agent events and log files into a common schema. You can now choose between standard and performance-optimized versions:
+
+* **`authentication_story` and `network_story`**: Standard presets that include a de-duplication process to ensure unique results.
+*   **`authentication_story_v2` and `network_story_v2`**: New versions designed for a major performance boost while preserving the exact same data structure.
+
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><h4>Important</h4><p>The V2 presets achieve faster processing times by avoiding the de-duplication process. Consequently, some queries may return more rows (representing older versions of a story) compared to the standard presets. You can choose the preset version that best fits your needs, whether you prioritize de-duplicated data or raw processing speed.</p></div>
 
 You use the `preset` keyword to specify a dataset in your query.
 

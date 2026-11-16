@@ -1,6 +1,10 @@
+---
+description: Configure Palo Alto Networks data integration for Cortex XSIAM.
+---
+
 # Ingest data from Cloud Next-Generation Firewall
 
-Cloud Next-Generation Firewall (CNGFW) is a fully managed, cloud-native security service from Palo Alto Networks. Enabling CNGFW data collection allows for the ingestion of CNGFW logs into the platform by establishing a dedicated connector within the existing data source configuration flow. The connection is established at the CSP account. You can connect resources regardless of whether they are managed by Strata Cloud Manager (SCM). The interface supports:
+Cloud Next-Generation Firewall (CNGFW) is a fully managed, cloud-native security service from Palo Alto Networks. Enabling CNGFW data collection allows for the ingestion of CNGFW logs into the platform by establishing a dedicated connector within the existing data source configuration flow. The connection is established at the Customer Support Portal (CSP) account. You can connect resources regardless of whether they are managed by Strata Cloud Manager (SCM). The interface supports:
 
 * Connecting CNGFW to the current account
 * Connecting CNGFW from other accounts
@@ -11,9 +15,9 @@ Cortex products utilize the Cloud Logging Collection Service (CLCS), a pub/sub s
 ### Prerequisite
 
 * Cortex XSIAM RBAC permissions: Requires **View/Edit** permissions for **Data Sources** (under **Configurations** → **Data Collections**).
-*   Cloud Service Provider (CSP) account permissions: Configuration of data ingestion from multiple accounts and regions requires Super User permissions on both the Cortex XSIAM tenant and on the device accounts.
+*   CSP account permissions: Configuration of data ingestion from multiple accounts and regions requires Super User permissions on both the Cortex XSIAM tenant and on the device accounts.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Cross CSP (Cloud Service Provider) is supported only within the same SFDC hierarchy. Consequently, MSSP use cases where the customer owns one end of the solution are not supported.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Cross CSP is supported only within the same SFDC hierarchy. Consequently, MSSP use cases where the customer owns one end of the solution are not supported.</p></div>
 {% endhint %}
 
 <details>

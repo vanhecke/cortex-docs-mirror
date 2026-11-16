@@ -9,14 +9,12 @@ description: >-
 Cortex XSIAM provides centralized visibility into playbook executions and their automation logs. Use XQL datasets to monitor performance, investigate workflow failures, and analyze activity across playbooks, scripts, and commands.
 
 {% hint style="info" %}
-### Note
-
 The datasets do not include playbook executions in the Playground or in debug mode.
 {% endhint %}
 
 ### Monitor automation health with dashboards
 
-You can use XQL datasets to build dashboards that expose the operational health of your SOC's automation. For example, you can monitor:
+Use XQL datasets to build dashboards that expose the operational health of your SOC's automation. For example, you can monitor:
 
 * **Execution frequency:** Track how often specific playbooks (such as malware handling workflows) are triggered to understand load and frequency.
 * **Success vs. failure rates:** Create widgets to visualize the percentage of successful runs versus failures across all automation.
@@ -68,7 +66,7 @@ Use the **Query Results** tab to view the fields and execution details. You can 
 {% endstep %}
 {% endstepper %}
 
-#### Automation dataset field reference
+### Automation dataset field reference
 
 The following tables list the key fields for the datasets supporting monitoring and troubleshooting automations.
 
@@ -119,7 +117,7 @@ These fields provide summary details of the playbook run.
 
 These fields provide details of what happened in each playbook task.
 
-| Field name                        | Description                                                                                                                                                           |
+| `Field name`                      | Description                                                                                                                                                           |
 | --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `entity_id`                       | The ID of the item the playbook ran on.                                                                                                                               |
 | `task_id`                         | The ID of the task inside the playbook.                                                                                                                               |
@@ -197,7 +195,7 @@ The following query examples show how to quickly access automation metrics and t
 
 #### Identify failed playbook runs
 
-```
+```sql
 dataset = playbook_runs
 | filter playbook_status = "failed"
 | fields entity_id, playbook_name, playbook_id, start_date, _time , run_time
@@ -206,7 +204,7 @@ dataset = playbook_runs
 
 #### Find the top 10 slowest playbooks (by average runtime)
 
-```
+```sql
 dataset = playbook_runs
 | filter run_time > 0
 | comp avg(run_time) as avg_ms, count() as runs by playbook_name
@@ -216,7 +214,7 @@ dataset = playbook_runs
 
 #### Find the slowest tasks (by average duration)
 
-```
+```sql
 dataset = playbook_tasks
 | filter duration > 0
 | comp avg(duration) as avg_ms, count() as runs by task_name
@@ -226,7 +224,7 @@ dataset = playbook_tasks
 
 #### Identify which automation scripts are used most
 
-```
+```sql
 dataset = playbook_tasks
 | filter script_name != null
 | comp count() as uses by script_name, script_id

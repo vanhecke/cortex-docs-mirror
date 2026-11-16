@@ -62,7 +62,7 @@ The Enterprise edition is tested for compatibility. Unless specifically stated o
 |                                   | Cortex XDR agent |     |     |        |     |        |
 | --------------------------------- | ---------------- | --- | --- | ------ | --- | ------ |
 |                                   | 9.4              | 9.3 | 9.2 | 9.1-CE | 9.1 | 8.7-CE |
-| <p>26H2<br>x86_64 and aarch64</p> | ✓                | ✓   | —   | —      | —   | —      |
+| <p>26H2<br>x86_64 and aarch64</p> | ✓                | ✓   | —   | ✓      | —   | —      |
 | <p>25H2<br>x86_64 and aarch64</p> | ✓                | ✓   | ✓   | ✓      | ✓   | —      |
 | <p>24H2<br>x86_64 and aarch64</p> | ✓                | ✓   | ✓   | ✓      | ✓   | ✓      |
 | <p>23H2<br>x86_64 and aarch64</p> | ✓                | ✓   | ✓   | ✓      | ✓   | ✓      |

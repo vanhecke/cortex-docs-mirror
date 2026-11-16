@@ -8,9 +8,9 @@ description: >-
 
 Use indicator rules to monitor your environment for known threat indicators—such as malicious IPs, domains, and file hashes. Configure an indicator rule to scan collected log data and generate an issue for investigation upon a match.
 
-Indicator rules offer smart, dynamic targeting. In addition to manually selecting static lists of indicators, you can build dynamic, attribute-based filters using rich threat intelligence context. For example, you can create a rule that automatically targets "all indicators linked to a specific threat actor with a malicious verdict". As new intel is ingested that matches your filters, the rule dynamically updates its scope without manual intervention.&#x20;
+Indicator rules offer smart, dynamic targeting. In addition to manually selecting static lists of indicators, you can build dynamic, attribute-based filters using rich threat intelligence context. For example, you can create a rule that automatically targets "all indicators linked to a specific threat actor with a malicious verdict". As new intel is ingested that matches your filters, the rule dynamically updates its scope without manual intervention.
 
-## Historical lookback&#x20;
+## Historical lookback
 
 Historical lookback through recurring retrohunting enables ongoing scanning of past log data. When a new indicator is ingested that matches an existing rule's filter query, it automatically triggers a dedicated retrohunt scan. This scan covers the full retrohunt duration (that is, 30 days prior to the ingestion date) and will generate issues for matching historical events, regardless of when the rule was originally created.
 

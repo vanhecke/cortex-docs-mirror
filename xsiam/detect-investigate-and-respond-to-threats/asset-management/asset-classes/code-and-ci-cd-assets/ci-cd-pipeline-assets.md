@@ -11,11 +11,11 @@ The CI/CD pipeline asset enables security teams to answer three questions about 
 {% hint style="info" %}
 ### Note
 
-Scope:&#x20;
+Scope:
 
-* The CI/CD pipeline asset represents a CI/CD pipeline definition associated with an onboarded repository or CI/CD integration.&#x20;
-* The CI/CD pipeline asset captures the pipeline configuration and build activity discovered through CI/CD scanning.&#x20;
-* The CI/CD pipeline asset does not represent individual pipeline runs, build logs, or CI/CD scan results; pipeline runs are tracked as scan events, and CI/CD risk findings are managed as issue types under Application Security Issues.&#x20;
+* The CI/CD pipeline asset represents a CI/CD pipeline definition associated with an onboarded repository or CI/CD integration.
+* The CI/CD pipeline asset captures the pipeline configuration and build activity discovered through CI/CD scanning.
+* The CI/CD pipeline asset does not represent individual pipeline runs, build logs, or CI/CD scan results; pipeline runs are tracked as scan events, and CI/CD risk findings are managed as issue types under Application Security Issues.
 * The CI/CD pipeline asset does not represent CI/CD instances (such as Jenkins servers and GitHub organizations); CI/CD instances are managed as a separate asset category.
 {% endhint %}
 

@@ -18,7 +18,7 @@ To create a Text, Markdown, HTML, CSS, or JSON list type:
    * Click **Save Version** to save your changes in **Version history for all Lists**. This allows you to revisit and restore previous versions.
 
 {% hint style="info" %}
-To edit a list from a content pack, you need to duplicate or detach a list. Detached lists do not receive updated content in subsequent Cortex XSIAM content releases.&#x20;
+To edit a list from a content pack, you need to duplicate or detach a list. Detached lists do not receive updated content in subsequent Cortex XSIAM content releases.
 
 To retain an updated list, reattach it.
 {% endhint %}

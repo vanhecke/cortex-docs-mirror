@@ -14,7 +14,7 @@ Prerequisites
 If your user role is a predefined administrator role, such as instance Administrator, you already have the permissions needed to work with scripts and no further configuration is required.\
 If you use a custom role, an administrator must grant the following RBAC permissions. Some permissions depend on others, so set them in this order:
 
-1. **Scripts** (**Investigation & Response** → **Automations**): Set to **Enabled**. You can't enable  **Playbooks** until **Scripts** is enabled. Role-level permissions determine your ability to create new scripts or edit those marked as **Public**. For detailed information on the access model, see [Access to scripts](scripts/access-to-scripts).
+1. **Scripts** (**Investigation & Response** → **Automations**): Set to **Enabled**. You can't enable **Playbooks** until **Scripts** is enabled. Role-level permissions determine your ability to create new scripts or edit those marked as **Public**. For detailed information on the access model, see [Access to scripts](scripts/access-to-scripts).
 2. **Playbooks** (**Investigation & Response** → **Automations**): Set to **Enabled**.
 3. **Cases and Issues** (**Cases & Issues**): Set to **View** or **View/Edit**. You need this to view the results of scripts executed within an investigation.
 

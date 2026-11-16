@@ -99,9 +99,11 @@ Stand-alone question with a single-select answer
 
 In this example, we create a stand-alone question with a single-select answer. This question is not mandatory. If we select the **First option is default** checkbox, the reply option "0" is the default value in the answer field.
 
-![data-collection-eg.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/htceTUvEISzoCM_GHAJ0wQ-5CAbsl8idaK8R43ZLhoTOw/content?v=5d88ad644d2dee03\&Ft-Calling-App=ft/turnkey-portal)
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FDY3dDe8mETYpgdGn7OZw%2Fimage.png?alt=media&#x26;token=e6544cd7-bbea-4c4d-8cfc-c6589e8f8e1a" alt=""><figcaption></figcaption></figure>
 
-In this example, create a question based on a custom issue field that is marked as mandatory. You can add a question based on a field. To add a field, click the **Add Question based on field**
+In this example, create a question based on a custom issue field that is marked as mandatory. You can add a question based on a field. To add a field, click **Add Question based on field**.
+
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FB2kfbQF4bdmYeL7GMPL6%2Fimage.png?alt=media&#x26;token=e147919e-d397-4266-a5d8-9fcba1a63577" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -116,11 +118,8 @@ The authorized users are usually external users not in Cortex XSIAM, and they wi
 Set up playbook communication task authentication
 
 1. Set up your SSO if it is not already configured. See [Authenticate users using SSO](../../../../../../onboard-cortex-xsiam/deployment-steps/set-up-authentication/authenticate-users-using-sso) for more details.
-2.  In the Task details of your playbook communication task, check **Require users to authenticate** to have your SAML or AD authenticate the recipient before allowing them access to the form.
-
-    ![playbook-comm-task-authenticate-2.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/5BYS3karytnXCEKur3S59w-5CAbsl8idaK8R43ZLhoTOw/content?v=d913ac2050c4b630\&Ft-Calling-App=ft/turnkey-portal)
-
-    [![playbook-comm-task-authenticate-2.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/5BYS3karytnXCEKur3S59w-5CAbsl8idaK8R43ZLhoTOw/content?v=d913ac2050c4b630\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/5BYS3karytnXCEKur3S59w-5CAbsl8idaK8R43ZLhoTOw)
+2. In the Task details of your playbook communication task, check **Require users to authenticate** to have your SAML or AD authenticate the recipient before allowing them access to the form.\
+   ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Ftg9TL7dcKjUDI5zjqNj5%2Fimage.png?alt=media\&token=f52fe729-126d-40f3-857a-1c5037e0b19d)
 
 </details>
 

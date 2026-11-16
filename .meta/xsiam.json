@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2349,
+  "page_count": 2351,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -98,6 +98,12 @@
             {
               "title": "License expiration",
               "path": "learn-about-cortex-xsiam/cortex-xsiam-product-licenses/license-expiration",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage your Cortex XSIAM licenses",
+              "path": "learn-about-cortex-xsiam/cortex-xsiam-product-licenses/manage-your-cortex-xsiam-licenses",
               "type": "document",
               "children": []
             },
@@ -12035,7 +12041,14 @@
               "title": "Enforce dynamic access control with CAP",
               "path": "detect-investigate-and-respond-to-threats/identity-threat-module-itdr/conditional-access-policy",
               "type": "document",
-              "children": []
+              "children": [
+                {
+                  "title": "Configure your Multifactor Authentication app for CAP",
+                  "path": "detect-investigate-and-respond-to-threats/identity-threat-module-itdr/conditional-access-policy/configure-your-multifactor-authentication-app-for-cap",
+                  "type": "document",
+                  "children": []
+                }
+              ]
             },
             {
               "title": "Prevent malicious LDAP queries",

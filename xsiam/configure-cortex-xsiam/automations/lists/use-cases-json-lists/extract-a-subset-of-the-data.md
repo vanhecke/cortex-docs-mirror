@@ -19,4 +19,3 @@ In a playbook, you can extract subsets of context data to analyze a specific inf
 2. Check that all the data is stored in the context key you defined by testing the playbook using the debugger.
    1. Click **Run** **Debugger Panel**.
    2. The key you defined (`JSONDataSubset`) holds the subset of the data in context from the JSON object
-

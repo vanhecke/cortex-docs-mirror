@@ -35,7 +35,7 @@ To help you to troubleshoot errors on a cloud instance, Cortex Cloud provides th
     This dataset records error and recovery events for the security capabilities in cloud instances. By querying this dataset you can see information about when the error started, the prevalence of the error, and whether there is a recurrency pattern. See the specific fields descriptions and query examples for each security capability.
 
 {% hint style="info" %}
-Note: Errors related to collection of audit logs in the cloud instance are recorded in the `collection_auditing` dataset. For more information, see [Audit logs fields and query examples](#audit-logs-fields-and-query-example).
+Note: Errors related to collection of audit logs in the cloud instance are recorded in the `collection_auditing` dataset. For more information, see [Verify collector connectivity](../administration-and-troubleshooting/verify-collector-connectivity).
 {% endhint %}
 
 7. Set up correlation rules to trigger issues when errors occur in cloud security capabilities. See the following examples.
@@ -214,7 +214,7 @@ The following table describes the fields for Registry scanning entries:
 
 <summary>Audit logs fields and query example</summary>
 
-You can review Audit logs entries in the `collection_auditing` dataset. Querying this dataset can help you see the connectivity changes of an instance over time, the escalation or recovery of the connectivity status, and the error, warning, and informational messages related to status changes. For more information about this dataset, see [Verify collector connectivity](https://app.gitbook.com/s/mxWuY3s7AUvWfzCV9p1A/administration-and-troubleshooting/verify-collector-connectivity).
+You can review Audit logs entries in the `collection_auditing` dataset. Querying this dataset can help you see the connectivity changes of an instance over time, the escalation or recovery of the connectivity status, and the error, warning, and informational messages related to status changes. For more information about this dataset, see [Verify collector connectivity](../administration-and-troubleshooting/verify-collector-connectivity).
 
 The following table describes the fields for Audit logs entries:
 

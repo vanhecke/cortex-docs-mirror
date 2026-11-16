@@ -17,7 +17,7 @@ Before you begin to onboard Alibaba Cloud to Cortex XSIAM, ensure that you have 
 
 Before you begin onboarding Alibaba Cloud, ensure that:
 
-* You have [added an OIDC provider](#add-cortex-cloud-as-an-oidc-provider-in-alibaba-cloud) for Cortex XSIAM in Alibaba Cloud.
+* You have [added an OIDC provider](#add-cortex-xsiam-as-an-oidc-provider-in-alibaba-cloud) for Cortex XSIAM in Alibaba Cloud.
 * You have the Alibaba Cloud account ID of the account you want to onboard.
 * You are logged into the Alibaba Cloud account.
 * If you are onboarding your first Alibaba Cloud account, you must first request manual provisioning of the cloud scanning environment. Open a customer support ticket to have the cloud scan environment created and ensure that the environment is ready for you to start onboarding. (Attempting to onboard Alibaba Cloud without first having the cloud scanning environment created will result in the following UI error: "No valid outpost scan env ALIBABA\_CLOUD".)

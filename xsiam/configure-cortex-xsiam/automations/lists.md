@@ -23,5 +23,5 @@ The following are use cases for lists:
 * **Prioritizing issue response**: Create lists to identify critical assets, such as important users or servers. This helps improve issue management by prioritizing the most important issues.
 
 {% hint style="warning" %}
-To open and read a list, the user role requires view permission for Scripts. To create, edit, save, or delete a list, the user role requires View/Edit permission for Cases & Issues. When creating a list, users can further restrict a list based on user roles.&#x20;
+To open and read a list, the user role requires view permission for Scripts. To create, edit, save, or delete a list, the user role requires View/Edit permission for Cases & Issues. When creating a list, users can further restrict a list based on user roles.
 {% endhint %}

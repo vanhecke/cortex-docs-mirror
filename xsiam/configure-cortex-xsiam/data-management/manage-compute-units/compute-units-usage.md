@@ -15,7 +15,7 @@ Compute unit consumption currently applies only to XQL queries. Agentic and LLM 
 To expand your investigation capabilities, you can purchase additional CU by enabling the Compute Unit add-on. After purchasing the additional CU, you can enable the add-on by selecting **Settings → Cortex XSIAM License → Addons**, hovering over the **Extended Compute Units** tile, and clicking **Enable**.
 
 \
-The Compute Unit add-on provides an additional 1 compute unit per day for a year, in addition to your free annual quota. For example, if you have allocated 1,825 free annual CU, with the add-on, you will have a total of 2,190 annual compute units. The Compute Unit add-on is calculated annually, starting from the procurement of your add-on license. The minimum purchase amount is 50 compute units.
+The Compute Unit add-on provides an additional 1 compute unit per day for a year, in addition to your free annual quota. For example, if you have 1,825 free annual CU, the add-on gives you 365 additional annual compute units, for a total of 2,190 annual compute units. The Compute Unit add-on is calculated annually, starting from the procurement of your add-on license. The minimum purchase amount is 50 compute units.
 
 You can configure the daily consumption limit for your compute units to meet your organizational needs and change it as needed. For example, you can set a lower limit on a daily basis, and during an incident investigation, you can change it to a higher limit that enables you to consume more compute units.
 
@@ -35,46 +35,46 @@ Compute unit consumption currently applies only to XQL queries. Agentic and LLM 
 
 The following widgets present information about your compute unit consumption and enable you to manage the daily limit.
 
+* The **Total annual usage** widget shows the number of free compute units per license year, the number of purchased compute units per license year, and the ratio of used compute units to your yearly total compute units.
+* The **Daily limit** widget shows the day’s consumption of compute units. If you have **Edit** permissions for Public APIs, you can click **Set daily limit** to customize the daily limit to meet your organizational needs. The default daily limit is the annual quota divided evenly. For Managed Security tenants, the values calculated are the total daily usage of parent and child tenants.
+
 {% hint style="info" %}
 Widgets include data for agents and LLM usage, but agents and LLM usage do not consume compute units at this time. Data is provided only for informational purposes.
 {% endhint %}
 
-The **Total annual usage** widget shows the number of free compute units per license year, the number of purchased compute units per license year, and the ratio of used compute units to your yearly total compute units.
-
-The **Daily limit** widget shows the day’s consumption of compute units. If you have **Edit** permissions for Public APIs, you can click **Set daily limit** to customize the daily limit to meet your organizational needs. The default daily limit is the annual quota divided evenly. For Managed Security tenants, the values calculated are the total daily usage of parent and child tenants.
-
-* **Divide annual quota evenly**: Total annual compute units divided by 365.
-* **1% of annual quota**: 1% of the total annual compute units.
-* **No limit**
-* **Custom**: Configure a daily amount that is equal to or greater than your daily average calculated over a year (annual total/365). Use only integers.
+| Daily limit option         | Description                                                                                                                                |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Divide annual quota evenly | Total annual compute units divided by 365                                                                                                  |
+| 1% of annual quota         | 1% of the total annual compute units                                                                                                       |
+| No limit                   | No daily limit                                                                                                                             |
+| Custom                     | Configure a daily amount that is equal to or greater than your daily average calculated over a year (annual total/365). Use only integers. |
 
 The **Consumption by category over time** widget, by default, displays the last 30 days. You can click individual categories under the graph to filter. You can also change the timeframe to the last 12 months by filtering by timestamp in the **Compute Units Usage** table below.
 
-The daily compute units are calculated at 00:00 UTC time. The red line represents your daily limit for that day. If you change the daily limit multiple times on a specific day, the displayed limit is the last number you configured on that day.\
+The daily compute units are calculated at 00:00 UTC. The red line represents your daily limit for that day. If you change the daily limit multiple times on a specific day, the displayed limit is the last number you configured on that day.\
 ​\
-The **Usage by type default**, by default, displays the last 30 days. You can click individual categories in the graph to filter. You can also change the timeframe to the last 12 months days by filtering by timestamp in the **Compute Units Usage** table below.
+The **Usage by type default**, by default, displays the last 30 days. You can click individual categories in the graph to filter. You can also change the timeframe to the last 12 months by filtering by timestamp in the **Compute Units Usage** table below.
 
 {% hint style="info" %}
-**NOTE:** For Managed Security tenants, select a tenant from the MSSP Tenant Selection drop-down menu to display information for that tenant.
+For Managed Security tenants, select a tenant from the MSSP Tenant Selection drop-down menu to display information for that tenant.
 {% endhint %}
 
 #### View compute unit usage details
 
-In the **Compute Units Usage** table, you can filter all the requests that were executed on your tenant. You can filter and sort according to the following fields:<br>
+In the **Compute Units Usage** table, you can filter all requests that were executed on your tenant. You can filter and sort according to the following fields.
 
-* **ID**: Unique identifier representing the executed XQL API query or request.
-* **Timestamp:** Date and time of execution. For Notebooks and BQ queries, this is the date and time the query is charged.
-* **Type**: Indicates the type of request.
-* **Trigger/PAPI Key ID**:
-  * For API calls: PAPI Key.
-  * For manual actions: User.
-  * For automated actions: Rule or playbook.
-* **Query/Prompt**: The query or prompt.
-* **Compute Unit Usage**: How many units were used.
-* **Category:** XQL Queries, Agents & LLM.
-* **Trigger Type:** The type of source of the query or prompt. For example, automation rule or playbook.
-* **Billable:** Whether the query was deducted from your compute units. Requests that are non-billable are displayed for informational purposes and do not affect your daily limit or compute units balance.
-* **Tenant:** Appears only in a Managed Security tenant. Displays which tenant executed the query.
+| Field               | Description                                                                                                                                                                                  |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ID                  | Unique identifier representing the executed XQL API query or request                                                                                                                         |
+| Timestamp           | Date and time of execution. For Notebooks and BQ queries, this is the date and time the query is charged.                                                                                    |
+| Type                | Indicates the type of request.                                                                                                                                                               |
+| Trigger/PAPI Key ID | <p>For API calls: PAPI Key.<br>For manual actions: User.<br>For automated actions: Rule or playbook.</p>                                                                                     |
+| Query/Prompt        | The query or prompt.                                                                                                                                                                         |
+| Compute Unit Usage  | How many units were used.                                                                                                                                                                    |
+| Category            | XQL Queries, Agents & LLM.                                                                                                                                                                   |
+| Trigger Type        | The type of source of the query or prompt. For example, an automation rule or playbook.                                                                                                      |
+| Billable            | Whether the query was deducted from your compute units. Requests that are non-billable are displayed for informational purposes and do not affect your daily limit or compute units balance. |
+| Tenant              | Appears only in a Managed Security tenant. Displays which tenant executed the query.                                                                                                         |
 
 {% hint style="info" %}
 **NOTE:** For Managed Security tenants, select a tenant from the MSSP Tenant Selection drop-down menu to display information for that tenant.
