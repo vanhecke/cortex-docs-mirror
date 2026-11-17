@@ -1,0 +1,291 @@
+{
+  "date": "2026-11-16",
+  "sha": "37e22e7477265bbd050da809ed079a1cd2662008",
+  "committed_at": "2026-11-16T18:01:37+02:00",
+  "packs": [
+    {
+      "name": "ANYRUN",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS",
+      "insertions": 554,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-ACM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-CloudWatchLogs",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-EC2",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-Lambda",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-NetworkFirewall",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-SQS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-SecurityHub",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "AWS_DynamoDB",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS_Sagemaker",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Azure",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Base",
+      "insertions": 29,
+      "deletions": 6
+    },
+    {
+      "name": "Cloaken",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CloudflareMCP",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "Core",
+      "insertions": 212,
+      "deletions": 1
+    },
+    {
+      "name": "CyCognito",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Cybersixgill-ActionableAlerts",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Elasticsearch",
+      "insertions": 125,
+      "deletions": 3
+    },
+    {
+      "name": "FeedElasticsearch",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedGreyNoiseIndicator",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedMitreAttackv2",
+      "insertions": 222,
+      "deletions": 27
+    },
+    {
+      "name": "GCP",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Gmail",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GmailSingleUser",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCloudCompute",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCloudFunctions",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCloudStorage",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleDocs",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleResourceManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleVault",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleVertexAI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GraphQL",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GsuiteAuditor",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnline",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphMail",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "PaloAltoNetworksAIOps",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PanoraysMCP",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "PcapAnalysis",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "PrismaAccess",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SMB",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SimpleSFTP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Syslog",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "XsoarWebserver",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "cyberark_AIM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "rasterize",
+      "insertions": 9,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "061c5ba148842752d76fcc10633b2ccbb0b43ff0",
+      "subject": "XSUP-80017: Elasticsearch Event Collector (#46538)"
+    },
+    {
+      "sha": "78154a71ed341d0cdea0c79016838a5c6ad6fa10",
+      "subject": "Bump cloud versions (#46593)"
+    },
+    {
+      "sha": "3de887c6ee87ab7c54745bb7b2db17666a2174a0",
+      "subject": "[AUD Isolation] SMB - from 2026-11-08 (#46527)"
+    },
+    {
+      "sha": "1981013c5721c3ce8e00497e3485610433b67e77",
+      "subject": "[AUD Isolation] PaloAltoNetworksAIOps - from 2026-11-04 (#46474)"
+    },
+    {
+      "sha": "4b88fca3cbc3d25ce26dc9b27100c1e029ac9c14",
+      "subject": "[AUD Isolation] Base - from 2026-11-04 (#46477)"
+    },
+    {
+      "sha": "3fc87afda4a5e6dc46ed9e506bf3d3dd15477c03",
+      "subject": "Auto Updated Docker PR from 2026-11-15 GitLab Pipeline ID 14769809 [Success] (#46611)"
+    },
+    {
+      "sha": "72ab6dd29257f5aa5aad4b6ad1a394bd62087e6e",
+      "subject": "[AUD Isolation] rasterize - from 2026-11-04 (#46475)"
+    },
+    {
+      "sha": "7c98f181fcb4aba092703bc0b10ec5d6596e8c02",
+      "subject": "Update Core README (#46589)"
+    },
+    {
+      "sha": "0c60ae0b300883aa2e3ad5555e67b23c31e83b88",
+      "subject": "[AUD Isolation] MicrosoftGraphMail - from 2026-11-04 (#46608)"
+    },
+    {
+      "sha": "774234c441fade281e70bfff5785704bb9c946fd",
+      "subject": "[AUD Isolation] MicrosoftExchangeOnline - from 2026-11-04 (#46480)"
+    },
+    {
+      "sha": "7d8633220f4c35c7c15202dfb22d3a2995bacdee",
+      "subject": "Fix / CIAC-19200 / MITRE indicators widget scripts unusable as chart widgets and failing on relative dates (#46603)"
+    },
+    {
+      "sha": "b3d28c9684f7d146d93435538d9736a9b0995e9e",
+      "subject": "Added the AWS SSM Parameters integration (#46405)"
+    },
+    {
+      "sha": "37e22e7477265bbd050da809ed079a1cd2662008",
+      "subject": "[AUD Isolation] AWS-SecurityHub - from 2026-11-15 (#46612)"
+    }
+  ]
+}
