@@ -1,5 +1,7 @@
 ---
 description: Use Menlo Security data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Menlo Security

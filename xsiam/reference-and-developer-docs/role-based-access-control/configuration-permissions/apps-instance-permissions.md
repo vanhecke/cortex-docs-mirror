@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM app instances and their configuration.
+tags:
+  - cortex-xsiam
 ---
 
 # Apps - Instance permissions

@@ -1,5 +1,7 @@
 ---
 description: Set an alias to identify an endpoint more clearly in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set an alias for an endpoint

@@ -2,6 +2,8 @@
 description: >-
   Manage access to view, create, and manage automated XQL queries in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Scheduled Queries permissions

@@ -1,5 +1,7 @@
 ---
 description: Manage device control policies, rules, and exceptions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Device Control

@@ -2,6 +2,8 @@
 description: >-
   Review data sources and supported services for AI Detection & Response in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Data sources and supported services

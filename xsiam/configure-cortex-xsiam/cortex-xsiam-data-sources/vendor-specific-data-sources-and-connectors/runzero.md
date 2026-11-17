@@ -1,5 +1,7 @@
 ---
 description: Configure the runZero connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # runZero

@@ -1,5 +1,7 @@
 ---
 description: Configure the Sentry connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sentry

@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM steps for testing a sample integration.
+tags:
+  - cortex-xsiam
 ---
 
 # Test the integration

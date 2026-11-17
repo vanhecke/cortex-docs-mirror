@@ -1,5 +1,7 @@
 ---
 description: Configure the Thales connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Thales

@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM development environments and tools for content authors.
+tags:
+  - cortex-xsiam
 ---
 
 # Content development environments

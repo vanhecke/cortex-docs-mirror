@@ -2,6 +2,8 @@
 description: >-
   To analyze a case in Cortex XSIAM you can review details about case
   relationships, evidence, issues, assets, tactics, and timelines.
+tags:
+  - cortex-xsiam
 ---
 
 # Analyze case details

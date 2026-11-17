@@ -2,6 +2,8 @@
 description: >-
   Create custom graph detection rules that identify risky relationships and
   attack paths in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a graph rule

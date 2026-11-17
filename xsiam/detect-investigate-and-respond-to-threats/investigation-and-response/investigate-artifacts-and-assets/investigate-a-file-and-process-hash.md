@@ -1,5 +1,7 @@
 ---
 description: Investigate SHA256 file and process hashes in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate a file and process hash

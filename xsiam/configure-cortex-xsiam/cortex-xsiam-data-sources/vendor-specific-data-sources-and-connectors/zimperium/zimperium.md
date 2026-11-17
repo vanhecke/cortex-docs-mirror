@@ -1,5 +1,7 @@
 ---
 description: Use Zimperium data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zimperium

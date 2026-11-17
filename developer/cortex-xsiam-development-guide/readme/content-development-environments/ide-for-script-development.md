@@ -3,6 +3,8 @@ description: >-
   Use the Cortex XSIAM built-in IDE to create and edit automation scripts,
   access Script Helper functions, configure script settings, and use editor
   keyboard shortcuts.
+tags:
+  - cortex-xsiam
 ---
 
 # IDE for script development

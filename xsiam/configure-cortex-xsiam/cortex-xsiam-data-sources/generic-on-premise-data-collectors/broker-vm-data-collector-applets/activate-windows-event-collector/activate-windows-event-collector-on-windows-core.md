@@ -1,5 +1,7 @@
 ---
 description: Configure Windows Core event collection for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Windows Event Collector on Windows Core

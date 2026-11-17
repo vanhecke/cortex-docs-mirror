@@ -2,6 +2,8 @@
 description: >-
   Monitor organization-wide Cortex XSIAM compliance scores, standards, failed
   controls, and asset group performance.
+tags:
+  - cortex-xsiam
 ---
 
 # Compliance Overview Dashboard

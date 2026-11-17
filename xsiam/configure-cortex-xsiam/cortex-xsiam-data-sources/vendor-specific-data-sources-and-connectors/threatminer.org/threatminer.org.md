@@ -1,5 +1,7 @@
 ---
 description: Use ThreatMiner.org data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ThreatMiner.org

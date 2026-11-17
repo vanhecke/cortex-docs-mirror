@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM object setup and related configuration.
+tags:
+  - cortex-xsiam
 ---
 
 # Object Setup permissions

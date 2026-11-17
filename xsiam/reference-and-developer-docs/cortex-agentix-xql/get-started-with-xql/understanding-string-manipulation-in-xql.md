@@ -2,6 +2,8 @@
 description: >-
   Learn how to manipulate strings in XQL using double and triple quotes in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Understanding string manipulation in XQL
@@ -17,7 +19,7 @@ Cortex XSIAM enables you to use single double quotes (`"<text>"`) or triple doub
 Single double quotes (`"<text>"`) include the following functionality:
 
 * Treats the string value literally.
-* Wildcards using the asterisk (\*) are processed as XQL wildcards, and match any sequence of characters.
+* Wildcards using the asterisk (\*) are processed as XQL wildcards and match any sequence of characters.
 * Escape sequences, such as `\n` (new line) or `\t` (tab), are not processed and are treated as plain characters.
 
 Example
@@ -33,8 +35,8 @@ Example
 Triple double quotes (`"""<text>"""`) include the following functionality:
 
 * Enables regex-style pattern matching and escape sequence interpretation.
-* Escape sequences, such as `\n` (new line) or `\t` (tab), are processed.
-* Wildcards using the asterisk (\*) are processed as XQL wildcards, and match any sequence of characters.
+* Escape sequences, such as `\n` (newline) or `\t` (tab), are processed.
+* Wildcards using the asterisk (\*) are processed as XQL wildcards and match any sequence of characters.
 
 Example
 
@@ -42,9 +44,9 @@ Example
 
 **Understanding the results**:
 
-* The double backslashes (`\\`) at the beginning becomes a single backlash (`\`) as it's processed as an escaped backslash.
+* The double backslashes (`\\`) at the beginning becomes a single backslash (`\`) as it's processed as an escaped backslash.
 * `test` is interpreted as literal.
-* The double backslashes (`\\`) at the end becomes a single backlash (`\`) as it's processed as an escaped backslash.
+* The double backslashes (`\\`) at the end becomes a single backslash (`\`) as it's processed as an escaped backslash.
 
 </details>
 
@@ -55,7 +57,7 @@ Example
 1\. Double quotes (`"*test"`): Matches strings containing the specified sequence, such as `adam.testadam`, where `test` appears within the string.\
 Example:
 
-```
+```sql
 string = adam.testadam
 operator = "*test"
 expected value = adam.testadam
@@ -65,7 +67,7 @@ expected value = adam.testadam
 
 Example:
 
-```
+```sql
 string = adam.testadam
 operator = """*test"""
 expected value = adam.test
@@ -75,7 +77,7 @@ expected value = adam.test
 
 Example:
 
-```
+```sql
 string = adam.testadam
 operator = """*test*"""
 expected value = adam.test.adam
@@ -91,7 +93,7 @@ When using the `alter` stage, you can use both single (`"<text>"`) and triple (`
 
 Example
 
-```programlisting
+```sql
 config timeframe = 10y 
 | dataset = test_dataset  
 | limit 1
@@ -123,7 +125,7 @@ When using the `filter` stage, you can use both single (`"<text>"`) and triple (
 
 The examples provided are based on the following data table for a dataset called `test_dataset`:
 
-| \_TIME                 | TEST      |
+| TIME                   | TEST      |
 | ---------------------- | --------- |
 | Mar 26th 2022 19:26:07 | 12\t3     |
 | May 7th 2023 15:16:00  | 12 3      |
@@ -134,9 +136,7 @@ The examples provided are based on the following data table for a dataset called
 | May 9th 2025 13:22:22  | 12 35897  |
 | May 30th 2025 21:45:02 | 116       |
 
-Example 86.
-
-```programlisting
+```sql
 config timeframe = 10y 
 | dataset = test_dataset  
 | filter test = "12\t3*"
@@ -145,7 +145,7 @@ config timeframe = 10y
 
 **Output results table**:
 
-| \_TIME                 | TEST      |
+| TIME                   | TEST      |
 | ---------------------- | --------- |
 | Mar 26th 2022 19:26:07 | 12\t3     |
 | Apr 5th 2024 11:21:02  | 12\t34563 |
@@ -154,9 +154,7 @@ config timeframe = 10y
 
 The asterisk (`*`) in `"12\t3*"` means to process the string field as an XQL wildcard by matching any sequence of characters that begins with `12\t3`. In addition, the `\t` characters are not processed as an escape character, but as plain characters.
 
-Example 87.
-
-```programlisting
+```sql
 config timeframe = 10y 
 | dataset = test_dataset  
 | filter test = """12\t3*"""
@@ -165,7 +163,7 @@ config timeframe = 10y
 
 **Output results table**:
 
-| \_TIME                | TEST     |
+| TIME                  | TEST     |
 | --------------------- | -------- |
 | May 7th 2023 15:16:00 | 12 3     |
 | May 9th 2025 13:22:22 | 12 35897 |

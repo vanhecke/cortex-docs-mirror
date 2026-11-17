@@ -1,5 +1,8 @@
 ---
 description: Configure Panorama data ingestion for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Panorama

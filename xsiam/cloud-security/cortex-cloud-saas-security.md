@@ -2,6 +2,8 @@
 description: >-
   Discover continuous SaaS visibility and control in Cortex XSIAM across
   identities, connected applications, and AI agents.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud SaaS Security

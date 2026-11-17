@@ -3,6 +3,10 @@ description: >-
   For custom outposts with custom networking (BYON): look up the outbound
   destinations, ports, and protocols that the outpost scanner must reach, so you
   can build your firewall, security group, or proxy
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Outbound allow-list reference

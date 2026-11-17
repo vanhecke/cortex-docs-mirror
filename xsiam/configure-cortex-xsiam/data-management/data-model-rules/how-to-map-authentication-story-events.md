@@ -1,5 +1,8 @@
 ---
 description: Map authentication events for Cortex XSIAM analytics.
+tags:
+  - cortex-xsiam
+  - parsing-and-mappimg
 ---
 
 # How to map authentication events for analytics

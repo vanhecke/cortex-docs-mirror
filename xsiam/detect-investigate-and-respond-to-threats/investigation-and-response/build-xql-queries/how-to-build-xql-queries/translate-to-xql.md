@@ -1,5 +1,7 @@
 ---
 description: Translate searches and query logic into XQL with Cortex XSIAM .
+tags:
+  - cortex-xsiam
 ---
 
 # Translate to XQL

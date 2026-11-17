@@ -2,6 +2,8 @@
 description: >-
   Explore permissions with the Simple and Advanced access tables in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Explore permissions using the simple and advanced access tables

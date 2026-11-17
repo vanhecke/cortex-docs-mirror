@@ -2,6 +2,8 @@
 description: >-
   Use the SaaS Security Overview in Cortex XSIAM to monitor posture, identity,
   data, and AI agent security.
+tags:
+  - cortex-xsiam
 ---
 
 # SaaS Security Overview dashboard

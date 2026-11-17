@@ -1,5 +1,7 @@
 ---
 description: Understand expected field values and results in Cortex XSIAM XQL queries.
+tags:
+  - cortex-xsiam
 ---
 
 # Expected results when querying fields

@@ -2,6 +2,8 @@
 description: >-
   Create a Cortex XSIAM dashboard with widgets, filters, and layouts for focused
   monitoring.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a dashboard

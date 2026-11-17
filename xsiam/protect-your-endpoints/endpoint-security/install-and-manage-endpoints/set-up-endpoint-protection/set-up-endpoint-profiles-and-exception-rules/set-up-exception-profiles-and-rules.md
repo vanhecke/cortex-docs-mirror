@@ -2,6 +2,8 @@
 description: >-
   Configure exception profiles and rules for trusted or unsupported activity in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up exception profiles and rules

@@ -2,6 +2,8 @@
 description: >-
   Discover, classify, protect, and govern sensitive data across your
   organization in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Data Security

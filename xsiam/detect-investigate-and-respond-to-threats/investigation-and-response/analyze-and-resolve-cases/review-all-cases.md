@@ -2,6 +2,8 @@
 description: >-
   Review and prioritize Cortex XSIAM cases using status, severity, scores, and
   saved views.
+tags:
+  - cortex-xsiam
 ---
 
 # Review all cases

@@ -1,5 +1,7 @@
 ---
 description: Use Tanium data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Tanium

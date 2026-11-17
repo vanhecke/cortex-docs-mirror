@@ -2,6 +2,8 @@
 description: >-
   Discover how Cortex XSIAM detects security risks across your infrastructure,
   workloads, and container images, and how policies automate the response.
+tags:
+  - cortex-xsiam
 ---
 
 # Rules and Policies

@@ -1,5 +1,7 @@
 ---
 description: Use DeHashed data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # DeHashed

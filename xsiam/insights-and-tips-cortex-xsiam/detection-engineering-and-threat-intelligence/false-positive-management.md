@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM reduces false positives with baselining, case grouping,
   and exceptions.
+tags:
+  - cortex-xsiam
 ---
 
 # False positive management

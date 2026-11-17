@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for writing content pack README files.
+tags:
+  - cortex-xsiam
 ---
 
 # Content Pack README

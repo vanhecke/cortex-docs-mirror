@@ -1,5 +1,7 @@
 ---
 description: Use HashiCorp data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # HashiCorp

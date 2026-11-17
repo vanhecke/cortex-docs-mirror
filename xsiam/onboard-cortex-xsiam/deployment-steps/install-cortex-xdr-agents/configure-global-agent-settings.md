@@ -2,6 +2,10 @@
 description: >-
   Configure global Cortex XDR agent settings for uninstall passwords, content
   bandwidth, upgrades, advanced analysis, and endpoint cleanup for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - agent-management
+  - admin
 ---
 
 # Configure global agent settings

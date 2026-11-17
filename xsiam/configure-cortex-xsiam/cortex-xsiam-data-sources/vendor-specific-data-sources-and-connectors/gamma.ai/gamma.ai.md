@@ -1,5 +1,7 @@
 ---
 description: Use Gamma.AI data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Gamma.AI

@@ -1,5 +1,8 @@
 ---
 description: Update onboarded cloud configurations in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Edit your onboarded CSP configuration
@@ -32,6 +35,10 @@ When using Terraform authentication templates, you must execute the updated Terr
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If you already executed a setup file from a previous edit in your cloud instance, those changes are applied. Saving a new edit replaces any earlier pending changes.</p></div>
 6. Execute the updated authentication template in your CSP environment by selecting the appropriate procedure below.
+
+{% hint style="info" %}
+**Note:** (Azure) If you turn on **Allow connection to private serverless functions** for an existing instance, download and apply the updated template. Cortex XSIAM doesn't scan private serverless functions until you do.
+{% endhint %}
 
 {% tabs %}
 {% tab title="AWS CloudFormation" %}

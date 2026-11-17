@@ -1,5 +1,7 @@
 ---
 description: Configure the IPstack connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # IPstack

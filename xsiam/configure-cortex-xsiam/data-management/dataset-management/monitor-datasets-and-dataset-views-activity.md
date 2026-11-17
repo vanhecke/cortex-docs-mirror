@@ -1,5 +1,8 @@
 ---
 description: Monitor dataset and dataset view activity in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Monitor datasets and dataset views activity

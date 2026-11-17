@@ -1,5 +1,7 @@
 ---
 description: Register actions for use with Cortex XSIAM Agentic Assistant agents.
+tags:
+  - cortex-xsiam
 ---
 
 # Register actions

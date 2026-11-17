@@ -1,5 +1,7 @@
 ---
 description: Configure Oracle Cloud Infrastructure data source for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Oracle Cloud Infrastructure

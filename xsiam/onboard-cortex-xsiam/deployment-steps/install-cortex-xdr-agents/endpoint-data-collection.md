@@ -2,6 +2,10 @@
 description: >-
   Review endpoint metadata, EDR events, Windows event logs, and performance
   metrics collected by Cortex XDR agents for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - agent-management
+  - admin
 ---
 
 # Endpoint data collection

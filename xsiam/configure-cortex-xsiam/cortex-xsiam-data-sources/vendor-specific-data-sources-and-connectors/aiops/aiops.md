@@ -1,5 +1,7 @@
 ---
 description: Use AIOps data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AIOps

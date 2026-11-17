@@ -2,6 +2,8 @@
 description: >-
   Set up prompt logging in Cortex XSIAM to collect AI interaction data for
   security monitoring.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up prompt logging

@@ -2,6 +2,8 @@
 description: >-
   Configure how Cortex XSIAM extracts indicators from tasks, scripts, and
   integrations.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator extraction

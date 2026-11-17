@@ -1,5 +1,7 @@
 ---
 description: Manage, edit, and clone serverless function security rules in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage serverless function rules

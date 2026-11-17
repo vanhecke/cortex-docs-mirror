@@ -2,6 +2,9 @@
 description: >-
   Compare Cortex XSIAM license tiers and product licenses: NG-SIEM, Enterprise,
   Premium, included capabilities, and add-ons.
+tags:
+  - cortex-xsiam
+  - licensing
 ---
 
 # Cortex XSIAM license tiers and product licenses

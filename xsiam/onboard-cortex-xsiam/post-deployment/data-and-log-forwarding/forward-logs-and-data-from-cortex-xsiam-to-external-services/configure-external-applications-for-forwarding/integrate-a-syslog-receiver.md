@@ -2,6 +2,9 @@
 description: >-
   Integrate a syslog receiver for Cortex XSIAM notifications with regional
   firewall access, TCP or UDP transport, TLS certificates, and troubleshooting.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Integrate a syslog receiver

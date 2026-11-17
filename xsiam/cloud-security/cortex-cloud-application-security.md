@@ -2,6 +2,8 @@
 description: >-
   Discover Cortex XSIAM Application Security for ASPM, supply chain security,
   and code security.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Cloud Application Security

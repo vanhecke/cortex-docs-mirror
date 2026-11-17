@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM Threat Intelligence API configuration.
+tags:
+  - cortex-xsiam
 ---
 
 # Threat Intelligence permission - API configuration

@@ -1,5 +1,7 @@
 ---
 description: Understand the structure and settings available for custom indicator fields.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator field structure

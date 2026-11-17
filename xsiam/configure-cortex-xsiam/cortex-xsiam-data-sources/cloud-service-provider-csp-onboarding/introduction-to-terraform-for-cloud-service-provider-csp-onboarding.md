@@ -3,6 +3,10 @@ description: >-
   Learn how to onboard Cloud Service Providers (CSPs) using Terraform. Discover
   step-by-step workflows for initial provisioning, updates, and Cloud Shell
   deployment.
+tags:
+  - cortex-xsiam
+  - onboarding
+  - data-ingestion
 ---
 
 # Introduction to Terraform for Cloud service provider (CSP) onboarding

@@ -2,6 +2,8 @@
 description: >-
   Exclude selected indicators from enrichment to control processing and data
   usage.
+tags:
+  - cortex-xsiam
 ---
 
 # Exclude indicators from enrichment

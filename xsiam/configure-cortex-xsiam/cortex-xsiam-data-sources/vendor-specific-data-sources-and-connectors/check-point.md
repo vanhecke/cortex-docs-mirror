@@ -1,5 +1,7 @@
 ---
 description: Configure the Check Point data source and connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Check Point

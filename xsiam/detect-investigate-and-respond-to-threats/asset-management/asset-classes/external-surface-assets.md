@@ -1,5 +1,8 @@
 ---
 description: View external surface assets discovered by Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # External Surface assets

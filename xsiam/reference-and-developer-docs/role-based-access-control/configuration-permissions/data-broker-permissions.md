@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM Data Broker configuration and operations.
+tags:
+  - cortex-xsiam
 ---
 
 # Data Broker permissions

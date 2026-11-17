@@ -2,6 +2,8 @@
 description: >-
   Comprehensive syntax rules and structural requirements for XQL queries in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XQL syntax, parameters, and examples

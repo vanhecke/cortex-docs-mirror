@@ -2,6 +2,8 @@
 description: >-
   Use Cortex Cloud Consumption in Cortex XSIAM to monitor cloud security usage
   and consumption.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Cloud Consumption

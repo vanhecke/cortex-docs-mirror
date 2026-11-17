@@ -1,5 +1,7 @@
 ---
 description: Manage the Sonatype registry connector in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage a Sonatype connector

@@ -1,5 +1,7 @@
 ---
 description: "Get started developing content for\_Cortex XSIAM."
+tags:
+  - cortex-xsiam
 ---
 
 # Getting Started

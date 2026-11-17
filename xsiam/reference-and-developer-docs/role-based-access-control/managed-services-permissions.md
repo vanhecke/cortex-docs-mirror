@@ -2,6 +2,8 @@
 description: >-
   Configure access to Managed Services for Unit 42 Managed Threat Hunting and
   Managed Detection and Response.
+tags:
+  - cortex-xsiam
 ---
 
 # Managed Services permissions

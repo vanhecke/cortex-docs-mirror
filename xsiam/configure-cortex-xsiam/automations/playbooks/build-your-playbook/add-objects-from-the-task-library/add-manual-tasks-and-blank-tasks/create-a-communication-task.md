@@ -2,6 +2,8 @@
 description: >-
   Create communication tasks in Cortex XSIAM playbooks for notifications and
   collaboration.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a communication task

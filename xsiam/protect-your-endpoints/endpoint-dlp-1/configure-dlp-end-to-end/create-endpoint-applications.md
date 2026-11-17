@@ -1,5 +1,8 @@
 ---
 description: Create custom web applications for data-in-motion rules.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # Create endpoint applications

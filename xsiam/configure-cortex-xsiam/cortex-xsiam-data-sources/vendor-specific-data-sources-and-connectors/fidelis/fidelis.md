@@ -1,5 +1,7 @@
 ---
 description: Use Fidelis data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fidelis

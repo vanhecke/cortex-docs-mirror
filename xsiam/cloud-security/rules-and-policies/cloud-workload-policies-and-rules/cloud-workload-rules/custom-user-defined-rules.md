@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM custom cloud workload rules for organization-specific
   security, compliance, and misconfiguration checks.
+tags:
+  - cortex-xsiam
 ---
 
 # Custom (user-defined) rules

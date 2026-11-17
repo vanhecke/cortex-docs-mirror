@@ -1,5 +1,7 @@
 ---
 description: Use Arkime data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Arkime

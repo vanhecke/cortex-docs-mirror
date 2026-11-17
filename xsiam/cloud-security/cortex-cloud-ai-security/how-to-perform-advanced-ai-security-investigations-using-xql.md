@@ -2,6 +2,8 @@
 description: >-
   Use XQL in Cortex XSIAM to investigate Cloud AI Security datasets and
   findings.
+tags:
+  - cortex-xsiam
 ---
 
 # How to perform advanced AI Security investigations using XQL

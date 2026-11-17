@@ -1,5 +1,7 @@
 ---
 description: Get started with SaaS Security in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Setup SaaS Security

@@ -2,6 +2,8 @@
 description: >-
   Connect MCP integrations to extend the Agentic Assistant capabilities in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Expand agent capabilities with MCP integrations

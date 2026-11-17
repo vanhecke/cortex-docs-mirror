@@ -1,5 +1,8 @@
 ---
 description: Access a live terminal for a Cortex XSIAM Broker VM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Open Live Terminal

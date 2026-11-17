@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xsiam
+---
+
 # Threat management
 
 {% content-ref url="threat-management/detection-rules" %}

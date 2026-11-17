@@ -2,6 +2,8 @@
 description: >-
   Create endpoint tags for endpoint organization and policy targeting in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an endpoint tag

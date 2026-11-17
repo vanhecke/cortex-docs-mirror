@@ -1,5 +1,7 @@
 ---
 description: Use Shodan data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Shodan

@@ -1,5 +1,7 @@
 ---
 description: Configure the Kubernetes data source for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Kubernetes

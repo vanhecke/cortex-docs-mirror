@@ -1,5 +1,9 @@
 ---
 description: Before you begin onboarding GCP, you must review the following prerequisites.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Prerequisites for onboarding GCP

@@ -1,5 +1,7 @@
 ---
 description: Use Joe Security data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Joe Security

@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM Local Agent Settings on a Broker VM, including agent
   proxy, content caching, requirements, and activation.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Local Agent Settings

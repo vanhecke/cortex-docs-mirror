@@ -1,5 +1,7 @@
 ---
 description: Use Crowdstrike Falcom Data Replicator data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CrowdStrike Falcon Data Replicator

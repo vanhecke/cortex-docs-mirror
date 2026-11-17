@@ -1,5 +1,7 @@
 ---
 description: Connect threat intelligence feeds to ingest indicators into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure Threat Intelligence feed integrations

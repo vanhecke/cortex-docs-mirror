@@ -1,5 +1,8 @@
 ---
 description: Monitor Broker VM activity in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Monitor Broker VM activity

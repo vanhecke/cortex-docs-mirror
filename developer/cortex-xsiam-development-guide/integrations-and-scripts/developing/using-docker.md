@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for running integrations and scripts with Docker.
+tags:
+  - cortex-xsiam
 ---
 
 # Using Docker

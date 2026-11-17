@@ -2,6 +2,8 @@
 description: >-
   Create assessment profiles to evaluate selected asset groups against
   compliance standards in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Use an assessment profile to run compliance checks on your assets

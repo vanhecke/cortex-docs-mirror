@@ -1,5 +1,7 @@
 ---
 description: Review XDR Collector datasets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # XDR Collector datasets

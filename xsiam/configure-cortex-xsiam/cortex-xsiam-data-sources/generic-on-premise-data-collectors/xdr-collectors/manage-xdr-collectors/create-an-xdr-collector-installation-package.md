@@ -1,5 +1,7 @@
 ---
 description: Create an XDR Collector package for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an XDR Collector installation package

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
+---
+
 # Uninstall the Cortex XDR agent for Windows
 
 You can uninstall the Cortex XDR agent using any of the following methods on a Windows endpoint:

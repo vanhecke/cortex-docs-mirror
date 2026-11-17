@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for extracting domain indicators from text.
+tags:
+  - cortex-xsiam
 ---
 
 # Domain extraction

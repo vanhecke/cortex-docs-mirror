@@ -1,5 +1,7 @@
 ---
 description: Monitor Cortex XSIAM agent upgrade status across your endpoint fleet.
+tags:
+  - cortex-xsiam
 ---
 
 # Monitor agent upgrade status

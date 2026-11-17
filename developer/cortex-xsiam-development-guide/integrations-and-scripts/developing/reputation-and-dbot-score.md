@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for indicator reputation and DBot scores.
+tags:
+  - cortex-xsiam
 ---
 
 # Reputation and DBot score

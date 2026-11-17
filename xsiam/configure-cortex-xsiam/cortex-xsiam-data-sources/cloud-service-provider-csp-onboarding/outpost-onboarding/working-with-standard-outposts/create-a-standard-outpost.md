@@ -1,5 +1,9 @@
 ---
 description: Instructions for creating a standard outpost while onboarding your CSP.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Create a standard outpost

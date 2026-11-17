@@ -2,6 +2,9 @@
 description: >-
   To install, use, upgrade, and uninstall the Cortex XDR agent on Windows
   endpoints, see the references in this topic.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Cortex XDR agent for Windows

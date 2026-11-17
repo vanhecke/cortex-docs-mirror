@@ -2,6 +2,10 @@
 description: >-
   Create an agentless file integrity monitoring policy that applies FIM rule
   groups to the cloud VMs in selected asset groups.
+tags:
+  - cortex-cloud
+  - cortex-cloud-runtime
+  - cortex-xsiam
 ---
 
 # Create an agentless FIM policy

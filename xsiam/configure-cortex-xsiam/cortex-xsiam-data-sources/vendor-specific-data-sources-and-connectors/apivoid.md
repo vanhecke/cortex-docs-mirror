@@ -1,5 +1,7 @@
 ---
 description: Configure the APIVoid connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # APIVoid

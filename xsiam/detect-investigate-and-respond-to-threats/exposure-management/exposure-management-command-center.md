@@ -2,6 +2,9 @@
 description: >-
   Use Cortex XSIAM Exposure Management Command Center to prioritize findings and
   track remediation.
+tags:
+  - cortex-xsiam
+  - exposure-management
 ---
 
 # Exposure Management Command Center

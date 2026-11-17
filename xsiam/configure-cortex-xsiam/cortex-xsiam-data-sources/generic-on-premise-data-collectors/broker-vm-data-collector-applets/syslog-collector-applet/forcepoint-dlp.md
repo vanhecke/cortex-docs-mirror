@@ -1,5 +1,7 @@
 ---
 description: Ingest Forcepoint DLP data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Forcepoint DLP

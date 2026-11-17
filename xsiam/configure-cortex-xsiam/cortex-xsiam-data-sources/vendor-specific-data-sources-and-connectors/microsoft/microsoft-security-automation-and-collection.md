@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Security Automation and Collection data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Security Automation and Collection

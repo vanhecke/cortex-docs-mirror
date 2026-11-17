@@ -1,5 +1,7 @@
 ---
 description: Use Cisco Firepower data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco Firepower

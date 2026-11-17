@@ -2,6 +2,8 @@
 description: >-
   Use SaaS Security Checks in Cortex XSIAM to identify at-risk assets and
   prioritize remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # SaaS Security Checks

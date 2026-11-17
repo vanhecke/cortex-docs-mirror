@@ -2,6 +2,9 @@
 description: >-
   Configure the Cortex XSIAM Agentic Assistant for AI-powered SOC
   investigations, response, agents, actions, knowledge sources, and access.
+tags:
+  - cortex-xsiam
+  - agentic-ai
 ---
 
 # Configure the Cortex Agentic Assistant

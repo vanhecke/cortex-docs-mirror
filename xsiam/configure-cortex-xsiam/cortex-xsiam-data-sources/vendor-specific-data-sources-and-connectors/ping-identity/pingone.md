@@ -1,5 +1,7 @@
 ---
 description: Configure PingOne data sources for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PingOne

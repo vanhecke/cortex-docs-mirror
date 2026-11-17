@@ -1,5 +1,7 @@
 ---
 description: Upgrade Cortex XDR agents with Cortex XSIAM to maintain endpoint protection.
+tags:
+  - cortex-xsiam
 ---
 
 # Upgrade Cortex XDR agents

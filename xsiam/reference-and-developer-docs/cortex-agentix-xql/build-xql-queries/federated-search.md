@@ -1,5 +1,7 @@
 ---
 description: Use Federated Search to query external data sources in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Federated Search

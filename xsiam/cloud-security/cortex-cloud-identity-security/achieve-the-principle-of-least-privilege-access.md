@@ -1,5 +1,7 @@
 ---
 description: Use Cloud Identity Security in Cortex XSIAM to achieve least privilege access.
+tags:
+  - cortex-xsiam
 ---
 
 # Achieve the principle of least privilege access

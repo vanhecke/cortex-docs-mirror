@@ -3,6 +3,10 @@ description: >-
   For custom outposts with custom networking (BYON): learn which network
   resources you own after deployment, and how to coordinate outpost upgrades
   with your network team.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Maintain your network after deployment

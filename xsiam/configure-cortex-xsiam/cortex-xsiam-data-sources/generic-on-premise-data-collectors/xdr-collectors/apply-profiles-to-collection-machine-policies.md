@@ -1,5 +1,7 @@
 ---
 description: Apply collection profiles to Cortex XSIAM policies.
+tags:
+  - cortex-xsiam
 ---
 
 # Apply profiles to collection machine policies

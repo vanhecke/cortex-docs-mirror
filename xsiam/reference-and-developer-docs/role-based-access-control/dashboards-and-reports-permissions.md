@@ -1,5 +1,7 @@
 ---
 description: Set permissions for dashboards and reports in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Dashboards and Reports permissions

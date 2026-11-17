@@ -2,6 +2,8 @@
 description: >-
   Update a Cortex XSIAM forensic investigation's name, description, and user
   permissions.
+tags:
+  - cortex-xsiam
 ---
 
 # Edit an investigation

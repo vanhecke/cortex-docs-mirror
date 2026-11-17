@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM hunt collections to search for targeted activity across many
   endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Hunting

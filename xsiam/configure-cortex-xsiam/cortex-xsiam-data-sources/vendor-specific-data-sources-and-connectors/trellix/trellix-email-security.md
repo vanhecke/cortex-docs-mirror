@@ -1,5 +1,7 @@
 ---
 description: use Trellix Email Security data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix Email Security

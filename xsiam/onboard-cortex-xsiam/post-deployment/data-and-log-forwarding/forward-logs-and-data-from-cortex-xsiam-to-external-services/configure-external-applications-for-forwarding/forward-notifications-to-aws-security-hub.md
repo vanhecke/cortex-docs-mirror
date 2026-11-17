@@ -3,6 +3,8 @@ description: >-
   Configure Cortex XSIAM notification forwarding to AWS Security Hub with an AWS
   IAM role, an authorized party ID, a default region, and optional asset-region
   routing.
+tags:
+  - cortex-xsiam
 ---
 
 # Forward notifications to AWS Security Hub

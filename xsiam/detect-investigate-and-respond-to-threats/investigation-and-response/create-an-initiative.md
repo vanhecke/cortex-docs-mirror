@@ -2,6 +2,8 @@
 description: >-
   Create a Cortex XSIAM initiative to track a long-term security program, and
   associate issues to it using a filter.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an initiative

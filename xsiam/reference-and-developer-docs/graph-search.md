@@ -1,5 +1,7 @@
 ---
 description: Explore Graph Search for cloud assets and findings in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Graph Search

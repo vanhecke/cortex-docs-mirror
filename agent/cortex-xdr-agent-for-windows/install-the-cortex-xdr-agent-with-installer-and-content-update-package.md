@@ -2,6 +2,9 @@
 description: >-
   Deploy the Cortex XDR agent on Windows endpoints using the latest content and
   installer package.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Install the Cortex XDR Agent with Installer and Content Update Package

@@ -1,5 +1,7 @@
 ---
 description: Use Cortex XSIAM to find and remove malicious files across managed endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Search and destroy malicious files

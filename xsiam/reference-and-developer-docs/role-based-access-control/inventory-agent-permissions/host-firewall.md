@@ -1,5 +1,7 @@
 ---
 description: Configure host firewall rules and review firewall events in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Host Firewall

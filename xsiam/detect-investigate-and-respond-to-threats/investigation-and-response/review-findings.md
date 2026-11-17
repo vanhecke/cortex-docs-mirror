@@ -2,6 +2,8 @@
 description: >-
   Review findings for an asset to gain insights into an asset’s posture status
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Review findings

@@ -1,5 +1,7 @@
 ---
 description: Uninstall an XDR Collector from Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Uninstall the XDR Collector

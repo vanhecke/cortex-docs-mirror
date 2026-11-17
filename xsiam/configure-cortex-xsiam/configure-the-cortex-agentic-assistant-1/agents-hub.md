@@ -1,5 +1,7 @@
 ---
 description: Manage personal and system agents in the Cortex XSIAM Agentic Assistant Hub.
+tags:
+  - cortex-xsiam
 ---
 
 # Agentic Assistant Hub

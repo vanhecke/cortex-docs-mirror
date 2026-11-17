@@ -1,5 +1,7 @@
 ---
 description: Configure the Cortex Network Scanner applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Cortex Network Scanner

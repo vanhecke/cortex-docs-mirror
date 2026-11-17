@@ -1,5 +1,7 @@
 ---
 description: Configure the Tenable connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Tenable

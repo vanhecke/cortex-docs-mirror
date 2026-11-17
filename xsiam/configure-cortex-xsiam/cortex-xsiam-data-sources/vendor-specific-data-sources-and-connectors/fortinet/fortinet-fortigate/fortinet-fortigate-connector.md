@@ -1,5 +1,7 @@
 ---
 description: Use Fortinet FortiGate data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fortinet FortiGate connector

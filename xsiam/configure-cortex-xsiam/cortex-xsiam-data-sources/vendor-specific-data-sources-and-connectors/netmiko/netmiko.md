@@ -1,5 +1,7 @@
 ---
 description: Use Netmiko data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Netmiko

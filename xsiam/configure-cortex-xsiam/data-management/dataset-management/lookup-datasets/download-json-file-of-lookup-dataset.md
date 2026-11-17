@@ -1,5 +1,8 @@
 ---
 description: Download a lookup dataset as JSON from Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Download JSON file of lookup dataset

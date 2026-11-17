@@ -1,5 +1,7 @@
 ---
 description: Use MongoDB Atlas (Posture) data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # How to onboard MongoDB Atlas (Posture)

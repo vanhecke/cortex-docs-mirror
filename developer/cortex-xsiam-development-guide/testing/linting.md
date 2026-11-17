@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for linting content and finding code issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Linting

@@ -1,5 +1,8 @@
 ---
 description: Browse vendor-specific data sources and connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Vendor-specific data sources and connectors

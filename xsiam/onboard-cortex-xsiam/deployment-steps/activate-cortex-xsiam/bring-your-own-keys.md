@@ -2,6 +2,9 @@
 description: >-
   Set up, import, rotate, and disable Cortex BYOK encryption keys for Cortex
   XSIAM tenant data.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Bring your own keys

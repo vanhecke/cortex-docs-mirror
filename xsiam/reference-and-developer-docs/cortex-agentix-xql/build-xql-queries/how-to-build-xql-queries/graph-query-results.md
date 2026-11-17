@@ -1,5 +1,7 @@
 ---
 description: Visualize XQL query results as graphs in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Graph query results

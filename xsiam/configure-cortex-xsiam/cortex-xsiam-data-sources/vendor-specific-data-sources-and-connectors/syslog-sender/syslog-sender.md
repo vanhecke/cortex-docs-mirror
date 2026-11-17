@@ -1,5 +1,7 @@
 ---
 description: Use Syslog Sender data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Syslog Sender

@@ -2,6 +2,8 @@
 description: >-
   Build Cortex XSIAM playbooks with visual tasks, custom code, flow controls,
   error handling, and execution tracking.
+tags:
+  - cortex-xsiam
 ---
 
 # Playbook capabilities

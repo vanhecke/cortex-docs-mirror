@@ -1,5 +1,7 @@
 ---
 description: Configure the Trellix connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix

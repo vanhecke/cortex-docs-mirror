@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM dashboards, widgets, and reports turn security data
   into operational insights.
+tags:
+  - cortex-xsiam
 ---
 
 # Overview of dashboards and reports

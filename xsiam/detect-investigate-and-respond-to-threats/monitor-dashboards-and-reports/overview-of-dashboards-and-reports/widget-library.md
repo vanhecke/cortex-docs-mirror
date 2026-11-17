@@ -2,6 +2,8 @@
 description: >-
   Explore the Cortex XSIAM Widget Library to find visualizations for dashboards
   and security monitoring.
+tags:
+  - cortex-xsiam
 ---
 
 # Widget Library

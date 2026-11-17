@@ -1,5 +1,7 @@
 ---
 description: Configure the Sumo Logic data sources for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sumo Logic

@@ -1,5 +1,7 @@
 ---
 description: Monitor Cortex XSIAM agent activity and endpoint events.
+tags:
+  - cortex-xsiam
 ---
 
 # Monitor agent activity

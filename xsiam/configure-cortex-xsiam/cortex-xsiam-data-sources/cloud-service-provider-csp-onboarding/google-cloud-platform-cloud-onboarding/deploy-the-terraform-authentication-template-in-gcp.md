@@ -2,6 +2,10 @@
 description: >-
   Learn how to deploy the Terraform authentication template in Google Cloud
   Console.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Deploy the Terraform authentication template in GCP

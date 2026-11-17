@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM Analytics establishes behavioral baselines, identifies
   anomalies, and creates issues for investigation.
+tags:
+  - cortex-xsiam
 ---
 
 # Analytics overview

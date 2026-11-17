@@ -2,6 +2,8 @@
 description: >-
   Understand how Cortex XSIAM connects issues, findings, and events to support
   case investigations.
+tags:
+  - cortex-xsiam
 ---
 
 # Issues, findings, and events

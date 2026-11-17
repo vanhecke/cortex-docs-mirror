@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM development FAQs covering IDEs, tools, languages, operating
   systems, licensing, and CLA troubleshooting.
+tags:
+  - cortex-xsiam
 ---
 
 # Frequently asked questions

@@ -1,5 +1,7 @@
 ---
 description: Use Google AI data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Google AI

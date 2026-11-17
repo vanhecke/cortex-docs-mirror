@@ -2,6 +2,8 @@
 description: >-
   Steps for setting up a GitHub Codespaces development environment in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up a GitHub Codespace environment

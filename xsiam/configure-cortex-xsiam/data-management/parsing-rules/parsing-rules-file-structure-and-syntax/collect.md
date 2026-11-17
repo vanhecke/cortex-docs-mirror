@@ -1,5 +1,8 @@
 ---
 description: Define COLLECT sections in Cortex XSIAM Parsing Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # COLLECT

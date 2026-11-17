@@ -1,5 +1,7 @@
 ---
 description: Use the issue card to investigate and respond to issues in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue card

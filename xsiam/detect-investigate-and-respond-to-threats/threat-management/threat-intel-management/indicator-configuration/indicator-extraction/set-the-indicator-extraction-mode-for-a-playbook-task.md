@@ -1,5 +1,7 @@
 ---
 description: Choose how a playbook task extracts and creates indicators from its output.
+tags:
+  - cortex-xsiam
 ---
 
 # Set the indicator extraction mode for a playbook task

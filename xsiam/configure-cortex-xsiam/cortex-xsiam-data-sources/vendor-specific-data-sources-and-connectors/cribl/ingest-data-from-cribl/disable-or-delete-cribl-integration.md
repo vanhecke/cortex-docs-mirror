@@ -1,5 +1,7 @@
 ---
 description: Learn more on disabling or deleting Cribl integrations in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Disable or delete Cribl integration

@@ -2,6 +2,8 @@
 description: >-
   Manage SaaS AI agents in Cortex XSIAM, including agents, datasets, and
   connected tools.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage SaaS AI

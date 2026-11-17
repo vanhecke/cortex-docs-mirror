@@ -1,5 +1,7 @@
 ---
 description: Upgrade XDR Collectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Upgrade XDR Collectors

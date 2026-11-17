@@ -1,5 +1,7 @@
 ---
 description: Configure functional asset roles and endpoint assignments in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset Roles configuration permissions

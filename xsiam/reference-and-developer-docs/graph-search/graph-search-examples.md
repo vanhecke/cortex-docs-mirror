@@ -1,5 +1,7 @@
 ---
 description: Explore Graph Search query examples for investigations in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Graph Search examples

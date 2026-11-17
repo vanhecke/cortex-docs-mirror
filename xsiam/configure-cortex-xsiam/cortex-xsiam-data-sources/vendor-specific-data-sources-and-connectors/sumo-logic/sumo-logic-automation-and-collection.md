@@ -1,5 +1,7 @@
 ---
 description: Configure Sumo Logic automation and collection for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sumo Logic Automation and Collection

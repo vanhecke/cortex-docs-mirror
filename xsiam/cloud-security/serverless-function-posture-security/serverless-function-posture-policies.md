@@ -2,6 +2,8 @@
 description: >-
   Create and manage serverless function posture policies to detect threats and
   drive remediation in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Serverless function posture policies

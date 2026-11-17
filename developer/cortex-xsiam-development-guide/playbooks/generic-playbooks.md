@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM generic playbooks for common analyst workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Generic playbooks

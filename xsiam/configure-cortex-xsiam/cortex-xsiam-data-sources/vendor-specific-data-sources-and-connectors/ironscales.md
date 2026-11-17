@@ -1,5 +1,7 @@
 ---
 description: Configure the Ironscales connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ironscales

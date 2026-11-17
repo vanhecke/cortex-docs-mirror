@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM BIOC rules detect suspicious endpoint and network
   behavior.
+tags:
+  - cortex-xsiam
 ---
 
 # What's a BIOC?

@@ -1,5 +1,7 @@
 ---
 description: Configure the Fidelis connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fidelis

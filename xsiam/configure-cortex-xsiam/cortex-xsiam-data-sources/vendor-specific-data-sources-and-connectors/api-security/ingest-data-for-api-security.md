@@ -1,5 +1,7 @@
 ---
 description: Collect API Security data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest data for API security

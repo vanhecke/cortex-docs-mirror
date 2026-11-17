@@ -1,5 +1,7 @@
 ---
 description: Configure Cortex Agentic Assistant Agents permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Agentic Assistant Agents

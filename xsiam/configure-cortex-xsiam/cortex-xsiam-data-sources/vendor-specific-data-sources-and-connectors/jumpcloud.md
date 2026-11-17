@@ -1,5 +1,7 @@
 ---
 description: Configure the JumpCloud connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # JumpCloud

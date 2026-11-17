@@ -2,6 +2,8 @@
 description: >-
   Manage serverless function policies, scopes, and response actions in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage serverless function policies

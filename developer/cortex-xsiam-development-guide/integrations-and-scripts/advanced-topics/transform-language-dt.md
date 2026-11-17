@@ -2,6 +2,8 @@
 description: >-
   Use DT for various context related functions in Cortex XSIAM. DT is a query
   language for JSON objects, similar to JSONQuery.
+tags:
+  - cortex-xsiam
 ---
 
 # Transform Language (DT)

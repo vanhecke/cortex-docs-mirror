@@ -2,6 +2,8 @@
 description: >-
   Set up a local or remote Cortex XSIAM development environment for content
   development.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up environments

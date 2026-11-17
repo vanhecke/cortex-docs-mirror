@@ -1,5 +1,7 @@
 ---
 description: Use Tenable data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Tenable

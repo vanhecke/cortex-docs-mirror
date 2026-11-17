@@ -1,5 +1,7 @@
 ---
 description: Use Kaspersky data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Kaspersky

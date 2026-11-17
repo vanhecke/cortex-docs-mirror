@@ -2,6 +2,8 @@
 description: >-
   Investigate Cortex XSIAM child tenant data, including cases and issues, from a
   multi-tenant parent environment.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate child tenant data

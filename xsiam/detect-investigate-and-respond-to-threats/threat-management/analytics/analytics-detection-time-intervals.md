@@ -2,6 +2,8 @@
 description: >-
   Understand Cortex XSIAM Analytics detection time intervals and their effect on
   anomaly identification.
+tags:
+  - cortex-xsiam
 ---
 
 # Analytics detection time intervals

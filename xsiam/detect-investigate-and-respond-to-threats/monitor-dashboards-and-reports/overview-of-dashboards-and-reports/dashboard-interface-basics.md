@@ -2,6 +2,8 @@
 description: >-
   Learn the Cortex XSIAM dashboard interface, including navigation, widgets,
   filters, and available actions.
+tags:
+  - cortex-xsiam
 ---
 
 # Dashboard interface basics

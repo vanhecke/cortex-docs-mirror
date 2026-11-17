@@ -1,5 +1,7 @@
 ---
 description: Use OpenText EnCase Endpoint Security data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenText EnCase Endpoint Security

@@ -2,6 +2,8 @@
 description: >-
   Learn the indicator concepts, fields, types, and sources used in Threat Intel
   Management.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator concepts

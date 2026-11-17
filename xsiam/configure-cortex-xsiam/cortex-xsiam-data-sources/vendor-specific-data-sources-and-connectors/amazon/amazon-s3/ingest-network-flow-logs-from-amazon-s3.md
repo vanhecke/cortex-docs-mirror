@@ -1,5 +1,7 @@
 ---
 description: Collect network flow logs from Amazon S3 in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest network flow logs from Amazon S3

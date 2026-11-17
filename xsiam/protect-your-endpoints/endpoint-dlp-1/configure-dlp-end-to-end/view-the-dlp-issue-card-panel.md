@@ -2,6 +2,9 @@
 description: >-
   Investigate Cortex DLP issues, review evidence, and retrieve files that
   triggered rule violations.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # View the DLP issue card panel

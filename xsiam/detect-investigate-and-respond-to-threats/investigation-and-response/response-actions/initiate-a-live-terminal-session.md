@@ -2,6 +2,8 @@
 description: >-
   Start a Live Terminal session to investigate and manage remote endpoints in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Initiate a Live Terminal session

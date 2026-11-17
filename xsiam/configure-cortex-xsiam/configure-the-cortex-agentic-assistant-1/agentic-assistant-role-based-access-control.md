@@ -1,5 +1,7 @@
 ---
 description: Configure Cortex XSIAM role-based access for Agentic Assistant features.
+tags:
+  - cortex-xsiam
 ---
 
 # Agentic Assistant role-based access control

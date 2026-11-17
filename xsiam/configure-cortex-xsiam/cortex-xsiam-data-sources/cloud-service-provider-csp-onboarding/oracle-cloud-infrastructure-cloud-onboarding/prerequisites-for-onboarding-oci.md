@@ -2,6 +2,10 @@
 description: >-
   Before you begin onboarding Oracle Cloud Infrastructure, you must review the
   following prerequisites.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Prerequisites for onboarding OCI

@@ -1,5 +1,7 @@
 ---
 description: Use Monday.com data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Monday.com

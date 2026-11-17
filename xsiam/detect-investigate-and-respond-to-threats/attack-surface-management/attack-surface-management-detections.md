@@ -2,6 +2,9 @@
 description: >-
   Learn about Cortex XSIAM Attack Surface Management detections, findings, and
   issues.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Attack Surface Management detections

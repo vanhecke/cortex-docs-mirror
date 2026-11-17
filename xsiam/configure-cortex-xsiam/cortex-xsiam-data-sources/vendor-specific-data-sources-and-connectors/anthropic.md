@@ -1,5 +1,7 @@
 ---
 description: Configure the Anthropic connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Anthropic

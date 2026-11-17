@@ -1,5 +1,7 @@
 ---
 description: Edit, rerun, and review Graph Search queries in Query Center in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Edit and run queries in Query Center

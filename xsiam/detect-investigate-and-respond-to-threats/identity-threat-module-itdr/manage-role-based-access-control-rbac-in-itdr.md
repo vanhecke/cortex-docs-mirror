@@ -2,6 +2,8 @@
 description: >-
   Manage role-based access control in Cortex XSIAM ITDR to control access to
   identity security capabilities.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage role based access control (RBAC) in ITDR

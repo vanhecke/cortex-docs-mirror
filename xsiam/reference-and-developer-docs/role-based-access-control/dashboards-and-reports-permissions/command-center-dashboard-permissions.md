@@ -2,6 +2,8 @@
 description: >-
   Manage access to Cortex XSIAM Command Center dashboards and their security
   metrics.
+tags:
+  - cortex-xsiam
 ---
 
 # Command Center Dashboard permissions

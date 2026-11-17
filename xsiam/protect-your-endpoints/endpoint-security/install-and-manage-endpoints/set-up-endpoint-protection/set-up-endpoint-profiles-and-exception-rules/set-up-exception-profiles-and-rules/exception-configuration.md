@@ -1,5 +1,7 @@
 ---
 description: Configure endpoint exception settings and policy behavior in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Exception configuration

@@ -1,5 +1,7 @@
 ---
 description: Use Articulate Global data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Articulate Global

@@ -1,5 +1,7 @@
 ---
 description: Collect Microsoft Office 365 data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Microsoft Office 365
@@ -21,7 +23,7 @@ Microsoft will retire the [Legacy Alerts (v1)](https://learn.microsoft.com/en-us
 * To ingest **email** logs and data from Microsoft Office 365, use the dedicated data collector. For more information, see [Ingest logs and data from Microsoft 365](../microsoft-office-365-email/ingest-logs-and-data-from-microsoft-365).
 {% endhint %}
 
-Cortex XSIAM can ingest the following logs and data from Microsoft Office 365 Management Activity API and Microsoft Graph API using the Office 365 data collector. Alerts are collected with a delay of 5 minutes. If your organization requires collection that is closer to real-time collection, we recommend using the Microsoft Azure Event Hub integration instead. For more information, see [Ingest logs from Microsoft Azure Event Hub](../azure-event-hub/ingest-logs-from-microsoft-azure-event-hub).
+Cortex XSIAM can ingest the following logs and data from Microsoft Office 365 Management Activity API and Microsoft Graph API using the Office 365 data collector. Alerts are collected with a delay of 5 minutes. To ensure full detection coverage, we recommend configuring both the Microsoft Office 365 data collector and the Microsoft Azure Event Hub collector. While both collectors share some activities, each API also contains activities that are uniquely available in them; configuring both ensures no activities are missed from detections. While this can result in some data duplication, it is the recommended approach for maximum visibility. For more information, see [Ingest logs from Microsoft Azure Event Hub](../azure-event-hub/ingest-logs-from-microsoft-azure-event-hub).
 
 To ingest email logs and data from Microsoft Office 365, use the dedicated data collector. For more information, see [Ingest logs and data from Microsoft 365](../microsoft-office-365-email/ingest-logs-and-data-from-microsoft-365).
 
@@ -124,38 +126,45 @@ For more information on Microsoft Azure, see the following instructions in the M
 3. Click **+ Add New**, search for Office 365, then hover over it and click **Add**.
 4.  Integrate the applicable Microsoft Entra ID (Azure AD) service with Cortex XSIAM.
 
-    a. Specify the Tenant Domain of your Microsoft Entra ID tenant.
+    a. Specify the **Tenant Domain** of your Microsoft Entra ID tenant.
 
-    b. Obtain the Application Client ID and Secret for your Microsoft Entra ID (Azure AD) service from the Microsoft Entra ID console, and specify the values in Cortex XSIAM. These values enable Cortex XSIAM to authenticate with your Microsoft Entra ID (Azure AD) service.
+    b. Obtain the **Application Client ID** and **Secret** for your Microsoft Entra ID (Azure AD) service from the Microsoft Entra ID console, and specify the values in Cortex XSIAM. These values enable Cortex XSIAM to authenticate with your Microsoft Entra ID (Azure AD) service.
 
     c. Select the types of logs that you want to receive from Office 365.\
     The following options are available.
 
-    * Office 365 Management Activity API
-      * Cloud Environment: select the cloud environment used by your organization:
-        * Enterprise: Default option for non-US Government tenants
-        * GCC: US Government Compliant Cloud tenants
-        * GCC High: US Government Compliant Cloud High tenants
-        * DoD: US Department of Defense tenants
-      * Azure AD: Includes subset of Azure AD audit events and Azure AD authentication events. There can be significant overlap between these and the Azure AD Authentication Logs originating from Microsoft Graph API. ### Note Use this option when you don’t want to grant permissions for Azure AD Authentication and Azure AD Audit.
-      * Exchange Online: Includes audit logs on [Azure Exchange mailboxes](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema#exchange-mailbox-schema) and [Exchange admin activities](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema#exchange-admin-schema) on the Office 365 Exchange.
-      * Sharepoint Online: Includes audit events on Sharepoint and OneDrive activities.
-      * DLP: Includes Microsoft 365 DLP events for Exchange, Sharepoint, and OneDrive.
-      * General: Includes audit logs for [various Microsoft 365 applications](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema), such as Power BI and Microsoft Forms.
-    * Microsoft Graph API
-      * Cloud Environment: select the cloud environment used by your organization:
-        * Global Service: Default option for non-US Government tenants
-        * Government L4: US Government Layer 4 tenants
-        * Government L5 (DOD): US Government Layer 5 tenants
-      * Azure AD Authentication Logs: Collects interactive sign-in events using the Microsoft Graph API. These logs are part of Microsoft Entra ID (formerly Azure AD) and are found under [Microsoft Entra sign-in logs](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-sign-ins).Collect all sign-in event types: When enabled, this option switches the collection to a beta version of the Microsoft Graph API.**This beta API may experience instability, collection lags, and temporary data gaps.** For production environments, we recommend using the [Azure Event Hub collector](../azure-event-hub/ingest-logs-from-microsoft-azure-event-hub) instead of this nested option to ensure consistent data delivery. This setting should be used for non-production or evaluation purposes only. In addition to classic interactive user sign-ins, this option expands Azure AD Sign-in logs to include: -Non-interactive user sign-ins. -Service principal sign-ins. -Managed Identities for Azure resource sign-ins.
-      * Azure AD Audit Logs: [Azure AD Audit logs](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-audit-logs) includes different categories, such as User Management, Group Management and Application Management.
-      * Alerts: When this checkbox is selected, define how alerts are collected by selecting one of the following options:
-        * Security Alerts V2 (Default): Alerts are collected via the [v2 GA](https://learn.microsoft.com/en-us/graph/api/resources/security-alert?view=graph-rest-1.0) endpoint.
+    * **Office 365 Management Activity API**
+      * **Cloud Environment**: select the cloud environment used by your organization:
+        * **Enterprise**: Default option for non-US Government tenants
+        * **GCC**: US Government Compliant Cloud tenants
+        * **GCC High**: US Government Compliant Cloud High tenants
+        * **DoD**: US Department of Defense tenants
+      *   **Azure AD**: Includes subset of Azure AD audit events and Azure AD authentication events. There can be significant overlap between these and the Azure AD Authentication Logs originating from Microsoft Graph API.
+
+          <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4><strong>Note</strong></h4><p>Use this option when you don’t want to grant permissions for Azure AD Authentication and Azure AD Audit.</p></div>
+      * **Exchange Online**: Includes audit logs on [Azure Exchange mailboxes](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema#exchange-mailbox-schema) and [Exchange admin activities](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema#exchange-admin-schema) on the Office 365 Exchange.
+      * **Sharepoint Online**: Includes audit events on Sharepoint and OneDrive activities.
+      * **DLP**: Includes Microsoft 365 DLP events for Exchange, Sharepoint, and OneDrive.
+      * **General**: Includes audit logs for [various Microsoft 365 applications](https://docs.microsoft.com/en-us/office/office-365-management-api/office-365-management-activity-api-schema), such as Power BI and Microsoft Forms.
+    * **Microsoft Graph API**
+      * **Cloud Environment**: Select the cloud environment used by your organization:
+        * **Global Service**: Default option for non-US Government tenants
+        * **Government L4**: US Government Layer 4 tenants
+        * **Government L5 (DOD)**: US Government Layer 5 tenants
+      * **Azure AD Authentication Logs**: Collects interactive sign-in events using the Microsoft Graph API. These logs are part of Microsoft Entra ID (formerly Azure AD) and are found under [Microsoft Entra sign-in logs](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-sign-ins).
+        * **Collect all sign-in event types**: When enabled, this option switches the collection to a beta version of the Microsoft Graph API. **This beta API may experience instability, collection lags, and temporary data gaps.** In addition to classic interactive user sign-ins, this option expands Azure AD Sign-in logs to include:
+          * Non-interactive user sign-ins.
+          * Service principal sign-ins.
+          * Managed Identities for Azure resource sign-ins.
+        * We recommend using the [Azure Event Hub collector](../azure-event-hub/ingest-logs-from-microsoft-azure-event-hub) along with the **Azure AD Authentication Logs** option to ensure optimal data delivery and full detection coverage.
+      * **Azure AD Audit Logs**: [Azure AD Audit logs](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-audit-logs) includes different categories, such as User Management, Group Management and Application Management.
+      * **Alerts**: When this checkbox is selected, define how alerts are collected by selecting one of the following options:
+        * **Security Alerts V2** (Default): Alerts are collected via the [v2 GA](https://learn.microsoft.com/en-us/graph/api/resources/security-alert?view=graph-rest-1.0) endpoint.
           * Microsoft 365 Defender unified alerts API, which serves alerts from Microsoft 365 Defender, Microsoft Defender for Endpoint, Microsoft Defender for Office 365, Microsoft Defender for Identity, Microsoft Defender for Cloud Apps, and Microsoft Purview Data Loss Prevention (including any future new signals integrated into M365D).
-        * Legacy Alerts (Deprecated): Alerts are collected via the **deprecated** Legacy Microsoft Graph Security API [v1](https://learn.microsoft.com/en-us/graph/api/resources/security-api-overview?view=graph-rest-1.0\&preserve-view=true#legacy-alerts).
+        * **Legacy Alerts (Deprecated)**: Alerts are collected via the **deprecated** Legacy Microsoft Graph Security API [v1](https://learn.microsoft.com/en-us/graph/api/resources/security-api-overview?view=graph-rest-1.0\&preserve-view=true#legacy-alerts).
           * Microsoft Defender for Cloud, Azure Active Directory Identity Protection, Microsoft Defender for Cloud Apps, Microsoft Defender for Endpoint, Microsoft Defender for Identity, Microsoft 365, Azure Information Protection, and Azure Sentinel.
-      * Emails: Deprecated. Use the dedicated email collector instead. For more information, see [Ingest logs and data from Microsoft 365](../microsoft-office-365-email/ingest-logs-and-data-from-microsoft-365).
+      * **Emails**: Deprecated. Use the dedicated email collector instead. For more information, see [Ingest logs and data from Microsoft 365](../microsoft-office-365-email/ingest-logs-and-data-from-microsoft-365).
 
-    d. Click Test to test the connection settings. To test the connection, you must select one or more log types. Cortex XSIAM then tests the connection settings for the selected log types.
+    d. Click **Test** to test the connection settings. To test the connection, you must select one or more log types. Cortex XSIAM then tests the connection settings for the selected log types.
 
-    e. If successful, click Enable to enable Office 365 log collection.
+    e. If successful, click **Enable** to enable Office 365 log collection.

@@ -1,5 +1,7 @@
 ---
 description: Use Accenture data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Accenture

@@ -1,5 +1,7 @@
 ---
 description: Use Cyber Triage data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cyber Triage

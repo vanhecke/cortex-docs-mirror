@@ -1,5 +1,7 @@
 ---
 description: Use OneLogin data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OneLogin

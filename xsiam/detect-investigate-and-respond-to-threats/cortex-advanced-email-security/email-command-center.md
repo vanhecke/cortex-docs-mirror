@@ -2,6 +2,8 @@
 description: >-
   Use the Cortex XSIAM Email Command Center to monitor email security status and
   threat activity.
+tags:
+  - cortex-xsiam
 ---
 
 # Email Command Center

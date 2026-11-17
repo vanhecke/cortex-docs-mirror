@@ -1,5 +1,7 @@
 ---
 description: Use Cortex XSIAM to remediate endpoint changes caused by malicious activity.
+tags:
+  - cortex-xsiam
 ---
 
 # Remediate changes from malicious activity

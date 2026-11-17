@@ -1,5 +1,7 @@
 ---
 description: Configure the Files and Folders Collector applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Files and Folders Collector

@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for generating integrations from Postman collections.
+tags:
+  - cortex-xsiam
 ---
 
 # Postman code generator

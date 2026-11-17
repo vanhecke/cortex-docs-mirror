@@ -1,5 +1,8 @@
 ---
 description: Learn how Cortex XSIAM datasets store and organize your data.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # What are datasets?

@@ -1,5 +1,7 @@
 ---
 description: Configure the CipherTrust connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CipherTrust

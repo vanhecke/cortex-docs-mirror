@@ -2,6 +2,9 @@
 description: >-
   Assess, prioritize, and remediate organizational exposures with Cortex XSIAM
   Exposure Management.
+tags:
+  - cortex-xsiam
+  - exposure-management
 ---
 
 # Exposure management

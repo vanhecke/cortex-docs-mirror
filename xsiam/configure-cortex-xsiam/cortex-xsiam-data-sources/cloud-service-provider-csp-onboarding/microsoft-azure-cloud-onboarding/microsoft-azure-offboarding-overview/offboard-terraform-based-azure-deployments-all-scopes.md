@@ -3,6 +3,10 @@ description: >-
   How to offboard all Terraform-based Microsoft Azure scopes from Cortex XSIAM:
   A step-by-step technical guide to safely running Terraform destroy and
   cleaning up policy-deployed resources.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Offboard Terraform-based Azure deployments (all scopes)

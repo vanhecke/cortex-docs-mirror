@@ -1,5 +1,7 @@
 ---
 description: Connect Cortex CLI to configure scans and authentication in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect Cortex CLI

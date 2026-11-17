@@ -1,5 +1,7 @@
 ---
 description: Configure the Zimperium connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zimperium

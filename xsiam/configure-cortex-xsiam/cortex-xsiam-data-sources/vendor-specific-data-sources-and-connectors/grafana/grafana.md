@@ -1,5 +1,7 @@
 ---
 description: Use Grafana data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Grafana

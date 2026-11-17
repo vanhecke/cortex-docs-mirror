@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM multi-tenant deployments isolate child tenant data
   while centralizing licensing, administration, and alert visibility.
+tags:
+  - cortex-xsiam
 ---
 
 # What is Cortex XSIAM multi-tenant?

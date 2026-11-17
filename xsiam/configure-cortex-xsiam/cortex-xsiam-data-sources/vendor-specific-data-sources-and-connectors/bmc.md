@@ -1,5 +1,7 @@
 ---
 description: Configure the BMC connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BMC

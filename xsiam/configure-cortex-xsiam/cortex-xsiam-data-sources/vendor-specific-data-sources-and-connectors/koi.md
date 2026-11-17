@@ -1,5 +1,7 @@
 ---
 description: Configure the Koi connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Koi

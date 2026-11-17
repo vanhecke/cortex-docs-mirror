@@ -1,5 +1,8 @@
 ---
 description: Learn about Cortex XSIAM and the key integrated capabilities.
+tags:
+  - cortex-xsiam
+  - onboarding
 ---
 
 # Get started with Cortex XSIAM

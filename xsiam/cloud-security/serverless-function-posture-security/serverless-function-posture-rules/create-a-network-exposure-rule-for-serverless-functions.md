@@ -2,6 +2,8 @@
 description: >-
   Create serverless function network exposure rules to find internet access in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a network exposure rule for serverless functions

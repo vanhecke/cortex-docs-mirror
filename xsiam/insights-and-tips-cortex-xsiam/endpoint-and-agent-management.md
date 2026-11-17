@@ -1,5 +1,7 @@
 ---
 description: Manage XDR agents, endpoint protection, and rollout controls in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint and agent management

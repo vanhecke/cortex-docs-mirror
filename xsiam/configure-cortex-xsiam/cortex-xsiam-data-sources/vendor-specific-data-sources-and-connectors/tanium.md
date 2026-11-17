@@ -1,5 +1,7 @@
 ---
 description: Configure the Tanium connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Tanium

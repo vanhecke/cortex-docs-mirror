@@ -1,5 +1,7 @@
 ---
 description: Configure an XDR Collector proxy for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set an application proxy for XDR Collectors

@@ -3,6 +3,10 @@ description: >-
   Agentless file integrity monitoring (FIM) detects when monitored files and
   directories on your cloud VMs are created, modified or deleted, without
   installing an agent.
+tags:
+  - cortex-cloud
+  - cortex-cloud-runtime
+  - cortex-xsiam
 ---
 
 # Agentless file integrity monitoring

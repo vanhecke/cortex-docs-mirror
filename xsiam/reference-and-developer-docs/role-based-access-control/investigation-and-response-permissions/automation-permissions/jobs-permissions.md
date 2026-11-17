@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM scheduled automation jobs and their execution.
+tags:
+  - cortex-xsiam
 ---
 
 # Jobs permissions

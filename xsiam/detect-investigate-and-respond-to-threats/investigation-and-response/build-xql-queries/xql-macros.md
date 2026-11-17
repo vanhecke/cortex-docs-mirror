@@ -1,5 +1,7 @@
 ---
 description: Use XQL macros to reuse query logic and simplify searches in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # XQL macros

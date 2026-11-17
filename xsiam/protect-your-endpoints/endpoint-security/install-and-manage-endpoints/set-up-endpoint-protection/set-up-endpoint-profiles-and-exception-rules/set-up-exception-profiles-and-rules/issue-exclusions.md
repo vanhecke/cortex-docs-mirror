@@ -2,6 +2,8 @@
 description: >-
   Manage issue exclusions to suppress selected endpoint security issues in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue exclusions

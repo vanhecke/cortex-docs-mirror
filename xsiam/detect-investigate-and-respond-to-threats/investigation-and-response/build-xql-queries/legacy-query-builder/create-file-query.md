@@ -1,5 +1,7 @@
 ---
 description: Create legacy file queries to investigate file activity in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create file query

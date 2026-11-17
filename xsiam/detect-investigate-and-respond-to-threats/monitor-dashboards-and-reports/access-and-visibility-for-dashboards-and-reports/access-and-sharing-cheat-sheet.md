@@ -2,6 +2,8 @@
 description: >-
   Use this Cortex XSIAM reference to manage dashboard and report access and
   sharing.
+tags:
+  - cortex-xsiam
 ---
 
 # Access and sharing cheat sheet

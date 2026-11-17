@@ -1,5 +1,7 @@
 ---
 description: Reference Cortex XSIAM Query Center fields, statuses, and query details.
+tags:
+  - cortex-xsiam
 ---
 
 # Query Center reference information

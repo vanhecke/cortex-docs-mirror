@@ -1,5 +1,7 @@
 ---
 description: Map custom fields to indicator types for consistent indicator data.
+tags:
+  - cortex-xsiam
 ---
 
 # Map custom indicator fields

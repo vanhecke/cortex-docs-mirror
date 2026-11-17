@@ -1,5 +1,7 @@
 ---
 description: Use Cortex CLI for Cloud Workload Protection scans in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI for Cloud Workload Protection

@@ -1,5 +1,7 @@
 ---
 description: Configure the Koodous connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Koodous

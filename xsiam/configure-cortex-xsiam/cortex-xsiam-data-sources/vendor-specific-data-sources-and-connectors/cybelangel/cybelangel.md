@@ -1,5 +1,7 @@
 ---
 description: Use CyberAngel data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CybelAngel

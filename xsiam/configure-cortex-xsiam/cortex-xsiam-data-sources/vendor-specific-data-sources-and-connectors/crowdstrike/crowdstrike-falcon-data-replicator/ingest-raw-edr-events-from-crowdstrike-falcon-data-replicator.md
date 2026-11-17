@@ -1,5 +1,7 @@
 ---
 description: Collect CrowdStrike Falcon Data Replicator data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest raw EDR events from CrowdStrike Falcon Data Replicator

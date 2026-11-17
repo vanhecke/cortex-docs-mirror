@@ -1,5 +1,7 @@
 ---
 description: Configure Issue Exclusions permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue Exclusions permissions

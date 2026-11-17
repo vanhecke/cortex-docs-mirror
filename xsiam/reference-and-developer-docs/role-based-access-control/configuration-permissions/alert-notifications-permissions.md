@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM alert notification rules, templates, and forwarding
   settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Alert Notifications permissions

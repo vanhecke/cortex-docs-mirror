@@ -1,5 +1,7 @@
 ---
 description: Use Redmine data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Redmine

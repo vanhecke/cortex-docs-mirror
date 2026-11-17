@@ -1,5 +1,8 @@
 ---
 description: Use Cortex Automation Developer Tools with Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Cortex Automation Developer Tools

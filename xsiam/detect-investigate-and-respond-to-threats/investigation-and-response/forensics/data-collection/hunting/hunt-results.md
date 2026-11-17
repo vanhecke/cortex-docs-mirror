@@ -2,6 +2,8 @@
 description: >-
   Analyze Cortex XSIAM hunt results across collected endpoint forensic
   artifacts.
+tags:
+  - cortex-xsiam
 ---
 
 # Hunt results

@@ -1,5 +1,7 @@
 ---
 description: Monitor Cortex XSIAM agent operational status across managed endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Monitor agent operational status

@@ -1,5 +1,7 @@
 ---
 description: Ingest logs from Amazon CloudWatch in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Amazon CloudWatch

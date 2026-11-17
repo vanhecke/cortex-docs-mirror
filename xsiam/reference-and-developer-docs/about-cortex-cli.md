@@ -2,6 +2,8 @@
 description: >-
   Use Cortex CLI to run Code, API, and Cloud Workload Protection scans in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # About Cortex CLI

@@ -2,6 +2,10 @@
 description: >-
   Create Cortex XDR agent installation packages for endpoints, Kubernetes,
   container, and serverless workloads in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - agent-management
+  - admin
 ---
 
 # Create an agent installation package
@@ -149,4 +153,4 @@ The package is created and ready to be deployed.
 
     When the **Status** of the package shows **Completed**, right-click the package, and click **Download**.
 
-For the Kubernetes Connect instructions see [Onboard the Kubernetes Connector](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/onboard-the-kubernetes-connector).
+For the Kubernetes Connect instructions see [Onboard the Kubernetes Connector](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/onboard-and-configure/onboard-the-kubernetes-connector).

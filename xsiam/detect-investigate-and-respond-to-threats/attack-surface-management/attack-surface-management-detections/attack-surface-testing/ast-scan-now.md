@@ -2,6 +2,9 @@
 description: >-
   Trigger on-demand AST rescans from issues to verify vulnerabilities and
   automatically update issue status.
+tags:
+  - cortex-xpanse
+  - cortex-xsiam
 ---
 
 # Attack Surface Testing Scan Now

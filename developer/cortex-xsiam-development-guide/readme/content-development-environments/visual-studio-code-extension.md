@@ -2,6 +2,8 @@
 description: >-
   Use Visual Studio Code extension to design and author scripts and integrations
   for Cortex XSIAM directly from VS Code.
+tags:
+  - cortex-xsiam
 ---
 
 # Visual Studio Code extension

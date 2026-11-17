@@ -1,5 +1,7 @@
 ---
 description: Learn how Unified Human Identities correlate accounts in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Unified Human Identities

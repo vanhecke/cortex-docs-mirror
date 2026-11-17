@@ -2,6 +2,8 @@
 description: >-
   Get started with Cortex XSIAM Identity Threat Detection and Response to
   protect identities and investigate threats.
+tags:
+  - cortex-xsiam
 ---
 
 # Get started with ITDR

@@ -2,6 +2,8 @@
 description: >-
   Define endpoint groups to organize endpoints and target policies in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Define endpoint groups

@@ -1,5 +1,7 @@
 ---
 description: Configure the Microsoft data sources and connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft

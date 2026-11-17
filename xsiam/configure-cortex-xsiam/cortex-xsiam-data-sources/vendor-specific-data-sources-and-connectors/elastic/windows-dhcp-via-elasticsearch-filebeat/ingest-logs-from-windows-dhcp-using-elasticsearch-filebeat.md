@@ -1,5 +1,7 @@
 ---
 description: Collect Windows DHCP data using Elasticsearch Filebeat with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Windows DHCP using Elasticsearch Filebeat

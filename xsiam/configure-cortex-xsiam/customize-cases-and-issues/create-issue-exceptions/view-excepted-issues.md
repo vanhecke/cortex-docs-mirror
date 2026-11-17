@@ -2,6 +2,8 @@
 description: >-
   View Cortex XSIAM excepted issues by filtering the Issues page and tracking
   each exception's remaining period.
+tags:
+  - cortex-xsiam
 ---
 
 # View excepted issues

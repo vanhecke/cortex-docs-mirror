@@ -2,6 +2,9 @@
 description: >-
   Learn more about Cortex XSIAM Data Sources and connectors with a unified
   approach to integrations.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # What are Cortex XSIAM data sources and connectors?

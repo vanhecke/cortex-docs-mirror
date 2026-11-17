@@ -2,6 +2,8 @@
 description: >-
   Enable Azure inactive human identity logs for Cloud Identity Security in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable inactive human identity logs on Azure in Cloud Identity Security

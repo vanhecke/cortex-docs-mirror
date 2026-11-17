@@ -2,6 +2,9 @@
 description: >-
   Windows endpoints must meet the following requirements to install the Cortex
   XDR agent.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Cortex XDR agent for Windows requirements

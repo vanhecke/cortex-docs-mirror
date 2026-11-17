@@ -2,6 +2,8 @@
 description: >-
   Apply Cortex XSIAM Web and API Security profiles through prevention policies
   for selected workloads and workload groups.
+tags:
+  - cortex-xsiam
 ---
 
 # Apply Web and API Security profiles to workloads

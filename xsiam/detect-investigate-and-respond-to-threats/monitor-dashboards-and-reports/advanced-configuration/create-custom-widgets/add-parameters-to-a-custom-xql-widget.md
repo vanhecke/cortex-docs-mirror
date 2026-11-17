@@ -2,6 +2,8 @@
 description: >-
   Add parameters to Cortex XSIAM custom XQL widgets for interactive dashboard
   filtering.
+tags:
+  - cortex-xsiam
 ---
 
 # Add parameters to a custom XQL widget

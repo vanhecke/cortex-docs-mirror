@@ -2,6 +2,8 @@
 description: >-
   Enable additional Windows Event Viewer logs, including PowerShell and Defender
   events, for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable additional event logs using Event Viewer

@@ -2,6 +2,8 @@
 description: >-
   Create issue exclusion rules for matching endpoint security issues in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Add an issue exclusion rule

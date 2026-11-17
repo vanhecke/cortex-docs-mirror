@@ -2,6 +2,8 @@
 description: >-
   Use the Cortex XSIAM Cloud Workload Policies page to view, filter, configure,
   and manage workload security policies.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Workload Policies page

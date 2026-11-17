@@ -1,5 +1,7 @@
 ---
 description: View and use Cortex XSIAM context data stored for an issue.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue context data

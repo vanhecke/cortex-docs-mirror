@@ -1,5 +1,7 @@
 ---
 description: Use Cloaken data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloaken

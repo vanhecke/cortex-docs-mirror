@@ -1,5 +1,8 @@
 ---
 description: Troubleshoot Data Model Rules in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Troubleshooting Data Model Rules

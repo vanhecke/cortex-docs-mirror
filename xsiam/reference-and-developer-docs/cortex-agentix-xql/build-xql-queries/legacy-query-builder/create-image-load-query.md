@@ -1,5 +1,7 @@
 ---
 description: Create legacy image load queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create image load query

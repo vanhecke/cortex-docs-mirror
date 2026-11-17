@@ -1,5 +1,7 @@
 ---
 description: Use Netskope data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Netskope

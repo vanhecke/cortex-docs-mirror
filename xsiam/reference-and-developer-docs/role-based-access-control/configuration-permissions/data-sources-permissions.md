@@ -2,6 +2,8 @@
 description: >-
   Manage access to Cortex XSIAM data source configuration and ingestion
   settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Data Sources permissions

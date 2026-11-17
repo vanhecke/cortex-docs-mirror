@@ -1,5 +1,7 @@
 ---
 description: Learn how Cortex XSIAM Discovery Engine identifies and discovers cloud assets.
+tags:
+  - cortex-xsiam
 ---
 
 # Discovery Engine

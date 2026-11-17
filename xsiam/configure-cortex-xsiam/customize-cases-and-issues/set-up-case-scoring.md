@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM case scoring with SmartScore and user-defined scoring
   rules for cases and issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up case scoring

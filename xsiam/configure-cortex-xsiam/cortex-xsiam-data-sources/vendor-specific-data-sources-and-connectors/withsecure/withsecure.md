@@ -1,5 +1,7 @@
 ---
 description: Use WithSecure Endpoint Protection data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # WithSecure

@@ -1,5 +1,7 @@
 ---
 description: Use Thales data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Thales

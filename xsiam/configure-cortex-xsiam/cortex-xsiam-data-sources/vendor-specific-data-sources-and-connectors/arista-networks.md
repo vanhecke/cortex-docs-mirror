@@ -1,5 +1,7 @@
 ---
 description: Configure the Arista Networks connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Arista Networks

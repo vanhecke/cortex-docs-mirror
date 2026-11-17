@@ -1,5 +1,7 @@
 ---
 description: Configure the Endgame connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Endgame

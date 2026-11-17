@@ -2,6 +2,8 @@
 description: >-
   Add tasks and automation objects from the playbook Task Library in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Add objects from the Task Library

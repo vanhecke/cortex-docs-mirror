@@ -1,5 +1,7 @@
 ---
 description: View tools connected to SaaS AI agents in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # View Agent Tools

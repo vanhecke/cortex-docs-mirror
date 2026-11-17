@@ -2,6 +2,9 @@
 description: >-
   Step-by-step instructions to configure a JAMF installation profile for the
   Cortex XDR agent on macOS endpoints.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Install the Cortex XDR Agent Using JAMF

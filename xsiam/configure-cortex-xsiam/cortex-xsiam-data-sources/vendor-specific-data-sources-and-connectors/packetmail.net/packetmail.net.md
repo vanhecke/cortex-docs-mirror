@@ -1,5 +1,7 @@
 ---
 description: Use PacketMail.net data for IPS intelligence lookups in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PacketMail.net

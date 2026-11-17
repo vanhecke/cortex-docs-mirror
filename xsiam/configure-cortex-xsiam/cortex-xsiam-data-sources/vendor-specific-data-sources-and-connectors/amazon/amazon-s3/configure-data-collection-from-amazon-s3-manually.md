@@ -1,5 +1,7 @@
 ---
 description: Collect data from Amazon S3 manually in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure data collection from Amazon S3 manually

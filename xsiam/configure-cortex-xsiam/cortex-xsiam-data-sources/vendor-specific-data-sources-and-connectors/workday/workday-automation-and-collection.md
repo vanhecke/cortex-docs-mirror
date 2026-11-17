@@ -1,5 +1,7 @@
 ---
 description: Configure Workday automation and collection data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Workday Automation and Collection

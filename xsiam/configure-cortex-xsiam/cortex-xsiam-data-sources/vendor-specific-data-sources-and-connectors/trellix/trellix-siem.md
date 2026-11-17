@@ -1,5 +1,7 @@
 ---
 description: Use Trellix SIEM data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix SIEM

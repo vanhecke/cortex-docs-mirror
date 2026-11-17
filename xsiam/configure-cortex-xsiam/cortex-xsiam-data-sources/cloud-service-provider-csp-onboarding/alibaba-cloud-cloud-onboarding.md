@@ -2,6 +2,10 @@
 description: >-
   Follow the Alibaba Cloud onboarding wizard and Cortex XSIAM creates a custom
   Terraform authentication template to be deployed in Alibaba Cloud.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Alibaba Cloud cloud onboarding

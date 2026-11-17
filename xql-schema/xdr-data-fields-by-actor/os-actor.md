@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # OS Actor
 
 The OS actor is the process identified by the operation system as the process that performed the action.

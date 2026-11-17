@@ -3,6 +3,8 @@ description: >-
   Learn when Cortex XDR agent installation, upgrades, or uninstallation require
   an endpoint reboot, including Device Control and Secure Boot requirements in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Agent reboot requirements

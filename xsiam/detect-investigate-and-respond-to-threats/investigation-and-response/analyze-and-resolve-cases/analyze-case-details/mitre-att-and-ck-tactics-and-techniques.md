@@ -2,6 +2,8 @@
 description: >-
   Review the MITRE ATT&CK tactics and techniques associated with issues in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MITRE ATT\&CK tactics and techniques

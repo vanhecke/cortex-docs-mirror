@@ -1,5 +1,8 @@
 ---
 description: Manage integration credentials securely in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Manage credentials

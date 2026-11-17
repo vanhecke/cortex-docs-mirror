@@ -1,5 +1,7 @@
 ---
 description: Configure the Imperva connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Imperva

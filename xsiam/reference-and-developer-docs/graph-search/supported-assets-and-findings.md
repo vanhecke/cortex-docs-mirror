@@ -1,5 +1,7 @@
 ---
 description: Review assets and findings supported by Graph Search in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Supported assets and findings

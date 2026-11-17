@@ -2,6 +2,8 @@
 description: >-
   Use Response and Remediation playbooks to automate incident workflows in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Response and Remediation content pack

@@ -2,6 +2,9 @@
 description: >-
   Plan your Cortex XSIAM deployment, including storage, region, licensing, XDR
   agents, data sources, and user roles.
+tags:
+  - cortex-xsiam
+  - onboarding
 ---
 
 # Plan and prepare

@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM dashboard and report visibility settings for the
   appropriate audience.
+tags:
+  - cortex-xsiam
 ---
 
 # Visibility settings

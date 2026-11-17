@@ -3,6 +3,10 @@ description: >-
   For Azure outposts with your own app registration (BYOA): create the Entra ID
   app registration and its service principal, with the shell script or in the
   Azure portal, and record the IDs for the wizar
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Create the Azure app registration
@@ -31,7 +35,7 @@ Run a [helper shell script](the-shell-script-for-azure-app-registration) called 
 What you decide to provision determines the prerequisites, the script arguments, and the items you will need to provide to the Cortex XSIAM wizard. Choose between:
 
 * **App registration only.** The script creates the app registration and its service principal. Cortex creates the scanner managed identities (UAMIs) for you during outpost deployment. This is the default and the right choice for most organizations.
-* **App registration and scanner managed identities.** The script creates the app registration and its service principal, and also creates scanner UAMIs (agentless, DSMP, registry, serverless, and proxy) in a resource group that you specify. The script grants the Terraform runner the role assignment it needs to attach the UAMI federated identity credentials. Choose this configuration when your governance policies require that managed identities live in a customer-owned resource group with your own naming conventions, instead of in a Cortex-created resource group.
+* **App registration and scanner managed identities.** The script creates the app registration and its service principal, and also creates scanner UAMIs (agentless, DSPM, registry, serverless, and proxy) in a resource group that you specify. The script grants the Terraform runner the role assignment it needs to attach the UAMI federated identity credentials. Choose this configuration when your governance policies require that managed identities live in a customer-owned resource group with your own naming conventions, instead of in a Cortex-created resource group. The script always creates all the scanner UAMIs. If you create the UAMIs manually instead, create all of them, including the proxy UAMI, even if you set **Outpost networking** to **Egress routing off**.
 
 Later, when [running the script](#shell-script-step-5-run-the-helper-shell-script-terminal), you determine what to provision by adding or omitting certain command flags and arguments.
 
@@ -55,7 +59,7 @@ These prerequisites are required whenever you run the script, regardless of what
 These permissions are required when you also use the script to create scanner managed identities.
 
 * **Azure RBAC roles:** The identity that runs the script must hold either `Owner` on the target subscription, or `Contributor` plus `User Access Administrator` on the target subscription, or the equivalent least-privilege combination on a pre-created resource group. For the least-privilege option, see the script's `README.md`.
-* **Subscription, resource group, and region:** The Azure subscription ID where the UAMIs go, the name of the resource group to hold them (the script creates the group if it does not exist), and the Azure region for that resource group (for example, `australiaeast` or `eastus`).
+* **Subscription, resource group, and region:** The Azure subscription ID where the UAMIs go, the name of the resource group to hold them (the script creates the group if it does not exist), and the Azure region for that resource group (for example, `australiaeast` or `eastus`). Create the identities in the outpost subscription and the same Entra ID tenant. The resource group name must be 2 to 90 characters, start with a letter or digit, and contain only letters, digits, hyphens, and underscores. Terraform rejects identities that do not meet these requirements when you deploy the outpost, after the script has already created them.
 
 ### Shell script step 3: Look up the Terraform runner object ID (terminal, Azure CLI)
 
@@ -240,7 +244,7 @@ The app registration is the Entra ID identity that Cortex uses to authenticate i
 3. Configure the new registration with the following values:
    * **Name:** Choose a unique display name for the app registration, for example `cortex-cloud-outpost-primary`.
    * **Supported account types:** Select **Accounts in any organizational directory (Any Microsoft Entra ID directory - Multitenant)**. Multi-tenant is required because the app registration consents into the monitored tenant, which may be different from the home tenant. Choosing single-tenant here causes the Terraform plan to fail later with a `sign_in_audience must be 'AzureADMultipleOrgs'` error.
-   * **Redirect URI:** Leave this field blank. Cortex configures the redirect URI automatically during deployment.
+   * **Redirect URI:** Leave this field blank.
 4. Click **Register**.
 
 ### Manual step 3: Copy the application (client) ID (Azure portal)

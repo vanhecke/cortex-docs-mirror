@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM guidance for designing efficient incident investigation
   workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Use Case Design for Cortex XSIAM

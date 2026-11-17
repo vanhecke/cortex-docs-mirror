@@ -2,6 +2,8 @@
 description: >-
   Collect endpoint forensic evidence in Cortex XSIAM through hunt and triage
   collections.
+tags:
+  - cortex-xsiam
 ---
 
 # Data collection

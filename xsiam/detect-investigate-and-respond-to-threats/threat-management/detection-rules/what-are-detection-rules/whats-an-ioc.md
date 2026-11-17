@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM IOC rules detect known malicious or suspicious
   artifacts.
+tags:
+  - cortex-xsiam
 ---
 
 # What's an IOC?

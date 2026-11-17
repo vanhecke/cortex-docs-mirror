@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM issue exception approvals by managing approvers and
   enabling or disabling approval requirements.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure the issue exception approval workflow

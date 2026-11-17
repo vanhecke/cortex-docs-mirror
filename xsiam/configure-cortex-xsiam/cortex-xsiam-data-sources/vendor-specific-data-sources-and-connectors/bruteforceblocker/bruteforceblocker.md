@@ -1,5 +1,7 @@
 ---
 description: Use BruteForceBlocker data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BruteForceBlocker

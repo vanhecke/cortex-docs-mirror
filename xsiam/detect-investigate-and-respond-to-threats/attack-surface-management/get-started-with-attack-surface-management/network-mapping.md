@@ -2,6 +2,9 @@
 description: >-
   Learn how Cortex XSIAM discovers, attributes, and validates internet-facing
   assets to map your public attack surface.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Network mapping

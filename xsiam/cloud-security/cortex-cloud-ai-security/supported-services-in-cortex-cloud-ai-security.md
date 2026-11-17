@@ -1,5 +1,7 @@
 ---
 description: Review platforms and services supported by AI Security in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Supported services in Cortex Cloud AI Security

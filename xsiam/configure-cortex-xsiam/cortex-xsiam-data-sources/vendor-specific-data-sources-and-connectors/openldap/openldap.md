@@ -1,5 +1,7 @@
 ---
 description: Use OpenLDAP authentication for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenLDAP

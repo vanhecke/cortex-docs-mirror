@@ -2,6 +2,8 @@
 description: >-
   Extract and enrich threat indicators from Cortex XSIAM issue fields and
   playbook task outputs.
+tags:
+  - cortex-xsiam
 ---
 
 # Extract indicators in playbooks

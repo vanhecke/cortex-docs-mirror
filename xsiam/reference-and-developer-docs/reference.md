@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM reference material: cloud permissions, Windows auditing, XDM
   mapping, scanner licenses, and fair usage.
+tags:
+  - cortex-xsiam
 ---
 
 # Reference

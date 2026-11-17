@@ -2,6 +2,8 @@
 description: >-
   Use Cortex Assistant capabilities to investigate and respond to threats in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Assistant capabilities

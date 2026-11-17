@@ -1,5 +1,7 @@
 ---
 description: Configure the Grafana connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Grafana

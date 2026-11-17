@@ -2,6 +2,8 @@
 description: >-
   Create custom Cortex XSIAM case domains to organize case workflows, statuses,
   resolution reasons, and access control.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a case domain

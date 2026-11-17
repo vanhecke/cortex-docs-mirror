@@ -2,6 +2,10 @@
 description: >-
   Follow the IBM Cloud onboarding wizard, deploy the Terraform authentication
   template, and manually connect the cloud instance to onboard IBM Cloud.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Onboard IBM Cloud

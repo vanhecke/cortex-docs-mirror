@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM automation exclusions for commands, scripts, and
   remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # Automation Exclusion Center permissions

@@ -1,5 +1,8 @@
 ---
 description: Manage Broker VMs that collect and forward data to Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Broker VM

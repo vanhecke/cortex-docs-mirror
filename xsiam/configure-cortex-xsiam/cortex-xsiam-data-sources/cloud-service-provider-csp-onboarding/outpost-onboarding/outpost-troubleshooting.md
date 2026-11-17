@@ -2,6 +2,8 @@
 description: >-
   Check here for solutions to issues that might occur while configuring,
   deploying, and operating outposts.
+tags:
+  - cortex-xsiam
 ---
 
 # Outpost troubleshooting
@@ -26,7 +28,7 @@ The outpost template is older than the current template. Hover over the indicato
 
 **(Azure) Serverless scanning fails with an HTTP 403 error when the outpost downloads Azure Function code**
 
-The scan fails with an error similar to `failed to download Azure function code: HTTP 403` and `Error 403 - Forbidden`. This error can occur when the access restrictions of the Azure Function allow only specific IP addresses, and the outpost connects from an IP address that is not on the allow list. In Cortex XSIAM, edit the Azure cloud instance, turn on **Static IP Access**, select the region, and add the static IP address that Cortex XSIAM retrieves to the access restrictions of the Azure Function. For details, see [Configure advanced settings](../../microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure#configure-advanced-settings-optional). If the function is reachable only over a private network, such as through VNet integration or private endpoints, use **Allow connection to private serverless functions** instead.
+The scan fails with an error similar to `failed to download Azure function code: HTTP 403` and `Error 403 - Forbidden`. This error can occur when the access restrictions of the Azure Function allow only specific IP addresses, and the outpost connects from an IP address that is not on the allow list. In Cortex XSIAM, edit the Azure cloud instance, turn on **Static IP Access**, select the region, and add the static IP address that Cortex XSIAM retrieves to the access restrictions of the Azure Function. For details, see [Configure advanced settings](../../microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure#configure-advanced-settings-optional). If the function is reachable only over a private network, such as through VNet integration or private endpoints, turn on **Allow connection to private serverless functions** instead, and then download and apply the updated Terraform or ARM template.
 
 ## Standard outpost troubleshooting
 

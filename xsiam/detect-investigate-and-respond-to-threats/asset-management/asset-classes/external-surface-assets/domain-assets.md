@@ -1,5 +1,8 @@
 ---
 description: View and investigate domain assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Domain assets

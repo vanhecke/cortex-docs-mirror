@@ -1,5 +1,7 @@
 ---
 description: Use Pipl identity intelligence data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Pipl

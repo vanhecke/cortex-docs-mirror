@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for adding videos to documentation.
+tags:
+  - cortex-xsiam
 ---
 
 # Videos in documentation

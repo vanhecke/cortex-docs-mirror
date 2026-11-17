@@ -2,6 +2,9 @@
 description: >-
   Learn more about the differences between the Cortex XSIAM data management
   solutions.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Optimize data management in Cortex XSIAM

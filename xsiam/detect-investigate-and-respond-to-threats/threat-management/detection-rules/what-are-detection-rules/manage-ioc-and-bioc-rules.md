@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM IOC and BIOC rules to maintain threat detections.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage IOC and BIOC rules

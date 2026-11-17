@@ -3,6 +3,10 @@ description: >-
   For custom outposts with custom networking (BYON) deployed with Terraform:
   look up the plan-time checks that the Terraform module enforces, and the
   meaning of each validation error.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Terraform validation reference

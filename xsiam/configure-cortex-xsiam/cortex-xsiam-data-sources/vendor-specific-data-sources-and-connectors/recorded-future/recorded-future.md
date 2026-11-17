@@ -1,5 +1,7 @@
 ---
 description: Use Recorded Future threat intelligence data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Recorded Future

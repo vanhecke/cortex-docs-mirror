@@ -1,5 +1,7 @@
 ---
 description: Review Cortex XSIAM Work Plans for autonomous playbook execution and progress.
+tags:
+  - cortex-xsiam
 ---
 
 # Work Plan for autonomous playbooks

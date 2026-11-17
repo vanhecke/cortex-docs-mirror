@@ -2,6 +2,8 @@
 description: >-
   Chat with the Cortex Agentic Assistant in Cortex XSIAM using natural language
   prompts.
+tags:
+  - cortex-xsiam
 ---
 
 # Agentic Assistant chat

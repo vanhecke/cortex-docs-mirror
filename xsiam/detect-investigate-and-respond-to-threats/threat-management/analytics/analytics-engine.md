@@ -2,6 +2,8 @@
 description: >-
   Learn how the Cortex XSIAM Analytics engine analyzes data to detect anomalous
   behavior and generate issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Analytics engine

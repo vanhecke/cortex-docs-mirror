@@ -1,5 +1,7 @@
 ---
 description: Configure the DHS connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # DHS

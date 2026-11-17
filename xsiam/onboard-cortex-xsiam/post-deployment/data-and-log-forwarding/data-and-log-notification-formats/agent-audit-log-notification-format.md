@@ -2,6 +2,9 @@
 description: >-
   Reference Cortex XDR Agent Audit Log notification formats for email and
   syslog, including CEF field mappings and payload examples.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Agent Audit log notification format

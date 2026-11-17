@@ -1,5 +1,7 @@
 ---
 description: Configure Cloud Identity Security settings in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure Cloud Identity Security

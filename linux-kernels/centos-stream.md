@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # CentOS Stream
 
 Cortex XDR agent supported kernel module versions for CentOS Stream, organized by architecture.

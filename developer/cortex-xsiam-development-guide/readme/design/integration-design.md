@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for designing reliable, documented integrations.
+tags:
+  - cortex-xsiam
 ---
 
 # Integration design

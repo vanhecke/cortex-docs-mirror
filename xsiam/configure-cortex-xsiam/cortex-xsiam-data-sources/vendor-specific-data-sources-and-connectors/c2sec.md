@@ -1,5 +1,7 @@
 ---
 description: Configure the C2SEC connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # C2SEC

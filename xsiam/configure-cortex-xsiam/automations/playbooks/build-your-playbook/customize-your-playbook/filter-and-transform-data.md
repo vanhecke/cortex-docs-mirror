@@ -2,6 +2,8 @@
 description: >-
   Filter and transform Cortex XSIAM playbook data, JSON context, and task
   mappings for downstream automation tasks.
+tags:
+  - cortex-xsiam
 ---
 
 # Filter and transform Cortex XSIAM playbook data

@@ -2,6 +2,9 @@
 description: >-
   Plan Cortex XSIAM configuration for data, integrations, AI, automation, and
   operations.
+tags:
+  - cortex-xsiam
+  - configuration
 ---
 
 # Configure Cortex XSIAM

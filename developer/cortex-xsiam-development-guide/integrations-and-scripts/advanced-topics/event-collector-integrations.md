@@ -2,6 +2,8 @@
 description: >-
   Develop event collector integrations to fetch events and logs from external
   products to Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Event collector integrations

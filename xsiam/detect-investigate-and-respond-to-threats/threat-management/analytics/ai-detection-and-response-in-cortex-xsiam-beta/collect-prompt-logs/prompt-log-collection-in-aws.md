@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM to collect prompt logs from AWS for AI Detection &
   Response.
+tags:
+  - cortex-xsiam
 ---
 
 # Prompt log collection in AWS

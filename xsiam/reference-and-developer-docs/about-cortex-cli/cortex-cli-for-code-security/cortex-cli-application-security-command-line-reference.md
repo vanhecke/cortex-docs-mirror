@@ -1,5 +1,7 @@
 ---
 description: Reference Cortex CLI commands for Application Security scans in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI Cortex Cloud Application Security command line reference

@@ -2,6 +2,8 @@
 description: >-
   Manage data patterns, profiles, OCR, and masked sample collection for cloud
   data classification in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Data Classification

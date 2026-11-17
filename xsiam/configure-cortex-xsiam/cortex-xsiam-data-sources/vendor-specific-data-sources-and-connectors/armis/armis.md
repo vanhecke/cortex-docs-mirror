@@ -1,5 +1,7 @@
 ---
 description: Use Armis data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Armis

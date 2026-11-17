@@ -2,6 +2,8 @@
 description: >-
   Assign case teams and restrict access to sensitive investigations in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Assign a case team and restrict access

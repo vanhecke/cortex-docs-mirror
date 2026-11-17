@@ -1,5 +1,7 @@
 ---
 description: Configure the Kaspersky connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Kaspersky

@@ -1,5 +1,7 @@
 ---
 description: Configure the Alibaba Cloud connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Alibaba Cloud

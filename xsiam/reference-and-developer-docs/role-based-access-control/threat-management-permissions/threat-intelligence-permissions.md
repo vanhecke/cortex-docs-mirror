@@ -1,5 +1,7 @@
 ---
 description: Configure Threat Intelligence permissions in Cortex XSIAM
+tags:
+  - cortex-xsiam
 ---
 
 # Threat Intelligence permissions

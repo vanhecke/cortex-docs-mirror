@@ -2,6 +2,8 @@
 description: >-
   Learn how the Cortex XDR agent protects offline endpoints and which functions
   resume after reconnection to Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Agent offline protection

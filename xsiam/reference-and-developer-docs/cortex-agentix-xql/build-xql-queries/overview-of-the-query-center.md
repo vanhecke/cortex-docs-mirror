@@ -1,5 +1,7 @@
 ---
 description: View in-progress and completed queries in Query Center in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Overview of the Query Center

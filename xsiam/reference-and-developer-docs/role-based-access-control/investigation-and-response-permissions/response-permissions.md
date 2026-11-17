@@ -2,6 +2,8 @@
 description: >-
   Configure access to endpoint and network response actions and tools in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Response permissions

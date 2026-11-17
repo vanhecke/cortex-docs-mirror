@@ -2,6 +2,8 @@
 description: >-
   Use auditpol to enable Windows security auditing event IDs locally for Cortex
   XSIAM data collection.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up local machine security auditing without GPO

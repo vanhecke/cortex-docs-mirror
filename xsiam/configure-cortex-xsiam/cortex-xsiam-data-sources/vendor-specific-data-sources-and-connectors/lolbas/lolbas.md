@@ -1,5 +1,7 @@
 ---
 description: Use LOLBAS data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # LOLBAS

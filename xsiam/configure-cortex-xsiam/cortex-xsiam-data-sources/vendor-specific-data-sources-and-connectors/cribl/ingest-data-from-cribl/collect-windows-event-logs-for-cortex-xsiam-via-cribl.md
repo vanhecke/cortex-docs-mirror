@@ -1,5 +1,7 @@
 ---
 description: Learn more on collecting Windows Event Logs for Cortex XSIAM using Cribl.
+tags:
+  - cortex-xsiam
 ---
 
 # Collect Windows Event Logs for Cortex XSIAM via Cribl

@@ -1,5 +1,7 @@
 ---
 description: Get started with SaaS AI Agent Security in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Setup SaaS Security for AISPM

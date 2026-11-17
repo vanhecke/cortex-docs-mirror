@@ -2,6 +2,8 @@
 description: >-
   Troubleshoot Cortex XSIAM playbook performance, identify slow workflow tasks,
   and analyze execution data with XQL.
+tags:
+  - cortex-xsiam
 ---
 
 # Troubleshoot playbook performance

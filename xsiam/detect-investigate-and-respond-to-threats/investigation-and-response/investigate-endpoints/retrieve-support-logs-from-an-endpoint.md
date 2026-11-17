@@ -1,5 +1,7 @@
 ---
 description: Retrieve endpoint support logs and forensic data through Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Retrieve support logs from an endpoint

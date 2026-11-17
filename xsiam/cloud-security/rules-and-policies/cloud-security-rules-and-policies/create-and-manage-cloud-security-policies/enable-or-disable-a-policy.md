@@ -1,5 +1,7 @@
 ---
 description: Enable or disable custom and default cloud security policies in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable or disable a policy

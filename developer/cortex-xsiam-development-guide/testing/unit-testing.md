@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for writing and running unit tests.
+tags:
+  - cortex-xsiam
 ---
 
 # Unit testing

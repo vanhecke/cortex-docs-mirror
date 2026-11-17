@@ -2,6 +2,8 @@
 description: >-
   Migrate a standalone Broker VM to the latest Cortex XSIAM broker image,
   including configuration import and log-source updates.
+tags:
+  - cortex-xsiam
 ---
 
 # Standalone Broker VM

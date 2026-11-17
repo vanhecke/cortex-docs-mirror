@@ -1,5 +1,9 @@
 ---
 description: Onboard GCP with foundational configuration for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # How to onboard GCP with foundational configuration

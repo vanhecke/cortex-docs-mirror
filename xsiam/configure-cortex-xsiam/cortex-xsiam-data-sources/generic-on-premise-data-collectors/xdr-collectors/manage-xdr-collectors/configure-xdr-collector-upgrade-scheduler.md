@@ -1,5 +1,7 @@
 ---
 description: Schedule XDR Collector upgrades for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure XDR Collector upgrade scheduler

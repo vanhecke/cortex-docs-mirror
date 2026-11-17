@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Identity data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Identity

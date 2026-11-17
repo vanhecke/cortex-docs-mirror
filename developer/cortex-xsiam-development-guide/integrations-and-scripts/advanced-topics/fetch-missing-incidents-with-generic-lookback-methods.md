@@ -2,6 +2,8 @@
 description: >-
   Use the generic lookback methods to retrieve issues that a fetch-incidents run
   missed in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fetch missing issues with generic lookback methods

@@ -1,5 +1,7 @@
 ---
 description: Add AI Prompt tasks to Cortex XSIAM playbooks for AI-assisted automation.
+tags:
+  - cortex-xsiam
 ---
 
 # Add AI Prompt tasks

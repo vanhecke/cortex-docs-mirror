@@ -2,6 +2,8 @@
 description: >-
   Set up the Cortex XSIAM built-in remote repository to synchronize content
   between production and development tenants.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up a built-in remote repository

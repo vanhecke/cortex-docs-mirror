@@ -1,5 +1,7 @@
 ---
 description: Use Elasticsearch Filebeat data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Elasticsearch Filebeat

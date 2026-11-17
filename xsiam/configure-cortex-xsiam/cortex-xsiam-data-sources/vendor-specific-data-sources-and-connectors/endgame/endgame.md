@@ -1,5 +1,7 @@
 ---
 description: Use Endgame data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Endgame

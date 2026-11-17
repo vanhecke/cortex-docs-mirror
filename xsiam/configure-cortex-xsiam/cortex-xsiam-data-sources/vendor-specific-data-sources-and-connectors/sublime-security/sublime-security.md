@@ -1,5 +1,7 @@
 ---
 description: Use Sublime Security data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sublime Security

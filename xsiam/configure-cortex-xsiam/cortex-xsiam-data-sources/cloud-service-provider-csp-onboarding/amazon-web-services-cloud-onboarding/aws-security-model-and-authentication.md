@@ -1,5 +1,9 @@
 ---
 description: Understand AWS authentication for Cortex XSIAM cloud onboarding.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # AWS security model and authentication

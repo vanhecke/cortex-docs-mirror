@@ -1,5 +1,7 @@
 ---
 description: Configure the Exabeam connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Exabeam

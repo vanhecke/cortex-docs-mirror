@@ -1,5 +1,7 @@
 ---
 description: Use Cortex XSIAM JSON lists to extract, filter, and transform data.
+tags:
+  - cortex-xsiam
 ---
 
 # Use cases: JSON lists

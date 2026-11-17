@@ -1,5 +1,8 @@
 ---
 description: Classify integration events for issue types in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Classify events using a classifier for issue types

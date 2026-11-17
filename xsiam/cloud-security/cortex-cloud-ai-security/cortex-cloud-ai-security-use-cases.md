@@ -2,6 +2,8 @@
 description: >-
   Explore Cloud AI Security use cases in Cortex XSIAM for discovering,
   assessing, and securing AI systems.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Cloud AI Security use cases

@@ -2,6 +2,8 @@
 description: >-
   Manage external dynamic lists to share indicators with network security
   products with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage external dynamic lists

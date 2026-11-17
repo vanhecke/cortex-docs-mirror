@@ -1,5 +1,8 @@
 ---
 description: Configure permissions for integrations in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Configure integration permissions

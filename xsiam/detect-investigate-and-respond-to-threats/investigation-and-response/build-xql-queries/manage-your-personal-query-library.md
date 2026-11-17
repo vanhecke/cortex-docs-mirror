@@ -2,6 +2,8 @@
 description: >-
   The Query Library is a library for saving and managing your queries in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage your query library

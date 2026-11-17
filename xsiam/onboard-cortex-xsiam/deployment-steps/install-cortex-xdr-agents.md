@@ -2,6 +2,10 @@
 description: >-
   Install Cortex XDR agents with agent installation packages to monitor
   endpoints and collect Cortex XSIAM endpoint data.
+tags:
+  - cortex-xsiam
+  - agent-management
+  - admin
 ---
 
 # Install Cortex XDR agents

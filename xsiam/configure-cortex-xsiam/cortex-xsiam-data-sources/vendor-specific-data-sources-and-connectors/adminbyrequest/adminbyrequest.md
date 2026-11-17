@@ -1,5 +1,7 @@
 ---
 description: Use AdminByRequest data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AdminByRequest

@@ -2,6 +2,10 @@
 description: >-
   Understand how Cortex XSIAM authenticates to IBM Cloud with a read-only
   service ID API key, and how Cortex XSIAM protects the key.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # IBM Cloud security model and authentication

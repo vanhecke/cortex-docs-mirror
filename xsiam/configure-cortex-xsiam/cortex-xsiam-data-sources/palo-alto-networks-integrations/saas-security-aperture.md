@@ -1,5 +1,8 @@
 ---
 description: Configure SaaS Security data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # SaaS Security (Aperture)

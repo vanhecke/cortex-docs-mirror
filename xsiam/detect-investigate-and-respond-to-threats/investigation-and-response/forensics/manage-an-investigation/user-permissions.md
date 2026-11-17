@@ -2,6 +2,8 @@
 description: >-
   Control access to Cortex XSIAM forensic investigations with RBAC and
   scope-based permissions.
+tags:
+  - cortex-xsiam
 ---
 
 # User permissions

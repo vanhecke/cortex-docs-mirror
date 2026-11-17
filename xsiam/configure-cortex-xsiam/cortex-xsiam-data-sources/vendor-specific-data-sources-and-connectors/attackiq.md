@@ -1,5 +1,7 @@
 ---
 description: Configure the AttackIQ connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AttackIQ

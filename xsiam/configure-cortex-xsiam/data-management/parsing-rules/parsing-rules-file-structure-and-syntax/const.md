@@ -1,5 +1,8 @@
 ---
 description: Define reusable constants in Cortex XSIAM Parsing Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # CONST

@@ -1,5 +1,7 @@
 ---
 description: Create legacy process queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create process query

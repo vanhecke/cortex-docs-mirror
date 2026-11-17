@@ -3,6 +3,9 @@ description: >-
   Understand regional model availability, data residency boundaries, and key
   operational changes when opting into cross-region frontier AI models in Cortex
   XSIAM.
+tags:
+  - cortex-agentix
+  - cortex-xsiam
 ---
 
 # AI Hub

@@ -1,5 +1,7 @@
 ---
 description: Configure the LastPass connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # LastPass

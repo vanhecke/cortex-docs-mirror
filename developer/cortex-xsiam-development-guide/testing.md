@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM methods for linting, testing, and debugging content.
+tags:
+  - cortex-xsiam
 ---
 
 # Testing

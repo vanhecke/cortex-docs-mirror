@@ -1,5 +1,7 @@
 ---
 description: Collect Microsoft 365 data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs and data from Microsoft 365

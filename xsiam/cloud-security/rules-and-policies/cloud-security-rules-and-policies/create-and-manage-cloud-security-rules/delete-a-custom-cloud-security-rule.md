@@ -1,5 +1,7 @@
 ---
 description: Delete custom cloud security rules in Cortex XSIAM that are no longer needed.
+tags:
+  - cortex-xsiam
 ---
 
 # Delete a custom cloud security rule

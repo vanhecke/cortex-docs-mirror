@@ -1,5 +1,8 @@
 ---
 description: Review external surface attribution evidence in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # External Surface attribution evidence

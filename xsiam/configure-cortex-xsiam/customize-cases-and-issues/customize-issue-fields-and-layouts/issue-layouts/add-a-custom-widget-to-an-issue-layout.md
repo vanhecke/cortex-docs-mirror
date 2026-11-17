@@ -2,6 +2,8 @@
 description: >-
   Add custom or system widgets to Cortex XSIAM issue layouts with
   dynamic-section scripts and layout rules.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a custom widget to an issue layout

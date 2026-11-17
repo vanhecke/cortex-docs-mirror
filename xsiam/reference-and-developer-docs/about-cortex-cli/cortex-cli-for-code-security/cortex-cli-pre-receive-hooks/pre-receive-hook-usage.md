@@ -1,5 +1,7 @@
 ---
 description: Run Cortex CLI pre-receive hooks for code security checks in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Pre-receive hook usage

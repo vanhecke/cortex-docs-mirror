@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # AlmaLinux
 
 Cortex XDR agent supported kernel module versions for AlmaLinux, organized by architecture.

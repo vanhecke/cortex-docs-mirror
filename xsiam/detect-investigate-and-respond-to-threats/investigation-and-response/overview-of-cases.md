@@ -2,6 +2,8 @@
 description: >-
   Learn how cases group security issues, support investigations, and track
   responses through resolution in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Overview of cases

@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM context data to support investigation and remediation
   workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Context data

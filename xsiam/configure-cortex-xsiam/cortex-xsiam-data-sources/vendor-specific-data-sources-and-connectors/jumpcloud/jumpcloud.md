@@ -1,5 +1,7 @@
 ---
 description: Use JumpCloud data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # JumpCloud

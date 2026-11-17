@@ -2,6 +2,9 @@
 description: >-
   Assign Cortex XSIAM roles and groups, configure RBAC permissions, and apply
   SBAC granular access.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Assign user roles and groups

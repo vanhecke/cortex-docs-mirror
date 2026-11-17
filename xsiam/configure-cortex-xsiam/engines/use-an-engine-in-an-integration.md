@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM engines and load-balancing groups to run integration commands
   and fetch issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Use an engine in an integration

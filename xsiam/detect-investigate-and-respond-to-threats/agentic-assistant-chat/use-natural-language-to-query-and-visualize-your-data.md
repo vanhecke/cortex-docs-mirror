@@ -2,6 +2,8 @@
 description: >-
   Prompt Cortex Agentic Assistant agents to create graphs and charts from its
   findings in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Use natural language to query and visualize your data

@@ -1,5 +1,7 @@
 ---
 description: Create profile exceptions in Cortex XSIAM for relevant XDR agent issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Create profile exceptions

@@ -1,5 +1,7 @@
 ---
 description: Use iManage data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # iManage

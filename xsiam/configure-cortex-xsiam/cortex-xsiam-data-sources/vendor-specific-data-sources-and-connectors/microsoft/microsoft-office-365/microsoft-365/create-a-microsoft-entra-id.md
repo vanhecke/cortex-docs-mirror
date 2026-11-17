@@ -1,5 +1,7 @@
 ---
 description: Learn more about creating a Microsoft Entra ID.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a Microsoft Entra ID

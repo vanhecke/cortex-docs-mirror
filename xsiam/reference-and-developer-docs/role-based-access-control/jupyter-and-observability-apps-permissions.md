@@ -1,5 +1,7 @@
 ---
 description: Configure permissions to use Jupyter and Observability applications.
+tags:
+  - cortex-xsiam
 ---
 
 # Jupyter and Observability apps permissions

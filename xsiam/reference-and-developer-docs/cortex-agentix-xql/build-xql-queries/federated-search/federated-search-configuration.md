@@ -1,5 +1,7 @@
 ---
 description: Configure Federated Search connections for external data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Federated Search configuration

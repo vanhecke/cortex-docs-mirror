@@ -2,6 +2,8 @@
 description: >-
   Troubleshoot scheduled Cortex XSIAM correlation rule server errors and failed
   executions.
+tags:
+  - cortex-xsiam
 ---
 
 # Troubleshoot server errors in scheduled correlation rules

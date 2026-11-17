@@ -1,5 +1,7 @@
 ---
 description: Use Legacy Query Builder to query security data entities in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Legacy Query Builder

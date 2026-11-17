@@ -2,6 +2,8 @@
 description: >-
   Run agent scripts to investigate, manage, and remediate endpoints from Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Run agent scripts on an endpoint

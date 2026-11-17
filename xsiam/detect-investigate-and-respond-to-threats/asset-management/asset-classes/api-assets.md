@@ -1,5 +1,7 @@
 ---
 description: View and investigate API assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # API assets

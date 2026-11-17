@@ -1,5 +1,8 @@
 ---
 description: Deploy a Cortex XSIAM Broker VM on Nutanix Hypervisor.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Set up Broker VM on Nutanix Hypervisor

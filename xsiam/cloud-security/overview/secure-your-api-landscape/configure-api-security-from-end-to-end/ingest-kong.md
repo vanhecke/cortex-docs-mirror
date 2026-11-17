@@ -2,6 +2,8 @@
 description: >-
   Configure Kong API gateway traffic ingestion into Cortex XSIAM for API
   security analysis and threat detection.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest Kong

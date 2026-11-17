@@ -2,6 +2,8 @@
 description: >-
   Create custom Cortex XSIAM detection rules to enforce compliance requirements
   and security best practices.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a new custom detection rule

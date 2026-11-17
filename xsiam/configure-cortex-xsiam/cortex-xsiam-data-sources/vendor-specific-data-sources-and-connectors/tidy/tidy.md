@@ -1,5 +1,7 @@
 ---
 description: Use Tidy data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Tidy

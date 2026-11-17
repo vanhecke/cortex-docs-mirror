@@ -3,6 +3,10 @@ description: >-
   For Azure outposts with your own app registration (BYOA): confirm the
   identities, tools, and permissions that you need before you create the app
   registration.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Prerequisites for bringing your own app registration
@@ -43,6 +47,7 @@ Confirm that the tooling and account requirements below are in place before you 
 * **Cortex XSIAM account**: Active account with Azure Outpost entitlement
 * **Azure subscription**: A dedicated Azure subscription for the outpost. The subscription should not contain other workloads and should be free of other resources.
 * **Entra ID tenant:** Identify the Entra ID tenant where you want the app registration to live. This is the "home tenant" that hosts (or trusts) the Azure subscriptions Cortex XSIAM scans. Do not create the app registration in a separate monitored-workload tenant, because Cortex authenticates from the home tenant into the monitored subscription.
+* **Scanner managed identities (optional):** If you bring your own scanner managed identities, create the identities in the outpost subscription and the same Entra ID tenant. Keep them in a resource group whose name is 2 to 90 characters, starts with a letter or digit, and contains only letters, digits, hyphens, and underscores.
 
 ## Step 3. Set permissions by identity
 

@@ -1,5 +1,7 @@
 ---
 description: Use Druva data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Druva

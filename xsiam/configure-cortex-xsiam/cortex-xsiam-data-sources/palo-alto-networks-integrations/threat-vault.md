@@ -1,5 +1,8 @@
 ---
 description: Use Threat Vault data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Threat Vault

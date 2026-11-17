@@ -2,6 +2,9 @@
 description: >-
   Reference legacy Cortex XSIAM Analytics issue log formats for email and
   syslog, including detection, network activity, user, device, and file fields.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Analytics log format

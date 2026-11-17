@@ -2,6 +2,8 @@
 description: >-
   Investigate user risk in Cortex XSIAM ITDR to assess identity threats and
   guide response actions.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate user risk

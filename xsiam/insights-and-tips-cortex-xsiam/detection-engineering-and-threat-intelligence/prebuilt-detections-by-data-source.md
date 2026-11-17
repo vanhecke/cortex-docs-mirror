@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM prebuilt detections by data source and review detection
   coverage in your tenant.
+tags:
+  - cortex-xsiam
 ---
 
 # Prebuilt detections by data source

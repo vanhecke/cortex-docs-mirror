@@ -1,5 +1,7 @@
 ---
 description: Use SecurityScorecard data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SecurityScorecard

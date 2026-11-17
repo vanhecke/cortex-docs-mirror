@@ -1,5 +1,7 @@
 ---
 description: Configure Exception Management Admin permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Exception Management Admin permissions

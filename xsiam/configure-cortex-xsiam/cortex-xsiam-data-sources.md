@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - data-ingestion
+---
+
 # Cortex XSIAM Data Sources and Connectors
 
 {% content-ref url="cortex-xsiam-data-sources/what-are-cortex-xsiam-data-sources" %}

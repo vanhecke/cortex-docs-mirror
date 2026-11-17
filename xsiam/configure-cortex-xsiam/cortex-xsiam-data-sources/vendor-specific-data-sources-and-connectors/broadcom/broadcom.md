@@ -1,5 +1,7 @@
 ---
 description: Use Broadcom data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Broadcom

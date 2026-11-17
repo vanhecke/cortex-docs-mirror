@@ -2,6 +2,8 @@
 description: >-
   Learn how Cloud Identity Security in Cortex XSIAM secures cloud identities and
   permissions.
+tags:
+  - cortex-xsiam
 ---
 
 # What is Cloud Identity Security?

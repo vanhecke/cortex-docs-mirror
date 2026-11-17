@@ -2,6 +2,9 @@
 description: >-
   Onboard government cloud environments to Cortex XSIAM with the CSP wizard,
   Government tenant settings, and compliant scan modes.
+tags:
+  - cortex-xsiam
+  - compliance
 ---
 
 # Onboard and configure government cloud environments

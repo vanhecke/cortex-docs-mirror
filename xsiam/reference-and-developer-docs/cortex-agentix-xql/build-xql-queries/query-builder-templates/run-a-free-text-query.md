@@ -1,5 +1,7 @@
 ---
 description: Run free-text queries with Query Builder templates in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Run a free text query

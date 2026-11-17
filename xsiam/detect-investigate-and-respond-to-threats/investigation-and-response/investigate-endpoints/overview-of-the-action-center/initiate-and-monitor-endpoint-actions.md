@@ -1,5 +1,7 @@
 ---
 description: Initiate endpoint actions and monitor their progress in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Initiate and monitor endpoint actions

@@ -1,5 +1,7 @@
 ---
 description: Use Oracle data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Oracle

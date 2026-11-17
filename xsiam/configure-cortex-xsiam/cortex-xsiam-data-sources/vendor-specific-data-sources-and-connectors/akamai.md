@@ -1,5 +1,7 @@
 ---
 description: Configure the Akamai connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Akamai

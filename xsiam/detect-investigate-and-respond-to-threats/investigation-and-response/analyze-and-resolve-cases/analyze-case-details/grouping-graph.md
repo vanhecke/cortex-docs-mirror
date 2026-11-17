@@ -1,5 +1,7 @@
 ---
 description: Use the Cortex XSIAM grouping graph to understand linked issues and artifacts.
+tags:
+  - cortex-xsiam
 ---
 
 # Grouping graph

@@ -1,5 +1,8 @@
 ---
 description: Review pending cloud instances in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Pending cloud instances

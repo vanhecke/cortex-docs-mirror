@@ -1,5 +1,7 @@
 ---
 description: Use Cortex XSIAM Unified Case View to manage cases across child tenants.
+tags:
+  - cortex-xsiam
 ---
 
 # Unified case view

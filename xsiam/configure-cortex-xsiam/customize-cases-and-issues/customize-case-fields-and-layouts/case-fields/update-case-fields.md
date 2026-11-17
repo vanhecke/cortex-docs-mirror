@@ -2,6 +2,8 @@
 description: >-
   Update Cortex XSIAM case fields with CLI commands, scripts, and playbooks to
   automate case data and investigation workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Update case fields

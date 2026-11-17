@@ -2,6 +2,8 @@
 description: >-
   Enable or disable a Cortex XSIAM cloud workload policy to control its
   evaluation and enforcement.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable or disable a cloud workload policy

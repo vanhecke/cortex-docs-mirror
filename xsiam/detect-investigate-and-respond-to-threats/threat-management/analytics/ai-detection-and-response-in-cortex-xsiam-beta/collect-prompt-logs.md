@@ -2,6 +2,8 @@
 description: >-
   Collect prompt logs in Cortex XSIAM to support AI Detection & Response
   monitoring and investigations.
+tags:
+  - cortex-xsiam
 ---
 
 # Collect prompt logs

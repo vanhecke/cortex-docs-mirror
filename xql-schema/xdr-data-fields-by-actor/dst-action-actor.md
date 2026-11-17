@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # DST Action Actor
 
 The DST Action actor is the receiving process for actions performed remotely from one host to another.

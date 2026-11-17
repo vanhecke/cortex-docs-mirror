@@ -1,5 +1,7 @@
 ---
 description: Add keys and values to Cortex XSIAM case context data.
+tags:
+  - cortex-xsiam
 ---
 
 # Add context data to a case

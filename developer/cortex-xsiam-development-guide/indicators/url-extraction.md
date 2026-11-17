@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for extracting URL indicators from text.
+tags:
+  - cortex-xsiam
 ---
 
 # URL extraction

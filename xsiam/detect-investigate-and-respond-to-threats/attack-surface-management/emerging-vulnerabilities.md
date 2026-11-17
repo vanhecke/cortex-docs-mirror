@@ -3,6 +3,9 @@ description: >-
   Identify external exposures linked to emerging vulnerabilities, zero-day
   exploits, and global threat events on the Emerging Vulnerabilities page in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Emerging Vulnerabilities

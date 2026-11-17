@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM best practices for designing integrations.
+tags:
+  - cortex-xsiam
 ---
 
 # Design best practices

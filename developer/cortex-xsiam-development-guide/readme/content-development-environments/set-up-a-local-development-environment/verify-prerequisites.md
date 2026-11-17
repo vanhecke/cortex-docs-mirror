@@ -2,6 +2,8 @@
 description: >-
   Verify Cortex XSIAM, GitHub, and Docker prerequisites before setting up local
   development.
+tags:
+  - cortex-xsiam
 ---
 
 # Verify prerequisites

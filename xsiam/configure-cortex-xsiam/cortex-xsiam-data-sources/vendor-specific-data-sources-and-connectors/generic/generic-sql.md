@@ -1,5 +1,7 @@
 ---
 description: Use Generic SQL data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Generic SQL

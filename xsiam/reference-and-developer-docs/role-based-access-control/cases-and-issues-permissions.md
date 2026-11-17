@@ -2,6 +2,8 @@
 description: >-
   Control access to investigate, manage, and respond to cases and issues in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cases and Issues permissions

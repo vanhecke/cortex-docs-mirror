@@ -1,5 +1,7 @@
 ---
 description: Use Ivanti data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ivanti

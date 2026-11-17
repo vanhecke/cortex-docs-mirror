@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM forensic investigations to organize endpoint hunt and triage
   collections.
+tags:
+  - cortex-xsiam
 ---
 
 # Forensic investigations

@@ -2,6 +2,9 @@
 description: >-
   Forward Cortex XSIAM logs, cases, and issues to email, Slack, syslog, Splunk,
   Amazon SQS, Amazon S3, webhooks, or AWS Security Hub.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Forward logs and data from Cortex XSIAM to external services

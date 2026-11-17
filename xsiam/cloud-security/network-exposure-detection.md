@@ -2,6 +2,8 @@
 description: >-
   Discover how to identify, prioritize, and remediate internet, outbound, and
   lateral network exposure risks in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Network exposure detection

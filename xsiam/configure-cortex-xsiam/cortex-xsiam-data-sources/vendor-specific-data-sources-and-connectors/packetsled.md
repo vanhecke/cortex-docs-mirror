@@ -1,5 +1,7 @@
 ---
 description: Configure the PacketSled connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PacketSled

@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft365 (legacy) data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft365 (legacy)

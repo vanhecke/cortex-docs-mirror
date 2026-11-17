@@ -2,6 +2,8 @@
 description: >-
   Collect endpoint memory images in Cortex XSIAM for forensic investigation and
   analysis.
+tags:
+  - cortex-xsiam
 ---
 
 # Collect a memory image

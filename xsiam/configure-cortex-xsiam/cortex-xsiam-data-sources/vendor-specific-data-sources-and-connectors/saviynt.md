@@ -1,5 +1,7 @@
 ---
 description: Configure the Saviynt connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Saviynt

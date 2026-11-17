@@ -1,5 +1,7 @@
 ---
 description: Configure the Quest KACE connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Quest KACE

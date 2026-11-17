@@ -1,5 +1,7 @@
 ---
 description: "Create a content pack for\_Cortex XSIAM with custom content for issues."
+tags:
+  - cortex-xsiam
 ---
 
 # Issues

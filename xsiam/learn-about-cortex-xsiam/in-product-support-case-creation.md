@@ -2,6 +2,9 @@
 description: >-
   Open a support ticket directly in Cortex XSIAM and record your console to
   capture your issues and have the ticket handled efficiently.
+tags:
+  - cortex-xsiam
+  - support
 ---
 
 # In-product support ticket creation

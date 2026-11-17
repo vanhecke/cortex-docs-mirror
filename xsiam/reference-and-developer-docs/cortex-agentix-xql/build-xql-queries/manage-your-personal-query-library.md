@@ -1,5 +1,7 @@
 ---
 description: Save and manage personal XQL queries in the Query Library in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage your query library

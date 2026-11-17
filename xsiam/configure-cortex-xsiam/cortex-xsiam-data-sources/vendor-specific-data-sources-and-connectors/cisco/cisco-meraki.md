@@ -1,5 +1,7 @@
 ---
 description: Use Cisco Meraki data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco Meraki

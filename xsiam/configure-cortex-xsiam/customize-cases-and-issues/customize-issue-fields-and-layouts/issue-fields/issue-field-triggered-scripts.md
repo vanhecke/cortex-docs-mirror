@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM field-change-triggered scripts to automate issue
   updates, validations, notifications, and workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue field-triggered scripts

@@ -1,5 +1,7 @@
 ---
 description: Configure the Qualys connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Qualys

@@ -2,6 +2,10 @@
 description: >-
   Run an on-demand Agentless disk scan of a single VM to get current findings
   without waiting for the next scheduled scan.
+tags:
+  - cortex-cloud
+  - cortex-cloud-runtime
+  - cortex-xsiam
 ---
 
 # Run an on-demand scan

@@ -1,5 +1,7 @@
 ---
 description: Configure the Snowflake data source and connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Snowflake

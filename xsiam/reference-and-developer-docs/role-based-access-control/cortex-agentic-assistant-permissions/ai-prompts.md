@@ -1,5 +1,7 @@
 ---
 description: Configure AI Prompts permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AI Prompts

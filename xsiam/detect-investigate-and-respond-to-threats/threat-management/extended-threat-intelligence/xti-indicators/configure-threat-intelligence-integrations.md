@@ -2,6 +2,8 @@
 description: >-
   Configure threat intelligence integrations to ingest and enrich XTI
   indicators.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure threat intelligence integrations

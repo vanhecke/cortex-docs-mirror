@@ -1,5 +1,7 @@
 ---
 description: Get started with Query Builder templates for guided queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Get started with Query Builder templates

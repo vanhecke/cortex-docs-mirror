@@ -2,6 +2,8 @@
 description: >-
   Configure Generic Collector permissions for Application Security in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Application Security - Generic Collector permissions

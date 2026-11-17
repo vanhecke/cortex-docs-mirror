@@ -2,6 +2,8 @@
 description: >-
   Control Cortex XDR agent upgrades and rollout rates in Cortex XSIAM, including
   automatic updates, schedules, and failure handling.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Agent upgrade and rollout control

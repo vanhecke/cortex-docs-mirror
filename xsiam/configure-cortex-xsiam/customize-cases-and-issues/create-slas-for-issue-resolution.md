@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM resolution SLA rules to set, track, and report case and
   issue resolution time goals and timers.
+tags:
+  - cortex-xsiam
 ---
 
 # Create SLAs for case and issue resolution

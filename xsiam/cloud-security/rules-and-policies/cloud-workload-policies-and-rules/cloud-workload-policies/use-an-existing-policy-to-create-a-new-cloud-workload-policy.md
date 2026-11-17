@@ -2,6 +2,8 @@
 description: >-
   Duplicate an existing Cortex XSIAM cloud workload policy to reuse and modify
   its conditions, scope, and actions.
+tags:
+  - cortex-xsiam
 ---
 
 # Use an existing policy to create a new cloud workload policy

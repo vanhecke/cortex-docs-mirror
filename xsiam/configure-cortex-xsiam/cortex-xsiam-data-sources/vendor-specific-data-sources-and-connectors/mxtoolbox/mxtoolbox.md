@@ -1,5 +1,7 @@
 ---
 description: Use MxToolBox data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MxToolBox

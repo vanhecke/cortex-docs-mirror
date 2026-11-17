@@ -1,5 +1,7 @@
 ---
 description: Use Uptycs event and security alert data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Uptycs

@@ -1,5 +1,7 @@
 ---
 description: Use Check Point FW1/VPN1 data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Check Point FW1/VPN1

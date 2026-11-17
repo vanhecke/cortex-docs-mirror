@@ -2,6 +2,8 @@
 description: >-
   Create legacy Cortex XSIAM Web and API Security exception rules for prevention
   modules on cloud workloads.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a legacy exception rule for cloud workloads

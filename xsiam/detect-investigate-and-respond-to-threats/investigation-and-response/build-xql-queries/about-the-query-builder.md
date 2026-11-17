@@ -2,6 +2,8 @@
 description: >-
   Understand how Query Builder supports XQL queries and data analysis in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # About the Query Builder

@@ -1,5 +1,7 @@
 ---
 description: Investigate the assets associated with an issue in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate an asset

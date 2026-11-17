@@ -1,5 +1,7 @@
 ---
 description: Configure the GraphQL connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # GraphQL

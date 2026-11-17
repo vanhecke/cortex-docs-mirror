@@ -1,5 +1,7 @@
 ---
 description: Configure the Zero Networks connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zero Networks

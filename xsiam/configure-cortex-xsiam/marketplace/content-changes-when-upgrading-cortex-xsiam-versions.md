@@ -2,6 +2,9 @@
 description: >-
   Understand Cortex XSIAM Marketplace content changes during Cortex XSIAM
   upgrades.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Content changes when upgrading Cortex XSIAM versions

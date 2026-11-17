@@ -2,6 +2,8 @@
 description: >-
   Investigate files, manage execution, and review analysis results in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate files

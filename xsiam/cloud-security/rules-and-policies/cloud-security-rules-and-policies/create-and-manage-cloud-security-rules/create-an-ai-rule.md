@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM AI rules to detect risks and misconfigurations across your
   AI ecosystem.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an AI rule

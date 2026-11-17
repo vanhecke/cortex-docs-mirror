@@ -2,6 +2,9 @@
 description: >-
   Authenticate Cortex XSIAM users using SAML 2.0 or Customer Support Portal
   (CSP).
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Set up authentication

@@ -1,5 +1,7 @@
 ---
 description: Collect Google Workspace data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs and data from Google Workspace

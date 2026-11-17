@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xsiam
+---
+
 # Streamline troubleshooting and support with the Help Center agent
 
 The Help Center agent is an AI-powered assistant that helps you troubleshoot issues across the entire Cortex product suite through natural language conversation. Grounded in official documentation, the agent queries your tenant to perform live diagnostics, checking platform health, security configurations, and integration workflows to deliver data-backed guidance and ֹֹstreamline your path to resolution.

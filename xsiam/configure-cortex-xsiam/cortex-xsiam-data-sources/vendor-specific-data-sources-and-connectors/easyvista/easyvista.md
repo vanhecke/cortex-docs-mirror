@@ -1,5 +1,7 @@
 ---
 description: Use EasyVista data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # EasyVista

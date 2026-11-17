@@ -1,5 +1,7 @@
 ---
 description: Use Akamai data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Akamai

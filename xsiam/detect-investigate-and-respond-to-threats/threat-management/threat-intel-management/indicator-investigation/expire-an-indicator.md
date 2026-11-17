@@ -1,5 +1,7 @@
 ---
 description: Expire indicators when they no longer require active monitoring or matching.
+tags:
+  - cortex-xsiam
 ---
 
 # Expire an indicator

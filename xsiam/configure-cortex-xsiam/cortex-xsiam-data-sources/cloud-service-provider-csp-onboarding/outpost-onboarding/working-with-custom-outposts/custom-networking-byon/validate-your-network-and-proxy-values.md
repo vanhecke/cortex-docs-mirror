@@ -3,6 +3,10 @@ description: >-
   For custom outposts with custom networking (BYON) deployed with Terraform:
   optionally review the network and proxy values in the Terraform bundle before
   you deploy.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # (Optional) Validate your network and proxy values

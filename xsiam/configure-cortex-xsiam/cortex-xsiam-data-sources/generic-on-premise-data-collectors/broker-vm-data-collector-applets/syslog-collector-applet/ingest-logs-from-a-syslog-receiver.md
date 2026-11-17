@@ -2,6 +2,8 @@
 description: >-
   To extend visibility, Cortex XSIAM can receive Syslog from additional vendors
   that use CEF or LEEF formatted over Syslog (TLS not supported).
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from a Syslog receiver

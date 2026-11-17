@@ -1,5 +1,7 @@
 ---
 description: Use AI to create Cortex XSIAM dashboard widgets from natural language prompts.
+tags:
+  - cortex-xsiam
 ---
 
 # Create widgets using AI

@@ -1,5 +1,7 @@
 ---
 description: Use Generic API Event Collector data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Generic API Event Collector

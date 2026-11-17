@@ -1,5 +1,7 @@
 ---
 description: Install Cortex CLI for security scans in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Installation workflows

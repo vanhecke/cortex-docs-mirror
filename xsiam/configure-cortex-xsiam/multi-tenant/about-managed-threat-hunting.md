@@ -2,6 +2,8 @@
 description: >-
   Learn about Cortex XSIAM Managed Threat Hunting, a 24/7 security service from
   Palo Alto Networks threat researchers and Unit 42 experts.
+tags:
+  - cortex-xsiam
 ---
 
 # About managed threat hunting

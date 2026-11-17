@@ -1,5 +1,7 @@
 ---
 description: Use Google Workspace Automation and Collection data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Google Workspace Automation and Collection

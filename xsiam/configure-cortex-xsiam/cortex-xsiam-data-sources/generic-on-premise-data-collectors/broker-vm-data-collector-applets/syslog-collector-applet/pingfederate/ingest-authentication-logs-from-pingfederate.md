@@ -1,5 +1,7 @@
 ---
 description: Ingest PingFederate authentication logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest authentication logs from PingFederate

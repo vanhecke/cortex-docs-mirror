@@ -2,6 +2,8 @@
 description: >-
   Use TrendAI data in Cortex XSIAM, including Trend Micro endpoint, cloud,
   email, and XDR integrations.
+tags:
+  - cortex-xsiam
 ---
 
 # TrendAI

@@ -1,5 +1,7 @@
 ---
 description: Configure the Automox connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Automox

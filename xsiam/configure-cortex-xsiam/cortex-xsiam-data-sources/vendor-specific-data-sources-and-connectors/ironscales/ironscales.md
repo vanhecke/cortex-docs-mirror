@@ -1,5 +1,7 @@
 ---
 description: Use Ironscales data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ironscales

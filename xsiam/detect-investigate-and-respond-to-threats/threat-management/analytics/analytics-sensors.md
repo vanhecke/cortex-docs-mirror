@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM Analytics sensors that collect telemetry for behavioral
   baselines and anomaly detection.
+tags:
+  - cortex-xsiam
 ---
 
 # Analytics sensors

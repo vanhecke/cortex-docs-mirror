@@ -1,5 +1,7 @@
 ---
 description: Learn about cloud security policies in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud security policies

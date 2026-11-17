@@ -1,5 +1,7 @@
 ---
 description: Configure the Cyber Triage connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cyber Triage

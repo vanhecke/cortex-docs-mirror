@@ -1,5 +1,7 @@
 ---
 description: Learn how to use XQL to query and investigate data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XSIAM XQL

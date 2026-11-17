@@ -1,5 +1,7 @@
 ---
 description: Use SMIME Messaging data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SMIME Messaging

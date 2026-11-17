@@ -1,5 +1,7 @@
 ---
 description: Configure Docker images securely for Cortex XSIAM engine deployments.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure Docker images

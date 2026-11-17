@@ -1,5 +1,7 @@
 ---
 description: Use Whois domain enrichment data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Whois

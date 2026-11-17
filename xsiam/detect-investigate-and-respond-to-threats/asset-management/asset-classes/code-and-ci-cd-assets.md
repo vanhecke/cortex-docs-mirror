@@ -1,5 +1,7 @@
 ---
 description: View code and supply chain security assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Code and Supply Chain Security assets

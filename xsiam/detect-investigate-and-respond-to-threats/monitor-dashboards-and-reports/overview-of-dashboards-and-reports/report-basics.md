@@ -2,6 +2,8 @@
 description: >-
   Learn Cortex XSIAM report concepts, including report templates, scheduling,
   and data presentation.
+tags:
+  - cortex-xsiam
 ---
 
 # Report basics

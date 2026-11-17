@@ -1,5 +1,7 @@
 ---
 description: Configure the Fortra connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fortra

@@ -1,5 +1,7 @@
 ---
 description: Configure the Gemini Enterprise connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Gemini Enterprise

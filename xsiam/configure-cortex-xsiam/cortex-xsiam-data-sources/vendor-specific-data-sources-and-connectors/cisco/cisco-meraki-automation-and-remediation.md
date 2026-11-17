@@ -1,5 +1,7 @@
 ---
 description: Use Cisco Meraki Automation and Remediation data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco Meraki Automation and Remediation

@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM helps you analyze, investigate, and resolve security
   cases.
+tags:
+  - cortex-xsiam
 ---
 
 # Analyze and resolve cases

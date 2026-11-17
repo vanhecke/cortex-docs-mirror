@@ -1,5 +1,7 @@
 ---
 description: Configure the LevelBlue connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # LevelBlue

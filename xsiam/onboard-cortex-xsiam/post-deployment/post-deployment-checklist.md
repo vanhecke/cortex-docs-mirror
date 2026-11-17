@@ -2,6 +2,9 @@
 description: >-
   Use this Cortex XSIAM post-deployment checklist for health checks,
   automations, case triage, XDR agent rollout, and integrations.
+tags:
+  - cortex-xsiam
+  - onboarding
 ---
 
 # Cortex XSIAM post-deployment checklist

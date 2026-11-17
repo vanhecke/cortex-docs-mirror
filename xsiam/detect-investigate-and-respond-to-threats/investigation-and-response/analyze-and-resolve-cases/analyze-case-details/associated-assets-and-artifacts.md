@@ -1,5 +1,7 @@
 ---
 description: Investigate Cortex XSIAM assets and artifacts associated with a case.
+tags:
+  - cortex-xsiam
 ---
 
 # Associated assets and artifacts

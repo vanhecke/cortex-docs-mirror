@@ -2,6 +2,8 @@
 description: >-
   List of Amazon Web Services (AWS) permissions for use during Cortex XSIAM
   onboarding to enable continuous monitoring in your cloud environment.
+tags:
+  - cortex-xsiam
 ---
 
 # Amazon Web Services (AWS) provider permissions

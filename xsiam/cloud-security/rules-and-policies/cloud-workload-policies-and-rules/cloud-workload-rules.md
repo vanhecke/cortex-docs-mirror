@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM cloud workload rules to define detection criteria for
   security violations and policy enforcement.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud workload rules

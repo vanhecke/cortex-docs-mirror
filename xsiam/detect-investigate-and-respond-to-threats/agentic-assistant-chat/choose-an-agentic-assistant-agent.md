@@ -1,5 +1,7 @@
 ---
 description: Choose a system or custom agent for your chat in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Choose an Agentic Assistant agent

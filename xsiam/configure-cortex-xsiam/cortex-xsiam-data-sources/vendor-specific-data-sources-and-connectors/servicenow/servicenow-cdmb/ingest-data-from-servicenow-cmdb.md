@@ -1,5 +1,7 @@
 ---
 description: Ingest ServiceNow CMDB data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest data from ServiceNow CMDB

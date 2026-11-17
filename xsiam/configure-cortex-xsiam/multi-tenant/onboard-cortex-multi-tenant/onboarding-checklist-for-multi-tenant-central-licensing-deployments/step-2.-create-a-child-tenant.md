@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM child tenants in Cortex Gateway and allocate licensed
   employee, storage, and add-on resources.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a child tenant

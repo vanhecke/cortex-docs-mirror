@@ -1,5 +1,7 @@
 ---
 description: Manage actions that extend Cortex XSIAM Agentic Assistant capabilities.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage actions

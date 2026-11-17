@@ -2,6 +2,8 @@
 description: >-
   Query XTI indicators, threat objects, and their relationships using Cortex
   Query Language.
+tags:
+  - cortex-xsiam
 ---
 
 # Threat intel investigation through XQL

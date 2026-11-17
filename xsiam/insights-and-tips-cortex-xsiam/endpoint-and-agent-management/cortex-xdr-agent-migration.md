@@ -2,6 +2,8 @@
 description: >-
   Plan a phased migration to the Cortex XDR agent in Cortex XSIAM, including
   compatibility checks, rollout, validation, and rollback.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Agent migration

@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM case timers and custom SLAs to track KPIs, response-time
   goals, case milestones, and SLA compliance.
+tags:
+  - cortex-xsiam
 ---
 
 # Create additional case timers and SLAs

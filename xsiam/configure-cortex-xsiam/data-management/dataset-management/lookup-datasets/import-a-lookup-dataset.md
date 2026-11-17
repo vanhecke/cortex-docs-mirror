@@ -1,5 +1,8 @@
 ---
 description: Import a lookup dataset into Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Import a lookup dataset

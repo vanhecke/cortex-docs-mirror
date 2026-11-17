@@ -1,5 +1,7 @@
 ---
 description: Investigate host activity, risk scores, and related issues in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate a host

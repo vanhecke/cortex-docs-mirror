@@ -1,5 +1,7 @@
 ---
 description: Use Federated Search to query supported external data sources in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Federated Search
@@ -20,9 +22,9 @@ Modern enterprises store massive volumes of data across multiple cloud providers
 
 The main use cases for Federated Search include:
 
-* Incident Investigation: Querying events that occurred a long time ago, where the data might not have been ingested into Cortex XSIAM.
+* Incident investigation: Querying events that occurred a long time ago, where the data might not have been ingested into Cortex XSIAM.
 * Compliance audits: Accessing historical data needed for audits without the need for extensive ingestion.
-* Long-Term data storage: Providing an integrated solution for retaining data for many years.
+* Long-term data storage: Providing an integrated solution for retaining data for many years.
 * Data linking: Joining external datasets with ingested datasets for comprehensive and unified data analysis.
 
 You can keep non-critical, high-volume data types in their native storage locations while preserving the ability to query this data using Cortex Query Language (XQL). This ensures that visibility is gained into a broader spectrum of data while maintaining the core value proposition of deep analytics on ingested data.
@@ -37,7 +39,7 @@ Federated search queries consume compute units, which are calculated according t
 
 Federated Search supports the following configurations.
 
-<table><thead><tr><th width="210">PROPERTY</th><th>CONFIGURATION</th></tr></thead><tbody><tr><td>Storage solutions</td><td>Amazon Web Services (AWS) S3<br>Google Cloud Storage (GCS)<br>Azure Blob Storage</td></tr><tr><td>Formats</td><td>CSV<br>Parquet<br>JSONL<br><br><strong>NOTE:</strong><br>For optimal results, we recommend the Parquet format. Federated Search supports certain use cases of gzip compressed files. For additional information, please contact your support agent.</td></tr><tr><td>Partitioning/File Structure</td><td>Your data must be partitioned and must follow the Hive partitioning format, which uses key-value pairs. Partitions must be named in the yyyy-mm-dd format (for example, ds=2023-07-07).</td></tr><tr><td>Supported Regions</td><td><strong>AWS:</strong> us-east-1, us-west-2, ap-northeast-2, ap-southeast-2, eu-west-1, eu-central-1<br><br><strong>GCS:</strong> africa-south1, asia-east1, asia-east2, asia-northeast1, asia-northeast2, asia-northeast3, asia-south1, asia-south2, asia-southeast1, asia-southeast2, australia-southeast1, australia-southeast2, europe-central2, europe-north1, europe-north2, europe-southwest1, europe-west1, europe-west10, europe-west12, europe-west2, europe-west3, europe-west4, europe-west5, europe-west8, europe-west9, me-central1, me-central2, me-west1, northamerica-northeast1, northamerica-northeast2, northamerica-south1, southamerica-east1, southamerica-west1, us-central1, us-east1, us-east4, us-east5, us-south1, us-west1, us-west2, us-west3, us-west4<br><br><strong>Azure Blob Storage:</strong> eastus2<br><br><strong>NOTE:</strong><br>The list of supported regions may change in the future.</td></tr></tbody></table>
+<table><thead><tr><th width="210">PROPERTY</th><th>CONFIGURATION</th></tr></thead><tbody><tr><td>Storage solutions</td><td>Amazon Web Services (AWS) S3<br>Google Cloud Storage (GCS)<br>Azure Blob Storage</td></tr><tr><td>Formats</td><td>CSV<br>Parquet<br>JSONL<br>GZIP<br><br><strong>NOTE:</strong><br>For optimal results, we recommend the Parquet format. Federated Search supports certain use cases of gzip compressed files. For additional information, please contact your support agent.</td></tr><tr><td>Partitioning/File Structure</td><td>Your data must be partitioned and must follow the Hive partitioning format, which uses key-value pairs. Partitions must be named in the yyyy-mm-dd format (for example, ds=2023-07-07).</td></tr><tr><td>Supported Regions</td><td><strong>AWS:</strong> us-east-1, us-west-2, ap-northeast-2, ap-southeast-2, eu-west-1, eu-central-1<br><br><strong>GCS:</strong> africa-south1, asia-east1, asia-east2, asia-northeast1, asia-northeast2, asia-northeast3, asia-south1, asia-south2, asia-southeast1, asia-southeast2, australia-southeast1, australia-southeast2, europe-central2, europe-north1, europe-north2, europe-southwest1, europe-west1, europe-west10, europe-west12, europe-west2, europe-west3, europe-west4, europe-west5, europe-west8, europe-west9, me-central1, me-central2, me-west1, northamerica-northeast1, northamerica-northeast2, northamerica-south1, southamerica-east1, southamerica-west1, us-central1, us-east1, us-east4, us-east5, us-south1, us-west1, us-west2, us-west3, us-west4<br><br><strong>Azure Blob Storage:</strong> eastus2<br><br><strong>NOTE:</strong><br>The list of supported regions may change in the future.</td></tr></tbody></table>
 
 ### Limitations
 

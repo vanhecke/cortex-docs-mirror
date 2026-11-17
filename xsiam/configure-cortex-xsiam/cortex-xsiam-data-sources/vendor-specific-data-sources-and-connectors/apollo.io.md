@@ -1,5 +1,7 @@
 ---
 description: Configure the Apollo.io connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Apollo.io

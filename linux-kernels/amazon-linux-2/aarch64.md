@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Amazon Linux 2 \[aarch64]
 
 Cortex XDR agent supported kernel module versions for Amazon Linux 2 on aarch64, by OS version.

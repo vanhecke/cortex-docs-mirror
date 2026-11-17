@@ -2,6 +2,8 @@
 description: >-
   Use the XSIAM Command Center to monitor Cortex XSIAM security operations and
   key metrics.
+tags:
+  - cortex-xsiam
 ---
 
 # XSIAM Command Center

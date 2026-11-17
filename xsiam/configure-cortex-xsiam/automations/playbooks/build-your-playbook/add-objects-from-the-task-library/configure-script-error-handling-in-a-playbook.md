@@ -2,6 +2,8 @@
 description: >-
   Configure script error handling in Cortex XSIAM playbooks to manage task
   failures.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure script error handling in a playbook

@@ -1,5 +1,7 @@
 ---
 description: Install an XDR Collector on Windows for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Install the XDR Collector installation package for Windows

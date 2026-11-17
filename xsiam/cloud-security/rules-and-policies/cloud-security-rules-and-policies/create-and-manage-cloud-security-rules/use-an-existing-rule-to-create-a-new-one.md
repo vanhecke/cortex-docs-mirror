@@ -2,6 +2,8 @@
 description: >-
   Duplicate an existing cloud security rule in Cortex XSIAM and customize it for
   your needs.
+tags:
+  - cortex-xsiam
 ---
 
 # Use an existing rule to create a new one

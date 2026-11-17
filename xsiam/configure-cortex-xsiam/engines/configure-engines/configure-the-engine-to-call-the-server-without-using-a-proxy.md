@@ -1,5 +1,7 @@
 ---
 description: Configure a Cortex XSIAM engine to connect directly without a proxy.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure the engine to call the server without using a proxy

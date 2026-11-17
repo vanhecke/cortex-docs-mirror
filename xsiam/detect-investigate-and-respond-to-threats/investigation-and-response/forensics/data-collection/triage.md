@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM triage collections for in-depth forensic analysis of specific
   endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Triage

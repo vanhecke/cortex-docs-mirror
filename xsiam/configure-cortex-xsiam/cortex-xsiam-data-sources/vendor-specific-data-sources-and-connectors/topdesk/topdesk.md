@@ -1,5 +1,7 @@
 ---
 description: Use TOPdesk data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # TOPdesk

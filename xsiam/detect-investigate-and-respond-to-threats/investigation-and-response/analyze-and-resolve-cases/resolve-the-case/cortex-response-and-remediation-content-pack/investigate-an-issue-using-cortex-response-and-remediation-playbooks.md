@@ -1,5 +1,7 @@
 ---
 description: Investigate Cortex XSIAM issues using Response and Remediation playbooks.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate an issue using Cortex Response and Remediation playbooks

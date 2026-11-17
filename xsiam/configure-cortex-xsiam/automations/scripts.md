@@ -1,5 +1,7 @@
 ---
 description: Create and manage Cortex XSIAM scripts for automation and response workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Scripts

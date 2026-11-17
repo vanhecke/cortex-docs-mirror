@@ -1,5 +1,7 @@
 ---
 description: Configure the Cuckoo Sandbox connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cuckoo Sandbox

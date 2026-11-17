@@ -2,6 +2,9 @@
 description: >-
   Use Cortex XSIAM Attack Surface Testing to validate external asset exposure
   and detection coverage.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Attack Surface Testing

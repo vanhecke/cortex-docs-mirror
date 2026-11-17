@@ -2,6 +2,8 @@
 description: >-
   Learn how Threat Intel Management centralizes indicators, enrichment, and
   investigation workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # What is Threat Intel Management?

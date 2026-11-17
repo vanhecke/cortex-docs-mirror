@@ -1,5 +1,7 @@
 ---
 description: Configure the RTIR connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # RTIR

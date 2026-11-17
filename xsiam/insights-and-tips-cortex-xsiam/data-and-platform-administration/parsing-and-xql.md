@@ -2,6 +2,8 @@
 description: >-
   Learn how to create Cortex XSIAM parsing rules and use XQL to transform,
   filter, aggregate, combine, and schedule log data queries.
+tags:
+  - cortex-xsiam
 ---
 
 # Parsing and XQL

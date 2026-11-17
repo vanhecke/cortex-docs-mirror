@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM Managed Threat Hunting provides 24/7 proactive hunting with
   threat and impact reports.
+tags:
+  - cortex-xsiam
 ---
 
 # Managed threat hunting

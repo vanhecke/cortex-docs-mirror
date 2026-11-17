@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM device control policies for USB, Bluetooth, printers,
   and peripheral access on endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Device control

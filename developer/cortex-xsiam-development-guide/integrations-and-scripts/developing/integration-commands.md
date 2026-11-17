@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM integration command design, arguments, and outputs.
+tags:
+  - cortex-xsiam
 ---
 
 # Integration commands

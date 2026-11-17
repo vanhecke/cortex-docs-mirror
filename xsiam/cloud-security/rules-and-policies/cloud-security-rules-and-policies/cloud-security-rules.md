@@ -1,5 +1,7 @@
 ---
 description: Learn about out-of-the-box and custom cloud security rules in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud security rules

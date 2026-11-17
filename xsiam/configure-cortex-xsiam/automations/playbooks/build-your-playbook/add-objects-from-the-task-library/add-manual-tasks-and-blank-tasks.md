@@ -1,5 +1,7 @@
 ---
 description: Add manual and blank tasks to Cortex XSIAM playbooks.
+tags:
+  - cortex-xsiam
 ---
 
 # Add manual tasks and blank tasks

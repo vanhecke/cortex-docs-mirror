@@ -2,6 +2,8 @@
 description: >-
   Create legacy queries across all supported security data entities in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Query across all entities

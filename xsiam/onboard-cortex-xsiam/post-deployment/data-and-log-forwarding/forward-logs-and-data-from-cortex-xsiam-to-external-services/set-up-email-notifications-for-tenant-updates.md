@@ -2,6 +2,9 @@
 description: >-
   Set up Cortex XSIAM email notifications for tenant upgrades, hotfixes,
   downtime warnings, and Management Audit Log events.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Set up email notifications for tenant updates

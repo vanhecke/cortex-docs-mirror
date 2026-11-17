@@ -1,5 +1,7 @@
 ---
 description: Apply Cortex XSIAM profiles to endpoints using targeted policy rules.
+tags:
+  - cortex-xsiam
 ---
 
 # Apply profiles to endpoints

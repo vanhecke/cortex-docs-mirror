@@ -1,5 +1,8 @@
 ---
 description: Deploy a Cortex XSIAM Broker VM on Microsoft Azure.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Set up Broker VM on Microsoft Azure

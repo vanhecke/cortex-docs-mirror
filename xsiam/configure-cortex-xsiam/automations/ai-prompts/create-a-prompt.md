@@ -2,6 +2,8 @@
 description: >-
   Create AI prompts for agents, playbooks, and automation workflows in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a prompt

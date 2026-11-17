@@ -2,6 +2,8 @@
 description: >-
   Set up Cortex XSIAM serverless function protection with restriction profiles,
   policy rules, and agent packages.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up serverless function protection

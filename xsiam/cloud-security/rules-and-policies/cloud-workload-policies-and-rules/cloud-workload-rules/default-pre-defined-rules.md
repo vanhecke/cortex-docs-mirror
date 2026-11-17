@@ -2,6 +2,8 @@
 description: >-
   Review Cortex XSIAM predefined cloud workload rules that detect risks, prevent
   violations, and create issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Default (pre-defined) rules

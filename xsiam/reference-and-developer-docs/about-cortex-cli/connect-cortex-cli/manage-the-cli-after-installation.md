@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex CLI installations and updates for security scans in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage the CLI after installation

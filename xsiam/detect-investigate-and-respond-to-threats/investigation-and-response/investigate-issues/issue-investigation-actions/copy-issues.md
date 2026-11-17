@@ -1,5 +1,7 @@
 ---
 description: Copy issue details, rows, or URLs for sharing and analysis in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Copy issues

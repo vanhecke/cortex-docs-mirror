@@ -2,6 +2,8 @@
 description: >-
   In Cortex XSIAM, develop and test content in a remote repository before
   publishing it to production.
+tags:
+  - cortex-xsiam
 ---
 
 # Remote repository management

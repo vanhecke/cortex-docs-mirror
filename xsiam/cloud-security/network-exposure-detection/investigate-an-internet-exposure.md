@@ -2,6 +2,8 @@
 description: >-
   Investigate internet-exposed cloud assets in Cortex XSIAM using Issues and
   Graph Search to prioritize and remediate risk.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate an internet exposure

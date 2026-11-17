@@ -1,5 +1,7 @@
 ---
 description: Use Keeper Security data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Keeper Security

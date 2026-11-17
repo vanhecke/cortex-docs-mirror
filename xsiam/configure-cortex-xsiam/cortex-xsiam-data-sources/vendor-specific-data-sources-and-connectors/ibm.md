@@ -1,5 +1,7 @@
 ---
 description: Configure the IBM connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # IBM

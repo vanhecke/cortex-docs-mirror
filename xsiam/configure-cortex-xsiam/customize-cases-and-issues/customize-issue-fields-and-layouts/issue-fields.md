@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM system and custom issue fields for mapping, correlation
   rules, issue layouts, and investigations.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage Cortex XSIAM issue fields

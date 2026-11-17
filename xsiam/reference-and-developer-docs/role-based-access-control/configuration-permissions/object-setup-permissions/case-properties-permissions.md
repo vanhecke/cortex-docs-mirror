@@ -2,6 +2,8 @@
 description: >-
   Configure access to case domains, custom statuses, and resolution statuses in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Case Properties permissions

@@ -2,6 +2,8 @@
 description: >-
   View Cloud Security Posture Rules in Cortex XSIAM to detect SaaS application
   risks.
+tags:
+  - cortex-xsiam
 ---
 
 # Detection Rules

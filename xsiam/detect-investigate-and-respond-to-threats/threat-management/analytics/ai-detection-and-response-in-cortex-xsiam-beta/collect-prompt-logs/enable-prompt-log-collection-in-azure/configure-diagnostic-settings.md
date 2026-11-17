@@ -2,6 +2,8 @@
 description: >-
   Configure Azure diagnostic settings for Cortex XSIAM prompt log collection and
   AI Detection & Response.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure diagnostic settings

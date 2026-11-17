@@ -1,5 +1,7 @@
 ---
 description: Configure the CircleCI connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CircleCI

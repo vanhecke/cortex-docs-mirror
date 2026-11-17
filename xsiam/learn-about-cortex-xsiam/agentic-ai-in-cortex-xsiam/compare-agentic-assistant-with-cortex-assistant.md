@@ -2,6 +2,11 @@
 description: >-
   Feature comparison between Cortex Agentic Assistant and Cortex Assistant in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - agentic-ai
+  - licensing
+  - onboarding
 ---
 
 # Compare Agentic Assistant with Cortex Assistant

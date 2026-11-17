@@ -1,5 +1,7 @@
 ---
 description: Use Fortinet data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fortinet

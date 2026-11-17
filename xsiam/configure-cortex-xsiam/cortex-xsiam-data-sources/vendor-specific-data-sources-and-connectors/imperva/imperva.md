@@ -1,5 +1,7 @@
 ---
 description: Use Imperva data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Imperva

@@ -1,5 +1,7 @@
 ---
 description: Configure the Slack connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Slack

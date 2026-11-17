@@ -1,5 +1,7 @@
 ---
 description: View the Cribl catalog for the supported collectors.
+tags:
+  - cortex-xsiam
 ---
 
 # Data source UUIDs

@@ -1,5 +1,7 @@
 ---
 description: Export threat indicators for use in external systems and workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Export indicators

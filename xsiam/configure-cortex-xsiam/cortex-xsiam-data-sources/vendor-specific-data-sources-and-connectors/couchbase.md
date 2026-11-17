@@ -1,5 +1,7 @@
 ---
 description: Configure the Couchbase connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Couchbase

@@ -1,5 +1,7 @@
 ---
 description: Configure Podman container storage for Cortex XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Change the Container storage

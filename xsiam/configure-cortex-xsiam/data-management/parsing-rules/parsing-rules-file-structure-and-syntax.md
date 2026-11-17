@@ -1,5 +1,8 @@
 ---
 description: Learn Cortex XSIAM Parsing Rules file structure and XQLp syntax.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Parsing Rules file structure and syntax

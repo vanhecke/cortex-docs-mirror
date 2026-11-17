@@ -1,5 +1,7 @@
 ---
 description: Use Fortra data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fortra

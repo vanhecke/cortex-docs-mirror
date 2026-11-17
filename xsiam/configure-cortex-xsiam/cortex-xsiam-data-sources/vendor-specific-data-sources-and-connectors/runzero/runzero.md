@@ -1,5 +1,7 @@
 ---
 description: Use runZero data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # runZero

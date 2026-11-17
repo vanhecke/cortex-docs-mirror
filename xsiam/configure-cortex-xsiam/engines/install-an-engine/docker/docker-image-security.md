@@ -1,5 +1,7 @@
 ---
 description: Secure and harden Docker images and containers used by Cortex XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Docker image security

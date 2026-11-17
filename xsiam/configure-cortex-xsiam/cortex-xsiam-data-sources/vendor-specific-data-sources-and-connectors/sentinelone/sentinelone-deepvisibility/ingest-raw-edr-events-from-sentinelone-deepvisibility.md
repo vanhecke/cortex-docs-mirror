@@ -1,5 +1,7 @@
 ---
 description: Ingest SentinelOne DeepVisibility raw EDR events into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest raw EDR events from SentinelOne DeepVisibility

@@ -1,5 +1,8 @@
 ---
 description: View and investigate website assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Website assets

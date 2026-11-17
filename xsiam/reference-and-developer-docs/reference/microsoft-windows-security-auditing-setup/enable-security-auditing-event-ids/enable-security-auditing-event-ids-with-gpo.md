@@ -2,6 +2,8 @@
 description: >-
   Use Group Policy to enable Windows security auditing event IDs for Cortex
   XSIAM data collection.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable security auditing event IDs with GPO

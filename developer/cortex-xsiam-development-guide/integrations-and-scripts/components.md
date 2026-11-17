@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM integration and script components, metadata, and file
   requirements.
+tags:
+  - cortex-xsiam
 ---
 
 # Components

@@ -2,6 +2,8 @@
 description: >-
   Connect Cortex XSIAM with ITSM, collaboration, enrichment, and custom tools to
   automate security workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # ITSM and collaboration integrations

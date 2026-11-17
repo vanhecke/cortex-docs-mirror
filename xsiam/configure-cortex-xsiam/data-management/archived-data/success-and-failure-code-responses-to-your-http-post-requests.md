@@ -1,5 +1,8 @@
 ---
 description: Interpret HTTP POST responses when importing Cortex XSIAM archived data.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Success and failure code responses to your HTTP POST requests

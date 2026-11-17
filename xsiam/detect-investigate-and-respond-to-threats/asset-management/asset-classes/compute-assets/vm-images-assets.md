@@ -1,5 +1,7 @@
 ---
 description: View and investigate virtual machine image assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # VM images assets

@@ -1,5 +1,7 @@
 ---
 description: Learn how to build XQL queries with Query Builder in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # How to build XQL queries

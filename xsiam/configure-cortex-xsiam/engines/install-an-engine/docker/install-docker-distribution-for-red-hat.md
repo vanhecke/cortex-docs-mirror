@@ -2,6 +2,8 @@
 description: >-
   Install Docker and configure SELinux on Red Hat servers for Cortex XSIAM
   engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Install Docker distribution for Red Hat

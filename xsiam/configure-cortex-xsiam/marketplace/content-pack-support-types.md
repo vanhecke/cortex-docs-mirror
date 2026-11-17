@@ -1,5 +1,8 @@
 ---
 description: Understand Cortex XSIAM Marketplace content pack support types and ownership.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Content Pack Support Types

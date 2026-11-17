@@ -1,5 +1,7 @@
 ---
 description: Manage RBAC and SBAC for Cloud Identity Security in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage RBAC and SBAC in Cloud Identity Security

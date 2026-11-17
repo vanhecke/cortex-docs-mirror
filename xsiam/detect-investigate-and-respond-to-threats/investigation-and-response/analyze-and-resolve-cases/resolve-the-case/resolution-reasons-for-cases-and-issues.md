@@ -1,5 +1,7 @@
 ---
 description: Select resolution reasons when closing cases and issues in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Resolution reasons for cases and issues

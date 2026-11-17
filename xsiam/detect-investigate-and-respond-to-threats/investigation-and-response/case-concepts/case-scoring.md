@@ -1,5 +1,7 @@
 ---
 description: Learn how Cortex XSIAM scores cases using rules, SmartScore, and manual input.
+tags:
+  - cortex-xsiam
 ---
 
 # Case scoring

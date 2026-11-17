@@ -1,5 +1,7 @@
 ---
 description: Use Apache data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Apache

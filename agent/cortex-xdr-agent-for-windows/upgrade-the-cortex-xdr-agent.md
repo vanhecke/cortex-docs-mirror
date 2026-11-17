@@ -1,5 +1,8 @@
 ---
 description: How to upgrade the Cortex XDR agent on Windows endpoints.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Upgrade the Cortex XDR Agent

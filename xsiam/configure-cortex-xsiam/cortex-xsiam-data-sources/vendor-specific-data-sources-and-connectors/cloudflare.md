@@ -1,5 +1,7 @@
 ---
 description: Configure the Cloudflare connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloudflare

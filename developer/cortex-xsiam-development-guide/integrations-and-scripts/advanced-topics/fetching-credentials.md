@@ -2,6 +2,8 @@
 description: >-
   Integrate with third-party credential vaults for Cortex XSIAM to authenticate
   with integrations.
+tags:
+  - cortex-xsiam
 ---
 
 # Fetching credentials

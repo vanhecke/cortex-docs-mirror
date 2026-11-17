@@ -2,6 +2,8 @@
 description: >-
   Manage and navigate your past chats with the Cortex Agentic Assistant in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage chat history

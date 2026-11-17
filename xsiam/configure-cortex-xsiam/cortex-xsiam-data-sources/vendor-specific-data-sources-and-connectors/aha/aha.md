@@ -1,5 +1,7 @@
 ---
 description: Use Aha! data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Aha!

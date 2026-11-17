@@ -1,5 +1,7 @@
 ---
 description: Learn how Graph Search connects assets, findings, and context in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # What is Graph Search?

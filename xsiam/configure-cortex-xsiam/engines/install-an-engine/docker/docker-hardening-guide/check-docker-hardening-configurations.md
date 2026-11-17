@@ -1,5 +1,7 @@
 ---
 description: Verify Docker hardening settings for secure Cortex XSIAM engine deployments.
+tags:
+  - cortex-xsiam
 ---
 
 # Check Docker hardening configurations

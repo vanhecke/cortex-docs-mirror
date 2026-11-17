@@ -1,5 +1,7 @@
 ---
 description: Manage the GitLab Container Registry connector in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage a GitLab Container Registry connector

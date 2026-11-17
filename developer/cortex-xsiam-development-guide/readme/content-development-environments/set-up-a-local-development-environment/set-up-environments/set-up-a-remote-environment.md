@@ -2,6 +2,8 @@
 description: >-
   Set up a remote development environment using VS Code Dev Containers, Docker,
   and WSL.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up a remote environment

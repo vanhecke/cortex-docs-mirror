@@ -1,5 +1,7 @@
 ---
 description: Create and manage Cortex XSIAM AI prompts for agents and playbook tasks.
+tags:
+  - cortex-xsiam
 ---
 
 # AI Prompts

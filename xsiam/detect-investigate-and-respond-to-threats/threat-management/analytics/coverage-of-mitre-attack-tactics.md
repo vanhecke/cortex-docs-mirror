@@ -2,6 +2,8 @@
 description: >-
   Review Cortex XSIAM Analytics coverage of MITRE ATT&CK tactics to understand
   detection visibility.
+tags:
+  - cortex-xsiam
 ---
 
 # Coverage of MITRE Attack tactics

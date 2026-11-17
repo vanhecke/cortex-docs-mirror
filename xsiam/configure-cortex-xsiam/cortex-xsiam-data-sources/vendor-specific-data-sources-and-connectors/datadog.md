@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xsiam
+---
+
 # DataDog
 
 Here are the articles in this section:

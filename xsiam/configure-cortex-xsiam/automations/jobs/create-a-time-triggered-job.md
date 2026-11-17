@@ -1,5 +1,7 @@
 ---
 description: Schedule a Cortex XSIAM playbook job to run at a specific time.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a time-triggered job

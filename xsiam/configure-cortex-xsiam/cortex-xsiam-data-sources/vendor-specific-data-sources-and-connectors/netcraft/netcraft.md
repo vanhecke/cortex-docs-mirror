@@ -1,5 +1,7 @@
 ---
 description: Use Netcraft data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Netcraft

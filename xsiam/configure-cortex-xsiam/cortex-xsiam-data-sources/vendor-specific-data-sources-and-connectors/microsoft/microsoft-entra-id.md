@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Entra ID data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Entra ID

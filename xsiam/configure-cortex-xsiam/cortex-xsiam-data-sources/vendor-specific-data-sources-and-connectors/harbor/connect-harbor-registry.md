@@ -1,5 +1,7 @@
 ---
 description: Connect a Harbor registry to Cortex XSIAM for container image scanning.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect Harbor registry

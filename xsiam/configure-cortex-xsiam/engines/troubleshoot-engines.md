@@ -2,6 +2,8 @@
 description: >-
   Troubleshoot Cortex XSIAM engine issues by reviewing logs, errors, and
   connectivity.
+tags:
+  - cortex-xsiam
 ---
 
 # Troubleshoot engines

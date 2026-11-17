@@ -1,5 +1,7 @@
 ---
 description: View compute assets across your environment in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Compute assets

@@ -2,6 +2,8 @@
 description: >-
   Disable Cortex XSIAM issue exception rules to stop creating exceptions for
   matching issues. Disabled rules cannot be re-enabled.
+tags:
+  - cortex-xsiam
 ---
 
 # Disable issue exception rules

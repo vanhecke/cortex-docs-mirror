@@ -1,5 +1,7 @@
 ---
 description: Configure the SailPoint connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SailPoint

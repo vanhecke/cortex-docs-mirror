@@ -1,5 +1,8 @@
 ---
 description: Configure a high availability Broker VM cluster for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Configure High Availability Cluster
@@ -98,21 +101,15 @@ You can configure whether the rolling upgrades are performed at any time during 
 
 Once configured, the rolling upgrades are only performed when the cluster STATUS is Healthy. An automatic upgrade is performed in the following order:
 
-<details>
-
-<summary>Read more...</summary>
-
 1. Standby nodes are upgraded one by one.
 2. The Primary node is switched over to one of the upgraded standby nodes.
 3. The previous Primary node, now a standby node, is upgraded.
 
-</details>
-
 ### Task 4. Save your changes
 
-Click Save.
+Click **Save**.
 
-The cluster is now listed in the Clusters tab of the Broker VMs page, whose output differs depending on how the cluster was created:
+The cluster is now listed in the **Clusters** tab of the **Broker VMs** page, whose output differs depending on how the cluster was created:
 
 {% columns %}
 {% column %}

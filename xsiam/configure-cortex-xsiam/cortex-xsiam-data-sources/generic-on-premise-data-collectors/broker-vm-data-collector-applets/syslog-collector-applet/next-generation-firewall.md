@@ -1,5 +1,7 @@
 ---
 description: Ingest next-generation firewall data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Next Generation Firewall

@@ -2,6 +2,8 @@
 description: >-
   Configure third-party tool permissions for Application Security in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Application Security - 3rd Party tools permissions

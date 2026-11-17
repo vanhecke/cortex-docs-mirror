@@ -3,6 +3,8 @@ description: >-
   Understand Cortex XDR agent resource usage, minimum system requirements,
   performance factors, and troubleshooting steps for Windows, macOS, and Linux
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Agent resource usage

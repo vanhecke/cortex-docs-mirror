@@ -3,6 +3,10 @@ description: >-
   Learn how to configure cross-account AWS KMS key permissions for Cortex
   Control Tower BYOB log collection. Step-by-step guide to updating KMS key
   policies.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Grant cross-account KMS key access for Control Tower BYOB log collection

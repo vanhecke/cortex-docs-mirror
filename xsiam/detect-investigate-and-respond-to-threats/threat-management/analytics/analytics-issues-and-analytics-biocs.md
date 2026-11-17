@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM Analytics issues and BIOCs identify anomalous activity
   for investigation.
+tags:
+  - cortex-xsiam
 ---
 
 # Analytics issues and Analytics BIOCs

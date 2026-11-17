@@ -2,6 +2,9 @@
 description: >-
   Learn more about the default retention periods for all Cortex XSIAM licenses
   and the available retention add-ons.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Data retention

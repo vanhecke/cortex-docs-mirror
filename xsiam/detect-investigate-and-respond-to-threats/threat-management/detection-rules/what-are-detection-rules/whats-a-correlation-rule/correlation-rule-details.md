@@ -2,6 +2,8 @@
 description: >-
   Review Cortex XSIAM correlation rule settings, query logic, and issue
   generation.
+tags:
+  - cortex-xsiam
 ---
 
 # Correlation rule details

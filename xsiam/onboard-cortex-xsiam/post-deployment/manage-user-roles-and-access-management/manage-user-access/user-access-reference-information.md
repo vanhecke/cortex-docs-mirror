@@ -2,6 +2,9 @@
 description: >-
   Reference Cortex XSIAM Users page fields for user types, direct roles, groups,
   group roles, and granular access scopes.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # User access reference information

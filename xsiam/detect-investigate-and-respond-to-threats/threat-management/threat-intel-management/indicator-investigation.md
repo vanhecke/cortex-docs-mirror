@@ -2,6 +2,8 @@
 description: >-
   Investigate indicators using verdicts, enrichment, relationships, expiration,
   and exclusions.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator investigation

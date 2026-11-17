@@ -1,5 +1,7 @@
 ---
 description: View selected finding details and investigation context in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Findings card

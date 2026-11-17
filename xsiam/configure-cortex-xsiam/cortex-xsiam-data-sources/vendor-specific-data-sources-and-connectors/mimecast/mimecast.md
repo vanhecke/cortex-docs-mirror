@@ -1,5 +1,7 @@
 ---
 description: Use Mimecast data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Mimecast

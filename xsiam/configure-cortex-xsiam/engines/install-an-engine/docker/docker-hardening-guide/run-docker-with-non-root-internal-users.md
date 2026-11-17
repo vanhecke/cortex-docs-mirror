@@ -2,6 +2,8 @@
 description: >-
   Run Docker with non-root internal users to strengthen Cortex XSIAM engine
   security.
+tags:
+  - cortex-xsiam
 ---
 
 # Run Docker with non-root internal users

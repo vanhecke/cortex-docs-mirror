@@ -2,6 +2,8 @@
 description: >-
   Automate Cortex XSIAM Advanced Email Security remediation workflows for
   detected email threats.
+tags:
+  - cortex-xsiam
 ---
 
 # Automate remediation for the Cortex Advanced Email Security module

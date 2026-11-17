@@ -1,5 +1,8 @@
 ---
 description: Configure generic on-premise data collectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Generic on-premise data collectors

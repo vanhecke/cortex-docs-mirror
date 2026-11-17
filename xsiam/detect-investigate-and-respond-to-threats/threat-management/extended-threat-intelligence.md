@@ -2,6 +2,8 @@
 description: >-
   Research threats, investigate indicators, and apply intelligence across Cortex
   XSIAM workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Extended Threat Intelligence

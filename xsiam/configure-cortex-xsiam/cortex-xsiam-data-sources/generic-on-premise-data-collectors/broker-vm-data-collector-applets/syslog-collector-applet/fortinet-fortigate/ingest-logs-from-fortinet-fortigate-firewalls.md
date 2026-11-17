@@ -1,5 +1,7 @@
 ---
 description: Ingest Fortinet FortiGate logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Fortinet Fortigate firewalls

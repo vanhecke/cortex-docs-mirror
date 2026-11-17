@@ -2,6 +2,8 @@
 description: >-
   Temporarily disable Cortex XDR agent protections in Cortex XSIAM for
   troubleshooting, using exceptions, policy changes, or Cytool.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Agent temporarily disable protection

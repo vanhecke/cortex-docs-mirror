@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Oracle Linux \[aarch64]
 
 Cortex XDR agent supported kernel module versions for Oracle Linux on aarch64, by OS version.

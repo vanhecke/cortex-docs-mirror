@@ -1,5 +1,7 @@
 ---
 description: Use Azure Services data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Azure Services

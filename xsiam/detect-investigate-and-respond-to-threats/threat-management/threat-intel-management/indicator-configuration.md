@@ -2,6 +2,8 @@
 description: >-
   Configure feeds, indicator types, fields, extraction, enrichment, and
   indicator rules.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator configuration

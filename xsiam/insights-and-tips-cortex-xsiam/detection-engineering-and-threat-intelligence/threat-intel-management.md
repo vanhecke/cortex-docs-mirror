@@ -2,6 +2,8 @@
 description: >-
   Learn how to manage threat intelligence feeds, indicators, verdicts, and
   sharing in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Threat intel management

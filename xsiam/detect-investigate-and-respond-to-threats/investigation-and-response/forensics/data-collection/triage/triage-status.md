@@ -2,6 +2,8 @@
 description: >-
   Track Cortex XSIAM triage collection and ingestion status for endpoint
   artifacts.
+tags:
+  - cortex-xsiam
 ---
 
 # Triage status

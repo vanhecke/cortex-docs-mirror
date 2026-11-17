@@ -1,5 +1,7 @@
 ---
 description: Manage personal and system agents in Cortex XSIAM Agentic Assistant.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage agents

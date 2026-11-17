@@ -1,5 +1,7 @@
 ---
 description: Ingest Check Point firewall data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Check Point FW1 VPN1

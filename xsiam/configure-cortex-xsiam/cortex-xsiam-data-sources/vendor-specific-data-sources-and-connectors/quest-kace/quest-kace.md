@@ -1,5 +1,7 @@
 ---
 description: Use Quest KACE Systems Management Appliance data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Quest KACE

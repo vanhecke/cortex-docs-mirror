@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Teams data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Teams

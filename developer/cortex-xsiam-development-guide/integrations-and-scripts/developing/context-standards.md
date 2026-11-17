@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM standards for structuring context data returned by integration
   commands and scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # Context standards

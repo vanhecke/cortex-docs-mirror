@@ -1,5 +1,7 @@
 ---
 description: Use GraphQL data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # GraphQL

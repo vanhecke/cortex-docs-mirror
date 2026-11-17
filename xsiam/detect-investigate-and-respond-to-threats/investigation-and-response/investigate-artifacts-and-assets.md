@@ -2,6 +2,8 @@
 description: >-
   Investigate IP addresses, assets, hosts, users, and file hashes in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate artifacts and assets

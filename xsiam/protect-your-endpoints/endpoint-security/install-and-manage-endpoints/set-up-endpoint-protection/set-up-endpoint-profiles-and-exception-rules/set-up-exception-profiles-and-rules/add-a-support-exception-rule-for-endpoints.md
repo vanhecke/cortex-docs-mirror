@@ -2,6 +2,8 @@
 description: >-
   Add Cortex XSIAM support exception rules for endpoint troubleshooting and
   compatibility.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a support exception rule for endpoints

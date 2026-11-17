@@ -2,6 +2,9 @@
 description: >-
   Understand Cortex XSIAM notification formats for forwarded cases, issues, and
   logs, including optional alert formatting for email, syslog, and Slack.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Data and log notification formats

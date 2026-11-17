@@ -1,5 +1,7 @@
 ---
 description: Create Cortex XSIAM jobs to run playbooks on schedules or events.
+tags:
+  - cortex-xsiam
 ---
 
 # Jobs

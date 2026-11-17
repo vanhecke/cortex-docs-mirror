@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM hunt collections for scheduled or one-time endpoint
   artifact searches.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a hunt

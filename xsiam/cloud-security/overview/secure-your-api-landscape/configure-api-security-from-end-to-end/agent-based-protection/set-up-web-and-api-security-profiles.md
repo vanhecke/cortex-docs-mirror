@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM Web and API Security profiles to detect, report, or
   block threats on Linux workloads.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up Web and API Security profiles

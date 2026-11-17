@@ -1,5 +1,8 @@
 ---
 description: Configure the Cortex Data Lake tier in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Configure Cortex Data Lake tier

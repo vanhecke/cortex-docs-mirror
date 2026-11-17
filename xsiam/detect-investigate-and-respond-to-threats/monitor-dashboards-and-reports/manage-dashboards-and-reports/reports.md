@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM reports and report templates for security operations and
   stakeholder communication.
+tags:
+  - cortex-xsiam
 ---
 
 # Reports

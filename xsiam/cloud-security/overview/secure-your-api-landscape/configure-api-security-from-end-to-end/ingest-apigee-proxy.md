@@ -2,6 +2,8 @@
 description: >-
   Configure Apigee Proxy traffic ingestion into Cortex XSIAM for API security
   analysis and threat detection.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest Apigee Proxy

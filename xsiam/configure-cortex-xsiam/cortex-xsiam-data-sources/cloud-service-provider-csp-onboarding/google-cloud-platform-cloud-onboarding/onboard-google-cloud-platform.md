@@ -2,6 +2,10 @@
 description: >-
   Follow the GCP onboarding wizard, and Cortex creates a custom authentication
   template to be executed in GCP.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Onboard Google Cloud Platform

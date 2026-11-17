@@ -1,5 +1,7 @@
 ---
 description: Manage endpoint groups and policy targeting in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Agent Groups

@@ -1,5 +1,7 @@
 ---
 description: Use SMB data for Cortex XSIAM file and directory management.
+tags:
+  - cortex-xsiam
 ---
 
 # SMB

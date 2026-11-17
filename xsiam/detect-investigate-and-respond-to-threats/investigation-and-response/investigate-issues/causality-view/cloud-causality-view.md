@@ -2,6 +2,8 @@
 description: >-
   Investigate cloud identities and resources in Cortex XSIAM with the cloud
   causality view.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud causality view

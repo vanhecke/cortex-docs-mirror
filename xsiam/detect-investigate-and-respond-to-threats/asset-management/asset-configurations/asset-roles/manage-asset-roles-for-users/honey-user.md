@@ -1,5 +1,7 @@
 ---
 description: Configure and manage honey users in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Honey user

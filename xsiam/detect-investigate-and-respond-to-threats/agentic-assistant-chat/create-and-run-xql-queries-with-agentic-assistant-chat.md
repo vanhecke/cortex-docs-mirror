@@ -2,6 +2,8 @@
 description: >-
   Use natural language in Cortex Agentic Assistant Chat to automatically
   generate and execute Cortex Query Language (XQL) queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create and run XQL queries with Agentic Assistant chat

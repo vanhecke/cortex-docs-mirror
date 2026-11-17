@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM global dashboard filters to refine data across multiple
   widgets.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure global filters

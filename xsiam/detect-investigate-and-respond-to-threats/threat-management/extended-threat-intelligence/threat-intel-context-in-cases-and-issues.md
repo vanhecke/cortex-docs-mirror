@@ -2,6 +2,8 @@
 description: >-
   Analyze indicator intelligence and Behavioral Threat Analysis (BTA) findings
   in cases and issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Threat intel context in cases and issues

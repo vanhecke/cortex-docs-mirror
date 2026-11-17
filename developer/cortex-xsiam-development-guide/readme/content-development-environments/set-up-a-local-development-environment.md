@@ -2,6 +2,8 @@
 description: >-
   Steps for setting up a local integration development environment in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up a local development environment

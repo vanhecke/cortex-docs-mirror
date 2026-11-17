@@ -2,6 +2,8 @@
 description: >-
   Manage access to Cortex XSIAM forensic investigations, collections, and threat
   hunts.
+tags:
+  - cortex-xsiam
 ---
 
 # Forensics permissions

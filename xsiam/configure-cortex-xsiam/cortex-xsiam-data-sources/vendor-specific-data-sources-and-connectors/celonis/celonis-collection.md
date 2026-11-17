@@ -1,5 +1,7 @@
 ---
 description: Use Celonis Collection data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Celonis Collection

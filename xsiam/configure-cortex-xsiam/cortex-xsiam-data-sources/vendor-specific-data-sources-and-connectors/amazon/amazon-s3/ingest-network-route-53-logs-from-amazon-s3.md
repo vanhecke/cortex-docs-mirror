@@ -1,5 +1,7 @@
 ---
 description: Collect network Route 53 logs from Amazon S3 in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest network Route 53 logs from Amazon S3

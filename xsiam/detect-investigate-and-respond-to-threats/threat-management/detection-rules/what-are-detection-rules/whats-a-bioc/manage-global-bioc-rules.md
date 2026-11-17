@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM Global BIOC rules for consistent detections across
   endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage Global BIOC Rules

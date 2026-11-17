@@ -1,5 +1,7 @@
 ---
 description: Use Have I Been Pwnd data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Have I Been Pwnd

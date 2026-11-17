@@ -1,5 +1,7 @@
 ---
 description: Use Claude with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Claude

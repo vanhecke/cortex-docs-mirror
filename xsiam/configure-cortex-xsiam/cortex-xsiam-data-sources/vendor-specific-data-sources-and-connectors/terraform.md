@@ -1,5 +1,7 @@
 ---
 description: Configure the Terraform connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Terraform

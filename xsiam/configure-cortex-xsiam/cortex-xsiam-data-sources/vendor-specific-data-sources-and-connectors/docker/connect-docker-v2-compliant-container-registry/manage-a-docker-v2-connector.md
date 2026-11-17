@@ -1,5 +1,7 @@
 ---
 description: Manage the Docker V2-compliant registry connector in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage a Docker V2 connector

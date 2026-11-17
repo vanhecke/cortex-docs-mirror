@@ -1,5 +1,8 @@
 ---
 description: Learn Cortex XSIAM Data Model Rules file structure and syntax.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Data Model Rules file structure and syntax

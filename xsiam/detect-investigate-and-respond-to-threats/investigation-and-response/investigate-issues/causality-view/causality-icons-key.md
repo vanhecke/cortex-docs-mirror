@@ -2,6 +2,8 @@
 description: >-
   Use the causality icons key to interpret investigation data in causality
   chains in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Causality icons key

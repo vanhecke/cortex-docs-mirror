@@ -3,6 +3,8 @@ description: >-
   Use the Agentic Playbook Builder (preview) in Cortex XSIAM to create,
   optimize, and troubleshoot playbooks using natural language and security best
   practices.
+tags:
+  - cortex-xsiam
 ---
 
 # Accelerate playbook development using the Agentic Playbook Builder (preview)

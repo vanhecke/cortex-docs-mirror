@@ -1,5 +1,7 @@
 ---
 description: Reuse existing Cortex XSIAM playbooks or create playbooks for new workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Choose from existing playbooks or create your own

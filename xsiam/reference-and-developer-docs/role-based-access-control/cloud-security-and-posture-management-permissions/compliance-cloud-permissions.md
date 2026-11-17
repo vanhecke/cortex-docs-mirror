@@ -1,5 +1,7 @@
 ---
 description: Configure cloud compliance permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Compliance - Cloud permissions

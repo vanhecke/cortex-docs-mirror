@@ -1,5 +1,7 @@
 ---
 description: Configure the Syslog Collector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Syslog Collector

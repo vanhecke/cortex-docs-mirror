@@ -2,6 +2,8 @@
 description: >-
   Learn Threat Intel Management concepts, use cases, roles, and the indicator
   lifecycle.
+tags:
+  - cortex-xsiam
 ---
 
 # Get started with Threat Intel Management

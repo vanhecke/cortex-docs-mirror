@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM configuration rules that identify cloud resource
   misconfigurations and policy violations.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a configuration rule

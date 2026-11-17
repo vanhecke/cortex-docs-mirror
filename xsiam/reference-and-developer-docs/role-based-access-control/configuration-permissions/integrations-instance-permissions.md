@@ -1,5 +1,7 @@
 ---
 description: Manage access to individual Cortex XSIAM integration instances and settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Integrations - instance permissions

@@ -1,5 +1,7 @@
 ---
 description: Use BitSight data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BitSight

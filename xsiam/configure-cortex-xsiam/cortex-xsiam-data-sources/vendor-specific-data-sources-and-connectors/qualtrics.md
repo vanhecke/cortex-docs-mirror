@@ -1,5 +1,7 @@
 ---
 description: Configure the Qualtrics connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Qualtrics

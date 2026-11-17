@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM integration directory structure and required files.
+tags:
+  - cortex-xsiam
 ---
 
 # Integration directory structure

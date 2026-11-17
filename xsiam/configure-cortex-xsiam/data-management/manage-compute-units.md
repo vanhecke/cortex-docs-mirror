@@ -1,5 +1,9 @@
 ---
 description: Manage Cortex XSIAM compute units for API, Apps, and Cold Storage XQL queries.
+tags:
+  - cortex-xsiam
+  - admin
+  - data-retention
 ---
 
 # Manage compute units

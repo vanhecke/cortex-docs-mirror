@@ -1,5 +1,7 @@
 ---
 description: Ingest Corelight Zeek logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Corelight Zeek

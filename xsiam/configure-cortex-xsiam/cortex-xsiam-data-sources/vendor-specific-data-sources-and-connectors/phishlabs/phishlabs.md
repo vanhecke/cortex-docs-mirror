@@ -1,5 +1,7 @@
 ---
 description: Use PhishLabs IOC, DRP, and EIR data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PhishLabs

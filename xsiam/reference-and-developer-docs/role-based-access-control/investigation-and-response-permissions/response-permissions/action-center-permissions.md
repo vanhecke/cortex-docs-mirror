@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM endpoint response actions and action history.
+tags:
+  - cortex-xsiam
 ---
 
 # Action Center permissions

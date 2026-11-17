@@ -2,6 +2,8 @@
 description: >-
   Share Cortex XSIAM custom dashboards and report templates with users and
   teams.
+tags:
+  - cortex-xsiam
 ---
 
 # Share custom dashboards and report templates

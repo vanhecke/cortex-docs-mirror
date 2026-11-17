@@ -1,5 +1,7 @@
 ---
 description: Review Cortex XSIAM triage alerts, artifacts, and endpoint forensic timelines.
+tags:
+  - cortex-xsiam
 ---
 
 # Triage results

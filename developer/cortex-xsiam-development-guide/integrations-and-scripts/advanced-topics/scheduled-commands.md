@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for scheduling commands in playbook tasks.
+tags:
+  - cortex-xsiam
 ---
 
 # Scheduled Commands

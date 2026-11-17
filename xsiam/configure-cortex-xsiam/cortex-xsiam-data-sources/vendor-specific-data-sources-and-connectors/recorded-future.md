@@ -1,5 +1,7 @@
 ---
 description: Configure the Recorded Future connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Recorded Future

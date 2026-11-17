@@ -1,5 +1,7 @@
 ---
 description: Configure the VulnDB connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # VulnDB

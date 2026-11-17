@@ -1,5 +1,7 @@
 ---
 description: Configure VMware automation and collection capabilities for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # VMware Automation and Collection

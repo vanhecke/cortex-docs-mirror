@@ -2,6 +2,8 @@
 description: >-
   Create and manage Cortex XSIAM base image rules for scanned registry images,
   including filters, previews, and rule updates.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a base image rule

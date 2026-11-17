@@ -1,5 +1,7 @@
 ---
 description: Configure the ProtectWise connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ProtectWise

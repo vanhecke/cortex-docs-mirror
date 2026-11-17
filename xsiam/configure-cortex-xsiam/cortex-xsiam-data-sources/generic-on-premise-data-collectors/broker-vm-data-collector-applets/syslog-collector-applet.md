@@ -1,5 +1,7 @@
 ---
 description: Configure the Syslog Collector applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Syslog Collector applet

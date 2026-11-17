@@ -1,5 +1,7 @@
 ---
 description: Use Lookout data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Lookout

@@ -1,5 +1,7 @@
 ---
 description: Learn how Cortex XSIAM and the Cortex XDR agent protect your endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint security

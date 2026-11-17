@@ -2,6 +2,8 @@
 description: >-
   Collect EDR events from Microsoft Defender for Endpoint data with Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest raw EDR events from Microsoft Defender for Endpoint

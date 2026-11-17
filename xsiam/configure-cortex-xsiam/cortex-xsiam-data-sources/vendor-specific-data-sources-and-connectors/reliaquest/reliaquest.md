@@ -1,5 +1,7 @@
 ---
 description: Use ReliaQuest GreyMatter DRP data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ReliaQuest

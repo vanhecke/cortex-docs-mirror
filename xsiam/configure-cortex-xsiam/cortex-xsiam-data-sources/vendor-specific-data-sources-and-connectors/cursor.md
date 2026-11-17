@@ -1,5 +1,7 @@
 ---
 description: Configure the Cursor connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cursor

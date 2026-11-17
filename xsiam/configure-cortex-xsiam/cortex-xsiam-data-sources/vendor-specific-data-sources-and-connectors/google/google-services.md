@@ -1,5 +1,7 @@
 ---
 description: Use Google Services data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Google Services

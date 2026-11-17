@@ -1,5 +1,7 @@
 ---
 description: Use ClickUp data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ClickUp

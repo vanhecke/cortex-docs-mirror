@@ -1,5 +1,7 @@
 ---
 description: Use Workday data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Workday

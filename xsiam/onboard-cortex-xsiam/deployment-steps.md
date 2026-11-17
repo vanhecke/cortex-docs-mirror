@@ -1,5 +1,8 @@
 ---
 description: "Review the plan and prepare considerations, and then follow the steps in the onboarding checklist to successfully deploy and onboard\_Cortex XSIAM."
+tags:
+  - cortex-xsiam
+  - onboarding
 ---
 
 # Deployment steps

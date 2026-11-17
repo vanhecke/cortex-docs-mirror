@@ -2,6 +2,9 @@
 description: >-
   Review Cortex XSIAM FedRAMP feature limitations and supported government cloud
   regions for federal deployments.
+tags:
+  - cortex-xsiam
+  - compliance
 ---
 
 # FedRAMP limitations and supported government cloud regions

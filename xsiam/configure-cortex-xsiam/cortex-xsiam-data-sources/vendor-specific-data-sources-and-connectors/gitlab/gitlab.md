@@ -1,5 +1,7 @@
 ---
 description: Use GitLab data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # GitLab

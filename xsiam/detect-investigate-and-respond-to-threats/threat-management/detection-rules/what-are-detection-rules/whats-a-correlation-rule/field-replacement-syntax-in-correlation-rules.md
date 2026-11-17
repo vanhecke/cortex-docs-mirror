@@ -1,5 +1,7 @@
 ---
 description: Use Cortex XSIAM field replacement syntax in correlation rule queries.
+tags:
+  - cortex-xsiam
 ---
 
 # Field replacement syntax in correlation rules

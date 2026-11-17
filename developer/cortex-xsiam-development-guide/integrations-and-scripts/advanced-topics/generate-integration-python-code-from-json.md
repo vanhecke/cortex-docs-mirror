@@ -1,5 +1,7 @@
 ---
 description: "use the\_demisto-sdk generate-integration \_command to generate a Cortex XSIAM integration from an integration config JSON file."
+tags:
+  - cortex-xsiam
 ---
 
 # Generate Integration Python Code from JSON

@@ -1,5 +1,7 @@
 ---
 description: Analyze Cortex XSIAM issues using issue cards and causality views.
+tags:
+  - cortex-xsiam
 ---
 
 # Analyze an issue

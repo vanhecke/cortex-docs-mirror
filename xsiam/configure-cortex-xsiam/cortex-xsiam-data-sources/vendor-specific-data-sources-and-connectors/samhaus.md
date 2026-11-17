@@ -1,5 +1,7 @@
 ---
 description: Configure the Samhaus connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Samhaus

@@ -1,5 +1,7 @@
 ---
 description: Close Cortex XSIAM issues after completing investigation and remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # Close an issue

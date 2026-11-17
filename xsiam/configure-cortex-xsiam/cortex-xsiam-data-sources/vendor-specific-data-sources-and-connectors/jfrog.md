@@ -1,5 +1,7 @@
 ---
 description: Configure the JFrog data source for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # JFrog

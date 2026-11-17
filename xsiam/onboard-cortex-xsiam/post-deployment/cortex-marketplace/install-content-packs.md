@@ -2,6 +2,9 @@
 description: >-
   Install Cortex Marketplace content packs, review dependencies, and configure
   integrations and data sources in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Install content packs

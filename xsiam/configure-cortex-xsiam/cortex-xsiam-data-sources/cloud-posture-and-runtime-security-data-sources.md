@@ -2,6 +2,9 @@
 description: >-
   Learn more about the Cloud Posture and Runtime Security data sources in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Cloud Posture and Runtime Security data sources

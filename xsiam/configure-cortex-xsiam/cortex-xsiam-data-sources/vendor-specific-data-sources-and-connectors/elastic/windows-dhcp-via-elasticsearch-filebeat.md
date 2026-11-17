@@ -1,5 +1,7 @@
 ---
 description: Use Windows DHCP data using Elasticsearch Filebeat with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Windows DHCP via Elasticsearch Filebeat

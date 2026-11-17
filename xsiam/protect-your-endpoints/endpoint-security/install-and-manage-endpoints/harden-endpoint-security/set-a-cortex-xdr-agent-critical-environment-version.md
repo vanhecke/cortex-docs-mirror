@@ -2,6 +2,8 @@
 description: >-
   Set a Cortex XDR Critical Environment agent version for controlled endpoint
   upgrades in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set a Cortex XDR agent Critical Environment version

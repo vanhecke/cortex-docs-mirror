@@ -1,5 +1,8 @@
 ---
 description: Navigate the Cortex XSIAM Parsing Rules editor.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Parsing Rules editor views

@@ -1,5 +1,7 @@
 ---
 description: Pull private registry images for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Pull Docker images from a private image registry

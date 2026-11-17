@@ -2,6 +2,8 @@
 description: >-
   Connect supported SaaS applications in Cortex XSIAM to track misconfigurations
   and compliance violations.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect a SaaS application

@@ -1,5 +1,7 @@
 ---
 description: Use XDR Collectors to collect data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # XDR Collectors

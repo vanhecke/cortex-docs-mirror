@@ -1,5 +1,7 @@
 ---
 description: Configure the Meta connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Meta

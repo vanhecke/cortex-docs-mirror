@@ -1,5 +1,7 @@
 ---
 description: Use Intellum data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Intellum

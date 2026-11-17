@@ -1,5 +1,7 @@
 ---
 description: Configure the OpenCVE connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenCVE

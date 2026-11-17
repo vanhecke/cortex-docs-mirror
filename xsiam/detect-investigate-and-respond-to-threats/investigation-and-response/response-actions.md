@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM response actions to contain threats and remediate affected
   endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Response actions

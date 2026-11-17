@@ -2,6 +2,10 @@
 description: >-
   Follow the IBM Cloud onboarding wizard and Cortex XSIAM creates a custom
   Terraform authentication template to be deployed in IBM Cloud.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # IBM Cloud cloud onboarding

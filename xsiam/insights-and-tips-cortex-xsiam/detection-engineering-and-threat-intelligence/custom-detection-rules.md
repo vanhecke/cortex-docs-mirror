@@ -2,6 +2,8 @@
 description: >-
   Learn how to create and validate custom BIOC, correlation, and IOC detection
   rules in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Custom detection rules

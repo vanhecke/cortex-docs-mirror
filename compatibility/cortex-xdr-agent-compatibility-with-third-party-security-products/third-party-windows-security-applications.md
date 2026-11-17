@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xdr-agent
+  - cortex-xdr
+---
+
 # Third-party Windows security applications
 
 | Application Name                    | Limitations                                                                                                                                                                                                                                                                                                                                     |

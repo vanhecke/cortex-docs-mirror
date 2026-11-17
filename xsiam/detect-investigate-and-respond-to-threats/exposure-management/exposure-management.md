@@ -2,6 +2,9 @@
 description: >-
   Learn how Cortex XSIAM Exposure Management unifies exposure data,
   prioritization, and remediation workflows.
+tags:
+  - cortex-xsiam
+  - exposure-management
 ---
 
 # Learn about Exposure Management

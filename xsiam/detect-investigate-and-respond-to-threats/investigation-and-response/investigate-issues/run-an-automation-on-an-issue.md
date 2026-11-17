@@ -2,6 +2,8 @@
 description: >-
   Run automations on issues to accelerate investigation and remediation in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Run an automation on an issue

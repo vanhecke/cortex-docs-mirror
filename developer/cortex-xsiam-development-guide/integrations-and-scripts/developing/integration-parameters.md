@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM configurable integration parameter types.
+tags:
+  - cortex-xsiam
 ---
 
 # Integration Parameters

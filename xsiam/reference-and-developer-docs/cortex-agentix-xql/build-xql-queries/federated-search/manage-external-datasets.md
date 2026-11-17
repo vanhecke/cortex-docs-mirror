@@ -1,5 +1,7 @@
 ---
 description: Manage external datasets used by Federated Search in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage external datasets

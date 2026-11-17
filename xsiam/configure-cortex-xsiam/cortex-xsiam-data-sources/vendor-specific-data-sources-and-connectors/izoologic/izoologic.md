@@ -1,5 +1,7 @@
 ---
 description: Use iZOOlogic data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # iZOOlogic

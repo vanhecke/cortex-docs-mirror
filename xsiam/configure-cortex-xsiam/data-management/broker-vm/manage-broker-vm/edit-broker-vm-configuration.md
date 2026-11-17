@@ -1,5 +1,8 @@
 ---
 description: Update Broker VM settings for Cortex XSIAM data collection.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Edit Broker VM Configuration

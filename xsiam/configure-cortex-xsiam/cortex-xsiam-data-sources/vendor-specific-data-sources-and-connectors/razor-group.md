@@ -1,5 +1,7 @@
 ---
 description: Configure the Razor Group connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Razor Group

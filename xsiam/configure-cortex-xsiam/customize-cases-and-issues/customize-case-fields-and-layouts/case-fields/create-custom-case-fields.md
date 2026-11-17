@@ -2,6 +2,8 @@
 description: >-
   Create custom case fields in Cortex XSIAM to capture investigation details,
   standardize case data, and support SOC workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Create custom case fields

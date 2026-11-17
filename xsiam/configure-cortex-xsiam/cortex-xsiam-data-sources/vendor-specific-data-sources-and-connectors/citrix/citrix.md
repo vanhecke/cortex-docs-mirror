@@ -1,5 +1,7 @@
 ---
 description: Use Citrix data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Citrix

@@ -1,5 +1,7 @@
 ---
 description: Remove a Cortex XSIAM engine safely from its host and tenant configuration.
+tags:
+  - cortex-xsiam
 ---
 
 # Remove an engine

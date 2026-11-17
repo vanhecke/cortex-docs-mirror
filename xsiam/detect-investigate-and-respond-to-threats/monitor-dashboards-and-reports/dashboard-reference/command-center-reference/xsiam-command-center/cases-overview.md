@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Cases Overview to monitor case status, priorities, and
   investigation workload.
+tags:
+  - cortex-xsiam
 ---
 
 # Cases Overview

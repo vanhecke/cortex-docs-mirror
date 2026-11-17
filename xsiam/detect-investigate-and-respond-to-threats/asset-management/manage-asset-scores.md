@@ -1,5 +1,7 @@
 ---
 description: View and investigate user and host risk scores in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage Risk Scores

@@ -2,6 +2,9 @@
 description: >-
   Administrators can enable advanced frontier AI models in Cortex XSIAM through
   the AI Hub.
+tags:
+  - cortex-agentix
+  - cortex-xsiam
 ---
 
 # Opt in to the AI Hub

@@ -2,6 +2,8 @@
 description: >-
   Manage access to Cortex XSIAM's endpoint inventory, host details, and hygiene
   data.
+tags:
+  - cortex-xsiam
 ---
 
 # Host Insights permissions

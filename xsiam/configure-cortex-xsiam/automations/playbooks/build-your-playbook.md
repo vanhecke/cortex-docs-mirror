@@ -2,6 +2,8 @@
 description: >-
   Build Cortex XSIAM playbooks by configuring tasks, logic, and automation
   settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Build your playbook

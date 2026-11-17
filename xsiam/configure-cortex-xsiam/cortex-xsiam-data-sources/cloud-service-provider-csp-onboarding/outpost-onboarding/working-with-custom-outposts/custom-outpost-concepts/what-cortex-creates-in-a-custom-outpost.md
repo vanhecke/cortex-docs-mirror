@@ -2,6 +2,10 @@
 description: >-
   See the resources that Cortex XSIAM creates and manages for you in a custom
   outpost on AWS, Azure, and GCP, both for the whole outpost and in each region.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # What Cortex creates in a custom outpost

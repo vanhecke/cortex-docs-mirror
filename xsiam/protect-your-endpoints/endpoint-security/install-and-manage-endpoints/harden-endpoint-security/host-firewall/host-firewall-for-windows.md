@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM host firewall policies to control inbound and outbound
   network traffic on Windows endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Host firewall for Windows

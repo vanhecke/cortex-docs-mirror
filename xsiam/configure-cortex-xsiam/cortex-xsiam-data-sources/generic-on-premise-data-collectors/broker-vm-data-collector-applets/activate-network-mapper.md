@@ -1,5 +1,7 @@
 ---
 description: Configure the Network Mapper applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Network Mapper

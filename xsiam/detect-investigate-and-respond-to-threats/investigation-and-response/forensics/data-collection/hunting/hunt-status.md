@@ -1,5 +1,7 @@
 ---
 description: Monitor Cortex XSIAM hunt searches and results across targeted endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Hunt status

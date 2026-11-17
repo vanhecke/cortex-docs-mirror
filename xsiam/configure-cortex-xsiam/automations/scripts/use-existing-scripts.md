@@ -1,5 +1,7 @@
 ---
 description: Find, review, and reuse existing Cortex XSIAM automation scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # Use existing scripts

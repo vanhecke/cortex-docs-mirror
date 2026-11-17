@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM managed security actions for child tenants, including
   issues exclusions, starred isses, and endpoint profiles.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a security managed action

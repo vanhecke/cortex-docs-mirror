@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM best practices for content pack release notes.
+tags:
+  - cortex-xsiam
 ---
 
 # Content pack release notes

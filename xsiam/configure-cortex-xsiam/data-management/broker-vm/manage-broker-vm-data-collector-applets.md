@@ -1,5 +1,8 @@
 ---
 description: Manage data collector applets on Cortex XSIAM Broker VMs.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Manage Broker VM data collector applets

@@ -2,6 +2,10 @@
 description: >-
   Learn how to deploy the Terraform or CloudFormation authentication template in
   Amazon Web Services.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Deploy the authentication template in AWS

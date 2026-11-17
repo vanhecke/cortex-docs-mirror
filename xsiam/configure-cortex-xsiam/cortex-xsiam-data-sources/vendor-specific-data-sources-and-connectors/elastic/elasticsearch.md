@@ -1,5 +1,7 @@
 ---
 description: Use ElasticSearch data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ElasticSearch

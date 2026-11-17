@@ -1,5 +1,7 @@
 ---
 description: Use ChatGPT Enterprise data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ChatGPT Enterprise

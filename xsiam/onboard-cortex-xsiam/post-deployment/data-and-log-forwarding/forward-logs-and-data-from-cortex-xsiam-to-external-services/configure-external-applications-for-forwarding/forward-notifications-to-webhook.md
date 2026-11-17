@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM case and issue notifications to HTTPS webhooks with
   firewall access, Gateway egress, authentication, and JSON payload support.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Forward notifications to webhook

@@ -1,5 +1,7 @@
 ---
 description: Configure Application Security policy management permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Application Security - Policy Management permissions

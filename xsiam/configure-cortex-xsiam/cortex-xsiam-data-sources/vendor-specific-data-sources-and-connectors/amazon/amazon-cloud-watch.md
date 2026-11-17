@@ -1,5 +1,7 @@
 ---
 description: Use Amazon Cloud Watch data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Amazon Cloud Watch

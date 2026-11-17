@@ -1,5 +1,8 @@
 ---
 description: Increase Broker VM cache storage for Cortex XSIAM data collection.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Increase Broker VM storage allocated for data caching
@@ -33,9 +36,9 @@ Follow your hypervisor documentation to understand how to add a persistent disk 
 {% endhint %}
 
 3. Power On the applicable Broker VM in the hypervisor.
-4. Select Settings → Configurations → Data Broker → Broker VMs.
-5. In the Broker VMs table, locate your Broker VM, and wait for a few minutes until the status of the Broker VM is Connected, right-click, and select Configure.
-6. Scroll down to the Storage section, verify that your disk is detected with a new line that reads New disk detected with the correct disk name and disk size, and click Add to data caching space.
+4. Select **Settings** → **Configurations** → **Data Broker** → **Broker VMs**.
+5. In the **Broker VMs** table, locate your Broker VM, and wait for a few minutes until the status of the Broker VM is **Connected**, right-click, and select **Configure**.
+6. Scroll down to the **Storage** section, verify that your disk is detected with a new line that reads **New disk detected** with the correct disk name and disk size, and click **Add to data caching space**.
 
 {% hint style="info" %}
 #### Note
@@ -43,4 +46,7 @@ Follow your hypervisor documentation to understand how to add a persistent disk 
 If your disk is not listed and you didn't shutdown your Broker VM in your hypervisor before manually adding a disk to the VM, you'll need to reboot the Broker VM before the disk details are detected by the Broker VM. This can be performed either in the hypervisor or directly in the Broker VMs page.
 {% endhint %}
 
-7\. In the ARE YOU SURE? dialog box that is displayed, confirm that you want to add the new disk to the broker's data caching space and are aware of all the ramifications by clicking Yes, add. 8. To apply your changes, click Save. Once completed, a notification is added to the Notification Center indicated whether the disk size was increased successfully. If not, the notification includes the errors encountered during the process. In addition, when the disk is added successfully, the total size of the disk space available is updated in the DISK USAGE column on the Broker VMs page.
+7\. In the **ARE YOU SURE?** dialog box that is displayed, confirm that you want to add the new disk to the broker's data caching space and are aware of all the ramifications by clicking **Yes, add**.&#x20;
+
+8\. To apply your changes, click **Save**. \
+Once completed, a notification is added to the Notification Center indicated whether the disk size was increased successfully. If not, the notification includes the errors encountered during the process. In addition, when the disk is added successfully, the total size of the disk space available is updated in the **DISK USAGE** column on the **Broker VMs** page.

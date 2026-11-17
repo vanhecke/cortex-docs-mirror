@@ -1,5 +1,7 @@
 ---
 description: Use API data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # API Security

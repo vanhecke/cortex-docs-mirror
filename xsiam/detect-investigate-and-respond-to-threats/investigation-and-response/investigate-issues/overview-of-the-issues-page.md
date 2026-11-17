@@ -1,5 +1,7 @@
 ---
 description: Review and prioritize Cortex XSIAM issues from the Issues page.
+tags:
+  - cortex-xsiam
 ---
 
 # Overview of the Issues page

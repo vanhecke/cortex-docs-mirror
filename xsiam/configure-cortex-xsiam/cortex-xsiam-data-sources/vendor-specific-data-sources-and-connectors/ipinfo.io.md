@@ -1,5 +1,7 @@
 ---
 description: Configure the IPInfo.io connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # IPInfo.io

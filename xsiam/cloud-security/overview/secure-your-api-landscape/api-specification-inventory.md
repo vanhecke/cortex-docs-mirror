@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM API specification inventory to import, validate, scan, and
   assess OpenAPI specifications.
+tags:
+  - cortex-xsiam
 ---
 
 # API specification inventory

@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM scans AWS, GCP, and Azure serverless functions for
   vulnerabilities, malware, and exposed secrets.
+tags:
+  - cortex-xsiam
 ---
 
 # Serverless function posture security

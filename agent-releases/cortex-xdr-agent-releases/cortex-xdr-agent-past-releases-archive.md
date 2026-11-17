@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Cortex XDR Agent Past Releases Archive
 
 The following are past Cortex XDR agent releases that are now end of life.

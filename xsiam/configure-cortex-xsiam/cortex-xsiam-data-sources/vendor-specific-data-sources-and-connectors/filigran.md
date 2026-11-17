@@ -1,5 +1,7 @@
 ---
 description: Configure the Filigran connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Filigran

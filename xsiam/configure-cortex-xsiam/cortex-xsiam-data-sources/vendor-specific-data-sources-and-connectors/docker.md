@@ -1,5 +1,7 @@
 ---
 description: Configure the Docker data sources for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Docker

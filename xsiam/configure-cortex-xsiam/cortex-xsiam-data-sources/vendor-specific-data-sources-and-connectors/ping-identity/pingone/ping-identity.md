@@ -1,5 +1,7 @@
 ---
 description: Use the Ping Identity data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ping Identity

@@ -1,5 +1,7 @@
 ---
 description: Configure Snowflake automation and collection in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Snowflake Automation and Collection

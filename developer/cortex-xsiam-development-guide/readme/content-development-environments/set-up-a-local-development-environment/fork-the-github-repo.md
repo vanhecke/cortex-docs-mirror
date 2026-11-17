@@ -1,5 +1,7 @@
 ---
 description: Fork the Cortex XSIAM content repository on GitHub before contributing code.
+tags:
+  - cortex-xsiam
 ---
 
 # Fork the GitHub repo

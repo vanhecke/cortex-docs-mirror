@@ -1,5 +1,8 @@
 ---
 description: Create custom Data Model Rules in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Create Data Model Rules

@@ -1,5 +1,7 @@
 ---
 description: Use GitGuardian data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # GitGuardian

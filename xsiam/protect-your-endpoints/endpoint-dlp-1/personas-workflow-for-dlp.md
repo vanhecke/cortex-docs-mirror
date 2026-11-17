@@ -3,6 +3,9 @@ description: >-
   The data security administrator and data security viewer are responsible for
   identifying DLP requirements for creating data-in-motion rules and
   investigating issues and cases.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # Personas workflow for DLP

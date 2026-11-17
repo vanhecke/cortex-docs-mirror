@@ -2,6 +2,8 @@
 description: >-
   Clone an existing cloud security policy in Cortex XSIAM and tailor it to your
   needs.
+tags:
+  - cortex-xsiam
 ---
 
 # Use an existing policy to create a new one

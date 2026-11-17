@@ -1,5 +1,7 @@
 ---
 description: Configure Cortex XSIAM Federated Search connections for external data sources.
+tags:
+  - cortex-xsiam
 ---
 
 # Federated Search configuration
@@ -83,7 +85,7 @@ To define a new external dataset, go to **Settings → Configurations → Data M
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>We highly recommend that you don't change the auto-detected schema. However, if the auto-detected schema is incorrect, you can add, edit or delete fields.</p></div>
 
     * Missing fields: For json files and csv files, even if there are missing fields in the detected schema, your query will run successfully. For parquet files, the full schema is always deduced. If there's a partial schema and you add new fields to the actual data, the query will also run correctly.
-    * Field type mismatch: If a type mismatch is detected during onboarding, Cortex XSIAM displays an error message with the specific field name and allows you to change the field type by deleting the field and re-adding it with its proper type. If the type mismatch is found while running a query, the query fails and Cortex XSIAM displays an error message. In this case, you must delete the external dataset, re-onboard it and make the required changes to the field type accordingly.
+    * Field type mismatch: If a type mismatch is detected during onboarding, Cortex XSIAM displays an error message with the specific field name and allows you to change the field type. If the type mismatch is found while running a query, the query fails and Cortex XSIAM displays an error message. In this case, you must change the field type accordingly in the Dataset management page under **Settings → Configurations → Data Management → Dataset management → External Datasets**.
     * You can't delete the ds field, which is used for Hive partitioning.
     * After you save the schema, you can't delete any fields you added during setup.<br>
 8. Review all the details. You can go back to change any details you want, save the query and return to the external datasets table, or save and start a query in the XQL query page. Saving and starting a query can take some time.
@@ -139,7 +141,7 @@ Note: When you create, delete, or update an external dataset, the action is reco
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>We highly recommend that you don't change the auto-detected schema. However, if the auto-detected schema is incorrect, you can add, edit or delete fields.</p></div>
 
     * Missing fields: For json files and csv files, even if there are missing fields in the detected schema, your query will run successfully. For parquet files, the full schema is always deduced. If there's a partial schema and you add new fields to the actual data, the query will also run correctly.
-    * Field type mismatch: If a type mismatch is detected during onboarding, Cortex XSIAM displays an error message with the specific field name and allows you to change the field type by deleting the field and re-adding it with its proper type. If the type mismatch is found while running a query, the query fails and Cortex XSIAM displays an error message. In this case, you must delete the external dataset, re-onboard it and make the required changes to the field type accordingly.
+    * Field type mismatch: If a type mismatch is detected during onboarding, Cortex XSIAM displays an error message with the specific field name and allows you to change the field type. If the type mismatch is found while running a query, the query fails and Cortex XSIAM displays an error message. In this case, you must change the field type accordingly in the Dataset management page under **Settings → Configurations → Data Management → Dataset management → External Datasets**.
     * You can't delete the ds field, which is used for Hive partitioning.
     * After you save the schema, you can't delete any fields you added during setup.
 6. Review all the details. You can go back to change any details you want, save the query and return to the external datasets table, or save and start a query in the XQL query page. Saving and starting a query may take some time.
@@ -216,7 +218,7 @@ When you create, delete, or update an external dataset, the action is recorded i
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>We highly recommend that you don't change the auto-detected schema. However, if the auto-detected schema is incorrect, you can add, edit or delete fields.</p></div>
 
     * Missing fields: For json files and csv files, even if there are missing fields in the detected schema, your query will run successfully. For parquet files, the full schema is always deduced. If there's a partial schema and you add new fields to the actual data, the query will also run correctly.
-    * Field type mismatch: If a type mismatch is detected during onboarding, Cortex XSIAM displays an error message with the specific field name and allows you to change the field type by deleting the field and re-adding it with its proper type. If the type mismatch is found while running a query, the query fails and Cortex XSIAM displays an error message. In this case, you must delete the external dataset, re-onboard it and make the required changes to the field type accordingly.
+    * Field type mismatch: If a type mismatch is detected during onboarding, Cortex XSIAM displays an error message with the specific field name and allows you to change the field type. If the type mismatch is found while running a query, the query fails and Cortex XSIAM displays an error message. In this case, you must change the field type accordingly in the Dataset management page under **Settings → Configurations → Data Management → Dataset management → External Datasets**.
     * You can't delete the ds field, which is used for Hive partitioning.
     * After you save the schema, you can't delete any fields you added during setup.
 9. Review all the details. You can go back to change any details you want, save the query and return to the external datasets table, or save and start a query in the XQL query page. Saving and starting a query can take some time.

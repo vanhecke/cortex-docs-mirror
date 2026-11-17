@@ -2,6 +2,8 @@
 description: >-
   Investigate event chains behind issues in Cortex XSIAM with the causality
   view.
+tags:
+  - cortex-xsiam
 ---
 
 # Causality view

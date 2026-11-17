@@ -3,6 +3,8 @@ description: >-
   Leverage the data collected by Cortex XSIAM using Jupyter Notebooks' data
   analysis and visualization capabilities within your existing security
   infrastructure.
+tags:
+  - cortex-xsiam
 ---
 
 # Notebooks

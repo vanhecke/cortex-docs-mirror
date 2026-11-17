@@ -1,5 +1,7 @@
 ---
 description: Update Cortex XSIAM issue fields with playbook task results.
+tags:
+  - cortex-xsiam
 ---
 
 # Update issue fields with playbook tasks

@@ -2,6 +2,11 @@
 description: >-
   Learn about how the Agentic Assistant is built using responsible AI principles
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - agentic-ai
+  - licensing
+  - onboarding
 ---
 
 # Agentic Assistant security

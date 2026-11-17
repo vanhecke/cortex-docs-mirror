@@ -1,5 +1,7 @@
 ---
 description: Configure the Accenture connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Accenture

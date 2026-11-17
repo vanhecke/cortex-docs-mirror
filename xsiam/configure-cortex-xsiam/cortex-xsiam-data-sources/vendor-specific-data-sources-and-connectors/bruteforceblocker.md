@@ -1,5 +1,7 @@
 ---
 description: Configure the BruteForceBlocker connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BruteForceBlocker

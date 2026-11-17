@@ -1,5 +1,7 @@
 ---
 description: View and use Cortex XSIAM context data stored for a case.
+tags:
+  - cortex-xsiam
 ---
 
 # Case context data

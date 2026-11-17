@@ -1,5 +1,7 @@
 ---
 description: Configure the Google data sources and connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Google

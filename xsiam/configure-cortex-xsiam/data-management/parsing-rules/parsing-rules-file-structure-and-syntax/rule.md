@@ -1,5 +1,8 @@
 ---
 description: Define reusable rules in Cortex XSIAM Parsing Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # RULE

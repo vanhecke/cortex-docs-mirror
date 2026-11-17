@@ -1,5 +1,7 @@
 ---
 description: Configure networks, application criteria, and asset roles in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset configurations

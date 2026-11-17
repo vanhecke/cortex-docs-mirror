@@ -2,6 +2,9 @@
 description: >-
   Configure Okta SAML 2.0 single sign-on and group mapping for Cortex XSIAM
   users.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Set up Okta as the Identity Provider Using SAML 2.0

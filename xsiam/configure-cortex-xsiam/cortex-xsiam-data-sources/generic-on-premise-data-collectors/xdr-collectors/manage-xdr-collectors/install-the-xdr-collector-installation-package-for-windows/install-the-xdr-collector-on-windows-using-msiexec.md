@@ -1,5 +1,7 @@
 ---
 description: Install an XDR Collector with Msiexec for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Install the XDR Collector on Windows using Msiexec

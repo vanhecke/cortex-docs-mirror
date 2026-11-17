@@ -1,5 +1,7 @@
 ---
 description: Configure the Lumu connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Lumu

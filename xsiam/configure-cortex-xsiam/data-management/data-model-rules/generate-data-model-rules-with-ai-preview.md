@@ -1,5 +1,8 @@
 ---
 description: Generate Cortex XSIAM Data Model Rules with AI.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Generate data model rules with AI (preview)

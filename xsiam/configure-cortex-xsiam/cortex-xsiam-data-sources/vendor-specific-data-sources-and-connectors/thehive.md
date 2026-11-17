@@ -1,5 +1,7 @@
 ---
 description: Configure the TheHive connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # TheHive

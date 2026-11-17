@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM generates issues to bring your attention to security risks in
   your framework.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate issues

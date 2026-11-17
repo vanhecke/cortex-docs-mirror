@@ -1,5 +1,7 @@
 ---
 description: Configure the SolarWinds connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SolarWinds

@@ -1,5 +1,7 @@
 ---
 description: Manage saved Graph Search queries in the Query Library in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage the Graph Search Query Library

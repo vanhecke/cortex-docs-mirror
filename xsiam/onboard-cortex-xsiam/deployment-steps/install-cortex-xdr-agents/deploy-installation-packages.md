@@ -3,6 +3,10 @@ description: >-
   Deploy Cortex XDR agent installation packages to Windows, macOS, Linux,
   Kubernetes, and Android endpoints using manual or software distribution
   methods in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - agent-management
+  - admin
 ---
 
 # Deploy installation packages

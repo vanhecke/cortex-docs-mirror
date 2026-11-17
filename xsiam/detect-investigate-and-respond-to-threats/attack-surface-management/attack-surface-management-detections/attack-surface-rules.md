@@ -2,6 +2,9 @@
 description: >-
   Cortex XSIAM ASM uses attack surface rules to identify risks, generate
   findings, and manage severity.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Attack surface rules

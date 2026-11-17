@@ -2,6 +2,8 @@
 description: >-
   View Cortex XSIAM assessment results and drill into control, rule, and asset
   compliance details.
+tags:
+  - cortex-xsiam
 ---
 
 # View compliance assessment results

@@ -3,6 +3,9 @@ description: >-
   Learn about the Cortex XDR agent virtual installation options and use the
   provided workflows to install the Cortex XDR agent on virtual Windows
   endpoints.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Cortex XDR agent for virtual environments and desktops

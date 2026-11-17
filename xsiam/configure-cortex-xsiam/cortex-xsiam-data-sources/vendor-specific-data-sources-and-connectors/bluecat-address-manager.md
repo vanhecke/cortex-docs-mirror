@@ -1,5 +1,7 @@
 ---
 description: Configure the BlueCat Address Manager connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BlueCat Address Manager

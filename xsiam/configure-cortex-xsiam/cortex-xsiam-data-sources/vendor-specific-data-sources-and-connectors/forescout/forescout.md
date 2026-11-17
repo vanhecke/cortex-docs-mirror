@@ -1,5 +1,7 @@
 ---
 description: Use ForeScout data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ForeScout

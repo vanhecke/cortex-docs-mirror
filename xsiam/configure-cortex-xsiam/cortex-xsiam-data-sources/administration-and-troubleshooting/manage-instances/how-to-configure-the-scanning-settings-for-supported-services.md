@@ -1,5 +1,8 @@
 ---
 description: Configure scanning settings for supported services in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # How to configure the scanning settings for supported services

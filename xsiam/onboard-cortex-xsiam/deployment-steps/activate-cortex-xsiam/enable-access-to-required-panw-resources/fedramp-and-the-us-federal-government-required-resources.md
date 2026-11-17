@@ -2,6 +2,8 @@
 description: >-
   Configure required Cortex XSIAM network resources for FedRAMP and US federal
   government deployments.
+tags:
+  - cortex-xsiam
 ---
 
 # FedRAMP and US federal Cortex XSIAM required resources

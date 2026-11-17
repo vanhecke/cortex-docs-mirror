@@ -1,5 +1,7 @@
 ---
 description: Run Cortex CLI pre-commit hooks for code security checks in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Pre-commit hook usage

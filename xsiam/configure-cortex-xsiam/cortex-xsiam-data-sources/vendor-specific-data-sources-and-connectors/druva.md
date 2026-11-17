@@ -1,5 +1,7 @@
 ---
 description: Configure the Druva connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Druva

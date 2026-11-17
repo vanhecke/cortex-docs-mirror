@@ -1,5 +1,7 @@
 ---
 description: Use Salesforce data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Salesforce connector

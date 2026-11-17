@@ -2,6 +2,10 @@
 description: >-
   Learn the concepts behind custom outposts: the Outpost networking options and
   the resources that Cortex XSIAM creates for you in a custom outpost.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Custom outpost concepts

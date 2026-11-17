@@ -3,6 +3,10 @@ description: >-
   Learn how to execute the authentication template file in Microsoft Azure for
   subscriptions, tenants, and management groups. We provide instructions both
   for applying the Terraform template's configura
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Finalize Microsoft Azure onboarding by executing the authentication template

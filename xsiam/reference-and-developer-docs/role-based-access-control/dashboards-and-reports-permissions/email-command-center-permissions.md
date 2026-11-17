@@ -2,6 +2,8 @@
 description: >-
   Manage access to the Cortex XSIAM Email Command Center and email threat
   metrics.
+tags:
+  - cortex-xsiam
 ---
 
 # Email Command Center permissions

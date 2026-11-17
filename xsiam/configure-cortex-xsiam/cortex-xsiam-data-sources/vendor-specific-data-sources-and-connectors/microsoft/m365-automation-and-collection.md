@@ -1,5 +1,7 @@
 ---
 description: Use M365 Automation and Collection data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # M365 Automation and Collection

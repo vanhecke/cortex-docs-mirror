@@ -1,5 +1,9 @@
 ---
 description: Understand AWS audit log collection architecture for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Cortex XSIAM and AWS audit log collection architecture

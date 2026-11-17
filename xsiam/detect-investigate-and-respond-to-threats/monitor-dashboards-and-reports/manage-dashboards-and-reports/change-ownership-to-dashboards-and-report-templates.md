@@ -2,6 +2,8 @@
 description: >-
   Change Cortex XSIAM dashboard and report template ownership to maintain access
   and accountability.
+tags:
+  - cortex-xsiam
 ---
 
 # Change ownership to dashboards and report templates

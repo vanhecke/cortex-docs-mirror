@@ -1,5 +1,8 @@
 ---
 description: Manage Kubernetes Connector instances in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Manage Kubernetes Connector instances

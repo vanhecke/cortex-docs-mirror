@@ -1,17 +1,23 @@
+---
+tags:
+  - cortex-xdr-agent
+  - cortex-xdr
+---
+
 # Linux
 
 ## Supported Linux operating systems
 
 The following Linux operating systems support the Cortex XDR agent.
 
-The Cortex XDR agent protects Linux servers, there are two methods for agent protection; a Kernel module and a user-mode (eBPF-based) approach. To help you choose the best deployment for your environment, see the feature differences between these two modes in the latest Cortex XDR agent Admin guide,  [Cortex XDR agent for Linux](https://cortex-docs.paloaltonetworks.com/cortex-xdr-agent/9.4-cortex-xdr-agent-admin-guide/cortex-xdr-agent-for-linux).
+The Cortex XDR agent protects Linux servers, there are two methods for agent protection; a Kernel module and a user-mode (eBPF-based) approach. To help you choose the best deployment for your environment, see the feature differences between these two modes in the latest Cortex XDR agent Admin guide, [Cortex XDR agent for Linux](https://cortex-docs.paloaltonetworks.com/cortex-xdr-agent/9.4-cortex-xdr-agent-admin-guide/cortex-xdr-agent-for-linux).
 
 Cloud Optimized agents run only in **User Mode** (eBPF based), with these Kernel versions:
 
 * x86\_64: 5.10 or later
 * aarch64: 6.0 or later
 
-For more information, see [Cloud Optimized agent for Linux](https://cortex-docs.paloaltonetworks.com/cortex-xdr-agent/9.4-cortex-xdr-agent-admin-guide/cortex-xdr-agent-for-linux/cloud-optimized-agent-for-linux).&#x20;
+For more information, see [Cloud Optimized agent for Linux](https://cortex-docs.paloaltonetworks.com/cortex-xdr-agent/9.4-cortex-xdr-agent-admin-guide/cortex-xdr-agent-for-linux/cloud-optimized-agent-for-linux).
 
 For the latest Kernel modules support see [here](https://cortex-docs.paloaltonetworks.com/linux-kernel-versions).
 

@@ -1,5 +1,7 @@
 ---
 description: Use ArcSight data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ArcSight

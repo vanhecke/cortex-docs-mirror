@@ -1,5 +1,7 @@
 ---
 description: Configure network topology, ranges, and trusted networks in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Network Configuration permissions

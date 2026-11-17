@@ -1,5 +1,8 @@
 ---
 description: Learn how to set up users and roles in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Set up users, groups, and roles

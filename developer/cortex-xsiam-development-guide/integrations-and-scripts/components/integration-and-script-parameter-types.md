@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM parameter types for integration instances and scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # Integration and script parameter types

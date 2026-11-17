@@ -2,6 +2,10 @@
 description: >-
   View compute unit consumption, set daily limits, and investigate XQL API query
   usage in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-retention
+  - admin
 ---
 
 # Manage compute unit usage

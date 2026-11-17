@@ -3,6 +3,8 @@ description: >-
   Add display setting to custom layout to restrict the users who can view the
   content and add filters so that certain tabs and fields are only displayed
   when specific filter conditions are met.
+tags:
+  - cortex-xsiam
 ---
 
 # Restrict and filter layout tabs and fields

@@ -2,6 +2,8 @@
 description: >-
   Pairing access control in Cortex XSIAM allows child tenant administrators to
   manage and restrict a paired parent tenant's permissions and data scope.
+tags:
+  - cortex-xsiam
 ---
 
 # Pairing accesss control

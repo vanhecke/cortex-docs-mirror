@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM tracks case SLAs, timers, and severity-based response
   targets.
+tags:
+  - cortex-xsiam
 ---
 
 # SLAs and tracking

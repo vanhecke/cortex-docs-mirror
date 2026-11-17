@@ -3,6 +3,9 @@ description: >-
   Manage Cortex XSIAM per-object access for dashboards, reports, playbooks,
   scripts, datasets, and saved XQL queries using owner, editor, and viewer
   roles.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Manage access to objects

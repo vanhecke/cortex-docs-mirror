@@ -1,5 +1,7 @@
 ---
 description: Configure Docker memory limits to manage resources for Cortex XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure the memory limitation

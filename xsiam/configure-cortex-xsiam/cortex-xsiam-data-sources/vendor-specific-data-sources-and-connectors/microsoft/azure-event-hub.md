@@ -1,5 +1,7 @@
 ---
 description: Use Azure Event Hub data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Azure Event Hub

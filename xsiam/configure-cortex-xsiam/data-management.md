@@ -2,6 +2,9 @@
 description: >-
   Manage Cortex XSIAM data with Analytics and Data Lake tiers, Federated Search,
   retention settings, datasets, and data lifecycle controls.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Data management

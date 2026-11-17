@@ -1,5 +1,7 @@
 ---
 description: Enable or disable data patterns in Cortex XSIAM Data Classification.
+tags:
+  - cortex-xsiam
 ---
 
 # How to disable and enable data patterns in Data Classification

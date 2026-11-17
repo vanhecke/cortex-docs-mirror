@@ -1,5 +1,7 @@
 ---
 description: Exclude Cortex XSIAM issues that do not indicate a security threat.
+tags:
+  - cortex-xsiam
 ---
 
 # Exclude an issue

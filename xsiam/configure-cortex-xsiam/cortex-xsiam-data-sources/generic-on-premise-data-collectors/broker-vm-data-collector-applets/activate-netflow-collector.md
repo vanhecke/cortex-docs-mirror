@@ -1,5 +1,7 @@
 ---
 description: Configure the NetFlow Collector applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate NetFlow Collector

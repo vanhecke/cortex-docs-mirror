@@ -1,5 +1,7 @@
 ---
 description: Configure the Aurora Endpoint Security connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Aurora Endpoint Security

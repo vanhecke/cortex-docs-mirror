@@ -2,6 +2,8 @@
 description: >-
   Understand Cortex XSIAM playbook transformer options, categories, and built-in
   transformers.
+tags:
+  - cortex-xsiam
 ---
 
 # Transformer considerations, categories, and built-in transformers

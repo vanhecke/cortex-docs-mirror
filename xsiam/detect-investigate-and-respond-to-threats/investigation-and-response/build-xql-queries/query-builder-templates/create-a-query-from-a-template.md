@@ -1,5 +1,7 @@
 ---
 description: Create data queries from Query Builder templates in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a query from a template

@@ -1,5 +1,10 @@
 ---
 description: Use the Cortex XSIAM Container Registry for engine images.
+tags:
+  - cortex-xsoar-8-saas
+  - '8'
+  - saas
+  - cortex-xsiam
 ---
 
 # Use the Cortex Container Registry

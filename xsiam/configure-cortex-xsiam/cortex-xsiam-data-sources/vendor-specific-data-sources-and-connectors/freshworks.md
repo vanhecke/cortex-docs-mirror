@@ -1,5 +1,7 @@
 ---
 description: Configure the Freshworks connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Freshworks

@@ -2,6 +2,8 @@
 description: >-
   Edit a Cortex XSIAM cloud workload policy to update its configuration and
   security enforcement settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Edit a cloud workload policy

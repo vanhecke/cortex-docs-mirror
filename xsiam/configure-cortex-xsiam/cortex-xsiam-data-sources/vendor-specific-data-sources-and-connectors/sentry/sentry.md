@@ -1,5 +1,7 @@
 ---
 description: Use Sentry data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sentry

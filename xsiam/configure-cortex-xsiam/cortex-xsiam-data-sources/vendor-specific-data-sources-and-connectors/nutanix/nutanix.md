@@ -1,5 +1,7 @@
 ---
 description: Use Nutanix data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Nutanix

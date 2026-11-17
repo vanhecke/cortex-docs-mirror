@@ -2,6 +2,8 @@
 description: >-
   Learn how to build and manage Cortex XSIAM detections, threat intelligence,
   MITRE ATT&CK mapping, and false positive workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Detection engineering and threat intelligence

@@ -1,5 +1,7 @@
 ---
 description: Use Jamf data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Jamf

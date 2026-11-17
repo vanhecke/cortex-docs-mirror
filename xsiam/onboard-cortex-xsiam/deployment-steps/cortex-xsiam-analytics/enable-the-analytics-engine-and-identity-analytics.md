@@ -2,6 +2,9 @@
 description: >-
   Enable Cortex XSIAM Analytics Engine and Identity Analytics to baseline
   activity and detect anomalous endpoint and user behavior.
+tags:
+  - cortex-xsiam
+  - analytics-and-detection
 ---
 
 # Enable the Analytics Engine and Identity Analytics

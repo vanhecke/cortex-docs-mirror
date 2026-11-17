@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM playbook content, including versions, tasks, and
   dependencies.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage playbook content

@@ -1,5 +1,7 @@
 ---
 description: Configure AI Security permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AI Security permissions

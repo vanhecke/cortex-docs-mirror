@@ -1,5 +1,7 @@
 ---
 description: Sync Cortex XSIAM issues with external tickets to coordinate remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue syncing

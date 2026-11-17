@@ -1,5 +1,7 @@
 ---
 description: Clear the Cortex XSIAM agent database for endpoint troubleshooting.
+tags:
+  - cortex-xsiam
 ---
 
 # Clear agent database

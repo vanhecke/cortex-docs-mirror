@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Rocky Linux
 
 Cortex XDR agent supported kernel module versions for Rocky Linux, organized by architecture.

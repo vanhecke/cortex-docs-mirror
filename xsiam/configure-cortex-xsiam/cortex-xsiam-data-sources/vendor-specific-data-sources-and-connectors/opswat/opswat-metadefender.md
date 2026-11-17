@@ -1,5 +1,7 @@
 ---
 description: Use OPSWAT MetaDefender data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OPSWAT MetaDefender

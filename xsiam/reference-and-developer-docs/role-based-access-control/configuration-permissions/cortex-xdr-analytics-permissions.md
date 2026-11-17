@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM analytics configuration and related settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Analytics permissions

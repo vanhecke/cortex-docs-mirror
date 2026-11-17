@@ -1,5 +1,7 @@
 ---
 description: Use Google Workspace with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Google Workspace connector

@@ -2,6 +2,11 @@
 description: >-
   Recommended prompts to automate your SOC using the Cortex Agentic Assistant in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - agentic-ai
+  - licensing
+  - onboarding
 ---
 
 # Agentic Assistant use cases

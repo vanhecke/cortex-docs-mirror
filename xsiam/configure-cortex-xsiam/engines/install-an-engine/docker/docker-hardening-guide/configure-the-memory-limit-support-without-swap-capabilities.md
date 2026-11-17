@@ -1,5 +1,7 @@
 ---
 description: Configure Docker memory limits without swap support for Cortex XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure the memory limit support without swap capabilities

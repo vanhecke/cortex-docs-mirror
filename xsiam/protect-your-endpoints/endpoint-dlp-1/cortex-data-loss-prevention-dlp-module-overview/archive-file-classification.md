@@ -2,6 +2,9 @@
 description: >-
   Learn how Cortex Data Loss Prevention in Cortex inspects archive files and
   applies data-in-motion rules to protect sensitive data.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # Archive file classification

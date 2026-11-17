@@ -1,5 +1,7 @@
 ---
 description: Use SentinelOne data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SentinelOne

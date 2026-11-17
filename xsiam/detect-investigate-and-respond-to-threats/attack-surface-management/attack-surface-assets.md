@@ -2,6 +2,9 @@
 description: >-
   Manage Cortex XSIAM attack surface assets and submit CSV requests to add or
   remove them.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Attack surface assets

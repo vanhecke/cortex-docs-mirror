@@ -2,6 +2,8 @@
 description: >-
   Create legacy event log queries to investigate system activity in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create event log query

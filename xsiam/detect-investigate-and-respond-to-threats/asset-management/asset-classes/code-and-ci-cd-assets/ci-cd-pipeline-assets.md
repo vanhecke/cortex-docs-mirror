@@ -1,5 +1,7 @@
 ---
 description: View CI/CD pipeline assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CI/CD pipeline assets

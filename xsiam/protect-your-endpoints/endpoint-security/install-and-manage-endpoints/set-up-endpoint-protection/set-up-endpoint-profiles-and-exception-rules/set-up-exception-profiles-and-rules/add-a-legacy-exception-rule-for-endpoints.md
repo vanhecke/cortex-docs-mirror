@@ -2,6 +2,8 @@
 description: >-
   Add Cortex XSIAM legacy exception rules for endpoint compatibility
   requirements.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a legacy exception rule for endpoints

@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Dynamic View to monitor changing security data and
   operational insights.
+tags:
+  - cortex-xsiam
 ---
 
 # Dynamic View

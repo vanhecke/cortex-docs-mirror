@@ -1,5 +1,7 @@
 ---
 description: Use Couchbase data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Couchbase

@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM data rules to detect data risks, malware, and
   classification issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a data rule

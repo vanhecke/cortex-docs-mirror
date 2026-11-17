@@ -1,5 +1,7 @@
 ---
 description: Use LevelBlue data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # LevelBlue

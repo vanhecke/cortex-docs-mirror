@@ -1,5 +1,7 @@
 ---
 description: Configure SentinelOne DeepVisibility data ingestion for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SentinelOne DeepVisibility

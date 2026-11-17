@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM trusted image policies to evaluate image trust, prevent
   untrusted deployments, and create security issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Trusted image cloud workload policies

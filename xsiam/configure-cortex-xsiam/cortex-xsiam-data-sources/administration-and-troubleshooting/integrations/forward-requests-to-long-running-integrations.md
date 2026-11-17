@@ -1,5 +1,8 @@
 ---
 description: Forward requests to long-running integrations in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Forward requests to long-running integrations

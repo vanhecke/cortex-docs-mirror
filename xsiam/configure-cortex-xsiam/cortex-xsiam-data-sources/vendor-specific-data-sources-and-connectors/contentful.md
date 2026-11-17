@@ -1,5 +1,7 @@
 ---
 description: Configure the Contentful connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Contentful

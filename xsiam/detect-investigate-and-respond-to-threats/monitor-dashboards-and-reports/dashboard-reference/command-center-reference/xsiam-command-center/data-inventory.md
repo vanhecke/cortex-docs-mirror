@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Data Inventory to monitor data sources, coverage, and
   security telemetry.
+tags:
+  - cortex-xsiam
 ---
 
 # Data Inventory

@@ -2,6 +2,8 @@
 description: >-
   Use AI Detection & Response in Cortex XSIAM to identify and investigate
   AI-related security risks.
+tags:
+  - cortex-xsiam
 ---
 
 # AI Detection & Response in Cortex XSIAM

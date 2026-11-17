@@ -1,5 +1,7 @@
 ---
 description: Use F5 Automation and Remediation data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # F5 Automation and Remediation

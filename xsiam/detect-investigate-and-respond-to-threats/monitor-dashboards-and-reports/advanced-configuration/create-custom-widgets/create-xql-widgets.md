@@ -1,5 +1,7 @@
 ---
 description: Create Cortex XSIAM XQL widgets to visualize query results on dashboards.
+tags:
+  - cortex-xsiam
 ---
 
 # Create XQL widgets

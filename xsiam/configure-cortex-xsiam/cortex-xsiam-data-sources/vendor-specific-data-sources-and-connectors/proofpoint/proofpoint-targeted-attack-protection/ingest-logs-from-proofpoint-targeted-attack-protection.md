@@ -1,5 +1,7 @@
 ---
 description: Ingest logs from Proofpoint Targeted Attack Protection in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Proofpoint Targeted Attack Protection

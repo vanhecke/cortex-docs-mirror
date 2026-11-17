@@ -1,5 +1,7 @@
 ---
 description: Use NetBox data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # NetBox

@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM prevents, contains, investigates, and recovers from
   ransomware across every attack stage.
+tags:
+  - cortex-xsiam
 ---
 
 # Ransomware protection and response

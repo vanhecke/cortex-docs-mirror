@@ -1,5 +1,7 @@
 ---
 description: View and manage all discovered assets in Cortex XSIAM Asset Inventory.
+tags:
+  - cortex-xsiam
 ---
 
 # All assets

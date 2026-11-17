@@ -1,5 +1,8 @@
 ---
 description: Monitor Cortex XSIAM Broker VM metrics with Prometheus.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Monitor Broker VM using Prometheus

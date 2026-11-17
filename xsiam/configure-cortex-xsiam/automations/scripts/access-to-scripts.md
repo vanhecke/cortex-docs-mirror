@@ -1,5 +1,7 @@
 ---
 description: Control access to Cortex XSIAM scripts using roles and permissions.
+tags:
+  - cortex-xsiam
 ---
 
 # Access to scripts

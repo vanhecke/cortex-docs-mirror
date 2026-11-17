@@ -1,5 +1,7 @@
 ---
 description: Build agents that automate tasks in Cortex XSIAM Agentic Assistant.
+tags:
+  - cortex-xsiam
 ---
 
 # Build agents

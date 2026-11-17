@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM internal IP address ranges and domain suffixes for
   network asset identification, tracking, and analysis.
+tags:
+  - cortex-xsiam
+  - analytics-and-detection
 ---
 
 # Configure Cortex XSIAM network parameters

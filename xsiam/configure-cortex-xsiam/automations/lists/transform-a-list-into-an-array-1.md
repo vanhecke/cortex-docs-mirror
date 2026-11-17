@@ -1,5 +1,7 @@
 ---
 description: Transform a Cortex XSIAM list into an array for automation workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Transform a list into an array

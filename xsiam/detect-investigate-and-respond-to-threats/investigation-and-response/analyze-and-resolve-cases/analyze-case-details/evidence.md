@@ -2,6 +2,8 @@
 description: >-
   Review Cortex XSIAM evidence to understand threats, validate findings, and
   guide remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # Evidence

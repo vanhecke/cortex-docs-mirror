@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xsiam
+---
+
 # Investigation and response
 
 {% content-ref url="investigation-and-response/overview-of-cases" %}

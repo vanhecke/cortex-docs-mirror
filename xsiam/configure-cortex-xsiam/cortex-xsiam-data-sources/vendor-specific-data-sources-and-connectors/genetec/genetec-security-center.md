@@ -1,5 +1,7 @@
 ---
 description: Use Genetec Security Center data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Genetec Security Center

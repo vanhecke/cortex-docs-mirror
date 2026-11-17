@@ -1,5 +1,7 @@
 ---
 description: Use Google Workspace data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Google Workspace

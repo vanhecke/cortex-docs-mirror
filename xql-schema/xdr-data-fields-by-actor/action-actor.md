@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # Action Actor
 
 The Action actor is an activity that took place and was recorded by the agent.

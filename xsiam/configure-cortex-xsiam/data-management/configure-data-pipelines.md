@@ -2,6 +2,8 @@
 description: >-
   Configure Data Pipelines  in Cortex XSIAM to control ingestion costs by
   deciding what data enters Cortex XSIAM and where it lands.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure Data Pipelines

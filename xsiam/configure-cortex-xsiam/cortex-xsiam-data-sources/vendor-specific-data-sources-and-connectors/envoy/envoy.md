@@ -1,5 +1,7 @@
 ---
 description: Use Envoy data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Envoy

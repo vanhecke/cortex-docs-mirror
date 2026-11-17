@@ -1,5 +1,7 @@
 ---
 description: Remove endpoint tags that are no longer needed in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Remove an endpoint tag

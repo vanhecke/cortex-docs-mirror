@@ -1,5 +1,7 @@
 ---
 description: Ingest Forcepoint DLP logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Forcepoint DLP

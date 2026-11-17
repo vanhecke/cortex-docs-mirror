@@ -1,5 +1,8 @@
 ---
 description: Configure Cortex Data Lake data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Cortex Data Lake

@@ -2,6 +2,8 @@
 description: >-
   Investigate IP address activity, threat intelligence, and related cases in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate an IP address

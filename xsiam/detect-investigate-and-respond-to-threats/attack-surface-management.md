@@ -2,6 +2,9 @@
 description: >-
   Learn how to discover, monitor, and remediate external asset exposures with
   Cortex XSIAM attack surface management.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Attack surface management

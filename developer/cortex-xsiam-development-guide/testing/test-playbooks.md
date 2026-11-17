@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM steps for testing integration commands and scripts with
   playbooks.
+tags:
+  - cortex-xsiam
 ---
 
 # Test playbooks

@@ -1,5 +1,7 @@
 ---
 description: Configure the ServiceNow data source and connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ServiceNow

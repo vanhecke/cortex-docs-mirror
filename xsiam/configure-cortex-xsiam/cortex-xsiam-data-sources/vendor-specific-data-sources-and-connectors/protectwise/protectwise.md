@@ -1,5 +1,7 @@
 ---
 description: Use ProtectWise event streaming in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ProtectWise

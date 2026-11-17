@@ -1,5 +1,7 @@
 ---
 description: Create custom fields to store additional threat indicator information.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an indicator field

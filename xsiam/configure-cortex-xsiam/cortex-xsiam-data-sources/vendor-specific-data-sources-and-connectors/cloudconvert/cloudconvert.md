@@ -1,5 +1,7 @@
 ---
 description: Use CloudConvert data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CloudConvert

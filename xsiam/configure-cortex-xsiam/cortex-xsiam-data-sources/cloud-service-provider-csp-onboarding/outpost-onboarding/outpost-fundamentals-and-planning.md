@@ -3,6 +3,10 @@ description: >-
   An outpost enables you to have security scans performed on infrastructure in a
   cloud account owned by you. Learn about outpost fundamentals and what to
   consider when planning your outpost.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Outpost fundamentals and planning

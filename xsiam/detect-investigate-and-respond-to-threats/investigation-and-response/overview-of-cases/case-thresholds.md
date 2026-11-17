@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM case thresholds control issue grouping and
   auto-resolved case reopening.
+tags:
+  - cortex-xsiam
 ---
 
 # Case thresholds

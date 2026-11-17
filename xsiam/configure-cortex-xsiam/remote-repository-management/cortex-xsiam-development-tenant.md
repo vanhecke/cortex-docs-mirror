@@ -2,6 +2,8 @@
 description: >-
   Learn how to use a Cortex XSIAM development tenant and remote repository to
   test, manage, and deploy content across environments.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XSIAM development tenant

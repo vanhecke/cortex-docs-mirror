@@ -1,5 +1,7 @@
 ---
 description: Configure the Shodan connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Shodan

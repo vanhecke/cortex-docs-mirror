@@ -1,5 +1,7 @@
 ---
 description: Use DHS data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # DHS

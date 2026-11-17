@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM playbook names, permissions, inputs, and output
   settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure playbook settings

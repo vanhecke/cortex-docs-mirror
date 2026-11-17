@@ -1,5 +1,7 @@
 ---
 description: Filter data extracted from a Cortex XSIAM JSON list.
+tags:
+  - cortex-xsiam
 ---
 
 # Filter extracted data

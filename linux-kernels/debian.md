@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Debian
 
 Cortex XDR agent supported kernel module versions for Debian, organized by architecture.

@@ -1,5 +1,7 @@
 ---
 description: Use the Cortex XSIAM War Room to investigate issues and run response actions.
+tags:
+  - cortex-xsiam
 ---
 
 # Use the War Room in an investigation

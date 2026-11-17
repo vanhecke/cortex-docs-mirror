@@ -2,6 +2,8 @@
 description: >-
   Use Cortex Cloud Command Center in Cortex XSIAM to monitor cloud security
   operations and insights.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Cloud Command Center

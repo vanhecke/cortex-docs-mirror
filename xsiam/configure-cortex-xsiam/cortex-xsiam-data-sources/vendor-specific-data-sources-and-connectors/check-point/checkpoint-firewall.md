@@ -1,5 +1,7 @@
 ---
 description: Use Checkpoint Firewall data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Checkpoint Firewall

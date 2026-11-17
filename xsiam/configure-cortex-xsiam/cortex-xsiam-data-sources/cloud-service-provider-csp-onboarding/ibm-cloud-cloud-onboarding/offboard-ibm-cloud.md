@@ -2,6 +2,10 @@
 description: >-
   Offboard an IBM Cloud account from Cortex XSIAM by deleting the cloud instance
   and removing the Cortex XSIAM resources from your IBM Cloud account.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Offboard IBM Cloud

@@ -1,5 +1,7 @@
 ---
 description: Configure the MITRE connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MITRE

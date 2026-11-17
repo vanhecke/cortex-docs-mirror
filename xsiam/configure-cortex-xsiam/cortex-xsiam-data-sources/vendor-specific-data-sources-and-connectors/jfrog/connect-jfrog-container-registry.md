@@ -1,5 +1,7 @@
 ---
 description: Connect a JFrog container registry to Cortex XSIAM for image scanning.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect JFrog container registry

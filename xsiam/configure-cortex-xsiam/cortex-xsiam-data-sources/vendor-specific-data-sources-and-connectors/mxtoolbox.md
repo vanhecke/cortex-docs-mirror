@@ -1,5 +1,7 @@
 ---
 description: Configure the MxToolBox connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MxToolBox

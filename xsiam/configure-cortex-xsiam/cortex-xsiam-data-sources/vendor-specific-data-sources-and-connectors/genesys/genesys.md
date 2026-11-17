@@ -1,5 +1,7 @@
 ---
 description: Use Genesys data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Genesys

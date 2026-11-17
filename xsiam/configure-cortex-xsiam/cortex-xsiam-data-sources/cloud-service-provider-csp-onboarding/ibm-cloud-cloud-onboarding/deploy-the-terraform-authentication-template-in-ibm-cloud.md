@@ -3,6 +3,10 @@ description: >-
   Run the Cortex XSIAM Terraform authentication template in your IBM Cloud
   account, and then manually connect the pending cloud instance with the
   Terraform outputs.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Deploy the Terraform authentication template in IBM Cloud

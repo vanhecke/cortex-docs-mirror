@@ -1,5 +1,8 @@
 ---
 description: Export Cortex XSIAM event logs to a temporary GCP storage bucket.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Manage Event Forwarding

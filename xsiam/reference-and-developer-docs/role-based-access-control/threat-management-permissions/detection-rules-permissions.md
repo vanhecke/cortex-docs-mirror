@@ -1,5 +1,7 @@
 ---
 description: Configure Detection Rules permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Detection Rules permissions

@@ -1,5 +1,7 @@
 ---
 description: Configure the CAPESandbox connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CAPESandbox

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xdr-agent
+  - cortex-xdr
+---
+
 # Cortex XDR agent compatibility with third-party security products
 
 Review the considerations related to third-party security software integration with Cortex XDR agent software.

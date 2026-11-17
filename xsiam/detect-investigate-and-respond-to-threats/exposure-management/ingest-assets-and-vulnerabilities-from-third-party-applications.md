@@ -2,6 +2,9 @@
 description: >-
   Ingest assets and vulnerabilities from third-party applications into Cortex
   XSIAM Exposure Management.
+tags:
+  - cortex-xsiam
+  - exposure-management
 ---
 
 # Ingest assets and vulnerabilities from third-party applications

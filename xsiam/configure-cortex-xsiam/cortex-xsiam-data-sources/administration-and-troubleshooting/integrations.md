@@ -1,5 +1,9 @@
 ---
 description: Manage and configure integrations in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - automations-and-soar
 ---
 
 # Integrations

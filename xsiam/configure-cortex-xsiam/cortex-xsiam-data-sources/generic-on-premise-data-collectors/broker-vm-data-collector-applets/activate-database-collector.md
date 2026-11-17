@@ -1,5 +1,7 @@
 ---
 description: Configure the Database Collector applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Database Collector

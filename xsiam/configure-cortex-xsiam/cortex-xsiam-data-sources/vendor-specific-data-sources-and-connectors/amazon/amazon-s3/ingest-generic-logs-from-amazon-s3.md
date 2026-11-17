@@ -1,5 +1,7 @@
 ---
 description: Collect generic logs from Amazon S3 in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest generic logs from Amazon S3

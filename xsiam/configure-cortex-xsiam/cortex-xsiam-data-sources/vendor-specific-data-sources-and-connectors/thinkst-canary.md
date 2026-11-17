@@ -1,5 +1,7 @@
 ---
 description: Configure the Thinkst Canary connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Thinkst Canary

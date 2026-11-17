@@ -1,5 +1,8 @@
 ---
 description: Collect Broker VM logs for Cortex XSIAM troubleshooting.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Collect Broker VM Logs

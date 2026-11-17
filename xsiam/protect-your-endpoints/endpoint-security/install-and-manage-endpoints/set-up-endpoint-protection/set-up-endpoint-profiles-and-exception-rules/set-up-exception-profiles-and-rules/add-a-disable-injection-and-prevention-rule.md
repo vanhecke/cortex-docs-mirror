@@ -2,6 +2,8 @@
 description: >-
   Add Cortex XSIAM rules that disable injection and prevention for selected
   processes.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a disable injection and prevention rule

@@ -2,6 +2,9 @@
 description: >-
   Integrate Cortex XSIAM with Slack to forward issue and report notifications to
   dedicated workspace channels.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Integrate Slack for outbound notifications

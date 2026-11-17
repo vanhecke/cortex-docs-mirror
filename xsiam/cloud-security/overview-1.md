@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM serverless function runtime security: monitor AWS function
   activity, enforce policies, and investigate violations.
+tags:
+  - cortex-xsiam
 ---
 
 # Serverless function runtime security

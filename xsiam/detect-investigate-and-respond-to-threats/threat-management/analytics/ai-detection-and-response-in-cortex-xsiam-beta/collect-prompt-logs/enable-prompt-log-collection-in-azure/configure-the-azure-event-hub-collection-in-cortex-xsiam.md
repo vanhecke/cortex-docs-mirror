@@ -2,6 +2,8 @@
 description: >-
   Configure Azure Event Hub collection in Cortex XSIAM to ingest prompt logs for
   AI Detection & Response.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure the Azure Event Hub collection in Cortex XSIAM

@@ -1,5 +1,8 @@
 ---
 description: Learn more about Cortex XSIAM Parsing Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Parsing Rules

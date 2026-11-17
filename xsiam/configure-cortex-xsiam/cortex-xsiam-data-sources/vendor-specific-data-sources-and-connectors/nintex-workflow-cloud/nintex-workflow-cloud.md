@@ -1,5 +1,7 @@
 ---
 description: Use Nintex Workflow Cloud data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Nintex Workflow Cloud

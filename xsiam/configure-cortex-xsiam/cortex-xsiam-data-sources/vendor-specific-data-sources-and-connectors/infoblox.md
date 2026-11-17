@@ -1,5 +1,7 @@
 ---
 description: Configure the Infoblox connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Infoblox

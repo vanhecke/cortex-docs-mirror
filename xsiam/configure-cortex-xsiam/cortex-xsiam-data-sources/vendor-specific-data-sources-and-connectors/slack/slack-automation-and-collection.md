@@ -2,6 +2,8 @@
 description: >-
   Configure Slack automation, notifications, and audit log collection for Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Slack Automation and Collection

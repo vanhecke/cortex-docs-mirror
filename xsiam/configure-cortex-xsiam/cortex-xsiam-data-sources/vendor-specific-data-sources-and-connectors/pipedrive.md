@@ -1,5 +1,7 @@
 ---
 description: Configure the Pipedrive connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Pipedrive

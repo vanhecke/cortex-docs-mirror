@@ -1,5 +1,7 @@
 ---
 description: Configure Zscaler Internet Access (ZIA) log collection in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zscaler Internet Access

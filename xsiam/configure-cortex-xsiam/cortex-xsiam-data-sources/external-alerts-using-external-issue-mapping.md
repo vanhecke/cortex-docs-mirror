@@ -2,6 +2,9 @@
 description: >-
   Learn more about collecting alerts from any external source using External
   Issue Mapping in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # External alerts using External Issue Mapping

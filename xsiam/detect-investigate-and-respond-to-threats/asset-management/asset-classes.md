@@ -1,5 +1,7 @@
 ---
 description: Explore Cortex XSIAM asset classes and the resources each class represents.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset classes

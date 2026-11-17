@@ -2,6 +2,10 @@
 description: >-
   Learn how to deploy the Terraform authentication template in Oracle Cloud
   Infrastructure.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Deploy the Terraform authentication template in OCI

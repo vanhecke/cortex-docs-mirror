@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM data sources with standard collectors, Broker VM
   applets, XDR Collectors, CSP onboarding, and content packs.
+tags:
+  - cortex-xsiam
+  - configuration
 ---
 
 # Configure content

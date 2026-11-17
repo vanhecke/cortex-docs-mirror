@@ -2,6 +2,8 @@
 description: >-
   Install, configure, manage, and troubleshoot Cortex XSIAM engines for secure
   integration and automation workloads.
+tags:
+  - cortex-xsiam
 ---
 
 # Engines

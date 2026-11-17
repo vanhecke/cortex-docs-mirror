@@ -1,5 +1,7 @@
 ---
 description: Configure the Redis Labs connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Redis Labs

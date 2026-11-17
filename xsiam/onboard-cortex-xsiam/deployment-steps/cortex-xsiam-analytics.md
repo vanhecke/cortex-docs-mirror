@@ -3,6 +3,9 @@ description: >-
   Learn how to enable Cortex XSIAM - Analytics, which allows Cortex XSIAM to
   analyze data from a variety of sensors and develop a baseline to raise
   analytics alerts.
+tags:
+  - cortex-xsiam
+  - analytics-and-detection
 ---
 
 # Cortex XSIAM - Analytics

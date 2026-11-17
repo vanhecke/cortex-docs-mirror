@@ -1,5 +1,7 @@
 ---
 description: Query case and issue data with Cortex Query Language in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Query case and issue data

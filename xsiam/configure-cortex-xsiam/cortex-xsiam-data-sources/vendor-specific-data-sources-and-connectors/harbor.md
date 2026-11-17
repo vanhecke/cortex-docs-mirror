@@ -1,5 +1,7 @@
 ---
 description: Configure the Harbor data source for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Harbor

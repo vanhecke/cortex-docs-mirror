@@ -1,5 +1,8 @@
 ---
 description: Define rules in Cortex XSIAM Data Model Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # RULE

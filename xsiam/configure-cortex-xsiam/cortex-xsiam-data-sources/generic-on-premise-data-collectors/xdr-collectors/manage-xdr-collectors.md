@@ -1,5 +1,7 @@
 ---
 description: Manage XDR Collectors in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage XDR Collectors

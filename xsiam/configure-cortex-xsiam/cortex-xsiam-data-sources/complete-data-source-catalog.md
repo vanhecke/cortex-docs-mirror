@@ -2,6 +2,9 @@
 description: >-
   Learn more about the complete data source and connector catalog available in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # What is the data source and connector catalog?

@@ -1,5 +1,7 @@
 ---
 description: Use TAXII data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # TAXII

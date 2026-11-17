@@ -1,5 +1,7 @@
 ---
 description: Configure the Netskope connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Netskope

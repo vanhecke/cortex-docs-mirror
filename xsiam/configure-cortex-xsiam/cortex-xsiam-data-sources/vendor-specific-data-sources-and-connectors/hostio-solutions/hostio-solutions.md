@@ -1,5 +1,7 @@
 ---
 description: Use Hostio Solutions data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Hostio Solutions

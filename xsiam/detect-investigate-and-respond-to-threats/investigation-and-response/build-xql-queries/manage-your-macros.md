@@ -1,5 +1,7 @@
 ---
 description: Create and manage XQL macros for reusable query logic in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage your macros

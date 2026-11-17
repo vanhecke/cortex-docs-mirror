@@ -2,6 +2,8 @@
 description: >-
   View, export, and manage historical Cortex XSIAM compliance assessment
   reports.
+tags:
+  - cortex-xsiam
 ---
 
 # View compliance assessment reports

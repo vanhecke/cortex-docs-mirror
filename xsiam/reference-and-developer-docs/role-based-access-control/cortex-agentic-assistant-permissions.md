@@ -2,6 +2,8 @@
 description: >-
   Configure the Cortex Agentic Assistant permissions, which includes AI Prompts
   and Agent permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Agentic Assistant permissions

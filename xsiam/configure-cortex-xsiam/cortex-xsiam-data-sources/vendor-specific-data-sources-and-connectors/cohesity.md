@@ -1,5 +1,7 @@
 ---
 description: Configure the Cohesity connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cohesity

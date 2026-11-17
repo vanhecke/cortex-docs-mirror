@@ -1,5 +1,7 @@
 ---
 description: Create Cortex XSIAM lists to store reusable automation data.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a list

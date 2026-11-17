@@ -1,5 +1,7 @@
 ---
 description: Use Cisco ISE data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco ISE

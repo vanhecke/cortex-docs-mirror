@@ -2,6 +2,8 @@
 description: >-
   Create and manage custom posture rules to identify attack paths, configuration
   issues, and network exposure in serverless functions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Serverless function posture rules

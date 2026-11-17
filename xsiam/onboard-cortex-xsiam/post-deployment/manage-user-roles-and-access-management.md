@@ -2,6 +2,10 @@
 description: >-
   Learn how to manage access for users, user roles, user groups, and Single
   Sign-On (SSO) for users on a specific Cortex XSIAM tenant.
+tags:
+  - cortex-xsiam
+  - admin
+  - data-retention
 ---
 
 # Manage user roles and access management

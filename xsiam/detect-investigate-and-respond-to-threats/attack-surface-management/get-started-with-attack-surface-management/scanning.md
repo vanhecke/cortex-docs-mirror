@@ -2,6 +2,9 @@
 description: >-
   Learn how Cortex XSIAM ASM scans internet-facing assets, monitors known
   assets, and identifies exposed services.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Scanning

@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM steps for contributing documentation or reporting issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Documentation Contributions

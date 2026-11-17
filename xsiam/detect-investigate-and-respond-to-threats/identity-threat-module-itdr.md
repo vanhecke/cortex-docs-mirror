@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Identity Threat Detection and Response to detect,
   investigate, and respond to identity threats.
+tags:
+  - cortex-xsiam
 ---
 
 # Identity Threat Detection and Response (ITDR)
@@ -11,7 +13,7 @@ The Identity Threat Detection and Response (ITDR) add-on delivers comprehensive 
 The ITDR add-on includes the following capabilities:
 
 * [User Risk View](identity-threat-module-itdr/investigate-user-risk) which provides additional information about the asset for easy uncovering of hidden threats.
-* [Risk Management Dashboard](identity-threat-module-itdr/monitor-user-risk-exposure) to help you review the risk exposure of the organization and enable faster decision making.
+* [Identity Security dashboard](identity-threat-module-itdr/monitor-user-risk-exposure) to help you review the risk exposure of the organization and enable faster decision making.
 * Automated and customizable [Asset Role](identity-threat-module-itdr/asset-roles) classification based on constant analysis of the users in your network. You can edit and manage the User Asset Roles to meet the needs of your organization.
 * Detection rules which monitor identity and authentication activity to identify identity-based threats, such as compromised accounts, privilege escalation, and anomalous access, and trigger issues when suspicious behavior is detected. See a complete list of the [Analytics rules](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/5O67gr80iLneA56jiuO2/).
 * Dedicated view for quickly reviewing all identity related issues at a glance under **Modules** → **Identity Security** → **Issues → Threats**.

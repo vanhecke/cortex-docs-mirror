@@ -1,5 +1,7 @@
 ---
 description: Write effective and performant XQL queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # XQL Query best practices

@@ -1,5 +1,7 @@
 ---
 description: Configure Splunk automation and collection for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Splunk Automation and Collection

@@ -2,6 +2,8 @@
 description: >-
   Track Cortex XSIAM child tenant connection status, pairing, synchronization,
   and centrally managed security configurations.
+tags:
+  - cortex-xsiam
 ---
 
 # Track your tenant management

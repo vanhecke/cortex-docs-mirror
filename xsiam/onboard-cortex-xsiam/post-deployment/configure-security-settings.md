@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM security settings for session expiration, login
   domains, approved IP ranges, inactive users, cookies, and report emails.
+tags:
+  - cortex-xsiam
+  - configuration
 ---
 
 # Configure security settings

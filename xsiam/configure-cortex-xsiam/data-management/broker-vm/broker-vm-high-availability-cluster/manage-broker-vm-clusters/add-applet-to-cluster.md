@@ -1,5 +1,8 @@
 ---
 description: Add a data collector applet to a Cortex XSIAM Broker VM cluster.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Add applet to cluster

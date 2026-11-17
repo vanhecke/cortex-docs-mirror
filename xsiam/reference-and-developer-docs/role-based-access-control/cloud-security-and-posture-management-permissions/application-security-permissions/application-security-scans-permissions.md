@@ -1,5 +1,7 @@
 ---
 description: Configure Application Security scan permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Application Security - Scans permissions

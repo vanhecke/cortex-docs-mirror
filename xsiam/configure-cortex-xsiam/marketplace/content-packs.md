@@ -1,5 +1,8 @@
 ---
 description: Discover Cortex XSIAM Marketplace content packs for your security workflows.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Content packs

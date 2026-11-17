@@ -2,6 +2,8 @@
 description: >-
   Create featured fields to highlight important issue attributes in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a featured field

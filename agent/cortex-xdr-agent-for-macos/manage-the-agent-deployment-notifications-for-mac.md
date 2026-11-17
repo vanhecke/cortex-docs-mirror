@@ -2,6 +2,9 @@
 description: >-
   An overview of user notifications for the Cortex XDR agent during
   installation, upgrade, and removal on a Mac.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Manage the Agent Deployment Notifications for Mac

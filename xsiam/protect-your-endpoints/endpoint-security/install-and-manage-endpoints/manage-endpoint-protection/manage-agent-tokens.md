@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM agent tokens for endpoint installation and registration.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage agent tokens

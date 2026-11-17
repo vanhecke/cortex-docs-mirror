@@ -1,5 +1,7 @@
 ---
 description: Configure the Jamf connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Jamf

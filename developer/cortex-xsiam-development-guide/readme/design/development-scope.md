@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for defining your content development scope.
+tags:
+  - cortex-xsiam
 ---
 
 # Development scope

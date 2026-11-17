@@ -2,6 +2,9 @@
 description: >-
   Configure a local MCP client to connect to the Cortex XSIAM MCP Server using
   Docker or a Poetry virtual environment.
+tags:
+  - cortex-xsiam
+  - configuration
 ---
 
 # Configure the MCP client

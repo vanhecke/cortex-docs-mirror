@@ -1,5 +1,7 @@
 ---
 description: Use BlueCat Address Manager data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BlueCat Address Manager

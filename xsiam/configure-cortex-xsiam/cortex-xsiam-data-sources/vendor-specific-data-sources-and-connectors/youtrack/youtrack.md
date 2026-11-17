@@ -1,5 +1,7 @@
 ---
 description: Use YouTrack data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # YouTrack

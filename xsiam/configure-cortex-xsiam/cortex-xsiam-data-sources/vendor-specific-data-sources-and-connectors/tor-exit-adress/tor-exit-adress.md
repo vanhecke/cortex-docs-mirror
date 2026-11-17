@@ -1,5 +1,7 @@
 ---
 description: Use Tor Exit Adress data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Tor Exit Adress

@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xsiam
+---
+
 # Help Center agent actions
 
 The Help Center agent performs specific diagnostic and administrative actions to inspect your Cortex environment and ground its troubleshooting recommendations in live diagnostics. The following table describes the capabilities and limitations of each automated action the agent can perform.

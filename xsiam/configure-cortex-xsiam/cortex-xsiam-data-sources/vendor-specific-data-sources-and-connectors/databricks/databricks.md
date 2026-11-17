@@ -1,5 +1,7 @@
 ---
 description: Use Databricks data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Databricks

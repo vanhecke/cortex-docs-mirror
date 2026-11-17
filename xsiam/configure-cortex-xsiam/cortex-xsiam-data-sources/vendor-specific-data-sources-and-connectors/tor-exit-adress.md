@@ -1,5 +1,7 @@
 ---
 description: Configure the Tor Exit Adress connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Tor Exit Adress

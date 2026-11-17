@@ -2,6 +2,8 @@
 description: >-
   Resolve Cortex XSIAM cases through remediation tasks and verified closure
   workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Resolve the case

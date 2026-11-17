@@ -1,5 +1,7 @@
 ---
 description: Use Email Hippo data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Email Hippo

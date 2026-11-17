@@ -1,5 +1,7 @@
 ---
 description: Configure the FTP Collector applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate FTP Collector

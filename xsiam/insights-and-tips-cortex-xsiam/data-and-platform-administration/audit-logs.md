@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM audit logs track administrative and investigative
   activity, retain records, and forward notifications to external services.
+tags:
+  - cortex-xsiam
 ---
 
 # Audit logs

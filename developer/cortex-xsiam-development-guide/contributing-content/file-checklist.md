@@ -1,5 +1,7 @@
 ---
 description: "A checklist of all the files you need to\_contribute\_to the Cortex XSIAM content repository."
+tags:
+  - cortex-xsiam
 ---
 
 # File checklist

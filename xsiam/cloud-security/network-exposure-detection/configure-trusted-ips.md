@@ -2,6 +2,8 @@
 description: >-
   Configure trusted public IP ranges in Cortex XSIAM to exclude approved
   addresses from Cloud Network Analyzer internet exposure evaluations.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure trusted IPs

@@ -1,5 +1,7 @@
 ---
 description: Add a Linux XDR Collector profile for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Add an XDR Collector profile for Linux

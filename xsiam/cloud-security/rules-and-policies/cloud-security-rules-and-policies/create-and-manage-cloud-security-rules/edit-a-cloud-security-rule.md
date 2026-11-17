@@ -2,6 +2,8 @@
 description: >-
   Edit cloud security rules in Cortex XSIAM and understand how changes affect
   related issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Edit a cloud security rule

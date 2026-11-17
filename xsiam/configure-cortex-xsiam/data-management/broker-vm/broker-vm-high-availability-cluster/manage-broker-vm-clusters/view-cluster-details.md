@@ -1,5 +1,8 @@
 ---
 description: View details for a Cortex XSIAM Broker VM cluster.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # View cluster details

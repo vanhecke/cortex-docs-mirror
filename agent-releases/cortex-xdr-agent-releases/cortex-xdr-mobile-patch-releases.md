@@ -1,5 +1,7 @@
 ---
 description: View the list of Cortex XDR agent releases for iOS and Android devices.
+tags:
+  - cortex-xdr-agent
 ---
 
 # Cortex XDR Mobile Patch Releases

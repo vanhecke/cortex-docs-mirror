@@ -1,5 +1,7 @@
 ---
 description: View and investigate AI assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AI assets

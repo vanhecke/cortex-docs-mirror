@@ -2,6 +2,8 @@
 description: >-
   Investigate, manage, and enrich threat indicators, including domains, IP
   addresses, URLs, and file hashes.
+tags:
+  - cortex-xsiam
 ---
 
 # XTI indicators

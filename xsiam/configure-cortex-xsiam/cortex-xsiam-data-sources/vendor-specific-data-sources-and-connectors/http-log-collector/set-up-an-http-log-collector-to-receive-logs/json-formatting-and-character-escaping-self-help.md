@@ -2,6 +2,8 @@
 description: >-
   Ensure your JSON is well-formed and doesn't include unescaped backslashes and
   control characters.
+tags:
+  - cortex-xsiam
 ---
 
 # JSON formatting and character escaping (self-help)

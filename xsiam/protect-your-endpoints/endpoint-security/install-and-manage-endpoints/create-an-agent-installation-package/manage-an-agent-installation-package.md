@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XDR agent installation packages and their deployment settings in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage an agent installation package

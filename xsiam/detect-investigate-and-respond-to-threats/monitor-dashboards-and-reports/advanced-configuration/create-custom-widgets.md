@@ -2,6 +2,8 @@
 description: >-
   Create custom Cortex XSIAM dashboard widgets using AI, XQL, scripts, and
   parameters.
+tags:
+  - cortex-xsiam
 ---
 
 # Create custom widgets

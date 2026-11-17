@@ -2,6 +2,10 @@
 description: >-
   This section contains the technical procedures required to safely decommission
   and offboard your Cortex XSIAM resources in Microsoft Azure.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Microsoft Azure offboarding overview

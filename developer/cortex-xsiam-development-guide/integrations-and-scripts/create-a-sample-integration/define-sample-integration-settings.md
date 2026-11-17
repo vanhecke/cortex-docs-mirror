@@ -1,5 +1,7 @@
 ---
 description: Define integration settings for a sample integration in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Define sample integration settings

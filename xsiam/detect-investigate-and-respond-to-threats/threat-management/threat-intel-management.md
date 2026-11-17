@@ -2,6 +2,8 @@
 description: >-
   Manage threat indicators, feeds, enrichment, and detection workflows with
   Threat Intel Management.
+tags:
+  - cortex-xsiam
 ---
 
 # Threat Intel Management

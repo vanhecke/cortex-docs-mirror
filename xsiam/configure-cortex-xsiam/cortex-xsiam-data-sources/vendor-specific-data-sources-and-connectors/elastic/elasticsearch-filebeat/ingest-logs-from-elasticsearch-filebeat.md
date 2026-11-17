@@ -1,5 +1,7 @@
 ---
 description: Collect Elasticsearch Filebeat data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Elasticsearch Filebeat

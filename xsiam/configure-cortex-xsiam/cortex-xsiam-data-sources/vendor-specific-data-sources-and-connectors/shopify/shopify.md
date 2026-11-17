@@ -1,5 +1,7 @@
 ---
 description: Use Shopify SaaS posture monitoring data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Shopify

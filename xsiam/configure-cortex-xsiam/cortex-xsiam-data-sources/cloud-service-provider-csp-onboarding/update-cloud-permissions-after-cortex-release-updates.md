@@ -2,6 +2,9 @@
 description: >-
   Manage permission updates for your cloud instances following new feature
   releases or bug fixes in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Update cloud permissions after Cortex XSIAM release updates

@@ -1,5 +1,7 @@
 ---
 description: Use Gainsight data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Gainsight

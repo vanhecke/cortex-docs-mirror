@@ -2,6 +2,8 @@
 description: >-
   Create interactive Cortex XSIAM grid fields for custom issue layouts with
   configurable tables, columns, and editable rows.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a grid field for an issue

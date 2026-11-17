@@ -2,6 +2,9 @@
 description: >-
   Monitor Cortex XDR agent operational status in Cortex XSIAM, including
   protected, partially protected, unprotected, and resource-impact states.
+tags:
+  - cortex-xsiam
+  - troubleshooting
 ---
 
 # Monitor agent operational status in Cortex XSIAM

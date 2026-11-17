@@ -3,6 +3,10 @@ description: >-
   How to offboard a Microsoft Azure subscription scope that was onboarded using
   ARM: A step-by-step technical guide to safely running the interactive
   offboarding script and cleaning up all resources.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Offboard Azure subscription (ARM)

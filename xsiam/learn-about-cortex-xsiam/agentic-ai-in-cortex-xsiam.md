@@ -3,6 +3,11 @@ description: >-
   Use the Cortex Agentic Assistant in Cortex XSIAM to investigate cases, perform
   threat hunting, and create scripts. Embed and run LLM prompts in playbooks.
   View AI case summaries.
+tags:
+  - cortex-xsiam
+  - agentic-ai
+  - licensing
+  - onboarding
 ---
 
 # Agentic AI in Cortex XSIAM

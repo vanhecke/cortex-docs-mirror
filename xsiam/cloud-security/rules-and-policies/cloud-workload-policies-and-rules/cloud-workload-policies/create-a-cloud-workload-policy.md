@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM cloud workload policies for misconfiguration, malware,
   secret, and trusted image protection.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a cloud workload policy

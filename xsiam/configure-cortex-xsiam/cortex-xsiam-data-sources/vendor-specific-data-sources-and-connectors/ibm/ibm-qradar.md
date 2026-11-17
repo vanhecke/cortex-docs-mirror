@@ -1,5 +1,7 @@
 ---
 description: Use IBM QRadar data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # IBM QRadar

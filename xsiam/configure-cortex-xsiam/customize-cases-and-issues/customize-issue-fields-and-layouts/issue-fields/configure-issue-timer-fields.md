@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM issue timer fields to track targets, risk thresholds,
   and timeout actions with scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure issue timer fields

@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM dashboard types and choose the right view for your
   security operations.
+tags:
+  - cortex-xsiam
 ---
 
 # Dashboard types

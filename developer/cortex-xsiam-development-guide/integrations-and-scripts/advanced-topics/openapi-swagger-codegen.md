@@ -2,6 +2,8 @@
 description: >-
   Use the openapi-codegen command in the Demisto SDK to generate a Cortex XSIAM
   integration package (YAML and Python files).
+tags:
+  - cortex-xsiam
 ---
 
 # OpenAPI (Swagger) Codegen

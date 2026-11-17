@@ -1,5 +1,7 @@
 ---
 description: Use CounterTrack data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CounterTack

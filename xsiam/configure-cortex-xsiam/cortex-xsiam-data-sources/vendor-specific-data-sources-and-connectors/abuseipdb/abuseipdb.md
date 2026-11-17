@@ -1,5 +1,7 @@
 ---
 description: Use AbuseIPDB data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AbuseIPDB

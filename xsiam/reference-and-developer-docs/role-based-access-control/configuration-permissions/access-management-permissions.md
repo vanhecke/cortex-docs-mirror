@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM users, roles, and access management settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Access management permissions

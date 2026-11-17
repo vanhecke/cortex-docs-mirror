@@ -1,5 +1,7 @@
 ---
 description: Use Kafka data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Kafka

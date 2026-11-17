@@ -1,5 +1,7 @@
 ---
 description: Use Claude automation and collection with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Claude Automation and Collection

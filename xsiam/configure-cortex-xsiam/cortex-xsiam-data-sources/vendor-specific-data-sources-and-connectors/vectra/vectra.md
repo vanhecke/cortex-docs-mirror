@@ -1,5 +1,7 @@
 ---
 description: Use Vectra data in Cortex XSIAM to collect detections and audits.
+tags:
+  - cortex-xsiam
 ---
 
 # Vectra

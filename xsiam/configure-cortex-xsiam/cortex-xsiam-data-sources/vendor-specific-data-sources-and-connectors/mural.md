@@ -1,5 +1,7 @@
 ---
 description: Configure the Mural connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Mural

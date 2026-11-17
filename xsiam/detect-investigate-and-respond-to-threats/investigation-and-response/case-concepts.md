@@ -2,6 +2,8 @@
 description: >-
   Learn Cortex XSIAM case concepts, including issues, grouping, scoring, SLAs,
   and causality.
+tags:
+  - cortex-xsiam
 ---
 
 # Case concepts

@@ -1,5 +1,7 @@
 ---
 description: Configure application criteria for asset management in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Application criteria

@@ -1,5 +1,7 @@
 ---
 description: Use Azure DevOps data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Azure DevOps

@@ -1,5 +1,7 @@
 ---
 description: Configure Cortex XSIAM host firewall policies for macOS endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Host firewall for macOS

@@ -1,5 +1,7 @@
 ---
 description: Use Intercom data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Intercom

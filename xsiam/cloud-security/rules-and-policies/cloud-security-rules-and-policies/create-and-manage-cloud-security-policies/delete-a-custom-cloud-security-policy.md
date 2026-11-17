@@ -2,6 +2,8 @@
 description: >-
   Remove custom cloud security policies in Cortex XSIAM that are no longer
   needed.
+tags:
+  - cortex-xsiam
 ---
 
 # Delete a custom cloud security policy

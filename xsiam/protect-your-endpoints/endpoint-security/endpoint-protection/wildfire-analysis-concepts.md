@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM and WildFire analyze unknown files, assign malware
   verdicts, and protect endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # WildFire analysis concepts

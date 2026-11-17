@@ -1,5 +1,7 @@
 ---
 description: Manage endpoint asset roles in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage Asset Roles for Endpoints

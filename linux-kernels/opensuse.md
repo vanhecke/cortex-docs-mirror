@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # OpenSUSE
 
 Cortex XDR agent supported kernel module versions for OpenSUSE, organized by architecture.

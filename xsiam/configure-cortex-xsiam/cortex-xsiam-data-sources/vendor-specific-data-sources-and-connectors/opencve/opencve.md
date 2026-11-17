@@ -1,5 +1,7 @@
 ---
 description: Use OpenCVE vulnerability intelligence data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenCVE

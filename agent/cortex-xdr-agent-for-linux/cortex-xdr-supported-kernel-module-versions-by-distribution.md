@@ -2,6 +2,9 @@
 description: >-
   To enable full endpoint protection features on Linux endpoints, you must use a
   supported Linux Kernel version.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Cortex XDR supported Kernel Module versions by distribution

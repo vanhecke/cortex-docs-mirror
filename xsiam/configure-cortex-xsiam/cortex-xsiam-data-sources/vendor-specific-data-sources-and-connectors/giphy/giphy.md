@@ -1,5 +1,7 @@
 ---
 description: Use Giphy data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Giphy

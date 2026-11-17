@@ -1,5 +1,7 @@
 ---
 description: Extract data from a JSON object stored in a Cortex XSIAM list.
+tags:
+  - cortex-xsiam
 ---
 
 # Extract data from a JSON object

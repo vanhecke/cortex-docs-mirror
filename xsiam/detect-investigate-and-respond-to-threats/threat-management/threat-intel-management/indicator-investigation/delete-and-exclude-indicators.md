@@ -2,6 +2,8 @@
 description: >-
   Delete unwanted indicators or exclude them from future ingestion and
   enrichment.
+tags:
+  - cortex-xsiam
 ---
 
 # Delete and exclude indicators

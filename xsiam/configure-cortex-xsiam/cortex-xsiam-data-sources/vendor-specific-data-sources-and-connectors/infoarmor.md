@@ -1,5 +1,7 @@
 ---
 description: Configure the InfoArmor connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # InfoArmor

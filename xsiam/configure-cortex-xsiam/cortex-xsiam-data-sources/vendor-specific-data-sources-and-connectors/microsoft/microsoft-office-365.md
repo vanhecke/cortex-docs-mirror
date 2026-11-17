@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Office 365 data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Office 365

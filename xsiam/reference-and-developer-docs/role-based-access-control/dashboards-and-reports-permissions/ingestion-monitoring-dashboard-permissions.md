@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM data ingestion monitoring dashboards.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingestion Monitoring dashboard permissions

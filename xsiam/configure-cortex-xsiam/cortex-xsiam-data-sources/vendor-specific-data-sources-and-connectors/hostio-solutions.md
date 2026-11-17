@@ -1,5 +1,7 @@
 ---
 description: Configure the Hostio Solutions connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Hostio Solutions

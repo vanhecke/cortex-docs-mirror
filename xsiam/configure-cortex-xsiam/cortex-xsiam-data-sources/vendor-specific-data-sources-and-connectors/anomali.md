@@ -1,5 +1,7 @@
 ---
 description: Configure the Anomali connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Anomali

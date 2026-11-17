@@ -1,5 +1,8 @@
 ---
 description: Learn more about archived data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Archived data

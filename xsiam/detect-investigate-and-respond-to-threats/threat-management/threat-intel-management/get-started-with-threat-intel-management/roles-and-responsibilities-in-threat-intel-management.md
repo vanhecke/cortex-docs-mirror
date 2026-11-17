@@ -2,6 +2,8 @@
 description: >-
   Understand the roles and responsibilities for configuring and operating Threat
   Intel Management.
+tags:
+  - cortex-xsiam
 ---
 
 # Roles and responsibilities in Threat Intel Management

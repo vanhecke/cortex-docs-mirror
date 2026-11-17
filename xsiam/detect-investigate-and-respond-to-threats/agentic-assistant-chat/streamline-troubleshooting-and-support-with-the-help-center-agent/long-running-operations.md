@@ -3,6 +3,8 @@ description: >-
   Learn how the Cortex XSIAM Help Center agent uses long-running operations to
   perform in-depth technical analysis in the background, track real-time
   progress, and automatically draft support cases.
+tags:
+  - cortex-xsiam
 ---
 
 # Long-running operations

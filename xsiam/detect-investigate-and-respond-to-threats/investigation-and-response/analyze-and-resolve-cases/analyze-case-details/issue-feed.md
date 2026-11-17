@@ -2,6 +2,8 @@
 description: >-
   Review the case issue feed in Cortex XSIAM to trace case activity
   chronologically.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue feed

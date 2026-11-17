@@ -2,6 +2,8 @@
 description: >-
   Find a container asset's base image in Cortex XSIAM to inspect registry image
   details and upstream or downstream lineage.
+tags:
+  - cortex-xsiam
 ---
 
 # Find the base image for an asset

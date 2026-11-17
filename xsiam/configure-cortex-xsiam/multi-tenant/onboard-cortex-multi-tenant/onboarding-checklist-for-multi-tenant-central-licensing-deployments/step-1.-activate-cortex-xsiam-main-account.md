@@ -2,6 +2,8 @@
 description: >-
   Activate the Cortex XSIAM main account in Cortex Gateway and configure its
   tenant name, region, subdomain, and encryption method.
+tags:
+  - cortex-xsiam
 ---
 
 # Step 1. Activate Cortex XSIAM (main account)

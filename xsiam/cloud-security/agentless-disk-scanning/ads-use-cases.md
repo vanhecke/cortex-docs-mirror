@@ -3,6 +3,10 @@ description: >-
   Learn how organizations use Agentless disk scanning to set compliance
   baselines, secure VM images and find security risks in unmanaged cloud
   resources.
+tags:
+  - cortex-cloud
+  - cortex-cloud-runtime
+  - cortex-xsiam
 ---
 
 # ADS use cases

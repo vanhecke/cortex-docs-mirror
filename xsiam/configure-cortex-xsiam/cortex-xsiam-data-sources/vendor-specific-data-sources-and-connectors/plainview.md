@@ -1,5 +1,7 @@
 ---
 description: Configure the Plainview connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Plainview

@@ -2,6 +2,8 @@
 description: >-
   Manage access to Cortex XSIAM data transformation rules and ingestion
   pipelines.
+tags:
+  - cortex-xsiam
 ---
 
 # Data Management permissions

@@ -1,5 +1,7 @@
 ---
 description: Create and manage relationships between indicators to capture threat context.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage indicator relationships

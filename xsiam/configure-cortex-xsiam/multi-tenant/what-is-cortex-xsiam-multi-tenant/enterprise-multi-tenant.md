@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM enterprise multi-tenancy to isolate subdivision data while
   centralizing threat visibility, licensing, and resource allocation.
+tags:
+  - cortex-xsiam
 ---
 
 # Enterprise multi-tenant

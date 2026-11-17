@@ -1,5 +1,7 @@
 ---
 description: Ingest Zscaler Internet Access data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zscaler Internet Access

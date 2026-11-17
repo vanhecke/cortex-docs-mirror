@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM stars important cases manually or through automated
   configurations.
+tags:
+  - cortex-xsiam
 ---
 
 # Case starring

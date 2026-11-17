@@ -1,5 +1,7 @@
 ---
 description: Review and analyze XQL query results in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Review XQL query results

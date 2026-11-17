@@ -1,5 +1,7 @@
 ---
 description: Configure the Securonix connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Securonix

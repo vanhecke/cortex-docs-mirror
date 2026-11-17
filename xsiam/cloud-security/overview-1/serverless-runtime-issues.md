@@ -2,6 +2,8 @@
 description: >-
   Investigate Cortex XSIAM serverless runtime issues from process, network, and
   filesystem policy violations.
+tags:
+  - cortex-xsiam
 ---
 
 # Serverless runtime issues

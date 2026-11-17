@@ -1,5 +1,7 @@
 ---
 description: Report false positives in Cortex XSIAM Data Classification.
+tags:
+  - cortex-xsiam
 ---
 
 # How to report a false positive in Cloud Data Classification

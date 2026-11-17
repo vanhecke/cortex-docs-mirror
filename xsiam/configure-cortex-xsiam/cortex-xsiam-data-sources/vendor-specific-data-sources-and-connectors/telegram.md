@@ -1,5 +1,7 @@
 ---
 description: Configure the Telegram connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Telegram

@@ -2,6 +2,8 @@
 description: >-
   Use Agentic Playbook Builder prompt examples to generate Cortex XSIAM security
   response playbooks for triage, enrichment, and remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # Agentic Playbook Builder prompt examples

@@ -1,5 +1,7 @@
 ---
 description: Configure the 1Password connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # 1Password

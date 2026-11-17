@@ -1,5 +1,7 @@
 ---
 description: Query asset inventory data with XQL in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Query the asset inventory via XQL

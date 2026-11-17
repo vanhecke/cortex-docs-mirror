@@ -2,6 +2,8 @@
 description: >-
   Use the Cortex XSIAM Automation Engineer agent to accelerate script
   development.
+tags:
+  - cortex-xsiam
 ---
 
 # Accelerate script development using the Automation Engineer agent

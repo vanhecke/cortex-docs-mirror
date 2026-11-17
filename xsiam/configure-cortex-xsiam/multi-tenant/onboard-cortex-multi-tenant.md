@@ -2,6 +2,8 @@
 description: >-
   Onboard Cortex XSIAM multi-tenant deployments by activating parent and child
   tenants and managing child tenant access.
+tags:
+  - cortex-xsiam
 ---
 
 # Onboard Cortex multi-tenant

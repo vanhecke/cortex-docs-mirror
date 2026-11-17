@@ -1,5 +1,7 @@
 ---
 description: Use Radware Cloud DDoS Protection Service data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Radware

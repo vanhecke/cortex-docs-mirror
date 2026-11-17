@@ -1,5 +1,7 @@
 ---
 description: Use MaxMind data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MaxMind

@@ -1,5 +1,7 @@
 ---
 description: Use AlgoSec data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AlgoSec

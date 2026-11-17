@@ -2,6 +2,9 @@
 description: >-
   Perform Cortex XSIAM health checks for prevention policies, Cortex XDR agents,
   WildFire testing, alerts, cases, and log ingestion.
+tags:
+  - cortex-xsiam
+  - troubleshooting
 ---
 
 # Perform health checks

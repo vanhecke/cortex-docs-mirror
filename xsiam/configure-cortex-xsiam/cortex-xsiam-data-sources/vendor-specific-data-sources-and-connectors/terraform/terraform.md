@@ -1,5 +1,7 @@
 ---
 description: Use Terraform data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Terraform

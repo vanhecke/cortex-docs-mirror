@@ -1,5 +1,8 @@
 ---
 description: "The Cortex MCP server enables you to leverage\_Cortex XSIAM's powerful capabilities directly through natural language."
+tags:
+  - cortex-xsiam
+  - configuration
 ---
 
 # Cortex MCP server

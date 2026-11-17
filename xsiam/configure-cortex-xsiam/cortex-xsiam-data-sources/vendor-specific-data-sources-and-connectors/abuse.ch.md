@@ -1,5 +1,7 @@
 ---
 description: Configure the abuse.ch connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # abuse.ch

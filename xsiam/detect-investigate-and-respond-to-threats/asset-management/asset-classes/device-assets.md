@@ -1,5 +1,7 @@
 ---
 description: View and investigate device assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Device assets

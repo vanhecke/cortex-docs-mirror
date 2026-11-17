@@ -1,5 +1,7 @@
 ---
 description: Use Sumo Logic data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sumo Logic

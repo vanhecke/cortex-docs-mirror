@@ -1,5 +1,7 @@
 ---
 description: Import file hash exceptions into allow and block lists in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Import file hash exceptions

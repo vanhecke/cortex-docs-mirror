@@ -1,5 +1,7 @@
 ---
 description: Manage allow and block lists for endpoint file execution in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage file execution

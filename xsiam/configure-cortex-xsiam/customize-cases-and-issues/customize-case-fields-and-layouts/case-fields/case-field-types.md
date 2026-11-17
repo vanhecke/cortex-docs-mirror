@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM case field types and select the right format for case
   data, investigation workflows, and reporting.
+tags:
+  - cortex-xsiam
 ---
 
 # Case field types

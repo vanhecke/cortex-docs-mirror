@@ -2,6 +2,8 @@
 description: >-
   Use the Threat Intel Agent to list, enrich, and update XTI indicators, and
   more.
+tags:
+  - cortex-xsiam
 ---
 
 # Using XTI with Threat Intel Agent

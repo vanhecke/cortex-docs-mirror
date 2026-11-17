@@ -2,6 +2,8 @@
 description: >-
   Connect a Docker V2-compliant registry to Cortex XSIAM for container image
   scanning.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect Docker V2 compliant container registry

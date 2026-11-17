@@ -1,5 +1,7 @@
 ---
 description: Use the Cortex XSIAM Work Plan to manage issue playbook tasks.
+tags:
+  - cortex-xsiam
 ---
 
 # Use the Work Plan in an investigation

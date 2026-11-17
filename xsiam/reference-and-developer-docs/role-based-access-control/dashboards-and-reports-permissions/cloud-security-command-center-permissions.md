@@ -1,5 +1,7 @@
 ---
 description: Manage access to the Cortex XSIAM Cloud Security Command Center.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Security Command Center permissions

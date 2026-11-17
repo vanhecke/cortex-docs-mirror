@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM playbook versions, test safely, and promote automation
   content between tenants.
+tags:
+  - cortex-xsiam
 ---
 
 # Playbook versioning and promotion

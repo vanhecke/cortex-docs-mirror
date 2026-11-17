@@ -2,6 +2,9 @@
 description: >-
   Manage Cortex XSIAM user groups for RBAC, SBAC scoping, SAML mapping, and
   Active Directory synchronization.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Manage Cortex XSIAM user groups

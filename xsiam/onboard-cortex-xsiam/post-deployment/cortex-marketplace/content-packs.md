@@ -2,6 +2,9 @@
 description: >-
   Explore pre-installed and recommended Cortex Marketplace content packs for
   integrations, playbooks, scripts, widgets, and security workflows.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Content packs

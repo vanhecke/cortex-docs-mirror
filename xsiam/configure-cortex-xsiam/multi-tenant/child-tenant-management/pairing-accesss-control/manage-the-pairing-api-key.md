@@ -2,6 +2,8 @@
 description: >-
   Learn to manage pairing access control and configure API key permissions and
   data scope in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage the pairing API key

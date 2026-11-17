@@ -3,6 +3,10 @@ description: >-
   Compare the Outpost networking options for a custom outpost: Default, Custom
   to bring your own network (BYON), and Egress routing off. Learn how each
   option affects outbound access and region selectio
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Outpost networking options

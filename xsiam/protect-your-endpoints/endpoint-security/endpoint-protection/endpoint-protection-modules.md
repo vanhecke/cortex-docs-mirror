@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM protection modules detect and prevent endpoint attacks
   across Windows, macOS, Linux, and Android.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint protection modules

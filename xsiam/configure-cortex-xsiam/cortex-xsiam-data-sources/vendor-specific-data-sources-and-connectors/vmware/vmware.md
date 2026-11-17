@@ -1,5 +1,7 @@
 ---
 description: Configure VMware security posture capabilities for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # VMWare

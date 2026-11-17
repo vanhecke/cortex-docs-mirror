@@ -2,6 +2,8 @@
 description: >-
   Use the Cortex XSIAM CDR Command Center to monitor cloud detection and
   response operations.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Detection and Response (CDR) Command Center

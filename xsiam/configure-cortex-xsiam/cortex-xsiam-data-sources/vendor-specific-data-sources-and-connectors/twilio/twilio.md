@@ -2,6 +2,8 @@
 description: >-
   Use Twilio data in Cortex XSIAM to send SMS notifications and collect SendGrid
   email activity.
+tags:
+  - cortex-xsiam
 ---
 
 # Twilio

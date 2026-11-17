@@ -1,5 +1,8 @@
 ---
 description: Add a data source or connector instance in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Add a new data source or instance

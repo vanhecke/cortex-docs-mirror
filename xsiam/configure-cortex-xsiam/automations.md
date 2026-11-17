@@ -2,6 +2,8 @@
 description: >-
   Automate Cortex XSIAM investigation, response, and operational workflows with
   rules, playbooks, scripts, and jobs.
+tags:
+  - cortex-xsiam
 ---
 
 # Automations

@@ -1,5 +1,8 @@
 ---
 description: Update Cortex XSIAM Broker VM applets independently.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Update Broker VM applets independently

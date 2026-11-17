@@ -1,5 +1,7 @@
 ---
 description: Configure the CryptoCurrency connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CryptoCurrency

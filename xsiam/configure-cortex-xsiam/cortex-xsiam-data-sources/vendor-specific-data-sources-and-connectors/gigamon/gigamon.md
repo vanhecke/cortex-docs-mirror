@@ -1,5 +1,7 @@
 ---
 description: Use Gigamon data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Gigamon

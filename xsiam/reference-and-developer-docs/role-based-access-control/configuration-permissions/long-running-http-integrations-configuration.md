@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM long-running HTTP integration configuration.
+tags:
+  - cortex-xsiam
 ---
 
 # Long-running HTTP Integrations configuration

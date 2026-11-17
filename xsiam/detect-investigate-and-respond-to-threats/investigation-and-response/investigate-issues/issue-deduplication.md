@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM uses issue deduplication to reduce duplicate security events.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue deduplication

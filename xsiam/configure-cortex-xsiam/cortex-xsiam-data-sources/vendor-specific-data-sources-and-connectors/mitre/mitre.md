@@ -1,5 +1,7 @@
 ---
 description: Use MITRE data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MITRE

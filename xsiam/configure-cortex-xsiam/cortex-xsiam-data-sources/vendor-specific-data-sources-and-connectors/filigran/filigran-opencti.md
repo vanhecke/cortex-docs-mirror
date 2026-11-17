@@ -1,5 +1,7 @@
 ---
 description: Use Filigran OpenCTI data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Filigran OpenCTI

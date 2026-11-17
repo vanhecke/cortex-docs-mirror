@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
+---
+
 # macOS 15 Sequoia system extensions configuration file
 
 This flow details how to deploy the Cortex XDR agent on macOS 15 Sequoia endpoints using the Palo Alto Networks system extensions configuration file.

@@ -2,6 +2,9 @@
 description: >-
   Manage Broker VM configuration, capacity, updates, and clusters in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Manage Broker VM

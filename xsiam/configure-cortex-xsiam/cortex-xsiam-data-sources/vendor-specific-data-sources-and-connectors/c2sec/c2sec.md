@@ -1,5 +1,7 @@
 ---
 description: Use C2SEC data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # C2SEC

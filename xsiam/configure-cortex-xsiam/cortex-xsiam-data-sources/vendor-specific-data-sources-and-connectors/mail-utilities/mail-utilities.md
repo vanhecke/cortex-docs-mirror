@@ -1,5 +1,7 @@
 ---
 description: Use Mail Utilities data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Mail Utilities

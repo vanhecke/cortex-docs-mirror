@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM remediation actions to restore files, scan endpoints, isolate
   devices, and automate recovery workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Remediation actions

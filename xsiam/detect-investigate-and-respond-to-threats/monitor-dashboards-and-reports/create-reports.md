@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM reports to present and share security data with
   stakeholders.
+tags:
+  - cortex-xsiam
 ---
 
 # Create reports

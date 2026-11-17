@@ -1,5 +1,7 @@
 ---
 description: Explore asset relationships and hierarchy views in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset hierarchy

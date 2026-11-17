@@ -1,5 +1,7 @@
 ---
 description: Enable or disable data profiles in Cortex XSIAM Data Classification.
+tags:
+  - cortex-xsiam
 ---
 
 # How to disable and enable data profiles in Cloud Data Classification

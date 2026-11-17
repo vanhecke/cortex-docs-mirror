@@ -2,6 +2,8 @@
 description: >-
   Follow this checklist to activate, configure access for, and pair Cortex XSIAM
   tenants using customer-owned licenses.
+tags:
+  - cortex-xsiam
 ---
 
 # Onboarding checklist for multi-tenant customer-owned license deployments

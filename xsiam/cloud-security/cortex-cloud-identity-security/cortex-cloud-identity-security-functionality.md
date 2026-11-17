@@ -1,5 +1,7 @@
 ---
 description: Explore Cloud Identity Security functionality in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Identity Security functionality

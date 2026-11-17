@@ -3,6 +3,10 @@ description: >-
   Follow the Oracle Cloud Infrastructure onboarding wizard and Cortex XSIAM
   creates a custom Terraform authentication template to be deployed in Oracle
   Cloud Infrastructure.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Oracle Cloud Infrastructure cloud onboarding

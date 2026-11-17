@@ -1,5 +1,7 @@
 ---
 description: Configure PingFederate authentication log collection for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PingFederate

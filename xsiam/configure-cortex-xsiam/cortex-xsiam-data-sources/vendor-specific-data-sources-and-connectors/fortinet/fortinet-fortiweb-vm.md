@@ -1,5 +1,7 @@
 ---
 description: Use Fortinet FortiWeb VM data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fortinet FortiWeb VM

@@ -1,5 +1,8 @@
 ---
 description: Learn how Endpoint DLP detects true file types in Cortex.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # True-file type detection

@@ -1,5 +1,7 @@
 ---
 description: Use Absolute data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Absolute

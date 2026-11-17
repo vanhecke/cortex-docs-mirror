@@ -1,5 +1,7 @@
 ---
 description: Use GitLab Automation and Collection data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # GitLab Automation and Collection

@@ -1,5 +1,7 @@
 ---
 description: Configure the Code42 connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Code42

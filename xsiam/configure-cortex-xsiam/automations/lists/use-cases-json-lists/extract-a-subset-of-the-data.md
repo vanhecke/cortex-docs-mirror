@@ -1,5 +1,7 @@
 ---
 description: Extract a subset of data from a Cortex XSIAM JSON list.
+tags:
+  - cortex-xsiam
 ---
 
 # Extract a subset of the data

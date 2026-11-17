@@ -1,5 +1,7 @@
 ---
 description: Customize indicator types and fields to organize threat intelligence data.
+tags:
+  - cortex-xsiam
 ---
 
 # Customize indicator fields and types

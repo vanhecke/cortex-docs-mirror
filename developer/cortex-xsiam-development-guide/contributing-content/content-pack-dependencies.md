@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM steps for identifying and fixing content pack dependencies.
+tags:
+  - cortex-xsiam
 ---
 
 # Content pack dependencies

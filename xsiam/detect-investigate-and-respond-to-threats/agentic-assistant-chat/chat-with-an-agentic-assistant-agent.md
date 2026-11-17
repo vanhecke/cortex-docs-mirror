@@ -1,5 +1,7 @@
 ---
 description: Tips for chatting with the Cortex Agentic Assistant in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Chat with an Agentic Assistant agent

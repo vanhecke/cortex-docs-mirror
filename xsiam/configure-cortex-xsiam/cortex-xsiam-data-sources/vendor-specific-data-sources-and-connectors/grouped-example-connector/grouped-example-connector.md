@@ -1,5 +1,7 @@
 ---
 description: Use Grouped Example Connector data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Grouped Example Connector

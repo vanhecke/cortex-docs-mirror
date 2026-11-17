@@ -2,6 +2,8 @@
 description: >-
   Customize Cortex XSIAM playbooks with data handling, loops, filters, and
   transformers.
+tags:
+  - cortex-xsiam
 ---
 
 # Customize your playbook

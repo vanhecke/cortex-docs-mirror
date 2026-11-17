@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM starring rules to automatically prioritize matching issues
   and their linked cases.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a starring configuration

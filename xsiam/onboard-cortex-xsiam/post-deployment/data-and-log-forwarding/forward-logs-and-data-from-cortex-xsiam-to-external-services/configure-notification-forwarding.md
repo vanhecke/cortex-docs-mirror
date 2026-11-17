@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM forwarding notifications for issues, cases, and audit
   logs with scoped filters, formats, grouping, and external destinations.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Configure notification forwarding

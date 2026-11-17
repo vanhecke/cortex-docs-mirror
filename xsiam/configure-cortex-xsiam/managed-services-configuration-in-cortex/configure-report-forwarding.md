@@ -2,6 +2,8 @@
 description: >-
   Configure an email address or distribution list to receive Cortex XSIAM
   reports from Unit 42 Managed Services.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure report forwarding

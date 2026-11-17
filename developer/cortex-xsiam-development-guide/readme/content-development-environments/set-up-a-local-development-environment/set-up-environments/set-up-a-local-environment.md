@@ -2,6 +2,8 @@
 description: >-
   Set up a local Cortex XSIAM development environment with pyenv, Poetry,
   Node.js, pipx, and Demisto SDK.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up a local environment

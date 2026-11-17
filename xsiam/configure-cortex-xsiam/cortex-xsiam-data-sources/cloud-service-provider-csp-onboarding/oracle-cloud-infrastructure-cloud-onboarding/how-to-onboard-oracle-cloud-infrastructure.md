@@ -2,6 +2,10 @@
 description: >-
   Follow the OCI onboarding wizard and Cortex XSIAM creates a custom
   authentication template to be applied in OCI.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # How to onboard Oracle Cloud Infrastructure

@@ -2,6 +2,8 @@
 description: >-
   Understand the Fair Usage Policy for data ingestion, connected sources, and
   API usage for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fair Usage policy for Cortex XSIAM

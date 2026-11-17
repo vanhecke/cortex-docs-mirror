@@ -1,5 +1,7 @@
 ---
 description: Use Gemini Enterprise data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Gemini Enterprise

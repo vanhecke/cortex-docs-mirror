@@ -2,6 +2,9 @@
 description: >-
   Manage Cortex XSIAM playbook and script access with role permissions,
   ownership, sharing, public visibility, and automation controls.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Manage access to playbooks and scripts

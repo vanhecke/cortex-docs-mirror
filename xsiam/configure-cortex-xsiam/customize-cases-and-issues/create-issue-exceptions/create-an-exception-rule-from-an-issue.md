@@ -2,6 +2,8 @@
 description: >-
   Create a Cortex XSIAM issue exception rule from a specific issue to pause its
   SLA timer and request approver review.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an exception rule from an issue

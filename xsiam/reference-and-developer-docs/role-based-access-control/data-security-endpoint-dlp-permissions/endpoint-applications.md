@@ -2,6 +2,8 @@
 description: >-
   Manage endpoint applications monitored by Data Loss Prevention in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint Applications

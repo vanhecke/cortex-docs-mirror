@@ -1,5 +1,7 @@
 ---
 description: Use Trellix Endpoint (HX) data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix Endpoint (HX)

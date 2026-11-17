@@ -1,5 +1,7 @@
 ---
 description: Configure the BitSight connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BitSight

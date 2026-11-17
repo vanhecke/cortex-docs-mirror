@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM integration and script metadata YAML file reference.
+tags:
+  - cortex-xsiam
 ---
 
 # Integration metadata YAML file

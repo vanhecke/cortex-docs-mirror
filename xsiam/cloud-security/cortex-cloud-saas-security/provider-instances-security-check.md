@@ -2,6 +2,8 @@
 description: >-
   Use Provider Instances Security Check in Cortex XSIAM to assess security
   posture across application instances.
+tags:
+  - cortex-xsiam
 ---
 
 # Provider Instances Security Check

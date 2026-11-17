@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM MSSP multi-tenant environments with centralized or
   customer-owned licensing for client security operations.
+tags:
+  - cortex-xsiam
 ---
 
 # MSSP multi-tenant

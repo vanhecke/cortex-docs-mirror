@@ -1,5 +1,7 @@
 ---
 description: Use Majestic data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Majestic

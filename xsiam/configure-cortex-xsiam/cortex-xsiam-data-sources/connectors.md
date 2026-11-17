@@ -1,5 +1,8 @@
 ---
 description: Configure connectors that collect and enrich data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Connectors

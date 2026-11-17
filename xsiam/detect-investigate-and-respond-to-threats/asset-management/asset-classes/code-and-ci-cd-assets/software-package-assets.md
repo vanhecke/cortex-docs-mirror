@@ -1,5 +1,7 @@
 ---
 description: View software package assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Software package assets

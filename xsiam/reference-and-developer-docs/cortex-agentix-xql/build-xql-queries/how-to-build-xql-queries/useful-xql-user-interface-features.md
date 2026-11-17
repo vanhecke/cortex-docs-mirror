@@ -1,5 +1,7 @@
 ---
 description: Explore Query Builder features for creating XQL queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Useful XQL user interface features

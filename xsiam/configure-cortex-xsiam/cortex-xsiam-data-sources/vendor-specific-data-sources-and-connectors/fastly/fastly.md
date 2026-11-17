@@ -1,5 +1,7 @@
 ---
 description: Use Fastly data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fastly

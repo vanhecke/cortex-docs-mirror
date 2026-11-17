@@ -2,6 +2,9 @@
 description: >-
   Activate Cortex XSIAM tenants in Cortex Gateway, including prerequisites,
   encryption, and access configuration.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Activate Cortex XSIAM

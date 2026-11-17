@@ -1,5 +1,7 @@
 ---
 description: Use Apollo.io data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Apollo.io

@@ -1,5 +1,7 @@
 ---
 description: Configure the Sonatype Nexus connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sonatype Nexus

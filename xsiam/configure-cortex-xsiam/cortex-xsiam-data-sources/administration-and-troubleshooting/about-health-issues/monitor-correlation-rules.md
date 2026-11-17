@@ -2,6 +2,9 @@
 description: >-
   Monitor correlation rule executions, audit status, errors, and related health
   issues in Cortex XSIAM
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Monitor Correlation rules

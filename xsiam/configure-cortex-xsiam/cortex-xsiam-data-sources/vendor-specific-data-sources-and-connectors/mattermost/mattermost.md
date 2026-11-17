@@ -1,5 +1,7 @@
 ---
 description: Use Mattermost data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Mattermost

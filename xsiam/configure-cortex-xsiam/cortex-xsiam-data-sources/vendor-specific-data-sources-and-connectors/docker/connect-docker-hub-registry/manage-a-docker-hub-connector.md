@@ -1,5 +1,7 @@
 ---
 description: Manage the Docker Hub registry connector in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage a Docker Hub connector

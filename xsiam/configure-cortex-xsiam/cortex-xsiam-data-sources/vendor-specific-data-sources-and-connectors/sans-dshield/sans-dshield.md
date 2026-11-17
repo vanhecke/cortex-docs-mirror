@@ -1,5 +1,7 @@
 ---
 description: Use SANS DShield data in Cortex XSIAM to fetch attack subnet feeds.
+tags:
+  - cortex-xsiam
 ---
 
 # SANS DShield

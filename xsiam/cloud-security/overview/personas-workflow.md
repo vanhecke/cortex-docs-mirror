@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM API security responsibilities and workflows for SOC analysts,
   security practitioners, and workload owners.
+tags:
+  - cortex-xsiam
 ---
 
 # Personas workflow

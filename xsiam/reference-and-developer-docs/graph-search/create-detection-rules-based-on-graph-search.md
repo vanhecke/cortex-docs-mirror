@@ -1,5 +1,7 @@
 ---
 description: Create detection rules from Graph Search queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create detection rules based on graph search

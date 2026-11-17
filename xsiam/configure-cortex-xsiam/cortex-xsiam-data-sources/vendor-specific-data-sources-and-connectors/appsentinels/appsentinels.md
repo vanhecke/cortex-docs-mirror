@@ -1,5 +1,7 @@
 ---
 description: Use AppSentinels data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AppSentinels

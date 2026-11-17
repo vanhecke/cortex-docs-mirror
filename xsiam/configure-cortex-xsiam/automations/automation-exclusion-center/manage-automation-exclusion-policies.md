@@ -2,6 +2,8 @@
 description: >-
   Create and manage Cortex XSIAM policies that exclude critical assets from
   automated remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage automation exclusion policies

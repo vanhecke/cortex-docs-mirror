@@ -2,6 +2,9 @@
 description: >-
   Use the Palo Alto Networks unified configuration profile for MDMs to
   seamlessly install the Cortex XDR agent on macOS endpoints.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Install with a unified configuration profile for MDMs

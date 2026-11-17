@@ -2,6 +2,8 @@
 description: >-
   Configure the Proofpoint Targeted Attack Protection connector for Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Proofpoint Targeted Attack Protection

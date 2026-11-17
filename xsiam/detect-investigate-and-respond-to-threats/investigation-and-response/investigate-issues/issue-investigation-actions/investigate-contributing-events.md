@@ -2,6 +2,8 @@
 description: >-
   Investigate correlation rule events in Cortex XSIAM that contributed to an
   issue.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate contributing events

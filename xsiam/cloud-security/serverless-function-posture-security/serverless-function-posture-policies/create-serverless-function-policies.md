@@ -2,6 +2,8 @@
 description: >-
   Create serverless function policies with rules and cloud account scopes in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create serverless function policies

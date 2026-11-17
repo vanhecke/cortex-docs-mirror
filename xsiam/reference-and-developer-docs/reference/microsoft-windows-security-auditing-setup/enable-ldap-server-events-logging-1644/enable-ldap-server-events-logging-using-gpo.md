@@ -2,6 +2,8 @@
 description: >-
   Configure LDAP server Event ID 1644 logging through Group Policy for Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable LDAP server events logging using GPO

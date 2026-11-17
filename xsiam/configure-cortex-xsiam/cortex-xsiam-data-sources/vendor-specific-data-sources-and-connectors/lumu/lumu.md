@@ -1,5 +1,7 @@
 ---
 description: Use Lumu data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Lumu

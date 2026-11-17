@@ -1,5 +1,7 @@
 ---
 description: Use Atlassian data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Atlassian

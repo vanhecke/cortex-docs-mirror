@@ -1,5 +1,7 @@
 ---
 description: Configure a Cortex XSIAM engine to connect through a web proxy.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure the engine to use a web proxy

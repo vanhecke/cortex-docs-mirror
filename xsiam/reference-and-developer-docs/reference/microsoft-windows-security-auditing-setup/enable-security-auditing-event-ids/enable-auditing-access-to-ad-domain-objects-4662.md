@@ -2,6 +2,8 @@
 description: >-
   Configure Active Directory domain object auditing for Windows Event ID 4662 in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable auditing access to AD domain objects - 4662

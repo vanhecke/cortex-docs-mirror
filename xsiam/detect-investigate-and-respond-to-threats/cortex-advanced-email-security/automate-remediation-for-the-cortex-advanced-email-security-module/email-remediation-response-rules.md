@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM Email Remediation Response Rules to automate responses
   to email threats.
+tags:
+  - cortex-xsiam
 ---
 
 # Email Remediation Response Rules

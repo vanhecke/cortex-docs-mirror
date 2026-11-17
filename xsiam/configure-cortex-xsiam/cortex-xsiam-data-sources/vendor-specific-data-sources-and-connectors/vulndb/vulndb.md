@@ -1,5 +1,7 @@
 ---
 description: Use VulnDB vulnerability intelligence data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # VulnDB

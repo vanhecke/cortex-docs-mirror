@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM content pack metadata file reference for Marketplace publishing.
+tags:
+  - cortex-xsiam
 ---
 
 # Content pack metadata file

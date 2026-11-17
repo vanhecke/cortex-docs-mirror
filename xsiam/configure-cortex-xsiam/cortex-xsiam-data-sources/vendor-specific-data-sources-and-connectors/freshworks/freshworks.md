@@ -1,5 +1,7 @@
 ---
 description: Use Freshworks data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Freshworks

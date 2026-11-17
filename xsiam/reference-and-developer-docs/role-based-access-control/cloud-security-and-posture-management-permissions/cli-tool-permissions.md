@@ -1,5 +1,7 @@
 ---
 description: Configure CLI Tool permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CLI Tool permissions

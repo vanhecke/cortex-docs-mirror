@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM AI prompt permissions using role-based access control.
+tags:
+  - cortex-xsiam
 ---
 
 # AI prompts role-based access control

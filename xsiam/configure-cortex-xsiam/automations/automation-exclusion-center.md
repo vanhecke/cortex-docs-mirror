@@ -2,6 +2,8 @@
 description: >-
   Protect critical Cortex XSIAM assets from automated remediation using
   exclusion policies.
+tags:
+  - cortex-xsiam
 ---
 
 # Automation Exclusion Center

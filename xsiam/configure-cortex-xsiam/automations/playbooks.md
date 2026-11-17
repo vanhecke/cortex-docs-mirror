@@ -2,6 +2,8 @@
 description: >-
   Build and manage Cortex XSIAM playbooks for automated investigation and
   response workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Playbooks

@@ -1,5 +1,7 @@
 ---
 description: Use Cisco Umbrella data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco Umbrella

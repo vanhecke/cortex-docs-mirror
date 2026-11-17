@@ -2,6 +2,8 @@
 description: >-
   Monitor case and issue resolution times in Cortex XSIAM against configured
   SLAs.
+tags:
+  - cortex-xsiam
 ---
 
 # Monitor and track resolution times

@@ -1,5 +1,7 @@
 ---
 description: View and investigate network assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Network assets

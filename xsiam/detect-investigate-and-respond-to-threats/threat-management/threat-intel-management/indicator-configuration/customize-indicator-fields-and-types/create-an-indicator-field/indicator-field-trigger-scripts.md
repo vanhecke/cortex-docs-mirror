@@ -1,5 +1,7 @@
 ---
 description: Use trigger scripts to run actions when indicator field values change.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator field trigger scripts

@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM automation rules that trigger autonomous playbooks.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage autonomous automation rules

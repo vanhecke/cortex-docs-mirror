@@ -1,5 +1,7 @@
 ---
 description: Use Infoblox data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Infoblox

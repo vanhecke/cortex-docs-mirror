@@ -1,5 +1,7 @@
 ---
 description: Configure the Red Hat connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Red Hat

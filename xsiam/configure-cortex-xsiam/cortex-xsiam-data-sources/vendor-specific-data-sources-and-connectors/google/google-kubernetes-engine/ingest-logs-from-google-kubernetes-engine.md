@@ -1,5 +1,7 @@
 ---
 description: Collect Google Kubernetes Engine data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Google Kubernetes Engine

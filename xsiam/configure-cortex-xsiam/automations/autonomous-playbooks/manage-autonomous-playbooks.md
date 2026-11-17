@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM autonomous playbooks and their automation settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage autonomous playbooks

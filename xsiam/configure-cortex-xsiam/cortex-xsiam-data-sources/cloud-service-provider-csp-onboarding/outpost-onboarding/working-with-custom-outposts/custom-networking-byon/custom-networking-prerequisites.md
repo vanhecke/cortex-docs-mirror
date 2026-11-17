@@ -2,6 +2,10 @@
 description: >-
   For custom outposts with custom networking (BYON): confirm that your network
   and outbound path meet the prerequisites before you create the outpost.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Custom networking prerequisites

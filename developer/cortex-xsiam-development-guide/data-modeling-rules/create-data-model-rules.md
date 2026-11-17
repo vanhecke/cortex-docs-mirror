@@ -2,6 +2,8 @@
 description: >-
   Once events are ingested in the data set, create data model rules in the
   repository and then map the ingested raw events to Cortex XSIAM system fields.
+tags:
+  - cortex-xsiam
 ---
 
 # Create data model rules

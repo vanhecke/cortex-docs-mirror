@@ -1,5 +1,7 @@
 ---
 description: Use NetQuest data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # NetQuest

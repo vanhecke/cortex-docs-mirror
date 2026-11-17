@@ -2,6 +2,8 @@
 description: >-
   Use the Cortex XSIAM War Room to review evidence, investigate issues, and
   record response actions.
+tags:
+  - cortex-xsiam
 ---
 
 # War Room and evidence

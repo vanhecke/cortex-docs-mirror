@@ -1,5 +1,7 @@
 ---
 description: Configure the ExtraHop connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ExtraHop

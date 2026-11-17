@@ -2,6 +2,8 @@
 description: >-
   Configure the SAP Ariba connector for Cortex XSIAM security posture monitoring
   and remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # SAP Ariba

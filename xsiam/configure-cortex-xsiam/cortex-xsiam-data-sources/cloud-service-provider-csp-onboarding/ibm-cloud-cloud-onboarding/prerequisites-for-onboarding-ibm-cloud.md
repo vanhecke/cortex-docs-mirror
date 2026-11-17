@@ -2,6 +2,10 @@
 description: >-
   Before you begin onboarding IBM Cloud, review the required permissions, tools,
   and credentials.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Prerequisites for onboarding IBM Cloud

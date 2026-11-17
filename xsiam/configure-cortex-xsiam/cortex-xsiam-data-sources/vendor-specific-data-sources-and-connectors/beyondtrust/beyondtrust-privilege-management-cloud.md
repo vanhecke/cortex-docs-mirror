@@ -1,5 +1,7 @@
 ---
 description: Use BeyondTrust Privilege Management Cloud data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BeyondTrust Privilege Management Cloud

@@ -2,6 +2,8 @@
 description: >-
   Create serverless function attack path rules to identify connected risks in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an attack path rule for serverless functions

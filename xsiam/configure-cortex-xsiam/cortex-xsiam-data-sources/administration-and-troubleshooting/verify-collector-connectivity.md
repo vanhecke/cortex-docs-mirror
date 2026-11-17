@@ -2,6 +2,10 @@
 description: >-
   Check collector connection status, investigate errors, and track connectivity
   changes in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - automations-and-soar
 ---
 
 # Verify collector connectivity

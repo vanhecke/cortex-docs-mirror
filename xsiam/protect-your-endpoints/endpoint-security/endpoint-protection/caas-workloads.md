@@ -1,5 +1,7 @@
 ---
 description: Deploy the Cortex XSIAM container-embedded agent to protect CaaS workloads.
+tags:
+  - cortex-xsiam
 ---
 
 # CaaS Workloads

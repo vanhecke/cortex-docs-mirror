@@ -2,6 +2,9 @@
 description: >-
   Deploy Cortex XSIAM Network Scanner to discover assets, assess
   vulnerabilities, and investigate issues.
+tags:
+  - cortex-xsiam
+  - exposure-management
 ---
 
 # Cortex Network Scanner

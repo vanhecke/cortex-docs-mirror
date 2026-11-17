@@ -1,5 +1,7 @@
 ---
 description: Ingest PingFederate data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PingFederate

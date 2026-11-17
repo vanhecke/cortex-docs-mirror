@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # CentOS
 
 Cortex XDR agent supported kernel module versions for CentOS, organized by architecture.

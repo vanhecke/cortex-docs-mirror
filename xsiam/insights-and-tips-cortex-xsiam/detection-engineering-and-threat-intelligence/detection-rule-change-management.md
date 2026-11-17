@@ -2,6 +2,8 @@
 description: >-
   Learn how to safely test, version, export, and audit detection rule changes in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Detection rule change management

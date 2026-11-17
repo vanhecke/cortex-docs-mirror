@@ -1,5 +1,7 @@
 ---
 description: Understand XDR Collector content updates for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # About Cortex XDR Collector content updates

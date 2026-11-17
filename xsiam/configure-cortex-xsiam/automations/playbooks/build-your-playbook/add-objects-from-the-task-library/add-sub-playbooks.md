@@ -1,5 +1,7 @@
 ---
 description: Add sub-playbooks to reuse workflow logic and tasks in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Add sub-playbooks

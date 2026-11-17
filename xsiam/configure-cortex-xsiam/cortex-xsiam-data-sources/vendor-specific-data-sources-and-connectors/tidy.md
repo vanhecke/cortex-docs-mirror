@@ -1,5 +1,7 @@
 ---
 description: Configure the Tidy connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Tidy

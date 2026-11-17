@@ -2,6 +2,8 @@
 description: >-
   Follow Cortex XSIAM playbook best practices for reliable, maintainable
   automation.
+tags:
+  - cortex-xsiam
 ---
 
 # Best practices for playbooks

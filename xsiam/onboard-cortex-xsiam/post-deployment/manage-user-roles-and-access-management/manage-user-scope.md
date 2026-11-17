@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM Scope-Based Access Control (SBAC) for users, groups,
   and API keys across assets, cases, endpoints, and dataset rows.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Manage user scope

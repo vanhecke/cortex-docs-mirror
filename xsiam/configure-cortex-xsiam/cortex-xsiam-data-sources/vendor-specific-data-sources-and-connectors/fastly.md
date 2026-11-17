@@ -1,5 +1,7 @@
 ---
 description: Configure the Fastly connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fastly

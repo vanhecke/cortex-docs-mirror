@@ -2,6 +2,8 @@
 description: >-
   Learn Cloud AI Security concepts in Cortex XSIAM, including AI assets, risks,
   and findings.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Cloud AI Security concepts

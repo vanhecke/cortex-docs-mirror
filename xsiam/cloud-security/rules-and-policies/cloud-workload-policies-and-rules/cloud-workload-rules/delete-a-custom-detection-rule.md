@@ -2,6 +2,8 @@
 description: >-
   Delete a Cortex XSIAM custom cloud workload detection rule that is no longer
   required.
+tags:
+  - cortex-xsiam
 ---
 
 # Delete a custom detection rule

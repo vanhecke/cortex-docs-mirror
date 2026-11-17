@@ -3,6 +3,10 @@ description: >-
   How to offboard a Microsoft Azure tenant onboarded with the Entra ID only
   option from Cortex XSIAM: A step-by-step technical guide to safely removing
   deployed resources.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Offboard Azure tenant with Entra ID only

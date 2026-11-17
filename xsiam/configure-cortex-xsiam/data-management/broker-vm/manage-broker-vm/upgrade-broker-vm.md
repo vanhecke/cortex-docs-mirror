@@ -1,5 +1,8 @@
 ---
 description: Upgrade a Broker VM that supports Cortex XSIAM data collection.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Upgrade Broker VM

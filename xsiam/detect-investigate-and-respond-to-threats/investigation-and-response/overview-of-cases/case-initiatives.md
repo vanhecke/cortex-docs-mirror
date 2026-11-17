@@ -2,6 +2,8 @@
 description: >-
   Learn how initiatives extend cases to track long-term, strategic security
   programs.
+tags:
+  - cortex-xsiam
 ---
 
 # Case initiatives

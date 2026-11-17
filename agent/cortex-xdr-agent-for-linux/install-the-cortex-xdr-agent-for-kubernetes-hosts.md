@@ -1,5 +1,8 @@
 ---
 description: How to install the Cortex XDR agent on a Kubernetes host.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Install the Cortex XDR Agent for Kubernetes Hosts

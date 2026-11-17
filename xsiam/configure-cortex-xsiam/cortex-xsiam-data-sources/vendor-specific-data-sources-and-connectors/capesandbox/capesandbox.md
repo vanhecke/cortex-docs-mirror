@@ -1,5 +1,7 @@
 ---
 description: Use CAPESandbox data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CAPESandbox

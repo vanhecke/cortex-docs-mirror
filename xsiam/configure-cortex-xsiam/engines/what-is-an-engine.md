@@ -2,6 +2,8 @@
 description: >-
   Learn what a Cortex XSIAM engine is and how it securely runs integrations and
   automation.
+tags:
+  - cortex-xsiam
 ---
 
 # What is an engine?

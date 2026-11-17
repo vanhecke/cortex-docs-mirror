@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM PowerShell development guidance.
+tags:
+  - cortex-xsiam
 ---
 
 # PowerShell

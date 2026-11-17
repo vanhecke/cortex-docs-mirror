@@ -2,6 +2,10 @@
 description: >-
   Configure firewall access to Cortex XSIAM resources using required FQDNs, IP
   addresses, ports, and App-IDs.
+tags:
+  - cortex-xsiam
+  - admin
+  - agent-management
 ---
 
 # Enable access to required PANW resources

@@ -1,5 +1,7 @@
 ---
 description: Configure the YouTrack connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # YouTrack

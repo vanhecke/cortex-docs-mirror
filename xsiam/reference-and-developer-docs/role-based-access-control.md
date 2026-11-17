@@ -1,5 +1,7 @@
 ---
 description: Learn how to limit role permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Role-Based Access Control

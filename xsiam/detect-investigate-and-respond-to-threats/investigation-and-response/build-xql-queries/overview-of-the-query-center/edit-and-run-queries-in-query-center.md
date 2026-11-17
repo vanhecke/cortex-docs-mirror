@@ -1,5 +1,7 @@
 ---
 description: Edit and run Cortex XSIAM queries from Query Center.
+tags:
+  - cortex-xsiam
 ---
 
 # Edit and run queries in Query Center

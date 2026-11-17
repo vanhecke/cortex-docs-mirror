@@ -2,6 +2,9 @@
 description: >-
   Reference legacy Cortex XSIAM IOC and BIOC issue log formats for email and
   syslog, including fields, prefixes, and categories.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Log format for IOC and BIOC issues

@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Query Builder templates to query datasets without writing
   XQL.
+tags:
+  - cortex-xsiam
 ---
 
 # Query Builder templates

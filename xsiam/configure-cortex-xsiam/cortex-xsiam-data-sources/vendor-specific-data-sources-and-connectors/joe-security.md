@@ -1,5 +1,7 @@
 ---
 description: Configure the Joe Security connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Joe Security

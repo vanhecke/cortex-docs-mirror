@@ -2,6 +2,8 @@
 description: >-
   Analyze Cortex XSIAM forensic evidence through issues, timelines, and key
   assets.
+tags:
+  - cortex-xsiam
 ---
 
 # Analysis and documentation

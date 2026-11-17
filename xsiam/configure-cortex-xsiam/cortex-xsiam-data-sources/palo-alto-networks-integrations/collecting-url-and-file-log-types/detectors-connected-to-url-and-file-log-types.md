@@ -3,6 +3,9 @@ description: >-
   Review Cortex XSIAM detectors affected when URL or File log collection is
   disabled, including impacts on cyberattack detection, investigation context,
   and correlation rules.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Detectors connected to URL and File log types

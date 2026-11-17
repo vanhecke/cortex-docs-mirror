@@ -1,5 +1,7 @@
 ---
 description: Reference the API Security scan report schema for Cortex CLI in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # API Security scan report schema

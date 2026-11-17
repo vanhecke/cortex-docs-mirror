@@ -1,5 +1,7 @@
 ---
 description: Configure the SAP connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SAP

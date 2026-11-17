@@ -1,5 +1,7 @@
 ---
 description: Ingest Okta logs and configuration data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs and data from Okta

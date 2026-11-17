@@ -1,5 +1,9 @@
 ---
 description: Manage data source and connector instances in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - automations-and-soar
 ---
 
 # Manage instances

@@ -2,6 +2,9 @@
 description: >-
   Understand the Cortex XSIAM data storage lifecycle, including hot and cold
   storage, retention extensions, and Event Forwarding exports.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Data storage lifecycle

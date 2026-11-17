@@ -2,6 +2,8 @@
 description: >-
   Investigate connected endpoint and firewall events in Cortex XSIAM with the
   network causality view.
+tags:
+  - cortex-xsiam
 ---
 
 # Network causality view

@@ -2,6 +2,8 @@
 description: >-
   Understand how Cortex XSIAM cloud workload rules detect violations and
   policies create issues or apply preventive actions.
+tags:
+  - cortex-xsiam
 ---
 
 # How policies and rules work together

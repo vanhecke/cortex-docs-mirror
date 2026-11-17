@@ -1,5 +1,7 @@
 ---
 description: "Code conventions for\_Cortex XSIAM."
+tags:
+  - cortex-xsiam
 ---
 
 # Developing

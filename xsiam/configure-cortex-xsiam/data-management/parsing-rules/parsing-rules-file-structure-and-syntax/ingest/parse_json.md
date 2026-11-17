@@ -1,5 +1,8 @@
 ---
 description: Use `parse_json` in Cortex XSIAM Parsing Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # parse\_json

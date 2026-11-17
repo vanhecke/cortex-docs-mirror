@@ -1,5 +1,7 @@
 ---
 description: Query Windows Event Log records for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Query Windows Event Log records

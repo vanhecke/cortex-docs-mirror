@@ -2,6 +2,8 @@
 description: >-
   Send external alerts to Cortex XSIAM and map source fields using External
   Issue Mapping.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest external alerts

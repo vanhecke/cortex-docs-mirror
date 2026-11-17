@@ -2,6 +2,9 @@
 description: >-
   Configure external applications in Cortex XSIAM to forward cases, issues, and
   logs to email, Slack, syslog, Amazon S3, Amazon SQS, Splunk, and webhooks.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Configure external applications for forwarding

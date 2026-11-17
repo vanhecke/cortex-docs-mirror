@@ -1,5 +1,7 @@
 ---
 description: Review Cortex XSIAM Action Center fields, statuses, and action details.
+tags:
+  - cortex-xsiam
 ---
 
 # Action Center reference information

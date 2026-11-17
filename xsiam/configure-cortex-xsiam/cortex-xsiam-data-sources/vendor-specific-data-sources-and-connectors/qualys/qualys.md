@@ -2,6 +2,8 @@
 description: >-
   Use Qualys vulnerability, compliance, and file integrity monitoring data in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Qualys

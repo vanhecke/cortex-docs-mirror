@@ -1,5 +1,7 @@
 ---
 description: Use Asana data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Asana

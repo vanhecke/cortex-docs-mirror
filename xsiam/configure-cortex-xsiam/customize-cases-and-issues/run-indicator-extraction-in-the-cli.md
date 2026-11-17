@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM War Room CLI commands to extract, enrich, and run reputation
   checks on indicators.
+tags:
+  - cortex-xsiam
 ---
 
 # Run indicator extraction in the CLI

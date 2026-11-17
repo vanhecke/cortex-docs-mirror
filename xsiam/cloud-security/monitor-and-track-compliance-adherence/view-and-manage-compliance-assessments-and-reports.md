@@ -2,6 +2,8 @@
 description: >-
   Review Cortex XSIAM assessment results and generate or schedule downloadable
   compliance reports.
+tags:
+  - cortex-xsiam
 ---
 
 # View and manage compliance assessments and reports

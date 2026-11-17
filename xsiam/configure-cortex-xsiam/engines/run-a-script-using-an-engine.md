@@ -1,5 +1,7 @@
 ---
 description: Run Cortex XSIAM automation scripts on an engine or load-balancing group.
+tags:
+  - cortex-xsiam
 ---
 
 # Run a script using an engine

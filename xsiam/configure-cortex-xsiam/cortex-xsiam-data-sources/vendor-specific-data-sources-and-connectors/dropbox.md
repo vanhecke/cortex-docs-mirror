@@ -1,5 +1,7 @@
 ---
 description: Configure the Dropbox data source and connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Dropbox

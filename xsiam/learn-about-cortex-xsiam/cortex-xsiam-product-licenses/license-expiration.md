@@ -1,5 +1,8 @@
 ---
 description: Learn more about the Cortex XSIAM license expiration and validation period.
+tags:
+  - cortex-xsiam
+  - licensing
 ---
 
 # License expiration

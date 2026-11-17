@@ -1,5 +1,7 @@
 ---
 description: Use Harness data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Harness

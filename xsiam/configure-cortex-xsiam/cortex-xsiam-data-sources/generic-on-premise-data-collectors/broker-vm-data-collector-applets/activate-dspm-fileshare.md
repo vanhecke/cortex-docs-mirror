@@ -1,5 +1,7 @@
 ---
 description: Configure the DSPM Fileshare applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate DSPM Fileshare

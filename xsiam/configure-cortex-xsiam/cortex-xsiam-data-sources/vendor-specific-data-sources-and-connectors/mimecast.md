@@ -1,5 +1,7 @@
 ---
 description: Configure the Mimecast connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Mimecast

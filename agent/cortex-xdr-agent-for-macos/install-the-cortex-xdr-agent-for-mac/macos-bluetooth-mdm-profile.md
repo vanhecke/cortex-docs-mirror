@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
+---
+
 # MacOS Bluetooth MDM profile
 
 Follow these steps to deploy the MDM profile for macOS endpoints running the Cortex XDR agent with the device control Bluetooth feature, using the Palo Alto Networks Bluetooth configuration profile file. This configuration is only needed if you are using the Mac Bluetooth device control feature.

@@ -1,5 +1,7 @@
 ---
 description: Use built-in standards or create and edit custom standards in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Use a built-in or custom standard

@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xsiam
+---
+
 # CYFIRMA
 
 {% hint style="warning" %}

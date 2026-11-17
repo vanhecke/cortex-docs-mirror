@@ -2,6 +2,9 @@
 description: >-
   Install and configure the DLP browser extension on Windows and macOS
   endpoints.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # Install the DLP browser extension on your endpoint

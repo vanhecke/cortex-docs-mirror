@@ -2,6 +2,8 @@
 description: >-
   Create a Cortex XSIAM integration directory and initialize its pack using
   demisto-sdk.
+tags:
+  - cortex-xsiam
 ---
 
 # Create your integration directory

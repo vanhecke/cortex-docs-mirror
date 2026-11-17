@@ -1,5 +1,7 @@
 ---
 description: Understand how Cortex XSIAM re-evaluates container registry scan results.
+tags:
+  - cortex-xsiam
 ---
 
 # Scan re-evaluation process

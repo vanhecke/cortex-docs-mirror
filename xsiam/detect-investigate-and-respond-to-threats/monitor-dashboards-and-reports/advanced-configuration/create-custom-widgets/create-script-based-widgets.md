@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM script-based widgets to display custom dashboard data and
   insights.
+tags:
+  - cortex-xsiam
 ---
 
 # Create script-based widgets

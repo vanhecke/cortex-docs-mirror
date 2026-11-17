@@ -2,6 +2,9 @@
 description: >-
   Create custom Cortex MCP Server tools with OpenAPI or Python to extend Cortex
   XSIAM investigations, case management, and issue workflows.
+tags:
+  - cortex-xsiam
+  - configuration
 ---
 
 # Create custom Cortex MCP server tools

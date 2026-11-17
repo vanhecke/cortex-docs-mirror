@@ -2,6 +2,9 @@
 description: >-
   Create rules that control sensitive data as it moves between systems and
   devices.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # Create data-in-motion rules

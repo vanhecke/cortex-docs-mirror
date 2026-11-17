@@ -1,5 +1,7 @@
 ---
 description: Configure the SMIME Messaging connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SMIME Messaging

@@ -1,5 +1,7 @@
 ---
 description: Explore XQL query examples in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # About examples

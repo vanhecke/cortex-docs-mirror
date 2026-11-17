@@ -1,5 +1,7 @@
 ---
 description: Configure the ArcSight connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ArcSight

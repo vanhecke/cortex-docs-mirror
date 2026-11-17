@@ -2,6 +2,8 @@
 description: >-
   Move Cortex XDR agents between managing servers without reinstalling endpoints
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Move agents between managing servers

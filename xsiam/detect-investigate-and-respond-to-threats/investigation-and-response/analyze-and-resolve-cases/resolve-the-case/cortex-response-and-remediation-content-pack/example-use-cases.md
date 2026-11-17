@@ -1,5 +1,7 @@
 ---
 description: Explore Response and Remediation playbook use cases in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Example use cases

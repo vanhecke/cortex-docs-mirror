@@ -2,6 +2,8 @@
 description: >-
   Understand Cortex XSIAM file analysis and the Cortex XDR agent exploit and
   malware protection flow.
+tags:
+  - cortex-xsiam
 ---
 
 # File analysis and protection flow

@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM BIOC rules to detect suspicious behavior and generate
   issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a BIOC rule

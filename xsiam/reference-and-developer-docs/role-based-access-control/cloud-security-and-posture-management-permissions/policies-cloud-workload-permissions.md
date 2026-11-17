@@ -1,5 +1,7 @@
 ---
 description: Configure Cloud Workload policy permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Policies - Cloud Workload permissions

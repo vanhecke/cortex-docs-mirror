@@ -1,5 +1,7 @@
 ---
 description: Resolve Cortex XSIAM cases manually, through playbooks, or with the API.
+tags:
+  - cortex-xsiam
 ---
 
 # How to resolve a case

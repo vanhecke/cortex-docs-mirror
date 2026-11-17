@@ -1,5 +1,7 @@
 ---
 description: Use GRR data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # GRR

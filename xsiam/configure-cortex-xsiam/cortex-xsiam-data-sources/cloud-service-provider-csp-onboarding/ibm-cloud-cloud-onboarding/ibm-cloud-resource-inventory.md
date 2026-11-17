@@ -2,6 +2,10 @@
 description: >-
   Review the IBM Cloud resources that the Cortex XSIAM Terraform authentication
   template creates in your IBM Cloud account.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # IBM Cloud resource inventory

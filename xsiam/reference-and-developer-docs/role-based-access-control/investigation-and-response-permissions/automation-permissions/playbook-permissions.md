@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM playbooks and automated response workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Playbook permissions

@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM multi-tenant deployments, including child tenants,
   licensing, data isolation, and centralized security operations.
+tags:
+  - cortex-xsiam
 ---
 
 # Multi-Tenant

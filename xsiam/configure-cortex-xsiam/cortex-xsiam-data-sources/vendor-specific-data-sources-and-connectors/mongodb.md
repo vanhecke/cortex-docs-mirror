@@ -1,5 +1,7 @@
 ---
 description: Configure the MongoDB data source and connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MongoDB

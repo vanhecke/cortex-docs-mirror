@@ -1,5 +1,9 @@
 ---
 description: Onboard Alibaba Cloud resources to Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # How to onboard Alibaba Cloud

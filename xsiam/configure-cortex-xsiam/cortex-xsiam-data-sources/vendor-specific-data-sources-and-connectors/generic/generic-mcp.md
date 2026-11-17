@@ -1,5 +1,7 @@
 ---
 description: Use Generic MCP data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Generic MCP

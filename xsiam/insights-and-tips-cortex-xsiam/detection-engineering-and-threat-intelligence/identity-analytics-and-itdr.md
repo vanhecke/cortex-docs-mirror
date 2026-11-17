@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM Identity Analytics and ITDR detect identity threats and
   assess user risk.
+tags:
+  - cortex-xsiam
 ---
 
 # Identity analytics and ITDR

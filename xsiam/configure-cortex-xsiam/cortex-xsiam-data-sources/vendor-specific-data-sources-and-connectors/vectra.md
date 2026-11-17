@@ -1,5 +1,7 @@
 ---
 description: Configure the Vectra connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Vectra

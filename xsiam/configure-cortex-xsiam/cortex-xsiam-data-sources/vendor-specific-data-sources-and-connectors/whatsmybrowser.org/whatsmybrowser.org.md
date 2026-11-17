@@ -1,5 +1,7 @@
 ---
 description: Use WhatsMyBrowser.org data in Cortex XSIAM user-agent parsing.
+tags:
+  - cortex-xsiam
 ---
 
 # WhatsMyBrowser.org

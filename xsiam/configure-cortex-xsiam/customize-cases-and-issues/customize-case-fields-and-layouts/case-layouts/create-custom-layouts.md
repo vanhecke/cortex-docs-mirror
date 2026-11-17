@@ -2,6 +2,8 @@
 description: >-
   Create custom Cortex XSIAM case layouts with case fields, tabs, sections, and
   action buttons for different case types.
+tags:
+  - cortex-xsiam
 ---
 
 # Create custom layouts

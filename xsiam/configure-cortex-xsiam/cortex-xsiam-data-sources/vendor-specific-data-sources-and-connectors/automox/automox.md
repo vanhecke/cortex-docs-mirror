@@ -1,5 +1,7 @@
 ---
 description: Use Automox data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Automox

@@ -1,5 +1,7 @@
 ---
 description: Configure the DeHashed connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # DeHashed

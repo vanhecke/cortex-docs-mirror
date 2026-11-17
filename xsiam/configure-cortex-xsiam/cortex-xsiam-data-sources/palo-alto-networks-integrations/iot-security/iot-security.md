@@ -1,5 +1,8 @@
 ---
 description: Use IoT Security data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # IoT Security

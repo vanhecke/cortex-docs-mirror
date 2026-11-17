@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Identity Analytics to identify anomalous user and
   identity-related behavior.
+tags:
+  - cortex-xsiam
 ---
 
 # Identity Analytics

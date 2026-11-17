@@ -1,5 +1,7 @@
 ---
 description: Configure the JSONWhoIs.com connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # JSONWhoIs.com

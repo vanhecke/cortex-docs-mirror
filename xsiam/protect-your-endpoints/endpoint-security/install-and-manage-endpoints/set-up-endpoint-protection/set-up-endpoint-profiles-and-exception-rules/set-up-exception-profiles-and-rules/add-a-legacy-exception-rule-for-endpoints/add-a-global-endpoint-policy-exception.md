@@ -1,5 +1,7 @@
 ---
 description: Add global Cortex XSIAM endpoint policy exceptions for selected endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a global endpoint policy exception

@@ -1,5 +1,7 @@
 ---
 description: Configure the Asana connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Asana

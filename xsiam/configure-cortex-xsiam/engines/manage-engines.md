@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM engines and load-balancing groups for integrations and
   automation.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage engines

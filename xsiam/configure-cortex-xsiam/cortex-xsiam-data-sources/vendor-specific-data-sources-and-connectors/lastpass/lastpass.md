@@ -1,5 +1,7 @@
 ---
 description: Use LastPass data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # LastPass

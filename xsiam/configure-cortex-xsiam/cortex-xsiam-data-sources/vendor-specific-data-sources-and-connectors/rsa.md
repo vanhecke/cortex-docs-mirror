@@ -1,5 +1,7 @@
 ---
 description: Configure the RSA connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # RSA

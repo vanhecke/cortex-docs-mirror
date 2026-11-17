@@ -1,5 +1,7 @@
 ---
 description: Configure the SysAid connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SysAid

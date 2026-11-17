@@ -1,5 +1,7 @@
 ---
 description: Use MuleSoft data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MuleSoft

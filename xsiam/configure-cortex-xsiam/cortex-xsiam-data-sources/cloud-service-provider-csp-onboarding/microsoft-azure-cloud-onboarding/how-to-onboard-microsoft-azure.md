@@ -2,6 +2,10 @@
 description: >-
   Follow the Azure onboarding wizard, and Cortex creates a custom authentication
   template to be executed in Azure.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # How to onboard Microsoft Azure
@@ -106,9 +110,9 @@ When you enter your Azure tenant ID, Cortex XSIAM checks whether the Cortex serv
     * **Registry scanning:** A container registry scanner that scans registry images for vulnerabilities, malware, and secrets. For more details, see [Configure registry scanning for cloud accounts](../../../../cloud-security/container-registry-scanning/configure-registry-scanning-for-cloud-accounts).
     *   **Serverless functions scanning:** Implement serverless scanning to detect and remediate vulnerabilities within serverless functions during the development lifecycle. Seamless integration into CI/CD pipelines enables automated security scans for a continuously secure pre-production environment.
 
-        * **Allow connection to private serverless functions:** (Optional - only available with outpost scan) When serverless scanning runs from the outpost environment, it uses a dynamic IP address. Azure Functions with IP-based network restrictions will block the scanner. Enabling this option assigns a fixed IP address that can be whitelisted.
+        * **Allow connection to private serverless functions:** Lets Cortex XSIAM scan Azure Functions that have public network access turned off (`publicNetworkAccess` set to `Disabled`), such as functions that use virtual network (VNet) integration or private endpoints. Without this setting, Cortex XSIAM discovers these functions but can't reach their code. With it, Cortex XSIAM temporarily connects to the function's storage account through a private endpoint, without exposing the function to the internet. The setting is available when **Serverless functions scanning** is on, and works with both **Cloud Scan** and **Scan with Outpost**. It's on by default when you onboard a new instance. For an existing instance, it's off until you turn it on by editing the instance. The setting doesn't change your VNet integration, private endpoints, or Azure network rules.
 
-        <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>Enabling this feature requires additional permissions. Download and run the Terraform template again to apply the permissions required to scan private serverless resources. Private serverless resources are resources that are accessible only through private networks and aren’t publicly accessible.</p></div>
+        <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> Turning on <strong>Allow connection to private serverless functions</strong> requires additional Azure permissions. Download and apply the Terraform or ARM template to grant them. Until you apply the template, Cortex XSIAM doesn't scan private serverless functions. This also applies when you turn on the setting for an existing instance.</p></div>
     * **Automation:** Use automation to pre-configure a list of integrations and associated commands to automate security issue responses. Commands can be utilized individually or as part of custom playbooks for issue remediation.
       * **Log Level:** (Optional - for Automation only) Configure the automation integration logging level. Possible values are:
         * Off (Default)
@@ -143,15 +147,15 @@ When you enter your Azure tenant ID, Cortex XSIAM checks whether the Cortex serv
 * Your cloud provider may charge standard outbound data transfer (egress) fees when scanning with an [Outpost](../outpost-onboarding).
 {% endhint %}
 
-*   **Static IP Access:** (Optional) Use this option when your Azure Functions restrict inbound access by IP address. When these access restrictions block the outpost, Cortex XSIAM discovers the functions but cannot download their code for serverless scanning. Turn on **Static IP Access** to retrieve a static IP address that you add to your Azure Functions allow list, so that the outpost can reach your serverless resources.
+*   **Static IP Access:** (Optional) Use this option when your Azure Functions keep public network access on but allow inbound access only from specific IP addresses. These access restrictions block Cortex XSIAM, so Cortex XSIAM discovers the functions but can't download their code for serverless scanning. Turn on **Static IP Access** to retrieve a static IP address for a region, and then add the IP address to the allow list of your Azure Functions. Static IP Access works with both **Cloud Scan** and **Scan with Outpost**. Static IP Access is separate from **Allow connection to private serverless functions**. Use Static IP Access for functions that restrict access to specific IP addresses. Use **Allow connection to private serverless functions** for functions that have public network access turned off.
 
     <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important:</strong> Provisioning a static IP address may incur additional Azure charges for setup and maintenance.</p></div>
 
     1. Turn on **Static IP Access**.
     2. Select a **Region**. Cortex XSIAM retrieves the static IP address for the selected region.
-    3. Copy the IP address and add it to the access restrictions of your Azure Functions.
+    3. Copy the IP address and add it to the access restrictions of your Azure Functions. Cortex XSIAM downloads the function code through the Advanced Tools (SCM) site, so if the SCM site has its own access restrictions, add the IP address there too.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> Cortex XSIAM assigns the static IP address per region. There is no fixed, published list of IP addresses. If you change the scan mode or the outpost, Cortex XSIAM clears the selected region and IP address, and you must select the region again.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> Cortex XSIAM assigns the static IP address per region. There is no fixed, published list of IP addresses. If you change the scan mode, Cortex XSIAM turns off <strong>Static IP Access</strong> and clears the region and IP address. If you change the outpost, Cortex XSIAM clears the region and IP address. In both cases, select the region again.</p></div>
 
 ## Save the configuration and download the template
 

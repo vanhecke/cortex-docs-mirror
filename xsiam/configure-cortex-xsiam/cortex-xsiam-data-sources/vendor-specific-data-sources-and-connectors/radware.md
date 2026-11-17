@@ -1,5 +1,7 @@
 ---
 description: Configure the Radware connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Radware

@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM XQL query limits, timeouts, and visibility controls to
   protect tenant performance and query privacy.
+tags:
+  - cortex-xsiam
 ---
 
 # XQL query management

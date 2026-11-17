@@ -2,6 +2,8 @@
 description: >-
   Step-by-step instructions and Azure CLI examples for creating the
   User-Assigned Managed Identity for Azure Event Hub.
+tags:
+  - cortex-xsiam
 ---
 
 # Create the User-Assigned Managed Identity for Azure Event Hub

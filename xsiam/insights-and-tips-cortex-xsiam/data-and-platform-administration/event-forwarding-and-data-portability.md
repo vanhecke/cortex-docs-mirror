@@ -2,6 +2,8 @@
 description: >-
   Learn how to export Cortex XSIAM event data, query results, detection rules,
   playbooks, scripts, and layouts for integration or migration.
+tags:
+  - cortex-xsiam
 ---
 
 # Event forwarding and data portability

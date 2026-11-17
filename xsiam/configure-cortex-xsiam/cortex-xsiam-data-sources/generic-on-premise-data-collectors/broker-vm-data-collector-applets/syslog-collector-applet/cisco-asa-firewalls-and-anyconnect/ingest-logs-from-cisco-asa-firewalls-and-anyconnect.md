@@ -1,5 +1,7 @@
 ---
 description: Ingest Cisco ASA and AnyConnect logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Cisco ASA firewalls and AnyConnect

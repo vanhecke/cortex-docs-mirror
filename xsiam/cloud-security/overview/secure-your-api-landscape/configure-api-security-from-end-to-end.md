@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM API security with gateway integrations, traffic
   collection, and agent-based protection policies.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure API security from end to end

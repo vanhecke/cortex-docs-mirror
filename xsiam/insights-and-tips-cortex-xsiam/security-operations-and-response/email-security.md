@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM email security to detect, investigate, and respond to
   Microsoft 365 threats and third-party alerts.
+tags:
+  - cortex-xsiam
 ---
 
 # Email security

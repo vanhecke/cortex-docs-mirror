@@ -2,6 +2,8 @@
 description: >-
   Start Cortex XSIAM case analysis from the Cases page, a unified workspace for
   investigation and response.
+tags:
+  - cortex-xsiam
 ---
 
 # Start case analysis

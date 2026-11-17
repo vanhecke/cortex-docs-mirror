@@ -2,6 +2,8 @@
 description: >-
   Prerequisite tools and environments for developing content for contributions
   to Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Contribution requirements

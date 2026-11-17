@@ -1,5 +1,7 @@
 ---
 description: Configure the Cloaken connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloaken

@@ -1,5 +1,7 @@
 ---
 description: Configure the Orca Security connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Orca Security

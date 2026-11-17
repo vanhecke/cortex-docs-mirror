@@ -1,5 +1,8 @@
 ---
 description: Deploy a Cortex XSIAM Broker VM on Google Cloud Platform.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Set up Broker VM on Google Cloud Platform (GCP)

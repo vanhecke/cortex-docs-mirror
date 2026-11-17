@@ -1,5 +1,7 @@
 ---
 description: Collect Fortinet Fortigate data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fortinet Fortigate

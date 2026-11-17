@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM identity rules to detect excessive or unused cloud
   permissions.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an identity rule

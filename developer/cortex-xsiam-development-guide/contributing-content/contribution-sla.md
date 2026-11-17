@@ -2,6 +2,8 @@
 description: >-
   An SLA detailing the required services and the expected level of services when
   contributing content to the Cortex XSIAM Marketplace
+tags:
+  - cortex-xsiam
 ---
 
 # Contribution SLA

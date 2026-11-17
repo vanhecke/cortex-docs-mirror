@@ -1,5 +1,8 @@
 ---
 description: Review event forwarding fields by Cortex XSIAM event type.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Endpoints Event Forwarding - included/excluded fields by event type

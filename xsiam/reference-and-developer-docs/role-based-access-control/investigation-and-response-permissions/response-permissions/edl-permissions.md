@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM External Dynamic Lists for firewall-enforced threat
   blocking.
+tags:
+  - cortex-xsiam
 ---
 
 # EDL permissions

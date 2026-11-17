@@ -1,5 +1,7 @@
 ---
 description: Use Atlassian Automation and Collection data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Atlassian Automation and Collection

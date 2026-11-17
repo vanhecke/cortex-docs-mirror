@@ -3,6 +3,10 @@ description: >-
   Standard outposts are the recommended way to create dedicated set of
   infrastructure resources that extends the reach of Cortex XSIAM into your
   environment.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Working with standard outposts

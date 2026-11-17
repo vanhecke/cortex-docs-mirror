@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM Email Security Analytics Rules to detect suspicious
   email activity and create issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Email Security Analytics Rules

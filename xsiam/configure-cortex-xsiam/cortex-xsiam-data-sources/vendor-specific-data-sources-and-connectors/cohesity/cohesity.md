@@ -1,5 +1,7 @@
 ---
 description: Use Cohesity data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cohesity

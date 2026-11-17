@@ -1,5 +1,7 @@
 ---
 description: Configure the OpenPhish connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenPhish

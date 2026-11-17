@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xdr-agent
+  - cortex-xdr
+---
+
 # Windows
 
 ### Supported Windows operating systems

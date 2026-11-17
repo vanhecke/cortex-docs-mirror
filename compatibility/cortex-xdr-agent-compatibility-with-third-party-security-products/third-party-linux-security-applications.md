@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xdr-agent
+  - cortex-xdr
+---
+
 # Third-party Linux security applications
 
 | Application Name | Limitations                                                                                                                                                                                                                                                                           |

@@ -2,6 +2,8 @@
 description: >-
   Control access to case and issue layouts, including their layout rules in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Layout permissions

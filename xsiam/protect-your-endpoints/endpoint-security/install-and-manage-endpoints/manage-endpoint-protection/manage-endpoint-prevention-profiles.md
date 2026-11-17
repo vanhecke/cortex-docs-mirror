@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM endpoint prevention profiles and their applied protection
   settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage endpoint prevention profiles

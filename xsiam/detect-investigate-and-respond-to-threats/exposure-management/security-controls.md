@@ -2,6 +2,9 @@
 description: >-
   Use Cortex XSIAM security controls to assess compensating-control
   effectiveness and residual exposure risk.
+tags:
+  - cortex-xsiam
+  - exposure-management
 ---
 
 # Security controls

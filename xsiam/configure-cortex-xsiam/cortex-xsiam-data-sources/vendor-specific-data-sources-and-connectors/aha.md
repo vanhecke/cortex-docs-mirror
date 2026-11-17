@@ -1,5 +1,7 @@
 ---
 description: Configure the Aha connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Aha

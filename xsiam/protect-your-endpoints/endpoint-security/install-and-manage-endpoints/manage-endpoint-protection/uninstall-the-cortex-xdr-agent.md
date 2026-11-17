@@ -1,5 +1,7 @@
 ---
 description: Uninstall Cortex XDR agents from endpoints through Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Uninstall the Cortex XDR agent

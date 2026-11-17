@@ -2,6 +2,8 @@
 description: >-
   Investigate and take actions on your endpoints in the Cortex XSIAM Action
   Center.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate endpoints

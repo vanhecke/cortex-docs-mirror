@@ -1,5 +1,7 @@
 ---
 description: Learn how to onboard supported SaaS AI agents in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect SaaS AI

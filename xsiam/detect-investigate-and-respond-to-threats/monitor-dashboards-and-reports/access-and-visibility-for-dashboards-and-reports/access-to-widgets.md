@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM access to dashboard widgets and the data they display.
+tags:
+  - cortex-xsiam
 ---
 
 # Access to widgets

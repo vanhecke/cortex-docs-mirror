@@ -2,6 +2,8 @@
 description: >-
   Use Threat Inbox to review, investigate, and respond to suspected email
   threats in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Threat Inbox

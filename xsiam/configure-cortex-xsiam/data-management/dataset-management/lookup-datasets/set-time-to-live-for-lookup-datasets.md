@@ -1,5 +1,8 @@
 ---
 description: Set retention periods for Cortex XSIAM lookup datasets.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Set time to live for lookup datasets

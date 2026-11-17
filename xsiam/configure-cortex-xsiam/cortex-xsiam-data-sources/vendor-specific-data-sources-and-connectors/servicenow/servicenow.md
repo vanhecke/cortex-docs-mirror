@@ -1,5 +1,7 @@
 ---
 description: Use ServiceNow data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ServiceNow

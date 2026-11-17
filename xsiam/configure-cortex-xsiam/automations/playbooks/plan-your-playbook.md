@@ -2,6 +2,8 @@
 description: >-
   Plan Cortex XSIAM playbooks that automate your investigation and response
   workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Plan your playbook

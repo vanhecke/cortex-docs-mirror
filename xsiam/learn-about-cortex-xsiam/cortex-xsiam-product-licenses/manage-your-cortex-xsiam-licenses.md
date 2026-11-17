@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM product licenses and monitor their usage.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage your Cortex XSIAM licenses

@@ -1,5 +1,7 @@
 ---
 description: Configure integration commands that retrieve reputation data for indicators.
+tags:
+  - cortex-xsiam
 ---
 
 # Reputation commands

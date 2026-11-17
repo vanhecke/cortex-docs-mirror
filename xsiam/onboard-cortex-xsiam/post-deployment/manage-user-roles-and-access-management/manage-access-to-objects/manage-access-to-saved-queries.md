@@ -2,6 +2,9 @@
 description: >-
   Manage Cortex XSIAM saved XQL query access with role permissions, ownership,
   sharing, public visibility, and Query Library controls.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Manage access to saved queries

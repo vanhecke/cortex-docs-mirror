@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM ITDR to detect and prevent malicious LDAP queries that target
   Active Directory.
+tags:
+  - cortex-xsiam
 ---
 
 # Prevent malicious LDAP queries

@@ -1,5 +1,7 @@
 ---
 description: Use Proofpoint data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Proofpoint

@@ -1,5 +1,8 @@
 ---
 description: Create custom Parsing Rules for Cortex XSIAM data.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Create Parsing Rules

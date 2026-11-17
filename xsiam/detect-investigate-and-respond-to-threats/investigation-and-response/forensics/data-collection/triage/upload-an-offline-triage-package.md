@@ -2,6 +2,8 @@
 description: >-
   Upload offline triage packages to Cortex XSIAM for forensic data ingestion and
   analysis.
+tags:
+  - cortex-xsiam
 ---
 
 # Upload an offline triage package

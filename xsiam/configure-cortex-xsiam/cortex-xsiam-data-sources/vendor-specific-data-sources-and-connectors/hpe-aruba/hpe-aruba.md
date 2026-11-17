@@ -1,5 +1,7 @@
 ---
 description: Use HPE Aruba data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # HPE Aruba

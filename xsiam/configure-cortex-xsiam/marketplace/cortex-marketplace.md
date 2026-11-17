@@ -2,6 +2,9 @@
 description: >-
   Search Cortex XSIAM Marketplace content by use case, integration, and
   category.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Cortex Marketplace

@@ -1,5 +1,7 @@
 ---
 description: Load and verify custom Cortex checks with Cortex CLI in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Custom Cortex checks and signature verification

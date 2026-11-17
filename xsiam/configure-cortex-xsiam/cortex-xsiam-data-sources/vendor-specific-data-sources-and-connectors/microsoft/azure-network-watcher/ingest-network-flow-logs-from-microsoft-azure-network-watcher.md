@@ -1,5 +1,7 @@
 ---
 description: Collect Microsoft Azure Network Watcher data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest network flow logs from Microsoft Azure Network Watcher

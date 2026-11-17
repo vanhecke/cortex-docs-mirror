@@ -1,5 +1,7 @@
 ---
 description: "Create playbooks with the Playbook Editor to automate complex workflows in\_Cortex XSIAM without requiring complicated coding. Add the playbook to a content pack."
+tags:
+  - cortex-xsiam
 ---
 
 # Playbooks

@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM integration logo requirements for size and background.
+tags:
+  - cortex-xsiam
 ---
 
 # Integration Logo Requirements

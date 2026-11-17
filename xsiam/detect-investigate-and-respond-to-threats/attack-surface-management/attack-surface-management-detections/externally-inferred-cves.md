@@ -2,6 +2,9 @@
 description: >-
   Use Cortex XSIAM to identify externally inferred CVEs affecting
   internet-facing assets and prioritize remediation.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Externally inferred CVEs

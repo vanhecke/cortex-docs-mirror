@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for generating integration YAML from Python.
+tags:
+  - cortex-xsiam
 ---
 
 # Generate YAML from Python

@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM discovers, scans, and evaluates container images in
   onboarded registries to identify and continuously monitor security risks.
+tags:
+  - cortex-xsiam
 ---
 
 # How Container Registry Scanning Works

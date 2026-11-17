@@ -2,6 +2,10 @@
 description: >-
   Understand Cortex XSIAM health issues, their types, and how to view and
   investigate them.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - automations-and-soar
 ---
 
 # Health issues in Cortex XSIAM

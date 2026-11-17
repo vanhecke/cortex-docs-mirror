@@ -2,6 +2,8 @@
 description: >-
   Monitor and troubleshoot Cortex XSIAM playbook automations by using XQL
   datasets and automation logs to identify execution issues and analyze results.
+tags:
+  - cortex-xsiam
 ---
 
 # Monitor and troubleshoot playbook automations with XQL datasets

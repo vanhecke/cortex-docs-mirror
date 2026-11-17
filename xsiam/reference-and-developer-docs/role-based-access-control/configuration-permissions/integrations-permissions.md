@@ -2,6 +2,8 @@
 description: >-
   Manage access to Cortex XSIAM integration configuration and available
   instances.
+tags:
+  - cortex-xsiam
 ---
 
 # Integrations Permissions

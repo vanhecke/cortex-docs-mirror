@@ -1,5 +1,7 @@
 ---
 description: Use PAT Helpdesk Advanced data in Cortex XSIAM service management.
+tags:
+  - cortex-xsiam
 ---
 
 # PAT Helpdesk Advanced

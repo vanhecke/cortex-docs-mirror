@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM automation and integrations, including playbooks, ITSM
   connections, and promotion workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Automation and integrations

@@ -1,5 +1,7 @@
 ---
 description: Configure Identity Security permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Identity Security permissions

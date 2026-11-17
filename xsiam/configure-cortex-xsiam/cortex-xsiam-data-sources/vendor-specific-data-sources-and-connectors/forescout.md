@@ -1,5 +1,7 @@
 ---
 description: Configure the ForeScout connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ForeScout

@@ -1,5 +1,7 @@
 ---
 description: Manage global prevention exceptions and their endpoint scope in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Global Exceptions

@@ -3,6 +3,8 @@ description: >-
   Push and pull Cortex XSIAM content through a remote repository to synchronize
   playbooks, scripts, and integrations between development and production
   tenants.
+tags:
+  - cortex-xsiam
 ---
 
 # Push and pull content

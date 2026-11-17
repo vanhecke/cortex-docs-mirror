@@ -1,5 +1,7 @@
 ---
 description: Run Cortex CLI Code Security scans for applications in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI usage for Cortex Cloud Application Security

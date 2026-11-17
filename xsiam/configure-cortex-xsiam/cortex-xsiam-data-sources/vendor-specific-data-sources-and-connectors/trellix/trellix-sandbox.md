@@ -1,5 +1,7 @@
 ---
 description: Use Trellix Sandbox data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix Sandbox

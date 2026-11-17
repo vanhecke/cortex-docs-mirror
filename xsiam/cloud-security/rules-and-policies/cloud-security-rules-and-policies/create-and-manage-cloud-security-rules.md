@@ -2,6 +2,8 @@
 description: >-
   Create and manage custom cloud security rules for detecting cloud security
   risks in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create and manage cloud security rules

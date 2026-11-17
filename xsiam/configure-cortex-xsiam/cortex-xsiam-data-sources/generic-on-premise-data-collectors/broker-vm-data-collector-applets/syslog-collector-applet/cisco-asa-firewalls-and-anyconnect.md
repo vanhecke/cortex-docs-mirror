@@ -1,5 +1,7 @@
 ---
 description: Ingest Cisco ASA and AnyConnect data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco ASA firewalls and AnyConnect

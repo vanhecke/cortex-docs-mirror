@@ -1,5 +1,7 @@
 ---
 description: Use Cisco ASA firewalls and AnyConnect data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco ASA firewalls and AnyConnect

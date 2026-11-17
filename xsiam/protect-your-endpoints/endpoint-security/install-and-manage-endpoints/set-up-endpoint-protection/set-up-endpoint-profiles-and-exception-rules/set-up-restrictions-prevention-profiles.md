@@ -2,6 +2,8 @@
 description: >-
   Configure restrictions prevention profiles to control executable activity on
   endpoints in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up restrictions prevention profiles

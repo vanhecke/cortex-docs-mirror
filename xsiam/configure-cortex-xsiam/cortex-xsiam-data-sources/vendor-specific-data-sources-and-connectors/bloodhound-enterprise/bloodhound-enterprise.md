@@ -1,5 +1,7 @@
 ---
 description: Use BloodHound Enterprise data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BloodHound Enterprise

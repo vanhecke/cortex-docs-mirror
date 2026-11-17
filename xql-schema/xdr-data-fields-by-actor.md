@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # XDR\_DATA Fields by Actor
 
 This section lists the xdr\_data dataset fields grouped according to each actor.

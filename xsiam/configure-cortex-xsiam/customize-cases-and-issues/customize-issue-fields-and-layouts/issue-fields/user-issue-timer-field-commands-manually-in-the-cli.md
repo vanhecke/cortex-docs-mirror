@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM CLI commands to set, start, pause, stop, and reset issue
   timer fields and SLA targets.
+tags:
+  - cortex-xsiam
 ---
 
 # Use issue timer field commands in the CLI

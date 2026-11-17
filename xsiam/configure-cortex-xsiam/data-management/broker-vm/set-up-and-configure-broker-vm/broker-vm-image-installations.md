@@ -2,6 +2,9 @@
 description: >-
   Install a Cortex XSIAM Broker VM image on supported cloud and virtual
   platforms.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Broker VM image installations

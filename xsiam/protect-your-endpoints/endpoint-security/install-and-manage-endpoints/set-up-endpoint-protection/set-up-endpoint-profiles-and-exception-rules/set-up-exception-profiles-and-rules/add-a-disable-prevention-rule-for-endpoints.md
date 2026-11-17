@@ -1,5 +1,7 @@
 ---
 description: Add Cortex XSIAM rules that disable prevention on selected endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a disable prevention rule for endpoints

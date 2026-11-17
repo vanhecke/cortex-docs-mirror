@@ -2,6 +2,8 @@
 description: >-
   Create forensic investigations to organize collections, evidence, alerts, and
   user access with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a new investigation

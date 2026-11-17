@@ -1,5 +1,7 @@
 ---
 description: Schedule Cortex XSIAM Notebook jobs to automate recurring data enrichment.
+tags:
+  - cortex-xsiam
 ---
 
 # Notebooks scheduler

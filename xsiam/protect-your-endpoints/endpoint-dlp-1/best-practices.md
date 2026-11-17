@@ -1,5 +1,8 @@
 ---
 description: Apply Endpoint DLP best practices to design effective data-in-motion rules.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # Best Practices

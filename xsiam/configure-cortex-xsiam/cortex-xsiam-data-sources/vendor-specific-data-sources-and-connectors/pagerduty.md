@@ -1,5 +1,7 @@
 ---
 description: Configure the PagerDuty connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PagerDuty

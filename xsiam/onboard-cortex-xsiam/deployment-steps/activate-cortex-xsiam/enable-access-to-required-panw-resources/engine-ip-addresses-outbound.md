@@ -2,6 +2,10 @@
 description: >-
   Configure firewall allowlists for Cortex XSIAM engine outbound IP addresses by
   deployment region.
+tags:
+  - cortex-xsiam
+  - admin
+  - agent-management
 ---
 
 # Cortex XSIAM engine outbound IP addresses

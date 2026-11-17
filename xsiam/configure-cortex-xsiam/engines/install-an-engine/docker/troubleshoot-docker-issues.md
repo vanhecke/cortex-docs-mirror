@@ -2,6 +2,8 @@
 description: >-
   Troubleshoot Docker installation, container, and runtime issues on Cortex
   XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Troubleshoot Docker Issues

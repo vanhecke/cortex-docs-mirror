@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM naming conventions for integrations, commands, and outputs.
+tags:
+  - cortex-xsiam
 ---
 
 # General naming conventions

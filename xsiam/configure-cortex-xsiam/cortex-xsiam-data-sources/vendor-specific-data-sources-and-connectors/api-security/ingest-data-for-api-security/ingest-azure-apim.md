@@ -1,5 +1,7 @@
 ---
 description: Collect Azure APIM data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest Azure APIM

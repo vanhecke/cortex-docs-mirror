@@ -2,6 +2,8 @@
 description: >-
   Configure Microsoft Entra ID or Okta for multifactor authentication in
   Conditional Access Policies for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure your Multifactor Authentication app for CAP

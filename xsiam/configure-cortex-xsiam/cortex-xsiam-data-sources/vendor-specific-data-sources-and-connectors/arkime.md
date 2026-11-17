@@ -1,5 +1,7 @@
 ---
 description: Configure the Arkime connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Arkime

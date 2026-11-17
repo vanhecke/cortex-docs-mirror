@@ -1,5 +1,7 @@
 ---
 description: Configure Cortex XSIAM sub-playbook loops to repeat workflow tasks.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure a sub-playbook loop

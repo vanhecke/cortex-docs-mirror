@@ -1,5 +1,7 @@
 ---
 description: Use Coveo data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Coveo

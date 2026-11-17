@@ -1,5 +1,7 @@
 ---
 description: Create standard tasks in Cortex XSIAM playbooks to run automation steps.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a standard task

@@ -1,5 +1,7 @@
 ---
 description: Delete Cortex XDR agents from Cortex XSIAM when endpoints are decommissioned.
+tags:
+  - cortex-xsiam
 ---
 
 # Delete Cortex XDR agents

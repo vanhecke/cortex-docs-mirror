@@ -1,5 +1,7 @@
 ---
 description: Create self-service API keys for Cortex CLI scans in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Self-service API keys for CLI scans

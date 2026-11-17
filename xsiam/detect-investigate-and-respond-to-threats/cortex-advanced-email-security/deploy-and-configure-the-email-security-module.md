@@ -2,6 +2,8 @@
 description: >-
   Deploy and configure Cortex XSIAM Advanced Email Security to protect your
   email environment.
+tags:
+  - cortex-xsiam
 ---
 
 # Deploy and configure the Email Security module

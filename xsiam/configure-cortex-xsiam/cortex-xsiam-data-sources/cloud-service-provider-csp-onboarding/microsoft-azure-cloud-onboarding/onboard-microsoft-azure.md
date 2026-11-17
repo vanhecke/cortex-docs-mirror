@@ -2,6 +2,10 @@
 description: >-
   Follow the Azure onboarding wizard, and Cortex creates a custom authentication
   template to be executed in Azure.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Onboard Microsoft Azure

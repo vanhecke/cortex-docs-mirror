@@ -1,5 +1,9 @@
 ---
 description: Understand Alibaba Cloud authentication for Cortex XSIAM onboarding.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Alibaba Cloud security model and authentication

@@ -1,5 +1,7 @@
 ---
 description: Use DataDog data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # DataDog

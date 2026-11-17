@@ -1,5 +1,7 @@
 ---
 description: Configure exclusion lists to prevent XTI indicators from enrichment.
+tags:
+  - cortex-xsiam
 ---
 
 # Exclude XTI indicators from enrichment

@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM default and custom case layouts control tabs and case
   information display.
+tags:
+  - cortex-xsiam
 ---
 
 # Case layouts

@@ -1,5 +1,7 @@
 ---
 description: Configure the Intellum connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Intellum

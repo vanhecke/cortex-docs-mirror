@@ -2,6 +2,8 @@
 description: >-
   Learn how to review and improve your Identity Security posture in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Review and improve your Identity Security posture

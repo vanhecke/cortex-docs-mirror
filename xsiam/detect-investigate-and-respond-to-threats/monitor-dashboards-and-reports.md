@@ -2,6 +2,8 @@
 description: >-
   Learn how to use Cortex XSIAM dashboards and reports to monitor security
   operations, visualize data, and share actionable insights.
+tags:
+  - cortex-xsiam
 ---
 
 # Monitor dashboards and reports

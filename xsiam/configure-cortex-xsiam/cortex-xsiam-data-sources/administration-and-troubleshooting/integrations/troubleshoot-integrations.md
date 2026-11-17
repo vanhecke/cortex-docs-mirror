@@ -1,5 +1,8 @@
 ---
 description: Troubleshoot integration issues in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Troubleshoot Integrations

@@ -1,5 +1,7 @@
 ---
 description: Use X automation and remediation in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # X Automation and Remediation

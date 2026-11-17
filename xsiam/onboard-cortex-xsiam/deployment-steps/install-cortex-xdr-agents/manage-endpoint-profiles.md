@@ -2,6 +2,10 @@
 description: >-
   Manage Cortex XSIAM endpoint security profiles and policy mappings to apply
   reusable threat protection settings across endpoint groups.
+tags:
+  - cortex-xsiam
+  - agent-management
+  - admin
 ---
 
 # Manage endpoint profiles

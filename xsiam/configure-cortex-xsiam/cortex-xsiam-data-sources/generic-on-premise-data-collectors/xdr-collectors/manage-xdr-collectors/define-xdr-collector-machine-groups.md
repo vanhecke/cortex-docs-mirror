@@ -1,5 +1,7 @@
 ---
 description: Define XDR Collector machine groups in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Define XDR Collector machine groups

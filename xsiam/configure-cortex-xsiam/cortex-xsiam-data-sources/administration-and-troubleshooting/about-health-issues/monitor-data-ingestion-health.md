@@ -2,6 +2,9 @@
 description: >-
   Monitor data ingestion health using metrics, custom rules, and built-in issue
   detection in Cortex XSIAM
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Monitor data ingestion health (BETA)
@@ -24,5 +27,5 @@ Related topics
 
 * [Overview of data ingestion metrics](../overview-of-data-ingestion-metrics)
 * [Creating correlation rules to monitor data ingestion health](../overview-of-data-ingestion-metrics/creating-correlation-rules-to-monitor-data-ingestion-health)
-* [Measuring data freshness](broken-reference)
+* [Understanding data freshness metrics vs. ingestion latency](../overview-of-data-ingestion-metrics/understanding-data-freshness-metrics-vs.-ingestion-latency)
 * [About health issues]()

@@ -1,5 +1,7 @@
 ---
 description: View managed security service assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Security services assets

@@ -2,6 +2,10 @@
 description: >-
   Learn about outposts, which are a dedicated set of infrastructure resources
   that extends the reach of Cortex XSIAM into your environment.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Outpost onboarding

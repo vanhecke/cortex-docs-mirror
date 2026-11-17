@@ -1,5 +1,7 @@
 ---
 description: Configure the Zendesk connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zendesk

@@ -1,5 +1,7 @@
 ---
 description: Use BMC data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BMC

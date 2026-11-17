@@ -2,6 +2,9 @@
 description: >-
   Authenticate Cortex XSIAM users through Customer Support Portal and assign
   Gateway or tenant access roles.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Authenticate users through the Customer Support Portal

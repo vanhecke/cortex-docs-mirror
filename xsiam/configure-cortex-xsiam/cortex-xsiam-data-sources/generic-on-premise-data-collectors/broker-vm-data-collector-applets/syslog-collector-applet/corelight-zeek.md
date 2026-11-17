@@ -1,5 +1,7 @@
 ---
 description: Ingest Corelight Zeek data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Corelight Zeek

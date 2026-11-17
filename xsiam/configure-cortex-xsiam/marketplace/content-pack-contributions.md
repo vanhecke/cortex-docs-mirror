@@ -1,5 +1,8 @@
 ---
 description: Create and submit content packs for Cortex XSIAM Marketplace.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Content pack contributions

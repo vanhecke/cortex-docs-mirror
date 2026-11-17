@@ -1,5 +1,7 @@
 ---
 description: Configure XDR Collector profiles for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # How to configure XDR Collector profiles

@@ -2,6 +2,8 @@
 description: >-
   Create and manage asset groups in Cortex XSIAM for filtering and access
   control.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset groups

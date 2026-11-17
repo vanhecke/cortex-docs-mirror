@@ -1,5 +1,7 @@
 ---
 description: Use NAVEX data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # NAVEX

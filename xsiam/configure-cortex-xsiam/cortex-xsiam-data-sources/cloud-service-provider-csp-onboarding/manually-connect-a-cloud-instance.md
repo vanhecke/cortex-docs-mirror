@@ -1,5 +1,8 @@
 ---
 description: Manually connect a cloud instance to Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Manually connect a cloud instance

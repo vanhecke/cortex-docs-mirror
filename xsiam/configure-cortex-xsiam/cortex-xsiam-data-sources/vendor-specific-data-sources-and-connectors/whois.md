@@ -1,5 +1,7 @@
 ---
 description: Configure the Whois connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Whois

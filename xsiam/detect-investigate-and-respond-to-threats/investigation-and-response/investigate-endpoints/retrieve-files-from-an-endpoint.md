@@ -1,5 +1,7 @@
 ---
 description: Retrieve investigation files from endpoints and download them in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Retrieve files from an endpoint

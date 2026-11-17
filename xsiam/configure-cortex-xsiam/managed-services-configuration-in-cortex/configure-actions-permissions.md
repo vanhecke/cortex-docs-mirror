@@ -2,6 +2,8 @@
 description: >-
   Configure Unit 42 Managed Services response permissions in Cortex XSIAM for
   server and workstation endpoint actions.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure actions permissions

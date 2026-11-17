@@ -1,5 +1,7 @@
 ---
 description: Configure the AlgoSec connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AlgoSec

@@ -1,5 +1,7 @@
 ---
 description: Use Carbon Black data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Carbon Black

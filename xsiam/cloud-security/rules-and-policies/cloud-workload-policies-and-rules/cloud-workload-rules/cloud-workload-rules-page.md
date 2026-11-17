@@ -2,6 +2,8 @@
 description: >-
   Use the Cortex XSIAM Cloud Workload Rules page to view, filter, and manage
   built-in and custom rules.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Workload Rules page

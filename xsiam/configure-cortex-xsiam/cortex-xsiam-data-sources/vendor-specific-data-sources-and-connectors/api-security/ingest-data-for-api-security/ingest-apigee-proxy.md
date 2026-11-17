@@ -1,5 +1,7 @@
 ---
 description: Collect Apigee Proxy data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest Apigee Proxy

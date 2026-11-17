@@ -1,5 +1,7 @@
 ---
 description: Configure endpoint extension policies and capabilities in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Agent Extension Policies

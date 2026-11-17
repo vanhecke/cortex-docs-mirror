@@ -1,5 +1,7 @@
 ---
 description: Configure the NAVEX connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # NAVEX

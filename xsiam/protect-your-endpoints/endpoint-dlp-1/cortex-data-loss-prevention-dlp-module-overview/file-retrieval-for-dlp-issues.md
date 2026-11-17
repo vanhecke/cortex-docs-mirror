@@ -1,5 +1,8 @@
 ---
 description: Retrieve the files that triggered data loss prevention issues.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # File retrieval for DLP issues

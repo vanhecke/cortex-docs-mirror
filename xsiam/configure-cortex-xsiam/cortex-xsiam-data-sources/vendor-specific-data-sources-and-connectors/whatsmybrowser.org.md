@@ -1,5 +1,7 @@
 ---
 description: Configure the WhatsMyBrowser.org connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # WhatsMyBrowser.org

@@ -2,6 +2,9 @@
 description: >-
   View Cortex XSIAM supported hosting regions and data residency locations in
   Americas, EMEA, and JPAC.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Cortex XSIAM supported regions and data residency

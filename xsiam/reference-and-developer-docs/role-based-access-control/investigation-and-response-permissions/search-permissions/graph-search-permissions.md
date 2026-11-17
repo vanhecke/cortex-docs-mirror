@@ -2,6 +2,8 @@
 description: >-
   Manage access to Cortex XSIAM's Graph Search for cloud assets and security
   findings.
+tags:
+  - cortex-xsiam
 ---
 
 # Graph Search permissions

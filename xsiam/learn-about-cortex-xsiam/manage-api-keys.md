@@ -2,6 +2,9 @@
 description: >-
   Learn to create and manage Cortex XSIAM API keys, roles, expiration, scopes,
   and credential permissions.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Manage API keys

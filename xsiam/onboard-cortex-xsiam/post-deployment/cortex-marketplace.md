@@ -2,6 +2,9 @@
 description: >-
   Discover Cortex Marketplace content packs for integrations, playbooks,
   automations, correlation rules, dashboards, and security use cases.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Cortex Marketplace

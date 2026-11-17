@@ -2,6 +2,8 @@
 description: >-
   Use the Case Investigation agent in Cortex XSIAM for contextual summaries and
   investigation guidance.
+tags:
+  - cortex-xsiam
 ---
 
 # Agentic Assistant- Case Investigation agent

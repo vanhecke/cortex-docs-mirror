@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xdr-agent
+  - cortex-xdr
+---
+
 # Where can I install the Cortex XDR agent?
 
 The Cortex XDR agent is installed on supported physical and virtual endpoints.

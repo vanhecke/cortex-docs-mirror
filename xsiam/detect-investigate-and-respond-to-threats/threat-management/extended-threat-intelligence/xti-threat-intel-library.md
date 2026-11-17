@@ -2,6 +2,8 @@
 description: >-
   Research curated threat actors, malware families, vulnerabilities, and reports
   from Unit 42.
+tags:
+  - cortex-xsiam
 ---
 
 # XTI Threat Intel Library

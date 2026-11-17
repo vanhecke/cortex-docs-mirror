@@ -2,6 +2,8 @@
 description: >-
   An explanation of how Effective Permission Calculation works in Cloud Identity
   Security.
+tags:
+  - cortex-xsiam
 ---
 
 # How does Effective Permission Calculation work?

@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Graph data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Graph

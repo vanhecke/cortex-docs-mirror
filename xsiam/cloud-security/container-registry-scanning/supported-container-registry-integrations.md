@@ -1,5 +1,7 @@
 ---
 description: Learn about supported container registry integrations in Cortex XSIAM
+tags:
+  - cortex-xsiam
 ---
 
 # Supported container registry integrations
@@ -28,4 +30,4 @@ The container registry scanner supports agentless scanning of container images b
 * [JFrog Container Registry](../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/jfrog/connect-jfrog-container-registry)
 * [Sonatype Nexus Repository Manager](../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/sonatype-nexus/connect-sonatype-nexus-registry)
 
-Cortex XSIAM also scans images in the Red Hat OpenShift integrated container registry. Because this registry runs inside your cluster, scans are performed in-cluster through the Kubernetes connector. For more details, see [OpenShift container registry](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/onboard-the-kubernetes-connector/openshift-container-registry).
+Cortex XSIAM also scans images in the Red Hat OpenShift integrated container registry. Because this registry runs inside your cluster, scans are performed in-cluster through the Kubernetes connector. For more details, see [OpenShift container registry](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/onboard-and-configure/mirror-connector-images-to-a-private-registry/openshift-container-registry).

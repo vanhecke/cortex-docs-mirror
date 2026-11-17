@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM detects network threats and provides visibility into
   IoT and unmanaged devices.
+tags:
+  - cortex-xsiam
 ---
 
 # Network detection and IoT

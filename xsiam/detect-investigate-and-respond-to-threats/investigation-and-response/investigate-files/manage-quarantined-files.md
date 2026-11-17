@@ -1,5 +1,7 @@
 ---
 description: View, restore, and delete quarantined endpoint files in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage quarantined files

@@ -1,5 +1,7 @@
 ---
 description: Use Generic Intel Feed data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Generic Intel Feed

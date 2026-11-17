@@ -2,6 +2,8 @@
 description: >-
   Compare Cortex XDR agent Kernel Mode and User Space (eBPF) operation modes for
   Linux endpoints in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Agent Linux operation modes

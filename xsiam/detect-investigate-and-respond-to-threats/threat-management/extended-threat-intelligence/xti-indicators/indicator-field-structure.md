@@ -2,6 +2,8 @@
 description: >-
   Learn about the default fields for extended threat intelligence (XTI)
   indicators.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator field structure

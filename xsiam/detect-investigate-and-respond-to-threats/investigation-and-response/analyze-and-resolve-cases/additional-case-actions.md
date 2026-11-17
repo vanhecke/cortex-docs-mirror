@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM cases with creation, merging, access, and unified-view
   actions.
+tags:
+  - cortex-xsiam
 ---
 
 # Additional case actions

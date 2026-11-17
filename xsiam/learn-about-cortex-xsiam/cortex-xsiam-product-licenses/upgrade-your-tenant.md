@@ -2,6 +2,9 @@
 description: >-
   If you have purchased new entitlements, Cortex XSIAM automatically upgrades
   your tenant to provide product upgrades and new license entitlements.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Upgrade your tenant

@@ -1,5 +1,7 @@
 ---
 description: Use Forcepoint data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Forcepoint

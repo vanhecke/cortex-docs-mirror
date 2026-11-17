@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM to scan container registries in connected cloud
   accounts.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure registry scanning for cloud accounts

@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM notifications for failed report generation and
   delivery.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure the notification rule for a failed report

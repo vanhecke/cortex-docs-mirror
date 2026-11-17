@@ -2,6 +2,8 @@
 description: >-
   This page lists and explains the various roles and permissions needed for
   working with resources for outposts by CSP.
+tags:
+  - cortex-xsiam
 ---
 
 # Outpost Cloud Service Provider (CSP) permissions

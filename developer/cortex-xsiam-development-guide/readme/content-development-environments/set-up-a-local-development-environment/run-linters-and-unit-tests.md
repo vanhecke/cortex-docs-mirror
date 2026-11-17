@@ -2,6 +2,8 @@
 description: >-
   Run demisto-sdk linters and unit tests to verify your local Cortex XSIAM
   development environment.
+tags:
+  - cortex-xsiam
 ---
 
 # Run linters and unit tests

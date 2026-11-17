@@ -1,5 +1,7 @@
 ---
 description: Configure the Splunk connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Splunk

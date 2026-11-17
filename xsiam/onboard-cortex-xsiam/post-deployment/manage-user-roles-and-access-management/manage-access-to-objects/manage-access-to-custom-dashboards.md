@@ -2,6 +2,9 @@
 description: >-
   Manage Cortex XSIAM custom dashboard access with role permissions, object
   sharing, owners, editors, viewers, and SBAC data scopes.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Manage access to custom dashboards

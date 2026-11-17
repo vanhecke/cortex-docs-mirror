@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM attack path rules that identify breach paths to high-value
   cloud assets.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an attack path (legacy) rule

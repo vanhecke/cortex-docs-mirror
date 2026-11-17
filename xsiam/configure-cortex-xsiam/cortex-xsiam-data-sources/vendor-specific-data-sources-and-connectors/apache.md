@@ -1,5 +1,7 @@
 ---
 description: Configure the Apache connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Apache

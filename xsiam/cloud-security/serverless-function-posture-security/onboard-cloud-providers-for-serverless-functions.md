@@ -2,6 +2,8 @@
 description: >-
   Connect cloud provider accounts to scan serverless functions for security
   vulnerabilities, malware, and exposed secrets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Onboard cloud providers for serverless functions

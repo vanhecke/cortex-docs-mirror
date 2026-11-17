@@ -1,5 +1,7 @@
 ---
 description: Use NIST data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # NIST

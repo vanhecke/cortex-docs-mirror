@@ -1,5 +1,8 @@
 ---
 description: Learn how to install the Cortex XDR agent manually on macOS endpoints.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Install the Cortex XDR Agent Manually

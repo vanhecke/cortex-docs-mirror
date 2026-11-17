@@ -1,5 +1,7 @@
 ---
 description: Collect Cribl data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest data from Cribl

@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM forensic investigations, collections, alerts, evidence,
   exports, and access controls.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage an investigation

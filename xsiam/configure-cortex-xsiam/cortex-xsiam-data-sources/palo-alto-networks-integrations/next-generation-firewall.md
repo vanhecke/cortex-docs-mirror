@@ -1,5 +1,8 @@
 ---
 description: Configure Next-Generation Firewall ingestion for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Next-Generation Firewall

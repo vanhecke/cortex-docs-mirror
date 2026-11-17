@@ -1,5 +1,7 @@
 ---
 description: Use Cisco ASA data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco ASA

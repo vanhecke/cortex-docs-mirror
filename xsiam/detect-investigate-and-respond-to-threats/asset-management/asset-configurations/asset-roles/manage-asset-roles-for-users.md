@@ -1,5 +1,7 @@
 ---
 description: Manage user asset roles in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage Asset Roles for Users

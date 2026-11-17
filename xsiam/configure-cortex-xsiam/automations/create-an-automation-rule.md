@@ -2,6 +2,8 @@
 description: >-
   Create automation rules in Cortex XSIAM that trigger actions when issue
   conditions are met, including playbook execution priority.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an automation rule

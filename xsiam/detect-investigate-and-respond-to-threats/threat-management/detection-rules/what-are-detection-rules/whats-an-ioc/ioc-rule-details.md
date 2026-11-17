@@ -1,5 +1,7 @@
 ---
 description: Review Cortex XSIAM IOC rule fields, conditions, and detection behavior.
+tags:
+  - cortex-xsiam
 ---
 
 # IOC rule details

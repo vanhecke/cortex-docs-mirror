@@ -2,6 +2,8 @@
 description: >-
   Add built-in controls or create and manage custom controls for custom
   standards in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Use a built-in or custom control

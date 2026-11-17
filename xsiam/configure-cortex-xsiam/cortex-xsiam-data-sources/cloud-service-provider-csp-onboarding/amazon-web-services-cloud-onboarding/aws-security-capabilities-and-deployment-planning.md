@@ -1,5 +1,9 @@
 ---
 description: Plan AWS security capabilities for Cortex XSIAM cloud onboarding.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # AWS security capabilities and deployment planning

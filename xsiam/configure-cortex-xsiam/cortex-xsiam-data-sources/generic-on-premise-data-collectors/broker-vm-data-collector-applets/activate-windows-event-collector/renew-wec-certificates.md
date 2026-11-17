@@ -1,5 +1,7 @@
 ---
 description: Renew Windows Event Collector certificates for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Renew WEC certificates

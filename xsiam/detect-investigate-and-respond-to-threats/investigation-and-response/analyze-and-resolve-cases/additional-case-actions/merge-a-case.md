@@ -2,6 +2,8 @@
 description: >-
   Merge related Cortex XSIAM cases to consolidate investigations, teams, and
   response efforts.
+tags:
+  - cortex-xsiam
 ---
 
 # Merge a case

@@ -2,6 +2,8 @@
 description: >-
   Learn how to create custom case and issue statuses and resolution reasons in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create custom case statuses and resolution reasons

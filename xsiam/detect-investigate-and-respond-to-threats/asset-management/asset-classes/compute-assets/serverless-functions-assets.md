@@ -1,5 +1,7 @@
 ---
 description: View and investigate serverless function assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Serverless functions assets

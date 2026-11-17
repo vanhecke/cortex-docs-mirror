@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for developing feed integrations.
+tags:
+  - cortex-xsiam
 ---
 
 # Feed Integrations

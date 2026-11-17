@@ -1,5 +1,7 @@
 ---
 description: Use Arista Networks data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Arista Networks

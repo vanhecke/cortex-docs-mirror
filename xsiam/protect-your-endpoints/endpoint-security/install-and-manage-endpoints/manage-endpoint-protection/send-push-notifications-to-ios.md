@@ -1,5 +1,7 @@
 ---
 description: Send Cortex XSIAM push notifications to supported iOS endpoints.
+tags:
+  - cortex-xsiam
 ---
 
 # Send push notifications to iOS

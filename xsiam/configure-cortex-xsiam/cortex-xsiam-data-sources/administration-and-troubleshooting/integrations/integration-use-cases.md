@@ -1,5 +1,8 @@
 ---
 description: Explore common integration use cases in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Integration use cases

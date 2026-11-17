@@ -1,5 +1,7 @@
 ---
 description: Upgrade a Cortex XSIAM engine from the console or its remote host.
+tags:
+  - cortex-xsiam
 ---
 
 # Upgrade an engine

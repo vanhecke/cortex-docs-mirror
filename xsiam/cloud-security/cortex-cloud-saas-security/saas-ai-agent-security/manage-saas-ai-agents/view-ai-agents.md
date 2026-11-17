@@ -1,5 +1,7 @@
 ---
 description: View SaaS AI agents in Cortex XSIAM to assess their security context.
+tags:
+  - cortex-xsiam
 ---
 
 # View AI Agents

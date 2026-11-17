@@ -1,5 +1,7 @@
 ---
 description: Configure Okta automation and collection for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Okta Automation and Collection

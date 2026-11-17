@@ -1,5 +1,7 @@
 ---
 description: Configure the SMB connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SMB

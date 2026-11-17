@@ -2,6 +2,8 @@
 description: >-
   Manage assets, inventory, groups, configurations, and risk scores in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset management

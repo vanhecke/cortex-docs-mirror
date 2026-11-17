@@ -1,5 +1,7 @@
 ---
 description: Use the Cortex XSIAM timeline to trace events and issues during an attack.
+tags:
+  - cortex-xsiam
 ---
 
 # Timeline

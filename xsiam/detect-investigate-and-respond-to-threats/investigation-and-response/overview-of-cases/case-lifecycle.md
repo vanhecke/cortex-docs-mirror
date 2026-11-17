@@ -2,6 +2,8 @@
 description: >-
   Understand how Cortex XSIAM moves security cases from detection through
   resolution.
+tags:
+  - cortex-xsiam
 ---
 
 # Case lifecycle

@@ -1,5 +1,8 @@
 ---
 description: Remove a Cortex XSIAM Broker VM cluster.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Remove cluster

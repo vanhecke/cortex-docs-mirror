@@ -1,5 +1,7 @@
 ---
 description: Use Businessmap data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Businessmap

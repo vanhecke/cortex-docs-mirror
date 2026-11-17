@@ -1,3 +1,10 @@
+---
+description: Configure Next-Generation Firewall and Panorama devices for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+---
+
 # Ingest data from Next-Generation Firewall
 
 You can forward firewall data from your Next-Generation Firewall (NGFW) and Panorama devices to Cortex XSIAM.
@@ -27,7 +34,7 @@ On the Cortex XSIAM side, ensure that you have user role permissions for **Data 
 
 Configuration of data ingestion from multiple accounts requires Super User permissions on both the Cortex XSIAM tenant and on the device accounts.
 
-**Note**: Cross CSP (Cloud Service Provider) is supported only within the same SFDC hierarchy. Consequently, MSSP use cases where the customer owns one end of the solution are not supported.
+**Note**: Cross Customer Support Portal (CSP) is supported only within the same SFDC hierarchy. Consequently, MSSP use cases where the customer owns one end of the solution are not supported.
 {% endhint %}
 
 {% hint style="info" %}

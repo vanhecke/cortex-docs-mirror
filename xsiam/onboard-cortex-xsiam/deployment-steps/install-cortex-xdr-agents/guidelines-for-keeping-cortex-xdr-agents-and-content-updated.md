@@ -2,6 +2,10 @@
 description: >-
   Plan phased Cortex XDR agent upgrades and content updates with rollout
   schedules, staging content, and bandwidth controls in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - agent-management
+  - admin
 ---
 
 # Guidelines for keeping Cortex XDR agents and content updated

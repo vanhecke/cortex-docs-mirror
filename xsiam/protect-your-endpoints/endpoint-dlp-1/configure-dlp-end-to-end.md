@@ -2,6 +2,9 @@
 description: >-
   Set up Cortex Data Loss Prevention in Cortex, including endpoint settings,
   browser extensions, applications, and data-in-motion rules.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # Configure DLP end-to-end

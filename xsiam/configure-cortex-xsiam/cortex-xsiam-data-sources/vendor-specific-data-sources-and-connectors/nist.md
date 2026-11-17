@@ -1,5 +1,7 @@
 ---
 description: Configure the NIST connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # NIST

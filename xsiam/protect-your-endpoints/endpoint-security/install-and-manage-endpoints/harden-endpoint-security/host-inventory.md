@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Host Inventory to review endpoint hardware, software,
   services, and security details.
+tags:
+  - cortex-xsiam
 ---
 
 # Host Inventory

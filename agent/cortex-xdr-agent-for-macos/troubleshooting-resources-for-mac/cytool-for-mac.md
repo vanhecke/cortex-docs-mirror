@@ -2,6 +2,9 @@
 description: >-
   In addition to being available for Windows and Linux endpoints, Cytool is also
   available for Mac endpoints.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Cytool for Mac

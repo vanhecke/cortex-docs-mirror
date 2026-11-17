@@ -1,5 +1,7 @@
 ---
 description: Use FraudWatch data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # FraudWatch

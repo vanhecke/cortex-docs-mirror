@@ -1,5 +1,8 @@
 ---
-description: Configure Palo Alto Networks data integration for Cortex XSIAM.
+description: Configure Cloud Next-Generation Firewall for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Ingest data from Cloud Next-Generation Firewall

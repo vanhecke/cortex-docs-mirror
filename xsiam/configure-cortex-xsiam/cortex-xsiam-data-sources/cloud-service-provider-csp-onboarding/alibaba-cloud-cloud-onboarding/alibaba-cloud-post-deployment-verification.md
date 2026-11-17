@@ -3,6 +3,10 @@ description: >-
   After you have completed the Alibaba Cloud onboarding wizard and you have
   deployed the authentication template in Alibaba Cloud, verify that the
   deployment succeeded.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Alibaba Cloud post-deployment verification

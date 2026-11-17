@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM server settings for localization, branding, AI, access
   control, data ingestion, security, and support access.
+tags:
+  - cortex-xsiam
+  - configuration
 ---
 
 # Configure server settings

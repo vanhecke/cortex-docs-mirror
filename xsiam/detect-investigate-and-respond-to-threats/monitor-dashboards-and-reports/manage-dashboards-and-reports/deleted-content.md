@@ -2,6 +2,8 @@
 description: >-
   Restore or permanently manage deleted Cortex XSIAM dashboards, reports, and
   related content.
+tags:
+  - cortex-xsiam
 ---
 
 # Deleted content

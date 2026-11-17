@@ -2,6 +2,8 @@
 description: >-
   In Cortex XSIAM you can update case titles, descriptions, assignments, and
   starred status.
+tags:
+  - cortex-xsiam
 ---
 
 # Update case attributes

@@ -1,5 +1,7 @@
 ---
 description: Use Kustomer data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Kustomer

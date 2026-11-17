@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM conventions for playbook design, tasks, and naming.
+tags:
+  - cortex-xsiam
 ---
 
 # Playbook conventions

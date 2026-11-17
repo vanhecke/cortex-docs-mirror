@@ -1,5 +1,7 @@
 ---
 description: Use Box data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Box

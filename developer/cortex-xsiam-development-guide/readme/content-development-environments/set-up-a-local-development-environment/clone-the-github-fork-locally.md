@@ -1,5 +1,7 @@
 ---
 description: Clone your Cortex XSIAM content repository fork locally to begin development.
+tags:
+  - cortex-xsiam
 ---
 
 # Clone the GitHub fork locally

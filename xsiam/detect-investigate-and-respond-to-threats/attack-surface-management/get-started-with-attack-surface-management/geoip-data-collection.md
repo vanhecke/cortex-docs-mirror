@@ -2,6 +2,9 @@
 description: >-
   ASM in Cortex XSIAM uses GeoIP data to validate network distribution, identify
   location-based compliance risks, and route remediation efforts.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # GeoIP data collection

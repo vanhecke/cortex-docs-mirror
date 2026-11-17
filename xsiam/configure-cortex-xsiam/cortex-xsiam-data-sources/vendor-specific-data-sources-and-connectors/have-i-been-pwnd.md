@@ -1,5 +1,7 @@
 ---
 description: Configure the Have I Been Pwnd connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Have I Been Pwnd

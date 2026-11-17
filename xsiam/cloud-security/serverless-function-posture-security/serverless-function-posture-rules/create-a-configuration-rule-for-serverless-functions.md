@@ -2,6 +2,8 @@
 description: >-
   Create serverless function configuration rules to detect misconfigurations in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a configuration rule for serverless functions

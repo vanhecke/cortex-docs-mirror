@@ -2,6 +2,8 @@
 description: >-
   Create indicator rules that detect known threat indicators and generate issues
   from matching data.
+tags:
+  - cortex-xsiam
 ---
 
 # XTI indicator rules

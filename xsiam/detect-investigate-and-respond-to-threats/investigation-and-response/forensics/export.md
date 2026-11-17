@@ -2,6 +2,8 @@
 description: >-
   Export Cortex XSIAM forensic collection data for retention or offline
   analysis.
+tags:
+  - cortex-xsiam
 ---
 
 # Export

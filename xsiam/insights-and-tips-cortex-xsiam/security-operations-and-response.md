@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM security operations for threat investigation and response
   across endpoint, email, and network environments.
+tags:
+  - cortex-xsiam
 ---
 
 # Security operations and response

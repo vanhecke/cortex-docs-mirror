@@ -2,6 +2,8 @@
 description: >-
   Review Cortex XSIAM engine hardware, operating system, network, and required
   URLs.
+tags:
+  - cortex-xsiam
 ---
 
 # Engine requirements

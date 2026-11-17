@@ -1,5 +1,8 @@
 ---
 description: Troubleshoot data collector applet errors on Cortex XSIAM Broker VMs.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Troubleshoot Broker VM applet errors

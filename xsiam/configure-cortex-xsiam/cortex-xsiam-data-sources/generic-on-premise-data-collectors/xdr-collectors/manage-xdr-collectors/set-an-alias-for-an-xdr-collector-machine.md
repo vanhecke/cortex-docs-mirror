@@ -1,5 +1,7 @@
 ---
 description: Set an XDR Collector machine alias in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set an alias for an XDR Collector machine

@@ -1,5 +1,8 @@
 ---
 description: Add a Cortex XSIAM Broker VM to a cluster.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Add Broker VM to cluster

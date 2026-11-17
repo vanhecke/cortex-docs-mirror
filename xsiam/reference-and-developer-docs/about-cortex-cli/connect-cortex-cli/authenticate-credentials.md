@@ -1,5 +1,7 @@
 ---
 description: Configure Cortex CLI credentials for secure scans in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Authenticate credentials

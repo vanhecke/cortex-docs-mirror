@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM automatically groups related issues and artifacts into
   unified cases.
+tags:
+  - cortex-xsiam
 ---
 
 # Case grouping

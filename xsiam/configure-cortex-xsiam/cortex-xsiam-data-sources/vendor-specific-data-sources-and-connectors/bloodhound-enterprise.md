@@ -1,5 +1,7 @@
 ---
 description: Configure the BloodHound Enterprise connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BloodHound Enterprise

@@ -2,6 +2,8 @@
 description: >-
   Follow guardrails and syntax requirements for custom data patterns in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Custom data patterns: Guardrails and syntax guide

@@ -1,5 +1,7 @@
 ---
 description: Configure the MISP connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MISP

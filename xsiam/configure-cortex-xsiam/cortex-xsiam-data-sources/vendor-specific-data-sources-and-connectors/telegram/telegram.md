@@ -1,5 +1,7 @@
 ---
 description: Use Telegram data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Telegram

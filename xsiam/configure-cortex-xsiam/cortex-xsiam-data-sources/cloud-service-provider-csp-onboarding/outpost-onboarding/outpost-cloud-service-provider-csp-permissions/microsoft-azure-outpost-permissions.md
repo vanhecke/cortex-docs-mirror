@@ -1,5 +1,7 @@
 ---
 description: List of Microsoft Azure provider outpost permissions for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Azure outpost permissions
@@ -7,6 +9,10 @@ description: List of Microsoft Azure provider outpost permissions for Cortex XSI
 When onboarding Microsoft Azure outposts, Cortex XSIAM creates an authentication template that requests the permissions needed for monitoring your cloud environment. Depending on which security capabilities you select in the onboarding wizard, different permissions are requested.
 
 The following tables are organized by the CSP permissions being requested as well as the purpose (and where relevant, the scope).
+
+{% hint style="info" %}
+**Note:** If you [bring your own app registration](../working-with-custom-outposts/bring-your-own-azure-app-registration-byoa), the principal named **Outpost app registration SP** in the following tables is the service principal of your own app registration, and **Outpost app registration (application)** is your own app registration. If you also bring your own scanner managed identities, the managed identity principals are your own identities. Cortex XSIAM assigns the same permissions in either case, except the Microsoft Graph `Application.Read.All` permission, which does not apply when you bring your own app registration.
+{% endhint %}
 
 ## Module: Required base permissions
 

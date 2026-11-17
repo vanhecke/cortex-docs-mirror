@@ -1,5 +1,7 @@
 ---
 description: Configure the Grouped Example Connector connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Grouped Example Connector

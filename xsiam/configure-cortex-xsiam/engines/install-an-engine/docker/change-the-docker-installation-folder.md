@@ -1,5 +1,7 @@
 ---
 description: Change the Docker installation folder on hosts running Cortex XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Change the Docker Installation folder

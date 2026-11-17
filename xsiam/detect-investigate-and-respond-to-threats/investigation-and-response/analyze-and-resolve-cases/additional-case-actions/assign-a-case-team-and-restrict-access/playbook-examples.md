@@ -2,6 +2,8 @@
 description: >-
   See playbook example for assigning case teams and restricting access to cases
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Playbook examples

@@ -1,5 +1,7 @@
 ---
 description: "Map your Cortex XSIAM logs into a single, unified\_data\_model with a consolidated schema."
+tags:
+  - cortex-xsiam
 ---
 
 # Data modeling rules

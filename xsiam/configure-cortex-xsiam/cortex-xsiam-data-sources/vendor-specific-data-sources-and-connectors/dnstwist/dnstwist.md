@@ -1,5 +1,7 @@
 ---
 description: Use dnstwist data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # dnstwist

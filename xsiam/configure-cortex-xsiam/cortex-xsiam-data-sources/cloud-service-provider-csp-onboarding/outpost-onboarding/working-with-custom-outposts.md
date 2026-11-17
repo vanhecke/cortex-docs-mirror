@@ -3,6 +3,10 @@ description: >-
   Custom outposts let you control parts of the outpost infrastructure, such as
   how the outpost reaches the internet, the network (BYON), or the Azure app
   registration (BYOA), to meet strict governance r
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Working with custom outposts

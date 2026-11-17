@@ -2,6 +2,8 @@
 description: >-
   Build XQL queries with Query Builder for investigation and analysis in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Build XQL queries

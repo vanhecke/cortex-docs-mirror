@@ -1,5 +1,9 @@
 ---
 description: Learn about onboarding your cloud service provider to Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Cloud service provider (CSP) onboarding

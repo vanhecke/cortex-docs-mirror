@@ -1,5 +1,7 @@
 ---
 description: Use IBM Security data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # IBM Security

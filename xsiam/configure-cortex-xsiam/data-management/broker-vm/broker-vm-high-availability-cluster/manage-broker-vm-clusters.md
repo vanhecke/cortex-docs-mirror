@@ -1,5 +1,8 @@
 ---
 description: Manage high availability Broker VM clusters in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Manage Broker VM clusters

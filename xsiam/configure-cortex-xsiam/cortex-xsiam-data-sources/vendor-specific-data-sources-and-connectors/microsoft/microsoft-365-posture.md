@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft 365 (Posture) data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft 365 (Posture)

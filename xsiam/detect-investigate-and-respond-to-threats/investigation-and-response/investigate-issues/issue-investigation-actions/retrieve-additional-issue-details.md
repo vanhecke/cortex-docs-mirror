@@ -2,6 +2,8 @@
 description: >-
   Retrieve Cortex XSIAM issue data, related files, and packet captures for
   analysis.
+tags:
+  - cortex-xsiam
 ---
 
 # Retrieve additional issue details

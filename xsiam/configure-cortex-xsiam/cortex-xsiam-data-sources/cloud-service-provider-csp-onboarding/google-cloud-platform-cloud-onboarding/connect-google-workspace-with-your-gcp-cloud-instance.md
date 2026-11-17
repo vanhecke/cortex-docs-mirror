@@ -1,5 +1,9 @@
 ---
 description: Connect Google Workspace to Cortex XSIAM through your GCP instance.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Connect Google Workspace with your GCP cloud instance

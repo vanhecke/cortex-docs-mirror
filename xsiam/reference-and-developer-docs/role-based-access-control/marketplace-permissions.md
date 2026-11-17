@@ -2,6 +2,8 @@
 description: >-
   Control access to discover, install, and manage Marketplace content packs in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Marketplace permissions

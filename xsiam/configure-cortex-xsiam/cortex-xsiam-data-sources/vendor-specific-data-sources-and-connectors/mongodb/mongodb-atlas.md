@@ -1,5 +1,7 @@
 ---
 description: Use MongoDB Atlas data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MongoDB Atlas

@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM steps for testing data model rules.
+tags:
+  - cortex-xsiam
 ---
 
 # Test Data Model Rules

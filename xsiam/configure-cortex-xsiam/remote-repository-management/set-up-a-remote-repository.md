@@ -3,6 +3,8 @@ description: >-
   Set up a Cortex XSIAM remote repository for Git-based content management,
   version control, and synchronization across development and production
   tenants.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up a remote repository

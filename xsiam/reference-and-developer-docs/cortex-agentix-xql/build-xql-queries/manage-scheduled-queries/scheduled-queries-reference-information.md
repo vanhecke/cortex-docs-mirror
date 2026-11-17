@@ -1,5 +1,7 @@
 ---
 description: Reference scheduled query settings and run details in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Scheduled Queries reference information

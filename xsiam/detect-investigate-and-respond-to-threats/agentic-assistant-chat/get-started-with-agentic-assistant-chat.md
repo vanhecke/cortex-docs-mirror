@@ -1,5 +1,7 @@
 ---
 description: Enable Agentic Assistant and access the chat interface in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Get started with Agentic Assistant chat

@@ -2,6 +2,8 @@
 description: >-
   Understand Cortex XSIAM sharing icons and their dashboard and report
   visibility meanings.
+tags:
+  - cortex-xsiam
 ---
 
 # Sharing icons

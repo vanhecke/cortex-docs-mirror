@@ -1,5 +1,7 @@
 ---
 description: Create an XQL query from a Query Builder template in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a query from a template

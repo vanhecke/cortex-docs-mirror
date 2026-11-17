@@ -2,6 +2,8 @@
 description: >-
   Create and manage custom Cortex XSIAM issue fields for JSON mapping, XQL
   correlation rules, issue layouts, and automation.
+tags:
+  - cortex-xsiam
 ---
 
 # Create custom issue fields

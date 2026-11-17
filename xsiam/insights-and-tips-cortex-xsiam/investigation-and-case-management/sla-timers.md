@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM SLA timers to track response targets, deadlines, and
   issue-resolution progress.
+tags:
+  - cortex-xsiam
 ---
 
 # SLA timers

@@ -1,5 +1,7 @@
 ---
 description: Get started with building Graph Search queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Get started with Graph Search queries

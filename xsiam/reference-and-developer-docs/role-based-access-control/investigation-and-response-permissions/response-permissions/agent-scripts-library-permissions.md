@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM endpoint scripts for response, collection, and automation.
+tags:
+  - cortex-xsiam
 ---
 
 # Agent Scripts Library permissions

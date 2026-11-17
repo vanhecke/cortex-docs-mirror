@@ -2,6 +2,10 @@
 description: >-
   Learn about the creation process for an outposts, which facilitate security
   scanning performed on infrastructure in a cloud account owned by you.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Outpost creation workflow

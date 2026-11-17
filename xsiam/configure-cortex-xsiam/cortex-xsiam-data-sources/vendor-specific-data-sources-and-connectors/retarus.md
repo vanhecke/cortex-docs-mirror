@@ -1,5 +1,7 @@
 ---
 description: Configure the Retarus connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Retarus

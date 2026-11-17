@@ -2,6 +2,9 @@
 description: >-
   Use Cortex XSIAM dashboards, widgets, reports, and report templates to
   visualize security data and monitor system activity.
+tags:
+  - cortex-xsiam
+  - ui-and-navigation
 ---
 
 # Dashboards and reports

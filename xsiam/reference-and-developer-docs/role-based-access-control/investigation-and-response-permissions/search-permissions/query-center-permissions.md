@@ -1,5 +1,7 @@
 ---
 description: Manage access to write, run, and export XQL queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Query Center permissions

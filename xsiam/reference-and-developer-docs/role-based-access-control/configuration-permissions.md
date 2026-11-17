@@ -1,5 +1,7 @@
 ---
 description: Learn about role permissions for Cortex XSIAM configuration components.
+tags:
+  - cortex-xsiam
 ---
 
 # Configuration permissions

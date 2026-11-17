@@ -1,5 +1,8 @@
 ---
 description: Find answers to common Cortex XSIAM Marketplace questions.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Marketplace FAQs

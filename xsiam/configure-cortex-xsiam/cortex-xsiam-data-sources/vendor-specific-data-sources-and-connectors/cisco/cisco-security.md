@@ -1,5 +1,7 @@
 ---
 description: Use Cisco Security data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco Security

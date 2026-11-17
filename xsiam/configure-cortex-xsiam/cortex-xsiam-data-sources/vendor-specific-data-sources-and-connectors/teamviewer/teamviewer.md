@@ -1,5 +1,7 @@
 ---
 description: Use TeamViewer data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # TeamViewer

@@ -2,6 +2,8 @@
 description: >-
   Isolate compromised endpoints to contain threats and protect your network with
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Isolate an endpoint

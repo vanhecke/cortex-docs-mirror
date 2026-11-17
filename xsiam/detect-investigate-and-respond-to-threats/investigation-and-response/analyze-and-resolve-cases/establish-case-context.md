@@ -2,6 +2,8 @@
 description: >-
   Establish Cortex XSIAM case context by reviewing titles, descriptions, scores,
   and ownership.
+tags:
+  - cortex-xsiam
 ---
 
 # Establish case context

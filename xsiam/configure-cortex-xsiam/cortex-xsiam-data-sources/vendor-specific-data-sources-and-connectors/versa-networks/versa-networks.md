@@ -1,5 +1,7 @@
 ---
 description: Use Versa Networks data in Cortex XSIAM, including Versa Director.
+tags:
+  - cortex-xsiam
 ---
 
 # Versa Networks

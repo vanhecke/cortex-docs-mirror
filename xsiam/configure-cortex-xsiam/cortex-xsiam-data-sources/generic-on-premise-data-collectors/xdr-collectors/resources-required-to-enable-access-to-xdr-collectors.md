@@ -1,5 +1,7 @@
 ---
 description: Review required XDR collector access resources for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Resources required to enable access to XDR collectors

@@ -1,5 +1,7 @@
 ---
 description: File structure for files included in the Cortex XSIAM content pack.
+tags:
+  - cortex-xsiam
 ---
 
 # Content pack structure

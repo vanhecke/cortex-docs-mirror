@@ -1,5 +1,7 @@
 ---
 description: List of Microsoft Azure provider permissions for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Azure provider permissions
@@ -524,14 +526,14 @@ ADS access is split into three roles so that the permissions which create and de
 
 ### ADS Scanned Assets Role: `ADSScannedAssetsRole-{suffix}`
 
-Custom Azure RBAC role granting read access to compute inventory, the ability to create snapshots, and time-limited read access to the contents of a managed disk.
+Custom Azure RBAC role granting read access to compute inventory and disks, and time-limited read access to the contents of a managed disk.
 
-|                  |                                                                                                                                                                                                                                                     |
-| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Created when     | ADS capability enabled.                                                                                                                                                                                                                             |
-| Assigned to      | Cortex Service Principal.                                                                                                                                                                                                                           |
-| Assignment scope | Matches the onboarded scope.                                                                                                                                                                                                                        |
-| Used by          | <p>ADS during discovery and at the start of a scan run, to:</p><ul><li>Identify which virtual machines and images are in scope.</li><li>Create a snapshot of a target disk.</li><li>Obtain temporary read access to that disk's contents.</li></ul> |
+|                  |                                                                                                                                                                                                                                               |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Created when     | ADS capability enabled.                                                                                                                                                                                                                       |
+| Assigned to      | Cortex Service Principal.                                                                                                                                                                                                                     |
+| Assignment scope | Matches the onboarded scope.                                                                                                                                                                                                                  |
+| Used by          | <p>ADS during discovery and at the start of a scan run, to:</p><ul><li>Identify which virtual machines and images are in scope.</li><li>Locate the disks to snapshot.</li><li>Obtain temporary read access to that disk's contents.</li></ul> |
 
 **`ADSScannedAssetsRole-{suffix}` permissions:**
 
@@ -866,6 +868,8 @@ If you onboarded before this capability became optional, your connector already 
 ### Key Vault Asset Discovery Role: `assetDiscoveryKeyVaultRole-{suffix}`
 
 Custom Azure RBAC role that grants read access to the keys, certificates, and key rotation policies in your Azure key vaults. Read-only. The role doesn't grant access to secret values or private key material.
+
+Because this role contains Azure data-plane permissions (`DataActions`), Azure RBAC prohibits assigning it at the management group level. As a result, Cortex XSIAM deploys and assigns this role individually across every subscription within your onboarding scope.
 
 {% hint style="info" %}
 The role name depends on the deployment method: `assetDiscoveryKeyVaultRole-{suffix}` for Azure Resource Manager (ARM) templates, and `AssetDiscoveryKeyVault-{suffix}` for Terraform.

@@ -1,5 +1,7 @@
 ---
 description: Configure the AbuseIPDB connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AbuseIPDB

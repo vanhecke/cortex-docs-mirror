@@ -2,6 +2,9 @@
 description: >-
   Create correlation rules in Cortex XSIAM that detect data ingestion
   disruptions and trigger health issues.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Creating correlation rules to monitor data ingestion health

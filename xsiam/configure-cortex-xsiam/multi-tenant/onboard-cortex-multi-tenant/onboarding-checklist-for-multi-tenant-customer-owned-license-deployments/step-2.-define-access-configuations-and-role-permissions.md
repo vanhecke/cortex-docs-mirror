@@ -2,6 +2,8 @@
 description: >-
   Configure Customer Support Portal access and Cortex Gateway roles for manual
   parent-child tenant pairing in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Step 2. Define access configuations and role permissions

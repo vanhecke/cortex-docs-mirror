@@ -2,6 +2,8 @@
 description: >-
   Investigate cloud audit log issues in Cortex XSIAM with the cloud causality
   view.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud causality view for audit log issues

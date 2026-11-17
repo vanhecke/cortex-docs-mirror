@@ -1,5 +1,7 @@
 ---
 description: Use InfoArmor data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # InfoArmor

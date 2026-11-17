@@ -2,6 +2,8 @@
 description: >-
   Use SaaS AI Agent Security in Cortex XSIAM to secure enterprise SaaS AI
   agents.
+tags:
+  - cortex-xsiam
 ---
 
 # SaaS AI Security

@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM SAML 2.0 single sign-on with identity providers, group
   mapping, and user provisioning.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Authenticate users using SSO

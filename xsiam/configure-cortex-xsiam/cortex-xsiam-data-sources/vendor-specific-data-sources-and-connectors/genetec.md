@@ -1,5 +1,7 @@
 ---
 description: Configure the Genetec connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Genetec

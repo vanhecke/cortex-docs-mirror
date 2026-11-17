@@ -2,6 +2,8 @@
 description: >-
   Map correlation rule fields in Cortex XSIAM to improve case grouping, reduce
   issue fragmentation, and support investigation prioritization.
+tags:
+  - cortex-xsiam
 ---
 
 # Optimize case grouping in correlations

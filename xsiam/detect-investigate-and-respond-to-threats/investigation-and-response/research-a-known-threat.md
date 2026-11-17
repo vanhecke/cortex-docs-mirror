@@ -2,6 +2,8 @@
 description: >-
   Cortex XSIAM enables you to investigate any threat, also referred to as a
   lead, which has been detected.
+tags:
+  - cortex-xsiam
 ---
 
 # Research a known threat

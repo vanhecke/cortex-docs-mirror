@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM design guidance for content and Marketplace packs.
+tags:
+  - cortex-xsiam
 ---
 
 # Design

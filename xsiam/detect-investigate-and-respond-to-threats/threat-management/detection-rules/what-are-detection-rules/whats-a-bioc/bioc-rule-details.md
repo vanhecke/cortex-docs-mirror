@@ -1,5 +1,7 @@
 ---
 description: Review Cortex XSIAM BIOC rule fields, conditions, and detection behavior.
+tags:
+  - cortex-xsiam
 ---
 
 # BIOC rule details

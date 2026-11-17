@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM context maps and outputs for integrations and playbooks.
+tags:
+  - cortex-xsiam
 ---
 
 # Context and outputs

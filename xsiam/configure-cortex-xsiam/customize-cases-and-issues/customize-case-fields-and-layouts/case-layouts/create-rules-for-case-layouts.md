@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM case layout rules to apply custom layouts based on case
   severity, source, and other criteria.
+tags:
+  - cortex-xsiam
 ---
 
 # Create rules for case layouts

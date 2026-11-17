@@ -2,6 +2,8 @@
 description: >-
   Learn about XQL language features for querying network and endpoint data in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # XQL language features
@@ -12,7 +14,7 @@ You submit XQL queries to Cortex XSIAM using the **Investigation & Response** �
 
 XQL is similar to other query languages, and it uses some of the same functions as can be found in many SQL implementations, but it is not SQL. XQL forms queries in stages. Each stage performs a specific query operation and is separated by a pipe (`|`) character. To help you create an eﬀective XQL query with the proper syntax, the query ﬁeld in the user interface provides suggestions and deﬁnitions as you type. For example, the following dataset query uses three stages to identify the dataset to query, identify the field to be retrieved from the dataset, and then set a filter that identifies which records should be retrieved as part of the query:
 
-```programlisting
+```sql
 dataset = xdr_data 
 | fields os_actor_process_file_size as osapfs 
 | filter to_string(osapfs) = "12345"

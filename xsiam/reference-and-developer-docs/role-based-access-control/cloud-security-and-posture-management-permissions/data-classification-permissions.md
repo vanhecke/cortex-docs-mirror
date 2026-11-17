@@ -1,5 +1,7 @@
 ---
 description: Configure Data Classification permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Data Classification permissions

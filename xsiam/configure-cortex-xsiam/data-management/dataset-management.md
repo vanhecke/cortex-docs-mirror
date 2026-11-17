@@ -1,5 +1,9 @@
 ---
 description: Manage Cortex XSIAM datasets, storage, and period-based retention.
+tags:
+  - cortex-xsiam
+  - data-retention
+  - licensing
 ---
 
 # Dataset management

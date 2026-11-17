@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Ubuntu
 
 Cortex XDR agent supported kernel module versions for Ubuntu, organized by architecture.

@@ -2,6 +2,8 @@
 description: >-
   Configure role permissions for search, response, and automation capabilities
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigation and Response permissions

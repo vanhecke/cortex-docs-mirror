@@ -1,5 +1,8 @@
 ---
 description: Configure Prisma Cloud Compute data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Prisma Cloud Compute

@@ -1,5 +1,7 @@
 ---
 description: Use ThreatX data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ThreatX

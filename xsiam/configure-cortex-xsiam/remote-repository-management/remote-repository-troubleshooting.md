@@ -2,6 +2,8 @@
 description: >-
   Troubleshoot Cortex XSIAM remote repository issues, including non-empty
   branches and switching between built-in and private repositories.
+tags:
+  - cortex-xsiam
 ---
 
 # Remote repository troubleshooting

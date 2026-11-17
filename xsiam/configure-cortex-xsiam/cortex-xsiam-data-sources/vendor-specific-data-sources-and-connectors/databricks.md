@@ -1,5 +1,7 @@
 ---
 description: Configure the Databricks data source and connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Databricks

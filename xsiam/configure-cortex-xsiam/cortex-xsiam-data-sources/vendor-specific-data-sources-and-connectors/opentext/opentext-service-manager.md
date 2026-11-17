@@ -1,5 +1,7 @@
 ---
 description: Use OpenText Service Manager data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenText Service Manager

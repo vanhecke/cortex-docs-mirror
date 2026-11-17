@@ -1,5 +1,7 @@
 ---
 description: Use Trellix ePO data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix ePO

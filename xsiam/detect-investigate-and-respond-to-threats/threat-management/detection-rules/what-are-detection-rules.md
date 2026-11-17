@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM IOC, BIOC, and correlation rules for detecting threats
   and generating issues.
+tags:
+  - cortex-xsiam
 ---
 
 # What are detection rules?

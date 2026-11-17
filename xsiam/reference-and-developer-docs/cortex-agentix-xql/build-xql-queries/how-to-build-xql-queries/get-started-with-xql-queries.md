@@ -1,5 +1,7 @@
 ---
 description: Get started with building XQL queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Get started with XQL queries

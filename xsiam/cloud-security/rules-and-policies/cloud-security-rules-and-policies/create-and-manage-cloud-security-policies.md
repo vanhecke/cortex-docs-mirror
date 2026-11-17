@@ -1,5 +1,7 @@
 ---
 description: Create and manage cloud security policies in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create and manage cloud security policies

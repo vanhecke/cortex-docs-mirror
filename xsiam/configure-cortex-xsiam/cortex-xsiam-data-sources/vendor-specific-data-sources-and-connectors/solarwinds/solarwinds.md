@@ -1,5 +1,7 @@
 ---
 description: Use SolarWinds data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SolarWinds

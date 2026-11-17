@@ -1,5 +1,7 @@
 ---
 description: Use Darktrace data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Darktrace

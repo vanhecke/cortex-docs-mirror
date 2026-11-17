@@ -1,5 +1,7 @@
 ---
 description: Manage endpoint tags to organize and target endpoints in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage endpoint tags

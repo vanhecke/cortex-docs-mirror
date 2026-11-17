@@ -1,5 +1,7 @@
 ---
 description: Learn asset inventory concepts, features, and lifecycles in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset inventory overview

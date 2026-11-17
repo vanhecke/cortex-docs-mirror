@@ -2,6 +2,8 @@
 description: >-
   Create Graph Search queries to investigate assets and findings in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create Graph Search query

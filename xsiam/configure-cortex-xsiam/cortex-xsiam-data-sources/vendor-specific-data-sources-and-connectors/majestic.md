@@ -1,5 +1,7 @@
 ---
 description: Configure the Majestic connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Majestic

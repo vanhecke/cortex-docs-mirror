@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # Actor Actor
 
 The Actor actor is the process that performed the action.

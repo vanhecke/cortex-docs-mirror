@@ -1,5 +1,7 @@
 ---
 description: Configure the Lookout connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Lookout

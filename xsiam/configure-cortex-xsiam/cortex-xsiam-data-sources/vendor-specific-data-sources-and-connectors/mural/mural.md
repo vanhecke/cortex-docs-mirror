@@ -1,5 +1,7 @@
 ---
 description: Use Mural data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Mural

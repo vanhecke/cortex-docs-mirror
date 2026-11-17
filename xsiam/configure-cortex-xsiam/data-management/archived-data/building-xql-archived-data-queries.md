@@ -1,5 +1,8 @@
 ---
 description: Build XQL queries for archived data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Building XQL archived data queries

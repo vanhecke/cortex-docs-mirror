@@ -1,5 +1,7 @@
 ---
 description: Retrieve the Cortex XSIAM support file password for endpoint troubleshooting.
+tags:
+  - cortex-xsiam
 ---
 
 # Retrieve support file password

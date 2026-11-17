@@ -2,6 +2,9 @@
 description: >-
   Investigate and resolve ingestion, collection, correlation, and automation
   health issues in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Investigate and resolve health issues

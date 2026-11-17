@@ -1,5 +1,7 @@
 ---
 description: You can link or unlink issues from cases in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Link or unlink issues from a case

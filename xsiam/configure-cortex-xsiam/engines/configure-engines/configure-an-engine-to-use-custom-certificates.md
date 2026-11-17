@@ -1,5 +1,7 @@
 ---
 description: Configure custom certificates for secure Cortex XSIAM engine communication.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure an engine to use custom certificates

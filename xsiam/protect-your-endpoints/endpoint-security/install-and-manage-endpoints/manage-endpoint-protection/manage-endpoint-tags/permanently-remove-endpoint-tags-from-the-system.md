@@ -1,5 +1,7 @@
 ---
 description: Permanently remove endpoint tags from Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Permanently remove Endpoint tags from the system

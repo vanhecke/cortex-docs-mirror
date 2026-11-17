@@ -1,5 +1,7 @@
 ---
 description: Collect Box data from Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs and data from Box

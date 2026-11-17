@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Rocky Linux \[aarch64]
 
 Cortex XDR agent supported kernel module versions for Rocky Linux on aarch64, by OS version.

@@ -2,6 +2,8 @@
 description: >-
   Automate XTI indicator triage, enrichment, and response with supported
   playbook commands and scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # Using XTI in playbooks

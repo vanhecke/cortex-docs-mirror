@@ -1,5 +1,8 @@
 ---
 description: Configure Palo Alto Networks Cortex data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Palo Alto Networks Cortex

@@ -2,6 +2,10 @@
 description: >-
   Configure Cortex XSIAM firewall egress access with regional FQDNs, IP
   addresses, ports, and App-IDs.
+tags:
+  - cortex-xsiam
+  - admin
+  - agent-management
 ---
 
 # Cortex XSIAM regional egress resources

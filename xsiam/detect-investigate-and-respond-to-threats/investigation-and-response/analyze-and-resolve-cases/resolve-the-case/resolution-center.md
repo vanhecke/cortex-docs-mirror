@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Resolution Center to manage remediation tasks and resolve
   cases.
+tags:
+  - cortex-xsiam
 ---
 
 # Resolution Center

@@ -1,5 +1,9 @@
 ---
 description: Onboard Google Cloud Platform resources to Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Google Cloud Platform onboarding

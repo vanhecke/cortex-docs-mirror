@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM Web and API Security prevention profiles, including policy
   usage, editing, exporting, and deletion.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage Web and API Security prevention profiles

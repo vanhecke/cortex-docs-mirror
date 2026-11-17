@@ -1,5 +1,7 @@
 ---
 description: Connect a Cortex XSIAM engine to an image registry.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect an engine to an image registry

@@ -1,5 +1,7 @@
 ---
 description: Learn about XQL language structure for creating queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # XQL Language Structure
@@ -14,13 +16,13 @@ You can add comments in any section when building a query in Cortex Query Langua
 
 *   Comments are added on a single line using the following syntax.
 
-    ```programlisting
+    ```sql
      //<comments>
     ```
 
     For example,
 
-    ```programlisting
+    ```sql
     dataset = xdr_data
     | filter event_type=1
     //ENUM.process
@@ -29,13 +31,13 @@ You can add comments in any section when building a query in Cortex Query Langua
     ```
 *   To write a comment that extends over multiple lines use the following syntax.
 
-    ```programlisting
+    ```sql
     /*multi-line <comments> */
     ```
 
     For example,
 
-    ```programlisting
+    ```sql
     dataset = xdr_data 
     | filter 
     /*multi-line Adding comments is a great thing.

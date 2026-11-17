@@ -3,6 +3,10 @@ description: >-
   Make the decisions for your custom outpost before you start the wizard: the
   Outpost networking option, your own Azure app registration (BYOA), the
   regions, the deployment tool, and the Terraform runne
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Plan your custom outpost
@@ -40,7 +44,15 @@ For the destinations that the scanner VMs must reach, see the [Outbound allow-li
 
 By default, Cortex XSIAM creates the Microsoft Entra ID app registration and the scanner managed identities for an Azure outpost. If your organization does not allow a third party to create app registrations or grant admin consent in your tenant, you can bring your own app registration (BYOA), and, optionally, your own scanner managed identities.
 
-You can bring your own app registration together with any **Outpost networking** option. For details, see [Bring your own Azure app registration (BYOA)](bring-your-own-azure-app-registration-byoa).
+Use the following table to decide which option fits your requirements.
+
+| If your requirement is                                                                                                                                                                                                         | Choose                                                                   |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| The simplest deployment, and you can grant the Terraform runner identity the `Application.ReadWrite.All` permission in Entra ID, for example through the Cloud Application Administrator or Application Administrator role.    | Let Cortex XSIAM create the app registration (default).                  |
+| No tenant-wide Microsoft Graph permission for the Terraform runner identity, or your governance policies require that you create and own every app registration in your tenant.                                                | Bring your own app registration.                                         |
+| The requirements for your own app registration, and also control over the scanner managed identities, such as your own naming conventions, a resource group that you own, or identities that remain if you remove the outpost. | Bring your own app registration and your own scanner managed identities. |
+
+You cannot bring your own scanner managed identities without your own app registration. You can bring your own app registration together with any **Outpost networking** option. For details, see [Bring your own Azure app registration (BYOA)](bring-your-own-azure-app-registration-byoa).
 
 ## Choose the regions
 

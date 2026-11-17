@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM triage collections for detailed online and offline
   endpoint evidence gathering.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a triage

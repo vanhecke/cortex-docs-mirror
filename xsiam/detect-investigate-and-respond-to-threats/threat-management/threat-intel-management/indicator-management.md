@@ -1,5 +1,7 @@
 ---
 description: Create, view, edit, and organize threat indicators throughout their lifecycle.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator management

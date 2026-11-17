@@ -2,6 +2,8 @@
 description: >-
   Enable Azure prompt log collection in Cortex XSIAM for AI Detection & Response
   monitoring.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable prompt log collection in Azure

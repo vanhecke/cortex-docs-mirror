@@ -1,5 +1,7 @@
 ---
 description: Use Alibaba Cloud data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Alibaba Cloud

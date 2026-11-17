@@ -1,5 +1,7 @@
 ---
 description: Configure Cloud Security permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Security permissions

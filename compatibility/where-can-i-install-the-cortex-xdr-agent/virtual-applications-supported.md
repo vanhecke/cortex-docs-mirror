@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xdr-agent
+  - cortex-xdr
+---
+
 # Virtual applications supported
 
 The following describes the supported software vendors you can use to deploy virtual applications and the minimum software version supported with each release of the Cortex XDR agent.

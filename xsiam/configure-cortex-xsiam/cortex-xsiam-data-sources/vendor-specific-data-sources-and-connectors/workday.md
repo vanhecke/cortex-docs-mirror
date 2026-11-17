@@ -1,5 +1,7 @@
 ---
 description: Configure the Workday data source and connectors in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Workday

@@ -1,5 +1,7 @@
 ---
 description: Enable chatting in Cortex XSIAM with an Agentic Assistant agent from Slack.
+tags:
+  - cortex-xsiam
 ---
 
 # Chat with the Agentic Assistant from Slack

@@ -1,5 +1,7 @@
 ---
 description: Configure the CrowdStrike data sources and connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CrowdStrike

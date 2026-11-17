@@ -2,6 +2,8 @@
 description: >-
   Use issue actions to investigate, enrich, and remediate issues in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue investigation actions

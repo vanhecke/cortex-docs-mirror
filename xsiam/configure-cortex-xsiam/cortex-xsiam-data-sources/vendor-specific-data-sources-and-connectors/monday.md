@@ -1,5 +1,7 @@
 ---
 description: Configure the Monday connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Monday

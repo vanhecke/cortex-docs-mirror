@@ -1,5 +1,7 @@
 ---
 description: Use Sonatype Nexus registry data in Cortex XSIAM for container image scanning.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect Sonatype Nexus registry

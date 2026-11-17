@@ -2,6 +2,8 @@
 description: >-
   Activate Cortex XSIAM parent and child tenants in Cortex Gateway for
   multi-tenant deployments.
+tags:
+  - cortex-xsiam
 ---
 
 # Step 1. Active Cortex XSIAM (parent and child tenants)

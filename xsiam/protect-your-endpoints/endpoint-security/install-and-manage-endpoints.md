@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM installs, configures, hardens, and manages Cortex XDR
   agents and endpoint protection.
+tags:
+  - cortex-xsiam
 ---
 
 # Install and manage endpoints

@@ -2,6 +2,8 @@
 description: >-
   Automate Cortex XSIAM issue response with playbooks and Quick Actions,
   triggered by rules or manually.
+tags:
+  - cortex-xsiam
 ---
 
 # Automation in Cortex XSIAM

@@ -1,5 +1,8 @@
 ---
 description: Configure standard data sources to ingest telemetry into Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Standard data sources

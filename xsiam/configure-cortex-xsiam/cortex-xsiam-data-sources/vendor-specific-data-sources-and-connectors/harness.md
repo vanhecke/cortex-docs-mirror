@@ -1,5 +1,7 @@
 ---
 description: Configure the Harness connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Harness

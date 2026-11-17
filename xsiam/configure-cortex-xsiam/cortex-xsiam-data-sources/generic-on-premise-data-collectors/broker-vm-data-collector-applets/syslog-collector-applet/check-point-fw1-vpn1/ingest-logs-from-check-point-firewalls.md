@@ -1,5 +1,7 @@
 ---
 description: Ingest Check Point firewall logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Check Point firewalls

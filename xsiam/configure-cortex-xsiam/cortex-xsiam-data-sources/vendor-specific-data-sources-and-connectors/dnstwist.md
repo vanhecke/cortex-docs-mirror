@@ -1,5 +1,7 @@
 ---
 description: Configure the dnstwist connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # dnstwist

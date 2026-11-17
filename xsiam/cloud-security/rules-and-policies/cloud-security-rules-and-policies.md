@@ -2,6 +2,8 @@
 description: >-
   Learn how cloud security rules and policies detect threats and
   misconfigurations across your Cortex XSIAM environment.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud security rules and policies

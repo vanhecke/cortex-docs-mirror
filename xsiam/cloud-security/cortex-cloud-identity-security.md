@@ -2,6 +2,8 @@
 description: >-
   Address cloud identity security challenges by managing identity risks and
   permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Identity Security

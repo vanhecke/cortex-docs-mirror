@@ -1,5 +1,7 @@
 ---
 description: Use Cloudflate with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloudflare

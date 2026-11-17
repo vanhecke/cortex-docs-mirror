@@ -1,5 +1,7 @@
 ---
 description: Collect F5 data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest F5

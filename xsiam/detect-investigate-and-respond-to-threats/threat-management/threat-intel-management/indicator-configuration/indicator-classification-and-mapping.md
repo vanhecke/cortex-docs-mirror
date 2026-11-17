@@ -2,6 +2,8 @@
 description: >-
   Classify and map extracted values to the appropriate indicator types and
   fields.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator classification and mapping

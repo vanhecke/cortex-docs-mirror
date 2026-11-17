@@ -2,6 +2,9 @@
 description: >-
   Query and enrich global internet scan data for IP addresses, domains, and
   certificate hashes in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Global Lookup

@@ -2,6 +2,8 @@
 description: >-
   Reference Cortex XSIAM system dashboards for operational, cloud security, and
   data ingestion monitoring.
+tags:
+  - cortex-xsiam
 ---
 
 # System dashboards

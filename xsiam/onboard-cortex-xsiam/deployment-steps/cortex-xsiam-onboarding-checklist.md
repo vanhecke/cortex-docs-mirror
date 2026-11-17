@@ -2,6 +2,9 @@
 description: >-
   Cortex XSIAM onboarding checklist for activation, data source configuration,
   XDR agent deployment, and analytics setup.
+tags:
+  - cortex-xsiam
+  - onboarding
 ---
 
 # Cortex XSIAM onboarding checklist

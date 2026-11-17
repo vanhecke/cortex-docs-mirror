@@ -1,5 +1,7 @@
 ---
 description: Use OpenText Vertica data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenText Vertica

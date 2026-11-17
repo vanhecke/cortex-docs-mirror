@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM interactive endpoint shell access for investigation and
   remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # Live Terminal permissions

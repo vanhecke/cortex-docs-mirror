@@ -1,5 +1,8 @@
 ---
 description: Configure highly available Broker VM clusters for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Broker VM High Availability Cluster

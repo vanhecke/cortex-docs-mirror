@@ -1,5 +1,8 @@
 ---
 description: Add and configure an integration instance in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Add an integration instance

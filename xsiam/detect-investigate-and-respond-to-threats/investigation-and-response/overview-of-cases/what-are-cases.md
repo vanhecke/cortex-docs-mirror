@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM cases unify issues, assets, and artifacts for
   streamlined investigations.
+tags:
+  - cortex-xsiam
 ---
 
 # What are cases?

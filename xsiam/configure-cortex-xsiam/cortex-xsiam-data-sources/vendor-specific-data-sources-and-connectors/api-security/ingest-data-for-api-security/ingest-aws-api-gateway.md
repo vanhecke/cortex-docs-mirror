@@ -1,5 +1,7 @@
 ---
 description: Collect AWS API Gateway data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest AWS API Gateway

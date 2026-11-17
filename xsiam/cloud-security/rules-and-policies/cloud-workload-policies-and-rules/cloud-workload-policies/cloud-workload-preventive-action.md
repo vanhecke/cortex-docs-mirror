@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM cloud workload preventive actions block Kubernetes
   deployments and fail CI pipelines.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud workload preventive action

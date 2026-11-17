@@ -1,5 +1,7 @@
 ---
 description: Configure the Corelight data source for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Corelight

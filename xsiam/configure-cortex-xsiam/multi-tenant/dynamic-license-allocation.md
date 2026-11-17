@@ -3,6 +3,8 @@ description: >-
   Dynamically allocate Cortex XSIAM licenses, endpoints, employees, and daily
   data ingestion (GB/day) across child tenants in centrally managed multi-tenant
   deployments.
+tags:
+  - cortex-xsiam
 ---
 
 # Dynamic license allocation

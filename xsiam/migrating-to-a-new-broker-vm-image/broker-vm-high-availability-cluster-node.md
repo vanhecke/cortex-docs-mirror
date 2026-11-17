@@ -2,6 +2,8 @@
 description: >-
   Migrate a Broker VM high-availability cluster node to the latest Cortex XSIAM
   broker image, including cluster and load-balancer updates.
+tags:
+  - cortex-xsiam
 ---
 
 # Broker VM high availability cluster node

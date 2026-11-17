@@ -2,6 +2,8 @@
 description: >-
   Manage endpoint application groups for Data Loss Prevention policies in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint Applications Groups

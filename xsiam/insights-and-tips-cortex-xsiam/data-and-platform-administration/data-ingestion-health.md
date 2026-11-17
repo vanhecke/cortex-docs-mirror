@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM monitors data ingestion health, detects gaps and
   delays, measures data freshness, and creates custom alerts.
+tags:
+  - cortex-xsiam
 ---
 
 # Data ingestion health

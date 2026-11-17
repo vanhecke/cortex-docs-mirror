@@ -1,5 +1,7 @@
 ---
 description: Configure the Shopify connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Shopify

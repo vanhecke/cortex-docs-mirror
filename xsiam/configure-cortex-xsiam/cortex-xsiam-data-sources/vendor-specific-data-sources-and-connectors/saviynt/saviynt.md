@@ -2,6 +2,8 @@
 description: >-
   Use Saviynt Enterprise Identity Cloud audit log collector data for Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Saviynt

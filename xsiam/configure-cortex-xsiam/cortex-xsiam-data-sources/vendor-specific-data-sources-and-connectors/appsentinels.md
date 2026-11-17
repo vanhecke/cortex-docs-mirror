@@ -1,5 +1,7 @@
 ---
 description: Configure the AppSentinels connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AppSentinels

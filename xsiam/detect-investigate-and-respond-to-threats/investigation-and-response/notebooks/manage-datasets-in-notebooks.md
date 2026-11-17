@@ -2,6 +2,8 @@
 description: >-
   Create and manage Cortex XSIAM Notebook datasets for queries, rules, and
   access control.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage datasets in Notebooks

@@ -2,6 +2,8 @@
 description: >-
   Review Windows, macOS, Linux, mobile, and ChromeOS platforms supported by the
   Cortex XDR agent in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Agent-supported platforms

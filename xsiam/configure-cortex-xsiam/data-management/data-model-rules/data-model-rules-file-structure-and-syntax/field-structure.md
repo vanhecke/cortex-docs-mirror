@@ -1,5 +1,8 @@
 ---
 description: Define field structures in Cortex XSIAM Data Model Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Field structure

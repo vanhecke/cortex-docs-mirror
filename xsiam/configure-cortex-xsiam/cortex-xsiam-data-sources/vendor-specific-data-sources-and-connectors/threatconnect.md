@@ -1,5 +1,7 @@
 ---
 description: Configure the ThreatConnect connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ThreatConnect

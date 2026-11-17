@@ -1,5 +1,7 @@
 ---
 description: Create conditional tasks in Cortex XSIAM playbooks to branch workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a conditional task

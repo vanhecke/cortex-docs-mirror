@@ -1,5 +1,7 @@
 ---
 description: Configure the Zoom connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zoom

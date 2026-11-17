@@ -1,5 +1,7 @@
 ---
 description: Configure the MuleSoft connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MuleSoft

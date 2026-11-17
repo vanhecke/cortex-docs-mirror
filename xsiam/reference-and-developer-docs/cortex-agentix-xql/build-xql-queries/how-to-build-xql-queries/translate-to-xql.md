@@ -1,5 +1,7 @@
 ---
 description: Translate search logic into XQL with Query Builder in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Translate to XQL

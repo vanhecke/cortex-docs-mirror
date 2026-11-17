@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM endpoint protection uses the Cortex XDR agent to
   prevent malware, exploits, and zero-day threats.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint protection

@@ -1,5 +1,7 @@
 ---
 description: Configure the Envoy connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Envoy

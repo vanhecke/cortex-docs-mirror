@@ -1,5 +1,7 @@
 ---
 description: Configure Application Security configuration permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Configurations - Application Security permissions

@@ -1,5 +1,7 @@
 ---
 description: Create, organize, enable, and maintain Cortex XSIAM playbooks.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage playbooks

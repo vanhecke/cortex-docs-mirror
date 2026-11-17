@@ -1,5 +1,7 @@
 ---
 description: Use Red Hat Ansible automation in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Red Hat Ansible

@@ -1,5 +1,8 @@
 ---
 description: Troubleshoot parsing rule errors in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Troubleshooting Parsing rules errors

@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM dashboards and reports, including ownership, sharing,
   imports, and deleted content.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage dashboards and reports

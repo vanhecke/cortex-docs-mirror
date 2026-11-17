@@ -3,6 +3,8 @@ description: >-
   The Managed Services page in Cortex XSIAM centralizes the review, tracking,
   assignment, and collaboration for threat and status reports sent by Unit 42
   security analysts.
+tags:
+  - cortex-xsiam
 ---
 
 # Managed Services in Cortex XSIAM

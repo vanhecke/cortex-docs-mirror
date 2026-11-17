@@ -1,5 +1,7 @@
 ---
 description: Review Cortex XSIAM Query Builder template requirements and limitations.
+tags:
+  - cortex-xsiam
 ---
 
 # Considerations for using Query Builder templates

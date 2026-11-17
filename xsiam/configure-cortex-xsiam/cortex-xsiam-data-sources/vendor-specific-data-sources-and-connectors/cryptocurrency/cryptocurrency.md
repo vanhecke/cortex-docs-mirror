@@ -1,5 +1,7 @@
 ---
 description: Use CryptoCurrency data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CryptoCurrency

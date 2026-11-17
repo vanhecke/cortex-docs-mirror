@@ -1,5 +1,7 @@
 ---
 description: Use Zendesk data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zendesk

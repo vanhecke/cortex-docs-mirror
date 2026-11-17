@@ -2,6 +2,8 @@
 description: >-
   Enable or disable cloud security rules in Cortex XSIAM to control when they
   evaluate assets.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable or disable a rule

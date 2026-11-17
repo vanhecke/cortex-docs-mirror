@@ -2,6 +2,10 @@
 description: >-
   After you deploy the Terraform authentication template and manually connect
   the IBM Cloud cloud instance, verify that onboarding succeeded.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # IBM Cloud post-deployment verification

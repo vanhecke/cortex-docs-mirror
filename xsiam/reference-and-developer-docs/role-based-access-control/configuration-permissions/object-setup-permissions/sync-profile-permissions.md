@@ -2,6 +2,8 @@
 description: >-
   Control access to sync profiles for mirroring cases with external platforms 
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sync Profile permissions

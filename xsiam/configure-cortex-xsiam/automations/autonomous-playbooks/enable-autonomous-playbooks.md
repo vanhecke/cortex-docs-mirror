@@ -2,6 +2,8 @@
 description: >-
   Enable Cortex XSIAM autonomous playbooks to automate supported response
   workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable autonomous playbooks

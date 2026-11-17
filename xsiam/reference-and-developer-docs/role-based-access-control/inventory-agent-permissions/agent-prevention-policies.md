@@ -2,6 +2,8 @@
 description: >-
   Configure endpoint prevention policies and protection settings in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Agent Prevention Policies

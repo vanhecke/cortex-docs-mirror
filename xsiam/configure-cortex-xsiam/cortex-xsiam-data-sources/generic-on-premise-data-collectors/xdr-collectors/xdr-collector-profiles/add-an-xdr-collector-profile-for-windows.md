@@ -1,5 +1,7 @@
 ---
 description: Add a Windows XDR Collector profile for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Add an XDR Collector profile for Windows

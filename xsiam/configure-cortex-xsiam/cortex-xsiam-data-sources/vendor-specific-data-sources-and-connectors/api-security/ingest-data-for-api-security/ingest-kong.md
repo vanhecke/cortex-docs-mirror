@@ -1,5 +1,7 @@
 ---
 description: Collect Kong data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest Kong

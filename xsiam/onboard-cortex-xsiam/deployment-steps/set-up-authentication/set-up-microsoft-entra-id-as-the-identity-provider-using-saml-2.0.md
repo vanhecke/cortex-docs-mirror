@@ -2,6 +2,9 @@
 description: >-
   Configure Microsoft Entra ID SAML 2.0 single sign-on, security group claims,
   and user group mapping for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Set up Microsoft Entra ID as the Identity Provider Using SAML 2.0

@@ -1,5 +1,7 @@
 ---
 description: Configure Zscaler Private Access (ZPA) log collection in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zscaler Private Access

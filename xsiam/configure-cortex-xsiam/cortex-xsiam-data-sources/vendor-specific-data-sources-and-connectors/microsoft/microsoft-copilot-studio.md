@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Copilot Studio data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Copilot Studio

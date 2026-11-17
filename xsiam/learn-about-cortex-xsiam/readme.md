@@ -1,5 +1,7 @@
 ---
 description: Start here for a visual overview of the main Cortex XSIAM documentation areas.
+tags:
+  - cortex-xsiam
 ---
 
 # Navigate the Cortex XSIAM docs

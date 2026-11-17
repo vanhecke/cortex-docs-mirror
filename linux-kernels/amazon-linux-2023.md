@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Amazon Linux 2023
 
 Cortex XDR agent supported kernel module versions for Amazon Linux 2023, organized by architecture.

@@ -2,6 +2,8 @@
 description: >-
   Harden endpoint security with Cortex XSIAM controls for devices, firewalls,
   encryption, and vulnerabilities.
+tags:
+  - cortex-xsiam
 ---
 
 # Harden endpoint security

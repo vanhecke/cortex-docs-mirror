@@ -2,6 +2,9 @@
 description: >-
   Explore the Cortex XSIAM architecture, including SIEM, XDR, SOAR, cloud
   security, XDL data ingestion, and Broker VM.
+tags:
+  - cortex-xsiam
+  - architecture
 ---
 
 # Cortex XSIAM architecture

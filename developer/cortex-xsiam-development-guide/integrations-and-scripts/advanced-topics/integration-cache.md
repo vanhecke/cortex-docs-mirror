@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM integration cache storage between command runs.
+tags:
+  - cortex-xsiam
 ---
 
 # Integration cache

@@ -1,5 +1,7 @@
 ---
 description: Create custom Cortex XSIAM filters and transformers for playbook data.
+tags:
+  - cortex-xsiam
 ---
 
 # Create custom filters and transformers

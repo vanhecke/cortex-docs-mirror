@@ -1,5 +1,7 @@
 ---
 description: Use Cortex CLI pre-commit hooks to scan code before commits in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI pre-commit hooks

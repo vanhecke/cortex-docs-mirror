@@ -2,6 +2,10 @@
 description: >-
   Plan IBM Cloud onboarding by reviewing Cortex XSIAM security capabilities,
   supported regions, and deployment requirements.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # IBM Cloud security capabilities and deployment planning

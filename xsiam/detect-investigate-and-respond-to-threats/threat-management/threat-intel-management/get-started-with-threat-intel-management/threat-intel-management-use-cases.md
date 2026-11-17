@@ -2,6 +2,8 @@
 description: >-
   Explore workflows for ingesting, enriching, investigating, and acting on
   threat indicators.
+tags:
+  - cortex-xsiam
 ---
 
 # Threat Intel Management use cases

@@ -1,5 +1,7 @@
 ---
 description: View inference datasets in Cortex XSIAM SaaS AI Agent Security.
+tags:
+  - cortex-xsiam
 ---
 
 # View Datasets

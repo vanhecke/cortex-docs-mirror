@@ -2,6 +2,8 @@
 description: >-
   Review Cortex XSIAM Advanced Email Security security controls and compliance
   considerations.
+tags:
+  - cortex-xsiam
 ---
 
 # Advanced Email Security module security and compliance

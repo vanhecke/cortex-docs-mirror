@@ -1,5 +1,7 @@
 ---
 description: Create Cortex XSIAM exceptions security profiles for legacy endpoint policies.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a new exceptions security profile

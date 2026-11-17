@@ -1,5 +1,7 @@
 ---
 description: Manage asset groups and scoped access controls in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset Groups permissions

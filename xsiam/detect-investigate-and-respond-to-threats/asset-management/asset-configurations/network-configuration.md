@@ -2,6 +2,8 @@
 description: >-
   Configure your internal network parameters, trusted networks, and external IP
   ranges to help Cortex XSIAM identify and map your network assets.
+tags:
+  - cortex-xsiam
 ---
 
 # Network configurations

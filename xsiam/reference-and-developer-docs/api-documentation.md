@@ -3,6 +3,8 @@ description: >-
   Use the Cortex XSIAM APIs to integrate Cortex XSIAM with third-party apps or
   services to ingest alerts and to leverage alert stitching and investigation
   capabilities.
+tags:
+  - cortex-xsiam
 ---
 
 # API documentation

@@ -2,6 +2,9 @@
 description: >-
   Set up Cortex XSIAM Exposure Management with scanners, integrations, policies,
   security controls, and automation.
+tags:
+  - cortex-xsiam
+  - exposure-management
 ---
 
 # Get started with Exposure Management

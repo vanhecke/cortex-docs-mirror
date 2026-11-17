@@ -1,5 +1,8 @@
 ---
 description: Configure Enterprise DLP data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Enterprise DLP

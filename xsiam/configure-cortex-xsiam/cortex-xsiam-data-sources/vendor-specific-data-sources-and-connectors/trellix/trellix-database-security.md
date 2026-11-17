@@ -1,5 +1,7 @@
 ---
 description: Use Trellix Database Security data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix Database Security

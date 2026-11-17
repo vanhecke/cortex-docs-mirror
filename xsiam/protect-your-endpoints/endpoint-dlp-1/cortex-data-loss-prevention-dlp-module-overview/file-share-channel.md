@@ -1,5 +1,8 @@
 ---
 description: Inspect and control files copied from endpoints to network file shares.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # File share channel

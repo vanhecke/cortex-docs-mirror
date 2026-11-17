@@ -1,5 +1,7 @@
 ---
 description: Create Cortex XSIAM IOC rules to generate issues from known threat indicators.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an IOC rule

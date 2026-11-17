@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM File Integrity Monitoring to detect changes to endpoint files
   and folders.
+tags:
+  - cortex-xsiam
 ---
 
 # File Integrity Monitoring (FIM)

@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM notification forwarding to Amazon S3 with Cortex
   Gateway egress, AWS IAM roles, bucket permissions, and file rollup.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Forward notifications to Amazon S3

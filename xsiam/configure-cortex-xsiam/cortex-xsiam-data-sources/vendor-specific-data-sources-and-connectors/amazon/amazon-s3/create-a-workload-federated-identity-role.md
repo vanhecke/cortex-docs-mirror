@@ -1,5 +1,7 @@
 ---
 description: Learn more about creating a Workload Federated Identity role in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a Workload Federated Identity role

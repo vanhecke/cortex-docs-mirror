@@ -2,6 +2,9 @@
 description: >-
   Run the wizard to guide you through the settings to enable the agent to run on
   the macOS endpoint.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Configure Cortex XDR Agent for Mac

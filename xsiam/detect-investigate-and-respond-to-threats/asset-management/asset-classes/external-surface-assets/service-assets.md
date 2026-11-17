@@ -1,5 +1,8 @@
 ---
 description: View and investigate service assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Service assets

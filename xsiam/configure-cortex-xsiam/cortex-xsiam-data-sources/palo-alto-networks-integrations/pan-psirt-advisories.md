@@ -1,5 +1,8 @@
 ---
 description: Ingest PAN PSIRT advisories into Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # PAN PSIRT Advisories

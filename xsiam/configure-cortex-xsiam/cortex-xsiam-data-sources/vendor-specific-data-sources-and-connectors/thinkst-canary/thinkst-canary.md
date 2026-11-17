@@ -1,5 +1,7 @@
 ---
 description: Use Thinkst Canary data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Thinkst Canary

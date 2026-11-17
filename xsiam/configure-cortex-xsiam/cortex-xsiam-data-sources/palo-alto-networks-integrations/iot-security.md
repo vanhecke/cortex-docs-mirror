@@ -1,5 +1,8 @@
 ---
 description: Configure IoT Security data ingestion for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # IoT Security

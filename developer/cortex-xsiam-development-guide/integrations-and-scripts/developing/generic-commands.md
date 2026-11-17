@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM generic commands for consistent integration workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Generic commands

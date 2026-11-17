@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM base image rules to map container image lineage, trace
   vulnerabilities, and manage approved foundational images.
+tags:
+  - cortex-xsiam
 ---
 
 # Base image rules

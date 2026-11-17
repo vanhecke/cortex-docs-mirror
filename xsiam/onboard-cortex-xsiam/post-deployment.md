@@ -2,6 +2,9 @@
 description: >-
   Complete Cortex XSIAM post-deployment tasks, including health checks,
   automations, and reviews of security cases and issues.
+tags:
+  - cortex-xsiam
+  - onboarding
 ---
 
 # Post-deployment

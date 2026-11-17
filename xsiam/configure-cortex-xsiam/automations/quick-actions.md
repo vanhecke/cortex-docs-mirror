@@ -2,6 +2,8 @@
 description: >-
   Run Cortex XSIAM response actions quickly from issues, cases, and
   investigations.
+tags:
+  - cortex-xsiam
 ---
 
 # Quick Actions

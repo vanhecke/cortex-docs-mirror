@@ -1,5 +1,7 @@
 ---
 description: Use PacketSled data to investigate network data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PacketSled

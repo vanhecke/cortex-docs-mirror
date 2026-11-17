@@ -2,6 +2,8 @@
 description: >-
   Manage Unit 42 Managed Services escalation contacts for Cortex XSIAM cases and
   response actions requiring approval.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage escalation contacts

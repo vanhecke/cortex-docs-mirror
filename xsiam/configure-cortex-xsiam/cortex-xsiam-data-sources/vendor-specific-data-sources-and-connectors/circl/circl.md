@@ -1,5 +1,7 @@
 ---
 description: Use CIRCL data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CIRCL

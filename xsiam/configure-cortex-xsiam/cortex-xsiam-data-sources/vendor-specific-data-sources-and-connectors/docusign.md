@@ -1,5 +1,7 @@
 ---
 description: Configure the DocuSign connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # DocuSign

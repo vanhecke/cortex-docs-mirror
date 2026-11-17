@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM steps for adding a playbook to a content pack.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a Playbook to a Content Pack

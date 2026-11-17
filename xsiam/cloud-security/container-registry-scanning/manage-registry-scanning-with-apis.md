@@ -2,6 +2,8 @@
 description: >-
   Learn how to onboard and manage registry scanning programatically with APIs
   for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage registry scanning with APIs

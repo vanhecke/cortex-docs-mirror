@@ -2,6 +2,9 @@
 description: >-
   Learn about the deployment preparation and procedures for onboarding and
   configuring Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - onboarding
 ---
 
 # How to onboard Cortex XSIAM

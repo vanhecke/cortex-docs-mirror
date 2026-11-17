@@ -1,5 +1,7 @@
 ---
 description: Configure the Kustomer connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Kustomer

@@ -2,6 +2,8 @@
 description: >-
   Learn how to write effective AI prompts for reliable Cortex XSIAM playbook
   automation.
+tags:
+  - cortex-xsiam
 ---
 
 # Write effective prompts

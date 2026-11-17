@@ -1,5 +1,7 @@
 ---
 description: Collect dropbox data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs and data from Dropbox

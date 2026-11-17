@@ -1,5 +1,7 @@
 ---
 description: Use AlienVault data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AlienVault

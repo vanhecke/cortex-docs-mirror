@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Linux Kernel Versions
 
 This reference documents the Linux kernel module versions supported by the Cortex XDR agent. It lists, for each supported Linux distribution, the kernel versions the agent can protect, along with the minimal agent version and minimal content version required for that support.

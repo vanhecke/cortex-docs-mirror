@@ -1,5 +1,7 @@
 ---
 description: Add keys and values to Cortex XSIAM issue context data.
+tags:
+  - cortex-xsiam
 ---
 
 # Add context data to an issue

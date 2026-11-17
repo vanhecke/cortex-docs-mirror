@@ -1,5 +1,7 @@
 ---
 description: Ingest PingOne authentication logs and data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest authentication logs and data from PingOne

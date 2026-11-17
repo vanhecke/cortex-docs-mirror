@@ -3,6 +3,9 @@ description: >-
   Cytool is a command-line tool integrated into the Cortex XDR agent that
   enables you to query and manage both basic and advanced functions of the
   agent.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Cytool for Linux

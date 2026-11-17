@@ -1,5 +1,7 @@
 ---
 description: Use JSONWhoIs.com data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # JSONWhoIs.com

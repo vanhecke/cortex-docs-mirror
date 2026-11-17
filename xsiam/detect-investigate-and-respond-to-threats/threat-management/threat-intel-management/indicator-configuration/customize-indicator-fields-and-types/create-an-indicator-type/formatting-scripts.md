@@ -1,5 +1,7 @@
 ---
 description: Use formatting scripts to normalize indicator values before storage.
+tags:
+  - cortex-xsiam
 ---
 
 # Formatting scripts

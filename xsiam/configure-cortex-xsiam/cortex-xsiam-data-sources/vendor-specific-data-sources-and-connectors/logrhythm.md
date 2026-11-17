@@ -1,5 +1,7 @@
 ---
 description: Configure the LogRhythm connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # LogRhythm

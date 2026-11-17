@@ -2,6 +2,8 @@
 description: >-
   Create and assign Cortex XSIAM security action configurations to centrally
   manage issues, profiles, and allowlists for child tenants.
+tags:
+  - cortex-xsiam
 ---
 
 # Create and allocate configurations

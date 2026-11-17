@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM dashboard drilldowns to investigate data from widget
   visualizations.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure drilldowns

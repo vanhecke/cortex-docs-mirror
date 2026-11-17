@@ -2,6 +2,9 @@
 description: >-
   Use Cortex XSIAM Digital Risk Protection to identify external threats,
   exposure, and brand-related risks.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Digital Risk Protection

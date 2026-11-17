@@ -2,6 +2,8 @@
 description: >-
   Understand Cortex XSIAM Agentic Assistant components, including agents,
   actions, and their relationships.
+tags:
+  - cortex-xsiam
 ---
 
 # Agentic Assistant components and concepts

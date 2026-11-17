@@ -1,5 +1,7 @@
 ---
 description: Monitor Cortex XSIAM correlation rule runs, errors, and detection health.
+tags:
+  - cortex-xsiam
 ---
 
 # Monitor correlation rules

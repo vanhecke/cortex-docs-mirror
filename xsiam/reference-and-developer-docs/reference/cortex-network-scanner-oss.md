@@ -2,6 +2,8 @@
 description: >-
   Review third-party open-source software licenses used by the Cortex Network
   Scanner for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Network Scanner OSS

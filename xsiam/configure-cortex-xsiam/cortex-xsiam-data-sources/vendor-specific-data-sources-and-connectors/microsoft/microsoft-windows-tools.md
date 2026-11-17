@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Windows Tools data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Windows Tools

@@ -2,6 +2,8 @@
 description: >-
   Install and configure a Cortex XSIAM engine for integration and automation
   workloads.
+tags:
+  - cortex-xsiam
 ---
 
 # Install an engine

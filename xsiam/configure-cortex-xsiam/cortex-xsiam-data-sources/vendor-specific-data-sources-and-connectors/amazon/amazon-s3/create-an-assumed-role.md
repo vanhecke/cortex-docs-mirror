@@ -1,5 +1,7 @@
 ---
 description: Learn more about creating an assumed role in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an assumed role

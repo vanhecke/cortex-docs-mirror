@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for README files for content entities.
+tags:
+  - cortex-xsiam
 ---
 
 # README files for content entities

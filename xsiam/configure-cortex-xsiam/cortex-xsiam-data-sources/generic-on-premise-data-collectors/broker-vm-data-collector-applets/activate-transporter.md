@@ -1,5 +1,7 @@
 ---
 description: Configure Transporter applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Transporter

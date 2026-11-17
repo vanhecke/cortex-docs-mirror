@@ -1,5 +1,7 @@
 ---
 description: Install Docker and verify required user permissions for Cortex XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Install Docker

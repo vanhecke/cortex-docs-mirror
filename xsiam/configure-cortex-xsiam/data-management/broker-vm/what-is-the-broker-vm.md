@@ -1,5 +1,8 @@
 ---
 description: Learn how Broker VM securely connects data sources to Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # What is the Broker VM?

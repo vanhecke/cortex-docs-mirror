@@ -1,5 +1,7 @@
 ---
 description: Use Azure WAF data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Azure WAF

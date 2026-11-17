@@ -2,6 +2,8 @@
 description: >-
   Ingest AWS API Gateway logs into Cortex XSIAM for API traffic analysis, threat
   detection, and risk assessment.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest AWS API Gateway

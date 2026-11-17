@@ -2,6 +2,8 @@
 description: >-
   Implement Access Context Switching to isolate you work to a specific user
   group context in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Access Context Switching

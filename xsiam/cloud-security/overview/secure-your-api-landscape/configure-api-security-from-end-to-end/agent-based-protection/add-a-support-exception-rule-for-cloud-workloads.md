@@ -2,6 +2,8 @@
 description: >-
   Import Cortex XSIAM support exception rules for Web and API Security
   protection on cloud workloads.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a support exception rule for cloud workloads

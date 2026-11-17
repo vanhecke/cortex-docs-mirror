@@ -1,5 +1,7 @@
 ---
 description: Configure the EasyVista connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # EasyVista

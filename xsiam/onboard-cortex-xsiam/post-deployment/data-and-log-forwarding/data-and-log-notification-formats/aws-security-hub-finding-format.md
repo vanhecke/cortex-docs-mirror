@@ -3,6 +3,8 @@ description: >-
   How Cortex XSIAM maps issue fields, severities, finding types, and MITRE
   ATT&CK data to AWS Security Finding Format (ASFF) findings forwarded to AWS
   Security Hub.
+tags:
+  - cortex-xsiam
 ---
 
 # AWS Security Hub finding format

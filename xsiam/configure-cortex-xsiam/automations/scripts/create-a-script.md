@@ -1,5 +1,7 @@
 ---
 description: Create Cortex XSIAM scripts for custom automation and response tasks.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a script

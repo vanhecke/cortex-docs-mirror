@@ -1,5 +1,7 @@
 ---
 description: Configure the Generic connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Generic

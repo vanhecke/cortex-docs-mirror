@@ -1,5 +1,7 @@
 ---
 description: Create and manage XQL macros in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage your macros

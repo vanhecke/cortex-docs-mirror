@@ -1,5 +1,8 @@
 ---
 description: Use Cortex XDR data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Cortex XDR

@@ -2,6 +2,8 @@
 description: >-
   Configure global Cortex XDR agent settings for endpoints across your Cortex
   XSIAM environment.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure global agent settings

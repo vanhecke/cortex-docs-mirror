@@ -1,5 +1,7 @@
 ---
 description: Configure the CybelAngel connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CybelAngel

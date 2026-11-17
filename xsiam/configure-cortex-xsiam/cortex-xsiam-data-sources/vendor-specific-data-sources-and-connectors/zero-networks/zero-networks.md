@@ -1,5 +1,7 @@
 ---
 description: Use Zero Networks data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Zero Networks

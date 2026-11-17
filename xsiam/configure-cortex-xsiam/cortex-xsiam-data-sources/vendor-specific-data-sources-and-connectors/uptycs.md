@@ -1,5 +1,7 @@
 ---
 description: Configure the Uptycs connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Uptycs

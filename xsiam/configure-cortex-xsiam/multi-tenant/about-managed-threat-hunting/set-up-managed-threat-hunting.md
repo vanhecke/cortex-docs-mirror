@@ -2,6 +2,8 @@
 description: >-
   Set up Cortex XSIAM Managed Threat Hunting by approving tenant pairing and
   configuring notification emails for threat reports and inquiries.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up Managed Threat Hunting

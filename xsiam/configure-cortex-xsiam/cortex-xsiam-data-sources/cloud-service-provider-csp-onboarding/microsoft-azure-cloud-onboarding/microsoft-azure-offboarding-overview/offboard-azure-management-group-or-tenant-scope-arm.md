@@ -3,6 +3,10 @@ description: >-
   How to offboard Microsoft Azure management group or tenant scopes from Cortex
   XSIAM: A step-by-step technical guide to safely removing all Azure resources
   deployed by Cortex onboarding templates.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Offboard Azure management group or tenant scope (ARM)

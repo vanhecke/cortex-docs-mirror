@@ -1,5 +1,7 @@
 ---
 description: Use DocuSign data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # DocuSign

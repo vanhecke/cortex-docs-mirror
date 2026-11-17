@@ -1,5 +1,7 @@
 ---
 description: View, manage, and take actions on endpoints in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage endpoints

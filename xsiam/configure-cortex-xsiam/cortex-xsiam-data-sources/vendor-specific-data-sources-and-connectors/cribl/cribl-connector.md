@@ -1,5 +1,7 @@
 ---
 description: Use Cribl connector data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cribl connector

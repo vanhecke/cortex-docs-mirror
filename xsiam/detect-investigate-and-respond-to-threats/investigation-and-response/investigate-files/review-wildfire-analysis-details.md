@@ -1,5 +1,7 @@
 ---
 description: Review WildFire verdicts and file analysis reports in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Review WildFire analysis details

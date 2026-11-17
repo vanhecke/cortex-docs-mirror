@@ -2,6 +2,9 @@
 description: >-
   Use Cortex XSIAM MCP Server tools to investigate assets, cases, issues, and
   endpoints, and create custom tools for security workflows.
+tags:
+  - cortex-xsiam
+  - configuration
 ---
 
 # Use the Cortex MCP server

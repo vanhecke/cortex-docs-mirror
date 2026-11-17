@@ -1,5 +1,8 @@
 ---
 description: Learn how to uninstall the Cortex XDR agent from a Linux endpoint.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Uninstall the Cortex XDR Agent for Linux

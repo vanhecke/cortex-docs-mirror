@@ -2,6 +2,8 @@
 description: >-
   Create custom Cortex XSIAM issue layouts with fields, tabs, sections, and
   action buttons to support analyst investigations.
+tags:
+  - cortex-xsiam
 ---
 
 # Create custom issue layouts

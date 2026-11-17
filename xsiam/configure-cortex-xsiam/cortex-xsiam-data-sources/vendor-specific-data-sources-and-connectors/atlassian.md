@@ -1,5 +1,7 @@
 ---
 description: Configure the Atlassian connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Atlassian

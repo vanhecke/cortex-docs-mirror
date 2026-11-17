@@ -1,5 +1,7 @@
 ---
 description: Configure the Nutanix connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Nutanix

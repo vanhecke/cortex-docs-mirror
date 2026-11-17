@@ -1,5 +1,7 @@
 ---
 description: Create and validate custom data profiles in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # How to create and validate a custom data profile

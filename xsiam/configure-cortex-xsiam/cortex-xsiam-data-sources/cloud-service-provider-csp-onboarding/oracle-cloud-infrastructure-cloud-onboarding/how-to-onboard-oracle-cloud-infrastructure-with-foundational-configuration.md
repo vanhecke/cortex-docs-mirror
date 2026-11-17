@@ -1,5 +1,9 @@
 ---
 description: Onboard Oracle Cloud Infrastructure to Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # How to onboard Oracle Cloud Infrastructure with foundational configuration

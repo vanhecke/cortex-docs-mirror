@@ -1,5 +1,7 @@
 ---
 description: Configure the Mattermost connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Mattermost

@@ -2,6 +2,8 @@
 description: >-
   Configure F5 BIG-IP LTM traffic ingestion into Cortex XSIAM for API security
   analysis and threat detection.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest F5

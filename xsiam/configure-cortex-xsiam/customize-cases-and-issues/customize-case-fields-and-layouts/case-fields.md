@@ -2,6 +2,8 @@
 description: >-
   Manage system, content pack, and custom case fields in Cortex XSIAM. View,
   import, export, and maintain case field configurations.
+tags:
+  - cortex-xsiam
 ---
 
 # Case fields

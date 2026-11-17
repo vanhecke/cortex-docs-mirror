@@ -2,6 +2,8 @@
 description: >-
   Close, reopen, or permanently delete Cortex XSIAM forensic investigations and
   their collections.
+tags:
+  - cortex-xsiam
 ---
 
 # Close an investigation

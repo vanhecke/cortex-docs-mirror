@@ -2,6 +2,8 @@
 description: >-
   Edit cloud security policies in Cortex XSIAM to update their details, rules,
   and scopes.
+tags:
+  - cortex-xsiam
 ---
 
 # Edit a cloud security policy

@@ -1,5 +1,7 @@
 ---
 description: Trigger a playbook job when a feed changes in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a job triggered by a delta in a feed

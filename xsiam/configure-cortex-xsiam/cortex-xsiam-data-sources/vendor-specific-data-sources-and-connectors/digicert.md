@@ -1,5 +1,7 @@
 ---
 description: Configure the digicert connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # digicert

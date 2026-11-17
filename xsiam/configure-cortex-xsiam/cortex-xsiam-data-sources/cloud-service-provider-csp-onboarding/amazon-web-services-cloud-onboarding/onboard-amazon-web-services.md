@@ -2,6 +2,10 @@
 description: >-
   Follow the AWS onboarding wizard, and Cortex XSIAM creates a custom
   authentication template to be executed in AWS.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Onboard Amazon Web Services

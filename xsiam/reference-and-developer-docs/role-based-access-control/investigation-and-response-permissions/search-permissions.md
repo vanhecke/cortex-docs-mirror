@@ -2,6 +2,8 @@
 description: >-
   Configure access to threat hunting, query, and forensic investigation tools in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Search permissions

@@ -2,6 +2,8 @@
 description: >-
   Customize Cortex XSIAM cases and issues with configuration options for
   scoring, integrations, layouts, and investigation workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Customize cases and issues

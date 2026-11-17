@@ -1,5 +1,7 @@
 ---
 description: Use ExtraHop data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ExtraHop

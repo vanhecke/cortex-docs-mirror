@@ -1,5 +1,7 @@
 ---
 description: Configure Detection Rules and Threat Intel permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Threat Management permissions

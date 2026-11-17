@@ -1,5 +1,7 @@
 ---
 description: Browse available compliance standards in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Standards catalog

@@ -3,6 +3,10 @@ description: >-
   Diagnose and fix custom outpost failures, including custom networking (BYON),
   your own Azure app registration (BYOA), and Egress routing off, during
   Terraform plan, Terraform apply, or runtime.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Custom outpost troubleshooting

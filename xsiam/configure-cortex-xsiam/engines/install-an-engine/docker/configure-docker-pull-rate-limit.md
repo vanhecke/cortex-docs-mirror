@@ -2,6 +2,8 @@
 description: >-
   Configure Docker image pull rate limits for reliable Cortex XSIAM engine
   deployments.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure Docker pull rate limit

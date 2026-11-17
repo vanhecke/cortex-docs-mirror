@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM endpoint profiles and exception rules for consistent
   protection.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up endpoint profiles and exception rules

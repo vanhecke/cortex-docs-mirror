@@ -2,6 +2,8 @@
 description: >-
   Reference Cortex XSIAM dashboards, including Command Center and system
   dashboard views.
+tags:
+  - cortex-xsiam
 ---
 
 # Dashboard reference

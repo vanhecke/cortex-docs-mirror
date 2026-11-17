@@ -2,6 +2,8 @@
 description: >-
   Use knowledge sources to give Cortex XSIAM Agentic Assistant agents trusted
   business context.
+tags:
+  - cortex-xsiam
 ---
 
 # Bring your own knowledge

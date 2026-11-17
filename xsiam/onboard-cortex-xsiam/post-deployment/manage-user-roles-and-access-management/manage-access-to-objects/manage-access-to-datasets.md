@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM user-managed dataset access with role permissions, object
   sharing, owners, editors, and viewers.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage access to datasets

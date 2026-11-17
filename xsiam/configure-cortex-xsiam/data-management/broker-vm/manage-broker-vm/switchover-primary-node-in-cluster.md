@@ -1,5 +1,8 @@
 ---
 description: Switch the primary node in a Cortex XSIAM Broker VM cluster.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Switchover Primary Node in Cluster

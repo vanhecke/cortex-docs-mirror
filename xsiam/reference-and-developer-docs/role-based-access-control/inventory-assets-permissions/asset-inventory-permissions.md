@@ -1,5 +1,7 @@
 ---
 description: Control access to asset inventory data and metadata in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset Inventory permissions

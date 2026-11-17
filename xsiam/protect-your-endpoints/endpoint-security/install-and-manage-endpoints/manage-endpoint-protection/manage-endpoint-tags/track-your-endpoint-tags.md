@@ -2,6 +2,8 @@
 description: >-
   View and filter Cortex XSIAM endpoint tags assigned by the Cortex XDR agent or
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Track your endpoint tags

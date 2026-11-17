@@ -1,5 +1,7 @@
 ---
 description: Configure the Gainsight connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Gainsight

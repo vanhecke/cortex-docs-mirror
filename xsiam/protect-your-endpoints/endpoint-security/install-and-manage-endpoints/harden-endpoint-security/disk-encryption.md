@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM disk encryption settings to protect endpoint data.
+tags:
+  - cortex-xsiam
 ---
 
 # Disk encryption

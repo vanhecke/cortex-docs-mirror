@@ -1,5 +1,7 @@
 ---
 description: Create Cortex XSIAM cases manually and link or create associated issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a case

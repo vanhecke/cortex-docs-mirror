@@ -1,5 +1,7 @@
 ---
 description: Use Halcyon data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Halcyon

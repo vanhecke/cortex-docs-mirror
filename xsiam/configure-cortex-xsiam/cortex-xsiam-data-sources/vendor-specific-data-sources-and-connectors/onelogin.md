@@ -1,5 +1,7 @@
 ---
 description: Configure the OneLogin data source and connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OneLogin

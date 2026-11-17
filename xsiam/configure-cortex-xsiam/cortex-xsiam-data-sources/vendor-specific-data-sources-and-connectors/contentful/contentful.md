@@ -1,5 +1,7 @@
 ---
 description: Use Contentful data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Contentful

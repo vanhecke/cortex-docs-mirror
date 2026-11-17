@@ -2,6 +2,8 @@
 description: >-
   Create custom indicator types and configure their profiles, scripts, and field
   mappings.
+tags:
+  - cortex-xsiam
 ---
 
 # Create an indicator type

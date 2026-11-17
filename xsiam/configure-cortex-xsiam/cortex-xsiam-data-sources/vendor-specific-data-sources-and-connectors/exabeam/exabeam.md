@@ -1,5 +1,7 @@
 ---
 description: Use Exabeam data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Exabeam

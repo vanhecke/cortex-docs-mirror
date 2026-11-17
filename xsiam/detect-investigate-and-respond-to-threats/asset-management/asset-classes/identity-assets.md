@@ -1,5 +1,7 @@
 ---
 description: View and investigate identity assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Identity assets

@@ -2,6 +2,8 @@
 description: >-
   Control access to manage excluded threat indicators and their exclusion
   settings in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Exclusion List permissions

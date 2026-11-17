@@ -1,5 +1,7 @@
 ---
 description: Use reputation scripts to calculate or update an indicator's reputation.
+tags:
+  - cortex-xsiam
 ---
 
 # Reputation scripts

@@ -2,6 +2,8 @@
 description: >-
   Dispatch AI agents to one or more cases to investigate, monitor, and act on
   your behalf, either once or on a recurring schedule.
+tags:
+  - cortex-xsiam
 ---
 
 # Dispatch an agent on a case

@@ -2,6 +2,8 @@
 description: >-
   Control Cortex XSIAM dashboard and report access, visibility, ownership, and
   sharing.
+tags:
+  - cortex-xsiam
 ---
 
 # Access and visibility for dashboards and reports

@@ -1,5 +1,7 @@
 ---
 description: Configure the NetBox connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # NetBox

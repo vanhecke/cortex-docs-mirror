@@ -1,5 +1,7 @@
 ---
 description: Configure the Sophos connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sophos

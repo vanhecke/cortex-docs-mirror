@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM integration description files and instance configuration.
+tags:
+  - cortex-xsiam
 ---
 
 # Integration description file

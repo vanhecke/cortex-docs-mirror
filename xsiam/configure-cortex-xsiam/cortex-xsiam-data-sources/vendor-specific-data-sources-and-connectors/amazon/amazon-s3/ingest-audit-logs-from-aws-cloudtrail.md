@@ -1,5 +1,7 @@
 ---
 description: Collect audit logs from AWS CloudTrail in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest audit logs from AWS CloudTrail

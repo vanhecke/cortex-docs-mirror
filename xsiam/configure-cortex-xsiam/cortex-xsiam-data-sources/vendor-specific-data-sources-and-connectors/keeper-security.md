@@ -1,5 +1,7 @@
 ---
 description: Configure the Keeper Security connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Keeper Security

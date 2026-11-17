@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM steps for writing sample integration code.
+tags:
+  - cortex-xsiam
 ---
 
 # Write integration code

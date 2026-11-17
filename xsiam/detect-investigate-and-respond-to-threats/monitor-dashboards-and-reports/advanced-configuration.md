@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM dashboards with custom widgets, global filters, and
   drilldowns.
+tags:
+  - cortex-xsiam
 ---
 
 # Advanced configuration

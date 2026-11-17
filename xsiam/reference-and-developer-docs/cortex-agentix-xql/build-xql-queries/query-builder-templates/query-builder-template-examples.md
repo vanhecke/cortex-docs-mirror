@@ -1,5 +1,7 @@
 ---
 description: Explore Query Builder template examples for data queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Query Builder template examples

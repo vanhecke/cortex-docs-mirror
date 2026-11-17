@@ -2,6 +2,8 @@
 description: >-
   Validate LDAP server Event ID 1644 collection in Windows Event Viewer for
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Validate log collection for LDAP Server events

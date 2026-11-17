@@ -1,5 +1,7 @@
 ---
 description: Use Threat Intel data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix Threat Intel

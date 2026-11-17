@@ -1,5 +1,7 @@
 ---
 description: View infrastructure-as-code resource assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # IaC resources assets

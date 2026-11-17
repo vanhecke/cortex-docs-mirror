@@ -1,5 +1,7 @@
 ---
 description: Configure the OpenLDAP connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenLDAP

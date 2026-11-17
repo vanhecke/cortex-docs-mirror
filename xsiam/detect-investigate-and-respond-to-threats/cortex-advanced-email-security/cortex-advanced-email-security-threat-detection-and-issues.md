@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Advanced Email Security to detect email threats and
   investigate related issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Advanced Email Security threat detection and issues

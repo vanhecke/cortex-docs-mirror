@@ -1,5 +1,7 @@
 ---
 description: Configure inventory permissions for assets and endpoints in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Inventory - Assets permissions

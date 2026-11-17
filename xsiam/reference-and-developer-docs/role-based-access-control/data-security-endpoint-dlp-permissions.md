@@ -1,5 +1,7 @@
 ---
 description: Configure Endpoint Data Loss Prevention permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Data Security - Endpoint DLP permissions

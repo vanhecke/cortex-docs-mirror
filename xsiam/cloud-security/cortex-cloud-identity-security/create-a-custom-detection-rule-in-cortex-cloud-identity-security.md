@@ -1,5 +1,7 @@
 ---
 description: Create custom Cloud Identity Security detection rules in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a custom detection rule in Cloud Identity Security

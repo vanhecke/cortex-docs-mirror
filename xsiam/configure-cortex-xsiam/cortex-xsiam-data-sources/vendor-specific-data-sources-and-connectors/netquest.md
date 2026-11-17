@@ -1,5 +1,7 @@
 ---
 description: Configure the NetQuest connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # NetQuest

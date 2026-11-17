@@ -1,5 +1,7 @@
 ---
 description: Configure permissions for Endpoints (XDR Agent) in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Inventory - Agent permissions

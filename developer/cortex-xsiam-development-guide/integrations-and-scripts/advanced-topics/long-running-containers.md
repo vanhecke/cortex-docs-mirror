@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for long-running integration containers.
+tags:
+  - cortex-xsiam
 ---
 
 # Long Running Containers

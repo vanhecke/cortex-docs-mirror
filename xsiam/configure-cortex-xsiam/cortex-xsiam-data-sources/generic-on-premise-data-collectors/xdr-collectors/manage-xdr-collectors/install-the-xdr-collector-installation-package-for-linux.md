@@ -1,5 +1,7 @@
 ---
 description: Install an XDR Collector on Linux for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Install the XDR Collector installation package for Linux

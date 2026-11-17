@@ -1,5 +1,7 @@
 ---
 description: View and investigate application assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Application assets

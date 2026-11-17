@@ -1,5 +1,7 @@
 ---
 description: Configure the iZOOlogic connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # iZOOlogic

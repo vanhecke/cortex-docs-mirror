@@ -1,5 +1,7 @@
 ---
 description: Use Cortex XSIAM list commands in playbooks and scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # List commands

@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM scripts for automation and remediation.
+tags:
+  - cortex-xsiam
 ---
 
 # Script permissions

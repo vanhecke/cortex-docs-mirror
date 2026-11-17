@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM to collect HTTP data for AI Detection & Response
   monitoring and investigation.
+tags:
+  - cortex-xsiam
 ---
 
 # Log HTTP data

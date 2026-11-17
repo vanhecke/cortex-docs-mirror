@@ -2,6 +2,8 @@
 description: >-
   Reference Cortex XSIAM Command Center dashboards for security operations
   visibility and monitoring.
+tags:
+  - cortex-xsiam
 ---
 
 # Command Center reference

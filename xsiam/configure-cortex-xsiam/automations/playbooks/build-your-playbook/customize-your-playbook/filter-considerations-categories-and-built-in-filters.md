@@ -2,6 +2,8 @@
 description: >-
   Understand Cortex XSIAM playbook filter options, categories, and built-in
   filters.
+tags:
+  - cortex-xsiam
 ---
 
 # Filter considerations, categories, and built-in filters

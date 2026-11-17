@@ -1,5 +1,9 @@
 ---
 description: Onboard Microsoft Azure cloud resources to Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Microsoft Azure cloud onboarding

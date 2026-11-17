@@ -1,5 +1,7 @@
 ---
 description: Use Pipedrive security posture monitoring in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Pipedrive

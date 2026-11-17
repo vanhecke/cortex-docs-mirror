@@ -2,6 +2,8 @@
 description: >-
   Learn how the Cortex XDR agent in Cortex XSIAM detects and prevents malware,
   exploits, ransomware, fileless attacks, and credential theft.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex XDR Agent detection techniques

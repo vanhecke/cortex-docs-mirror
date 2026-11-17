@@ -1,5 +1,7 @@
 ---
 description: Configure the HPE Aruba connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # HPE Aruba

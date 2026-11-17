@@ -1,5 +1,7 @@
 ---
 description: Use Trellix Email Security (ETP) data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix Email Security (ETP)

@@ -1,5 +1,7 @@
 ---
 description: List of Oracle Cloud Infrastructure provider permissions for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Oracle Cloud Infrastructure (OCI) provider permissions

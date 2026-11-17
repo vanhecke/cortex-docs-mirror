@@ -1,5 +1,7 @@
 ---
 description: Use Code42 data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Code42

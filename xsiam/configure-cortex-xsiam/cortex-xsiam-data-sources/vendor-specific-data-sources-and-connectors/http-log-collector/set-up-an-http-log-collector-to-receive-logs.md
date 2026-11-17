@@ -1,5 +1,7 @@
 ---
 description: Collect HTTP log data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up an HTTP log collector to receive logs

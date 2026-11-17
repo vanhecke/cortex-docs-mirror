@@ -2,6 +2,8 @@
 description: >-
   Import and export Cortex XSIAM dashboards and report templates for reuse
   across environments.
+tags:
+  - cortex-xsiam
 ---
 
 # Import and export dashboards and report templates

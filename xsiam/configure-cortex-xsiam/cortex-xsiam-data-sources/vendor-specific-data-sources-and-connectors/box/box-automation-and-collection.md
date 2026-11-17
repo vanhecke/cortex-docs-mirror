@@ -1,5 +1,7 @@
 ---
 description: Use BMC Automation and Collection data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Box Automation and Collection

@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM Advanced Email Security detects, investigates, and
   remediates email threats.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Advanced Email Security module overview

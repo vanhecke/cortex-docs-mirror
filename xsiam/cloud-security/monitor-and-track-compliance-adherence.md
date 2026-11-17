@@ -2,6 +2,8 @@
 description: >-
   Evaluate and track Cortex XSIAM asset compliance against industry standards
   and organizational policies.
+tags:
+  - cortex-xsiam
 ---
 
 # Monitor and track compliance adherence

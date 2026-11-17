@@ -1,5 +1,7 @@
 ---
 description: Use bitwarden data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # bitwarden

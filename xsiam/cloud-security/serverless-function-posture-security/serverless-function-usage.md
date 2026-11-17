@@ -2,6 +2,8 @@
 description: >-
   Manage serverless function assets, vulnerabilities, findings, and scan health
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Serverless function usage

@@ -2,6 +2,8 @@
 description: >-
   Use Cortex Assistant in Cortex XSIAM to triage, investigate, and remediate
   security cases.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Assistant

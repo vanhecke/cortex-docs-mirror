@@ -1,5 +1,7 @@
 ---
 description: Use 1Password data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # 1Password

@@ -1,5 +1,7 @@
 ---
 description: Change Docker images used by Cortex XSIAM integrations and scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # Change the Docker image in an integration or script

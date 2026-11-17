@@ -2,6 +2,8 @@
 description: >-
   Create legacy authentication queries to investigate login activity in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create authentication query

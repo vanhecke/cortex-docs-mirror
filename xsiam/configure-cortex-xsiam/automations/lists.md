@@ -1,5 +1,7 @@
 ---
 description: Use Cortex XSIAM lists to store data for playbooks and scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # Lists

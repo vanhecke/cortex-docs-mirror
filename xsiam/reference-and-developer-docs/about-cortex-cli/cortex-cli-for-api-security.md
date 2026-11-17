@@ -1,5 +1,7 @@
 ---
 description: Use Cortex CLI for API Security scans in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI for API Security

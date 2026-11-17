@@ -1,5 +1,8 @@
 ---
 description: Configure Prisma Access data ingestion for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Prisma Access

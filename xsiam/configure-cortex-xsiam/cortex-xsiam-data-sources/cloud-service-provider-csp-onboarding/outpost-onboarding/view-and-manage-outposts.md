@@ -2,6 +2,10 @@
 description: >-
   Learn how to view outposts, check their status and version, and manage them
   from the All Outposts page.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # View and manage outposts

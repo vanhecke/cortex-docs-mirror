@@ -2,6 +2,8 @@
 description: >-
   Follow this checklist to activate parent tenants, create child tenants, and
   configure user access for centrally licensed Cortex XSIAM deployments.
+tags:
+  - cortex-xsiam
 ---
 
 # Onboarding checklist for multi-tenant central licensing deployments

@@ -2,6 +2,9 @@
 description: >-
   ASM enrichment of cloud assets in Cortex XSIAM provides visibility into all
   the assets in your cloud infrastructure that are exposed to the internet.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # ASM enrichment of cloud assets

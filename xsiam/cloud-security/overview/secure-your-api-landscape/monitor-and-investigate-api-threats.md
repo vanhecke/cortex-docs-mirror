@@ -2,6 +2,8 @@
 description: >-
   Monitor, investigate, and respond to API attacks, threats, and security issues
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Monitor and investigate API threats

@@ -1,5 +1,7 @@
 ---
 description: Configure Registry Scanner applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Registry Scanner

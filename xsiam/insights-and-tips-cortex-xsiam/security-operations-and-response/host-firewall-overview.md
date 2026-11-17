@@ -2,6 +2,8 @@
 description: >-
   Configure and manage the Cortex XSIAM host firewall through the Cortex XDR
   agent, including rules and location-based policies.
+tags:
+  - cortex-xsiam
 ---
 
 # Host firewall overview

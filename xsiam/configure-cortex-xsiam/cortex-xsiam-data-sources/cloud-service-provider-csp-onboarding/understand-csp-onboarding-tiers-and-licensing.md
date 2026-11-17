@@ -2,6 +2,10 @@
 description: >-
   Understand the license tiers and capabilities available for CSP onboarding in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Understand CSP onboarding tiers and licensing

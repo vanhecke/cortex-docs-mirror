@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for indicators, relationships, and extraction.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicators

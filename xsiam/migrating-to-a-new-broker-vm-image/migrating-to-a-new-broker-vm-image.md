@@ -2,6 +2,8 @@
 description: >-
   Migrate to the latest Broker VM image installed with Debian 13 in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Learn more about migrating to the latest Broker VM image

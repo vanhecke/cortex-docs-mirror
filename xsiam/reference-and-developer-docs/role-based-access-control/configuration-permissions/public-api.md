@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM public API configuration and credentials.
+tags:
+  - cortex-xsiam
 ---
 
 # Public API

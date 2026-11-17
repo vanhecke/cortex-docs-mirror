@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM system and custom issue layouts to control Investigate
   panel fields and issue information display.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue layouts

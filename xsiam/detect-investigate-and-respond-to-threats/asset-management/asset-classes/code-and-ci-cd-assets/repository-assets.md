@@ -1,5 +1,7 @@
 ---
 description: View repository assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Repository assets

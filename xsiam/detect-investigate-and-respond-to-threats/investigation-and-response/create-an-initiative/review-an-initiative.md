@@ -2,6 +2,8 @@
 description: >-
   Track the progress of a Cortex XSIAM initiative, take snapshots on demand, and
   fix snapshot failures.
+tags:
+  - cortex-xsiam
 ---
 
 # Review an initiative

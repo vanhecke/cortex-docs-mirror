@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM dashboards, widgets, and dashboard sharing.
+tags:
+  - cortex-xsiam
 ---
 
 # Dashboards permissions

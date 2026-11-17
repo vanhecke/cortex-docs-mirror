@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM custom cloud workload detection rules using agentless,
   Kubernetes, or XDR Agent scanners.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a new custom detection rule

@@ -1,5 +1,7 @@
 ---
 description: Configure the VMware connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # VMware

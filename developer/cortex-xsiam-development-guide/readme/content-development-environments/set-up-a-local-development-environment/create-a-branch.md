@@ -2,6 +2,8 @@
 description: >-
   Create a Git branch for your Cortex XSIAM integration before submitting a pull
   request.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a branch

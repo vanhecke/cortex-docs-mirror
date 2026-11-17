@@ -1,5 +1,7 @@
 ---
 description: Use enhancement scripts to add threat intelligence context to indicators.
+tags:
+  - cortex-xsiam
 ---
 
 # Enhancement scripts

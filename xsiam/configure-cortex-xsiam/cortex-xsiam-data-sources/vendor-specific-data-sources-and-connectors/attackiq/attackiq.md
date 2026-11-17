@@ -1,5 +1,7 @@
 ---
 description: Use AttackIQ data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AttackIQ

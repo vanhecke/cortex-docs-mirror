@@ -1,5 +1,7 @@
 ---
 description: Use abuse.ch threat intelligence with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # abuse.ch

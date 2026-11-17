@@ -1,5 +1,8 @@
 ---
 description: Navigate the Cortex XSIAM Data Model Rules editor.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Data Model Rules editor views

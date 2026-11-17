@@ -2,6 +2,10 @@
 description: >-
   Run the IBM Cloud onboarding wizard in Cortex XSIAM to create a pending cloud
   instance and download the Terraform authentication template.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # How to onboard IBM Cloud

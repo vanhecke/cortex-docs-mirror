@@ -2,6 +2,8 @@
 description: >-
   Use the case timeline to track events, actions, and investigation evidence in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Case timeline

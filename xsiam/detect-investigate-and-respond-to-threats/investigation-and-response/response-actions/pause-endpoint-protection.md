@@ -2,6 +2,8 @@
 description: >-
   Temporarily pause Cortex XSIAM endpoint protection for approved
   troubleshooting or maintenance tasks.
+tags:
+  - cortex-xsiam
 ---
 
 # Pause endpoint protection

@@ -1,5 +1,7 @@
 ---
 description: Ingest Fortinet FortiGate data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fortinet Fortigate

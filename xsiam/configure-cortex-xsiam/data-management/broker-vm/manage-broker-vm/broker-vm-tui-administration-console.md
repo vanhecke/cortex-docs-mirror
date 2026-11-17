@@ -2,6 +2,8 @@
 description: >-
   Learn more about when and why to use the Text User Interface (TUI) in the
   Broker VM.
+tags:
+  - cortex-xsiam
 ---
 
 # Broker VM TUI administration console

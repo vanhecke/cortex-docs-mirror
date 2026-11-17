@@ -1,5 +1,7 @@
 ---
 description: Create legacy authentication queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create authentication query

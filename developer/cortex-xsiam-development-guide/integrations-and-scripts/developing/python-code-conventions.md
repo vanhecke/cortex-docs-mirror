@@ -1,5 +1,7 @@
 ---
 description: "Python code conventions for\_Cortex XSIAM."
+tags:
+  - cortex-xsiam
 ---
 
 # Python code conventions

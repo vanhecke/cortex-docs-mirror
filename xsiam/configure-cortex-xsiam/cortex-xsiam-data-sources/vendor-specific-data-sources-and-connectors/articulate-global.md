@@ -1,5 +1,7 @@
 ---
 description: Configure the Articulate Global connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Articulate Global

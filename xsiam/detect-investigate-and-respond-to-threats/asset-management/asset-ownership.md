@@ -2,6 +2,8 @@
 description: >-
   Asset ownership adds an Owners field to asset records in the Cortex XSIAM
   asset inventory, derived automatically from ownership tags.
+tags:
+  - cortex-xsiam
 ---
 
 # Asset ownership

@@ -1,5 +1,7 @@
 ---
 description: Collect BeyondTrust Privilege Management Cloud data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from BeyondTrust Privilege Management Cloud

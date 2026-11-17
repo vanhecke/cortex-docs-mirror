@@ -1,5 +1,7 @@
 ---
 description: Configure the Giphy connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Giphy

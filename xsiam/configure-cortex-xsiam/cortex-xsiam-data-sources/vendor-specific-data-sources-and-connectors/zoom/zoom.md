@@ -1,5 +1,7 @@
 ---
 description: Use Zoom data in Cortex XSIAM, including users, meetings, logs, and feeds.
+tags:
+  - cortex-xsiam
 ---
 
 # Zoom

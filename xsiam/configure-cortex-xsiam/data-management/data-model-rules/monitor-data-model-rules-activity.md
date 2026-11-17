@@ -1,5 +1,8 @@
 ---
 description: Monitor Data Model Rules activity in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Monitor Data Model Rules activity

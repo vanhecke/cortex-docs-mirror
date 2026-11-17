@@ -1,5 +1,7 @@
 ---
 description: Use APIVoid data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # APIVoid

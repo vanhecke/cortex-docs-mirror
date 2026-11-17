@@ -1,5 +1,7 @@
 ---
 description: Configure the Skyhigh Security connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Skyhigh Security

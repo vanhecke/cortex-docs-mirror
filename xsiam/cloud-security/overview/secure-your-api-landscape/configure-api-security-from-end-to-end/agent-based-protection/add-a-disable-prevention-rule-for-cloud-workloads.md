@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM Web and API Security rules that disable selected
   prevention actions for cloud workloads.
+tags:
+  - cortex-xsiam
 ---
 
 # Add a disable prevention rule for cloud workloads

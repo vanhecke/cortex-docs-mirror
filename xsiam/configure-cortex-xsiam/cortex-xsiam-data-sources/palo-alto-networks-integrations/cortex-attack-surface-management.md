@@ -1,5 +1,8 @@
 ---
 description: Configure Attack Surface Management data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Cortex Attack Surface Management

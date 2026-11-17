@@ -2,6 +2,8 @@
 description: >-
   Learn how to detect cloud workloads with unrestricted outbound internet access
   in Cortex XSIAM and identify responsible security controls.
+tags:
+  - cortex-xsiam
 ---
 
 # Outbound exposure detection

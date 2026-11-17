@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM Analytics detects anomalous behavior using analytics
   engines, sensors, and rules.
+tags:
+  - cortex-xsiam
 ---
 
 # Analytics

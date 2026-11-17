@@ -1,5 +1,7 @@
 ---
 description: Run Cortex CLI commands for security scans in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI usage

@@ -2,6 +2,8 @@
 description: >-
   Edit a Cortex XSIAM custom cloud workload detection rule to update its
   security and compliance checks.
+tags:
+  - cortex-xsiam
 ---
 
 # Edit a custom detection rule

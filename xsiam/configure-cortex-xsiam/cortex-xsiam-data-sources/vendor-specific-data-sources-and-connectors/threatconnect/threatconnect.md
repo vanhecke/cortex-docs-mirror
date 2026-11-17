@@ -1,5 +1,7 @@
 ---
 description: Use ThreatConnect data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ThreatConnect

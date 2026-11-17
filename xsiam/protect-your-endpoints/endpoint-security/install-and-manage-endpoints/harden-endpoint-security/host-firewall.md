@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM host firewall policies to control endpoint network
   traffic.
+tags:
+  - cortex-xsiam
 ---
 
 # Host firewall

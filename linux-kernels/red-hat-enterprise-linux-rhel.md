@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Red Hat Enterprise Linux (RHEL)
 
 Cortex XDR agent supported kernel module versions for Red Hat Enterprise Linux (RHEL), organized by architecture.

@@ -1,5 +1,7 @@
 ---
 description: Use Dropbox data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Dropbox

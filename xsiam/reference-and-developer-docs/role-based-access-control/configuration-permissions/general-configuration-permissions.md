@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM general settings and system-wide configuration.
+tags:
+  - cortex-xsiam
 ---
 
 # General Configuration permissions

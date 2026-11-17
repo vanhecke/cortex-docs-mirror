@@ -1,5 +1,8 @@
 ---
 description: Learn about the Cortex XDR Agent installation procedures.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Introduction

@@ -2,6 +2,10 @@
 description: >-
   Agentless disk scanning (ADS) scans your cloud VMs and VM images for security
   issues without installing an agent.
+tags:
+  - cortex-cloud
+  - cortex-cloud-runtime
+  - cortex-xsiam
 ---
 
 # Agentless disk scanning

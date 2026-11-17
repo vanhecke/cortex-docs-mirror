@@ -3,6 +3,10 @@ description: >-
   For custom outposts with custom networking (BYON): deploy the outpost into a
   VPC or virtual network that you own, learn what you take on, and review what
   is not supported.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Custom networking (BYON)

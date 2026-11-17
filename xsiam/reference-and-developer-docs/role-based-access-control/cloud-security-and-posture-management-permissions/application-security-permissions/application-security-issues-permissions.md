@@ -1,5 +1,7 @@
 ---
 description: Configure Application Security issue permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Application Security - Issues permissions

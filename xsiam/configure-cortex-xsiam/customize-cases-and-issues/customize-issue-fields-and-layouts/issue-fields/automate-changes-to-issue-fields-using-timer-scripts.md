@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM timer scripts with SLA tags to automate issue field updates,
   notifications, and actions after timer timeouts.
+tags:
+  - cortex-xsiam
 ---
 
 # Automate changes to issue fields using timer scripts

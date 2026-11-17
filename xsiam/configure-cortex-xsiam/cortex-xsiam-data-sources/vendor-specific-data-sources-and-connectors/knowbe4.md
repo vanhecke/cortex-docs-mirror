@@ -1,5 +1,7 @@
 ---
 description: Configure the KnowBe4 connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # KnowBe4

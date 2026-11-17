@@ -2,6 +2,8 @@
 description: >-
   Configure identity profiles for endpoint-related identity protection settings
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up Identity profiles

@@ -2,6 +2,8 @@
 description: >-
   Explore Cloud AI Security in Cortex XSIAM for AI asset discovery, risk
   detection, and security investigations.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Cloud AI Security

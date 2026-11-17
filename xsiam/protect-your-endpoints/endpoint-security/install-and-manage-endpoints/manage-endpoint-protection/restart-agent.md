@@ -1,5 +1,7 @@
 ---
 description: Restart Cortex XDR agents from Cortex XSIAM for endpoint troubleshooting.
+tags:
+  - cortex-xsiam
 ---
 
 # Restart agent

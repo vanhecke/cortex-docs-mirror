@@ -1,5 +1,7 @@
 ---
 description: Manage access to the Cortex XSIAM playground for testing commands and scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # Playground permissions

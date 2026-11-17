@@ -2,6 +2,8 @@
 description: >-
   Categorize Cortex XSIAM cases and assets to organize investigations,
   prioritize response, and improve tracking.
+tags:
+  - cortex-xsiam
 ---
 
 # Categorize cases and assets

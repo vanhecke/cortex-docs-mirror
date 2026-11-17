@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM network exposure rules to detect risky inbound, outbound,
   and east-west access.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a network exposure rule

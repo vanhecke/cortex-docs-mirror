@@ -2,6 +2,9 @@
 description: >-
   Learn how FedRAMP standardizes cloud security assessment, authorization, and
   continuous monitoring for U.S. government agencies.
+tags:
+  - cortex-xsiam
+  - compliance
 ---
 
 # FedRAMP overview

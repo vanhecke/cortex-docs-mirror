@@ -2,6 +2,8 @@
 description: >-
   Control access to endpoint inventory, agent health, and lifecycle operations
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Agent Administrations

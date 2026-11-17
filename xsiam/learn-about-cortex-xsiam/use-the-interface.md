@@ -2,6 +2,9 @@
 description: >-
   Learn Cortex XSIAM interface navigation, filtering, saved views, result
   exports, system tools, and product areas.
+tags:
+  - cortex-xsiam
+  - ui-and-navigation
 ---
 
 # Use the Cortex XSIAM interface

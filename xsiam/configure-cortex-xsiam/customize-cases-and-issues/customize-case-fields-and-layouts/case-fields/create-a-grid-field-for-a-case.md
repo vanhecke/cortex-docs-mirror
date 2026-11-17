@@ -2,6 +2,8 @@
 description: >-
   Create a grid case field in Cortex XSIAM to capture and organize structured,
   tabular investigation data.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a grid field for a case

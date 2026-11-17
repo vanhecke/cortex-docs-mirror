@@ -1,5 +1,7 @@
 ---
 description: Reference Cortex CLI commands for API Security scans in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI API Security command line reference guide

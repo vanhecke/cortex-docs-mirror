@@ -2,6 +2,8 @@
 description: >-
   Configure threat intelligence feed integrations and manage their indicator
   ingestion.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure Threat Intelligence feed integrations

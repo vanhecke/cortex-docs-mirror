@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM autonomous playbooks for managed security automation and
   response.
+tags:
+  - cortex-xsiam
 ---
 
 # Autonomous playbooks

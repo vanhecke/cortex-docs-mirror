@@ -1,5 +1,7 @@
 ---
 description: Configure the Pipl connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Pipl

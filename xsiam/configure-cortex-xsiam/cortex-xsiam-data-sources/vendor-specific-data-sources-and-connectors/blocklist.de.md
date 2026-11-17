@@ -1,5 +1,7 @@
 ---
 description: Configure the Blocklist.de connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Blocklist.de

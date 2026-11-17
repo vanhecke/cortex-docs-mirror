@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM issue layout rules to apply custom layouts based on issue
   source, correlation rules, and other criteria.
+tags:
+  - cortex-xsiam
 ---
 
 # Create issue layout rules

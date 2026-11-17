@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM pull request conventions and build process guidance.
+tags:
+  - cortex-xsiam
 ---
 
 # Pull request conventions

@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XDR agent settings profiles for endpoint communication,
   upgrades, and protection behavior in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up agent settings profiles

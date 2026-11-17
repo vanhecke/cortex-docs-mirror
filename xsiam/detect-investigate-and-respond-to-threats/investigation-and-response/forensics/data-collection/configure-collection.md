@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM hunt and triage artifact collection criteria and
   filters.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure collection

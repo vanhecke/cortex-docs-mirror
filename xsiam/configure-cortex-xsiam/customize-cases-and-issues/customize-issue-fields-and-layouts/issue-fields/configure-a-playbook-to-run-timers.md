@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM playbooks to start, pause, and stop issue timers for
   response-time tracking and automated workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure a playbook to run timers

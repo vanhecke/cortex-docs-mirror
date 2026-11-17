@@ -2,6 +2,8 @@
 description: >-
   Manage endpoint protection, agents, tags, policies, and operational settings
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage endpoint protection

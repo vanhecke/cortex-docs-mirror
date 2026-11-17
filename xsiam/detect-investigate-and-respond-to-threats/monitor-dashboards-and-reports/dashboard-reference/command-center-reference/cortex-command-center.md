@@ -2,6 +2,8 @@
 description: >-
   Use Cortex Command Center in Cortex XSIAM to monitor operational security
   insights and priorities.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Command Center

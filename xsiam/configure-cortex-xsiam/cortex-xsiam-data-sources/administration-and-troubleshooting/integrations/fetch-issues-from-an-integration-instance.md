@@ -1,5 +1,8 @@
 ---
 description: Fetch issues from an integration instance in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Fetch issues from an integration instance

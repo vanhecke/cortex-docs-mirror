@@ -1,5 +1,7 @@
 ---
 description: Use Cortex XSIAM context data in playbooks for dynamic workflow execution.
+tags:
+  - cortex-xsiam
 ---
 
 # Use context data in a playbook

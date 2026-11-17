@@ -2,6 +2,8 @@
 description: >-
   Test Cortex XSIAM playbooks using breakpoints, skips, and input or output
   overrides.
+tags:
+  - cortex-xsiam
 ---
 
 # Test your playbook

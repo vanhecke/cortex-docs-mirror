@@ -1,5 +1,7 @@
 ---
 description: Collect Crowdstrike APIs data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest alerts and metadata from Crowdstrike APIs

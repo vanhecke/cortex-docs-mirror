@@ -1,5 +1,7 @@
 ---
 description: Use Azure Network Watcher data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Azure Network Watcher

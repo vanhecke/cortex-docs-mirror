@@ -1,5 +1,7 @@
 ---
 description: Configure the Menlo Security connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Menlo Security

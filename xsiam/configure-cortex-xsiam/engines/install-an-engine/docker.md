@@ -1,5 +1,7 @@
 ---
 description: Install, configure, secure, and troubleshoot Docker for Cortex XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Docker

@@ -2,6 +2,8 @@
 description: >-
   Learn how to detect publicly exposed cloud assets in Cortex XSIAM and validate
   internet exposure through external network scanning.
+tags:
+  - cortex-xsiam
 ---
 
 # Internet exposure detection

@@ -2,6 +2,8 @@
 description: >-
   Extend Cortex XSIAM playbook context with integration command responses, task
   data, and custom context keys.
+tags:
+  - cortex-xsiam
 ---
 
 # Extend context in playbooks

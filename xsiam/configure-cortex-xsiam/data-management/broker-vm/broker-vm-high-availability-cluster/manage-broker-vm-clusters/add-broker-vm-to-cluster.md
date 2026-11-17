@@ -1,5 +1,8 @@
 ---
 description: Add a Broker VM to a Cortex XSIAM high availability cluster.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Add Broker VM to cluster

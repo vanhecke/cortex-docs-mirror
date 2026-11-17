@@ -1,5 +1,7 @@
 ---
 description: Use Amazon Web Services in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Amazon Web Services

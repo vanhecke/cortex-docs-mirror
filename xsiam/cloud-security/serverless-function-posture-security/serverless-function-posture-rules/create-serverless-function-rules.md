@@ -1,5 +1,7 @@
 ---
 description: Create attack path, configuration, and network exposure rules in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create serverless function rules

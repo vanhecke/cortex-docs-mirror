@@ -2,6 +2,8 @@
 description: >-
   Use the Detailed View for table-based case investigation and analysis in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Detailed View

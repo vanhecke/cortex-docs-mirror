@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM notification forwarding to Splunk with firewall access,
   Cortex Gateway egress, HTTPS Event Collector, and authentication tokens.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Forward notifications to Splunk

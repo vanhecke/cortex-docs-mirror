@@ -1,5 +1,7 @@
 ---
 description: Configure the HTTP log collector data source for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # HTTP log collector

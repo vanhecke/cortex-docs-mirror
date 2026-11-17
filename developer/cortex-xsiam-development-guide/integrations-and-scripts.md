@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for developing and testing integrations and scripts.
+tags:
+  - cortex-xsiam
 ---
 
 # Integrations and scripts

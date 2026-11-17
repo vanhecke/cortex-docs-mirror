@@ -1,5 +1,7 @@
 ---
 description: Configure endpoint Data Loss Prevention settings in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint DLP Settings

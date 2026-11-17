@@ -1,5 +1,7 @@
 ---
 description: Configure the Netmiko connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Netmiko

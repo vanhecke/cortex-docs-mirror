@@ -1,5 +1,7 @@
 ---
 description: Configure the HashiCorp connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # HashiCorp

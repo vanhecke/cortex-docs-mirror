@@ -1,5 +1,7 @@
 ---
 description: Build Graph Search queries with the query interface in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # How to build Graph Search queries?

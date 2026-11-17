@@ -1,5 +1,7 @@
 ---
 description: Configure the Intercom connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Intercom

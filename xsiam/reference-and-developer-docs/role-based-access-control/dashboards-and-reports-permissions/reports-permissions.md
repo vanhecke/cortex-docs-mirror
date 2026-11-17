@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM reports and custom report templates.
+tags:
+  - cortex-xsiam
 ---
 
 # Reports permissions

@@ -1,5 +1,7 @@
 ---
 description: Use this checklist to plan, build, test, and deploy Cortex XSIAM playbooks.
+tags:
+  - cortex-xsiam
 ---
 
 # Playbook development checklist

@@ -1,5 +1,7 @@
 ---
 description: Manage the Harbor registry connector in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage a Harbor connector

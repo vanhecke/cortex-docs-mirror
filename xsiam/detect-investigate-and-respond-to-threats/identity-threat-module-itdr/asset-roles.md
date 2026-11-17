@@ -2,6 +2,8 @@
 description: >-
   Manage user asset roles in Cortex XSIAM ITDR to classify identities and
   strengthen identity risk analysis.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage user asset roles

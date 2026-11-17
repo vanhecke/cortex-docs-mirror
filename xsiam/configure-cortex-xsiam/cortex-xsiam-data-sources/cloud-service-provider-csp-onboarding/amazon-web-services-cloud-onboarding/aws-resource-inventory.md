@@ -1,5 +1,9 @@
 ---
 description: Inventory AWS resources for Cortex XSIAM cloud onboarding.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # AWS resource inventory

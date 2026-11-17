@@ -2,6 +2,8 @@
 description: >-
   Use XQL in Cortex XSIAM to investigate Cloud Identity Security permissions,
   identity risks, and access data.
+tags:
+  - cortex-xsiam
 ---
 
 # Perform advanced Identity Security investigations using XQL

@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM credentials and secure connection settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Credentials permissions

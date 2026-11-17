@@ -1,5 +1,8 @@
 ---
 description: Troubleshoot errors on cloud instances in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Troubleshoot errors on cloud instances

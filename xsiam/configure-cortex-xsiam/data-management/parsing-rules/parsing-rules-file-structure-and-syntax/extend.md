@@ -1,5 +1,8 @@
 ---
 description: Extend default rule logic in Cortex XSIAM Parsing Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # EXTEND

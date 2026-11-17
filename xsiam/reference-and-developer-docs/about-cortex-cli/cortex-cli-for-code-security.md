@@ -1,5 +1,7 @@
 ---
 description: Use Cortex CLI to scan application code and repositories in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI for Code Security

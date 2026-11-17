@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM agent-based Web and API Security profiles to monitor or block
   threats on Linux workloads.
+tags:
+  - cortex-xsiam
 ---
 
 # Agent-based protection

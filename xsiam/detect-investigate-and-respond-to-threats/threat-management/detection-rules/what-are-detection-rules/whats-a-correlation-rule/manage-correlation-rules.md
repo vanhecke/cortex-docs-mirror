@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM correlation rules, including rule settings, status, and
   configuration.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage correlation rules

@@ -1,5 +1,8 @@
 ---
 description: Work with the raw dataset used by Cortex XSIAM Parsing Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Parsing Rules Raw Dataset

@@ -1,5 +1,7 @@
 ---
 description: View the BIOC or IOC rule that generated a Cortex XSIAM issue.
+tags:
+  - cortex-xsiam
 ---
 
 # View generating BIOC or IOC rule

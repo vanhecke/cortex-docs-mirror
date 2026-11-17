@@ -1,5 +1,8 @@
 ---
 description: View and investigate certificate assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Certificate assets

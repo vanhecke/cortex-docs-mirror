@@ -1,5 +1,7 @@
 ---
 description: Use Orca Security to import cloud security alerts into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Orca Security

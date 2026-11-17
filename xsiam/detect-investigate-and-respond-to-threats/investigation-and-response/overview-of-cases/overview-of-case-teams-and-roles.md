@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM case teams assign roles and control sensitive case
   access.
+tags:
+  - cortex-xsiam
 ---
 
 # Overview of case teams and roles

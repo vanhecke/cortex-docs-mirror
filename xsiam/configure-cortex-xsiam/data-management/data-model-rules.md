@@ -1,5 +1,8 @@
 ---
 description: Map source data to the Cortex XSIAM data model using default or custom rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Data Model Rules

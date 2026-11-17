@@ -1,5 +1,7 @@
 ---
 description: Use Trellix Network data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Trellix Network

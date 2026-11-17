@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xsiam
+---
+
 # Multi-tenant central licensing management
 
 The new central licensing management for MSSP and enterprise multi-tenant allows the MSSP or enterprise to own and manage their child tenants dynamically from the Cortex Gateway. The Cortex Gateway displays the main account with its child tenants and the number of endpoints, employees, and GBs available to allocate to child tenants. The Admin user of the main account can add and delete child tenants, edit allocation of resources to child tenants, and change the child tenant subdomain.

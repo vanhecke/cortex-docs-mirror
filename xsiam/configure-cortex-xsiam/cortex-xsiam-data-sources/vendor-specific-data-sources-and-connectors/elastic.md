@@ -1,5 +1,7 @@
 ---
 description: Configure the Elastic data sources and connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Elastic

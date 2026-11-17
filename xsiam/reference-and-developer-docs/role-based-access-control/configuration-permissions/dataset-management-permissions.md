@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM dataset-level configurations and object sharing.
+tags:
+  - cortex-xsiam
 ---
 
 # Dataset Management permissions

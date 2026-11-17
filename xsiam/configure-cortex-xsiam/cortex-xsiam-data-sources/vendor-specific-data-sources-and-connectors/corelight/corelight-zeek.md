@@ -1,5 +1,7 @@
 ---
 description: Use Corelight Zeek data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Corelight Zeek

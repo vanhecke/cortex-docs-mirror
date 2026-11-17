@@ -1,5 +1,7 @@
 ---
 description: Export Cortex XSIAM issue details to a TSV file for offline analysis.
+tags:
+  - cortex-xsiam
 ---
 
 # Export issue details to a file

@@ -1,5 +1,8 @@
 ---
 description: Ingest Prisma Access Browser logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Ingest logs from Prisma Access Browser

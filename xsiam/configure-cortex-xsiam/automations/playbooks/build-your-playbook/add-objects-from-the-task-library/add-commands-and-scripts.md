@@ -1,5 +1,7 @@
 ---
 description: Add commands and scripts as playbooks tasks in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Add commands and scripts

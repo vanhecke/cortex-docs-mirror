@@ -1,5 +1,7 @@
 ---
 description: Configure the PacketMail.net connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PacketMail.net

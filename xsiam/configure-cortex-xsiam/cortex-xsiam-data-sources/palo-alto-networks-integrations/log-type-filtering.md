@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - data-ingestion
+---
+
 # Log type filtering
 
 Cortex XSIAM enables you to control ingestion costs by selecting exactly which logs you want to ingest from Cloud Log Collection Service (CLCS) data sources, which include Prisma Access, Prisma Access Browser (PAB), Cloud Next-Generation Firewalls (CNGFW), and Next-Generation Firewalls (NGFW), including Panorama devices. By filtering for only high-value security logs at the source, you can optimize data consumption in your environment.

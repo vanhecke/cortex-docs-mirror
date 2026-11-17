@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for creating indicator relationships during enrichment.
+tags:
+  - cortex-xsiam
 ---
 
 # Relationships

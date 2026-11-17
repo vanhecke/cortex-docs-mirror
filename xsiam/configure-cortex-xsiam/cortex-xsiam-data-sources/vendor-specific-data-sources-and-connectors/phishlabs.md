@@ -1,5 +1,7 @@
 ---
 description: Configure the PhishLabs connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PhishLabs

@@ -1,5 +1,7 @@
 ---
 description: Configure the ChatGPT Enterprise connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ChatGPT Enterprise

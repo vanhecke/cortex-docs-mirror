@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM guidance for case investigations, evidence, case
   lifecycles, asset categorization, and SLA tracking.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigation and case management

@@ -1,5 +1,7 @@
 ---
 description: Reference the event fields used to extract indicators from issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Event fields used for extracting indicators from issues

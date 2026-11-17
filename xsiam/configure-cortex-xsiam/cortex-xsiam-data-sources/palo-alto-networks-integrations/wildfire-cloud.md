@@ -1,5 +1,8 @@
 ---
 description: Configure WildFire Cloud data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # WildFire Cloud

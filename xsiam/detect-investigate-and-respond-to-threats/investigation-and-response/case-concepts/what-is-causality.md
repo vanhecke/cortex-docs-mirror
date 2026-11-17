@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM connects activity into causality chains for faster
   investigations.
+tags:
+  - cortex-xsiam
 ---
 
 # What is Causality?

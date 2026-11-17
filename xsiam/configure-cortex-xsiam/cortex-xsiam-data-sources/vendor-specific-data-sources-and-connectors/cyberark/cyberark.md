@@ -1,5 +1,7 @@
 ---
 description: Use CyberArk data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CyberArk

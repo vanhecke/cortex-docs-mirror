@@ -1,5 +1,7 @@
 ---
 description: Use Cortex XSIAM Dashboard Manager to organize, find, and manage dashboards.
+tags:
+  - cortex-xsiam
 ---
 
 # Dashboard Manager

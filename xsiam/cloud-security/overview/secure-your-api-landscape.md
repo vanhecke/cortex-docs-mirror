@@ -2,6 +2,8 @@
 description: >-
   Secure APIs in Cortex XSIAM through gateway integration, risk assessment,
   threat monitoring, specification validation, and workload protection.
+tags:
+  - cortex-xsiam
 ---
 
 # Secure your API landscape

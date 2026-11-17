@@ -1,5 +1,7 @@
 ---
 description: Configure the Nintex Workflow Cloud connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Nintex Workflow Cloud

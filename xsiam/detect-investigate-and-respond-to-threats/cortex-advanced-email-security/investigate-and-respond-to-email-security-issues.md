@@ -2,6 +2,8 @@
 description: >-
   Investigate and respond to email security issues with Cortex XSIAM Advanced
   Email Security.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate and respond to email security issues

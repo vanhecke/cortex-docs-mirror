@@ -1,5 +1,7 @@
 ---
 description: Configure the OpenText connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenText

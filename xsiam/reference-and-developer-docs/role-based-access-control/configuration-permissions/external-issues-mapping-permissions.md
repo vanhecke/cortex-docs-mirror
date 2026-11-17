@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM mappings for external issue integrations.
+tags:
+  - cortex-xsiam
 ---
 
 # External Issues Mapping permissions

@@ -2,6 +2,8 @@
 description: >-
   Enable Windows security auditing event IDs for Cortex XSIAM using GPO or local
   machine settings.
+tags:
+  - cortex-xsiam
 ---
 
 # Enable security auditing event IDs

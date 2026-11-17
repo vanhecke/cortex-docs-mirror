@@ -2,6 +2,10 @@
 description: >-
   Learn how Cortex XSIAM calculates and uses metrics to monitor data ingestion
   health.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - automations-and-soar
 ---
 
 # Overview of data ingestion metrics

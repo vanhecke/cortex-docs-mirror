@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM log collection configuration and data sources.
+tags:
+  - cortex-xsiam
 ---
 
 # Log Collection permissions

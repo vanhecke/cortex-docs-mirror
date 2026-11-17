@@ -1,5 +1,7 @@
 ---
 description: Learn more about migrating to a new Microsoft 365 connector.
+tags:
+  - cortex-xsiam
 ---
 
 # Migrate to new Microsoft 365 connector

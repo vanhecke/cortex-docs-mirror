@@ -1,5 +1,7 @@
 ---
 description: Configure Cortex XSIAM engines using the UI or the d1.conf configuration file.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure engines

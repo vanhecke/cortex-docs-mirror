@@ -1,5 +1,7 @@
 ---
 description: Configure the TOPdesk connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # TOPdesk

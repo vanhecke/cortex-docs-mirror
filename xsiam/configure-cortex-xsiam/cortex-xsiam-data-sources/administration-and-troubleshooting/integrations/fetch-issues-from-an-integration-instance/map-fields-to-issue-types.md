@@ -1,5 +1,8 @@
 ---
 description: Map integration fields to issue types in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Map fields to issue types

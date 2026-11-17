@@ -2,6 +2,8 @@
 description: >-
   Configure how Unit 42 Managed Services hunts, investigates, and responds to
   threats in your Cortex XSIAM environment.
+tags:
+  - cortex-xsiam
 ---
 
 # Managed Services configuration

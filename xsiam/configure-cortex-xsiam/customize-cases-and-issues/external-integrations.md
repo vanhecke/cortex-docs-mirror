@@ -2,6 +2,8 @@
 description: >-
   Integrate external threat intelligence and case management services with
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # External integrations

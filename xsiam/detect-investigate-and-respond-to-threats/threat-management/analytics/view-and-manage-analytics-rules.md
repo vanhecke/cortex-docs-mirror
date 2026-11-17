@@ -2,6 +2,8 @@
 description: >-
   View and manage Cortex XSIAM Analytics rules that detect anomalous behavior
   and generate issues.
+tags:
+  - cortex-xsiam
 ---
 
 # View and manage Analytics rules

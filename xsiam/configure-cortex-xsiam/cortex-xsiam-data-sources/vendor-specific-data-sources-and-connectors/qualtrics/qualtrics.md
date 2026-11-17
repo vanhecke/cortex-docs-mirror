@@ -1,5 +1,7 @@
 ---
 description: Configure Qualtrics SaaS security posture monitoring for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Qualtrics

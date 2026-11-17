@@ -1,5 +1,7 @@
 ---
 description: Use Skyhigh Security and Secure Web Gateway data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Skyhigh Security

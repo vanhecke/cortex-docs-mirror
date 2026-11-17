@@ -1,5 +1,7 @@
 ---
 description: Use Okta data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Okta connector

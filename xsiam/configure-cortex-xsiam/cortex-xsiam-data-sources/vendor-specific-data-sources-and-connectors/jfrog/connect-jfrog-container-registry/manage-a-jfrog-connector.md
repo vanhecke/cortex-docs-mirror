@@ -1,5 +1,7 @@
 ---
 description: Manage the JFrog container registry connector in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage a JFrog connector

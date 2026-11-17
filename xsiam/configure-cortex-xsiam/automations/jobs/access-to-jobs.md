@@ -1,5 +1,7 @@
 ---
 description: Control access to Cortex XSIAM jobs using roles and permissions.
+tags:
+  - cortex-xsiam
 ---
 
 # Access to Jobs

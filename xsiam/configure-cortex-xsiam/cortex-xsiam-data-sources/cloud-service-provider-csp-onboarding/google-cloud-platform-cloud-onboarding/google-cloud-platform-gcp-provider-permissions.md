@@ -2,6 +2,8 @@
 description: >-
   List of Google Cloud Platform (GCP) permissions for use during Cortex XSIAM
   onboarding to enable continuous monitoring in your cloud environment.
+tags:
+  - cortex-xsiam
 ---
 
 # Google Cloud Platform (GCP) provider permissions

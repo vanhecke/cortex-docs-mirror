@@ -2,6 +2,8 @@
 description: >-
   Use CLI commands to update issue fields and statuses through commands,
   scripts, or playbooks in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Update issue fields

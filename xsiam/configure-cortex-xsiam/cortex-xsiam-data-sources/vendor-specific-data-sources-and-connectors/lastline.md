@@ -1,5 +1,7 @@
 ---
 description: Configure the Lastline connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Lastline

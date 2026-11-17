@@ -1,5 +1,7 @@
 ---
 description: Use Meta data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Meta

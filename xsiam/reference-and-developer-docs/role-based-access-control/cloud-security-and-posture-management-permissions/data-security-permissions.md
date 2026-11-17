@@ -1,5 +1,7 @@
 ---
 description: Configure Data Security permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Data Security permissions

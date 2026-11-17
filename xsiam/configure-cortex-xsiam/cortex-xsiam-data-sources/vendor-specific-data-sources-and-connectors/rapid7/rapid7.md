@@ -1,5 +1,7 @@
 ---
 description: Use Rapid7 InsightIDR, InsightVM, and AppSec data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Rapid7

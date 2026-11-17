@@ -2,6 +2,8 @@
 description: >-
   Map authentication events to Cortex XSIAM XDM fields for normalized identity
   data and authentication stories.
+tags:
+  - cortex-xsiam
 ---
 
 # XDM fields for mapping authentication events

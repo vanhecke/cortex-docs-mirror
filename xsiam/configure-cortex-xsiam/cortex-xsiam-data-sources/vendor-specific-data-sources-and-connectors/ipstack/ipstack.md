@@ -1,5 +1,7 @@
 ---
 description: Use IPstack data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # IPstack

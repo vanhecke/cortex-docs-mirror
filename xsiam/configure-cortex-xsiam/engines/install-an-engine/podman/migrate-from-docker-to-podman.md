@@ -1,5 +1,7 @@
 ---
 description: Migrate a Cortex XSIAM engine from Docker to Podman.
+tags:
+  - cortex-xsiam
 ---
 
 # Migrate from Docker to Podman

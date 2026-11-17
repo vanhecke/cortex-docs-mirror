@@ -1,5 +1,7 @@
 ---
 description: Delete all or selected Cortex XSIAM context data from a case.
+tags:
+  - cortex-xsiam
 ---
 
 # Delete context data from a case

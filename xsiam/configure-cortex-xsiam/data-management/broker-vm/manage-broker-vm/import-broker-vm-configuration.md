@@ -1,5 +1,8 @@
 ---
 description: Import Broker VM configuration for Cortex XSIAM data collection.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Import Broker VM Configuration

@@ -1,5 +1,7 @@
 ---
 description: Use Securonix data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Securonix

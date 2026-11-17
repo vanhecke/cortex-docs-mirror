@@ -1,5 +1,7 @@
 ---
 description: Configure ServiceNow automation and collection for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ServiceNow Automation and Collection

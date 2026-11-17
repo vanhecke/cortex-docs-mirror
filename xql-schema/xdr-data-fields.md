@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # XDR\_DATA Fields
 
 This section lists all of the xdr\_data dataset fields in alphabetical order.

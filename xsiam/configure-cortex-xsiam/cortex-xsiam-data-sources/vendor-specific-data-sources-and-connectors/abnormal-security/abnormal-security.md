@@ -1,5 +1,7 @@
 ---
 description: Use Abnormal Security data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Abnormal Security

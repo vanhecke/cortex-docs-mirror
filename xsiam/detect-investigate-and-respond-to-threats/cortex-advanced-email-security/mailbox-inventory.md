@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM Mailbox Inventory to view and investigate protected email
   mailboxes.
+tags:
+  - cortex-xsiam
 ---
 
 # Mailbox Inventory

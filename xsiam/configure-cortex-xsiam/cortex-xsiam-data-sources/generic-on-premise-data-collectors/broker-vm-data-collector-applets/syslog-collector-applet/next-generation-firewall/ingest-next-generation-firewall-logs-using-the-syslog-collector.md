@@ -1,5 +1,7 @@
 ---
 description: Ingest firewall logs through Syslog Collector into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest Next-Generation Firewall logs using the Syslog Collector

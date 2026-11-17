@@ -2,6 +2,8 @@
 description: >-
   Configure Docker CPU, PID, and file descriptor limits for Cortex XSIAM
   engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Configure the CPU, PIDs, and open the file descriptors limit

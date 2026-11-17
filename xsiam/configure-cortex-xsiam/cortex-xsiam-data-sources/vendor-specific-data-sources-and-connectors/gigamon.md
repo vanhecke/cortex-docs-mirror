@@ -1,5 +1,7 @@
 ---
 description: Configure the Gigamon connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Gigamon

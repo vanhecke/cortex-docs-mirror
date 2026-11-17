@@ -2,6 +2,9 @@
 description: >-
   Monitor Cortex XSIAM administrative and investigative activity with Management
   Audit Logs, filters, 365-day retention, and notification forwarding.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Monitor administrative activity

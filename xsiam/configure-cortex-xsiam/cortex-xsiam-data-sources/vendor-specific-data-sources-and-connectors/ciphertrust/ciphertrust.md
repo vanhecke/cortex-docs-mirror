@@ -1,5 +1,7 @@
 ---
 description: Use CipherTrust data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CipherTrust

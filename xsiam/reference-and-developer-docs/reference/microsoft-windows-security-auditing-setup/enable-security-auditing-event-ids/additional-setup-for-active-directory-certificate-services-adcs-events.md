@@ -2,6 +2,8 @@
 description: >-
   Configure Active Directory Certificate Services (ADCS) auditing events for
   Cortex XSIAM data collection.
+tags:
+  - cortex-xsiam
 ---
 
 # Additional setup for Active Directory Certificate Services (ADCS) events

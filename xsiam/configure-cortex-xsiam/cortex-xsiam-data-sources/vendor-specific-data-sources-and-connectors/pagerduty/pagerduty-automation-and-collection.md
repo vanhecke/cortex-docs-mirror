@@ -1,5 +1,7 @@
 ---
 description: Configure PagerDuty automation and collection for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PagerDuty Automation and Collection

@@ -2,6 +2,8 @@
 description: >-
   Create a Cortex XSIAM report template from scratch for repeatable security
   reporting.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a report template from scratch

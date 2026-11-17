@@ -1,5 +1,7 @@
 ---
 description: Use Lastline data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Lastline

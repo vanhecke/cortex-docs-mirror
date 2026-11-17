@@ -2,6 +2,8 @@
 description: >-
   Understand Cortex XSIAM case grouping and lifecycle stages, from signal
   investigation through resolution.
+tags:
+  - cortex-xsiam
 ---
 
 # Case lifecycle and grouping

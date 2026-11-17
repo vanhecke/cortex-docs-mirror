@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM audit logs and administrative activity records.
+tags:
+  - cortex-xsiam
 ---
 
 # Auditing permissions

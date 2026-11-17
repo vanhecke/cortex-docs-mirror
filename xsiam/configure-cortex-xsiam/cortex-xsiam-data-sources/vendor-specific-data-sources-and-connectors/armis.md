@@ -1,5 +1,7 @@
 ---
 description: Configure the Armis connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Armis

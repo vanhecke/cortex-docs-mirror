@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM uses severity, score, and domain to prioritize and
   scope cases.
+tags:
+  - cortex-xsiam
 ---
 
 # Case scope and impact

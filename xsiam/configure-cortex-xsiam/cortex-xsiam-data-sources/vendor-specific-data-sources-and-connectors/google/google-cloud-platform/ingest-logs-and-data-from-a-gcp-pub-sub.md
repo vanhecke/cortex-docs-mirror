@@ -1,5 +1,7 @@
 ---
 description: Collect GCP Pub/Sub data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs and data from a GCP Pub/Sub

@@ -1,5 +1,7 @@
 ---
 description: Use SAP data in Cortex XSIAM, including BTP, C4C, and IAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SAP

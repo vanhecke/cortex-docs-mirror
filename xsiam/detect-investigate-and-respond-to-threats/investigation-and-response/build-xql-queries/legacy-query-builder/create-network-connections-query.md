@@ -2,6 +2,8 @@
 description: >-
   Create legacy network connection queries to investigate endpoint traffic in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create network connections query

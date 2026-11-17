@@ -1,5 +1,8 @@
 ---
 description: Use 'fields' in Cortex XSIAM Parsing Rules.
+tags:
+  - parsing-and-mapping
+  - cortex-xsiam
 ---
 
 # fields

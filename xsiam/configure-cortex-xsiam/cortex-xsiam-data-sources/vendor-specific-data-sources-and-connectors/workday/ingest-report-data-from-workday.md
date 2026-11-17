@@ -1,5 +1,7 @@
 ---
 description: Ingest Workday report data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest report data from Workday

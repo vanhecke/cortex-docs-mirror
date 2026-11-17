@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM cloud workload policy types for misconfigurations,
   malware, secrets, and trusted images.
+tags:
+  - cortex-xsiam
 ---
 
 # Types of cloud workload policies

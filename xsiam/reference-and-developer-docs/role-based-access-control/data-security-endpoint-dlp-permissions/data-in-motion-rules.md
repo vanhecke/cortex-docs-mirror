@@ -1,5 +1,7 @@
 ---
 description: Configure endpoint data-in-motion protection rules in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Data-in-Motion Rules

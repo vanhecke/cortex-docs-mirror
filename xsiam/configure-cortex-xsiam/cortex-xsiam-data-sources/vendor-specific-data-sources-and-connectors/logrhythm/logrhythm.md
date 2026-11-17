@@ -1,5 +1,7 @@
 ---
 description: Use LogRhythm data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # LogRhythm

@@ -1,5 +1,7 @@
 ---
 description: Find, duplicate, and edit existing Cortex XSIAM AI prompts.
+tags:
+  - cortex-xsiam
 ---
 
 # Use existing prompts

@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM assigns case and issue domains to organize response
   work.
+tags:
+  - cortex-xsiam
 ---
 
 # Case and issue domains

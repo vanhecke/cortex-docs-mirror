@@ -2,6 +2,8 @@
 description: >-
   Use Cortex XSIAM AI-generated summaries to understand current case scope and
   context.
+tags:
+  - cortex-xsiam
 ---
 
 # AI-generated case summaries

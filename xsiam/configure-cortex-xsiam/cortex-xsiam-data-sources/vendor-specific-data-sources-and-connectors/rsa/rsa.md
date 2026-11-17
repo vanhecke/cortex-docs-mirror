@@ -1,5 +1,7 @@
 ---
 description: Use RSA Archer and NetWitness data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # RSA

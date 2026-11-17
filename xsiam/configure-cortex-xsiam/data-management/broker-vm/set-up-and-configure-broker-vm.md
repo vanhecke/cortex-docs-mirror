@@ -1,5 +1,8 @@
 ---
 description: Install and configure a Broker VM to collect data for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Set up and configure Broker VM

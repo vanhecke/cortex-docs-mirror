@@ -1,5 +1,7 @@
 ---
 description: Use Sophos data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sophos

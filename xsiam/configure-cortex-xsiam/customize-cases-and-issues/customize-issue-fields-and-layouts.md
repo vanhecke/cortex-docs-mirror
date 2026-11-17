@@ -2,6 +2,8 @@
 description: >-
   Create custom Cortex XSIAM issue fields and layouts, then use layout rules to
   display them for matching issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Customize issue fields and layouts

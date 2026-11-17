@@ -2,6 +2,8 @@
 description: >-
   Review Cortex XSIAM Analytics coverage across the MITRE ATT&CK framework,
   tactics, and techniques.
+tags:
+  - cortex-xsiam
 ---
 
 # Review MITRE ATT\&CK framework coverage

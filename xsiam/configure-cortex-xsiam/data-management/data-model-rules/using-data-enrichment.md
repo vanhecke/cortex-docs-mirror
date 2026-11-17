@@ -1,5 +1,8 @@
 ---
 description: Use data enrichment with Cortex XSIAM Data Model Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Using data enrichment

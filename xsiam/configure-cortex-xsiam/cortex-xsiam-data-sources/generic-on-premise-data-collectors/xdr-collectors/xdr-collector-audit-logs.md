@@ -1,5 +1,7 @@
 ---
 description: Review XDR Collector audit logs in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # XDR Collector audit logs

@@ -1,5 +1,7 @@
 ---
 description: Configure the ManageEngine connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ManageEngine

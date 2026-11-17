@@ -1,5 +1,7 @@
 ---
 description: Investigate SaaS-related issues in Cortex XSIAM with the SaaS causality view..
+tags:
+  - cortex-xsiam
 ---
 
 # SaaS causality view

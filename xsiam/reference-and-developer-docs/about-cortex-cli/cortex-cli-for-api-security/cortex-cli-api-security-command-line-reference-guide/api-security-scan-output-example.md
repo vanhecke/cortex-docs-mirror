@@ -1,5 +1,7 @@
 ---
 description: Review Cortex CLI API Security scan report output in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # API Security scan output example

@@ -3,6 +3,10 @@ description: >-
   Create a custom outpost with the Create Outpost wizard. Choose how the outpost
   reaches the internet, bring your own network (BYON) or app registration (BYOA)
   if you need to, and deploy the template in
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Create a custom outpost
@@ -57,7 +61,7 @@ On the Global Settings page, you enter the outpost account and name, add cloud t
 1. (Optional) To use your own pre-created Entra ID app registration instead of having Cortex XSIAM create one automatically, toggle **Bring Your Own App Registration** on, and enter the following IDs. You recorded these IDs when you [created the Azure app registration](bring-your-own-azure-app-registration-byoa/create-the-azure-app-registration).
    * **Application (Client) ID:** The Application (Client) ID of your Azure app registration. This is the `customer_app_client_id` value that the helper shell script returns, or the value on the app registration's **Overview** page in the Azure portal.
    * **Service Principal Object ID:** The Object ID of the service principal associated with your Azure app registration. This is the `customer_sp_object_id` value that the helper shell script returns, or the **Object ID** on the enterprise application's **Properties** page. Do not confuse it with the Application (Client) ID. Both are UUIDs, and they are not interchangeable.
-2. (Optional) If you turned on **Bring Your Own App Registration**, you can also supply your own pre-created managed identities instead of having Cortex XSIAM create them automatically. Toggle **Bring Your Own Scanner Managed Identities** on, and enter the Azure Resource Manager (ARM) resource ID of each of the following user-assigned managed identities (UAMIs). Each identity must be distinct and must be in the same subscription and tenant as the outpost. Keep the identities in a resource group that you own, outside the outpost resource group, so that they are not deleted if the outpost is removed.
+2. (Optional) If you turned on **Bring Your Own App Registration**, you can also supply your own pre-created managed identities instead of having Cortex XSIAM create them automatically. Toggle **Bring Your Own Scanner Managed Identities** on, and enter the Azure Resource Manager (ARM) resource ID of each of the following user-assigned managed identities (UAMIs). Enter all the identities. You need **Egress Proxy Resource ID** even if you set **Outpost networking** to **Egress routing off**. Each identity must be distinct and must be in the same subscription and tenant as the outpost. Keep the identities in a resource group that you own, outside the outpost resource group, so that they are not deleted if the outpost is removed.
    * **Agentless Disk Scanner Resource ID:** The identity that the agentless disk scanning (ADS) workload uses to snapshot and scan VM disks for vulnerabilities and malware. This is the `customer_uami_agentless_id` value that the helper shell script returns.
    * **DSPM Scanner Resource ID:** The identity that the DSPM scanner VM uses to scan data stores, such as Storage, SQL, and Cosmos DB, for sensitive data exposure. This is the `customer_uami_dspm_id` value.
    * **Registry Scanner Resource ID:** The identity that the registry scanner VM uses to pull and scan container images stored in Azure Container Registry. This is the `customer_uami_registry_id` value.

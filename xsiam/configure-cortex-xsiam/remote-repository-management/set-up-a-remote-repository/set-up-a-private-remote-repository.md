@@ -2,6 +2,8 @@
 description: >-
   Set up a private Git remote repository in Cortex XSIAM to synchronize content
   between development and production tenants.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up a Private Remote Repository

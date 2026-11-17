@@ -2,6 +2,9 @@
 description: >-
   Learn how to effectively use the Cortex XDR agent for Windows by the different
   options described in this topic.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Use Cortex XDR Agent for Windows

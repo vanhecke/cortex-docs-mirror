@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM steps for creating and packaging lists.
+tags:
+  - cortex-xsiam
 ---
 
 # Lists

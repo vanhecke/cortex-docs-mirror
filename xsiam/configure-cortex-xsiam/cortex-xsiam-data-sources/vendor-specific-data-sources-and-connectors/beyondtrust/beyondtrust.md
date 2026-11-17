@@ -1,5 +1,7 @@
 ---
 description: Use BeyondTrust data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # BeyondTrust

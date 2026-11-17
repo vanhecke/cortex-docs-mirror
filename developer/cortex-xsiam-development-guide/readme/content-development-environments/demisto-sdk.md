@@ -2,6 +2,8 @@
 description: >-
   Use the Demisto SDK Python library to facilitate the Cortex XSIAM content
   development process.
+tags:
+  - cortex-xsiam
 ---
 
 # Demisto SDK

@@ -1,5 +1,7 @@
 ---
 description: Install and configure Podman for Cortex XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Install Podman

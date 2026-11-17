@@ -1,5 +1,7 @@
 ---
 description: Use Redis Labs data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Redis Labs

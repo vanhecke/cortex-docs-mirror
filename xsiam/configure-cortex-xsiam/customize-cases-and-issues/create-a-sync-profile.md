@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM sync profiles to map issue fields and synchronize data
   with Jira, ServiceNow, and other external applications.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a sync profile

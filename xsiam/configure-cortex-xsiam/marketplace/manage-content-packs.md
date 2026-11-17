@@ -1,5 +1,8 @@
 ---
 description: Install, update, revert, and delete Cortex XSIAM Marketplace content packs.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Manage content packs

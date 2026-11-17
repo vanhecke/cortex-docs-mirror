@@ -1,5 +1,7 @@
 ---
 description: Configure the RemoteAccess connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # RemoteAccess

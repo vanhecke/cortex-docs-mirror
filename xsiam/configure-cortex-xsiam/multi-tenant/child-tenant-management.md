@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM child tenants from a parent tenant by investigating their
   data and applying centralized security configurations.
+tags:
+  - cortex-xsiam
 ---
 
 # Child tenant management

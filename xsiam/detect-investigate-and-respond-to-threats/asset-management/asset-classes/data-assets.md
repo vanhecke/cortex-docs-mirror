@@ -1,5 +1,7 @@
 ---
 description: View and investigate data assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Data assets

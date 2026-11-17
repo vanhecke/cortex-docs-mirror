@@ -2,6 +2,8 @@
 description: >-
   Investigate Cortex XSIAM Managed Threat Hunting threat and impact reports,
   then collaborate directly with the hunting team.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate Managed Threat Hunting reports

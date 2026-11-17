@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM correlation rules detect relationships across events
   and data sources.
+tags:
+  - cortex-xsiam
 ---
 
 # What's a correlation rule?

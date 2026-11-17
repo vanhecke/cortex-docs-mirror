@@ -1,5 +1,7 @@
 ---
 description: Advanced information for content development in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Advanced topics

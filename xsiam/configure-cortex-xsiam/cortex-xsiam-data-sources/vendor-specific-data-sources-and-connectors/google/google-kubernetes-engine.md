@@ -1,5 +1,7 @@
 ---
 description: Use Google Kubernetes Engine data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Google Kubernetes Engine

@@ -2,6 +2,8 @@
 description: >-
   Use Cortex CLI pre-receive hooks to scan code before acceptance in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI pre-receive hooks

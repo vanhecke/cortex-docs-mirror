@@ -2,6 +2,10 @@
 description: >-
   Rotate the IBM Cloud service ID API key that Cortex XSIAM uses, without
   interrupting the monitoring of your IBM Cloud account.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Rotate the IBM Cloud API key

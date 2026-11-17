@@ -2,6 +2,10 @@
 description: >-
   Edit the settings of an IBM Cloud cloud instance in Cortex XSIAM, and apply
   the edits that require an updated Terraform template.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Edit an IBM Cloud cloud instance

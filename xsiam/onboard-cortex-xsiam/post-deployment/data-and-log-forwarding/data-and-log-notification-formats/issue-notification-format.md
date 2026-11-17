@@ -2,6 +2,9 @@
 description: >-
   Reference Cortex XSIAM issue notification formats and payloads for email,
   Slack, syslog, Splunk, Amazon S3, Amazon SQS, AWS Security Hub, and webhooks.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Cortex XSIAM issue notification format

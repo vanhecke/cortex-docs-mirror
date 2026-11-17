@@ -1,5 +1,7 @@
 ---
 description: Ingest Windows DNS logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest Windows DNS debug logs using Elasticsearch Filebeat

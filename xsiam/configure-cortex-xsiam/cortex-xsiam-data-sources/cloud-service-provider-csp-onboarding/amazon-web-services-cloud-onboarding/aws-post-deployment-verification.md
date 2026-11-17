@@ -3,6 +3,10 @@ description: >-
   After you have completed the AWS onboarding wizard and you have deployed the
   authentication template in AWS (using CloudFormation or Terraform), verify
   that the deployment succeeded.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # AWS post-deployment verification

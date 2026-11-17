@@ -1,5 +1,8 @@
 ---
 description: Import historical data into Cortex XSIAM cold storage.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Import historical data into cold storage

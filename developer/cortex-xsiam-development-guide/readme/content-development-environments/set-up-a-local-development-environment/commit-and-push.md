@@ -2,6 +2,8 @@
 description: >-
   Commit and push your Cortex XSIAM integration changes after running validation
   checks.
+tags:
+  - cortex-xsiam
 ---
 
 # Commit and push

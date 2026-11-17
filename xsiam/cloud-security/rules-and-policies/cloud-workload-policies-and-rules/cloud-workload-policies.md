@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM cloud workload policies to detect violations, create
   issues, and prevent risks across SDLC stages.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud workload policies

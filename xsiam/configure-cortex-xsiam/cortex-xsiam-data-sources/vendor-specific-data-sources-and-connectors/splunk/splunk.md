@@ -1,5 +1,7 @@
 ---
 description: Use Splunk data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Splunk

@@ -2,6 +2,8 @@
 description: >-
   Understand Cortex XSIAM Advanced Email Security architecture, integrations,
   and email threat data flow.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Advanced Email Security module architecture and data flow

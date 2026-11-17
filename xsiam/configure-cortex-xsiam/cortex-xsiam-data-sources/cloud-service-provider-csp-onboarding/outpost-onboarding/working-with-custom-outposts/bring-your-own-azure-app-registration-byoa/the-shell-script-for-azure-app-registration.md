@@ -3,6 +3,8 @@ description: >-
   For Azure outposts with your own app registration (BYOA): run this helper
   shell script to create the app registration and, optionally, the scanner
   managed identities, and retrieve their IDs for the ou
+tags:
+  - cortex-xsiam
 ---
 
 # The shell script for Azure app registration

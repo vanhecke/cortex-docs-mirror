@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM maps detections to MITRE ATT&CK and helps measure
   coverage gaps.
+tags:
+  - cortex-xsiam
 ---
 
 # MITRE ATT\&CK mapping

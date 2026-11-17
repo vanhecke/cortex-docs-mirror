@@ -1,5 +1,7 @@
 ---
 description: Configure the SANS DShield connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SANS DShield

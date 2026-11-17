@@ -1,5 +1,8 @@
 ---
 description: Ingest legacy IoT Security data into Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Ingest alerts and assets from IoT Security (Deprecated)

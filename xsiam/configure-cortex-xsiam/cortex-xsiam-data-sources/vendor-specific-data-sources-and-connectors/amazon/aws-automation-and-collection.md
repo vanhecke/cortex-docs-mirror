@@ -1,5 +1,7 @@
 ---
 description: Use AWS Automation and Collection in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # AWS Automation and Collection

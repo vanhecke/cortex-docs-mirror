@@ -2,6 +2,8 @@
 description: >-
   Create legacy registry queries to investigate registry activity in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create registry query

@@ -1,5 +1,7 @@
 ---
 description: Understand and analyze Graph Search query results in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Understand Graph Search query results

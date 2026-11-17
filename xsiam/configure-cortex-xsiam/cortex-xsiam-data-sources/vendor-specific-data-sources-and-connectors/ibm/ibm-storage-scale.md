@@ -1,5 +1,7 @@
 ---
 description: Use IBM Storage Scale data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # IBM Storage Scale

@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM documentation best practices for content packs and contributions.
+tags:
+  - cortex-xsiam
 ---
 
 # Documentation

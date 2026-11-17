@@ -1,5 +1,8 @@
 ---
 description: Ingest Device Security alerts and assets into Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Ingest alerts and assets from Device Security

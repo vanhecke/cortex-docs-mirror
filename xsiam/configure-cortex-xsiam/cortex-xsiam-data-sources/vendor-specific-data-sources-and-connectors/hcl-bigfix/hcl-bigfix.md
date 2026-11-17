@@ -1,5 +1,7 @@
 ---
 description: Use HCL BigFix data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # HCL BigFix

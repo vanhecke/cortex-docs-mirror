@@ -2,6 +2,8 @@
 description: >-
   Learn how content updates deliver current endpoint protections and detection
   logic in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # About content updates

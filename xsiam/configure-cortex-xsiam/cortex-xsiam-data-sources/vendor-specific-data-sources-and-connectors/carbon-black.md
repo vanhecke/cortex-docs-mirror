@@ -1,5 +1,7 @@
 ---
 description: Configure the Carbon Black connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Carbon Black

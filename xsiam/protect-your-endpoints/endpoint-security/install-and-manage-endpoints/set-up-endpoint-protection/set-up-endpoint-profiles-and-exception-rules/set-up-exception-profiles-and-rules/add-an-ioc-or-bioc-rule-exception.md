@@ -1,5 +1,7 @@
 ---
 description: Add Cortex XSIAM IOC or BIOC rule exceptions for approved endpoint activity.
+tags:
+  - cortex-xsiam
 ---
 
 # Add an IOC or BIOC rule exception

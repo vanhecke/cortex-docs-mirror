@@ -1,5 +1,7 @@
 ---
 description: Use Cisco Duo data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco Duo

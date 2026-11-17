@@ -1,5 +1,7 @@
 ---
 description: Configure the Mail Utilities connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Mail Utilities

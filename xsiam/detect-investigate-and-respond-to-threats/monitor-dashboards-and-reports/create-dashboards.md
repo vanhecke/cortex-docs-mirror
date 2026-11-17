@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM dashboards to monitor security data, trends, and
   operational outcomes.
+tags:
+  - cortex-xsiam
 ---
 
 # Create dashboards

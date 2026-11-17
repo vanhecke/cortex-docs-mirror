@@ -2,6 +2,8 @@
 description: >-
   Configure permissions for playbooks, scripts, playground, and automated
   exclusions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Automation permissions

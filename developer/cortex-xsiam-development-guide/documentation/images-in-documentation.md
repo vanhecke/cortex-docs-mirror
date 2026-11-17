@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for adding images to documentation.
+tags:
+  - cortex-xsiam
 ---
 
 # Images in documentation

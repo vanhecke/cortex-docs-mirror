@@ -1,5 +1,7 @@
 ---
 description: Use Razor Group and Perch threat intelligence data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Razor Group

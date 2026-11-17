@@ -1,5 +1,7 @@
 ---
 description: Configure the Rapid7 connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Rapid7

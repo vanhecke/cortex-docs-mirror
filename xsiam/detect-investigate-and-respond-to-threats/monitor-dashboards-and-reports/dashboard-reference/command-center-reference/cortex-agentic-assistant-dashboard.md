@@ -2,6 +2,8 @@
 description: >-
   Use the Cortex XSIAM Agentic Assistant dashboard to monitor AI-assisted
   security operations.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Agentic Assistant dashboard

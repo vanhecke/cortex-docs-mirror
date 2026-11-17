@@ -1,5 +1,7 @@
 ---
 description: View, filter, and sort the status of cloud security rules in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # View cloud security rule status

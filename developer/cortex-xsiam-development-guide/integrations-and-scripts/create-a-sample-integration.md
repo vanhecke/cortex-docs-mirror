@@ -1,5 +1,7 @@
 ---
 description: Create a sample integration for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a sample integration

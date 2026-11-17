@@ -2,6 +2,8 @@
 description: >-
   Track investigation, response, and maintenance actions on protected endpoints
   in the Cortex XSIAM Action Center.
+tags:
+  - cortex-xsiam
 ---
 
 # Overview of the Action Center

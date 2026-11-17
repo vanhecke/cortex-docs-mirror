@@ -1,5 +1,7 @@
 ---
 description: Use NGINX as a reverse proxy for secure Cortex XSIAM engine communication.
+tags:
+  - cortex-xsiam
 ---
 
 # Use NGINX as a reverse proxy

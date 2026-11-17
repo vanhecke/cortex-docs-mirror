@@ -2,6 +2,8 @@
 description: >-
   Learn more about the supported Kubernetes platform versions for the Kubernetes
   connector.
+tags:
+  - cortex-xsiam
 ---
 
 # Supported Kubernetes distributions

@@ -2,6 +2,8 @@
 description: >-
   View Cortex XSIAM issue exception rules, approval status, affected issues,
   expiration dates, and workflow details.
+tags:
+  - cortex-xsiam
 ---
 
 # View issue exception rules

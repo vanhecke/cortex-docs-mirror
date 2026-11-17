@@ -2,6 +2,9 @@
 description: >-
   Configure Cortex XSIAM notifications and forward logs, alerts, cases, and
   issues to email, Slack, syslog, and third-party services.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Data and log forwarding

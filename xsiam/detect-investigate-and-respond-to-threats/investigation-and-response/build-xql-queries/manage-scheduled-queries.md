@@ -1,5 +1,7 @@
 ---
 description: Create and manage scheduled queries for recurring analysis in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage scheduled queries

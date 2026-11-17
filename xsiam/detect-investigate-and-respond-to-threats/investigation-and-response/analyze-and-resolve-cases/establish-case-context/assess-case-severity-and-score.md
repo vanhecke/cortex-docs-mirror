@@ -2,6 +2,8 @@
 description: >-
   Assess and update Cortex XSIAM case severity and scores to prioritize
   response.
+tags:
+  - cortex-xsiam
 ---
 
 # Assess case severity and score

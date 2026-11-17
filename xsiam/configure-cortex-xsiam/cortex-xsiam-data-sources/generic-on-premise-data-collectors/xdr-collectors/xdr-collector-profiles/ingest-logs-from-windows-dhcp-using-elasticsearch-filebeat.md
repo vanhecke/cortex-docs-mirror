@@ -1,5 +1,7 @@
 ---
 description: Ingest Windows DHCP logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Windows DHCP using Elasticsearch Filebeat

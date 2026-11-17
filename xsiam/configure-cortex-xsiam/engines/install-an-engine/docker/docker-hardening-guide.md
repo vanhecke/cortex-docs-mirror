@@ -1,5 +1,7 @@
 ---
 description: Harden Docker hosts and containers to secure Cortex XSIAM engine deployments.
+tags:
+  - cortex-xsiam
 ---
 
 # Docker hardening guide

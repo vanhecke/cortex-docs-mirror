@@ -2,6 +2,8 @@
 description: >-
   View Cortex XSIAM endpoint prevention profiles and their configured protection
   settings.
+tags:
+  - cortex-xsiam
 ---
 
 # View information about your endpoint prevention profiles

@@ -1,5 +1,7 @@
 ---
 description: Install XDR Collectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # XDR Collectors installation resource for Windows and Linux

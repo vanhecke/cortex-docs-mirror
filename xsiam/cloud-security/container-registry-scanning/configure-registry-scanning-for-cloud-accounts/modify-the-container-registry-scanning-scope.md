@@ -2,6 +2,8 @@
 description: >-
   Modify the Cortex XSIAM container registry scanning scope for cloud accounts
   and registries.
+tags:
+  - cortex-xsiam
 ---
 
 # Modify the container registry scanning scope

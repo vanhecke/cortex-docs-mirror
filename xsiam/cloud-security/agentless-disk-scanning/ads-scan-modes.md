@@ -1,5 +1,9 @@
 ---
 description: Learn about the Cloud Scan and Outpost Scan modes for Agentless disk scanning
+tags:
+  - cortex-cloud
+  - cortex-cloud-runtime
+  - cortex-xsiam
 ---
 
 # ADS scan modes

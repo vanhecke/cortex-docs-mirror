@@ -1,5 +1,7 @@
 ---
 description: Configure the TAXII connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # TAXII

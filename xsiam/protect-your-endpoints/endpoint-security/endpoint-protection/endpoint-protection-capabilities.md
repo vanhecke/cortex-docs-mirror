@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM endpoint protection capabilities and their supported
   platforms.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint protection capabilities

@@ -2,6 +2,8 @@
 description: >-
   Create custom Cortex XSIAM case fields and layouts, then use layout rules to
   apply them to cases.
+tags:
+  - cortex-xsiam
 ---
 
 # Customize case fields and layouts

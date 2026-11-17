@@ -2,6 +2,8 @@
 description: >-
   Learn how to configure Cortex XSIAM to scan container registries in
   third-party integrations
+tags:
+  - cortex-xsiam
 ---
 
 # Configure registry scanning for third party integrations
@@ -26,5 +28,5 @@ For information about creating and managing container registry connectors, see
 * [GitLab Container Registry](../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/gitlab/connect-gitlab-container-registry)
 * [Harbor Registry](../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/harbor/connect-harbor-registry)
 * [JFrog Container Registry](../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/jfrog/connect-jfrog-container-registry)
-* [OpenShift container registry](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/onboard-the-kubernetes-connector/openshift-container-registry)
+* [OpenShift container registry](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/onboard-and-configure/mirror-connector-images-to-a-private-registry/openshift-container-registry)
 * [Sonatype Nexus Repository Manager](../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/sonatype-nexus/connect-sonatype-nexus-registry)

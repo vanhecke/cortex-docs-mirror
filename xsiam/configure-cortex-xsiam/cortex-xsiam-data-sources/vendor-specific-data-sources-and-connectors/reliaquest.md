@@ -1,5 +1,7 @@
 ---
 description: Configure the ReliaQuest connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # ReliaQuest

@@ -2,6 +2,8 @@
 description: >-
   Pair Cortex XSIAM parent and child tenants in Tenant Management to centrally
   manage child tenant security configurations.
+tags:
+  - cortex-xsiam
 ---
 
 # Step 3. Pair a parent tenant with a child tenant

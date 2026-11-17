@@ -1,5 +1,7 @@
 ---
 description: Use Koi data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Koi

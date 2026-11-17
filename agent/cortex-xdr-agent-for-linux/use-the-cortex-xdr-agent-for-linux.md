@@ -2,6 +2,9 @@
 description: >-
   Learn how to effectively use the Cortex XDR agent for Linux by the different
   options described in this topic.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Use the Cortex XDR agent for Linux

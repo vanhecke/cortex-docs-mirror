@@ -2,6 +2,8 @@
 description: >-
   Set up a Docker-based Cortex XSIAM content development environment with Visual
   Studio Code and Dev Containers.
+tags:
+  - cortex-xsiam
 ---
 
 # Set up a containerized development environment

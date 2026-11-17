@@ -1,5 +1,7 @@
 ---
 description: Use MISP data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # MISP

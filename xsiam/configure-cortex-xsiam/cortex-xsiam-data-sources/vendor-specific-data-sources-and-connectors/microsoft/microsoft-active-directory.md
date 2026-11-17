@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Active Directory data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Active Directory

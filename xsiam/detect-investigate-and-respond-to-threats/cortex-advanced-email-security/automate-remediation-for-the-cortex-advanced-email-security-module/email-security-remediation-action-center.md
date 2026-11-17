@@ -2,6 +2,8 @@
 description: >-
   Use the Cortex XSIAM Email Security Remediation Action Center to track and
   manage response actions.
+tags:
+  - cortex-xsiam
 ---
 
 # Email Security Remediation Action Center

@@ -1,5 +1,7 @@
 ---
 description: Configure the Apache Kafka Collector applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate Apache Kafka Collector

@@ -3,6 +3,10 @@ description: >-
   List of IBM Cloud roles, access policies, and permissions that Cortex XSIAM
   requests during onboarding to enable continuous monitoring of your IBM Cloud
   account.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # IBM Cloud provider permissions

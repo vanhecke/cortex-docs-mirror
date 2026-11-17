@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM ingests endpoint, on-premises, cloud, identity, and
   third-party data using collectors, integrations, and Broker VMs.
+tags:
+  - cortex-xsiam
 ---
 
 # Data ingestion methods

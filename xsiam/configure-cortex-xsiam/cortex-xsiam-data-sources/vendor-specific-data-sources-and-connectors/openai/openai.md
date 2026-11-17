@@ -1,5 +1,7 @@
 ---
 description: Use OpenAI data and capabilities in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # OpenAI

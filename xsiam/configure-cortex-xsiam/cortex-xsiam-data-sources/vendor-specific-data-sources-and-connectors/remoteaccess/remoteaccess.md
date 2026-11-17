@@ -1,5 +1,7 @@
 ---
 description: Use RemoteAccess commands and file transfers for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # RemoteAccess

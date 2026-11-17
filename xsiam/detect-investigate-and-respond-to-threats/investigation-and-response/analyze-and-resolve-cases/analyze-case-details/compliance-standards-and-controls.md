@@ -2,6 +2,8 @@
 description: >-
   Review compliance standards and violated controls for Posture cases in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Compliance standards and controls

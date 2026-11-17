@@ -2,6 +2,8 @@
 description: >-
   Control access to custom fields, indicator types, and SLA rule configurations
   in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Fields and Types permissions

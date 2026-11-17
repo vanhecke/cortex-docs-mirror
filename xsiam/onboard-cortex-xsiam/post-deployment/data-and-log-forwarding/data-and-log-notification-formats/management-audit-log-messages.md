@@ -2,6 +2,9 @@
 description: >-
   Reference Cortex XSIAM Management Audit Log message types for administrative,
   authentication, automation, endpoint, policy, and integration activity.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Management audit log messages

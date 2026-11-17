@@ -1,5 +1,7 @@
 ---
 description: Use Cuckoo Sandbox data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cuckoo Sandbox

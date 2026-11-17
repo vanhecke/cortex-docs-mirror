@@ -2,6 +2,8 @@
 description: >-
   Extract indicators from data and enrich them with context from supported
   integrations.
+tags:
+  - cortex-xsiam
 ---
 
 # Extract and enrich an indicator

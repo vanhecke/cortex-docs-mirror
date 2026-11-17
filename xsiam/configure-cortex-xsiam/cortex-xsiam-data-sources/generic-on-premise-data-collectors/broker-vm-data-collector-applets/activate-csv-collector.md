@@ -1,5 +1,7 @@
 ---
 description: Configure the CSV Collector applet for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Activate CSV Collector

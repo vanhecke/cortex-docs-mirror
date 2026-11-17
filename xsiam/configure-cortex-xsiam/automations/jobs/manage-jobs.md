@@ -1,5 +1,7 @@
 ---
 description: Create, manage, and schedule Cortex XSIAM playbook jobs.
+tags:
+  - cortex-xsiam
 ---
 
 # Manage jobs

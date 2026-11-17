@@ -1,5 +1,8 @@
 ---
 description: View the web browsers and minimum browser versions supported for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Supported web browsers

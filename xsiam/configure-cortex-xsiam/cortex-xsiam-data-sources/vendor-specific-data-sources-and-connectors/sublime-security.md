@@ -1,5 +1,7 @@
 ---
 description: Configure the Sublime Security connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Sublime Security

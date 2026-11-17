@@ -2,6 +2,8 @@
 description: >-
   Use Agentic Response in Cortex XSIAM to trigger AI agents from automation
   rules and collaborate with the agent in a shared conversation on the issue.
+tags:
+  - cortex-xsiam
 ---
 
 # Agentic Response (Preview)

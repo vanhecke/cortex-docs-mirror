@@ -2,6 +2,9 @@
 description: >-
   Create endpoint application groups to define sources and destinations for
   data-in-motion rules.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # Create endpoint application groups

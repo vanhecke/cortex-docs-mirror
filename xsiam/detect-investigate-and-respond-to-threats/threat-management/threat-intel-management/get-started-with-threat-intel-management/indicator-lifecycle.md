@@ -2,6 +2,8 @@
 description: >-
   Understand how indicators are created, enriched, managed, expired, and
   removed.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator lifecycle

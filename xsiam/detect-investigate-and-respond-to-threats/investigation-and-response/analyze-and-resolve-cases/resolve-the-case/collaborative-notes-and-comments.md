@@ -2,6 +2,8 @@
 description: >-
   Use notes and comments to coordinate case investigations and responses in
   Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Collaborative notes and comments

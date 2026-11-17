@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM issue exception rules with approvers, expiration dates,
   SLA timer pauses, and issue filter criteria.
+tags:
+  - cortex-xsiam
 ---
 
 # Create issue exception rules

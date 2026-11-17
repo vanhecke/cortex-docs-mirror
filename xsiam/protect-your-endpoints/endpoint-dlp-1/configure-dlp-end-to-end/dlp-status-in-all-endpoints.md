@@ -2,6 +2,9 @@
 description: >-
   View Cortex Data Loss Prevention status and browser extension status for
   managed endpoints in Cortex.
+tags:
+  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # DLP status in all endpoints

@@ -1,5 +1,7 @@
 ---
 description: Use Cisco DUO Automation and Collection data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cisco DUO Automation and Collection

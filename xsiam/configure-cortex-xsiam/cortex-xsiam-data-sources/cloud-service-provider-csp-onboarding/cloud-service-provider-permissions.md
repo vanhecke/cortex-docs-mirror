@@ -1,5 +1,7 @@
 ---
 description: Grant the correct cloud service provider permissions for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud service provider permissions

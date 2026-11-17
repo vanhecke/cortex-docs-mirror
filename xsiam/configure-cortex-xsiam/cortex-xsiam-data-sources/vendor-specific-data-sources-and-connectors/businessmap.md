@@ -1,5 +1,7 @@
 ---
 description: Configure the Businessmap connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Businessmap

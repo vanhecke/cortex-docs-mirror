@@ -1,5 +1,7 @@
 ---
 description: Add section headers to organize tasks in Cortex XSIAM playbooks.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a section header

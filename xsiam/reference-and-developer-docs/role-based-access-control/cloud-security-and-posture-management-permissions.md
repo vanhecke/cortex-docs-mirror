@@ -1,5 +1,7 @@
 ---
 description: Configure Cloud Security and Posture Management permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Security and Posture Management permissions

@@ -1,5 +1,7 @@
 ---
 description: Collect Databricks data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # How to onboard Databricks

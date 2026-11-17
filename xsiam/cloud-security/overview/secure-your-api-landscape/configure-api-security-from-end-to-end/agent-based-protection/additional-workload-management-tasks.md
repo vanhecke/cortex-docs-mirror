@@ -2,6 +2,8 @@
 description: >-
   Manage Cortex XSIAM workloads and workload groups for Web and API Security
   protection and related endpoint tasks.
+tags:
+  - cortex-xsiam
 ---
 
 # Additional workload management tasks

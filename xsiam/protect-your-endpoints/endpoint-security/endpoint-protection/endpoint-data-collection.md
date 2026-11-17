@@ -2,6 +2,8 @@
 description: >-
   Understand endpoint data that Cortex XSIAM collects through the Cortex XDR
   agent.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint data collection

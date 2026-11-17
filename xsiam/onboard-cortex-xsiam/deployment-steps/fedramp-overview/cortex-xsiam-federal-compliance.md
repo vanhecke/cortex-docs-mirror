@@ -2,6 +2,9 @@
 description: >-
   Learn how FedRAMP-authorized Cortex XSIAM supports U.S. federal agencies with
   isolated tenants, U.S. data residency, and government cloud infrastructure.
+tags:
+  - cortex-xsiam
+  - compliance
 ---
 
 # Cortex XSIAM FedRAMP compliance for federal agencies

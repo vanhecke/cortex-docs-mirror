@@ -1,5 +1,7 @@
 ---
 description: Manage access to saved XQL queries in Cortex XSIAM's Query Library.
+tags:
+  - cortex-xsiam
 ---
 
 # Query Library permissions

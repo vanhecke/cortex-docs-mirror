@@ -1,5 +1,8 @@
 ---
 description: Create and manage lookup datasets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-retention
 ---
 
 # Lookup datasets

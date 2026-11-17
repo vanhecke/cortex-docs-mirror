@@ -2,6 +2,8 @@
 description: >-
   Learn how Cloud Network Analyzer in Cortex XSIAM identifies internet,
   outbound, and lateral exposure risks across cloud accounts.
+tags:
+  - cortex-xsiam
 ---
 
 # What is Cloud Network Analyzer?

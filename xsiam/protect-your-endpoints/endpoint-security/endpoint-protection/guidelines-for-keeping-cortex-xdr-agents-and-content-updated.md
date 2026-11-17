@@ -2,6 +2,8 @@
 description: >-
   Plan phased Cortex XDR agent and content updates to maintain endpoint
   protection in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Guidelines for keeping Cortex XDR agents and content updated

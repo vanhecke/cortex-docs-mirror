@@ -2,6 +2,8 @@
 description: >-
   Configure Slack Enterprise identity and SaaS posture monitoring for Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Slack Enterprise

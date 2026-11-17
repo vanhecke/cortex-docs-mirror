@@ -1,5 +1,7 @@
 ---
 description: Use SailPoint IdentityNow event collector data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SailPoint

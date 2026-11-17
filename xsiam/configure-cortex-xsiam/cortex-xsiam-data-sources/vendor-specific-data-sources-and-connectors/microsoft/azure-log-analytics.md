@@ -1,5 +1,7 @@
 ---
 description: Use Azure Log Analytics data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Azure Log Analytics

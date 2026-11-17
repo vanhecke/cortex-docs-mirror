@@ -2,6 +2,9 @@
 description: >-
   Install and configure the Cortex MCP Server with Docker or Poetry to
   investigate and manage Cortex XSIAM cases from an MCP client.
+tags:
+  - cortex-xsiam
+  - configuration
 ---
 
 # Install the Cortex MCP server

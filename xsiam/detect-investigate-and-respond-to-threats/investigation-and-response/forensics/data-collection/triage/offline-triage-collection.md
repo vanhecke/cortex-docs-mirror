@@ -2,6 +2,8 @@
 description: >-
   Collect Cortex XSIAM forensic evidence from offline endpoints without an
   installed agent.
+tags:
+  - cortex-xsiam
 ---
 
 # Offline triage collection

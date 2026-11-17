@@ -1,5 +1,7 @@
 ---
 description: Use PagerDuty data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # PagerDuty

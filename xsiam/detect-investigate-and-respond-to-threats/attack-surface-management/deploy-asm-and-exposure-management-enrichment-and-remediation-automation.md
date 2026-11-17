@@ -2,6 +2,9 @@
 description: >-
   Enable the Exposure Management playbooks in Cortex XSIAM to automate ASM and
   vulnerability issue enrichment and remediation.
+tags:
+  - cortex-xsiam
+  - attack-surface-management
 ---
 
 # Deploy ASM and Exposure Management enrichment and remediation automation

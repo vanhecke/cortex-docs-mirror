@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM debugging guidance for logs, War Room, and IDE tools.
+tags:
+  - cortex-xsiam
 ---
 
 # Debugging

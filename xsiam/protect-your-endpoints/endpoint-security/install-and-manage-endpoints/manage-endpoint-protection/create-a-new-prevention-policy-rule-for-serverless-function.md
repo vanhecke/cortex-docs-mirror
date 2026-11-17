@@ -1,5 +1,7 @@
 ---
 description: Create Cortex XSIAM prevention policy rules for serverless functions.
+tags:
+  - cortex-xsiam
 ---
 
 # Create a new prevention policy rule for serverless function

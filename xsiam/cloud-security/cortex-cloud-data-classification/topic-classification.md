@@ -1,5 +1,7 @@
 ---
 description: Classify cloud data by topic in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Topic classification

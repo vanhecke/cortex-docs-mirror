@@ -1,5 +1,7 @@
 ---
 description: Use KnowB4 data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # KnowB4

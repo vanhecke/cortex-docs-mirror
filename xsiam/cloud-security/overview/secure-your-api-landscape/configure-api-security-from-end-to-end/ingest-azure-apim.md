@@ -2,6 +2,8 @@
 description: >-
   Ingest Azure API Management traffic into Cortex XSIAM for API security
   analysis, risk assessment, and threat detection.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest Azure APIM

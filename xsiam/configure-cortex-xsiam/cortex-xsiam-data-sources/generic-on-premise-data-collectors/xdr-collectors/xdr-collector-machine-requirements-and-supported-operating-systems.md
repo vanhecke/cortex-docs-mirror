@@ -1,5 +1,7 @@
 ---
 description: Review XDR Collector requirements for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # XDR Collector machine requirements and supported operating systems

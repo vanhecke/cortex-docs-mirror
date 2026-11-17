@@ -2,6 +2,8 @@
 description: >-
   Configure Windows security auditing and LDAP event logging for Cortex XSIAM
   data collection.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Windows security auditing setup

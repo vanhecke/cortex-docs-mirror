@@ -2,6 +2,9 @@
 description: >-
   Plan phased Cortex XDR agent deployment, from pilot testing to
   organization-wide Cortex XSIAM rollout.
+tags:
+  - cortex-xsiam
+  - agent-management
 ---
 
 # Plan your agent deployment

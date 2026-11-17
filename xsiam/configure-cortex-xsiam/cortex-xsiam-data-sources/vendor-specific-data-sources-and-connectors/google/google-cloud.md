@@ -1,5 +1,7 @@
 ---
 description: Use Google Cloud data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Google Cloud

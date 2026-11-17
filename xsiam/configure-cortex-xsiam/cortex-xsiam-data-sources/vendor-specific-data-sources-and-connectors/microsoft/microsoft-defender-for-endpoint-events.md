@@ -1,5 +1,7 @@
 ---
 description: Use Microsoft Defender for Endpoint Events data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Microsoft Defender for Endpoint Events

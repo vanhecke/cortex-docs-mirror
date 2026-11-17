@@ -1,5 +1,7 @@
 ---
 description: Configure the Celonis connectors for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Celonis

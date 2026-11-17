@@ -1,5 +1,7 @@
 ---
 description: Learn how to manage role permissions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Role permissions by component

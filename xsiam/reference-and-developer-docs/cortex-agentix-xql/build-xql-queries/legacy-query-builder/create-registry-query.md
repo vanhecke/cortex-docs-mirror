@@ -1,5 +1,7 @@
 ---
 description: Create legacy registry queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create registry query

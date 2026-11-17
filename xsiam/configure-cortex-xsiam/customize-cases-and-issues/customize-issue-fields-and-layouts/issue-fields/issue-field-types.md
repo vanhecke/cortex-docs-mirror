@@ -2,6 +2,8 @@
 description: >-
   Explore Cortex XSIAM custom issue field types, including text, selection,
   date, grid, HTML, Markdown, timer, and URL fields.
+tags:
+  - cortex-xsiam
 ---
 
 # Issue field types

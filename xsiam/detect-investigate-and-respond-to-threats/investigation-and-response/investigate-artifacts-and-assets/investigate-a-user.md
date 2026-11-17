@@ -1,5 +1,7 @@
 ---
 description: Investigate user activity, risk scores, and identity insights in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate a user

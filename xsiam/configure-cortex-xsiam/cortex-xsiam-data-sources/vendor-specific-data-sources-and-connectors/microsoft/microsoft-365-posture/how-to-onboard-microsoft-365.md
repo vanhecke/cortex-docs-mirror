@@ -2,6 +2,8 @@
 description: >-
   Learn more about adding Microsoft 365 as a third-party data source in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # How to onboard Microsoft 365

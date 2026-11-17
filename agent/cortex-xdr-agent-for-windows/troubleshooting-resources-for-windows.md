@@ -2,6 +2,9 @@
 description: >-
   Refer to the following troubleshooting resources for the Cortex XDR agent for
   Windows.
+tags:
+  - cortex-xdr-agent-9.3
+  - cortex-xdr-agent
 ---
 
 # Troubleshooting resources for Windows

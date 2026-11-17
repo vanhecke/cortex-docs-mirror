@@ -1,5 +1,7 @@
 ---
 description: Configure the Gamma.AI connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Gamma.AI

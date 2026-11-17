@@ -1,5 +1,7 @@
 ---
 description: How to contribute content for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Contributing content

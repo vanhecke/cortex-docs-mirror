@@ -2,6 +2,8 @@
 description: >-
   Create Cortex XSIAM issue exception rules to defer remediation, pause SLA
   timers, and manage risk acceptance approvals.
+tags:
+  - cortex-xsiam
 ---
 
 # Create issue exceptions

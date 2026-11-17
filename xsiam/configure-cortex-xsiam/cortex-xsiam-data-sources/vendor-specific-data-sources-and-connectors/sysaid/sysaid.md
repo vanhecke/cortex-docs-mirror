@@ -1,5 +1,7 @@
 ---
 description: Use SysAid data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # SysAid

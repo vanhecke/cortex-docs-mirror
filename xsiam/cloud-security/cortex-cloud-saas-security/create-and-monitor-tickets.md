@@ -2,6 +2,8 @@
 description: >-
   Create and monitor synced tickets in Cortex XSIAM to remediate SaaS Security
   issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Create and monitor tickets

@@ -1,5 +1,7 @@
 ---
 description: Use remediation actions in Cortex XSIAM to resolve SaaS Security issues.
+tags:
+  - cortex-xsiam
 ---
 
 # Remediation Actions

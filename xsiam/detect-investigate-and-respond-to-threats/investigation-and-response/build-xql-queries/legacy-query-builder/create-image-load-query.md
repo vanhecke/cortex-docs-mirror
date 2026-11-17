@@ -2,6 +2,8 @@
 description: >-
   Create legacy image load queries to investigate loaded modules in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create image load query

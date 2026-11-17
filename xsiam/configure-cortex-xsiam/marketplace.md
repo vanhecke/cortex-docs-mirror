@@ -2,6 +2,9 @@
 description: >-
   Explore Cortex XSIAM Marketplace to discover, install, and manage content
   packs.
+tags:
+  - cortex-xsiam
+  - automations-and-soar
 ---
 
 # Marketplace

@@ -2,6 +2,8 @@
 description: >-
   Prevent selected scripts or integrations from automatically extracting
   indicators.
+tags:
+  - cortex-xsiam
 ---
 
 # Disable indicator extraction for scripts or integrations

@@ -1,5 +1,7 @@
 ---
 description: Manage RTIR incident-response tickets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # RTIR

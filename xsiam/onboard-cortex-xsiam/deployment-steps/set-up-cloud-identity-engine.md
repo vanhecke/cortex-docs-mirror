@@ -1,5 +1,8 @@
 ---
 description: Learn how to set up Cloud Identity Engine to use with Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - identity-and-ueba
 ---
 
 # Set up Cloud Identity Engine

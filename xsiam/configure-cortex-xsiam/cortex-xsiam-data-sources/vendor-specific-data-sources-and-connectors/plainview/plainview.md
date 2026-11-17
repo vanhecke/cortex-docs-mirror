@@ -1,5 +1,7 @@
 ---
 description: Use Plainview identity lifecycle management data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Plainview

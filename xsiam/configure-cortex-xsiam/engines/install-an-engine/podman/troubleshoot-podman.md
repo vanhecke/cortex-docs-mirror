@@ -2,6 +2,8 @@
 description: >-
   Troubleshoot common Podman installation and runtime issues on Cortex XSIAM
   engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Troubleshoot Podman

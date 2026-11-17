@@ -1,5 +1,7 @@
 ---
 description: Search Cortex XSIAM context data and expand stored values.
+tags:
+  - cortex-xsiam
 ---
 
 # Search context data

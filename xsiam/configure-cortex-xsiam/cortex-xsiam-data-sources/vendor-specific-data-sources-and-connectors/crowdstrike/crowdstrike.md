@@ -1,5 +1,7 @@
 ---
 description: Use CrowdStrike data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CrowdStrike

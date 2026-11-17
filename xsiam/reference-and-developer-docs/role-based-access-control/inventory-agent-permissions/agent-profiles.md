@@ -1,5 +1,7 @@
 ---
 description: Configure endpoint agent profiles and communication settings in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Agent Profiles

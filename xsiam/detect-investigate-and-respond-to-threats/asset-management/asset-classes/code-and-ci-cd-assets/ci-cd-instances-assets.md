@@ -1,5 +1,7 @@
 ---
 description: View CI/CD instance assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CI/CD instances assets

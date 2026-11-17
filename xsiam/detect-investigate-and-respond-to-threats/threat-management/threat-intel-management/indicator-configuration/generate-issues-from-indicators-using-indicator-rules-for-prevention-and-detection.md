@@ -2,6 +2,8 @@
 description: >-
   Create rules that generate prevention or detection issues from matching
   indicators.
+tags:
+  - cortex-xsiam
 ---
 
 # Generate issues from indicators using indicator rules for prevention and detection

@@ -1,5 +1,7 @@
 ---
 description: Use Blocklist.de data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Blocklist.de

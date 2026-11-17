@@ -1,5 +1,7 @@
 ---
 description: Ingest Zscaler Private Access logs into Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Ingest logs from Zscaler Private Access

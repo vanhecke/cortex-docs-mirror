@@ -1,5 +1,7 @@
 ---
 description: Create legacy event log queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create event log query

@@ -1,5 +1,7 @@
 ---
 description: Cortex XSIAM guidance for preparing a content contribution demo.
+tags:
+  - cortex-xsiam
 ---
 
 # Contribution demo preparation

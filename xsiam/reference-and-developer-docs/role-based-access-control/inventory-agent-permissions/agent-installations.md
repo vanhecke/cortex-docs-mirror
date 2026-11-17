@@ -1,5 +1,7 @@
 ---
 description: Manage Cortex XSIAM agent installation packages and deployments.
+tags:
+  - cortex-xsiam
 ---
 
 # Agent Installations

@@ -1,5 +1,8 @@
 ---
 description: Configure notifications for Cortex XSIAM Data Model Rules.
+tags:
+  - cortex-xsiam
+  - parsing-and-mapping
 ---
 
 # Data Model Rules notifications

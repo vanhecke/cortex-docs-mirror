@@ -1,5 +1,7 @@
 ---
 description: Use CheckPhish data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # CheckPhish

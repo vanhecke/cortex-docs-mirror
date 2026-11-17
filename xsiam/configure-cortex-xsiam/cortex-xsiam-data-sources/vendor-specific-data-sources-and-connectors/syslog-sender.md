@@ -1,5 +1,7 @@
 ---
 description: Configure the Syslog Sender connector for Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Syslog Sender

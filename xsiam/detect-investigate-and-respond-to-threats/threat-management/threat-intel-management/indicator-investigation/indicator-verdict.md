@@ -1,5 +1,7 @@
 ---
 description: Understand indicator verdicts and how they assess threat relevance.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator verdict

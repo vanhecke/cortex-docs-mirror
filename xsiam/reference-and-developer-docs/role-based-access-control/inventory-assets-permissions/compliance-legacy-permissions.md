@@ -1,5 +1,7 @@
 ---
 description: View legacy cloud compliance violations for assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Compliance (Legacy) permissions

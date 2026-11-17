@@ -1,5 +1,7 @@
 ---
 description: Connect a GitLab container registry to Cortex XSIAM for image scanning.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect GitLab container registry

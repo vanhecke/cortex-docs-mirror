@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # SUSE Linux Enterprise Server
 
 Cortex XDR agent supported kernel module versions for SUSE Linux Enterprise Server, organized by architecture.

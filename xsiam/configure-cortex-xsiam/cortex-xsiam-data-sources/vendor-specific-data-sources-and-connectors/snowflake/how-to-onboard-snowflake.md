@@ -1,5 +1,7 @@
 ---
 description: Onboard Snowflake as a data source in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # How to onboard Snowflake

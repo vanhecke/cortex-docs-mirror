@@ -2,6 +2,8 @@
 description: >-
   Reference Cortex CLI commands for Cloud Workload Protection scans in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cloud Workload Protection command line reference

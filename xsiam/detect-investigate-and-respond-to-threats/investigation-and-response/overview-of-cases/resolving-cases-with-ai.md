@@ -2,6 +2,8 @@
 description: >-
   Use AI in Cortex XSIAM to prioritize, investigate, and resolve security cases
   faster.
+tags:
+  - cortex-xsiam
 ---
 
 # Resolving cases with AI

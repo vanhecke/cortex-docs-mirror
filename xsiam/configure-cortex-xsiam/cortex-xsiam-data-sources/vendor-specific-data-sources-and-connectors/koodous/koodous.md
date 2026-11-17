@@ -1,5 +1,7 @@
 ---
 description: Use Koodous data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Koodous

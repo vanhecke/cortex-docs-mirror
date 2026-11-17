@@ -1,5 +1,7 @@
 ---
 description: Find answers to common Graph Search questions in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # FAQ on Graph Search

@@ -1,5 +1,7 @@
 ---
 description: View and assess cloud assets and your cloud footprint in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # All cloud assets

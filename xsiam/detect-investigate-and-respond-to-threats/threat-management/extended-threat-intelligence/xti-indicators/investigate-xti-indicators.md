@@ -2,6 +2,8 @@
 description: >-
   Investigate threat intelligence indicators, related detections, associations,
   and reports.
+tags:
+  - cortex-xsiam
 ---
 
 # Investigate XTI indicators

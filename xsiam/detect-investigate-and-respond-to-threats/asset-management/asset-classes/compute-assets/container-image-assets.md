@@ -1,5 +1,7 @@
 ---
 description: View and investigate container image assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Container image assets

@@ -1,3 +1,8 @@
+---
+tags:
+  - cortex-xdr-agent
+---
+
 # Ubuntu \[aarch64]
 
 Cortex XDR agent supported kernel module versions for Ubuntu on aarch64, by OS version.

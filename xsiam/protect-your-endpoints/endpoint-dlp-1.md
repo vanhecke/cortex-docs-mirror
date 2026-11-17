@@ -2,6 +2,8 @@
 description: >-
   Protect sensitive endpoint data and prevent exfiltration with Cortex Endpoint
   DLP.
+tags:
+  - cortex-xsiam
 ---
 
 # Endpoint DLP

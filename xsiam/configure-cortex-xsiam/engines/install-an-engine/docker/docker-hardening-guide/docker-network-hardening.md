@@ -2,6 +2,8 @@
 description: >-
   Configure Docker network hardening for secure Cortex XSIAM engine
   communication.
+tags:
+  - cortex-xsiam
 ---
 
 # Docker network hardening

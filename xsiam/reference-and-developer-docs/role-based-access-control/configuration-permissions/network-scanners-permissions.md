@@ -1,5 +1,7 @@
 ---
 description: Manage access to Cortex XSIAM network scanner configuration and operations.
+tags:
+  - cortex-xsiam
 ---
 
 # Network Scanners permissions

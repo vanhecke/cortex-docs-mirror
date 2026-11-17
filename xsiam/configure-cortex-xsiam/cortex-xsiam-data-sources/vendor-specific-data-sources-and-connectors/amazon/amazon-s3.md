@@ -1,5 +1,7 @@
 ---
 description: Use Amazon S3 data in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Amazon S3

@@ -1,5 +1,7 @@
 ---
 description: Connect a Docker Hub registry to Cortex XSIAM for container image scanning.
+tags:
+  - cortex-xsiam
 ---
 
 # Connect Docker Hub registry

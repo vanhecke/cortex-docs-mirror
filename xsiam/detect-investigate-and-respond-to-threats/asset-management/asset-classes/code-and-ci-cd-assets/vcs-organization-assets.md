@@ -1,5 +1,7 @@
 ---
 description: View VCS organization assets in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # VCS organization assets

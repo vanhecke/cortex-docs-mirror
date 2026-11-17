@@ -2,6 +2,8 @@
 description: >-
   Configure profile settings that define an indicator type's behavior and
   appearance.
+tags:
+  - cortex-xsiam
 ---
 
 # Indicator type profile

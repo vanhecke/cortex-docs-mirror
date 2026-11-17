@@ -1,5 +1,8 @@
 ---
 description: Learn more about how Cortex XSIAM regulates licenses.
+tags:
+  - cortex-xsiam
+  - licensing
 ---
 
 # License allocation

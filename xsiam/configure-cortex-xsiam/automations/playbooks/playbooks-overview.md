@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM playbooks automate investigation, response, and
   operational workflows.
+tags:
+  - cortex-xsiam
 ---
 
 # Playbooks overview

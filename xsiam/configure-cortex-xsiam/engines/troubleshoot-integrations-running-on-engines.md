@@ -1,5 +1,7 @@
 ---
 description: Troubleshoot integrations that run on Cortex XSIAM engines.
+tags:
+  - cortex-xsiam
 ---
 
 # Troubleshoot integrations running on engines

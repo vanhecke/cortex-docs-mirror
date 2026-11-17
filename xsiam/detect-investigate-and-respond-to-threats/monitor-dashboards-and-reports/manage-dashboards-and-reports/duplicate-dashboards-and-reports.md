@@ -2,6 +2,8 @@
 description: >-
   Duplicate Cortex XSIAM dashboards and reports to reuse existing visualizations
   and templates.
+tags:
+  - cortex-xsiam
 ---
 
 # Duplicate dashboards and reports

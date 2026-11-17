@@ -1,5 +1,7 @@
 ---
 description: Create legacy network queries in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Create network query

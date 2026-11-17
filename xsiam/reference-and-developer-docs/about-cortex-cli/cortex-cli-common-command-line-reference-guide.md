@@ -1,5 +1,7 @@
 ---
 description: Reference common Cortex CLI commands for security scans in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex CLI common command line reference guide

@@ -2,6 +2,8 @@
 description: >-
   Learn how to identify cloud workloads with unrestricted lateral access in
   Cortex XSIAM and the controls creating east-west exposure.
+tags:
+  - cortex-xsiam
 ---
 
 # East-west exposure detection

@@ -1,5 +1,9 @@
 ---
 description: Configure AWS audit log collection after Cortex XSIAM deployment.
+tags:
+  - cortex-xsiam
+  - data-ingestion
+  - onboarding
 ---
 
 # Post-deployment: Custom (BYOB) and Control Tower audit log collection

@@ -2,6 +2,8 @@
 description: >-
   Visualize threat intelligence data to monitor distribution, ingestion health,
   and emerging trends.
+tags:
+  - cortex-xsiam
 ---
 
 # Threat Intel dashboard

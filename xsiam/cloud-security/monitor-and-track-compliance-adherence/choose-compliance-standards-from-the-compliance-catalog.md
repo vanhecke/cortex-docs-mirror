@@ -2,6 +2,8 @@
 description: >-
   Select built-in or custom compliance standards and controls from the
   compliance catalogs in Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Choose compliance standards from the compliance catalog

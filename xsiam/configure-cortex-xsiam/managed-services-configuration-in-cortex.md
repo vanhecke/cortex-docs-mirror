@@ -2,6 +2,8 @@
 description: >-
   Configure Cortex XSIAM Managed Services settings for Unit 42 threat response,
   report delivery, action permissions, and escalation contacts.
+tags:
+  - cortex-xsiam
 ---
 
 # Managed Services configuration in Cortex

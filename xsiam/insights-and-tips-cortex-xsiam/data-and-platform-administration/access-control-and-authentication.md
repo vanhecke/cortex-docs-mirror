@@ -2,6 +2,8 @@
 description: >-
   Learn how Cortex XSIAM manages role-based and scope-based access, SAML single
   sign-on, session controls, and tenant isolation.
+tags:
+  - cortex-xsiam
 ---
 
 # Access control and authentication

@@ -1,5 +1,7 @@
 ---
 description: Use Aurora Endpoint Security data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Aurora Endpoint Security

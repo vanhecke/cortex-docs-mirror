@@ -2,6 +2,9 @@
 description: >-
   Manage Cortex XSIAM user access with roles, user groups, RBAC permissions,
   SBAC scopes, and XQL dataset row controls.
+tags:
+  - cortex-xsiam
+  - admin
 ---
 
 # Manage user access

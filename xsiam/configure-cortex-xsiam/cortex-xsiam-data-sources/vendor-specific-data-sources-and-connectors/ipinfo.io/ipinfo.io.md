@@ -1,5 +1,7 @@
 ---
 description: Use IPInfo.io data with Cortex XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # IPInfo.io

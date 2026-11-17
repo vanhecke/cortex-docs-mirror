@@ -2,6 +2,8 @@
 description: >-
   Navigate the Cortex Assistant layout to investigate security data in Cortex
   XSIAM.
+tags:
+  - cortex-xsiam
 ---
 
 # Cortex Assistant layout

@@ -1,5 +1,8 @@
 ---
 description: Configure Cloud NGFW data ingestion for Cortex XSIAM.
+tags:
+  - cortex-xsiam
+  - data-ingestion
 ---
 
 # Cloud Next-Generation Firewall
