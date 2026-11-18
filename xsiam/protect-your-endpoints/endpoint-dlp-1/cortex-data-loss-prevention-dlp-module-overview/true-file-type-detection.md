@@ -17,7 +17,8 @@ True-file type detection is available on Windows and macOS endpoints running Cor
 
 **Limitation**:
 
-On Windows, Cortex DLP identifies a file by its extension when the file is saved to USB, or when an application opens a file that Cortex DLP hasn't classified yet.
+* On Windows, Cortex DLP identifies a file by its extension when the file is saved to USB, or when an application opens a file that Cortex DLP hasn't classified yet.
+* Limitation on macOS: File Share requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
 
 ### How true-file type detection works
 

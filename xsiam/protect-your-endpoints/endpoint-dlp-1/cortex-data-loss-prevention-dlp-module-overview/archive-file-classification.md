@@ -1,7 +1,7 @@
 ---
 description: >-
-  Learn how Cortex Data Loss Prevention in Cortex inspects archive files and
-  applies data-in-motion rules to protect sensitive data.
+  Learn how Cortex Data Loss Prevention inspects archive files and applies
+  data-in-motion rules to protect sensitive data.
 tags:
   - cortex-xdr
   - cortex-xsiam
@@ -9,32 +9,20 @@ tags:
 
 # Archive file classification
 
-{% hint style="info" %}
-Available from Cortex XDR agent 9.3.
-{% endhint %}
+Archive file classification lets data loss prevention (DLP) inspect the files inside an archive, even when the archive is compressed. DLP applies your data-in-motion rules to the files inside the archive, so sensitive data stays protected even when a user packages it in an archive. Archive file classification is available on Cortex XDR agent 9.3 and later, and also applies to files written to a file share.
 
-Archive file classification allows DLP to inspect the contents of archive files (even if compressed). By applying your data-in-motion rules to the files inside, DLP ensures sensitive data remains protected even when packaged in an archive.
+### Supported formats and file size <a href="#supported-formats-and-file-size" id="supported-formats-and-file-size"></a>
 
-#### **How it works**
+Archive file classification supports common archive formats, which vary by operating system. For the complete list, see [Supported files](..#windows-macos-supported-file-types-and-extensions).
 
-* **Archive-Level Enforcement**: DLP evaluates the archive as a single entity. If any supported file within the archive matches a data profile in a data-in-motion rule, the rule's designated action (**Block**, **Report**, or **Allow**) is applied to the entire archive. DLP does not enforce files inside the archive individually.
-* **Deep Inspection**: DLP inspects nested archives up to 50 levels deep. There is no limit on folder depth within the archive.
-* **Unsupported Files**: Any files inside the archive that are not supported for classification are safely skipped and do not impact the overall result.
+The archive must be within the maximum supported file size. For more information, see [Agent limitations](..#agent-limitations).
 
-#### **Supported archive formats**
+### How archive file classification works <a href="#how-archive-file-classification-works" id="how-archive-file-classification-works"></a>
 
-Archive file classification supports common archive formats that vary between operating systems. For a complete list of supported file types, refer to the [Supported files](..#windows-macos-supported-file-types-and-extensions) documentation.
+DLP opens the archive and classifies each supported file inside it, including files in folders and in archives nested inside the archive.
 
-{% hint style="info" %}
-**Note**:
+DLP enforces the result on the archive as a whole. If any file inside the archive matches a data profile in a data-in-motion rule, DLP applies the rule action (**Block**, **Report**, or **Allow**) to the entire archive. DLP doesn't block or allow individual files inside the archive.
 
-Archive inspection is subject to standard file size constraints. The total archive size must remain within the maximum supported file size detailed in the [Agent limitations](..#agent-limitations).
-{% endhint %}
+### Password-protected archives <a href="#password-protected-archives" id="password-protected-archives"></a>
 
-#### **Partial classification**
-
-Archives support partial classification. If DLP cannot fully scan an archive, for example, if the inspection times out, it will still enforce data-in-motion rules based on the contents it successfully classified.
-
-* If a match is found in the scanned portion, DLP applies the matched main action.
-* If no rule matches the scanned contents, DLP applies the default action defined in your endpoint DLP settings.
-* If the archive is password-protected, it can still match data profiles that use the password-protected filter.
+To control password-protected archives, add the password-protected filter to a data profile and use the data profile in a data-in-motion rule. DLP applies the rule action to any password-protected archive that matches.

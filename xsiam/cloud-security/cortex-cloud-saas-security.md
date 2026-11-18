@@ -12,8 +12,12 @@ tags:
 
 Modern security teams have to contend with the difficult task of managing the proliferation of both sanctioned and unsanctioned Software-as-a-Service (SaaS) applications, while ensuring consistent cloud compliance and mitigating risks to critical information and users.
 
-SaaS Security helps you identify the SaaS apps and AI agents currently deployed in your cloud environment, manage their configuration, review access permissions, while ensuring regulatory compliance.\
-\
+SaaS Security helps you identify the SaaS apps and AI agents currently deployed in your cloud environment, manage their configuration, review access permissions, while ensuring regulatory compliance.
+
+{% hint style="info" %}
+SaaS Security is not currently supported for use in the FedRamp environments of connected applications.&#x20;
+{% endhint %}
+
 SaaS Security offers a robust framework that:
 
 * Delivers full visibility into security misconfigurations and ensures continuous hardening of the SaaS environment.

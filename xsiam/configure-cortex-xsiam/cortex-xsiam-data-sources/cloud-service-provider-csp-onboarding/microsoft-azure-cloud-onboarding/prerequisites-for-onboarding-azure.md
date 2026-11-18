@@ -33,7 +33,7 @@ If you are configuring custom (user-defined) audit log collection using an exist
 
 ## Required Azure permissions for Cortex XSIAM onboarding
 
-This section lists all Azure permissions required for Cortex XSIAM onboarding using custom roles (least-privilege). It covers both the Terraform (TF) and ARM (onboard.sh) provisioning methods. The specific permissions required depend on your target scope (subscription, management group, or tenant) and whether audit log collection is enabled.
+This section lists all Azure permissions required for Cortex XSIAM onboarding using custom roles (least-privilege). It covers both the Terraform (TF) and ARM (onboard.sh) provisioning methods. The specific permissions required depend on your target scope (subscription, management group, or tenant) and whether Agentless Disk Scanning (ADS) or audit log collection is enabled.
 
 ### Global permission prerequisites for creating service principal
 
@@ -43,7 +43,27 @@ When onboarding an Azure tenant to Cortex XSIAM, the onboarding wizard automatic
 
 Find your target scope below to see the required roles you need to assign or create.
 
-<table data-header-hidden><thead><tr><th width="135.3125"></th><th></th><th></th></tr></thead><tbody><tr><td>Onboarding scope</td><td>Base permissions required</td><td>Additional permissions required if audit log collection is enabled</td></tr><tr><td>Subscription</td><td>Create the <a href="#basic-subscription-custom-role-permissions">Basic Subscription</a> custom role (using the permissions listed below) and assign it at the target subscription.</td><td>Create the <a href="#audit-log-collection-custom-role-permissions">Audit Log Collection</a> custom role (using the permissions listed below) and assign it at the target subscription.</td></tr><tr><td>Management group</td><td><ol><li>Assign the <a href="#basic-subscription-custom-role-permissions">Basic Subscription</a> role. Create a custom <a href="#basic-management-group-custom-role-permissions">Basic Management Group</a> role (using the permissions listed below) and assign it at the target management group.</li><li>Assign the built-in <strong>Privileged Role Administrator</strong> Entra ID role and the <strong>Cloud Application Administrator</strong> Entra ID role or higher. The Cloud Application Administrator role is required only if the Cortex service principal does not already exist in your tenant.</li></ol></td><td>Create the <a href="#audit-log-collection-custom-role-permissions">Audit Log Collection</a> custom role (using the permissions listed below) and assign it at the target management group.</td></tr><tr><td>Tenant</td><td><ol><li>Assign the <a href="#basic-subscription-custom-role-permissions">Basic Subscription</a> role. Create a custom <a href="#basic-management-group-custom-role-permissions">Basic Management Group</a> role (using the permissions listed below) and assign it at the root management group.</li><li>Assign the built-in <strong>Privileged Role Administrator</strong> Entra ID role and the <strong>Cloud Application Administrator</strong> Entra ID role or higher. The Cloud Application Administrator role is required only if the Cortex service principal does not already exist in your tenant.</li></ol></td><td><ul><li>Create the <a href="#audit-log-collection-custom-role-permissions">Audit Log Collection</a> custom role (using the permissions listed below) and assign it at the target management group.</li><li>Assign the built-in <strong>Security Admin</strong> Entra ID role (required for updating/destroying diagnostic settings).</li></ul></td></tr></tbody></table>
+**Subscription**
+
+* **Base permissions required:** Create the [Basic Subscription](#basic-subscription-custom-role-permissions) custom role (using the permissions listed below) and assign it at the target subscription.
+* **Additional permissions required if Agentless Disk Scanning (ADS) is enabled:** Create the [Agentless Disk Scanning (ADS)](#agentless-disk-scanning-ads-custom-role-permissions) custom role (using the permissions listed below) and assign it at the target subscription.
+* **Additional permissions required if audit log collection is enabled:** Create the [Audit Log Collection](#audit-log-collection-custom-role-permissions) custom role (using the permissions listed below) and assign it at the target subscription.
+
+**Management group**
+
+* **Base permissions required:**
+  1. Assign the [Basic Subscription](#basic-subscription-custom-role-permissions) role. Create a custom [Basic Management Group](#basic-management-group-custom-role-permissions) role (using the permissions listed below) and assign it at the target management group.
+  2. Assign the built-in **Privileged Role Administrator** Entra ID role and the **Cloud Application Administrator** Entra ID role or higher. The Cloud Application Administrator role is required only if the Cortex service principal does not already exist in your tenant.
+* **Additional permissions required if audit log collection is enabled:** Create the [Audit Log Collection](#audit-log-collection-custom-role-permissions) custom role (using the permissions listed below) and assign it at the target management group.
+
+**Tenant**
+
+* **Base permissions required:**
+  1. Assign the [Basic Subscription](#basic-subscription-custom-role-permissions) role. Create a custom [Basic Management Group](#basic-management-group-custom-role-permissions) role (using the permissions listed below) and assign it at the root management group.
+  2. Assign the built-in **Privileged Role Administrator** Entra ID role and the **Cloud Application Administrator** Entra ID role or higher. The Cloud Application Administrator role is required only if the Cortex service principal does not already exist in your tenant.
+* **Additional permissions required if audit log collection is enabled:**
+  * Create the [Audit Log Collection](#audit-log-collection-custom-role-permissions) custom role (using the permissions listed below) and assign it at the target management group.
+  * Assign the built-in **Security Admin** Entra ID role (required for updating/destroying diagnostic settings).
 
 #### Basic Subscription custom role permissions
 
@@ -94,6 +114,7 @@ Microsoft.Authorization/policyAssignments/write
 Microsoft.Authorization/policyDefinitions/delete
 Microsoft.Authorization/policyDefinitions/read
 Microsoft.Authorization/policyDefinitions/write
+Microsoft.Compute/galleries/delete
 Microsoft.Compute/galleries/write
 Microsoft.Compute/galleries/read
 Microsoft.Resources/deploymentStacks/validate/action
@@ -106,6 +127,17 @@ Microsoft.Resources/deploymentStacksWhatIfResults/read
 Microsoft.Resources/deploymentStacksWhatIfResults/write
 Microsoft.Resources/deploymentStacksWhatIfResults/delete
 Microsoft.Resources/deploymentStacksWhatIfResults/whatIf/action
+
+```
+
+#### Agentless Disk Scanning (ADS) custom role permissions
+
+These permissions must be included in a custom Azure role assigned at the target subscription. Assign this role in addition to the Basic Subscription role when you onboard a subscription with Agentless Disk Scanning (ADS) enabled. The onboarding template uses these permissions to create and manage the Azure Compute Gallery that ADS uses.
+
+```
+Microsoft.Compute/galleries/write
+Microsoft.Compute/galleries/read
+Microsoft.Compute/galleries/delete
 
 ```
 

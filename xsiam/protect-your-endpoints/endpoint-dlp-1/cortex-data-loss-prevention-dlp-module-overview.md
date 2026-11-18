@@ -19,7 +19,7 @@ tags:
 
 The Cortex Data Loss Prevention (DLP) module provides a unified, flexible solution for preventing the exfiltration of sensitive data. It continuously enforces policies on endpoints (even offline) across web, local application, USB, and file share channels, protecting both on-premises and cloud environments.
 
-After endpoint DLP is enabled, the DLP module is downloaded to all eligible endpoints.
+The DLP module is active only on endpoints that have the Endpoint DLP add-on and an enabled DLP rule assigned.
 
 This capability proactively safeguards sensitive information. Future enhancements will include data-at-rest discovery, adaptive policies, and broader channel support.
 
@@ -77,20 +77,19 @@ The DLP module includes the following capabilities, which extend how DLP inspect
 <summary><strong>Agent limitations</strong></summary>
 
 * Supported operating systems: Windows and macOS. Windows Server is supported from Cortex agent 9.1.
-* The DLP module is downloaded only to endpoints that have active DLP rules.
 * Installation package size: 80 MB to 110 MB.
 * USB channel on Windows:
   * Before Windows 11 version 22H2, DLP tracks only files copied to USB drives through File Explorer, Command Prompt, PowerShell, robocopy, or xcopy.
   * On Windows 11 version 22H2 and later, DLP tracks files copied by any application that uses the Windows copy API. Third-party copy applications aren't supported.
-* File share channel: Requires Cortex agent 9.4 and later. A data-in-motion rule applies to network file shares. You can't limit the rule to specific shares or exclude approved shares.
+* File share channel:&#x20;
+  * Requires Cortex agent 9.4 and later. A data-in-motion rule applies to network file shares. You can't limit the rule to specific shares or exclude approved shares.
   * Limitation on macOS: File Share requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
 * Email: DLP inspects the content of both local Microsoft email clients and web-based email, but it does not evaluate the recipient. For example, if a user sends financial information, DLP will block the email based solely on the restricted content, regardless of who the recipient is.
 * AI coding tools on macOS: DLP at the moment doesn't track the child/helper processes of Claude Code or Cursor. So if the file is not directly uploaded into these tools, it will not be inspected. A fix is planned for the upcoming release.
 * Supported file size: up to 300 MB.
 * Enhanced file retrieval that supports deleted or backup copies for **Block** and **Report** issues requires Cortex agent 9.4 and later. On earlier agent versions, you can retrieve only the current file on disk.
 * Archive file support: The system can scan up to 50 levels of nested archives.
-* True file-type detection:
-  * On Windows, content-based detection doesn't apply to files saved directly to a USB drive.
+* True file-type detection: On Windows, content-based detection doesn't apply to files saved directly to a USB drive.
 * Handwritten text: Detection of handwritten text, such as in screenshots uploaded to AI applications, isn't supported.
 * OCR: OCR doesn't run on images embedded in other files, such as Office documents.
 * Sensitivity Labels: Configuring Microsoft Office data integration is required to read specific labels. If left unconfigured, the system can only detect whether a label is present on a file, but cannot identify the specific label itself.

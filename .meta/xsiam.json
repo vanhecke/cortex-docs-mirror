@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2351,
+  "page_count": 2352,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -656,6 +656,12 @@
               ]
             }
           ]
+        },
+        {
+          "title": "Pair Cortex AES for existing Cortex XSIAM customers",
+          "path": "onboard-cortex-xsiam/pair-cortex-aes-for-existing-cortex-xsiam-customers",
+          "type": "document",
+          "children": []
         }
       ]
     },

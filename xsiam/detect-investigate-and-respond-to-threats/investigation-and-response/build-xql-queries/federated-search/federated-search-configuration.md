@@ -52,7 +52,7 @@ To define a new external dataset, go to **Settings → Configurations → Data M
    5. Type a name for your role and select Create Role.
 3. Configure the connection.
    1. In the Federated Search wizard, type the Role ARN from AWS.
-   2. Specify the bucket region. Supported regions are us-east-1, us-west-2, ap-northeast-2, ap-southeast-2, eu-west-1, eu-central-1.
+   2. Specify the bucket region. If you configure a bucket in a region different from your tenant’s location, the data will be transferred outside the bucket’s region. You must ensure this cross-region data transfer complies with your organization’s data residency and compliance requirements.
    3.  Click Generate to create a new Identity for this connection and copy the generated Identity.
 
        This is the identity provided by Cortex XSIAM to create a trust relationship with AWS.
@@ -176,9 +176,7 @@ When you create, delete, or update an external dataset, the action is recorded i
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> Copy the Directory (tenant) ID, the Application (client) ID, and the Object ID. You will use these in the connection step.</p></div>
 2. Configure the connection.
    1. In the Federated Search wizard, paste the following values from Azure: Directory ID, Application ID, Object ID.
-   2.  Specify the blob region. Federated Search supports only eastus2.
-
-       You can only configure regions that are in the multi-region of your tenant.
+   2. Specify the blob region. If you configure a blob  in a region different from your tenant’s location, the data will be transferred outside the blob’s region. You must ensure this cross-region data transfer complies with your organization’s data residency and compliance requirements.
    3.  Click Generate to create a new Identity for this connection and copy the generated Identity.
 
        This is the identity used to establish the trust with Azure Storage.

@@ -16,7 +16,7 @@ This guide describes how query performance works in Cortex XDR, and provides bes
 * [What affects query performance](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#what-affects-query-performance)
 * [Use the recommended stage order](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#use-the-recommended-stage-order)
 * [Reduce the data that a query reads](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#reduce-the-data-that-a-query-reads)
-* [Choose the right data source](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#choose-the-right-data-source)
+* [Select the right data source](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#choose-the-right-data-source)
 * [Optimize filters](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#optimize-filters)
 * [Optimize aggregations, joins, and deduplication](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#optimize-aggregations-joins-and-deduplication)
 * [Use functions efficiently](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#use-functions-efficiently)
@@ -45,45 +45,16 @@ Make optimization part of your query-writing process rather than a separate step
 
 #### What affects query performance <a href="#what-affects-query-performance" id="what-affects-query-performance"></a>
 
-The following factors determine how long a query runs and how many resources it consumes:
+The following factors determine how long a query runs and how many resources it consumes.
 
-FactorDescriptionWhat you control
-
-**Input data**
-
-The number of bytes the query reads from storage.
-
-Timeframe, selected fields, filters on partitioned and clustered fields.
-
-**Data movement**
-
-The data transferred between stages, for example during `join`, `comp`, `dedup`, and `sort`.
-
-Pre-aggregation, join order, avoiding unnecessary `dedup`.
-
-**Computation**
-
-The work required to evaluate functions and expressions.
-
-Function placement, regular expressions, repeated transformations.
-
-**Output**
-
-The amount of data the query writes and returns.
-
-`limit`, `fields`, `comp`.
-
-**Capacity and concurrency**
-
-The available resources and the number of queries running at the same time.
-
-Widget refresh cadence, scheduled query timing, cancelling unused queries.
-
-**Query patterns**
-
-Whether the query follows XQL best practices.
-
-For example, using window functions instead of self-joins.
+| Factor                       | Description                                                                                  | What you control                                                           |
+| ---------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| **Input data**               | The number of bytes the query reads from storage.                                            | Timeframe, selected fields, filters on partitioned and clustered fields.   |
+| **Data movement**            | The data transferred between stages, for example during `join`, `comp`, `dedup`, and `sort`. | Pre-aggregation, join order, avoiding unnecessary `dedup`.                 |
+| **Computation**              | The work required to evaluate functions and expressions.                                     | Function placement, regular expressions, repeated transformations.         |
+| **Output**                   | The amount of data the query writes and returns.                                             | `limit`, `fields`, `comp`.                                                 |
+| **Capacity and concurrency** | The available resources and the number of queries running at the same time.                  | Widget refresh cadence, scheduled query timing, cancelling unused queries. |
+| **Query patterns**           | Whether the query follows XQL best practices.                                                | For example, using window functions instead of self-joins.                 |
 
 For example, a `join` stage that produces many more rows than it receives indicates an opportunity to filter earlier in the query.
 
@@ -91,67 +62,11 @@ For example, a `join` stage that produces many more rows than it receives indica
 
 XQL queries begin with a data source (a dataset, preset, or Cortex Data Model) followed by zero or more stages, each delimited by a pipe character (`|`). Each stage operates on the output of the previous stage, so placing data-reducing stages first reduces the work of every stage that follows.
 
-Use the following order as a general guideline:
+Use the following order as a general guideline.
 
-OrderStagePurpose
-
-1
-
-`config`
-
-Set query behavior, such as `timeframe`. `config` must be the first stage.
-
-2
-
-`dataset` / `preset` / `datamodel`
-
-Define the data source.
-
-3
-
-`filter`
-
-**Ask first.** Filter on raw field values that don't require functions to evaluate.
-
-4
-
-`fields`
-
-**Reduce fields.** Keep only the fields that subsequent stages or the results need.
-
-5
-
-`alter`
-
-**Structure data.** Extract, transform, and create fields.
-
-6
-
-`comp` / `windowcomp`
-
-**Compute.** Calculate aggregates or window statistics.
-
-7
-
-`filter`
-
-**Ask again.** Filter on values created by `alter` or `comp`.
-
-8
-
-`sort` / `limit`
-
-Order and bound the results.
-
-9
-
-`fields` / `view`
-
-**Present results.** Set the final field names and order, or display results graphically.
+<table data-search="false"><thead><tr><th width="120.9453125">Order</th><th>Stage</th><th>Purpose</th></tr></thead><tbody><tr><td>1</td><td><code>config</code></td><td>Set query behavior, such as <code>timeframe</code>. <code>config</code> must be the first stage.</td></tr><tr><td>2</td><td><code>dataset</code> / <code>preset</code> / <code>datamodel</code></td><td>Define the data source.</td></tr><tr><td>3</td><td><code>filter</code></td><td><strong>Ask first.</strong> Filter on raw field values that don't require functions to evaluate.</td></tr><tr><td>4</td><td><code>fields</code></td><td><strong>Reduce fields.</strong> Keep only the fields that subsequent stages or the results need.</td></tr><tr><td>5</td><td><code>alter</code></td><td><strong>Structure data.</strong> Extract, transform, and create fields.</td></tr><tr><td>6</td><td><code>comp</code> / <code>windowcomp</code></td><td><strong>Compute.</strong> Calculate aggregates or window statistics.</td></tr><tr><td>7</td><td><code>filter</code></td><td><strong>Ask again.</strong> Filter on values created by <code>alter</code> or <code>comp</code>.</td></tr><tr><td>8</td><td><code>sort</code> / <code>limit</code></td><td>Order and bound the results.</td></tr><tr><td>9</td><td><code>fields</code> / <code>view</code></td><td><strong>Present results.</strong> Set the final field names and order, or display results graphically.</td></tr></tbody></table>
 
 **Example**
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
 
 ```
 config timeframe = 7d
@@ -173,11 +88,9 @@ The amount of data a query reads is the most significant factor in its cost and 
 
 Data is partitioned by time. A smaller timeframe means fewer partitions are read.
 
-* Set the timeframe explicitly with `config timeframe`, or select **Relative time** and choose a short period, such as **Last 30 Minutes**, where possible.
+* Set the timeframe explicitly with `config timeframe`, or select **Relative time** and select a short period, such as **Last 30 Minutes**, where possible.
 * Avoid running exploratory queries over a default 24-hour or longer window when a shorter window answers the question.
 * Expand the timeframe only after you validate the query logic on a small window.
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
 
 ```
 config timeframe = 30m
@@ -197,9 +110,7 @@ This is the single most effective optimization. Storage is columnar, so fields t
 
 **Example**
 
-The following query returns Windows logon events (event ID 4624) and reads only five fields:
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
+The following query returns Windows logon events (event ID 4624) and reads only five fields.
 
 ```
 dataset = xdr_data
@@ -207,9 +118,7 @@ dataset = xdr_data
 | filter action_evtlog_event_id = 4624
 ```
 
-Exclude known fields during exploration:
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
+Exclude known fields during exploration.
 
 ```
 dataset = xdr_data
@@ -228,8 +137,6 @@ In addition to time partitioning, the `xdr_data` dataset is clustered on `event_
 * Always filter `xdr_data` on `event_type` when you know the event category.
 * When you investigate specific endpoints, filter on `agent_id`.
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 config timeframe = 1d
 | dataset = xdr_data
@@ -237,39 +144,23 @@ config timeframe = 1d
 | fields agent_hostname, action_process_image_name, action_process_image_command_line
 ```
 
-#### Choose the right data source <a href="#choose-the-right-data-source" id="choose-the-right-data-source"></a>
+#### Select the right data source <a href="#choose-the-right-data-source" id="choose-the-right-data-source"></a>
 
 **Prefer `xdr_data` with `event_type` filters over presets**
 
 Presets are predefined collections of `xdr_data` fields for specific activities, such as `network_story` and `authentication_story`. Presets are convenient, but they apply additional transformations, including deduplication, which increases processing time.
 
-ApproachCompute unit costSpeed
-
-Unoptimized query on `xdr_data`
-
-Highest
-
-Slow
-
-Query on a preset
-
-Typically about 50% lower than unoptimized `xdr_data`
-
-Usually no speed improvement
-
-Optimized query on `xdr_data` (early `fields` and `event_type` filter)
-
-Lowest
-
-Fastest
+| Approach                                                               | Compute unit cost                                     | Speed                        |
+| ---------------------------------------------------------------------- | ----------------------------------------------------- | ---------------------------- |
+| Unoptimized query on `xdr_data`                                        | Highest                                               | Slow                         |
+| Query on a preset                                                      | Typically about 50% lower than unoptimized `xdr_data` | Usually no speed improvement |
+| Optimized query on `xdr_data` (early `fields` and `event_type` filter) | Lowest                                                | Fastest                      |
 
 For speed-sensitive queries, such as widgets, query `xdr_data` directly with an `event_type` filter and an early `fields` stage. Optimizing a query on `xdr_data` is almost always less expensive than joining presets.
 
 **Example: Replace a preset with an optimized `xdr_data` query**
 
-Instead of `preset = authentication_story`, use:
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
+Instead of `preset = authentication_story`, use the following.
 
 ```
 dataset = xdr_data
@@ -287,8 +178,6 @@ The `search` stage performs free-text searches across one or more datasets. It's
 **Query the Cortex Data Model by dataset**
 
 When you use `datamodel`, specify the datasets mapped to the Cortex Data Model that you want to query. Cortex Data Model queries search only the specified mapped datasets.
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
 
 ```
 datamodel dataset = microsoft_windows_raw
@@ -314,8 +203,6 @@ Exact matches (`=`, `in`) are less expensive than substring matches (`contains`)
 
 Use `in` and `not in` instead of chaining multiple `or` or `and` conditions. Wildcards are supported in `in` lists for string values.
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
@@ -331,8 +218,6 @@ Empty strings are represented as `""`, and null fields are represented as `null`
 
 * Exclude null and empty values: `<field> != null and <field> != ""`
 * Include only null or empty values: `<field> = null or <field> = ""`
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
 
 ```
 config timeframe = 90d
@@ -359,8 +244,6 @@ A `join` combines the results of two queries and moves data between processing n
 
 **Example**
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 dataset = playbook_tasks
 | comp count() as task_count by task_playbook_id
@@ -375,9 +258,7 @@ dataset = playbook_tasks
 
 Joining a dataset to itself to compare each row with a group statistic duplicates data movement. Use `windowcomp` to calculate statistics over a window of rows without a join.
 
-The following example calculates each user's share of the total CPU time consumed by investigation queries, and a running (Pareto) total, without joining the dataset to itself:
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
+The following example calculates each user's share of the total CPU time consumed by investigation queries, and a running (Pareto) total, without joining the dataset to itself.
 
 ```
 dataset = xql_query_center_history
@@ -402,8 +283,6 @@ When your goal is to count unique values, use `comp count_distinct` instead.
 
 **Less efficient**
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
@@ -412,8 +291,6 @@ dataset = xdr_data
 ```
 
 **More efficient**
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
 
 ```
 dataset = xdr_data
@@ -442,8 +319,6 @@ Use `arraycreate`, `arrayfilter`, and `array_length` to work with lists of value
 
 The following example returns events that contain at least one tag:
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 config timeframe = 1d
 | dataset = sample_xql_raw
@@ -464,8 +339,6 @@ Use `array_any` and `array_all` to test whether any or all elements of an array 
 
 **Less efficient**
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 dataset = <dataset_name>
 | alter user_name = json_extract_scalar(raw_json, "$.user.name")
@@ -473,8 +346,6 @@ dataset = <dataset_name>
 ```
 
 **More efficient**
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
 
 ```
 dataset = <dataset_name>
@@ -493,21 +364,13 @@ dataset = <dataset_name>
 
 Add a `limit` stage to restrict the number of returned results, especially during development and after a `sort` stage. A smaller limit reduces the data the query writes and returns.
 
-The default result limit depends on how the query runs:
+The default result limit depends on how the query runs.
 
-Query typeDefault maximum results
-
-Basic dataset and Cortex Data Model queries with no stages except `fields`, and no `limit` stage
-
-1,000
-
-Widgets, correlation rules, XQL public API, saved queries, and scheduled queries
-
-Up to 1,000,000
-
-Legacy templates
-
-10,000
+| Query type                                                                                       | Default maximum results |
+| ------------------------------------------------------------------------------------------------ | ----------------------- |
+| Basic dataset and Cortex Data Model queries with no stages except `fields`, and no `limit` stage | 1,000                   |
+| Widgets, correlation rules, XQL public API, saved queries, and scheduled queries                 | Up to 1,000,000         |
+| Legacy templates                                                                                 | 10,000                  |
 
 **Split queries over very long timeframes**
 
@@ -542,8 +405,6 @@ XQL queries generated in the **Widget Library** don't appear in the **Query Cent
 
 **Example: Aggregated column chart**
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 config timeframe = 1d
 | dataset = xdr_data
@@ -557,9 +418,7 @@ config timeframe = 1d
 
 **Example: Time series chart**
 
-To display results over time, group events into time buckets with the `bin` stage, and then display them with `view`:
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
+To display results over time, group events into time buckets with the `bin` stage, and then display them with `view`.
 
 ```
 dataset = playbook_runs
@@ -582,8 +441,6 @@ Readable queries are easier to review, optimize, and reuse.
 * **Rename fields for clarity.** Use `as` in the `fields` and `comp` stages.
 * **Save reusable queries.** Save queries to the **Query Library**, and use the `call` stage to reuse saved queries in other queries.
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 // Purpose: Count PowerShell executions per host in the last 7 days
 config timeframe = 7d
@@ -604,7 +461,7 @@ dataset = xdr_data
 When you build a reusable query, building block, or detection, use the following approach:
 
 1. **Define the goal.** State the specific analytical or detection objective.
-2. **Identify the data source.** Choose the most relevant dataset or Cortex Data Model dataset. Avoid presets when their overhead isn't necessary.
+2. **Identify the data source.** Select the most relevant dataset or Cortex Data Model dataset. Avoid presets when their overhead isn't necessary.
 3. **Filter first.** Apply the most restrictive filters and set the smallest relevant timeframe with `config timeframe`.
 4. **Select fields early.** Immediately after the initial filters, keep only the fields that later stages and the results need.
 5. **Transform.** Use functions in `alter` stages to prepare the data. Prefer native functions over `join`.
@@ -625,8 +482,6 @@ The `xql_query_center_history` dataset contains the execution history of queries
 
 **Example: Find your most expensive queries**
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 dataset = xql_query_center_history
 | fields query_name, issuer, compute_units, execution_duration_secs, is_xql
@@ -640,8 +495,6 @@ dataset = xql_query_center_history
 
 The following query calculates the 99th percentile of compute units and duration in your environment. Use the results as thresholds to identify queries to optimize, and adjust them for your environment.
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 dataset = xql_query_center_history
 | fields compute_units, is_xql, execution_duration_secs
@@ -654,9 +507,7 @@ dataset = xql_query_center_history
 
 **Example: Identify queries with optimization opportunities**
 
-You can split the query text into stages to flag common issues. The following example identifies queries that use `dedup` in the first third of the query, where it's rarely necessary, and queries that select fields early:
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
+You can split the query text into stages to flag common issues. The following example identifies queries that use `dedup` in the first third of the query, where it's rarely necessary, and queries that select fields early.
 
 ```
 dataset = xql_query_center_history
@@ -677,27 +528,17 @@ dataset = xql_query_center_history
 
 **Track playbook and script performance**
 
-Use the following datasets to analyze playbook and script performance with XQL:
+Use the following datasets to analyze playbook and script performance with XQL.
 
-DatasetContents
-
-`playbook_tasks`
-
-Data about failed tasks and tasks that were retried.
-
-`playbook_runs`
-
-Data about playbook runs and statuses.
-
-`scripts_and_commands_metrics`
-
-Data about scripts and commands used in playbook tasks.
+| Dataset                        | Contents                                                |
+| ------------------------------ | ------------------------------------------------------- |
+| `playbook_tasks`               | Data about failed tasks and tasks that were retried.    |
+| `playbook_runs`                | Data about playbook runs and statuses.                  |
+| `scripts_and_commands_metrics` | Data about scripts and commands used in playbook tasks. |
 
 You can also use the **Troubleshooting Playbooks** dashboard to view playbook and task errors and average run times, and pivot to XQL for detailed analysis.
 
 **Example: Find playbooks with highly variable run times**
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
 
 ```
 dataset = playbook_runs
@@ -752,8 +593,6 @@ The following example applies the practices in this guide to a query that finds 
 
 The query reads all fields, scans the default timeframe, and uses a substring match on an unclustered field.
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 dataset = xdr_data
 | filter action_process_image_name contains "powershell"
@@ -762,8 +601,6 @@ dataset = xdr_data
 **Step 2: Set a timeframe and filter on a clustered field**
 
 Filtering on `event_type` and setting a short timeframe reduces the data scanned.
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
 
 ```
 config timeframe = 1d
@@ -775,8 +612,6 @@ config timeframe = 1d
 
 Filtering on `agent_id`, which is also a clustered field, with an `in` list further reduces the data scanned.
 
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
-
 ```
 config timeframe = 1d
 | dataset = xdr_data
@@ -787,8 +622,6 @@ config timeframe = 1d
 **Step 4: Select fields, aggregate, and limit**
 
 An early `fields` stage reduces the columns read, `comp` returns a small result set, and `limit` bounds the output.
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
 
 ```
 config timeframe = 1d
@@ -807,45 +640,11 @@ Compare the **Simulated Compute Units** and **Duration (SEC)** of each version i
 
 XQL isn't SQL, Splunk SPL, or Microsoft KQL, although it shares some concepts. Use only supported XQL stages and functions. If you're familiar with other query languages, note the following:
 
-TaskHow to do it in XQL
-
-Arithmetic
-
-Use math functions instead of operators. For example, `1 + 3 * 3` is written as `add(1, multiply(3, 3))`.
-
-Conditional aggregation (for example, count if)
-
-Use `alter` with `if()` to set a conditional value, and then aggregate the new field with `comp`.
-
-Fill null values
-
-Use `coalesce()` or `if()` in an `alter` stage, or the `replacenull` stage.
-
-Nested JSON fields
-
-Use JSON functions or the `->` syntactic sugar in an `alter` stage.
-
-Time series charts
-
-Use the `bin` stage to group events into time buckets, and the `view` stage to display the chart.
-
-Expand arrays into rows
-
-Use the `arrayexpand` stage.
-
-Percentiles
-
-Use `approx_quantiles` in a `comp` stage.
-
-Reusable query logic
-
-Save queries to the **Query Library** and reuse them with the `call` stage.
+<table data-search="false"><thead><tr><th>Task</th><th>How to do it in XQL</th></tr></thead><tbody><tr><td>Arithmetic</td><td>Use math functions instead of operators. For example, <code>1 + 3 * 3</code> is written as <code>add(1, multiply(3, 3))</code>.</td></tr><tr><td>Conditional aggregation (for example, count if)</td><td>Use <code>alter</code> with <code>if()</code> to set a conditional value, and then aggregate the new field with <code>comp</code>.</td></tr><tr><td>Fill null values</td><td>Use <code>coalesce()</code> or <code>if()</code> in an <code>alter</code> stage, or the <code>replacenull</code> stage.</td></tr><tr><td>Nested JSON fields</td><td>Use JSON functions or the <code>-></code> syntactic sugar in an <code>alter</code> stage.</td></tr><tr><td>Time series charts</td><td>Use the <code>bin</code> stage to group events into time buckets, and the <code>view</code> stage to display the chart.</td></tr><tr><td>Expand arrays into rows</td><td>Use the <code>arrayexpand</code> stage.</td></tr><tr><td>Percentiles</td><td>Use <code>approx_quantiles</code> in a <code>comp</code> stage.</td></tr><tr><td>Reusable query logic</td><td>Save queries to the Query Library and reuse them with the <code>call</code> stage.</td></tr></tbody></table>
 
 **Example: Conditional aggregation**
 
-The following example counts completed and waiting playbook runs in a single `comp` stage by aggregating `if()` expressions:
-
-<a class="button secondary">Ask</a><a class="button secondary">Copy</a>
+The following example counts completed and waiting playbook runs in a single `comp` stage by aggregating `if()` expressions.
 
 ```
 dataset = playbook_runs
