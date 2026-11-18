@@ -1,0 +1,214 @@
+{
+  "date": "2026-11-17",
+  "sha": "515054d5395254809d8793372200f6a67f6798b1",
+  "committed_at": "2026-11-17T23:34:20+02:00",
+  "packs": [
+    {
+      "name": "AnsibleMicrosoftWindows",
+      "insertions": 1,
+      "deletions": 0
+    },
+    {
+      "name": "Base",
+      "insertions": 12,
+      "deletions": 12
+    },
+    {
+      "name": "Censys",
+      "insertions": 1,
+      "deletions": 1
+    },
+    {
+      "name": "CiscoWSA",
+      "insertions": 2,
+      "deletions": 1
+    },
+    {
+      "name": "CloudIncidentResponse",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 2,
+      "deletions": 2
+    },
+    {
+      "name": "CommunityCommonScripts",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "DatadogCloudSIEM",
+      "insertions": 1,
+      "deletions": 1
+    },
+    {
+      "name": "DataminrPulse",
+      "insertions": 1440,
+      "deletions": 43
+    },
+    {
+      "name": "DelineaSS",
+      "insertions": 1396,
+      "deletions": 1396
+    },
+    {
+      "name": "GCP",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "Gamma",
+      "insertions": 2,
+      "deletions": 1
+    },
+    {
+      "name": "GenericAPIEventCollector",
+      "insertions": 1,
+      "deletions": 1
+    },
+    {
+      "name": "IBMResilientSystems",
+      "insertions": 9,
+      "deletions": 3
+    },
+    {
+      "name": "IronPort",
+      "insertions": 12,
+      "deletions": 12
+    },
+    {
+      "name": "Koi",
+      "insertions": 2,
+      "deletions": 2
+    },
+    {
+      "name": "Microsoft365Defender",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnPremise",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 1,
+      "deletions": 1
+    },
+    {
+      "name": "NVIDIA_OpenShell",
+      "insertions": 2418,
+      "deletions": 0
+    },
+    {
+      "name": "Office365AndAzureAuditLog",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OktaASA",
+      "insertions": 1,
+      "deletions": 1
+    },
+    {
+      "name": "PhishLabs",
+      "insertions": 10,
+      "deletions": 4
+    },
+    {
+      "name": "RubrikPolaris",
+      "insertions": 6,
+      "deletions": 6
+    },
+    {
+      "name": "SentinelOne",
+      "insertions": 1089,
+      "deletions": 1
+    },
+    {
+      "name": "Sepio",
+      "insertions": 11,
+      "deletions": 5
+    },
+    {
+      "name": "Tenable_io",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Uptycs",
+      "insertions": 14,
+      "deletions": 7
+    },
+    {
+      "name": "Whois",
+      "insertions": 2,
+      "deletions": 2
+    },
+    {
+      "name": "XSOARLabUpdates",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Zscaler",
+      "insertions": 1,
+      "deletions": 1
+    },
+    {
+      "name": "iZOOlogic",
+      "insertions": 1,
+      "deletions": 1
+    },
+    {
+      "name": "rasterize",
+      "insertions": 122,
+      "deletions": 4
+    }
+  ],
+  "commits": [
+    {
+      "sha": "b98dac09bfd53b72e890d8ef489053c1c27e8822",
+      "subject": "DataminrPulse Release 2.1.0 (#46344)"
+    },
+    {
+      "sha": "5e82ebf207b4243626f857df7e78e6dfd2d23817",
+      "subject": "Auto Updated Docker PR from 2026-11-16 GitLab Pipeline ID 14809220 (#46628)"
+    },
+    {
+      "sha": "54f9b552bdc5a721327dac4c8f1610352ce8431a",
+      "subject": "Fix a GCP connectivity_test error for cloudfunctions v1 (#46622)"
+    },
+    {
+      "sha": "aaddce6e5f6b6957d684f7c986c01662aee24852",
+      "subject": "[AUD Isolation] MicrosoftExchangeOnPremise - from 2026-11-04 (#46479)"
+    },
+    {
+      "sha": "283a669e24c95ee75b1c47b7b409c4c4384058c5",
+      "subject": "Improve docs and tests files (#46583)"
+    },
+    {
+      "sha": "98f51bc3ca9b9a9a5d04eb593277afa08b90e7b5",
+      "subject": "Added firewall control rules commands (#46585)"
+    },
+    {
+      "sha": "486089b2d18e73bafe49cbe93a74aeb5ffe2fe71",
+      "subject": "Fix / XSUP-80780 / Rasterize stale Chrome record after Chrome crash (#46565)"
+    },
+    {
+      "sha": "b8d68fdb884560cc06e3dda5e94ddde32841e240",
+      "subject": "Add NVIDIA OpenShell pack (#46497) (#46626)"
+    },
+    {
+      "sha": "20e537a1a17b012ea2751d1d886483d34f8b637b",
+      "subject": "CIAC-19264: fix flaky Tenable_io retry test by comparing decompressed gzip bodies (#46631)"
+    },
+    {
+      "sha": "515054d5395254809d8793372200f6a67f6798b1",
+      "subject": "Auto Updated Docker PR from 2026-11-17 GitLab Pipeline ID 14858645 (#46645)"
+    }
+  ]
+}
