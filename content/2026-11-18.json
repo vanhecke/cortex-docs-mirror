@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-18",
+  "sha": "7374e333dee4d925072c903552a5a11d584f7abf",
+  "committed_at": "2026-11-18T23:19:02+02:00",
+  "packs": [
+    {
+      "name": "Cribl",
+      "insertions": 20,
+      "deletions": 23
+    },
+    {
+      "name": "DeHashed",
+      "insertions": 14,
+      "deletions": 11
+    },
+    {
+      "name": "Forcepoint",
+      "insertions": 215,
+      "deletions": 5
+    },
+    {
+      "name": "HelloWorld",
+      "insertions": 24,
+      "deletions": 18
+    },
+    {
+      "name": "MagnetForensics",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "NvidiaOpenshell",
+      "insertions": 310,
+      "deletions": 310
+    },
+    {
+      "name": "Phishing",
+      "insertions": 123,
+      "deletions": 17
+    }
+  ],
+  "commits": [
+    {
+      "sha": "89742e96738d2b3ba2a706693b2e68e9a0a32804",
+      "subject": "[CRTX-295143] NVIDIA OpenShell Modeling Rule (#46579)"
+    },
+    {
+      "sha": "5b7fd891417a77a0be629d05493f500dc448b8ba",
+      "subject": "Migration to Pydantic V2 (#46586)"
+    },
+    {
+      "sha": "7c8bf047ca79353ef90b5f8484bb4244324ce107",
+      "subject": "Fix / CRTX-298866 / Forcepoint: improved value argument validation in FPSetRule and FPDelete (#46634)"
+    },
+    {
+      "sha": "61ef0452208b54a5f9cc95a1d131b94c0b88c695",
+      "subject": "Revert \"[CRTX-295143] NVIDIA OpenShell Modeling Rule (#46579)\" (#46655)"
+    },
+    {
+      "sha": "7374e333dee4d925072c903552a5a11d584f7abf",
+      "subject": "XSUP-79806: FindDuplicateEmailIncidents - clarify email args and guard against values (#46407)"
+    }
+  ]
+}
