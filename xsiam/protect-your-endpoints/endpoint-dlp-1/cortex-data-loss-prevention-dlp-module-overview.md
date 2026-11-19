@@ -81,7 +81,7 @@ The DLP module includes the following capabilities, which extend how DLP inspect
 * USB channel on Windows:
   * Before Windows 11 version 22H2, DLP tracks only files copied to USB drives through File Explorer, Command Prompt, PowerShell, robocopy, or xcopy.
   * On Windows 11 version 22H2 and later, DLP tracks files copied by any application that uses the Windows copy API. Third-party copy applications aren't supported.
-* File share channel:&#x20;
+* File share channel:
   * Requires Cortex agent 9.4 and later. A data-in-motion rule applies to network file shares. You can't limit the rule to specific shares or exclude approved shares.
   * Limitation on macOS: File Share requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
 * Email: DLP inspects the content of both local Microsoft email clients and web-based email, but it does not evaluate the recipient. For example, if a user sends financial information, DLP will block the email based solely on the restricted content, regardless of who the recipient is.

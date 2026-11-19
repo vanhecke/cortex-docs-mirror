@@ -26,7 +26,7 @@ Cortex compliance workflow for evaluating your overall compliance posture for va
 
 The following steps describe the flow for evaluating asset compliance.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FxfPr7C6evOYUK2qQo6BF%2Fcompliance-flow.png?alt=media&#x26;token=4d5ec18a-b542-46e0-ba8d-f1cf8605df7e" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-636e6d518041fb6274597fb802cb60680d06c741%2Fcompliance-flow%20(1).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 | Step                                             | See more                                                                                                                                                                      |
 | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

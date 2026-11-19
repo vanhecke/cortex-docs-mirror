@@ -12,7 +12,7 @@ The Cloud Consumption Dashboard provides centralized visibility, historical trac
 
 You can use this dashboard to verify that your cloud workload counts align with your purchased license capacity, to identify which cloud accounts or asset types are driving consumption, and to spot usage trends before they lead to overages.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F1S875dT0wB0cviHzqHBe%2Fimage.png?alt=media&#x26;token=89c09424-79e0-44d1-8890-9690ff444b89" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-45ef84d7366b05d4b5d2ba34b61935087202c095%2Fimage%20(24).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 ### Prerequisites
 

@@ -63,8 +63,8 @@ When creating a cloud security policy, make sure it fulfills the requirements li
 3. On the **Details** page, provide Policy Name, Description, and Labels (optional).
 4. Click **Next**.
 5. (Important) On the **Rules** page, select **All Matching Filter Criteria**. Next, select “Compliance Standards”, “Contains”, and then select your custom compliance standard. This ensures that all the cloud security rules from your custom compliance standard are attached to the cloud security policy.\
-   ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FZi1nHXO4WFC2xxJ6WGle%2Fimage.png?alt=media\&token=7112a4aa-4f9e-40e2-8468-13a311651f27)
+   ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-eab1d24c267e8105789282325d2dd445e92d5870%2Fimage%20\(11\).png?alt=media)
 6. Click **Next**.
 7. (Important) On the **Scope** page, select **From Asset Groups** and then select the asset group used for the assessment profile:\
-   ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FzHogUHwPOLnUpdnN0Jaw%2Fimage.png?alt=media\&token=b8a69d81-6399-496c-830a-2ce152e55f6c)
+   ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d102a7a5fcc887f2ede31a713aec609945dca251%2Fimage%20\(12\).png?alt=media)
 8. Click **Done** to save the policy.

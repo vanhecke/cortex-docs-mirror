@@ -24,7 +24,7 @@ Contributions can be either officially supported (by Palo Alto Networks or a Tec
 If you contribute content that integrates with one of Palo Alto Networks' products, we require the pack to be supported by Cortex XSIAM. Due to this support requirement, in some cases we may adopt your pack and push it into the Cortex XSIAM development pipeline to be released as Cortex XSIAM supported.
 {% endhint %}
 
-For more information about the different support levels, see the [support types](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/) documentation.
+For more information about the different support levels, see the [support types](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/AEIjuYE3RXcIfmuQnBbm/) documentation.
 
 ### How to Contribute
 

@@ -54,7 +54,7 @@ In the **Agentic Assistant** pane, start a conversation with the Automation Engi
 ### Tip
 
 * To open multiple playbooks at the same time, edit the first playbook and then click **New** next to the playbook name to create a new tab. You can either create a new playbook, or add an existing one.
-* You can view recently modified or deleted playbooks by clicking version history for all playbooks ![versionhistory.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-695013593e8557789bffe0ad41eddd7c47d61ba0%2F3241a048e028b41e16e670e937251d1e832e98edeabd915cc389cb6163d20e20.png?alt=media).
+* You can view recently modified or deleted playbooks by clicking version history for all playbooks ![versionhistory.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-695013593e8557789bffe0ad41eddd7c47d61ba0%2F3241a048e028b41e16e670e937251d1e832e98edeabd915cc389cb6163d20e20.png?alt=media\&token=a5f4c1ba-5e04-4f8f-8412-54779d83e706).
 {% endhint %}
 
 ### Create a playbook in Cortex XSIAM

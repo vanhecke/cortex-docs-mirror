@@ -8,7 +8,7 @@ tags:
 
 A Dataset is a collection of unseen, raw data, used by SaaS Agents to generate predictions, classifications, or recommendations. The Datasets view within the SaaS Security module (**Modules > SaaS Security > Asset Inventory > Datasets**) provides an aggregated overview and granular table of Cloud Datasets as well as datasets ingested, generated, or utilized by connected SaaS applications and AI agents.
 
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F4lNDIitKkLLLQiikPSQ6%2Funknown.png?alt=media&#x26;token=c3bd45c0-eae2-419b-b32a-c0eaa04bd2b7" alt="" height="361" width="624">
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d02c1c03d71c4302b3d15ba2ba60a31055825715%2Funknown%20(7).png?alt=media" alt="" height="361" width="624">
 
 The top section contains three analytical widgets summarizing the current security and provider posture of the dataset inventory. Widgets include:
 

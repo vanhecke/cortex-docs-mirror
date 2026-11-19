@@ -153,5 +153,5 @@ config timeframe = 1d
 
 ## Related articles
 
-* **Stages**: [`bin`](broken-reference), [`comp`](comp), [`config`](config)
+* **Stages**: [`bin`](bin), [`comp`](comp), [`config`](config)
 * **Functions**: [`count`](../functions/count_with_windowcomp_stage), [`sum`](../functions/sum_with_comp_stage)

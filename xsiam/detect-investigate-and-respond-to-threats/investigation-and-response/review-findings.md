@@ -16,7 +16,7 @@ Click on a finding from any location in the UI to open the findings card. To vie
 
 <summary>Show me more</summary>
 
-![Findings.gif](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-1474019cb5765e3a904d682ef9415d7c690c6766%2Fe6fcd8a6704cee0bb26294e67a2688d47197a85e16040e7c99e024c6cd2c7813.gif?alt=media)
+![Findings.gif](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-1474019cb5765e3a904d682ef9415d7c690c6766%2Fe6fcd8a6704cee0bb26294e67a2688d47197a85e16040e7c99e024c6cd2c7813.gif?alt=media\&token=c1c62b02-d238-4056-a1b4-c2d444995a2b)
 
 </details>
 

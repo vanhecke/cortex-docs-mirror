@@ -16,7 +16,7 @@ The Unified Human Identities (UHI) feature addresses identity fragmentation by a
 
 UHI functions as a central source of truth to provide a view of an individual's total effective access and security posture across the enterprise.
 
-![UHI\_infographic\_6.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FhBh8P9sAZowVcX7f2hCs%2F0f48043bc7dd08fb6c07e9db709e7fc9c4484a2588151454b6c2e434296201d1.png?alt=media\&token=7e1fb8b8-3903-4926-b38c-595fdfbcedc7)
+![UHI\_infographic\_6.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-905a79a10d73bb0bec7b19f114e5d0fb1a4b7b67%2F0f48043bc7dd08fb6c07e9db709e7fc9c4484a2588151454b6c2e434296201d1.png?alt=media)
 
 **Product availability**
 

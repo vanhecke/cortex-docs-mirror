@@ -82,7 +82,7 @@ The following table details the supported functions in Splunk that can be conver
 1. Select **Investigation & Response** → **Search** → **Query Builder** → **XQL**.
 2. Toggle to **Translate to XQL**, where both a **SPL query** field and **XQL query** field are displayed.
 3. Add your Splunk query to the **SPL query** field.
-4.  Click the arrow (<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-71323bbde54be11af6b419e0c345f2d01f50d2f5%2F49c8fc73157209b7a766a070aef61257efb9b7d6ddc22957f2c8ae2c8e9084a2.png?alt=media" alt="translate-to-spl-arrow.png" data-size="line">).
+4.  Click the arrow (<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-71323bbde54be11af6b419e0c345f2d01f50d2f5%2F49c8fc73157209b7a766a070aef61257efb9b7d6ddc22957f2c8ae2c8e9084a2.png?alt=media&#x26;token=bb4e629b-3b26-4764-86f6-b9e76c9cd6b1" alt="translate-to-spl-arrow.png" data-size="line">).
 
     The **XQL query** field displays the equivalent Splunk query using the XQL syntax.
 

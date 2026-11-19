@@ -62,7 +62,7 @@ From the **Live Terminal** you can monitor processes running on the endpoint. Th
 
 1.  From the Live Terminal session, open the **Task Manager** to navigate the active processes on the endpoint.
 
-    You can toggle between a sorted list of processes and the default process tree view (![tree-view.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-95a5ebc0ad109a0c5bbaf152ab566f5465186561%2F5c0b32ee028045968a3299e86224af841efc1478b0b611d92bea24f8c3cffd55.png?alt=media)). You can also export the list of processes and process details to a comma-separated values file. If the process is known as malware, the row displays a red indicator and identifies the file using a malware attribute.
+    You can toggle between a sorted list of processes and the default process tree view (![tree-view.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-95a5ebc0ad109a0c5bbaf152ab566f5465186561%2F5c0b32ee028045968a3299e86224af841efc1478b0b611d92bea24f8c3cffd55.png?alt=media\&token=21866791-a194-4690-aef9-2a335d12eeb1)). You can also export the list of processes and process details to a comma-separated values file. If the process is known as malware, the row displays a red indicator and identifies the file using a malware attribute.
 2. Right-click the process to take the following actions:
    * **Terminate process:** Terminate the process or the entire process tree.
    * **Suspend process:** To stop an attack while investigating the cause, you can suspend a process or process tree without killing it entirely.

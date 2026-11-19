@@ -29,17 +29,17 @@ After Cortex XSIAM creates the dataset, you can search your GKE logs using XQL S
     b. Open the YAML file in your preferred text editor.
 
     c. Remove the `cloud.id` and `cloud.auth` lines.\
-    <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FwIGGANV6Pb9U7EXVbTOk%2Fimage.png?alt=media&#x26;token=31da9c6a-8e43-4d72-9b20-52a3baf535da" alt="" data-size="original">
+    <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-9b622bb51f500765491e417a77688fea1f194820%2Fimage%20(17).png?alt=media" alt="" data-size="original">
 
     d. For the **`output.elasticsearch`** configuration, replace the **`hosts`**, **`username`**, and **`password`** with environment variable references for **`hosts`** and **`api_key`**, and add a field and value for **`compression_level`** and **`bulk_max_size`**.\
-    <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F4tquZyD0sVykLFtxQbDK%2Fimage.png?alt=media&#x26;token=57c38048-87c3-4c47-afc8-2066c838953d" alt="" data-size="original">
+    <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-23a4f649936ecdeb1a1de9b77aff6ebd0a645427%2Fimage%20(18).png?alt=media" alt="" data-size="original">
 
     e. In the **`DaemonSet`** configuration, locate the **`env`** configuration and replace **`ELASTIC_CLOUD_AUTH`**, **`ELASTIC_CLOUD_ID`**, **`ELASTICSEARCH_USERNAME`**, **`ELASTICSEARCH_PASSWORD`**, **`ELASTICSEARCH_HOST`**, **`ELASTICSEARCH_PORT`** and their relative values with the following.
 
     * **`ELASTICSEARCH_ENDPOINT`:** Specify the API URL for your Cortex XSIAM tenant. You can copy the URL from the Filebeat Collector instance you set up for GKE in the Cortex XSIAM management console (Settings → (ConfigurationsData CollectionCustom CollectorsCopy API URL`https://api-tenant external URL:443/logs/v1/filebeat)`
     * **`ELASTICSEARCH_API_KEY`:** Specify the token key you recorded earlier during the configuration of your Filebeat Collector instance.
 
-After you configure these settings your configuration should look like the following image.![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FGZ3AvBTdzCe4R6amg4u1%2Fimage.png?alt=media\&token=b814f421-a517-4ee6-82d1-9bf82731b099)
+After you configure these settings your configuration should look like the following image.![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b2157db0985c1e126adec37e1652445565aa096c%2Fimage%20\(19\).png?alt=media)
 
 f. Save your changes.
 

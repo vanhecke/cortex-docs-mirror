@@ -10,7 +10,7 @@ tags:
 
 The **Compliance Overview Dashboard** is an out-of-the-box dashboard that presents a centralized view of your organization's compliance performance against industry standards and your own internal security frameworks.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FQlELXdRxQXuLSW4wi1dZ%2Fimage.png?alt=media&#x26;token=d8994fb7-7759-4978-8a0e-5a6aa296a273" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5e04077c0f85d242c9617e8305e59fc33abcb689%2Fimage%20(10).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 The Compliance Overview Dashboard provides an immediate and clear visual representation of the organization’s overall compliance posture. By integrating a comparative view, the dashboard allows you to evaluate performance across the monitored environment against assessed compliance standards.
 

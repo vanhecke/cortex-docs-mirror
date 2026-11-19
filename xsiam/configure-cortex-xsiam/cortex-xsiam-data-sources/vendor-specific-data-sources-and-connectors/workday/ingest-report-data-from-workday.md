@@ -66,7 +66,7 @@ Configure Cortex XSIAM to receive report data from Workday:
        * **Authorized Users:** Select the designated Integration System User that you created for accessing the custom report.
 
        g. Ensure that the following Web Services Options settings in the Advanced tab are configured. Here is an example of the configured settings, where the Web Service API Version and Namespace are automatically populated and dependent on your report.\
-       ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F2fkvVbmuSZM3efJXquYv%2Fimage.png?alt=media\&token=53683da4-78f2-4a58-a5d3-f3898174e2c9)
+       ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4cec404ac350071ef978cb76e86c2a48523ce281%2Fimage%20\(16\).png?alt=media)
 
        h. (Optional) Test the report to ensure all the fields are populated.\
        \

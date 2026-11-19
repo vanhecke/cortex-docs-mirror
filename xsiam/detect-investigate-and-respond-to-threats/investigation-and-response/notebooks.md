@@ -34,7 +34,7 @@ Based on your security analysis and data volume requirements, you may need to in
 
 PyGWalker is a Python library that allows you to turn a Pandas DataFrame into an interactive, Tableau-like user interface for visual data exploration, all within the Jupyter environment. A threat hunter can quickly drag and drop variables (like user\_name, source\_ip, event\_type) to visually identify anomalies, spikes, or patterns in large volumes of log data without writing dozens of complex visualization scripts.
 
-![notebook\_pyg.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0adc946f8221dca12ced8d03c37150575c0c585f%2F14da7264cd043f38a29c10e3ac0898579b39c0b0f9388d12483825de9a7a7b9d.png?alt=media)
+![notebook\_pyg.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0adc946f8221dca12ced8d03c37150575c0c585f%2F14da7264cd043f38a29c10e3ac0898579b39c0b0f9388d12483825de9a7a7b9d.png?alt=media\&token=3b880c60-ff29-427c-a6bf-d36d4cd66bfc)
 
 ### Set up the Jupyter Notebook in Cortex XSIAM
 

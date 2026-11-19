@@ -70,7 +70,7 @@ Access to the `asset_groups` dataset is managed through **Dataset Access Managem
 **Scoping Behaviors**
 
 * Access to cases and issues is determined by a combination of Assets, Endpoints, and Domains. Access is granted if the domain is in scope and either an associated asset OR endpoint agent is in scope. Below is a visual representation of the access logic.\
-  <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FZscYS4HpG6YFtRN6v5SQ%2Fimage.png?alt=media&#x26;token=e4b0f45c-cd25-44d0-a2b5-4761971fd579" alt="" data-size="original">
+  <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-327c495f3aaa4fbc3771c353b83237b1738a1666%2Fimage%20(36).png?alt=media" alt="" data-size="original">
 * If only a subset of affected assets, endpoints, or issue domains are within a user's scope, the user can still view the full list of all items within a Case they have access to. While items outside of their scope remain visible in the list, the user cannot access further details or open the specific cards for those out-of-scope assets, endpoints, or issues.
 * Cases and Issues of deleted assets do not have affected assets and so are not affected by asset-led SBAC or Endpoints.
 * The behavior of cases and issues with affected endpoints depends on the **Endpoint Scoping mode**.

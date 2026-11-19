@@ -15,7 +15,7 @@ Modern security teams have to contend with the difficult task of managing the pr
 SaaS Security helps you identify the SaaS apps and AI agents currently deployed in your cloud environment, manage their configuration, review access permissions, while ensuring regulatory compliance.
 
 {% hint style="info" %}
-SaaS Security is not currently supported for use in the FedRamp environments of connected applications.&#x20;
+SaaS Security is not currently supported for use in the FedRamp environments of connected applications.
 {% endhint %}
 
 SaaS Security offers a robust framework that:
@@ -26,7 +26,7 @@ SaaS Security offers a robust framework that:
 * Restricts corporate application access to authorized individuals only.
 * Hardens AI agent deployments to mitigate risks like prompt injections and unauthorized data movement.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FQBxyJ8Mv26SYFS7mYKn6%2Fsaas-horizontal-2.gif?alt=media&#x26;token=1d805f79-2814-40b5-b7ca-d50aa82ad41d" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0c11b065f06121593a0cdde8214783b70ca4f995%2Fsaas-horizontal-2.gif?alt=media" alt=""><figcaption></figcaption></figure>
 
 \
 To deliver these outcomes, the platform utilizes the following components:

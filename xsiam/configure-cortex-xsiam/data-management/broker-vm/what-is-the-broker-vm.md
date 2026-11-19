@@ -17,8 +17,8 @@ Cortex XSIAM can leverage the Broker VM to run different services separately usi
 The Broker VM is a closed, hardened appliance. To maintain its security integrity and performance standards, third-party agents cannot be installed on the Broker VM.
 {% endhint %}
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FDMJ69TvQkb0J3PCYNUBN%2Fimage.png?alt=media&#x26;token=bd3c5206-25e6-43d6-b242-6dd60bb7f263" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4a4630a5661a679bd180a8157b23eee6f6124507%2Fimage.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 According to your Cortex XSIAM license, the following figure illustrates the different Broker VM features that could be available on your organization side:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FA9KqP4NJe25OQk6bCi1X%2Fimage.png?alt=media&#x26;token=57af2895-78da-4a52-a595-5914ed8055b6" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5e8248419718aed5a731150b844f389c6cd1e99e%2Fimage%20(1).png?alt=media" alt=""><figcaption></figcaption></figure>

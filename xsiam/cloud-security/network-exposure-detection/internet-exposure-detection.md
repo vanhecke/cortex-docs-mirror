@@ -26,7 +26,7 @@ When CNA determines that an asset is potentially exposed to the internet, it for
 
 The following diagram illustrates what happens when CNA examines a virtual machine:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fmf4GSlWmCPIKlZNThRoS%2Fimage.png?alt=media&#x26;token=de4ea149-5c2c-4136-8ebf-7bb8a8e52058" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-15acfce7a8279ea6105034baee5a01deafc3a710%2Fimage%20(23).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 As illustrated in the diagram:
 
@@ -111,7 +111,7 @@ CNA detects inbound exposure of workloads deployed behind a Palo Alto Networks N
 
 The following diagram illustrates a network topology supported by CNA:
 
-![cna-example-of-isolated-single-VPC-AWS-NGFW-deployment.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fz0sdoIy1tUjzPIO9Z0nh%2Ff6b192d27200221cd0feadb74aeff3f71f677a5b15b49186cc802711b924e5b1.png?alt=media\&token=1376dcf5-20c2-432a-8007-cb66df1799bb)
+![cna-example-of-isolated-single-VPC-AWS-NGFW-deployment.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-fb6464cfa114d4a4c726a2339c51e1c481ba3651%2Ff6b192d27200221cd0feadb74aeff3f71f677a5b15b49186cc802711b924e5b1.png?alt=media)
 
 The example network topology includes a single VPC where traffic to the target web server (top right) is forced to go through the GWLB (and thus through the NGFW VM-Series instances) to allow firewall inspection of the incoming and outgoing traffic. In a real-life scenario, there may be several firewall instances in the GWLB target group; however, for brevity, the diagram only shows one. The firewall EC2 instance itself (bottom right) is detected as a NGFW based on its image.
 
@@ -125,7 +125,7 @@ CNA detects inbound exposure of workloads deployed behind an AWS Web Application
 
 The following diagram illustrates a network topology supported by CNA:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FiooV2EUoHe4zlztIXRtT%2Fimg-ecc456cc1c627ec5d9faab6749447b75.png?alt=media&#x26;token=5a0930e6-8c58-48a5-b1b3-3154daa148e3" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ec749a3da1d4f08c5a9ea144bdce3af1a40e031a%2Fimg-ecc456cc1c627ec5d9faab6749447b75.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 The example network topology includes a VPC where traffic to the target web server (top right) is forced to go through the AWS WAF Web ACL, which inspects incoming HTTP/HTTPS requests before they are forwarded by the ALB to the target instance.
 

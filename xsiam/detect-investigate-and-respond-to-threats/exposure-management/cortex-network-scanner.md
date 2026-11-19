@@ -504,7 +504,7 @@ Follow the steps below to access Scan History details:
 2. In the Scan History table, locate the specific scan run you wish to investigate.
 3. Click on the entry (row) to open the side panel.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FN98ZRMEAvtZww39gwBOK%2Fimage.png?alt=media&#x26;token=a0702d71-efca-4c74-80fa-218d434e61ad" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-eda2c5c3bc6fe8f802fb8e3389b6234d4c2322fa%2Fimage%20(39).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 The following table outlines key areas of the UI:
 

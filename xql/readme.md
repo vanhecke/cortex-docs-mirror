@@ -6,4 +6,3 @@ XQL queries are composed of **stages** connected in a pipeline, with **functions
 
 * [**Functions**](readme/functions) – Built-in functions, indexes, and detailed reference pages.
 * [**Stages**](readme/stages) – Pipeline stages, indexes, and detailed reference pages.
-

@@ -14,7 +14,7 @@ The SaaS Overview dashboard provides unified visibility into your multi-SaaS sec
 * Manage Posture: Surface and prioritize misconfigurations across connected applications and assets.
 * Provide Executive Reporting: Track aggregate risk scores and compliance trends for stakeholder updates.
 
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FtsDAHRj1KQ8JtZHhcrcZ%2Funknown.png?alt=media&#x26;token=8098a3df-78d9-48c2-81e0-96229cf30af2" alt="" height="349" width="624">
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-615fe73dc0cab27a63cac9b84f9cb58d9c4083d2%2Funknown%20(2).png?alt=media" alt="" height="349" width="624">
 
 Review the descriptions below for a detailed breakdown of interactive widgets:
 
@@ -26,7 +26,7 @@ Review the descriptions below for a detailed breakdown of interactive widgets:
 * Active Threat Issues
 * Posture Issues
 
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FMOPqXOoD9uQ2WpgPWu6P%2Funknown.png?alt=media&#x26;token=ee8a72ef-832d-46b6-8134-3cba0859924e" alt="" height="392" width="624">
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0490c1614a0bf1cfc3326b6d4855651099c20ec3%2Funknown%20(3).png?alt=media" alt="" height="392" width="624">
 
 5. Top Active Threats to Address: Displays a prioritized list of specific threat alerts to help you identify and investigate high-risk activities that could lead to a breach.
 6. Top Posture Issues to Address: Lists the most critical configuration issues and vulnerabilities, categorized by asset type (Data, Identity, API) and the number of impacted assets, to help your team remediate the most widespread risks to your organization’s security posture.

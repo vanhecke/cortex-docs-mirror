@@ -13,7 +13,7 @@ Cortex XSIAM data storage is managed in the Cortex XSIAM Data Layer. You receive
 
 To determine your requirements, you must understand the differences between the available storage options. The following image shows examples of these differences:
 
-![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4bf55a15315a2d858ff0eb96f2847a00f9500e72%2F27dd6b30ab1279048b24187ba6a8b4e9dd52b50a4f53d20905cd0b9b8d4c2c92.png?alt=media)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4bf55a15315a2d858ff0eb96f2847a00f9500e72%2Ff7e5471e29de8f9886d0d027e1300c95e99a4e15ebe20d58938cc35641b01fe1.png?alt=media)
 
 <details>
 

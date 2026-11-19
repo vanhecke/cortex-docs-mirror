@@ -10,7 +10,7 @@ tags:
 
 The Cortex Advanced Email Security module is composed of several logical components, deployed in a cloud-native architecture. These components work together to ingest, analyze, and respond to email-borne threats.
 
-![Simplified\_Email\_Security\_Architecture\_\_2\_.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d543e1cf518c9d3d9c0940e3a30c4467a1747b3e%2Fa6bfccbd461fb732860c13341fef2bd4e0af61eb236e0ae7264847fc03cb37b8.png?alt=media)
+![Simplified\_Email\_Security\_Architecture\_\_2\_.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d543e1cf518c9d3d9c0940e3a30c4467a1747b3e%2Fa6bfccbd461fb732860c13341fef2bd4e0af61eb236e0ae7264847fc03cb37b8.png?alt=media\&token=41cdc0f6-4d4c-4ff1-a6c7-70a9a7d18470)
 
 <details>
 

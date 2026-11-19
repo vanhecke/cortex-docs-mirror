@@ -182,4 +182,3 @@ config timeframe = 1d
 
 * **Stages**: [`alter`](../stages/alter), [`config`](../stages/comp), `timeframe`, [`fields`](../stages/fields), [`limit`](../stages/limit)
 * **Functions**: [`divide`](divide), [`multiply`](multiply), [`subtract`](subtract)
-

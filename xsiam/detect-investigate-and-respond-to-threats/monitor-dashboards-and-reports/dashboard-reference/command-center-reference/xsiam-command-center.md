@@ -12,7 +12,7 @@ The **XSIAM Command Center** dashboard provides a dynamic overview of your secur
 
 In addition, click on **Cortex Agentic Assistant** to open a dashboard detailing how Cortex XSIAM uses AI Agentic technology in your environment. For more information, see [Cortex Agentic Assistant](cortex-agentic-assistant-dashboard).
 
-![XSIAM\_Command\_Center-Platform.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-293305089eb9c19020eff07fde0fb7321cc778cc%2F78016a273ab2b34f2db94c2ba8032c9d47c1a4522f558291513ca5ecb3ffe017.png?alt=media)
+![XSIAM\_Command\_Center-Platform.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-293305089eb9c19020eff07fde0fb7321cc778cc%2F78016a273ab2b34f2db94c2ba8032c9d47c1a4522f558291513ca5ecb3ffe017.png?alt=media\&token=e50e4cc8-4c13-4096-9260-c07abafd9db9)
 
 The **XSIAM Command Center** includes incoming data, cases, and issues, and key performance indicators. The following table describes each of these sections:
 

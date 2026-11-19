@@ -42,5 +42,5 @@ You can create granular exceptions to prevention actions defined for your endpoi
    * If you want to apply the rule to only specific exception profiles, click **Exception Profiles**, and then select them from the list.
 10. Click **Next**.
 11. Enable or disable the rule.
-12. For Cortex XDR agents version 9.4 or later, select whether you want the matched activity to generate an issue and the endpoint to display a pop-up. When **Generate an Issue for Matched Activity** is enabled, issues and pop-ups for the matched process will be suppressed, while other processes in the same event still raise an issue. A new column in the rules table shows this setting per rule. &#x20;
+12. For Cortex XDR agents version 9.4 or later, select whether you want the matched activity to generate an issue and the endpoint to display a pop-up. When **Generate an Issue for Matched Activity** is enabled, issues and pop-ups for the matched process will be suppressed, while other processes in the same event still raise an issue. A new column in the rules table shows this setting per rule.
 13. Review the configurations for the exception, and if the risks are acceptable to you, select **I understand the risk**, and then click **Create**.

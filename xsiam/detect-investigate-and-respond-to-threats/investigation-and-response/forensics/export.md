@@ -10,7 +10,7 @@ tags:
 
 You can export the data collection for long-term retention or offline analysis.
 
-From the collections page, choose a search item from a hunt collection or the endpoint from a triage collection and click the export icon (![forensics\_export\_icon.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8597f2b6149d2a514968844ad0dfcd1a711e319d%2F1167e1677f31df5d5115e75e74973a7c2cef5383aea31c9879a005a41983aa6b.png?alt=media)). For export of all items, select the **Export All** option from the **Exports** button at the top of the **Collections** page.
+From the collections page, choose a search item from a hunt collection or the endpoint from a triage collection and click the export icon (![forensics\_export\_icon.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8597f2b6149d2a514968844ad0dfcd1a711e319d%2F652c23b327922126f6d5a34e5be267376545668fafa49f3e1f058756aea4ec7c.png?alt=media)). For export of all items, select the **Export All** option from the **Exports** button at the top of the **Collections** page.
 
 {% hint style="info" %}
 You can export a collection more than once.

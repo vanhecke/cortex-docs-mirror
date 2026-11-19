@@ -31,7 +31,7 @@ A list of the common server functions appears.
 
 Clicking the **Settings** button opens the **Script Settings** dialog box, which contains configurations for **Basic**, **Arguments**, **Permissions**, **Advanced**, and **Depends on Commands** script settings.
 
-For more information about the script settings, see [Scripts](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/configure-cortex-xsiam/automations/scripts).
+For more information about the script settings, see [Scripts](https://github.com/PaloAltoNetworks/cortex-documentation/tree/gitbook-release/guides/cortex-xsiam/configure-cortex-xsiam/automations/scripts/README.md).
 
 #### **Keyboard Shortcuts**
 

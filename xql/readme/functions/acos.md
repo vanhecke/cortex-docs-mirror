@@ -77,4 +77,3 @@ dataset = sample_xql_raw
 
 * **Stages**: [alter](../stages/alter), [fields](../stages/fields), [limit](../stages/limit)
 * **Functions**: [cos](cos), [asin](asin), [atan](atan)
-

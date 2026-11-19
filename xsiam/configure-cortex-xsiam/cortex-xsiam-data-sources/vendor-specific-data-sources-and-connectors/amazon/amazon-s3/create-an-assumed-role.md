@@ -81,19 +81,19 @@ When creating the S3 bucket and SQS, follow any other relevant instructions prov
               * Operator: Select StringEquals.
               * Value: Enter the value of the External ID, a unique alphanumeric string, by generating a secure UUIDv4 using an [Online UUID Generator](https://www.uuidgenerator.net/version4). Copy the External ID as you will use this when configuring the Amazon S3 Collector in Cortex XSIAM.
 
-              <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FNr3QLuWbBFvp1f8hglgI%2Fadd-condition.png?alt=media&#x26;token=961565fa-9424-4daf-81cf-15afdfa7ca6e" alt=""><figcaption></figcaption></figure>
+              <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-350ba73d86fc0efa6142a67550bb63a988798bd9%2Fadd-condition.png?alt=media" alt=""><figcaption></figcaption></figure>
 
               When you are finished, click Add condition.
 
-        <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FFmCPWQgC4Parmvsa71Lr%2Fselect-trusted-entity.png?alt=media&#x26;token=2902a1c8-f521-47dc-9cc9-9e790ce1a2af" alt=""><figcaption></figcaption></figure>
+        <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2ccbf0cfd526de8184a147db970216dba3ce0f9d%2Fselect-trusted-entity.png?alt=media" alt=""><figcaption></figcaption></figure>
     3.  Click Next and add permissions by selecting the policy you created.
 
-        <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FL8qI8UImsTYwK48NqjKC%2Fadd-permissions.png?alt=media&#x26;token=b6a6adb9-cf6c-4343-b9f0-2d569c2137d3" alt=""><figcaption></figcaption></figure>
+        <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-795147db81c7bca61b267e9308db42549807bae0%2Fadd-permissions.png?alt=media" alt=""><figcaption></figcaption></figure>
 3.  Click Next to name, review, and create.
 
     * Role name: Specify a name for the new role, and click Create role.
 
-    <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fo4Eomsck1rOFolzX8xsy%2Fname-review-create.png?alt=media&#x26;token=fd5866ff-3ed5-4799-b36b-10e99711a2fa" alt=""><figcaption></figcaption></figure>
+    <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-33a0ab5868cb75a2443c67b8857bea2f193047e2%2Fname-review-create.png?alt=media" alt=""><figcaption></figcaption></figure>
 4. Copy the Policy ARN and Role ARN for future use by opening the policy and role that you created.
 5.  Continue with the task for the applicable Amazon S3 logs you want to configure.
 

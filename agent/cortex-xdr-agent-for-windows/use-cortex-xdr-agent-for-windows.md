@@ -13,15 +13,15 @@ The Cortex XDR agent installs in the `C:\Program Files (x86)\Palo Alto Networks\
 
 1.  Open the Cortex XDR application.
 
-    The console displays active and inactive features by displaying a ![3.1-active-icon.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2FE8VaGXSj6x6aYf8xKM6o%2Ff0e5869fdd8b5facfae33e2e07f39f90e4fecd67a1ca98cbb6421cd577149023.png?alt=media\&token=b0158906-e6cf-4b1c-9c86-058f7c98638d) or ![icon-inactive.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fg3vQoAM6JbOqyBx6YMVe%2F1bb7905d79103bb3b8fecd5e620f8fd30bdea9c7caca6dffc3d084e485a59ec7.png?alt=media\&token=7aa39f86-d0db-4d96-a934-c656cdcde36f) to the left of the feature type. Select the **Advanced** tab to display additional tabs along the top of the console. The tabs allow you to navigate to pages that display additional details about security events, protected processes, and updates to the security policy. Usually, an end user will not need to run the Cortex XDR console, but the information can be useful when investigating a security-related event. You can choose to hide the tray icon that launches the console, or prevent its launch altogether.
+    The console displays active and inactive features by displaying a ![3.1-active-icon.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-855e29f977f5ab62ff0d64de347d1f7c576f0d96%2Ff0e5869fdd8b5facfae33e2e07f39f90e4fecd67a1ca98cbb6421cd577149023.png?alt=media) or ![icon-inactive.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-7a09c8af14e2b6eb64987844baee88e43e1e031c%2F1bb7905d79103bb3b8fecd5e620f8fd30bdea9c7caca6dffc3d084e485a59ec7.png?alt=media) to the left of the feature type. Select the **Advanced** tab to display additional tabs along the top of the console. The tabs allow you to navigate to pages that display additional details about security events, protected processes, and updates to the security policy. Usually, an end user will not need to run the Cortex XDR console, but the information can be useful when investigating a security-related event. You can choose to hide the tray icon that launches the console, or prevent its launch altogether.
 
     Use one of the following methods:
 
     * Browse to `C:\Program Files\Palo Alto Networks\Traps` and run the CyveraConsole.exe application.
-    * If you enabled access to Cortex XDR from the notification area, double-click the Cortex XDR icon (![icon-traps.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2FWDk0ZbCXGUnrUYlAq4ZB%2F6bb9a19dff582336252b3db79f76756519fd0dac56ff4ccff8e1769f7d198132.png?alt=media\&token=f88c6825-b89e-4352-861e-47cc41a6d9ec)) to launch the agent interface.
+    * If you enabled access to Cortex XDR from the notification area, double-click the Cortex XDR icon (![icon-traps.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-9b01b01841ce0afccf4b5fd002880294dba1365d%2F6bb9a19dff582336252b3db79f76756519fd0dac56ff4ccff8e1769f7d198132.png?alt=media)) to launch the agent interface.
 2.  View status information about the Cortex XDR agent:
 
-    ![xdr-console-main.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2FZjZ30CD36rfEObgl0lnb%2F3752e7e3e57bf9bedc00088ab75201eec020330ebac25c2aad3683deabb73600.png?alt=media\&token=8885b30b-f460-44d0-a193-8e0ffab7ac6a)
+    ![xdr-console-main.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-c9c6afe0e6364e7a4916f150ae5da43e0684cbbc%2F3752e7e3e57bf9bedc00088ab75201eec020330ebac25c2aad3683deabb73600.png?alt=media)
 
     * **Advanced Endpoint Protection**—Displays the overall protection status of the endpoint as enabled if one or more protection features are enabled, or disabled if no protection features are enabled.
       * **Anti-Exploit Protection**—Indicates whether or not exploit prevention rules are active in the endpoint security policy.
@@ -39,7 +39,7 @@ The Cortex XDR agent installs in the `C:\Program Files (x86)\Palo Alto Networks\
     Select **Generate Support File**. Cortex XDR agent aggregates the logs into a compressed file. Save it, and then send the file to your support representative. For remote endpoints, you can also retrieve logs from the Cortex Action Center.
 5.  View recent security events that occurred on your endpoint.
 
-    ![xdr-console-windows-events.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2FMtjYgsdleCDrxOCktwoQ%2Fc955f0e618f798c4e04b9d2652f81b21aba3635e5726aff0afbe8266f8f2427d.png?alt=media\&token=20aa6139-f9d6-4746-b4fc-5850ef3e32cc)
+    ![xdr-console-windows-events.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-bcfad5ef311b32f75a965a527e22b665f00885b0%2Fc955f0e618f798c4e04b9d2652f81b21aba3635e5726aff0afbe8266f8f2427d.png?alt=media)
 
     1. Click **Advanced**, if necessary, to display additional actions that you can perform from the Cortex XDR console.
     2.  Click **Events**.
@@ -51,14 +51,14 @@ The Cortex XDR agent installs in the `C:\Program Files (x86)\Palo Alto Networks\
 
     *   **System Scan**—Scans are initiated from the Cortex XDR sever. You can view the **System Scan** progress in your Cortex XDR agent console. However, you cannot control this scan from the endpoint.
 
-        ![scan-system-scan.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2FL45CatX9Om6Zn5dZu2Wa%2Ff3eeef1bdd6203bfe04bdf0b7198a4ac42e107bf567b4394d7b211628cee3f85.png?alt=media\&token=fee17c2f-f6a8-4d5a-85ac-26b11225a02c)
+        ![scan-system-scan.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-d5e65569b662b6b31a787309c73552c3af314aa2%2Ff3eeef1bdd6203bfe04bdf0b7198a4ac42e107bf567b4394d7b211628cee3f85.png?alt=media)
     *   **Custom Scan**—You can initiate file scanning on demand on your Windows endpoints and get an immediate verdict from WildFire, before the file is ever executed on the endpoint. This ability is enabled by default in the Cortex XDR agent Malware profile settings.
 
         To initiate a custom scan on the endpoint:
 
         1.  Right-click a file or folder and select **Scan with Cortex XDR**.
 
-            ![scan-file.PNG](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2FjCGtnhSP2gJxrFKHOfz6%2Fca97a2e2dfccbcd2c68af429d743e8fc78259a456f1e739e19a09ae990a111ae.png?alt=media\&token=6b62199b-5993-440d-82a6-9c7179485614)
+            ![scan-file.PNG](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-ea4967e44bcf7c7f281146da97c2b0ef12cd390f%2Fca97a2e2dfccbcd2c68af429d743e8fc78259a456f1e739e19a09ae990a111ae.png?alt=media)
 
             <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>You will not see this option if <strong>End-user initiated local scan</strong> is disabled on your endpoint.</p></div>
         2. The Cortex XDR agent console opens and you can see the custom scan in progress and eventually the scan verdict for the file. When a malicious file is detected during the custom scan, the event is reported to Cortex XDR directly and will be visible in the Alerts table as **Detected (Scanned)**. However, it will not appear on the **Events** tab of the Cortex XDR agent console. If the file is unknown to WildFire, the agent applies Local Analysis.

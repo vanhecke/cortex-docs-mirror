@@ -60,7 +60,7 @@ Perform the following tasks before you begin configuring data collection from Am
 
            You can retrieve your bucket’s ARN by opening the [Amazon S3 Console](https://console.aws.amazon.com/s3/) in a browser window. In the Buckets section, select the bucket that you created for collecting the generic logs, click Copy ARN, and paste the ARN in the field.
 
-           <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FNfdJ80j5Sg9zws5TKgVz%2Fcopy_arn.png?alt=media&#x26;token=80e58b48-9710-430d-bce6-d22ef7d38195" alt=""><figcaption></figcaption></figure>
+           <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-cc295dcd7bea4ba175e5bf5bb4bd74fa8534188c%2Fcopy_arn.png?alt=media" alt=""><figcaption></figcaption></figure>
 
            <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> For more information on granting permissions to publish messages to an SQS queue, see <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/grant-destinations-permissions-to-s3.html">Granting permissions to publish event notification messages to a destination</a>.</p></div>
 
@@ -99,7 +99,7 @@ Perform the following tasks before you begin configuring data collection from Am
 
           You can retrieve your SQS queue ARN by opening another instance of the AWS Management Console in a browser window, and opening the [Amazon SQS Console](https://console.aws.amazon.com/sqs/), and selecting the Amazon SQS that you created. In the Details section, under ARN, click the copy icon (<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAATCAYAAAB2pebxAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAB3RJTUUH5QYcBzsjhEi12QAAAIlJREFUOI1j/P///38GCgETpQYMLkNYsAnWt3YzXLt+i6BmbU11hobqEuwuIcYABgYGhqvXb+J2CQysXjIbp1xoTCqcDTcEmxeQFcIAzAvIAO4dUr2ADDC8Q6wXsLqEEjDEDUEPG4pcoqWpxsDAQCCx4QLoMYhhCK5oxAfg3oE5jRDApo6RGiUbANIcKtiGO7bCAAAAAElFTkSuQmCC" alt="copy-icon.png" data-size="line">), and paste the ARN in the field.
 
-          <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgn8kkkPUoaMoehPVszIe%2Fxdr-flow.png?alt=media&#x26;token=86c9e338-9f2a-4845-b83c-d02400208832" alt=""><figcaption></figcaption></figure>
+          <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a12634bb66e6bcdb6679e6238916b5a4b2f86093%2Fxdr-flow.png?alt=media" alt=""><figcaption></figcaption></figure>
    3.  Click Save changes.
 
        Once the event notification is created, a message indicating that the event notification was successfully created is displayed at the top of the page.

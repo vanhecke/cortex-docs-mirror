@@ -38,7 +38,7 @@ The reputation command uses the indicator value as the input argument.
 
 In this example, the **`ip`** script uses **`ip`** as the input, with **`is array`** unchecked.
 
-![ip-script-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ef92747a6f5c13f403ea63b7328b8ae4bd113c7b%2Fb65d050b2daed0fb5f557329f0d60e89290d77a423c3bb169d6fcc8ceb37e74a.png?alt=media)
+![ip-script-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ef92747a6f5c13f403ea63b7328b8ae4bd113c7b%2Fc4bbd5f4b918b8560f6fd8f8f7feb087db87f25e45e793dee3c7a425632e0ab0.png?alt=media)
 
 **Reputation command output**
 

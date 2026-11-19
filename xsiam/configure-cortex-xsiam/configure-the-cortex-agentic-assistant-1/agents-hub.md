@@ -14,7 +14,7 @@ Actions and agents are managed in the **Agentic Assistant Hub**. You can access 
 To manage agents in the Agentic Assistant Hub, you must have the proper permissions. For more information, see [Agentic Assistant role-based access control](agentic-assistant-role-based-access-control).
 {% endhint %}
 
-![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FXYh8Ch5faHCgGHYTJwXA%2FAgentic%20assistant%20hub.png?alt=media\&token=43a3ca5c-93aa-40d5-b008-606d9e0f0858)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a46ebdabfbd11ea711e26d14da9dc7e878093aae%2FAgentic%20assistant%20hub.png?alt=media)
 
 The **Agentic Assistant Hub** includes the following components:
 

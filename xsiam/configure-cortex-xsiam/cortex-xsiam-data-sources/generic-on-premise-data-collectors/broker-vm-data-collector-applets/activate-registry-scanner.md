@@ -43,7 +43,7 @@ After the registry scanner is initialized, perform the following steps to verify
 3. In the **APPS** column for the **Broker VM**, verify that the **Registry Scanner** app appears.
 4.  Select the **Registry Scanner** app to open a window displaying the following information:
 
-    ![registry-scanner-applet-on-boker-vm-window-panel.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FyUAstijtFSQYCFKpWOdf%2Fbroker-vm-reg-connector.png?alt=media\&token=4a77a8f7-32d3-48ee-8e74-7139d3c9289a)
+    ![registry-scanner-applet-on-boker-vm-window-panel.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-13589503cbdd295527245b84b5029ac92fb99fea%2Fbroker-vm-reg-connector.png?alt=media)
 
     *   **Connection**: Shows the app's current connection status. You can also **Deactivate** the app.
 

@@ -24,7 +24,7 @@ You can right-click a specific assessment profile and select **View Profile Repo
 
 ### Controls tab
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F9lTpRmz1oegx4YXi00Fj%2Fimage.png?alt=media&#x26;token=8b957361-1e23-47ea-933a-d3191a1ca3fd" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b15e420df7b72aac8439b8a49d0a5b15e79e90b7%2Fimage%20(7).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 The **Controls** tab shows:
 
@@ -38,9 +38,9 @@ The **Controls** tab shows:
 #### View control details
 
 Clicking the row for a specific control in the **Controls** tab opens the **Control Details** side panel that shows information about the control in the **Overview** tab and the **Rules** tab.\
-![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FcLQNlXhtmrVKe8jUv9GH%2Fimage.png?alt=media\&token=09887c47-4baf-481b-8249-a77762916dcb)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-e5b8c4c53235a0f7d005ebbaeb221bdc97ba5b48%2Fimage%20\(8\).png?alt=media)
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fn4JZbNDpJp2asaIFgdSM%2Fimage.png?alt=media&#x26;token=f680e84a-ae17-4567-8d18-5a4476268492" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-f60c3122f6096b521b073a45da7c7be21cae8ad2%2Fimage%20(9).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 | Tab          | Details                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

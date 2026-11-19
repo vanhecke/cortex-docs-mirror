@@ -6,29 +6,29 @@
   "tree": [
     {
       "title": "Where can I install the Cortex XDR agent?",
-      "path": "where-can-i-install-the-cortex-xdr-agent",
+      "path": "readme",
       "type": "document",
       "children": [
         {
           "title": "Endpoint operating systems supported",
-          "path": "where-can-i-install-the-cortex-xdr-agent/endpoint-operating-systems-supported",
+          "path": "readme/endpoint-operating-systems-supported",
           "type": "document",
           "children": [
             {
               "title": "Mac",
-              "path": "where-can-i-install-the-cortex-xdr-agent/endpoint-operating-systems-supported/mac",
+              "path": "readme/endpoint-operating-systems-supported/mac",
               "type": "document",
               "children": []
             },
             {
               "title": "Windows",
-              "path": "where-can-i-install-the-cortex-xdr-agent/endpoint-operating-systems-supported/windows",
+              "path": "readme/endpoint-operating-systems-supported/windows",
               "type": "document",
               "children": []
             },
             {
               "title": "Linux",
-              "path": "where-can-i-install-the-cortex-xdr-agent/endpoint-operating-systems-supported/linux",
+              "path": "readme/endpoint-operating-systems-supported/linux",
               "type": "document",
               "children": []
             }
@@ -36,25 +36,25 @@
         },
         {
           "title": "Cloud platforms supported with Cortex XDR agent",
-          "path": "where-can-i-install-the-cortex-xdr-agent/cloud-platforms-supported-with-cortex-xdr-agent",
+          "path": "readme/cloud-platforms-supported-with-cortex-xdr-agent",
           "type": "document",
           "children": []
         },
         {
           "title": "Kubernetes platforms supported",
-          "path": "where-can-i-install-the-cortex-xdr-agent/kubernetes-platforms-supported",
+          "path": "readme/kubernetes-platforms-supported",
           "type": "document",
           "children": []
         },
         {
           "title": "Virtual applications supported",
-          "path": "where-can-i-install-the-cortex-xdr-agent/virtual-applications-supported",
+          "path": "readme/virtual-applications-supported",
           "type": "document",
           "children": []
         },
         {
           "title": "Mobile operating systems supported with Cortex XDR",
-          "path": "where-can-i-install-the-cortex-xdr-agent/mobile-operating-systems-supported-with-cortex-xdr",
+          "path": "readme/mobile-operating-systems-supported-with-cortex-xdr",
           "type": "document",
           "children": []
         }

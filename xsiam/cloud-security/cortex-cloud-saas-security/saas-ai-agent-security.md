@@ -19,4 +19,4 @@ AISPM helps protect the autonomous workflows in your cloud environment with foll
 * Identifies misconfigured privileges where agents may inherit excessive permissions, allowing unintended access or actions.
 * Exposes Threats such as vulnerabilities that may lead to injection attacks via System Prompts, Tools or Skills.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FZ2JWDH5pHy0Fp3X0W3vf%2Fimage.png?alt=media&#x26;token=ef2ee3e7-fe2d-4ab8-8cc5-23d2ad2411b9" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-03151ddd0383196c6ca5169bd71441368e1f96a6%2Fimage%20(26).png?alt=media" alt=""><figcaption></figcaption></figure>

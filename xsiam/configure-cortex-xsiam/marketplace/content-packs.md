@@ -26,7 +26,7 @@ Cortex XSIAM comes with a number of pre-installed content packs that cover many 
 
 In addition, we recommend reviewing if you require the following popular content packs:
 
-![marketplace-usecases.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a633f60b691811170f5932536de3e2cd3f2ad969%2F390ed7c9aea9ad04152167beec6d7c0b4d09f0852ea8f780ad49adc1debe6452.png?alt=media)
+![marketplace-usecases.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a633f60b691811170f5932536de3e2cd3f2ad969%2Fc6f9ca7b2196533a8ab28b77288526459ea5bf6d53124efb408dbc75b56db49e.png?alt=media)
 
 *   [Phishing](https://cortex.marketplace.pan.dev/marketplace/details/Phishing/)
 

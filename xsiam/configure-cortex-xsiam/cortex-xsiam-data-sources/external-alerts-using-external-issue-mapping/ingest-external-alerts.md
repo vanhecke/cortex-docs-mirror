@@ -60,7 +60,7 @@ Storage of external alerts is determined by your Cortex XSIAM tenant retention p
     1. **Rule Information**: Define the **NAME** and optional **DESCRIPTION** to identify your mapping rule.
     2.  **Issues Field**: Map each required and any optional Cortex XSIAM field to a field in your alert source.
 
-        If needed, use the field converter (![field-converter.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4d301cb2bc137081ffc748d0410b00bce85668ca%2F6b7a78415b920fc6477918a8553fa00625fa8a8c1740d74bb8fcbd27462d0fae.png?alt=media)) to translate the source field to the Cortex XSIAM syntax.
+        If needed, use the field converter (![field-converter.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4d301cb2bc137081ffc748d0410b00bce85668ca%2Ff50fef7c3729bca442908b9b9ed1c04f41514cac963b8ef1c817764eb528c248.png?alt=media)) to translate the source field to the Cortex XSIAM syntax.
 
         For example, if you use a different severity system, you need to use the converter to map your severity fields to the Cortex XSIAM risks of Critical, High, Medium, and Low.
 

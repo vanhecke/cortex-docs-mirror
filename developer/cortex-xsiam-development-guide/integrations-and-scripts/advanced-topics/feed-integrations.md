@@ -205,7 +205,7 @@ Required. Include `"value"`, `"type"`, and other unmodified indicator data from 
 Optional. Maps values to existing Cortex XSIAM indicator fields. Use the field's `cliname` as the key. To view existing fields:
 
 1. In Cortex XSIAM, go to **Settings** → **Configurations** → **Object Setup** → **Indicators**, then select **Fields**.
-2. To inspect a field, select **Edit**. \
+2. To inspect a field, select **Edit**.\
    Its `cliname` appears as `machinename`.
 
 #### `relationships`

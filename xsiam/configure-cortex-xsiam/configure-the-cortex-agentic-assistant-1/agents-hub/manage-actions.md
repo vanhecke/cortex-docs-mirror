@@ -27,7 +27,7 @@ The execution of system or custom actions that are based on integration commands
 
 **Manage existing actions**
 
-From the **Actions** tab of the **Agentic Assistant Hub**, click ![three-dots.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FORBYsY4Y6C7i1fV0zajJ%2F860e6eb54bd3ae665125051cdb957ddbd3d9c026f75c4b54acce3f0d35f08d04.png?alt=media\&token=24ae450e-c7ee-4c30-95a9-72eb53db0516) for an action to edit, delete, or disable an existing custom action. System actions can be enabled or disabled, and you can change them from sensitive to non-sensitive or from non-sensitive to sensitive.
+From the **Actions** tab of the **Agentic Assistant Hub**, click ![three-dots.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-17030633e32a476cfe3a91a3e4c5e848671aa37f%2F860e6eb54bd3ae665125051cdb957ddbd3d9c026f75c4b54acce3f0d35f08d04.png?alt=media) for an action to edit, delete, or disable an existing custom action. System actions can be enabled or disabled, and you can change them from sensitive to non-sensitive or from non-sensitive to sensitive.
 
 **Search, filter, and sort actions**
 

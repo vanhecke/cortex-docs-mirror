@@ -72,7 +72,7 @@ Create a JSON list and use the **Set** automation to create a context key from i
        The **Set** script sets a value in context under the key entered.
    5.  In the **key** field, define a context key name for the data. For example, JSONData.
 
-       ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b3b16f5c8e611e52e4d1b53e54a9dc3203c11f09%2F38fe0fa6812d1f708c018e3980afd68fcb6cbc545986a45460e5696ae20a1f8b.png?alt=media)
+       ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b3b16f5c8e611e52e4d1b53e54a9dc3203c11f09%2Fd43540ffdd5c29355eb67d9f9ea17f7294e5dee7914f4eafe4ccdb5962b7c7a3.png?alt=media)
    6. In the **value** field, set the list you want to extract by clicking the curly brackets.
    7. Click **Filters And Transformers**.
    8. In the **Get** field, click the curly brackets, and in the **Select source for value** section, select the list you created in step 1: **Test1**.

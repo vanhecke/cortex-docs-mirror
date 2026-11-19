@@ -45,7 +45,7 @@ Configure the firewall/Panorama for log forwarding to Cortex XSIAM
     * **Escaped Characters:** \\=
     * **Escape Character:** \\
 
-    ![Syslog\_settings\_NGFW\_log\_collection.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8199ccd0cdbbb40d2dea7b5c6f39a50f6db7527b%2F4f393c857dc491a9b521aa60751ca490f936564fb31fb317a84909f2ec45df40.png?alt=media)
+    ![Syslog\_settings\_NGFW\_log\_collection.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8199ccd0cdbbb40d2dea7b5c6f39a50f6db7527b%2Fe98c44f0131e86bcbf30d0e2791273c87446442f98c42668a325c2e83122b228.png?alt=media)
 
 ### Configure Syslog collection
 

@@ -259,13 +259,13 @@ The service principal object ID is a separate identifier from the application (c
 
 On the **Overview** page of your app registration, in the **Essentials** section, click the **Managed application in local directory** link. The portal navigates to the **Enterprise application** view for the same identity.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F7zRhzmEv7MTmTJJIIMNE%2Fapp-client-id.png?alt=media&#x26;token=133a72be-a157-4b59-b6d2-bb333bb35f6d" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-929288c563cb5358f1f2dd66a33dc6f581cbb3f5%2Fapp-client-id.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 On the **Properties** page of the enterprise application, locate the **Object ID** value.
 
 Copy it and save it next to the application (client) ID. This value is your `customer_sp_object_id`.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FOHjqjJKxEPFzEyF5Op7q%2Fcustomer-sp-object.png?alt=media&#x26;token=04e309f4-657b-47ef-ac3c-964624a5b26c" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8485a9c0d92e6ae144d803c7d5a356f7390c11f7%2Fcustomer-sp-object.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 ### Manual step 5: Add the Terraform runner as an owner of the app registration (Azure portal)
 

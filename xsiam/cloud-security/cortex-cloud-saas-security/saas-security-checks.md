@@ -10,7 +10,7 @@ tags:
 
 SaaS Security Checks provides security telemetry for posture misconfigurations, vulnerabilities, and compliance in one unified view. This consolidated dashboard provides a queryable, prioritized view of your attack surface, accelerating automated triage, incident response, and compliance auditing.
 
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FsTN50fsPyBbITq1HaqvK%2Funknown.png?alt=media&#x26;token=d3ff0626-c7d7-4232-8aec-c948bb6f5f3c" alt="" height="429" width="624">
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5e883f8ca11942330d1490eb57754048035b1233%2Funknown%20(1).png?alt=media" alt="" height="429" width="624">
 
 The dashboard captures the following key metrics to help you remediate assets at risk:
 

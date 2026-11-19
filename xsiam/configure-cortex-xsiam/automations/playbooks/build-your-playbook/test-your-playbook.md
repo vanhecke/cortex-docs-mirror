@@ -55,7 +55,7 @@ You can set breakpoints in parent playbooks and sub-playbooks.
 
 1.  To set a breakpoint, go to a task and click on the breakpoint button. When a breakpoint is set, the breakpoint button changes to orange.
 
-    [![debug-break.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F4AtEkqS9E9efAdzXtJt3%2Fdebug-break.png?alt=media\&token=d139617c-d347-43af-91c5-1c98c43b51e7)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/4oGbs8WQBk3sQNSu4JBU9g-5CAbsl8idaK8R43ZLhoTOw)
+    [![debug-break.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0305988b855fa8da4e083765a924a94176ebab86%2Fdebug-break.png?alt=media)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/4oGbs8WQBk3sQNSu4JBU9g-5CAbsl8idaK8R43ZLhoTOw)
 2. After a breakpoint is reached, click the task to override inputs and outputs if needed.
 3.  When you are finished with the task, run the debugger, and in the task, select an option for the playbook to continue.
 
@@ -67,7 +67,7 @@ You can set breakpoints in parent playbooks and sub-playbooks.
 
     When the playbook reaches a breakpoint, the task has an orange line at the top to indicate the breakpoint.
 
-    [![breakpoint.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F5wySsuEXX6XgIdU4hT67%2Fbreakpoint.png?alt=media\&token=7aa58d40-160c-4453-8b18-8d07d923cec9)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/ZUz1BTrUdf8mdrodZ87CxQ-5CAbsl8idaK8R43ZLhoTOw)
+    [![breakpoint.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c4e745dd9d08ba47c29664eb6c28f8718550c020%2Fbreakpoint.png?alt=media)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/ZUz1BTrUdf8mdrodZ87CxQ-5CAbsl8idaK8R43ZLhoTOw)
 
     Breakpoint alerts are also displayed at the top of the playbook, enabling you to navigate between multiple breakpoints that have been reached in the playbook or sub-playbooks.
 
@@ -139,7 +139,7 @@ How to skip a task
 
     When a task is set to skip, the ‘skip’ button will be orange.
 
-    [![skip.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FHFxamsWhEewdksJ7dk3n%2Fskip.png?alt=media\&token=f1304cad-e5a2-4839-b66a-49ca31390eef)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/ezgiGC4h78N5vlBkp2Aohw-5CAbsl8idaK8R43ZLhoTOw)
+    [![skip.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-aee8339e2b18437ad85a20042496a5999f765c0b%2Fskip.png?alt=media)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/ezgiGC4h78N5vlBkp2Aohw-5CAbsl8idaK8R43ZLhoTOw)
 2. If the output is required for the playbook to proceed, click the task and override inputs and outputs.
 
 </details>

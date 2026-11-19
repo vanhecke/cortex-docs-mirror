@@ -17,7 +17,7 @@ When you select **Retrieve file** in the DLP issue card, Cortex retrieves the fi
 * If the user modified the file, Cortex retrieves the modified file with a hash mismatch error.
 * If the user deleted the file, the file can't be retrieved.
 
-### Enhanced file retrieval&#x20;
+### Enhanced file retrieval
 
 Starting with Cortex agent 9.4, you can retrieve the file that triggered the issue even after the user modifies or deletes the original.
 

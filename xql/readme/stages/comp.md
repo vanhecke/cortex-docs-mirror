@@ -114,7 +114,7 @@ config timeframe = 1d
 
 ## Related articles
 
-* **Stages**: [`bin`](broken-reference), [`fields`](fields)
+* **Stages**: [`bin`](bin), [`fields`](fields)
 * **Functions**: [`count`](../functions/count_with_windowcomp_stage), [`sum`](../functions/sum_with_comp_stage), [`min`](../functions/min_with_comp_stage), [`max`](../functions/max_with_comp_stage), [`values`](../functions/values)
 
 ```

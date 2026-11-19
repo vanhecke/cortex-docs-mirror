@@ -8,7 +8,7 @@ tags:
 
 The **Standards Catalog** page displays a list of the available standards:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FuJf9tQrUjrwV1WyshQm6%2FCompliance-Standards-Catalog.png?alt=media&#x26;token=599273c3-c7b7-4e6b-9941-2d849520f9c0" alt="The screenshot shows a list view of all standards in the Standards Catalog."><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-037a6f0b1fc60e5630f8c7c6a5a8951672a3c5fd%2FCompliance-Standards-Catalog.png?alt=media" alt="The screenshot shows a list view of all standards in the Standards Catalog."><figcaption></figcaption></figure>
 
 This includes information such as:
 
@@ -26,7 +26,7 @@ You can click the **Display** option to switch **View** from **Table** to **Card
 
 Click on a specific standard to open the standard overview side panel with detailed information about the standard:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FDsOt92AByQFSCBKMndhv%2FCompliace-Standard-Side-Pane.png?alt=media&#x26;token=0c0fb773-8f72-42f2-9f6c-37e7645f670e" alt="The screenshot shows the standard side pane including details of a specific standard, including the controls associated with it."><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c851b54a9895595c99e1045fcf3a34eed4c65022%2FCompliace-Standard-Side-Pane.png?alt=media" alt="The screenshot shows the standard side pane including details of a specific standard, including the controls associated with it."><figcaption></figcaption></figure>
 
 From the side panel, you can view and filter controls associated with the standard, and click on a control to view its details and the rules associated with it.
 
@@ -49,7 +49,7 @@ The following information is provided for each control:
 * **Creation time**: When the control was created.
 * **Created by**: Who created the control. For built-in controls, it is **`Palo Alto Networks`**.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fzr0bFzUkGAtkv0w9AcPo%2Fimage.png?alt=media&#x26;token=743e5792-2a7a-43ab-b220-948d5054adfa" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ecd1c4377105443404f896294814e5361fcc9fa5%2Fimage%20(14).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 Clicking a control opens a side panel that displays all the control details in the **Overview** tab, and the list of rules associated with the control in the **Rules** tab.
 

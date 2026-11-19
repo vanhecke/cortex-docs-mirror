@@ -71,7 +71,7 @@ Follow the steps to configure the policy.
     **APIs**: From the left-hand menu, go to APIs → APIs.
 
     1. You can create a policy on a specific API or choose to create a policy on all APIs.
-    2.  From **Inbound Processing**, click ![code\_bracket.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c5673e4ef7e94b589b516d382d6073cc7c001274%2Fd54a3a065972e9c602cd8f935fd5653bf6f0af9961209a7acadbb3a55b8d0fa9.png?alt=media).
+    2.  From **Inbound Processing**, click ![code\_bracket.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c5673e4ef7e94b589b516d382d6073cc7c001274%2Fd54a3a065972e9c602cd8f935fd5653bf6f0af9961209a7acadbb3a55b8d0fa9.png?alt=media\&token=13737a0d-74c2-435b-9176-1f67d6afddb4).
 
         The Policies screen opens. There are three sections:
 

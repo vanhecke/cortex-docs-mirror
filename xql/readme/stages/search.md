@@ -151,7 +151,7 @@ search "successful" dataset = sample_xql_raw
 search "login failure"
 ```
 
-**Explanation**:  The default mode for the search stage is raw. The default mode scopes the search to all columns in raw datasets.
+**Explanation**: The default mode for the search stage is raw. The default mode scopes the search to all columns in raw datasets.
 
 **Output**:
 

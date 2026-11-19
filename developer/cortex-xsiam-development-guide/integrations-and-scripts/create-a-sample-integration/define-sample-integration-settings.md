@@ -17,11 +17,11 @@ In this example, create an English-to-Yoda translator that translates normal Eng
 In the **Basic** section, name the integration, add a description, choose a category, and add a logo.
 
 1. Under **Integration Name**, replace the `New Integration` integration name with `Yoda Speak`.
-2. Under **Description**, include basic information about the integration, common troubleshooting steps, and any required setup instructions. \
+2. Under **Description**, include basic information about the integration, common troubleshooting steps, and any required setup instructions.\
    For this tutorial, enter `Creating an Integration, we are`.
-3. Under **Category**, select `Utilities`. \
+3. Under **Category**, select `Utilities`.\
    See the full list of available [categories](../../readme/design/design-best-practices).
-4.  Add a **Logo**. \
+4.  Add a **Logo**.\
     Drag and drop the logo file into the box on the right side of the **Basic** section, or click **browse** to select a file.
 
     Logo requirements:

@@ -193,7 +193,7 @@ When a user opens the link, the table opens with the same filters applied.
 You can export the page results for most pages to a tab-separated values (TSV) file.
 
 1. (**Optional**) Filter page results to reduce the number of results for export.
-2.  Select export to file (<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2e7796360d71d97770146127e5a5ad1038b20fde%2F6992f55aca13ed26d2bc33ee3b53225ec10150bc0ef4eec957da801fa5c59ece.png?alt=media" alt="export-to-file-icon.png" data-size="line">).
+2.  Select export to file (<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2e7796360d71d97770146127e5a5ad1038b20fde%2Ffdbf6415776977797d7ffbf4b14a1351b78e4f64828e9d1712a3440ff2fd048d.png?alt=media" alt="export-to-file-icon.png" data-size="line">).
 
     Cortex XSIAM exports any results matching your applied filters in TSV format. The TSV format requires a tab separator; automatic detection does not work in the case of multi-event exports.
 
@@ -203,7 +203,7 @@ The following controls appear in the navigation bar and provide access to system
 
 **Cortex Agentic Assistant**
 
-Click <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-fbf527afd3e824d282bea6ff747d08c2e5856a75%2Feb4f93ad10298e4a1a29a18b9b4c1d4415325cda8066af5f7ec57590d0c20cca.png?alt=media" alt="agentic-assistant.png" data-size="line"> in the top-right corner to open the assistant.
+Click <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-fbf527afd3e824d282bea6ff747d08c2e5856a75%2Feb4f93ad10298e4a1a29a18b9b4c1d4415325cda8066af5f7ec57590d0c20cca.png?alt=media&#x26;token=71d8a810-42a3-499a-b036-cea942dbac29" alt="agentic-assistant.png" data-size="line"> in the top-right corner to open the assistant.
 
 The Cortex Agentic Assistant is the autonomous AI capability of Cortex XSIAM. It uses AI agents that plan, reason, and investigate complex threats, such as cloud identity theft or container breaches.
 
@@ -232,7 +232,7 @@ The Managed Threat Hunting service provides 24/7 monitoring by Palo Alto Network
 
 Cortex XSIAM provides in-product help directly within the interface.
 
-Click <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ebd100e6504c9bbc9c438b60ecf5c52d421c0c63%2F84045266c4d924c900441db384bb47bc254683014a3042f0b02d60127a09e82c.png?alt=media" alt="in-app-help-center-icon.png" data-size="line"> to open the Help. There are two options:
+Click <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ebd100e6504c9bbc9c438b60ecf5c52d421c0c63%2F84045266c4d924c900441db384bb47bc254683014a3042f0b02d60127a09e82c.png?alt=media&#x26;token=e10a45bc-0df0-4d29-9ca7-52d7c3a8b13d" alt="in-app-help-center-icon.png" data-size="line"> to open the Help. There are two options:
 
 * Documentation Portal
 * Initiate Support Request

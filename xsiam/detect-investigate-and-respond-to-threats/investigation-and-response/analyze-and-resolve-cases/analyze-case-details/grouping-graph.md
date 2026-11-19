@@ -37,7 +37,7 @@ You can interact with the graph to uncover deeper layers of data without leaving
 
 #### **Example of the grouping graph**
 
-![Grouping\_graph\_example.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-afcf83666f2854cafb8e15e847e46b8eb9a62b67%2Fbe3ca9a6b3a18bef2b2104275fa2bf6012c060a6ecbca6a06484996495ccf3dd.png?alt=media)
+![Grouping\_graph\_example.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-afcf83666f2854cafb8e15e847e46b8eb9a62b67%2Fbe3ca9a6b3a18bef2b2104275fa2bf6012c060a6ecbca6a06484996495ccf3dd.png?alt=media\&token=896f5015-577f-48f4-bb64-66c728f4b1f4)
 
 The following table breaks down the components in this example:
 

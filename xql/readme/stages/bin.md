@@ -167,5 +167,5 @@ dataset = xdr_data
 
 ## Related articles
 
-* **Stages**: [`comp`](broken-reference), [`alter`](broken-reference)
+* **Stages**: [`comp`](comp), [`alter`](alter)
 * **Functions**: [`count`](broken-reference), [`divide`](broken-reference)

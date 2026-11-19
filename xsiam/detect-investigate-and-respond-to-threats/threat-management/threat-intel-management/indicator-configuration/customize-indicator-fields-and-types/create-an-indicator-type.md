@@ -44,6 +44,6 @@ Create a new indicator type for the employee email addresses which contain the â
 
     You can map fields returned using an integration such as Active Directory to obtain more data about the actual user to whom the email belongs. You can also collect data using integrations such as Okta (MFA, SSO), SIEM, and email security. Fields such as **Username**, **Full name**, and various groups the user is part of as well as other identifiers are returned to context and mapped into the indicator using the custom fields.
 
-    ![use-case-custom-indicator-type-mapping.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-e5cacb18f289dff366533e2a41fbe53a0cee5614%2F6cb827f28e337b847fe751688832ce5fb2bd6b7d9c48c03ee7f7e2771dd492b5.png?alt=media)
+    ![use-case-custom-indicator-type-mapping.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-e5cacb18f289dff366533e2a41fbe53a0cee5614%2F802bf974e5d4e74b5c84a453434bd7b6ad72f3e6356f7480df2a79ab60c88a77.png?alt=media)
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>If you miss mapping any field, you can create additional new indicator fields and either relate them to all indicator types, or relate them only to the new indicator type (recommended).</p></div>

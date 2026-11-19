@@ -24,8 +24,8 @@ Follow these steps to deploy the MDM profile for macOS endpoints running the Cor
 
 #### Signed Bluetooth profile
 
-{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2FpVXDpWET8p7KAz2ZOOUK%2FCortexXDR_Bluetooth_Profile_V1_Signed.zip?alt=media&token=fef9c6b7-7a0d-406b-ac4e-b3d6c52aed83" %}
+{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-ca3b5bc1ab2068aadd8c5c13600572a383a151a9%2FCortexXDR_Bluetooth_Profile_V1_Signed.zip?alt=media" %}
 
 #### Unsigned Bluetooth profile
 
-{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2FKkvNcY64dOQQT8gaXhYd%2FCortexXDR_Bluetooth_Profile_V1_Unsigned%20.zip?alt=media&token=64fd7e3b-19fb-4fd5-8ea1-0fa580edcd8d" %}
+{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-edbb3ea3467c40707d88918e099fe564acabdb3e%2FCortexXDR_Bluetooth_Profile_V1_Unsigned%20.zip?alt=media" %}

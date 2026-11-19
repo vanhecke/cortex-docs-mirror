@@ -96,6 +96,3 @@ dataset = xdr_data
 
 * **Stages**: [`comp`](../stages/comp), [`fields`](../stages/fields), [`limit`](../stages/limit)
 * **Functions**: [`list`](list_with_comp_stage), [`count`](count_with_comp_stage), [`count_distinct`](count_distinct)
-
-
-

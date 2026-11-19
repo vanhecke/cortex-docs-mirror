@@ -12,7 +12,7 @@ The **Threat Intel Dashboard** visualizes threat intelligence data, such as thre
 
 You can use the dashboard as provided or clone and modify it to suit your needs.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FEpQIzeotW51HYMVhvRXz%2Funknown.png?alt=media&#x26;token=f880be13-5ea6-4745-8e46-5b868ccbf045" alt="This screenshot from Cortex UI shows the Threat Intel Dashboard." height="423" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-820729e59f2584e5ddcb23e5be75778433d8141d%2Fxti-threat-intel-dashboard.png?alt=media" alt="This screenshot from Cortex UI shows the Threat Intel Dashboard." height="423" width="624"><figcaption></figcaption></figure>
 
 ## Accessing the dashboard
 
@@ -22,7 +22,7 @@ Alternatively, you can access it from **Dashboards & Reports → Dashboard**. Fr
 
 If you position the cursor over a specific dashboard widget, you can access the related XQL query by selecting the XQL link in the top-right corner of the widget:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FqhAsdmrpK2GSifCHj25P%2Funknown.png?alt=media&#x26;token=9e4efd68-1fef-4829-8fac-79ca60e850c0" alt="This screenshot from Cortex UI shows how to view the XQL source behind a widget in the Threat Intel Dashboard." height="240" width="446"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4a5c865ec671e981a68e33ec21cfb7bc1bb12db3%2Fxti-dashboard-widget.png?alt=media" alt="This screenshot from Cortex UI shows how to view the XQL source behind a widget in the Threat Intel Dashboard." height="240" width="446"><figcaption></figcaption></figure>
 
 ## Dashboard content
 

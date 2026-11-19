@@ -56,8 +56,8 @@ A long-running container does not run in an issue context. Use these dedicated f
 
 Use the integration context to store information and manage each container instance state. Use:
 
-* `demisto.setIntegrationContext(context)`&#x20;
-* `demisto.getIntegrationContext()`.&#x20;
+* `demisto.setIntegrationContext(context)`
+* `demisto.getIntegrationContext()`.
 
 The context is a dictionary such as `{'key': 'value'}`. Values must be strings. Convert complex objects to JSON before storing them.
 

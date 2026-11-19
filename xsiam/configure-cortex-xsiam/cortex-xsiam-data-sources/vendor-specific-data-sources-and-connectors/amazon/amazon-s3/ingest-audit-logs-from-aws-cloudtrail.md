@@ -88,7 +88,7 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
 
            You can retrieve your bucket’s ARN by opening the [Amazon S3 Console](https://console.aws.amazon.com/s3/) in a browser window. In the Buckets section, select the bucket that you created for collecting the AWS CloudTrail logs, click Copy ARN, and paste the ARN in the field.
 
-           <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FQ0HKKosAuodsupQR3Aqk%2Fbuckets.png?alt=media&#x26;token=d682e8c4-daf9-4bc3-b94d-c4e1d8c91934" alt=""><figcaption></figcaption></figure>
+           <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b05c361ab7ff71feace2a133c6f5111f0c4193d7%2Fbuckets.png?alt=media" alt=""><figcaption></figcaption></figure>
 
            <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>For more information on granting permissions to publish messages to an SQS queue, see <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/grant-destinations-permissions-to-s3.html">Granting permissions to publish event notification messages to a destination</a>.</p></div>
 

@@ -114,7 +114,7 @@ To use NGFW as a control, you must ensure the Cortex platform can ingest your fi
    4. **Associated Networks**: Select your tenant from the drop-down.
    5. Click **Next** to save your Security Control.
 
-<div data-with-frame="true"><figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FnTJdUrhIJj8JZRH4A5KD%2Fimage.png?alt=media&#x26;token=904d5e58-19d9-4d64-8c6c-cebb29ea4a98" alt=""><figcaption><p><strong>Asset protected by deployed NGFW Compensating Control</strong></p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-58c69889084c239d5b743647d2f5a6a8754302c0%2Fimage%20(38).png?alt=media" alt=""><figcaption><p><strong>Asset protected by deployed NGFW Compensating Control</strong></p></figcaption></figure></div>
 
 #### Determining Effectiveness
 
@@ -336,7 +336,7 @@ Follow the steps below to create an effectiveness rule:
    *   **Effectiveness Level**: Set to **Effective** if the Controls address the vulnerability.\
        <br>
 
-       <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fp4vXbuIl8rnsb3Xfnbjf%2Fimage.png?alt=media&#x26;token=c7bc1c24-037d-4f09-b5aa-bc1aa049f575" alt=""><figcaption></figcaption></figure>
+       <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-bd1714ab2d0f892da284f15ff5867f35dbc25c1f%2Fimage%20(40).png?alt=media" alt=""><figcaption></figcaption></figure>
 3. **Review and Save** the rule. After it is in effect, any new finding that matches these criteria will automatically have its effectiveness set to **Effective**.
 
 ## **Manage effectiveness rules**

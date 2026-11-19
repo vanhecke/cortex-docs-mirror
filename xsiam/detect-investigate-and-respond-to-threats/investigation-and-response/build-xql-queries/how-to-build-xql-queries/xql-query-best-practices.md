@@ -675,4 +675,3 @@ Before you save or schedule a query, verify the following:
 * [ ] Very long timeframes are split into segments.
 * [ ] Each stage is on its own line, and the query is commented.
 * [ ] The compute units and duration have been reviewed in the **Query Center**.
-

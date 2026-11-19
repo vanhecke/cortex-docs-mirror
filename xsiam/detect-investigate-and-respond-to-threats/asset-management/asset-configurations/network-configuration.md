@@ -106,7 +106,7 @@ The detailed view is displayed to the right of the table. External IP address ra
 
 1. Select Assets → Network Configuration → **Internal Domain Suffixes**.
 2. In the **Internal Domain Suffixes** section, **+Add** the domain suffix you want to include as part of your internal network. For example, **`acme.com`**.
-3. Select ![network-mapper-enter.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-1bae499399c7e33bf961f3e38fede70604d4d5d8%2F74e0fe79ef021bc9355f21d7aa7eba932faf3c58e9b1fc3b82819f379ef4fc6e.png?alt=media) to add to the **Domains List**.
+3. Select ![network-mapper-enter.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-1bae499399c7e33bf961f3e38fede70604d4d5d8%2F89d04bdb6f6056783b1c23cbe1ff492056e7b8e83abd292a76afec2c19ab20e4.png?alt=media) to add to the **Domains List**.
 
 </details>
 

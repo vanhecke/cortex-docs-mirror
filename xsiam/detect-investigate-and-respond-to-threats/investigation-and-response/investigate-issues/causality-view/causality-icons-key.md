@@ -43,7 +43,7 @@ A number next to the alert icon indicates that there are multiple alerts. This i
 
 This example shows AI activity from the Microsoft Copilot was detected.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F1i4NprVitYwb4Abwh3Ox%2FAI_Causality_example.png?alt=media&#x26;token=44c15af5-f2a4-4d54-bbf4-35d55c579ce1" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5ceaa746f4955ee6d5b22c3e995c7a8ceb9f7dd9%2FAI_Causality_example.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 ### **Cloud event icons**
 
@@ -76,7 +76,7 @@ Event icons indicate the type of activity that occurred.
 
 | Icon                                                                                                                                                                                                                                                                                                                                | Description          |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
-| <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FclyBLPyz9pAWIplMl2U8%2FAI%20icon.png?alt=media&#x26;token=898b6f16-3e03-4d3c-af97-a0e0304bf0e8" alt="DotNet__event_icon_.png" data-size="line">                                                   | AI activity          |
+| <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-f8a0b71739edcb1bc9857cc902f5f05d8b5628f3%2FAI%20icon.png?alt=media" alt="DotNet__event_icon_.png" data-size="line">                                                                      | AI activity          |
 | <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2b752170ee3056818f3c4ad840fad02618267d3e%2F6ab77942d9c24338fc62a97181cac509c4279089c864b7ca48508a30308cf623.png?alt=media" alt="DotNet__event_icon_.png" data-size="line">               | DotNet               |
 | <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-1e88a2a8b5f8230d83498fb436ed836050e7c2b2%2Fe66638cd251b565580c27fb9700242443401f011b0d916768b2a0983b28dff35.png?alt=media" alt="Event_log__event_icon_.png" data-size="line">            | Event log            |
 | <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-40d3e0886acbd8c0ac886b160c6dc6f28195ad73%2Fc60c432bf1613885709995b578212773a824309f5a3657b6318eecca02643dba.png?alt=media" alt="File__event_icon_.png" data-size="line">                 | File                 |

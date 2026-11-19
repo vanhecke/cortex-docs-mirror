@@ -59,7 +59,7 @@ The following is an example of a rollout plan for deploying a Cortex XDR agent u
 
 **Phase 5: Full rollout:** Complete the rollout by updating the remaining 20% of the organization’s endpoints. By this point, the majority of systems should have been thoroughly tested, reducing the risk of issues in the final stage. Once complete, 100% of the organization will be updated.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F164I2SELSjUDYHImLKfs%2Fimg-12e0e14420316a703b2855677e9c9c14.gif?alt=media&#x26;token=a71ffb74-99b3-4d2b-ac4e-2a132c15dee0" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-db1880af14014aac99b0130e185b562a2745b368%2Fimg-12e0e14420316a703b2855677e9c9c14.gif?alt=media" alt=""><figcaption></figcaption></figure>
 
 ### Guidelines for planning content updates
 
@@ -81,7 +81,7 @@ The following is an example of a rollout plan over a period of one week for depl
 
 **Phase 4: Full rollout:** Increase the deployment to include medium and high-risk systems, until the entire organization is updated.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fl972zHPPkRYNytRAx6NY%2F4guidelines.gif?alt=media&#x26;token=7b7f8da2-7f6f-4b60-bf2d-8bd899567349" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-7ba7a069cba51c07cbe6466cb27aa090b896d4c1%2F4guidelines.gif?alt=media" alt=""><figcaption></figcaption></figure>
 
 ### How to configure agent and content update settings
 

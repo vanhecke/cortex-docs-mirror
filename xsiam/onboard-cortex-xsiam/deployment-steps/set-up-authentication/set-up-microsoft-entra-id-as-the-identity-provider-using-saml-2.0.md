@@ -50,13 +50,13 @@ Within Microsoft Entra ID, assign users to [security groups](https://learn.micro
     ![Azure-Basic-SAML-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-85f4f582526efad63865a493fbfe299d8b66903a%2F5d9059fd43ccdd79d3bb9c02468582bc63c136cb752a192328903fc42efa14ef.png?alt=media)
 2.  Paste the **Single sign-on URL** and the **Audience URI (SP Entity ID)** that you copied from the Cortex XSIAM SSO settings. The **Single sign-on URL** from Cortex XSIAM should be pasted in the **Reply URL** and the **Sign on URL** fields. The **Audience URI (SP Entity ID)** value from Cortex XSIAM should be pasted in the **Identifier (Entity ID)** and **Relay State** fields. This allows users to log in to Cortex XSIAM directly from Microsoft Entra ID.
 
-    ![azure-basic-saml.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-eb9b1983e2265d7a1d0ece3ae1046a8e46cc0922%2F8fbcadf2f51fc81161133413e77aec4d47252eea8cee8eae09ba7635d0823cde.png?alt=media)
+    ![azure-basic-saml.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-eb9b1983e2265d7a1d0ece3ae1046a8e46cc0922%2Fbc199ea56fab8801f5027e883c5b851034adfe2b39f070ae7b34c8975c180bdc.png?alt=media)
 3.  In the **SAML Certificates** section, click **Edit** and verify that Microsoft Entra ID is configured to sign both the response and the assertion.
 
     ![Azure-Sign-Certificate-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d1c1104a7f6ddd9d21777c8511fe62ac89bfacde%2F3613d1ba7aba13986fbe7e0f968d29647908e036d9b385475509d34c9d06931b.png?alt=media)
 4.  To have Microsoft Entra ID send group membership for the user in the SAML token, you must **+ Add a group claim** in the **Attributes & Claims** section. Send the **Security groups**, using the source attribute **Group ID**. Use the word or phrase you selected when configuring Microsoft Entra ID security groups (such as Cortex XSIAM) to create a filter. Customize the name of the group claim as **memberOf**.
 
-    ![Azure-memberof-Group-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c089d4f3411e072709edfc8c66bf8bfabf3662ba%2F6f50e9f9f45b3ca78660c01afd8b892b38a44f64cc8ab0cf74b9379c1323325c.png?alt=media)
+    ![Azure-memberof-Group-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c089d4f3411e072709edfc8c66bf8bfabf3662ba%2Fb75091bba6cd7e85d46cce05731877beae6d42bdbd6ba6a6376f1d896e60962b.png?alt=media)
 5. In addition to group membership, verify that there are also claims for:
    * Email address
    * First Name
@@ -70,12 +70,12 @@ Within Microsoft Entra ID, assign users to [security groups](https://learn.micro
 
 1.  In Microsoft Entra ID, from the **Single sign-on** page, in the **Set up Cortex XSIAM Production** section, copy the values for the **Login URL** and **Microsoft Entra ID Identifier**. You need these values to configure the SSO Integration in Cortex XSIAM.
 
-    ![Azure-XSOAR-Settings-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b0ce012448027c1e7cdf40dfc4eb8f3125224369%2F2d47e9f2ab42dda32880a4cb8120a91af116d242a4481376554d286e2890e41d.png?alt=media)
+    ![Azure-XSOAR-Settings-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b0ce012448027c1e7cdf40dfc4eb8f3125224369%2F3f0e7dc8a4dc35cb00b3ae325b1e875c9aaef3be2814d6020ce882c58bc8f852.png?alt=media)
 2.  **Edit** **Attributes & Claims** and copy the values in the **Claim name** column. The claim name is case sensitive. You need these values to configure the SSO Integration in Cortex XSIAM.
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>The default attributes shown on the main single sign-on page in Microsoft Entra ID are not the values you need. You must click <strong>Edit</strong> next to <strong>Attributes and Claims</strong> to view and copy the actual values.</p></div>
 
-    ![Azure-claim-names-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5ab8d9abf01fbe6bf33cc0bd1702a89e95869388%2F8a8b69cf57443281440354a935aca2b2e9666103068f99e23ae272024fb8a585.png?alt=media)
+    ![Azure-claim-names-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5ab8d9abf01fbe6bf33cc0bd1702a89e95869388%2F91664535e7f4b59fe5be547b5bbce360be84e7d4053d887302579d84e7214012.png?alt=media)
 
 </details>
 
@@ -85,7 +85,7 @@ Within Microsoft Entra ID, assign users to [security groups](https://learn.micro
 
 From the SAML Certificates section in Microsoft Entra ID, **Download** the **Certificate (Base64)**. You need the contents of this file to configure the Cortex XSIAM SSO Integration.
 
-![Azure-download-certificate-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8ad69d3e110b2fe82439a8b351cc57cc1a40cec7%2F2325737f0859508b8178d05f118eef0d26e6a6d03af19b61c840f0efe7d01f70.png?alt=media)
+![Azure-download-certificate-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8ad69d3e110b2fe82439a8b351cc57cc1a40cec7%2F8b8d87e933827493f379b0036cc871d5e6f742d2e058f76917776373e4873af9.png?alt=media)
 
 </details>
 
@@ -117,7 +117,7 @@ The claim for the [membership attribute](#UUID-1192642a-c44e-58e5-4af1-b3654ab2e
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>The attribute claim name must exactly match the value sent by your IdP. In some cases, this may be the full attribute name/namespace, depending on the configuration of our IdP</p></div>
 
-    ![Azure-XSOAR-Attributes-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-47afc425dbbded48a09af338f5c3444e4724044b%2F94f233633ba78bd359a0d21be1be07f2322dadb5b580fe7a67ac0bebcd55dbe1.png?alt=media)
+    ![Azure-XSOAR-Attributes-8.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-47afc425dbbded48a09af338f5c3444e4724044b%2Fefa8259fc4e3a760e7351d8fb370776f044f99ae44676a53500f38607149593c.png?alt=media)
 6. (Optional) Under **Advanced Settings**, select the checkboxes for **ADFS** and **Compress encode URL (ADFS)**. In some circumstances, these fields may be required by your Microsoft Entra ID configuration.
 7. Save your settings.
 

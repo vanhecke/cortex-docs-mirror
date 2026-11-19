@@ -20,7 +20,7 @@ If **On-write File Examination** is enabled, the following file type hashes are 
 
 1. Go to **Investigation & Response → Response → Action Center** → **New Action**.
 2. Select **Add to Block List** or **Add to Allow List**.
-3.  Enter the SHA-256 hash of the file and click ![blue-arrow.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b47968b899f3a98d57cf861065aea89ac279de34%2Fabd4b966d975f5dbafe0a11234eccca4542a43850825284f0bf43eda2f372695.png?alt=media).
+3.  Enter the SHA-256 hash of the file and click ![blue-arrow.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b47968b899f3a98d57cf861065aea89ac279de34%2Fc8b507685b5853d21189cbd12bec7dd1460251742201a89c73baee159a0247c5.png?alt=media).
 
     You can add up to 100 file hashes at one time. If you add a comment, it is added to all the hashes you added in this action.
 4. Click **Next**.

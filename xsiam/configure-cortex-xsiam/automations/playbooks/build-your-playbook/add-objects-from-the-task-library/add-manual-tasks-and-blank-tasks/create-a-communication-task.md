@@ -33,13 +33,13 @@ In this example, the message and survey will be sent to recipients every hour fo
 
 The SLA is six hours. If the SLA is breached, the playbook will proceed according to the Yes condition.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fc4j8oSIbfnxONTOaCTbh%2Fimage.png?alt=media&#x26;token=18dfa3b6-feb7-46e9-b091-82ae8169e840" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-cfd8d7439b5e3d6a90b6d6284d1d65f07b610b23%2Fimage%20(46).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 In this example, a message and survey are sent by email to all users with the Analyst role. We are not including a message body because the message subject is the survey question we want recipients to answer. There are three reply options, Yes, No, and Not sure. In the playbook, we will only add conditions for the Yes and No replies. We require recipient authentication, which first involves setting up authentication.
 
 We require recipient authentication, which first involves setting up authentication.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fry3EEY4vvEaYxlBPzPF2%2Fimage.png?alt=media&#x26;token=b9cafbd6-c20a-4812-bb0c-3fbf2b5bdab1" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-f253ebefcc88d80836ece051c088b015a48f06ac%2Fimage%20(47).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -101,11 +101,11 @@ Stand-alone question with a single-select answer
 
 In this example, we create a stand-alone question with a single-select answer. This question is not mandatory. If we select the **First option is default** checkbox, the reply option "0" is the default value in the answer field.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FDY3dDe8mETYpgdGn7OZw%2Fimage.png?alt=media&#x26;token=e6544cd7-bbea-4c4d-8cfc-c6589e8f8e1a" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-25d9f02691d83e7c24c5cf26bed1fd29f9e25da3%2Fimage%20(60).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 In this example, create a question based on a custom issue field that is marked as mandatory. You can add a question based on a field. To add a field, click **Add Question based on field**.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FB2kfbQF4bdmYeL7GMPL6%2Fimage.png?alt=media&#x26;token=e147919e-d397-4266-a5d8-9fcba1a63577" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-447cb7a594591e51aad1b972a47625c347de2ea0%2Fimage%20(61).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -121,7 +121,7 @@ Set up playbook communication task authentication
 
 1. Set up your SSO if it is not already configured. See [Authenticate users using SSO](../../../../../../onboard-cortex-xsiam/deployment-steps/set-up-authentication/authenticate-users-using-sso) for more details.
 2. In the Task details of your playbook communication task, check **Require users to authenticate** to have your SAML or AD authenticate the recipient before allowing them access to the form.\
-   ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Ftg9TL7dcKjUDI5zjqNj5%2Fimage.png?alt=media\&token=f52fe729-126d-40f3-857a-1c5037e0b19d)
+   ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4e64bcb38d98d4d36a30ebde90642ece2a1c11df%2Fimage%20\(62\).png?alt=media)
 
 </details>
 

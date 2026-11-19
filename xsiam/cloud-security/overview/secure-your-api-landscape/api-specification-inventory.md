@@ -30,7 +30,7 @@ The following table describes the fields that are available for each API specifi
 
 Click the API asset to open the side card. Each tab includes detailed information from the parsed data of the API.
 
-You can add **Comments** (![api\_specification\_comments.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a7974396089336a16748c961bb598870194f6ddb%2Fca0e3eb2f6b905ef9e0e2310ae50eb4c4381088e1cef935638625ed4d1be7325.png?alt=media)) to the specification, providing additional context about the API endpoints or other relevant information.
+You can add **Comments** (![api\_specification\_comments.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a7974396089336a16748c961bb598870194f6ddb%2Fca0e3eb2f6b905ef9e0e2310ae50eb4c4381088e1cef935638625ed4d1be7325.png?alt=media\&token=4586fae8-295f-48c1-8560-2dd371c28854)) to the specification, providing additional context about the API endpoints or other relevant information.
 
 <details>
 

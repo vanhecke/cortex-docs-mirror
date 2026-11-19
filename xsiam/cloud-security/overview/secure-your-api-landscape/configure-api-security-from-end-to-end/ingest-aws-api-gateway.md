@@ -16,7 +16,7 @@ Integrate AWS API Gateway with Cortex XSIAM to begin scanning the APIs for poten
 
 In Cortex XSIAM, set up the **AWS API Gateway** data source to integrate with the AWS API Gateway.
 
-1. From **Settings** → **Data Sources** , click ![add\_data\_source.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FOIaeLn27a0CE3EfKco5n%2Fadd_data_source.png?alt=media\&token=f14b9dae-3afe-40e9-a6b8-573bef61a16f) and search for **AWS API Gateway** and then click **Connect** or **Connect Another Instance**.
+1. From **Settings** → **Data Sources** , click ![add\_data\_source.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-45bde8d88c11613432ec9b66edd06e77ebf670ba%2Fadd_data_source.png?alt=media) and search for **AWS API Gateway** and then click **Connect** or **Connect Another Instance**.
 2. In the **AWS API Collector** wizard, enter a relevant name and click **Create and Proceed**.
 3.  Copy the key and save it for later.
 

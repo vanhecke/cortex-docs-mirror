@@ -72,9 +72,9 @@ g. Review the settings, and then click **Review and create**.
 
 a. Install/uninstall the extension using the following files:
 
-{% file src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FiRAULe8RTbfFeBb8uQ2g%2Fcdsx_install.reg.zip?alt=media&token=d58206a1-6350-4cb0-a604-74ba96162ae1" %}
+{% file src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-f393d835794719b6b873a0fcf893ec308349f588%2Fcdsx_install.reg.zip?alt=media" %}
 
-{% file src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fd1W3MUusZjRGkUOrcyyt%2Fcdsx_uninstall.reg.zip?alt=media&token=21984018-74ec-4319-aa4c-582a1f0c309d" %}
+{% file src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-7ce98b00bafd872ca05e2a48abef4eaf601c7a6d%2Fcdsx_uninstall.reg.zip?alt=media" %}
 
 b. Instead of step a, you can also add the following to the registry using `reg IMPORT <file.reg>`:
 

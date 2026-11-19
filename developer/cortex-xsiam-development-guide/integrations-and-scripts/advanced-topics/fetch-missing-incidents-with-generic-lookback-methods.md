@@ -38,7 +38,7 @@ The following generic methods implement lookback. For more information about the
 * `update_last_run_object()`: Updates the existing last run object and returns the updated object. The method gets the found IDs from the `get_found_incident_ids()` helper. The method gets the new time and limit from the `create_updated_last_run_object()` helper.
 
 {% hint style="info" %}
-&#x20;If more issues than the limit remain after duplicates are filtered out, `fetch-incidents` gets only up to the limit number of issues.
+If more issues than the limit remain after duplicates are filtered out, `fetch-incidents` gets only up to the limit number of issues.
 {% endhint %}
 
 ### Lookback helper methods

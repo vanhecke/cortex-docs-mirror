@@ -36,7 +36,7 @@ The reputation requires a single input argument named **`input`** that accepts a
 | -------- | -------------------- |
 | `input`  | The indicator value. |
 
-![reputation-script-8-set.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-17ced79f8bfab47783fd8ec3e21611a45a595e22%2F56a7e2f9471a912ffc6450142b176b75348f8e4f767dd1e7e4b4c8b22935be28.png?alt=media)
+![reputation-script-8-set.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-17ced79f8bfab47783fd8ec3e21611a45a595e22%2F6918ab4ff6f9bbce4d11c0f9159cc1885c66543d83603b1c7f96d38bc9d1ecf4.png?alt=media)
 
 </details>
 

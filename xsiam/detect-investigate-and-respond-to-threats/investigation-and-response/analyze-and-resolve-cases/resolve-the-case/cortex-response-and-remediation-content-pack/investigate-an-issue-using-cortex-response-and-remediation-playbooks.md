@@ -44,7 +44,7 @@ The Cortex Response and Remediation playbooks are a series of tasks, scripts, co
 3. In the Issue Investigation panel, click the **Work Plan** tab. A message appears that recommends which Cortex Response and Remediation playbook you should run on this issue.
 4. Click **Run**. A single instance of the playbook will run.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FG6IrlHYLXaMhjRsqIgQ9%2FResponse_Remediation_Playbook.png?alt=media&#x26;token=3c589f5c-1256-4706-9aab-8d92578b7961" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d3350024c6f2c250fa52c2ec0869f9dd0ff17c6e%2FResponse_Remediation_Playbook.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 </details>
 

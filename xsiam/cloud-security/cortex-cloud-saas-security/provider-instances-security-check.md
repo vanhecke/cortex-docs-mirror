@@ -10,7 +10,7 @@ tags:
 
 The **Provider Instances** page provides a high-level aggregation of tenant security scores and an interactive, list view for analyzing and remediating individual instances.
 
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fx9JcEbsgHuDFKPWsALgl%2Funknown.png?alt=media&#x26;token=3516186e-f6fb-4d79-b1ab-b179e6fac8b9" alt="" height="383" width="624">
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4f6ab9347fa5695ad278f3236dc5e47b5b169e53%2Funknown%20(6).png?alt=media" alt="" height="383" width="624">
 
 \
 This page consolidates SaaS application security posture data across all onboarded instances:

@@ -96,7 +96,7 @@ To ensure Cortex XDR correctly identifies and manages the agent and associated l
 
 ### Cortex XDR agent compatibility with virtual applications
 
-You can determine where to deploy the Cortex XDR agent using [Where can I install the Cortex XDR agent?](https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/) in the Palo Alto Networks Compatibility Matrix. The following virtual applications require a unique installation workflow.
+You can determine where to deploy the Cortex XDR agent using [Where can I install the Cortex XDR agent?](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/fZ8QSMnkjnXpuOeuRcam/) in the Palo Alto Networks Compatibility Matrix. The following virtual applications require a unique installation workflow.
 
 <details>
 

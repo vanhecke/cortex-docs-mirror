@@ -30,8 +30,8 @@ How to register an action
 {% step %}
 Do one of the following:
 
-* Click the **Agentic Assistant** icon in the upper right hand corner and expand the side panel ![expandmenuicon.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-cc266222a596087d06dbfe1b25b52ee2a5531f2a%2F8831cde7fbca80ad67ac9b3c66b235a05414231896644e75d9c710d05741d244.png?alt=media) to access the **Agentic Assistant Hub** menu item. From the **Actions** tab of the **Agentic Assistant Hub**, click **Register new action**.
-* Within the script creation or editing screen, click <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FORBYsY4Y6C7i1fV0zajJ%2F860e6eb54bd3ae665125051cdb957ddbd3d9c026f75c4b54acce3f0d35f08d04.png?alt=media&#x26;token=24ae450e-c7ee-4c30-95a9-72eb53db0516" alt="three-dots.png" data-size="line"> when viewing or editing a script and select **Register as action**.
+* Click the **Agentic Assistant** icon in the upper right hand corner and expand the side panel ![expandmenuicon.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-cc266222a596087d06dbfe1b25b52ee2a5531f2a%2F8831cde7fbca80ad67ac9b3c66b235a05414231896644e75d9c710d05741d244.png?alt=media\&token=cd4020fb-da82-4af6-a8a0-7b30bd67474d) to access the **Agentic Assistant Hub** menu item. From the **Actions** tab of the **Agentic Assistant Hub**, click **Register new action**.
+* Within the script creation or editing screen, click <img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-17030633e32a476cfe3a91a3e4c5e848671aa37f%2F860e6eb54bd3ae665125051cdb957ddbd3d9c026f75c4b54acce3f0d35f08d04.png?alt=media" alt="three-dots.png" data-size="line"> when viewing or editing a script and select **Register as action**.
 * Within the **AI Prompts** library, select a prompt and click the more options icon to **Register as action**.
 {% endstep %}
 

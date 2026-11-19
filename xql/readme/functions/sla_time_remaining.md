@@ -28,7 +28,7 @@ The remaining time is the SLA goal minus the time the SLA has been active, and a
 
 * Time spent paused does not count against the SLA, so a case that is paused does not continue to lose remaining time.
 * For an SLA that is still running, the remaining time reflects the elapsed time up to now; for a completed SLA, it reflects the total time it took to resolve.
-* The function can be used in the `filter` ,  `sort`,  and `comp` stages, and supports arithmetic and comparison operators (`<`, `>`, `<=`, `>=`, `=`) for building "at risk" and "breached" views.
+* The function can be used in the `filter` , `sort`, and `comp` stages, and supports arithmetic and comparison operators (`<`, `>`, `<=`, `>=`, `=`) for building "at risk" and "breached" views.
 * Because the return value is a numeric duration in seconds, it is compatible with statistical functions such as `percentile()`, `median()`, `avg()`, `min()`, and `max()`.
 * The function is available to XQL widgets in dashboards and reports, and can be executed through PAPI (for example, `POST /public_api/v1/xql/get_query_results/`).
 
@@ -140,4 +140,3 @@ dataset = cases
 
 * **Functions**: [`is_sla_breached`](is_sla_breached)
 * **Stages**: [`alter`](file:///8951409/Cortex_XQL_Command_Reference/Stages/alter.md), [`filter`](file:///8951409/Cortex_XQL_Command_Reference/Stages/filter.md), [`sort`](file:///8951409/Cortex_XQL_Command_Reference/Stages/sort.md), [`comp`](file:///8951409/Cortex_XQL_Command_Reference/Stages/comp.md), [`config`](file:///8951409/Cortex_XQL_Command_Reference/Stages/config.md)
-

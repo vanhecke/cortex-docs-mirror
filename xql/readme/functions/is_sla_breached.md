@@ -25,7 +25,7 @@ The `is_sla_breached()` function returns a boolean:
 ## Usage notes
 
 * Time spent paused does not count toward a breach, so a case that is paused does not continue to lose remaining time.
-* The function can be used in the `filter` ,  `sort`,  and `comp`  stages. It is especially useful for quick filtering, for example `filter is_sla_breached(resolution_sla) = true`.
+* The function can be used in the `filter` , `sort`, and `comp` stages. It is especially useful for quick filtering, for example `filter is_sla_breached(resolution_sla) = true`.
 * Use `is_sla_breached()` when you only need a yes/no breach flag; use [`sla_time_remaining` ](sla_time_remaining)when you need the numeric duration for ranking or aggregation.
 * The function is available to XQL widgets in dashboards and reports, and can be executed through PAPI (for example, `POST /public_api/v1/xql/get_query_results/`).
 
@@ -134,4 +134,3 @@ dataset = cases
 
 * **Functions**: [`sla_time_remaining`](sla_time_remaining)
 * **Stages**: [`alter`](file:///0960011/Cortex_XQL_Command_Reference/Stages/alter.md), [`filter`](file:///0960011/Cortex_XQL_Command_Reference/Stages/filter.md), [`sort`](file:///0960011/Cortex_XQL_Command_Reference/Stages/sort.md), [`comp`](file:///0960011/Cortex_XQL_Command_Reference/Stages/comp.md), [`config`](file:///0960011/Cortex_XQL_Command_Reference/Stages/config.md)
-

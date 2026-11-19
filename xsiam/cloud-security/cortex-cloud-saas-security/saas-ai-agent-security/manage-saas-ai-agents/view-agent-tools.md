@@ -15,7 +15,7 @@ An Agent Tool is a specific instance of a tool being utilized by a specific agen
 
 The SaaS Agent Tool page and dashboard focuses exclusively on posture risks introduced by the misconfiguration of the Agent Tool Wrapper layer.
 
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FEFjdVlNgadB1hh9hGVo3%2Funknown.png?alt=media&#x26;token=ac5762a3-f0a9-4cc6-ad51-8968247b3c00" alt="" height="361" width="624">
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5c28836380232a05c79c3e09fbc7694074904354%2Funknown%20(8).png?alt=media" alt="" height="361" width="624">
 
 Utilize the SaaS Agent tools widgets to view the potential risks introduced. These widgets provide insights into the total number of Providers and the Risk Breakdown. Select any provider from the page view to see a detailed breakdown of the following:
 
@@ -23,4 +23,4 @@ Utilize the SaaS Agent tools widgets to view the potential risks introduced. The
 * AI Ecosystem: This node-based graph shows the specific Parent Agent and all the Datastores and API connections accessed by the Tool.
 * Related Agents: Lists linked agents using this specific tool configuration.
 
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FMfq4641ZGXqP5uBTl4g8%2Funknown.png?alt=media&#x26;token=fb8f927c-3042-4e5d-be79-938fd5e336db" alt="" height="411" width="624">
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d9979dc8bd178642e48e46d443d27cf535f29535%2Funknown%20(9).png?alt=media" alt="" height="411" width="624">

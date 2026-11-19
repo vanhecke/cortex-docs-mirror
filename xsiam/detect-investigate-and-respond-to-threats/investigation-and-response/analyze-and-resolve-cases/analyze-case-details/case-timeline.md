@@ -21,7 +21,7 @@ Navigate the timeline using the following modes:
 
 ### **Access and review the timeline**
 
-To access the case timeline, click on **Overview** or **Detailed View** and select **Timeline** from the drop-down menu. In the case timeline, switch between **Table view** or **Journal view** by clicking on the respective icons ![timeline\_icons.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-28138f4f90dc3bedbe9f36b91a3b458d9514c36e%2F03de68aaa300a6f00f0cb9a34eac63c20fbb293809224458d9dc3d4521d09d98.png?alt=media).
+To access the case timeline, click on **Overview** or **Detailed View** and select **Timeline** from the drop-down menu. In the case timeline, switch between **Table view** or **Journal view** by clicking on the respective icons ![timeline\_icons.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-28138f4f90dc3bedbe9f36b91a3b458d9514c36e%2F03de68aaa300a6f00f0cb9a34eac63c20fbb293809224458d9dc3d4521d09d98.png?alt=media\&token=bea67720-c535-461b-8619-3d4e7c984454).
 
 Explore your timeline as follows:
 

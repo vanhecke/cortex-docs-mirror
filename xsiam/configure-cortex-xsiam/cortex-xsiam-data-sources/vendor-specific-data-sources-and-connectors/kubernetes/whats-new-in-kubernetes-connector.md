@@ -53,7 +53,7 @@ The following section describes the new features introduced in Kubernetes Connec
 
 #### Known limitations
 
-Refer to [KSPM limitations and system components](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/get-started-with-kubernetes-security/kspm-limitations-and-system-components) for known limitations.
+Refer to [KSPM limitations and system components](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/readme/kspm-limitations-and-system-components) for known limitations.
 
 ### Kubernetes Connector version 1.4
 
@@ -72,7 +72,7 @@ The following section describes the new features introduced in Kubernetes Connec
 
 #### Known limitations
 
-Refer to [KSPM limitations and system components](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/get-started-with-kubernetes-security/kspm-limitations-and-system-components) for known limitations.
+Refer to [KSPM limitations and system components](https://app.gitbook.com/s/SqNMu2K0VWh4WXps5pCW/readme/kspm-limitations-and-system-components) for known limitations.
 
 ### Kubernetes Connector version 1.3
 

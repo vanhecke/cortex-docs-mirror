@@ -46,7 +46,7 @@ Follow your hypervisor documentation to understand how to add a persistent disk 
 If your disk is not listed and you didn't shutdown your Broker VM in your hypervisor before manually adding a disk to the VM, you'll need to reboot the Broker VM before the disk details are detected by the Broker VM. This can be performed either in the hypervisor or directly in the Broker VMs page.
 {% endhint %}
 
-7\. In the **ARE YOU SURE?** dialog box that is displayed, confirm that you want to add the new disk to the broker's data caching space and are aware of all the ramifications by clicking **Yes, add**.&#x20;
+7\. In the **ARE YOU SURE?** dialog box that is displayed, confirm that you want to add the new disk to the broker's data caching space and are aware of all the ramifications by clicking **Yes, add**.
 
-8\. To apply your changes, click **Save**. \
+8\. To apply your changes, click **Save**.\
 Once completed, a notification is added to the Notification Center indicated whether the disk size was increased successfully. If not, the notification includes the errors encountered during the process. In addition, when the disk is added successfully, the total size of the disk space available is updated in the **DISK USAGE** column on the **Broker VMs** page.

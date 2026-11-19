@@ -16,7 +16,7 @@ Select an agent
 2. You can hover over each agent in the list to view a brief description of its primary focus.
 3. Select the agent that best suits your current task or investigation.
 
-![agent-drop-down.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-e2793ee8bccac8dc28ff63a68114d486d23f7a41%2Fc038355b626a616cdd5b957591d39b5c80bb7e3bd4b77a6b438900d0f98ba1e4.png?alt=media)
+![agent-drop-down.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-e2793ee8bccac8dc28ff63a68114d486d23f7a41%2Fc038355b626a616cdd5b957591d39b5c80bb7e3bd4b77a6b438900d0f98ba1e4.png?alt=media\&token=353bb918-6597-4fba-ab64-8ccc6eb2b6fd)
 
 **Select an agent from Slack**
 

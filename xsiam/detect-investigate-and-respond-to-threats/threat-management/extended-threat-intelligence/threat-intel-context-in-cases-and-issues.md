@@ -25,7 +25,7 @@ In the **Overview**, under **Artifacts**, you can see indicators extracted from 
 
 Expand each indicator that is listed here and hover over it to access more information about it, including **XTI Verdict**:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FPofqUtJWWAtEvAcTiUJz%2Funknown.png?alt=media&#x26;token=fbc994f3-1d55-4016-9e69-9280b9f91d5d" alt="This screenshot from Cortex UI shows the indicators listed under Artifacts in Overview view of a case." height="349" width="299"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-afd786edd6bdcc546f734de16c9f4502ab226d35%2Fxti-case-artifacts.png?alt=media" alt="This screenshot from Cortex UI shows the indicators listed under Artifacts in Overview view of a case." height="349" width="299"><figcaption></figcaption></figure>
 
 ### Threat Intel tab in case details
 
@@ -33,7 +33,7 @@ In the **Detailed** view of a case, access threat intel context through the **Th
 
 The following screenshot shows the **Threat Intel** tab and its content:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FuuXJoZ9rocaU0FHgc3Y6%2Funknown.png?alt=media&#x26;token=713c5521-93fc-43fb-8fd0-7998ffd4cc73" alt="This screenshot from Cortex UI shows the threat intel tab in the Details view of a case." height="263" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0397e5cb0f5820a1ad4a5d37892a799e873eef67%2Fxti-threat-intel-tab.png?alt=media" alt="This screenshot from Cortex UI shows the threat intel tab in the Details view of a case." height="263" width="624"><figcaption></figcaption></figure>
 
 The following widgets help you understand the indicators associated with the case:
 
@@ -55,7 +55,7 @@ Select a specific row to open the indicator’s XTI entry in a side panel, where
 
 When investigating an issue using the **Investigate** option, there is a section called **Indicators** in the issue **Overview** that lists indicators extracted from the issue:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F7BlyG5aYrBHoSFdKEcXj%2Funknown.png?alt=media&#x26;token=b7adeb52-0cf5-4550-9ed1-767fbb03a73f" alt="This screenshot from Cortex UI shows indicators associated with a specific issue, visible in the Overview of an issue." height="188" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a5041c0eeda75bb5ff602f68c4ebabf41e89b42b%2Fxti-investigate-issue.png?alt=media" alt="This screenshot from Cortex UI shows indicators associated with a specific issue, visible in the Overview of an issue." height="188" width="624"><figcaption></figcaption></figure>
 
 For each indicator, you can see the associated threat actors, malware families associated with that indicator, as well as XTI Verdict.
 
@@ -105,17 +105,17 @@ The following screenshots illustrate examples of the **Threat Intel** tab with B
 
 In this example, the system determined the activity to be an APT activity:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F76aSznPZ5Xtp22PjjI5y%2Funknown.png?alt=media&#x26;token=b3482036-888c-44a6-adca-0e3fa44f78a3" alt="This screenshot from Cortex UI shows a case that BTA determined to be an APT activity." height="360" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-6f0d7b51c452a3cad584c301deead8ccc1b150de%2Fxti-bta-apt.png?alt=media" alt="This screenshot from Cortex UI shows a case that BTA determined to be an APT activity." height="360" width="624"><figcaption></figcaption></figure>
 
 You can see the title and the summary of the findings, as well as suspected actor(s) (if attributed) and suspected origin (if attributed). To the right, you can find the widget visualizing threat associations.
 
 Select **Suspected Actor** to review the list of threat actors. Select a specific actor to view it in XTI Threat Intel Library.
 
-Select the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FFwFd9rZ4Xp3OAPNP6Vty%2Funknown.png?alt=media\&token=d6b1da5a-2535-48dc-b94b-caaec5c76933) (down arrow) to expand the BTA summary.
+Select the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-23cee2450c4b65429f49450553b3feec5b39c51d%2Fexpand-down-arrow.png?alt=media) (down arrow) to expand the BTA summary.
 
 If a threat actor has been attributed, you can access **Report Details** for each of the attributed threat actors:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FbILvRqobZMnxPl04Ofwm%2Funknown.png?alt=media&#x26;token=e00c18fe-734c-4e23-82e8-08ba8b888288" alt="This screenshot from Cortex UI shows a case with citations and a list of publications generated by BTA for a specific case." height="304" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-274be360ab488864e518a670b223b54b291605b0%2Fxti-bta-details.png?alt=media" alt="This screenshot from Cortex UI shows a case with citations and a list of publications generated by BTA for a specific case." height="304" width="624"><figcaption></figcaption></figure>
 
 Select a threat actor name to view **Actor Attribution Evidence** and **Source Publications** used for the attribution. Within the **Actor Attribution Evidence**, you can access clickable citations pointing you to specific reports that were used to attribute the actor. Under **Source Publications**, you can select a publication to access more information about it in XTI Threat Intel Library.
 
@@ -123,17 +123,17 @@ Select a threat actor name to view **Actor Attribution Evidence** and **Source P
 
 In this example, the system determined the activity to be a cybercrime:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F1YjfUFDcTevKfIVPRW5v%2Funknown.png?alt=media&#x26;token=ffe999a9-99d3-419a-b19f-fbfed0c7048e" alt="This screenshot from Cortex UI shows a case that BTA determined to be a cybercrime." height="409" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4b925a862b6b7cdd9f96d30206ae3f5654a9bd81%2Fxti-bta-cybercrime.png?alt=media" alt="This screenshot from Cortex UI shows a case that BTA determined to be a cybercrime." height="409" width="624"><figcaption></figcaption></figure>
 
 You can see the title and the summary of the findings, as well as suspected actor(s) (if attributed). To the right, you can find the widget visualizing threat associations.
 
 Select **Suspected Actor** to review the list of threat actors. Select a specific actor to view it in XTI Threat Intel Library.
 
-Select the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FFwFd9rZ4Xp3OAPNP6Vty%2Funknown.png?alt=media\&token=d6b1da5a-2535-48dc-b94b-caaec5c76933) (down arrow) to expand the BTA summary.
+Select the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-23cee2450c4b65429f49450553b3feec5b39c51d%2Fexpand-down-arrow.png?alt=media) (down arrow) to expand the BTA summary.
 
 If a threat actor has been attributed, you can access **Report Details** for each of the attributed threat actors:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FbILvRqobZMnxPl04Ofwm%2Funknown.png?alt=media&#x26;token=e00c18fe-734c-4e23-82e8-08ba8b888288" alt="This screenshot from Cortex UI shows a case with citations and a list of publications generated by BTA for a specific case." height="304" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-274be360ab488864e518a670b223b54b291605b0%2Fxti-bta-details.png?alt=media" alt="This screenshot from Cortex UI shows a case with citations and a list of publications generated by BTA for a specific case." height="304" width="624"><figcaption></figcaption></figure>
 
 Select a threat actor name to view **Actor Attribution Evidence** and **Source Publications** used for the attribution. Within the **Actor Attribution Evidence**, you can access clickable citations pointing you to specific reports that were used to attribute the actor. Under **Source Publications**, you can select a publication to access more information about it in XTI Threat Intel Library.
 
@@ -141,11 +141,11 @@ Select a threat actor name to view **Actor Attribution Evidence** and **Source P
 
 In this example, the system determined the activity to be an attack simulation:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FQ5A8eNHshvvmtfrC0TiO%2Funknown.png?alt=media&#x26;token=df61b7ca-484f-4823-b4d0-9642b0010af5" alt="This screenshot from Cortex UI shows a case that BTA determined to be an attack simulation." height="385" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8972b58c2cb5e4d5ef58aeb5e943e0fcba349449%2Fxti-bta-attack-simulation.png?alt=media" alt="This screenshot from Cortex UI shows a case that BTA determined to be an attack simulation." height="385" width="624"><figcaption></figcaption></figure>
 
 You can see the title and the summary of the findings. To the right, you can find the widget visualizing associated indicators.
 
-Select the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FFwFd9rZ4Xp3OAPNP6Vty%2Funknown.png?alt=media\&token=d6b1da5a-2535-48dc-b94b-caaec5c76933) (down arrow) to expand the BTA summary.
+Select the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-23cee2450c4b65429f49450553b3feec5b39c51d%2Fexpand-down-arrow.png?alt=media) (down arrow) to expand the BTA summary.
 
 In **Report Details**, you can see Evidence Summary about the observed activity.
 
@@ -153,11 +153,11 @@ In **Report Details**, you can see Evidence Summary about the observed activity.
 
 In this example, the system determined the activity to be non-attributable:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FvqUhg5QqFfMCpTsurAiq%2Funknown.png?alt=media&#x26;token=34ce6e97-a547-436c-a07f-ac1d448f80a5" alt="This screenshot from Cortex UI shows a case that BTA determined to be an non-attributable." height="188" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-e313380a30525539857f0144221e3b327389af3c%2Fxti-bta-nonattributable.png?alt=media" alt="This screenshot from Cortex UI shows a case that BTA determined to be an non-attributable." height="188" width="624"><figcaption></figcaption></figure>
 
 You can see the title and the summary of the findings. To the right, you can find the widget visualizing associated indicators.
 
-Select the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FFwFd9rZ4Xp3OAPNP6Vty%2Funknown.png?alt=media\&token=d6b1da5a-2535-48dc-b94b-caaec5c76933) (down arrow) to expand the BTA summary.
+Select the ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-23cee2450c4b65429f49450553b3feec5b39c51d%2Fexpand-down-arrow.png?alt=media) (down arrow) to expand the BTA summary.
 
 In **Report Details**, you can see Evidence Summary about the observed activity..
 

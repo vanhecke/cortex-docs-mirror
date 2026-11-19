@@ -20,7 +20,7 @@ In order to ingest alert and host data, they must be configured correctly at bot
 
 1.  Configure data collection from CrowdStrike APIs.
 
-    1. In the CrowdStrike Falcon application, select ![cs-logo.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FJXfbTd872zIj7JDXSBN2%2Ffalcon_icon.png?alt=media\&token=81ff5673-575f-4e39-8270-168386c53729) Support → API Clients and Keys.
+    1. In the CrowdStrike Falcon application, select ![cs-logo.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-63acfa725db6a9278cfddfd474675f693fd967f0%2Ffalcon_icon.png?alt=media) Support → API Clients and Keys.
     2. Under the OAuth2 API Clients section, Add new API client.
     3. Configure your new API client with these settings
        * CLIENT NAME: Specify a name for the new API client.

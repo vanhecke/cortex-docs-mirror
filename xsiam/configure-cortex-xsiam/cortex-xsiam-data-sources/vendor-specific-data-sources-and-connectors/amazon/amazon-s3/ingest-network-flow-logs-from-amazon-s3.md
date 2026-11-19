@@ -54,7 +54,7 @@ Configure Cortex XSIAM to receive network flow logs from Amazon S3 using the Clo
          * Template source: Select Upload a template file.
          *   Upload a template file: Choose file, and select the `cortex-xdr-create-s3-with-sqs-flow-logs.json` file that you downloaded from Cortex XSIAM.
 
-             <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fu8N4bMGKrHsIn3WaUY9j%2Fcreate_stack.png?alt=media&#x26;token=0f49722a-316f-4d45-a5ad-199bd520b92f" alt=""><figcaption></figcaption></figure>
+             <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-bd07913d760746ea70d1cee302599e2027ef0cf0%2Fcreate_stack.png?alt=media" alt=""><figcaption></figcaption></figure>
     5. Click Next.
     6. In the Specify stack details page, configure the following stack details.
        * Stack name: Specify a descriptive name for your stack.
@@ -63,7 +63,7 @@ Configure Cortex XSIAM to receive network flow logs from Amazon S3 using the Clo
          * Publisher Account ID: Specify the AWS IAM user account ID with whom you are sharing access.
          *   Queue Name: Specify the name for your Amazon SQS queue to create, where you can leave the default populated name as xdr-flow or create a new one. The name must be unique.
 
-             <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fl9Dd8yYtFNisFHnMtnxq%2Fspecify_stack_details.png?alt=media&#x26;token=1e8cbfa9-d692-44c2-8087-479becbc8def" alt=""><figcaption></figcaption></figure>
+             <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-85a2f4f639611c997ee7105810a69ce8e08cca0f%2Fspecify_stack_details.png?alt=media" alt=""><figcaption></figcaption></figure>
     7. Click Next.
     8. In the Configure stack options page, there is nothing to configure, so click Next.
     9.  In the Review page, look over the stack configurations settings that you have configured and if they are correct, click Create stack. If you need to make a change, click Edit beside the particular step that you want to update.
@@ -77,7 +77,7 @@ Configure Cortex XSIAM to receive network flow logs from Amazon S3 using the Clo
        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> To create a new VPC, click Launch VPC Wizard. For more information, see <a href="https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html">AWS VPC Flow Logs</a>.</p></div>
    2.  From the list of Your VPCs, select the checkbox beside the VPC that you want to configure to create flow logs, and then select Actions → Create flow log.
 
-       <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Ffbn3IeZabZlFfT9VvhTs%2Fcreate_flow_log.png?alt=media&#x26;token=5e3a99d5-a73c-445d-9643-9ed51546829b" alt=""><figcaption></figcaption></figure>
+       <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-3eb74ab7c8e1202cfc1cd202cc419c3ca4b1719b%2Fcreate_flow_log.png?alt=media" alt=""><figcaption></figcaption></figure>
    3. Configure the following Flow log settings:
       * Name - optional: (Optional) Specify a descriptive name for your VPC flow log.
       * Filter: Select All types of traffic to capture.
@@ -87,7 +87,7 @@ Configure Cortex XSIAM to receive network flow logs from Amazon S3 using the Clo
 
           You can retrieve your bucket’s ARN by opening another instance of the AWS Management Console in a browser window and opening the [Amazon S3 console](https://console.aws.amazon.com/s3/). In the Buckets section, select the bucket that you created for collecting the Amazon S3 flow logs when you created your stack, click Copy ARN, and paste the ARN in this field.
 
-          <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FQ0HKKosAuodsupQR3Aqk%2Fbuckets.png?alt=media&#x26;token=d682e8c4-daf9-4bc3-b94d-c4e1d8c91934" alt=""><figcaption></figcaption></figure>
+          <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b05c361ab7ff71feace2a133c6f5111f0c4193d7%2Fbuckets.png?alt=media" alt=""><figcaption></figcaption></figure>
       * Log record format: Select Custom Format, and in the Log Format field, specify the following fields to include in the flow log record, which you can select from the list displayed:
         * account-id
         * action

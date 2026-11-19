@@ -22,7 +22,7 @@ Every 12 hours, the system enforces a cleanup policy to remove the oldest issues
 
 On the **Issues** page, you can change the displayed information by changing the table view. When you open the page, the **Security Domain** table view is displayed. Click the displayed table view to see your predefined and custom table views. You can create custom table views from scratch or by editing the predefined options.
 
-![Saved\_views.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-31bbda8bc8afb6e4ac80d912fce92d3abd7537f1%2F11911f92958b6af3cdc88e5bef747852a9a1718d3eade9c47f3e1e6f62ce8179.png?alt=media)
+![Saved\_views.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-31bbda8bc8afb6e4ac80d912fce92d3abd7537f1%2F11911f92958b6af3cdc88e5bef747852a9a1718d3eade9c47f3e1e6f62ce8179.png?alt=media\&token=e64f7ed3-2b27-44a5-afcb-05f7d7a1aeef)
 
 <details>
 

@@ -1,7 +1,5 @@
 # XQL JSON Functions Reference
 
-
-
 ***
 
 ## Core Concept: When the four standard extraction functions are not enough
@@ -13,7 +11,7 @@ The `json_path_extract()` function runs a **full JSONPath engine** over the docu
 * **`json_extract()`** : Use when extracting a JSON **object** at a known path.
 * **`json_extract_scalar()`** : Use when extracting a **primitive value** at a known path, especially for `filter` comparisons.
 * **`json_extract_array()`** : Use when extracting a **JSON array** at a known path.
-* **`json_extract_scalar_array()`** :  Use when extracting a **JSON array of primitives** at a known path.
+* **`json_extract_scalar_array()`** : Use when extracting a **JSON array of primitives** at a known path.
 * **`json_path_extract()`** : Use when standard dot-notation or simple array indexing is **insufficient**: recursive descent (`$..key`), wildcards (`$.a[*].b`), filter expressions (`$..*[?(@.priority==22.99)]`), script expressions (`[(@.length-1)]`), slices (`[-1:]`, `[:2]`), and index unions (`[0,1]`). Available in search queries only, and subject to the limitations listed below.
 
 ***
@@ -465,13 +463,13 @@ config timeframe = 1d
 | `$..key`                | Recursive descent, `key` at any depth                  | Yes                   | No                |
 | `$.a..key`              | Recursive descent scoped beneath `a`                   | Yes                   | No                |
 | `$..*[?(@.k==v)]`       | Filter expression on matching elements                 | Yes                   | No                |
-| `$.array[(@.length-1)]` | Script expression,  last element by computed index     | Yes                   | No                |
+| `$.array[(@.length-1)]` | Script expression, last element by computed index      | Yes                   | No                |
 | `$.array[-1:]`          | Slice from the end of an array                         | Yes                   | No                |
 | `$.array[:2]`           | Slice from the beginning of an array                   | Yes                   | No                |
 | `$.array[::2]`          | Slice with a positive step                             | Yes                   | No                |
 | `$.array[::-1]`         | Slice with a negative step, **never matches**          | No                    | No                |
 | `$.array[0,1]`          | Union of specific array indices                        | Yes                   | No                |
-| `$.['key']`             | Bracket notation,  behaves as a **recursive descent**  | Yes                   | Yes               |
+| `$.['key']`             | Bracket notation, behaves as a **recursive descent**   | Yes                   | Yes               |
 | `$.['key.name']`        | Bracket notation for a key containing a **dot**        | No                    | Yes               |
 | `$['key']`              | Bracket notation without the leading `$.`              | No                    | Yes               |
 | `$[@field]`             | Root-level bracket notation for keys starting with `@` | No                    | Yes               |

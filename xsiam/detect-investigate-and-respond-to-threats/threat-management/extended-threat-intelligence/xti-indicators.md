@@ -113,7 +113,7 @@ The **Indicators** page lists domains, IP addresses, URLs, and file hashes.
 
 You can access it from **Threat Management → Threat Intelligence → Indicators**.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FvOj9WpsXupigijGd3voF%2Funknown.png?alt=media&#x26;token=9fbebbb6-869d-4d7a-8b3c-56a4744cbeba" alt="This screenshot from Cortex UI shows the XTI Indicators page listing indicators." height="415" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ec02eb27d1943d409a37d6cf23e13cfed701b43a%2Fxti-indicators.png?alt=media" alt="This screenshot from Cortex UI shows the XTI Indicators page listing indicators." height="415" width="624"><figcaption></figcaption></figure>
 
 You can use this page to view data and discover relationships between specific indicators and the broader threat landscape. The main tab contains all indicators and you can also view dedicated tabs for **Domain**, **File Hash**, **IP**, and **URL** indicator types.
 

@@ -10,7 +10,7 @@ After writing data model rules, test them to ensure the rules work as expected.
 
 There are two ways to test the modeling rules:
 
-* Use an [XQL query](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/create-xql-query) in the Cortex XSIAM tenant.
+* Use an [XQL query](https://github.com/PaloAltoNetworks/cortex-documentation/tree/gitbook-release/guides/cortex-xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/create-xql-query.md) in the Cortex XSIAM tenant.
 * Create a data model test configuration and execute the test using `demisto-sdk`.
 
 ### **Example JSON and data modeling rules**

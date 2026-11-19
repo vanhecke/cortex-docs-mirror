@@ -165,4 +165,4 @@ dataset = xdr_data
 
 ## Related articles
 
-* **Stages**: [`pivot`](broken-reference), [`comp`](broken-reference), [`fields`](broken-reference), [`sort`](broken-reference)
+* **Stages**: [`pivot`](pivot), [`comp`](comp), [`fields`](fields), [`sort`](sort)

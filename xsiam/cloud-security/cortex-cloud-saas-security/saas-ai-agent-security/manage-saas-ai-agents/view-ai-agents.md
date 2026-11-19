@@ -19,10 +19,10 @@ You can view SaaS Agents assets and other actionable data from the SaaS Security
    4. Navigate to **Home > Modules > SaaS Security > AI Agents** to view all agents by agentic platform. Click on any agentic platform such as Service Now to view all agents currently deployed. You can further filter this list to double click on activity such dormant periods or delegation authority.
    5. From the all AI Agents list view you can also click on any agent to view all available actions you can take to remediate non-compliant agents.
 
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F2wMvAZrKE6qOFfOJPwGK%2Funknown.png?alt=media&#x26;token=02a835d8-9098-43e3-aca1-9c1c4db6f4cf" alt="" height="393" width="624">
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0d5e1b59cf4adbbfd3d9eea89c0b18c1148a1a1b%2Funknown%20(11).png?alt=media" alt="" height="393" width="624">
 
 3. Select the Dashboard link on the AI Agents list view page to be redirected to the complete Asset Inventory dashboard that provides a comprehensive look at all AI Assets including details such as Risk Breakdown, Providers, and Insights.
 
-<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FVWhiJAa3P0dV7xRRIaHg%2Funknown.png?alt=media&#x26;token=12ba98e2-5267-48e5-94bf-45cf14643796" alt="" height="385" width="624">
+<img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-7e53320d7bc94c40a2dcbe8be9273927e37c3e30%2Funknown%20(12).png?alt=media" alt="" height="385" width="624">
 
 <br>

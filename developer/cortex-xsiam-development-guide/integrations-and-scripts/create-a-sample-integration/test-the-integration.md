@@ -10,7 +10,7 @@ tags:
 2.  Search for Yoda. Click **Add**.
 
     You do not have to enter an API key unless you have the paid version.
-3. To test connectivity, click the **Test** button.&#x20;
+3. To test connectivity, click the **Test** button.
 4. If the connection is successful, you will see Success and the date/time displayed.
 5.  Click **Connect**.
 
@@ -33,7 +33,7 @@ You can see the power of integrations when you include them in a playbook. Creat
    1. In the Script field, add the **yoda-speak-translate (Yoda Speak)** scrip&#x74;**.**
    2. To pull the text string from the issue `Details`, in the Inputs tab of the task, click the curly brackets, then **ISSUE DETAILS** > **Details**.
    3. Click **Close** and then **Save**.
-4. Add a print task.&#x20;
+4. Add a print task.
    1. Drag and drop the blank task into the playbook.
    2. Name the task "print".
    3. In the Script field, add the **Print** script.
@@ -41,7 +41,7 @@ You can see the power of integrations when you include them in a playbook. Creat
    5. Under `yoda-speak-translate`, choose **Translation** and click **Close** and then **Save**.
 5. Connect the tasks in the playbook. Use your cursor to create lines between **Playbook Start** and **yoda-speak-translate** and between **yoda-speak-translate** and **print**.
 6. Save the playbook.
-7. Test the playbook.&#x20;
+7. Test the playbook.
 8.  Click **Edit**, then click **Debugger Panel** and then click **New Mock Issue**. Select an alert with a **Description** field. Click **Run**.
 
     Check the **Context** in the Debugger Panel for the YodaSpeak output. See [Debugging](../../testing/debugging) for more details.

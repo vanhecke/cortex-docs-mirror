@@ -25,13 +25,13 @@ To access the Threat Intel Library, go to **Threat Management → Threat Intelli
 
 Use the **Threat Actors** tab to research threat actors. It can display listings in card view with a graphical representation for each threat object or in list view. You can search for specific threat actors in the search box.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FfgqohfZlHMei5r9mobRS%2Funknown.png?alt=media&#x26;token=d63be7a9-dc9a-4afe-b999-2ec139433e8e" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page listing threat actors." height="411" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c7db55b8579bad5ebe0100c0f94c74fef1806ba8%2Fxti-threat-actors.png?alt=media" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page listing threat actors." height="411" width="624"><figcaption></figcaption></figure>
 
 By default threat actors are displayed in card view. To access advanced filtering options and customize the information displayed for each threat actor, switch to the list view.
 
 When you select a threat actor, a side pane opens and the following tabs provide detailed information:
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F7SZfoAy8IKsFs5O8vOLS%2Funknown.png?alt=media&#x26;token=84a20e37-d7e2-435e-b2f5-d77639619c22" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page showing details of a threat actor." height="429" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-e95bf2926aa5bdc77b2147e66fa5972b10816827%2Fxti-threat-actor.png?alt=media" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page showing details of a threat actor." height="429" width="624"><figcaption></figcaption></figure>
 
 * **Overview:** High-level profile of the adversary, including description, summary, target region, MITRE ATT\&CK mapping of key tactics, techniques, and procedures, and links to related threat objects and IOCs.
 * **Details**: Includes metadata about initial access, motivations/targets/victimology, aliases, targeted regions, targeted industries, and more.
@@ -44,7 +44,7 @@ When you select a threat actor, a side pane opens and the following tabs provide
 
 Use the **Malware Families** tab to research malware families. You can set filters, such as malware family name, aliases, and associated threat actors, to search for malware families.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FfNyCWZV825DqiVZyNyqF%2Funknown.png?alt=media&#x26;token=2d1e12e9-1bc5-4937-9885-e8f530592a50" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page listing malware families." height="347" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-7e88b9b69f2b8f58644a5b5cc5d1cafc0638ab17%2Fxti-malware-families.png?alt=media" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page listing malware families." height="347" width="624"><figcaption></figcaption></figure>
 
 When you select a malware family, a side pane opens and the following tabs provide detailed information:
 
@@ -58,7 +58,7 @@ When you select a malware family, a side pane opens and the following tabs provi
 
 Use the **Vulnerabilities** tab to research vulnerabilities that threat actors may exploit. You can set filters, such as vulnerability ID, EPSS score, and CVSS score, to search for vulnerabilities and also save, load, and export the filters.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FIW1M6pbc6bvMFSKPXa4r%2Funknown.png?alt=media&#x26;token=4803bf67-ce16-427d-bf0e-2b64f13cd269" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page listing vulnerabilities." height="372" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-cd5f1cf7cf2cab5e11244c01033ad40aa22deb7d%2Fxti-vulnerabilities.png?alt=media" alt="This screenshot from Cortex UI shows the XTI Threat Intel Library page listing vulnerabilities." height="372" width="624"><figcaption></figcaption></figure>
 
 When you select a vulnerability, a side pane opens and the following tabs provide detailed information:
 
@@ -90,7 +90,7 @@ You can access reports associated with a specific threat actor or malware family
 * To access reports associated with a specific threat actor, navigate to the **Threat Intel Library**, click on the threat actor, and then navigate to the **Reports** tab.
 * To access reports associated with a specific malware family, navigate to the **Threat Intel Library**, click on the malware family, and then navigate to the **Reports** tab.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FnZxrrfvAIHfElfQXP4WR%2Funknown.png?alt=media&#x26;token=f78b63a7-0d44-4584-8a9c-352c6fc3c1f7" alt="This screenshot from Cortex UI shows the page listing reports for a specific threat object." height="269" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8330fc0767532ef97aca2cf6d15f50ff77695c3e%2Fxti-linked-reports.png?alt=media" alt="This screenshot from Cortex UI shows the page listing reports for a specific threat object." height="269" width="624"><figcaption></figcaption></figure>
 
 For each threat object, you can see its linked reports, organized in five categories (Intel Bulletins, Publications, Timely Threat Intel, OSIN, and Others).
 
@@ -106,7 +106,7 @@ You can access reports used for Behavioral Threat Analysis (BTA) through the lin
 
 There is detailed information available for each report available from XTI.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FKMlGM9iZrxUgEqaqwm3I%2Funknown.png?alt=media&#x26;token=b06f8cf2-c938-4c20-912e-691a3fb4b425" alt="This screenshot from Cortex UI shows the side pane listing details of a specific report." height="355" width="624"><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-388bb62290b6583539ac59787d7a093d5ca25f76%2Fxti-report-side-pane.png?alt=media" alt="This screenshot from Cortex UI shows the side pane listing details of a specific report." height="355" width="624"><figcaption></figcaption></figure>
 
 The following information is available about each report:
 

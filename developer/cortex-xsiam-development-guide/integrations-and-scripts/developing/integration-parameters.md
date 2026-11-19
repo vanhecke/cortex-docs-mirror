@@ -85,13 +85,13 @@ There are additional required parameters for integrations that fetch incidents. 
 
 Your product is unique, and so are the parameters you might need to add to the integration. Besides connectivity and fetch parameters, you can add more parameters as you see fit. In general, add parameters whenever you want the users to specify settings that are common across several integration commands.
 
-An example is a Threat Intel reputation threshold.&#x20;
+An example is a Threat Intel reputation threshold.
 
-In this scenario, you create an integration that asks for reputation about network assets (IP addresses, URLs, and domains), using different commands (`!ip`, `!url` and `!domain`). Your API returns a score value between 0 and 100 to determine whether the asset is malicious. The higher the score, the higher the chance the asset is bad.&#x20;
+In this scenario, you create an integration that asks for reputation about network assets (IP addresses, URLs, and domains), using different commands (`!ip`, `!url` and `!domain`). Your API returns a score value between 0 and 100 to determine whether the asset is malicious. The higher the score, the higher the chance the asset is bad.
 
-Cortex XSIAM reports whether an indicator is good or bad using the concept of [DBotScore](reputation-and-dbot-score) with a discrete set of values: 0 means unknown, 1 good, 2 suspicious and 3 bad.&#x20;
+Cortex XSIAM reports whether an indicator is good or bad using the concept of [DBotScore](reputation-and-dbot-score) with a discrete set of values: 0 means unknown, 1 good, 2 suspicious and 3 bad.
 
-To map the score that your API returns (0-100) to a DBotScore, you typically define a threshold above which the asset is considered malicious. The value of the threshold is usually a number that you provide as a default (60, for example) but the end user should be able to override the default.&#x20;
+To map the score that your API returns (0-100) to a DBotScore, you typically define a threshold above which the asset is considered malicious. The value of the threshold is usually a number that you provide as a default (60, for example) but the end user should be able to override the default.
 
 The threshold value should be common across all of the different reputation commands (`!ip`, `!url` and `!domain`) of your integration. For this reason, adding threshold as an additional integration parameter is a good practice. Users can set the threshold once and don't have to specify it manually every time to invoke a reputation command. You can still add an optional argument to each command to override the integration parameter if needed.
 

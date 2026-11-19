@@ -21,9 +21,9 @@ The Cortex XDR agent protects desktops, laptops, servers, cloud workloads, and m
 
 Exact supported versions depend on the agent release. Always check the compatibility matrix before deployment:
 
-* [Endpoint operating systems supported](https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/where-can-i-install-the-cortex-xdr-agent/endpoint-operating-systems-supported)
-* [Mobile operating systems supported with Cortex XDR Agent](https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/where-can-i-install-the-cortex-xdr-agent/mobile-operating-systems-supported-with-cortex-xdr)
-* [Kubernetes platforms supported](https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/where-can-i-install-the-cortex-xdr-agent/kubernetes-platforms-supported)
+* [Endpoint operating systems supported](https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/readme/endpoint-operating-systems-supported)
+* [Mobile operating systems supported with Cortex XDR Agent](https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/readme/mobile-operating-systems-supported-with-cortex-xdr)
+* [Kubernetes platforms supported](https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/readme/kubernetes-platforms-supported)
 
 ### Point-of-sale and specialized devices
 

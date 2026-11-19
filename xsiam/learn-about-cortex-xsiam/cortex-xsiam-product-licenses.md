@@ -66,4 +66,4 @@ If your Cortex XSIAM tenant includes a Cortex XDR, you can manage the Agentic En
 
 #### Tiers and key capabilities
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FAwZyNzPtq9LKZDg5g2FB%2Fimage.png?alt=media&#x26;token=6b752cc4-a4ee-4dd2-8341-59d5efde4c0a" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-105190872e50b4516c154d849979b75f2970b220%2Fimage%20(37).png?alt=media" alt=""><figcaption></figcaption></figure>

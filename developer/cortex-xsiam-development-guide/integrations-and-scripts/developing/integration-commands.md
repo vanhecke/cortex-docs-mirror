@@ -229,6 +229,4 @@ Use this command to reopen a closed issue. Add `reopenInvestigation` as an issue
 | -------- | -------------------------------------------------------------------------- |
 | id       | Which case to reopen. If no ID is provided, the current issue is reopened. |
 
-
-
 </details>

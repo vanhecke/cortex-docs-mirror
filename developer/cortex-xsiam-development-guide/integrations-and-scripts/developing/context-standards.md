@@ -10,7 +10,7 @@ tags:
 
 Cortex XSIAM stores command and script results as JSON context. In issues, results are stored in the issue’s investigation context; when commands run in the playground, results are stored in the playground context. For example, `!whois query="cnn.com"` returns data and stores the result in context.
 
-The context stores results from every integration command and automation script. It is JSON storage for each issue. Whether you run a command from the command-line interface (CLI) or a playbook task, Cortex XSIAM stores the result in the issue or playground context.&#x20;
+The context stores results from every integration command and automation script. It is JSON storage for each issue. Whether you run a command from the command-line interface (CLI) or a playbook task, Cortex XSIAM stores the result in the issue or playground context.
 
 {% hint style="info" %}
 These context standards do not describe case fields or case context. An issue may be linked to a case, but the case has separate context.

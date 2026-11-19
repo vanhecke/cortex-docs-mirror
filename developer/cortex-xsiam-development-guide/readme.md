@@ -18,7 +18,7 @@ If you have questions or need support, contact us on the `#demisto-developers` c
 
 Cortex XSIAM is a powerful platform with a rich set of features and customizations. We recommend following these steps before creating custom content:
 
-1. Read and understand Cortex XSIAM. For more information, see [Learn about Cortex XSIAM](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/).
+1. Read and understand Cortex XSIAM. For more information, see [Learn about Cortex XSIAM](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/AEIjuYE3RXcIfmuQnBbm/).
 2. Read the [FAQs](readme/frequently-asked-questions).
 3.  Understand your use case.
 
@@ -26,12 +26,12 @@ Cortex XSIAM is a powerful platform with a rich set of features and customizatio
 4.  Development scope
 
     What content items do you need to develop? Content can include integrations, scripts, playbooks, dashboards, fields, layouts, classifiers, mappers, lists, and data modeling and parsing rules. In some cases, you may only need a playbook to achieve your goals. In other cases, you may need multiple content items.
-5. Verify that you have an [active tenant](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam).
+5. Verify that you have an [active tenant](https://github.com/PaloAltoNetworks/cortex-documentation/tree/gitbook-release/guides/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/README.md).
 6. If you plan to publish your content to Marketplace for other customers to use, read about the [contribution process](contributing-content) and the different tiers and support levels (for example, partner vs community support). Learn about best practices and requirements for content pack contributions.
 7. Register for the [Learning Center](https://beacon.paloaltonetworks.com/student/catalog) and go through the Product Training.
 8. Access the Palo Alto Networks [DFIR Slack community](https://start.paloaltonetworks.com/join-our-slack-community) and join the **`#demisto-developers`** channel.
 9. If you are integrating with an external API, verify that you have API or SDK access to the product or solution you want to integrate with.
-10. (Optional) Install the [Demisto SDK](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/).
+10. (Optional) Install the [Demisto SDK](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/nozw5MT5S8KZD2eF8roV/).
 
     The Demisto SDK is a command-line tool that can be used to upload, download, validate, and run code on Cortex XSIAM directly from your command line. The Demisto SDK offers a Python library and CLI designed to aid the development process, validate entities, and assist in the interaction between your development setup and Cortex XSIAM. You can use the Demisto SDK with the built-in IDE or with a full development environment.
 11. (Optional) Install the Video Studio Code extension to develop integrations and scripts.

@@ -15,7 +15,7 @@ The **Troubleshooting Instances** dashboard provides you with insight into comma
 
     In the following example, you receive a 401 unauthorized error code after testing the integration.
 
-    ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5ac4ef4721e7db1423f8d542a8a6746e3a39c3b5%2F30564624f5c0f4c137d8e31b79e9695974386a681e906c9e8f46a2c26097ee56.png?alt=media)
+    ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5ac4ef4721e7db1423f8d542a8a6746e3a39c3b5%2Fe7b6133eff29c943b44f53262cd6854dad66cb36747aef203b93693387de4d0d.png?alt=media)
 
     Click **Run Test & Download Debug Log** to download the debug file locally. You can verify what server the URL request is being forwarded to and any other reasons as to why you received this error code. The 401 unauthorized error code usually relates to invalid credentials, expired tokens, or incorrect API settings.
 * Enable verbose or debug-level logging on the integration.

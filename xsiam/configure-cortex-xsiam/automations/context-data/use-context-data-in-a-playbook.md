@@ -66,13 +66,13 @@ The playbook flow is described in the following steps:
 
 1.  After checking that the Jira v3 integration is enabled, in this task the playbook adds the `EndpointFromAlerts` key to the case context by retrieving the `alert.hostname` and using the `setParentIncidentContext` script.
 
-    ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-71f1ba05be596103dff8e0fe300bf973d138d7a1%2F32a1c76050bca0dcd30a3816641f11aa0be89861fd9c6aa8fc1ee21dcd7a9dc8.png?alt=media)
+    ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-71f1ba05be596103dff8e0fe300bf973d138d7a1%2F488e92ea9943291cb6697b14b00d53f34792f97395b01df82bd2e0c054f72608.png?alt=media)
 2.  In this task, the playbook checks if there is an open ticket for the case by retrieving the `parentIncidentContext.TicketID`.
 
-    ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4810cf3f15116edd2ae9add7f399f6e64b6997b1%2Fce69b7ab0c672e5abd35dec55dea9b6b2b8c5d6f2ac10568a9f379e68362981d.png?alt=media)
+    ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-4810cf3f15116edd2ae9add7f399f6e64b6997b1%2Fe721387acbf049159628e1e170f0120c02f096595a7a73e64abba2c92d48e6f6.png?alt=media)
 3.  If there is no open ticket, a new ticket is created in Jira and the TicketID is added to the case context.
 
-    ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-65b0c21bb12e897c8991a96766fafd756a9d646b%2F7f674a2d336e611aa5e5be825eb39356aa17a576613e32eea3160163d9fdbd62.png?alt=media)
+    ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-65b0c21bb12e897c8991a96766fafd756a9d646b%2Fc5e398892b44a0457074fd5c29a5559824b89c93b51dc5dca04c4e0a89b6d368.png?alt=media)
 4.  If there is an open ticket, this task checks whether there is an open ticket for the endpoint by comparing the `alert.hostname` (issue endpoint) to the `parentIncidentContent.EndpointFromAlerts` key.
 
     ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-3a6156b705d942105294f43619de0fcd81c726d3%2F3d8dd1152fa89ac90e4df0c8799fd3d772e3ddfb796e32085e74bb6837de1972.png?alt=media)

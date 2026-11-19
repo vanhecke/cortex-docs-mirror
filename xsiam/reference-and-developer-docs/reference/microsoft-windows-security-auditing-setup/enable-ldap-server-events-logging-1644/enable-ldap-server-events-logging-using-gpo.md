@@ -19,7 +19,7 @@ tags:
        ![image18.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-f321353771877172429f929a592f7c9fd0f1a368%2F120e7d50fd89ada8a6819c8aa213a7cd5c0d26326a087fe4a9bec3e5bc8665c6.png?alt=media)
    3.  Add Registry Items: Right-click on **Registry** and select **New** → **Registry Item**.
 
-       ![image36.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-719de7fa2bfec6a7442cf81f85d205a7fb790fe5%2F29954139a75e6ad4370698869e47f3f1402265810113a7abf245c86ee6d3c499.png?alt=media)
+       ![image36.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-719de7fa2bfec6a7442cf81f85d205a7fb790fe5%2F905a448ef901ed8a67a456033a9d7bd2682fd5e05c08da1694a94c86cbcbeb20.png?alt=media)
    4. Configure Registry Keys: For each of the registry keys you want to set, create a new Registry Item.
 
 <details>
@@ -88,5 +88,5 @@ Search Time Threshold (msecs)
 
 4. Close the Group Policy Management Editor.
 5. To link the GPO to the OU where your domain controllers reside, in Group Policy Management, right-click the OU, select Link an Existing GPO, then select the GPO you just created.\
-   ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FO9YvBqtITkUuDMZa5K8H%2Fimage.png?alt=media\&token=770f0147-db0b-4026-89df-6c85c053e49e)
+   ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2429e456992606f3990feb359a4af27b64595b61%2Fimage%20\(27\).png?alt=media)
 6. Force Group Policy Update: Force a Group Policy update using the `gpupdate /force` command on each domain controller or by restarting them.

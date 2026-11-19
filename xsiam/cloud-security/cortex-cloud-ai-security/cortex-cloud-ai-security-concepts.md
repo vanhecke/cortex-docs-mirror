@@ -117,7 +117,7 @@ Retrieval-Augmented Generation (RAG) enhances large language model (LLM) respons
 
 To illustrate how these components work together, consider an AI-powered customer support chatbot:
 
-![AI\_security\_concepts\_1.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-573734ef610085566019f74fa84c41ca5c1672df%2F1c1f16306c2221ea26e4808e480bb2419acbb6c0bde60c112055c8d3689673a5.png?alt=media)
+![AI\_security\_concepts\_1.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-573734ef610085566019f74fa84c41ca5c1672df%2F1c1f16306c2221ea26e4808e480bb2419acbb6c0bde60c112055c8d3689673a5.png?alt=media\&token=2f2cdff5-0b41-4896-8064-da4b17086570)
 
 * **Model endpoint:** The chatbot application interacts with the GPT-4 model through the Azure OpenAI Deployment, which serves as the model endpoint. This endpoint handles user queries, processes them, and directs them to the GPT-4 model to generate responses.
 * **Model:** The GPT-4 model receives the user's query, processes it, and generates a relevant and contextually appropriate response based on the information and nuances provided in the query.

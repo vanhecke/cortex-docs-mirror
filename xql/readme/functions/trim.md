@@ -98,4 +98,3 @@ config timeframe = 1d
 
 * **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter)
 * **Functions**: [`ltrim`](ltrim), [`rtrim`](rtrim)
-

@@ -10,7 +10,7 @@ tags:
 
 Use the following high-level workflow to create and distribute a dashboard, guiding you from initial setup through layout design and distribution.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FqaCE9P3CtlOfC4tESGrU%2FGemini_Generated_Image_%20(1).png?alt=media&#x26;token=338f5959-e03c-4961-97e4-2db76e2d08c8" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-27868df79f98e7fcc1ae14d73dc503469ff3bbff%2FGemini_Generated_Image_%20(1).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 {% stepper %}
 {% step %}

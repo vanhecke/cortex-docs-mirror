@@ -18,7 +18,7 @@ For the following event IDs, the auditing setup is configured using the **Window
 
 In **Event Viewer** → **Expand Applications and Services Logs** → **Microsoft** → **Windows** → **User Profile Service**, right click **Operational** and select **Enable Log**.
 
-![image22.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-72cc61c4222cd14a63550957bda62f41eb06949d%2F081fd11f659dcfc053c60d2c6ddc94fd11bc720f98e89262e41ae5c8b3166c0e.png?alt=media)
+![image22.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-72cc61c4222cd14a63550957bda62f41eb06949d%2F7ae4b937355cedd644cc8a1656938b76df738498f68aaa118051ebf34cb9793d.png?alt=media)
 
 </details>
 
@@ -38,7 +38,7 @@ In **Event Viewer** → **Expand Applications and Services Logs** → **Microsof
 
 In **Event Viewer** → **Expand Applications and Services Logs** → **Microsoft** → **Windows** → **DNS Client Events**, right click **Operational** and select **Enable Log**.
 
-![image33.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a0b0cfef57eec99d032c42adf726b24e2583ed04%2Feb0a05dd094a44f766a1a13fc168bfd6ef9854bd5913fae46c01478b9c84d5e9.png?alt=media)
+![image33.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a0b0cfef57eec99d032c42adf726b24e2583ed04%2Ff654dbd3fd33e9ac65ae043e57d0f16108006ea97c6339f57e9a3d20065010dd.png?alt=media)
 
 </details>
 
@@ -68,7 +68,7 @@ In **Event Viewer** → **Expand Applications and Services Logs** → **Microsof
 
 In **Event Viewer** → **Expand Applications and Services Logs** → **Microsoft** → **Windows** → **Windows Defender**, right click **Operational** and select **Enable Log**.
 
-![image35.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-21a78f4f23b4b88b8ed589f4a842c116c460e19c%2F1bca292adb554f990dcbac9aa3e450779895ed7f33368aa736d44fe593563f57.png?alt=media)
+![image35.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-21a78f4f23b4b88b8ed589f4a842c116c460e19c%2F3486b39c13065705155e2a75a7e67ac7e36b8792cf5ed3ce36564a5a451f2c92.png?alt=media)
 
 </details>
 
@@ -88,6 +88,6 @@ In **Event viewer** → **Application and Services Logs** → **Microsoft** → 
 
 In **Event Viewer** → **Expand Applications and Services Logs** → **Microsoft** → **Windows** → **Windows Firewall With Advanced Security** → **Firewall**, right click **Operational** and select **Enable Log**.
 
-![image17.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-eaa0a1074215dfa0b29ec3f73ee70ccd4a38b3ad%2F1ce8f68aaf284488d67c7dc39d31b12e632a50c215ac0636263a051f7e37e478.png?alt=media)
+![image17.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-eaa0a1074215dfa0b29ec3f73ee70ccd4a38b3ad%2F76d954b15f75e4349a2d708ccb3b0813f3cc02074364d40d97663264b1fe2604.png?alt=media)
 
 </details>

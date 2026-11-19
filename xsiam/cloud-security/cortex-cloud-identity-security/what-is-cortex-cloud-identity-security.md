@@ -25,7 +25,7 @@ Cloud Identity Security is a set of tools providing you with the following neces
 
 The following image shows the Cloud Identity Security dashboard:
 
-![2026-04-14\_Identity\_Dashboard.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FUZMZMr3Equc0UUyHKmTs%2F54b9a5b17e39adf1f8d4d4d0c5e82464e0a95cb3a827affcc22773cba0563965.png?alt=media\&token=55f75ba4-ee25-47b7-a442-ef6064d754f1)
+![2026-04-14\_Identity\_Dashboard.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-3783369d5611c66171989844a5269bd6287e387e%2F54b9a5b17e39adf1f8d4d4d0c5e82464e0a95cb3a827affcc22773cba0563965.png?alt=media)
 
 Cloud Identity Security runs a proprietary algorithm to calculate effective permissions and entitlements of the identities across your cloud service providers (AWS, Azure, GCP, and OCI) as well as permissions in your IdPs (Entra ID). This means creating a single graphical representation of all your cloud entitlements; taking all mechanisms affecting permissions into account. For example:
 

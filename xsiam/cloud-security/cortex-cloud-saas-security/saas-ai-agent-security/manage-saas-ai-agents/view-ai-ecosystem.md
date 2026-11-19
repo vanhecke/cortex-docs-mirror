@@ -9,7 +9,7 @@ The AI ecosystem view in Cortex XSIAM provides visibility into the orchestration
 * **MCP Servers (Model Context Protocol Servers):** A lightweight program that acts as a standardized bridge connecting Large Language Models (LLMs) and AI agents to external data sources, tools, and APIs.
 * **Tools:** Executable functions that an AI model triggers to modify state or perform actions (such as running a SQL query, creating a file, or calling a payment API).
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2F31PvBtK0s7aXUOTo0qrD%2Fimage.png?alt=media&#x26;token=9dae43bd-f75a-48f0-8e51-4fbddcbb0113" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-e8f2fc35a10411f19d90b6e7f0f94ae975a4664e%2Fimage%20(34).png?alt=media" alt=""><figcaption></figcaption></figure>
 
 Follow the steps below to explore your AI ecosystem assets:
 

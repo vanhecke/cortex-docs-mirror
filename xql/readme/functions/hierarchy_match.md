@@ -218,4 +218,4 @@ config timeframe = 1d
 ## Related articles
 
 * **Stages**: [`filter`](broken-reference), [`alter`](broken-reference), [`fields`](broken-reference)
-* **Functions**: [`arraycreate`](broken-reference), [`wildcard_match`](broken-reference), [`coalesce`](broken-reference)
+* **Functions**: [`arraycreate`](arraycreate), [`wildcard_match`](broken-reference), [`coalesce`](coalesce)

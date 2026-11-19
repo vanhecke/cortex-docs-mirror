@@ -132,4 +132,4 @@ You can identify the use of AI tools in issues to quickly spot unapproved AI act
 
 Clicking an AI-tagged node opens the **Access to AI tools detected** section in the **Information Overview**, providing immediate visibility into the specific AI service name and its execution source.
 
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FQOYZlRROS5Oc9aRkHb9q%2FCausality_Chain_with_AI_activity.png?alt=media&#x26;token=dd236930-4d07-47aa-8290-047314ef18a7" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-061d65028a97672d9d1d8f2999f95aa36a0cd726%2FCausality_Chain_with_AI_activity.png?alt=media" alt=""><figcaption></figcaption></figure>

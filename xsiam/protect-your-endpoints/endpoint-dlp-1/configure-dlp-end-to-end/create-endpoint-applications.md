@@ -54,7 +54,7 @@ Add a custom web application that appears in the **Custom Web-Application Group*
 
 1. Navigate to **Modules** → **Endpoint Data-in-Motion Rules** → **Endpoint Applications**.
 2. Click **New Application** and select **Custom Web Application**.
-3.  In **New Custom Web Application**, enter the application name, enter the URLs or domain of the web application, and then click ![dlp\_enter\_icon.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-da91c850f1cf117531fb89177763e316632430be%2Ff29c57040949b4776a932fa22d57630355271ebd69956315186b970629a493ec.png?alt=media).
+3.  In **New Custom Web Application**, enter the application name, enter the URLs or domain of the web application, and then click ![dlp\_enter\_icon.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-da91c850f1cf117531fb89177763e316632430be%2Ff29c57040949b4776a932fa22d57630355271ebd69956315186b970629a493ec.png?alt=media\&token=a1f5e901-5833-4351-81be-4448a7c6e738).
 
     A web application is added to the list. You can add other custom web applications.
 4.  After adding all the web applications, click **Add**.

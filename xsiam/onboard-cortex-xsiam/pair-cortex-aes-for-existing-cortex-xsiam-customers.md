@@ -43,4 +43,3 @@ After pairing, the Agentic Endpoint Security module remains in your Cortex AES t
 After pairing is complete, set **AES run-mode** to **Enabled** in the agent's Agent Settings profile to run AES on your existing agents. For more information, see [Set up agent settings profiles](../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-agent-settings-profiles).
 
 Agents that you installed from the Cortex AES tenant before pairing no longer run AES, but they still appear in the Cortex AES tenant. Uninstall these agents from your endpoints.
-

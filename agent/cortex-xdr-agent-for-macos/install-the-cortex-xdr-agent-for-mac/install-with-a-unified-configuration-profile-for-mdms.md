@@ -103,8 +103,8 @@ This flow details how to deploy the Cortex XDR agent on Mac endpoints using the 
 
 #### Signed configuration profile
 
-{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2F67VctCBRZ300bQ7YpK1z%2FCortexXDR_UnifiedConfigProfile_V5_SignedPANW.mobileconfig.zip?alt=media&token=6ecac597-4a46-42f0-916b-cf517fc511f9" %}
+{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-c7f370177467e3740224cd3c21c84e9f5ee55f93%2FCortexXDR_UnifiedConfigProfile_V5_SignedPANW.mobileconfig.zip?alt=media" %}
 
 #### Unsigned configuration profile
 
-{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2FU6CymlLn6FsFapVugIJm%2FCortexXDR_UnifiedConfigProfile_V5_Unsigned.mobileconfig.zip?alt=media&token=45b1f275-4535-43b2-b5f7-ac9e93f1990e" %}
+{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-1e9b9807d53b8e180c0a969a8c99c3dd7bdc7225%2FCortexXDR_UnifiedConfigProfile_V5_Unsigned.mobileconfig.zip?alt=media" %}

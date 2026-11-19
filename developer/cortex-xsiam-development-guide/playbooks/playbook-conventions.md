@@ -39,9 +39,9 @@ When creating playbooks to contribute, you need to following conventions and sta
 
 ### Playbook design and configuration best practices
 
-* To automatically extract indicators from the output of a command, in the task **Advanced** tab, select one of the options provided:&#x20;
+* To automatically extract indicators from the output of a command, in the task **Advanced** tab, select one of the options provided:
   * **Use system default**
-  * **None**&#x20;
+  * **None**
   * **Inline**
   * **Out of Band**
 

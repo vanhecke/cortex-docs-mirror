@@ -30,7 +30,7 @@ The Cloud AI Security overview dashboard serves as the central hub for informati
 
 The following image shows the Cloud AI Security dashboard:
 
-![what\_is\_AI\_security\_2.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2FWx12D2gjD6oKUhN6Y2Z3%2F703655b66477646f7bd5f49da85eee053e3395c8f31aa768a557998b0bf0b729.png?alt=media\&token=eddee0dd-b090-4a5a-b707-0de3926c8c2d)
+![what\_is\_AI\_security\_2.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-624197f9c946f11758f2a777f434d5b14758c3a4%2F703655b66477646f7bd5f49da85eee053e3395c8f31aa768a557998b0bf0b729.png?alt=media)
 
 #### AI assets inventory
 

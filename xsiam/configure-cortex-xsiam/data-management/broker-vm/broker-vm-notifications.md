@@ -19,11 +19,11 @@ Cortex XSIAM sends the following notifications:
 * **Applet Deactivated**: Notifies when an applet is deactivates on a cluster.
 * **Broker VM Connectivity**: Notifies when the Broker VM has lost connectivity to Cortex XSIAM.
 * **Broker VM Disk Usage**: Notifies when the Broker VM is utilizing over 90% of the allocated disk space.
-* **Cluster Configuration**:&#x20;
+* **Cluster Configuration**:
   * Notifies when a Broker VM node was added to a cluster.
   * Notifies when a Broker VM node was removed from a cluster.
   * Notifies when the configuration for the cluster needs to be set.
-* **Cluster failover**:&#x20;
+* **Cluster failover**:
   * Notifies when a failover is initiated in the cluster from one Broker VM node to another.
   * Notifies when a failover completed successfully. The Broker VM is now Primary in the cluster.
   * Notifies when a failover in the cluster completed with errors and error message.
@@ -37,7 +37,7 @@ Cortex XSIAM sends the following notifications:
 * **New Broker VM Version**: Notifies when a new Broker VM version has been released.
   * If the Broker VM Auto Upgrade is disabled, the notification includes a link to the latest release information. It is recommend you upgrade to the latest version.
   * If the Broker VM Auto Upgrade is enabled, 12 hours after the release you are notified of the latest upgrade, or you are notified that the upgrade failed. In such a case, open a Palo Alto Networks Support Ticket.
-*   **Reinstall Broker VM with a new image**:&#x20;
+*   **Reinstall Broker VM with a new image**:
 
     For all brokers that were deployed with an old Broker VM image downloaded prior to July 9th, 2023 (installed with Ubuntu 18.04 or earlier), the Broker VM must be reinstalled with a new image (installed with Ubuntu 20.04 or later) before upgrading to the latest version. The name of the Broker VM to upgrade is indicated with a link to the instructions.
 
