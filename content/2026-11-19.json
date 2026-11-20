@@ -1,0 +1,200 @@
+{
+  "date": "2026-11-19",
+  "sha": "e1fc2e9379dd2d3c2abacacca7831e9c648bdc2e",
+  "committed_at": "2026-11-19T22:48:08+02:00",
+  "packs": [
+    {
+      "name": "AbuseDB",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AggregatedScripts",
+      "insertions": 2903,
+      "deletions": 15
+    },
+    {
+      "name": "AzureSecurityCenter",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Base",
+      "insertions": 44,
+      "deletions": 9
+    },
+    {
+      "name": "Campaign",
+      "insertions": 84,
+      "deletions": 17
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 729,
+      "deletions": 146
+    },
+    {
+      "name": "CortexXDR",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "CortexXpanse",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "CrowdStrikeFalcon",
+      "insertions": 920,
+      "deletions": 65
+    },
+    {
+      "name": "CyberTriage",
+      "insertions": 422,
+      "deletions": 302
+    },
+    {
+      "name": "DemistoRESTAPI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedMitreAttackv2",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Jira",
+      "insertions": 52,
+      "deletions": 10
+    },
+    {
+      "name": "MailListener",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnPremise",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnline",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "NVIDIA_OpenShell",
+      "insertions": 16,
+      "deletions": 28
+    },
+    {
+      "name": "Office365",
+      "insertions": 8,
+      "deletions": 2
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "PaloAltoNetworks_IoT",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Palo_Alto_Networks_WildFire",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Phishing",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "PrismaCloud",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "PrismaCloudCompute",
+      "insertions": 39,
+      "deletions": 8
+    },
+    {
+      "name": "PrismaSaasSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "QRadar",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "RemoteAccess",
+      "insertions": 47,
+      "deletions": 4
+    },
+    {
+      "name": "ServiceNow",
+      "insertions": 22,
+      "deletions": 4
+    },
+    {
+      "name": "Slack",
+      "insertions": 37,
+      "deletions": 7
+    },
+    {
+      "name": "SplunkPy",
+      "insertions": 47,
+      "deletions": 9
+    },
+    {
+      "name": "jamf",
+      "insertions": 1549,
+      "deletions": 974
+    }
+  ],
+  "commits": [
+    {
+      "sha": "33611d0c45aec9be060f60cddc0ae747c243c779",
+      "subject": "NVIDIA OpenShell: replace raw HTML in pack README with markdown (#46661)"
+    },
+    {
+      "sha": "7111f8047b6f4e7261e4fa717a170a98c09e4688",
+      "subject": "Auto Updated Docker PR from 2026-11-04 GitLab Pipeline ID 14372673 [Success] (#46472)"
+    },
+    {
+      "sha": "f23b1b839aa885138167ac7631083e227ddce65a",
+      "subject": "XSUP 81203 msft o365 exchange modeling parent folder (#46663)"
+    },
+    {
+      "sha": "b2ad88271cf3023a2d4735b8a8374e85ce5a319e",
+      "subject": "Update Jamf Integration to MDM APIs (#45199)"
+    },
+    {
+      "sha": "33d28ba01d5bcbbc48c13cfbf2f609f1aeacb59e",
+      "subject": "CIAC-18984: RemoteAccess v2 - quote destination directory in copy-to (#46616)"
+    },
+    {
+      "sha": "2bab1333912988ab4bdd3c16ff57d3f06fa6d954",
+      "subject": "Rename NVIDIA_OpenShell pack display name to \"NVIDIA OpenShell Response\" (#46659)"
+    },
+    {
+      "sha": "8a03f2a0406324198bbb20c80b8afc821a66d540",
+      "subject": "Cyber Triage: update integration for Cyber Triage 4.0 (#46422) (#46649)"
+    },
+    {
+      "sha": "09dffd301cebb8809f12020773f362ed68787d6a",
+      "subject": "Aggregated Command - Search & Delete Email (#46546)"
+    },
+    {
+      "sha": "e1fc2e9379dd2d3c2abacacca7831e9c648bdc2e",
+      "subject": "fix the bug by update the endpoint (#46519)"
+    }
+  ]
+}
