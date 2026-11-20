@@ -8,4 +8,4 @@ tags:
 
 # Demisto SDK
 
-The Demisto SDK is a Python library and CLI designed to aid the development process, both to validate entities being developed and to assist in the interaction between your development setup and Cortex XSIAM. For more information about the Demisto SDK, see the [Demsito SDK Development Guide](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/nozw5MT5S8KZD2eF8roV/).
+The Demisto SDK is a Python library and CLI designed to aid the development process, both to validate entities being developed and to assist in the interaction between your development setup and Cortex XSIAM. For more information about the Demisto SDK, see the [Demsito SDK Development Guide](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/readme).

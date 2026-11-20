@@ -16,7 +16,7 @@ The Discovery Engine performs three main functionalities:
 
 ### **How does the Discovery Engine work?**
 
-The Discovery Engine is an API collection engine that gathers information about your cloud environment. The engine executes resource ingestion templates (RIT) that define which CSP APIs and actions to call in order to collect, stitch, and normalize data. This process ensures the information is consistent. Once normalized, relevant assets are added or updated in the unified asset inventory. The specific APIs it calls are detailed in the [discovery catalog](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/591u1z0D6Xh615uQawYw/), organized according to RITs. The processed data collected by the RITs is used to maintain an up-to-date inventory of all your cloud assets in the unified asset inventory.
+The Discovery Engine is an API collection engine that gathers information about your cloud environment. The engine executes resource ingestion templates (RIT) that define which CSP APIs and actions to call in order to collect, stitch, and normalize data. This process ensures the information is consistent. Once normalized, relevant assets are added or updated in the unified asset inventory. The specific APIs it calls are detailed in the [discovery catalog](https://app.gitbook.com/s/591u1z0D6Xh615uQawYw/), organized according to RITs. The processed data collected by the RITs is used to maintain an up-to-date inventory of all your cloud assets in the unified asset inventory.
 
 ### Discovery optimization and health monitoring
 
@@ -34,7 +34,7 @@ For AWS, Azure, and GCP, the discovery engine includes optimization techniques t
 
 ### **Discovery catalog**
 
-The [discovery catalog](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/591u1z0D6Xh615uQawYw/) lists all of the resource ingestion templates (RIT). Each RIT has the following details:
+The [discovery catalog](https://app.gitbook.com/s/591u1z0D6Xh615uQawYw/) lists all of the resource ingestion templates (RIT). Each RIT has the following details:
 
 * **RIT NAME:** The name of the template
 * **PROVIDER:** The cloud service provider associated with this RIT

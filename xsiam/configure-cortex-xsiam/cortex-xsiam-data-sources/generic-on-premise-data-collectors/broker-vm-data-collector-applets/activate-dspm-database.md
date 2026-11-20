@@ -26,7 +26,7 @@ The DSPM Database applet provides insights into risks associated with data store
 {% hint style="warning" %}
 **Prerequisite**
 
-* [Set up and configure Broker VM](broken-reference).
+* [Set up and configure Broker VM](https://app.gitbook.com/s/HfNuZNmWlqy9Bl7fETmL/data-management/broker-vm/set-up-and-configure-broker-vm).
 * Know the database engine, host, and port for the database you want to connect.
 {% endhint %}
 

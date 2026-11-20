@@ -22,7 +22,7 @@ The naming convention for playbook tests is: `Integration_Name_Test`.
 
 <summary>Generate a test playbook</summary>
 
-To auto-generate a test playbook based on an integration or script, use the [demisto-sdk generate-test-playbook](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/generate-test-playbook) command. You can then import the playbook and modify it to meet your needs. You can also manually create a test playbook by navigating to **Playbooks** in the UI and clicking **New Playbook**.
+To auto-generate a test playbook based on an integration or script, use the [demisto-sdk generate-test-playbook](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/generate-test-playbook) command. You can then import the playbook and modify it to meet your needs. You can also manually create a test playbook by navigating to **Playbooks** in the UI and clicking **New Playbook**.
 
 </details>
 

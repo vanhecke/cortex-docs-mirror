@@ -33,7 +33,7 @@ If you don't migrate the legacy exceptions, you can continue to create exception
 * [Add a new exceptions security profile](#UUID-c186ef70-75e8-5e99-1455-89030568bcea)
 * [Add a global endpoint policy exception](#UUID-7f8ab5bb-a9e1-9a16-acbf-13dfea5763bb)
 * [Set up exploit prevention profiles](#UUID-6386af9a-ca64-a179-8ab8-33489f5c488c)
-* [Set up malware prevention profiles](https://app.gitbook.com/s/FOhYBYLdbwpnbJgr6uaX/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-malware-prevention-profiles)
+* [Set up malware prevention profiles](https://app.gitbook.com/s/FOhYBYLdbwpnbJgr6uaX/cortex-xdr-3.x-documentation/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-malware-prevention-profiles)
 * [Set up restrictions prevention profiles](#UUID-782ed1ba-266a-bada-97ca-57d2dbd475e3)
 {% endhint %}
 

@@ -34,7 +34,7 @@ Before you deploy the Cortex XDR agent to a TAS environment, verify the followin
 
 ### Create the Tanzu Application Service Tile via API
 
-Call [create distributions](https://app.gitbook.com/s/1ZrobAtcwfCDWAJAWeuj/cortex-platform/endpoint-management#post-public_api-v1-distributions-get_versions) in the [Cortex XSIAM API reference guide](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/1ZrobAtcwfCDWAJAWeuj/) to generate the Tile.
+Call [create distributions](https://app.gitbook.com/s/1ZrobAtcwfCDWAJAWeuj/cortex-platform/endpoint-management#post-public_api-v1-distributions-get_versions) in the [Cortex XSIAM API reference guide](https://app.gitbook.com/s/1ZrobAtcwfCDWAJAWeuj/) to generate the Tile.
 
 Set the following required fields in the request body:
 

@@ -23,11 +23,11 @@ Use PascalCase (e.g. YourPackName) for the name of the pack, its directories and
 
 ### How do I create these files?
 
-To create a new content pack directory tree and structure, you should use the [demisto-sdk init command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/init), as described in the tutorial for [setting up your development environment](../readme/content-development-environments/set-up-a-local-development-environment).
+To create a new content pack directory tree and structure, you should use the [demisto-sdk init command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/init), as described in the tutorial for [setting up your development environment](../readme/content-development-environments/set-up-a-local-development-environment).
 
 Integrations and scripts should be written with your favorite IDE.
 
-All other entity types (playbooks, test playbooks, incident/indicator fields and types, layouts, classifiers and mappers, widgets, and dashboards) should be created in the Cortex XSIAM UI and exported using the [demisto-sdk download command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/download) (using the **`-fmt`** argument). You can also export the files manually via the Cortex XSIAM UI (either individually using the download icons, or using the Export Custom Content feature. If you export the files instead of using [demisto-sdk download command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/download), you'll need to format them using [demisto-sdk format](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/format).
+All other entity types (playbooks, test playbooks, incident/indicator fields and types, layouts, classifiers and mappers, widgets, and dashboards) should be created in the Cortex XSIAM UI and exported using the [demisto-sdk download command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/download) (using the **`-fmt`** argument). You can also export the files manually via the Cortex XSIAM UI (either individually using the download icons, or using the Export Custom Content feature. If you export the files instead of using [demisto-sdk download command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/download), you'll need to format them using [demisto-sdk format](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/format).
 
 ### Integrations
 

@@ -18,7 +18,7 @@ If you have questions or need support, contact us on the `#demisto-developers` c
 
 Cortex XSIAM is a powerful platform with a rich set of features and customizations. We recommend following these steps before creating custom content:
 
-1. Read and understand Cortex XSIAM. For more information, see [Learn about Cortex XSIAM](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/AEIjuYE3RXcIfmuQnBbm/).
+1. Read and understand Cortex XSIAM. For more information, see [Learn about Cortex XSIAM](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/learn-about-cortex-xsiam/readme).
 2. Read the [FAQs](readme/frequently-asked-questions).
 3.  Understand your use case.
 
@@ -31,7 +31,7 @@ Cortex XSIAM is a powerful platform with a rich set of features and customizatio
 7. Register for the [Learning Center](https://beacon.paloaltonetworks.com/student/catalog) and go through the Product Training.
 8. Access the Palo Alto Networks [DFIR Slack community](https://start.paloaltonetworks.com/join-our-slack-community) and join the **`#demisto-developers`** channel.
 9. If you are integrating with an external API, verify that you have API or SDK access to the product or solution you want to integrate with.
-10. (Optional) Install the [Demisto SDK](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/nozw5MT5S8KZD2eF8roV/).
+10. (Optional) Install the [Demisto SDK](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/readme).
 
     The Demisto SDK is a command-line tool that can be used to upload, download, validate, and run code on Cortex XSIAM directly from your command line. The Demisto SDK offers a Python library and CLI designed to aid the development process, validate entities, and assist in the interaction between your development setup and Cortex XSIAM. You can use the Demisto SDK with the built-in IDE or with a full development environment.
 11. (Optional) Install the Video Studio Code extension to develop integrations and scripts.
@@ -45,7 +45,7 @@ Use these resources to develop, document, and contribute content:
   * **Playbooks:** Learn about playbook design, conventions, and generic playbooks. For more information, see [Playbooks](playbooks).
   * **Lists:** Learn how to download a list from Cortex XSIAM and include it in your content pack.
   * **Issues:** Learn how to create issue fields, layouts, rules, classifiers, and mappers.
-  * **Data modeling, parsing, and correlation:** Learn how to create parsing, data modeling, and correlation rules. These rules map events and logs to a unified data model. The data model provides a consolidated schema and a simpler way to interact with data from any source or dataset. To familiarize yourself with the schema, see [Cortex XSIAM Data Model Schema](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/HVBaxKOW1b6qcIQ6iMBh/).
+  * **Data modeling, parsing, and correlation:** Learn how to create parsing, data modeling, and correlation rules. These rules map events and logs to a unified data model. The data model provides a consolidated schema and a simpler way to interact with data from any source or dataset. To familiarize yourself with the schema, see [Cortex XSIAM Data Model Schema](https://app.gitbook.com/s/HVBaxKOW1b6qcIQ6iMBh/).
   * **Indicators:** Learn how to create indicator fields and layouts. Learn how Cortex XSIAM extracts domains and URLs, and how to create and use relationships.
 * **Documentation:** Learn documentation best practices and Marketplace contribution requirements.
 * **Contributions:** Learn Marketplace contribution requirements.

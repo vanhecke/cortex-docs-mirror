@@ -20,7 +20,7 @@ Cortex XSIAM provides a [Visual Studio Code extension](content-development-envir
 * Creating a blank integration or automation script
 * Uploading and downloading integration code to and from Cortex XSIAM
 
-If you use another IDE, such as Sublime, vi, or Emacs, you must perform some tasks manually. Use the [Demisto SDK](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/nozw5MT5S8KZD2eF8roV/) to automate them.
+If you use another IDE, such as Sublime, vi, or Emacs, you must perform some tasks manually. Use the [Demisto SDK](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/readme) to automate them.
 
 You can also write code directly in Cortex XSIAM. This approach is not recommended for supported content contributions. See [Getting started]() for details.
 

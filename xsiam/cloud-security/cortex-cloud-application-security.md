@@ -35,4 +35,4 @@ You must have at least one of the following active base licenses to access the A
 * Supply Chain Security: Included with base license
 * Code security: Requires a separate **Application Security Add-on** purchase in addition to your existing Cloud (Posture or Runtime) or Cortex XSIAM Premium base license
 
-For more information, see [Cortex Cloud Application Security](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/8Z0RLJ1BFF5TQL8VtUeK/)
+For more information, see [Cortex Cloud Application Security](https://app.gitbook.com/s/8Z0RLJ1BFF5TQL8VtUeK/application-security/readme)

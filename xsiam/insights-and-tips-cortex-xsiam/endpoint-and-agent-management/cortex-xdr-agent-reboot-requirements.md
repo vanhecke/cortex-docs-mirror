@@ -33,5 +33,5 @@ The agent starts protecting the endpoint after installation and registration, wi
 You can uninstall agents from the console without a reboot. See [Uninstall the Cortex XDR agent](../../protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/uninstall-the-cortex-xdr-agent).
 
 {% hint style="info" %}
-Reboot behavior can differ between agent releases. For the guidance that matches your release, see the [Cortex XDR agent documentation](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/5UJguKA09UlnsSwXqQSr/) and select your agent version.
+Reboot behavior can differ between agent releases. For the guidance that matches your release, see the [Cortex XDR agent documentation](https://app.gitbook.com/s/5UJguKA09UlnsSwXqQSr/) and select your agent version.
 {% endhint %}

@@ -86,7 +86,7 @@ pipx ensurepath
 {% step %}
 ### Install demisto-sdk
 
-[Demisto SDK](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/nozw5MT5S8KZD2eF8roV/) is a tool that assists in the contribution process. It helps you to generate a [content pack](../../../../contributing-content/content-pack-structure), maintain your files, and validate them before committing to the branch.
+[Demisto SDK](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/readme) is a tool that assists in the contribution process. It helps you to generate a [content pack](../../../../contributing-content/content-pack-structure), maintain your files, and validate them before committing to the branch.
 
 1. Install Demisto SDK using the pipx command `pipx install demisto-sdk --force`.
 2. To verify you have the latest version of the SDK, run: `demisto-sdk --version`.

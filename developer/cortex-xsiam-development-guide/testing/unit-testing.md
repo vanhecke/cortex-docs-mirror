@@ -59,7 +59,7 @@ pipenv run pytest -v
 
 #### Run unit tests with Docker
 
-The build runs unit tests in the Docker image used by the integration or script. To run tests locally as the build does, run the [pre-commit command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/pre-commit).
+The build runs unit tests in the Docker image used by the integration or script. To run tests locally as the build does, run the [pre-commit command](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/pre-commit).
 
 Run the command with `-h` to view available options.
 

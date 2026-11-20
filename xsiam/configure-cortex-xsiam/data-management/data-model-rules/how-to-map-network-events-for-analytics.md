@@ -24,7 +24,7 @@ For technical conventions and implementation logic for complex authentication sc
 **Prerequisite**
 
 * You must have **View/Edit** RBAC permissions for **Data Management** (under **Configurations > Data Management**).
-* Familiarize yourself with the Cortex Data model (XDM) schema for field definitions and naming conventions, see [Cortex XSIAM Data Model Schema](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/HVBaxKOW1b6qcIQ6iMBh/).
+* Familiarize yourself with the Cortex Data model (XDM) schema for field definitions and naming conventions, see [Cortex XSIAM Data Model Schema](https://app.gitbook.com/s/HVBaxKOW1b6qcIQ6iMBh/).
 {% endhint %}
 
 <details>

@@ -22,7 +22,7 @@ Similar to Python, PowerShell integrations and scripts run in a Docker container
 
 <summary>PowerShell integration directory structure</summary>
 
-Similar to Python, PowerShell integrations and scripts should follow the same [directory structure](../components/integration-directory-structure) as Python integrations and scripts, with one difference: unit test files must be named: `<IntegrationFileName>.Tests.ps1`, following the [Pester unit testing](https://pester.dev/docs/quick-start) naming convention. You can use `demisto-sdk split` to convert an exported PowerShell integration or script to the correct directory structure. For more information, see the [Demisto SDK](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/split).
+Similar to Python, PowerShell integrations and scripts should follow the same [directory structure](../components/integration-directory-structure) as Python integrations and scripts, with one difference: unit test files must be named: `<IntegrationFileName>.Tests.ps1`, following the [Pester unit testing](https://pester.dev/docs/quick-start) naming convention. You can use `demisto-sdk split` to convert an exported PowerShell integration or script to the correct directory structure. For more information, see the [Demisto SDK](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/split).
 
 </details>
 

@@ -81,7 +81,7 @@ This process utilizes the CIE directory to manage and arrange organizational gro
 {% hint style="warning" %}
 ### Important
 
-The Cloud Identity Engine (CIE) is used exclusively for directory group management; it is not utilized for individual user account management, provisioning, or authentication workflows. Consequently, disabling, suspending, or removing user objects directly within CIE does not automatically disable, restrict, or delete those corresponding users inside Cortex XDR. If you use Single Sign-On (SSO) for Cortex XDR authentication, see the User De-provisioning and Restrictions section in [Authenticate users using SSO](broken-reference) for complete instructions on handling directory lifecycle cleanups and managing stale accounts.
+The Cloud Identity Engine (CIE) is used exclusively for directory group management; it is not utilized for individual user account management, provisioning, or authentication workflows. Consequently, disabling, suspending, or removing user objects directly within CIE does not automatically disable, restrict, or delete those corresponding users inside Cortex XDR. If you use Single Sign-On (SSO) for Cortex XDR authentication, see the User De-provisioning and Restrictions section in [Authenticate users using SSO](https://app.gitbook.com/s/cyIgISZgANJYkmLlnwdK/onboard-cortex-xdr/deployment-steps/set-up-authentication#UUID-ad5006d0-cb45-2631-bed2-129d796c6a74) for complete instructions on handling directory lifecycle cleanups and managing stale accounts.
 {% endhint %}
 
 </details>

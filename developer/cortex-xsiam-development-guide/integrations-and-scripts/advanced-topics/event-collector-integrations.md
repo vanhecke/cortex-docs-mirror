@@ -128,7 +128,7 @@ def main():
 {% hint style="warning" %}
 **Important**
 
-* The `send_events_to_xsiam()` function should only be used with a system integration. For custom data ingestion needs, use the [HTTP Log Collector](https://github.com/PaloAltoNetworks/cortex-documentation/tree/gitbook-release/guides/cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/http-log-collector/set-up-an-http-log-collector-to-receive-logs/README.md) or contact support to request an official integration.
+* The `send_events_to_xsiam()` function should only be used with a system integration. For custom data ingestion needs, use the [HTTP Log Collector](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/http-log-collector/set-up-an-http-log-collector-to-receive-logs) or contact support to request an official integration.
 * Always pass events to the `send_events_to_xsiam()` function, even if no events were fetched, because the `send_events_to_xsiam()` function also updates the UI for the number of events fetched, which could also be 0. Empty data will not be sent to the database.
 * Only call `demisto.setLastRun` after calling `send_events_to_xsiam()`.
 {% endhint %}
@@ -202,7 +202,7 @@ for event in events:    
 # ...
 ```
 
-To ensure the parsing rule has been applied and is working as expected, run an [XQL query](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/fUtoMSNyY2P8jbK3cQsM/) to compare the `_time` and `created` fields:
+To ensure the parsing rule has been applied and is working as expected, run an [XQL query](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/) to compare the `_time` and `created` fields:
 
 ```sql
 dataset = "MyVendor_MyProduct_raw" | fields  _time,  created
@@ -210,7 +210,7 @@ dataset = "MyVendor_MyProduct_raw" | fields  _time,  created
 
 ### View collected event data in Cortex XSIAM
 
-After events are received by Cortex XSIAM, they are stored in a dataset in the structure of `<vendor>_<product>_raw`. If it's the first time fetching events, this dataset will be created. For more information about dataset management, see [Dataset management](broken-reference).
+After events are received by Cortex XSIAM, they are stored in a dataset in the structure of `<vendor>_<product>_raw`. If it's the first time fetching events, this dataset will be created. For more information about dataset management, see [Dataset management](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/configure-cortex-xsiam/data-management/dataset-management).
 
 To see the events sent by the `send_events_to_xsiam()` function in your Cortex XSIAM instance:
 

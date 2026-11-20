@@ -12,7 +12,7 @@ File Integrity Monitoring (FIM) serves as a security control designed to detect 
 
 Cortex XDR agent integrates FIM capabilities directly into its endpoint detection and response engine, enhancing the fidelity and actionable intelligence derived from file events. This also allows seamless deployment of FIM capabilities over workstations and servers with the XDR agent installed.
 
-File Integrity Monitoring requires a Cortex XDR agent with version 8.9.0 and above. FIM capabilities can be enabled on the following platforms and environments. See [Where can I install the Cortex XDR agent?](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/fZ8QSMnkjnXpuOeuRcam/) for full platform options.
+File Integrity Monitoring requires a Cortex XDR agent with version 8.9.0 and above. FIM capabilities can be enabled on the following platforms and environments. See [Where can I install the Cortex XDR agent?](https://app.gitbook.com/s/fZ8QSMnkjnXpuOeuRcam/) for full platform options.
 
 | Platform   | Available Implementation   |
 | ---------- | -------------------------- |

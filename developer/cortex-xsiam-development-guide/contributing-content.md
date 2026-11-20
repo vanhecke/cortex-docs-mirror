@@ -24,7 +24,7 @@ Contributions can be either officially supported (by Palo Alto Networks or a Tec
 If you contribute content that integrates with one of Palo Alto Networks' products, we require the pack to be supported by Cortex XSIAM. Due to this support requirement, in some cases we may adopt your pack and push it into the Cortex XSIAM development pipeline to be released as Cortex XSIAM supported.
 {% endhint %}
 
-For more information about the different support levels, see the [support types](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/AEIjuYE3RXcIfmuQnBbm/) documentation.
+For more information about the different support levels, see the [support types](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/learn-about-cortex-xsiam/readme) documentation.
 
 ### How to Contribute
 
@@ -49,10 +49,10 @@ Please read the following guidelines carefully. Following these guidelines will 
 1. Start by designing your contribution. Follow the [design](readme/design) guidelines to identify exactly what you want to build and to verify it's aligned with our [best practices](readme/design/design-best-practices).
 2. Verify that you have met all the [requirements for contributions](contributing-content/contribution-requirements).
 3. [Set up a development environment](readme/content-development-environments/set-up-a-local-development-environment), a preconfigured [GitHub Codespace environment](readme/content-development-environments/set-up-a-github-codespace-environment), or a [containerized development environment](readme/content-development-environments/set-up-a-containerized-development-environment).
-4. Follow the [content pack structure](contributing-content/content-pack-structure) to build your contribution. Use [demisto-sdk init](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/init) to help create it.
+4. Follow the [content pack structure](contributing-content/content-pack-structure) to build your contribution. Use [demisto-sdk init](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/init) to help create it.
 5. If you are updating an existing content pack, verify it is updated with the latest version available in the Marketplace before proceeding.
 6. Depending on the content entities you need to build, navigate to the specific sections of this website for more details. If you are creating integrations and/or scripts), verify that you:
-   * Use the proper [integrations/scripts directory structure](integrations-and-scripts/components/integration-directory-structure). Use [demisto-sdk init](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/init) to help create it. If working on existing code, beyond minor changes, convert to this structure, as it allows you to run linting and unit tests and provides a clearer review process.
+   * Use the proper [integrations/scripts directory structure](integrations-and-scripts/components/integration-directory-structure). Use [demisto-sdk init](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/init) to help create it. If working on existing code, beyond minor changes, convert to this structure, as it allows you to run linting and unit tests and provides a clearer review process.
    * Understand the structure of the [YAML file](integrations-and-scripts/components/integration-metadata-yaml-file) and the [parameter types](integrations-and-scripts/components/integration-and-script-parameter-types).
    * Verify your integration follows our [logo guidelines](integrations-and-scripts/components/integration-logo-requirements).
    * Read and follow [Python code conventions](integrations-and-scripts/developing/python-code-conventions) (recommended) or [PowerShell code conventions](integrations-and-scripts/developing/powershell).
@@ -77,7 +77,7 @@ To submit a pull request to the Cortex XSIAM [GitHub repository](https://github.
 *   Verify you are working on a GitHub fork of the Cortex XSIAM content repository, and create a branch for your contribution. Do NOT submit changes to the master branch.
 
     ![content-new-fork.gif](https://4088726609-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FurXrv6qkJRLbdhMdvPIU%2Fuploads%2Fgit-blob-5782cbe2974b2fc44c8181627f4ba0d8eb720716%2F4dc1d2ed3436678156f9bc7bc67df0267e2c878844d31744a8d5429682cab448.gif?alt=media)
-* Validate your content. The validation hook runs automatically every time you run `git commit`. You can also run the validation manually by using [demisto-sdk validate](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-commands/validate). Example: `demisto-sdk validate -i Packs/YourPackName`. If you get an error that is unclear, ask for help in the #demisto-developers channel on our [Slack DFIR Community](https://www.demisto.com/community/).
+* Validate your content. The validation hook runs automatically every time you run `git commit`. You can also run the validation manually by using [demisto-sdk validate](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/demisto-sdk-commands/validate). Example: `demisto-sdk validate -i Packs/YourPackName`. If you get an error that is unclear, ask for help in the #demisto-developers channel on our [Slack DFIR Community](https://www.demisto.com/community/).
 * If your contribution has integrations or scripts, verify it passes lint checks and unit tests with `demisto-sdk pre-commit -i Packs/YourPackName`.
 * Create a short video to demo your product and your pack, and provide the link to the video. The video is used by our reviewers to understand what your product does and how the content pack works.
 

@@ -21,4 +21,4 @@ Cortex Data Security gives you access to the following capabilities:
 * **Data Detection & Response (DDR)** to monitor real-time activity and stop breaches before they happen.
 * **Data Access Governance (DAG)** to rightsize access and enforce least privilege across human, non-human, and AI agent identities.
 
-For more information, see the [Data Security Documentation](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/HfNuZNmWlqy9Bl7fETmL/).
+For more information, see the [Data Security Documentation](https://app.gitbook.com/s/HfNuZNmWlqy9Bl7fETmL/get-started-with-cortex-data-security/readme).

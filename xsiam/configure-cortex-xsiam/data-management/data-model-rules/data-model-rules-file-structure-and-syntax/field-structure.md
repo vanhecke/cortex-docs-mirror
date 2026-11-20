@@ -41,7 +41,7 @@ xdm.<context>.[<compound>].<field>
 | `<field>`    | This is a field that represents a primitive data type, such as a string or number or an array, or an IP address.                                                                |
 
 {% hint style="info" %}
-For more information on these data model fields, see [XSIAM Data Model Schema](https://app.gitbook.com/o/r4DIGbR5VLvkZy3gAYsu/s/HVBaxKOW1b6qcIQ6iMBh/).
+For more information on these data model fields, see [XSIAM Data Model Schema](https://app.gitbook.com/s/HVBaxKOW1b6qcIQ6iMBh/).
 {% endhint %}
 
 <details>
