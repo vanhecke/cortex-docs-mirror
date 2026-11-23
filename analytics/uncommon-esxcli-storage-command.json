@@ -1,0 +1,39 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)"
+  ],
+  "attackers_goals": "Take virtual machine storage offline to disrupt services or prepare the datastores for encryption.",
+  "deduplication_period": "1 Day",
+  "description": "An uncommon esxcli storage command was executed on a virtualization host. Attackers turn storage devices or paths off, detach devices, unmount datastores, or remove NFS datastores to take virtual machine storage away before encryption.",
+  "detection_modules": "",
+  "detector_tags": "Virtualization Command Execution",
+  "investigative_actions": "Confirm whether the command is part of a planned storage maintenance task on this host. Review who initiated the session on the host around the execution time. Check whether datastores, storage devices, or paths of the host are offline or missing, and whether virtual machines lost access to their disks.",
+  "name": "Uncommon esxcli storage command",
+  "required_data": [
+    "VMware virtualization servers syslogs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Uncommon ESXi storage device or datastore detachment",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Service Stop (T1489)",
+        "Inhibit System Recovery (T1490)"
+      ],
+      "description": "An uncommon esxcli storage command was executed on a virtualization host. Attackers turn storage devices or paths off, detach devices, unmount datastores, or remove NFS datastores to take virtual machine storage away before encryption.",
+      "attackers_goals": "Take virtual machine storage offline to disrupt services or prepare the datastores for encryption.",
+      "investigative_actions": "Confirm whether the command is part of a planned storage maintenance task on this host. Review who initiated the session on the host around the execution time. Check whether datastores, storage devices, or paths of the host are offline or missing, and whether virtual machines lost access to their disks."
+    }
+  ]
+}

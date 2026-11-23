@@ -10,7 +10,7 @@
   "deduplication_period": "1 Day",
   "description": "A process accessed a Kubernetes node configuration file.",
   "detection_modules": "",
-  "detector_tags": "Kubernetes - AGENT",
+  "detector_tags": "Kubernetes - AGENT, Kubernetes Sensitive File Access Analytics",
   "investigative_actions": "Look for additional suspicious activities. Verify if the exposed credentials were used to access the API server. Investigate which operations were used against the Kubernetes cluster with the exposed credentials.",
   "name": "Access to Kubernetes configuration file",
   "required_data": [

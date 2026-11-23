@@ -10,7 +10,7 @@
   "deduplication_period": "1 Day",
   "description": "A Kubernetes pod has accessed the access token of another pod. This could indicate potential unauthorized access or a security breach within the cluster.",
   "detection_modules": "",
-  "detector_tags": "Kubernetes - AGENT, Kubernetes Credentials Theft Analytics",
+  "detector_tags": "Kubernetes - AGENT, Kubernetes Credentials Theft Analytics, Kubernetes Sensitive File Access Analytics",
   "investigative_actions": "Look for additional suspicious activities. Verify if the exposed credentials were used to access the API server. Investigate which operations were used against the Kubernetes cluster with the exposed credentials.",
   "name": "Suspicious Kubernetes pod token access",
   "required_data": [

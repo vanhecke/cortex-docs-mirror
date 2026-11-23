@@ -20,5 +20,19 @@
   ],
   "severity": "Informational",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Unusual certificate management activity with anomalous indicators",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "Unsecured Credentials: Private Keys (T1552.004)"
+      ],
+      "description": "A cloud identity performed a certificate management operation for the first time.",
+      "attackers_goals": "Abuse certificate management functionalities to generate valid signed certificates, which enable to launch man-in-the-middle attacks against different services.",
+      "investigative_actions": "Check the identity's role designation in the organization. Verify that the identity did not perform any sensitive certificate management operation that it shouldn't."
+    }
+  ]
 }

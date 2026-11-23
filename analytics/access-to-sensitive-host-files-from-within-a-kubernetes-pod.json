@@ -10,7 +10,7 @@
   "deduplication_period": "1 Day",
   "description": "A process accessed sensitive host files inside a Kubernetes pod, indicating a potential container escape or privilege escalation attempt.",
   "detection_modules": "",
-  "detector_tags": "Kubernetes - AGENT, Kubernetes Credentials Theft Analytics",
+  "detector_tags": "Kubernetes - AGENT, Kubernetes Credentials Theft Analytics, Kubernetes Sensitive File Access Analytics",
   "investigative_actions": "Look for additional suspicious activities. Verify if the exposed files were used for malicious activity. Investigate which operations were used against the Kubernetes cluster with the exposed credentials.",
   "name": "Access to sensitive host files from within a Kubernetes pod",
   "required_data": [

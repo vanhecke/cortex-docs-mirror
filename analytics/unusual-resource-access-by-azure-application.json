@@ -17,7 +17,7 @@
     "Azure Audit Log",
     "Microsoft Graph Logs"
   ],
-  "severity": "Informational",
+  "severity": "Low",
   "test_period": "N/A (single event)",
   "variations": [
     {

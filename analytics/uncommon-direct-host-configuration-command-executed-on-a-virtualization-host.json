@@ -1,0 +1,112 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter (T1059)",
+    "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)"
+  ],
+  "attackers_goals": "Control the host directly from the hypervisor shell to weaken its security settings, open remote access, or disrupt virtual machines by removing their storage.",
+  "deduplication_period": "1 Day",
+  "description": "An uncommon direct host configuration command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls the host directly, bypassing vCenter. It can change host security settings, enable remote shell access, put the host into maintenance mode, and remove datastores. Attackers use it to open access to the host and to cut virtual machines off from their storage.",
+  "detection_modules": "",
+  "detector_tags": "Virtualization Command Execution",
+  "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time.",
+  "name": "Uncommon direct host configuration command executed on a virtualization host",
+  "required_data": [
+    "VMware virtualization servers syslogs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Uncommon command weakened host security and enabled shell access on a virtualization host",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Defense Impairment (TA0112)",
+        "Lateral Movement (TA0008)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Disable or Modify Tools (T1685)",
+        "Disable or Modify System Firewall (T1686)",
+        "Remote Services (T1021)",
+        "Remote Services: SSH (T1021.004)"
+      ],
+      "description": "An uncommon direct host configuration command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls the host directly, bypassing vCenter. It can change host security settings, enable remote shell access, put the host into maintenance mode, and remove datastores. Attackers use it to open access to the host and to cut virtual machines off from their storage.",
+      "attackers_goals": "Control the host directly from the hypervisor shell to weaken its security settings, open remote access, or disrupt virtual machines by removing their storage.",
+      "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time."
+    },
+    {
+      "name": "Uncommon command destroyed or removed a datastore on a virtualization host",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Data Destruction (T1485)",
+        "Service Stop (T1489)"
+      ],
+      "description": "An uncommon direct host configuration command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls the host directly, bypassing vCenter. It can change host security settings, enable remote shell access, put the host into maintenance mode, and remove datastores. Attackers use it to open access to the host and to cut virtual machines off from their storage.",
+      "attackers_goals": "Control the host directly from the hypervisor shell to weaken its security settings, open remote access, or disrupt virtual machines by removing their storage.",
+      "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time."
+    },
+    {
+      "name": "Uncommon command weakened host security controls on a virtualization host",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Disable or Modify Tools (T1685)",
+        "Disable or Modify System Firewall (T1686)"
+      ],
+      "description": "An uncommon direct host configuration command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls the host directly, bypassing vCenter. It can change host security settings, enable remote shell access, put the host into maintenance mode, and remove datastores. Attackers use it to open access to the host and to cut virtual machines off from their storage.",
+      "attackers_goals": "Control the host directly from the hypervisor shell to weaken its security settings, open remote access, or disrupt virtual machines by removing their storage.",
+      "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time."
+    },
+    {
+      "name": "Uncommon command enabled shell access on a virtualization host",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Lateral Movement (TA0008)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Remote Services (T1021)",
+        "Remote Services: SSH (T1021.004)"
+      ],
+      "description": "An uncommon direct host configuration command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls the host directly, bypassing vCenter. It can change host security settings, enable remote shell access, put the host into maintenance mode, and remove datastores. Attackers use it to open access to the host and to cut virtual machines off from their storage.",
+      "attackers_goals": "Control the host directly from the hypervisor shell to weaken its security settings, open remote access, or disrupt virtual machines by removing their storage.",
+      "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time."
+    },
+    {
+      "name": "Uncommon command put a virtualization host into maintenance mode",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "System Shutdown/Reboot (T1529)",
+        "Service Stop (T1489)"
+      ],
+      "description": "An uncommon direct host configuration command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls the host directly, bypassing vCenter. It can change host security settings, enable remote shell access, put the host into maintenance mode, and remove datastores. Attackers use it to open access to the host and to cut virtual machines off from their storage.",
+      "attackers_goals": "Control the host directly from the hypervisor shell to weaken its security settings, open remote access, or disrupt virtual machines by removing their storage.",
+      "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time."
+    }
+  ]
+}

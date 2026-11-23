@@ -16,7 +16,7 @@
   "required_data": [
     "XDR Agent"
   ],
-  "severity": "Medium",
+  "severity": "Low",
   "test_period": "N/A (single event)",
   "variations": []
 }

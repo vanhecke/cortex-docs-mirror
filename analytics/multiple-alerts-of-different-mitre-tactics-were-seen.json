@@ -15,8 +15,7 @@
   "investigative_actions": "Investigate the causality of all the linked alerts. It is visible in the bottom of the causality page. Assess whether it looks like a threat actor executing multiple tactics.",
   "name": "Multiple alerts of different MITRE tactics were seen",
   "required_data": [
-    "Palo Alto Networks Platform Alerts",
-    "Third-Party Alerts"
+    "Palo Alto Networks Platform Alerts"
   ],
   "severity": "Low",
   "test_period": "3 Hours",

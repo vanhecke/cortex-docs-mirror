@@ -21,7 +21,7 @@
     "AWS Audit Log",
     "Gcp Audit Log"
   ],
-  "severity": "Informational",
+  "severity": "Low",
   "test_period": "N/A (single event)",
   "variations": [
     {

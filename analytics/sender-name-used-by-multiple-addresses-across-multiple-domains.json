@@ -21,7 +21,7 @@
   "variations": [
     {
       "name": "Rapid high-volume sender name reuse (multiple domains)",
-      "severity": "Informational",
+      "severity": "Low",
       "attack_tactics": [
         "Initial Access (TA0001)"
       ],
@@ -47,7 +47,7 @@
     },
     {
       "name": "High-volume sender name reuse (multiple domains)",
-      "severity": "Informational",
+      "severity": "Low",
       "attack_tactics": [
         "Initial Access (TA0001)"
       ],

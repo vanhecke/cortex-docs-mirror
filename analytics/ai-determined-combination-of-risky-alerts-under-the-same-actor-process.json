@@ -15,12 +15,123 @@
   "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process.",
   "name": "AI-determined combination of risky alerts under the same actor process",
   "required_data": [
-    "Palo Alto Networks Platform Alerts",
-    "Third-Party Alerts"
+    "Palo Alto Networks Platform Alerts"
   ],
   "severity": "Informational",
   "test_period": "12 Hours",
   "variations": [
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: wscript cscript executed from a temporary directory and wscript exe connects to an external network and unsigned process running from a temporary directory",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Wscript / Cscript executed from a temporary directory, Wscript.exe connects to an external network, Unsigned process running from a temporary directory.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: active directory enumeration using built in nltest exe and microsoft html application host spawns from cmd or powershell",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Active directory enumeration using built-in nltest.exe, Microsoft HTML Application Host spawns from CMD or PowerShell.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: new service created via command line and vbscript execution from the command line",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: New service created via command line, VBScript execution from the command line.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: unsigned dll hijack into a microsoft process and possible dll side loading into a microsoft process from a suspicious folder",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Unsigned DLL Hijack into a Microsoft process, Possible DLL Side-Loading into a Microsoft process from a suspicious folder.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: commonly abused process launched as a system service and elevation to system via service creation",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Commonly abused process launched as a system service, Elevation to SYSTEM via service creation.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: new service created via command line and powershell calling invoke expression argument",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: New service created via command line, PowerShell calling Invoke-Expression argument.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: globally uncommon high entropy module was loaded and image file execution options ifeo registry key set",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Globally uncommon high entropy module was loaded, Image file execution options (IFEO) registry key set.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: rare process execution by user and powershell possibly attempting to execute as administrator and unsigned process running from a temporary directory",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Rare process execution by user, PowerShell possibly attempting to execute as administrator, Unsigned process running from a temporary directory.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
     {
       "name": "AI-determined combination of risky alerts under the same actor process: LDAP traffic from non-standard process with SMB traffic from non-standard process",
       "severity": "Medium",
@@ -32,6 +143,132 @@
         "Native API (T1106)"
       ],
       "description": "A non-standard process communicated over LDAP ports, combined with SMB traffic from a non-standard process under the same actor process. This combination may indicate an attacker performing Active Directory enumeration while leveraging SMB for lateral movement or discovery.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: possible arp reconnaissance and unsigned process running from a temporary directory",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Possible ARP reconnaissance, Unsigned process running from a temporary directory.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: a scripting engine was called to run in command line and unsigned process running from a temporary directory",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: A scripting engine was called to run in command line, Unsigned process running from a temporary directory.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: powershell possibly attempting to execute as administrator and unsigned process running from a temporary directory",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: PowerShell possibly attempting to execute as administrator, Unsigned process running from a temporary directory.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: suspicious process loads amsi dll and suspicious amsi decode attempt",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Suspicious process loads AMSI DLL, Suspicious AMSI decode attempt.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: active directory enumeration using built in nltest exe and unsigned process running from a temporary directory",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Active directory enumeration using built-in nltest.exe, Unsigned process running from a temporary directory.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: non browser failed access and access to pastebin",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "Non-browser failed access to a pastebin-like site combined with non-browser access to a pastebin-like site under the same actor process.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: abnormal network communication with a rare combination of http user agent and http server where both the user agent and the http server are rare and abnormal network communication with a rare combination of http user agent and http server and abnormal communication to a rare domain to a suspicious autonomous system as and a non browser process accessed a website ui",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server where both the User Agent and the HTTP Server are rare, Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server, Abnormal Communication to a Rare Domain to a Suspicious Autonomous System (AS), A non-browser process accessed a website UI.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: abnormal network communication with a rare combination of http user agent and http server where both the user agent and the http server are rare and abnormal network communication with a rare combination of http user agent and http server and a process connected to an atypical rare cloud resource and a non browser process accessed a website ui",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server where both the User Agent and the HTTP Server are rare, Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server, A process connected to an atypical rare cloud resource, A non-browser process accessed a website UI.",
+      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
+      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
+    },
+    {
+      "name": "AI-determined combination of risky alerts under the same actor process: non browser process downloads content from GitHub and abnormal network communication with a rare combination of http user agent and http server where both the user agent and the http server are rare and abnormal communication to a rare domain to a suspicious autonomous system as",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "A combination of the following alerts detected under the same actor process: Non-browser process downloads content from GitHub, Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server where both the User Agent and the HTTP Server are rare, Abnormal Communication to a Rare Domain to a Suspicious Autonomous System (AS).",
       "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
       "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
     }

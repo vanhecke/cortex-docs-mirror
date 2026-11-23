@@ -10,7 +10,7 @@
   "deduplication_period": "1 Day",
   "description": "A process wrote to sensitive host files from within a Kubernetes pod, indicating a potential container escape or host compromise attempt.",
   "detection_modules": "",
-  "detector_tags": "Kubernetes - AGENT",
+  "detector_tags": "Kubernetes - AGENT, Kubernetes Sensitive File Access Analytics",
   "investigative_actions": "Look for additional suspicious activities from the same pod. Verify if the written files were modified maliciously (e.g., backdoor accounts in /etc/shadow). Investigate the bind mount configuration that allowed host filesystem write access. Check if the container has elevated privileges or capabilities.",
   "name": "Write access to sensitive host files from within a Kubernetes pod",
   "required_data": [

@@ -1,0 +1,56 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter (T1059)",
+    "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)"
+  ],
+  "attackers_goals": "Change the hypervisor's advanced or kernel settings to switch off host protections and run unsigned tools on the host.",
+  "deduplication_period": "1 Day",
+  "description": "An uncommon command changed an advanced or kernel setting on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's legacy advanced configuration utility changes host settings directly, bypassing vCenter. Attackers use it to switch off host protections, such as the restriction that only signed, installed binaries may run, before deploying their own tools.",
+  "detection_modules": "",
+  "detector_tags": "Virtualization Command Execution",
+  "investigative_actions": "Confirm whether the setting change is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether the changed setting weakens a host protection, and whether unknown binaries were executed on the host after the change.",
+  "name": "Uncommon command changed an advanced setting on a virtualization host",
+  "required_data": [
+    "VMware virtualization servers syslogs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Uncommon command allowed unsigned binaries to run on a virtualization host",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Disable or Modify Tools (T1685)"
+      ],
+      "description": "An uncommon command changed an advanced or kernel setting on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's legacy advanced configuration utility changes host settings directly, bypassing vCenter. Attackers use it to switch off host protections, such as the restriction that only signed, installed binaries may run, before deploying their own tools.",
+      "attackers_goals": "Change the hypervisor's advanced or kernel settings to switch off host protections and run unsigned tools on the host.",
+      "investigative_actions": "Confirm whether the setting change is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether the changed setting weakens a host protection, and whether unknown binaries were executed on the host after the change."
+    },
+    {
+      "name": "Uncommon command hid shell access warnings on a virtualization host",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Disable or Modify Tools (T1685)"
+      ],
+      "description": "An uncommon command changed an advanced or kernel setting on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's legacy advanced configuration utility changes host settings directly, bypassing vCenter. Attackers use it to switch off host protections, such as the restriction that only signed, installed binaries may run, before deploying their own tools.",
+      "attackers_goals": "Change the hypervisor's advanced or kernel settings to switch off host protections and run unsigned tools on the host.",
+      "investigative_actions": "Confirm whether the setting change is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether the changed setting weakens a host protection, and whether unknown binaries were executed on the host after the change."
+    }
+  ]
+}

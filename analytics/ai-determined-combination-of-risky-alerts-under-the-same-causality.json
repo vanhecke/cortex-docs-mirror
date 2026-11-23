@@ -15,8 +15,7 @@
   "investigative_actions": "Investigate the causality of these alerts. Track down other suspicious activity under this causality.",
   "name": "AI-determined combination of risky alerts under the same causality",
   "required_data": [
-    "Palo Alto Networks Platform Alerts",
-    "Third-Party Alerts"
+    "Palo Alto Networks Platform Alerts"
   ],
   "severity": "Informational",
   "test_period": "12 Hours",

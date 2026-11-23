@@ -14,8 +14,7 @@
   "investigative_actions": "Investigate the source of all the linked alerts. Asses whether it looks like a threat actor executing multiple tactics.",
   "name": "Multiple network-related alerts of different MITRE tactics on the same host",
   "required_data": [
-    "Palo Alto Networks Platform Alerts",
-    "Third-Party Alerts"
+    "Palo Alto Networks Platform Alerts"
   ],
   "severity": "Low",
   "test_period": "1 Day",

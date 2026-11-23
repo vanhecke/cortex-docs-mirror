@@ -1,0 +1,68 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)"
+  ],
+  "attackers_goals": "Stop virtual machines or the host to disrupt services or prepare the datastores for encryption.",
+  "deduplication_period": "1 Day",
+  "description": "An uncommon esxcli command that lists or stops virtual machines, reboots the host or changes its maintenance mode, or reads or changes the welcome message was executed on a virtualization host. Ransomware operators use these commands to find and stop running virtual machines before encrypting the datastores, and to replace the welcome message with a ransom note.",
+  "detection_modules": "",
+  "detector_tags": "Virtualization Command Execution",
+  "investigative_actions": "Confirm whether the command is part of a planned maintenance task on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines on the host were stopped, whether the host rebooted or entered maintenance mode, and whether the welcome message of the host changed.",
+  "name": "Uncommon esxcli virtual machine or host disruption command",
+  "required_data": [
+    "VMware virtualization servers syslogs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Possible VM disruption via uncommon esxcli VM process kill",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "System Shutdown/Reboot (T1529)"
+      ],
+      "description": "An uncommon esxcli command that lists or stops virtual machines, reboots the host or changes its maintenance mode, or reads or changes the welcome message was executed on a virtualization host. Ransomware operators use these commands to find and stop running virtual machines before encrypting the datastores, and to replace the welcome message with a ransom note.",
+      "attackers_goals": "Stop virtual machines or the host to disrupt services or prepare the datastores for encryption.",
+      "investigative_actions": "Confirm whether the command is part of a planned maintenance task on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines on the host were stopped, whether the host rebooted or entered maintenance mode, and whether the welcome message of the host changed."
+    },
+    {
+      "name": "Possible VM disruption via uncommon ESXi host shutdown or maintenance mode command",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "System Shutdown/Reboot (T1529)"
+      ],
+      "description": "An uncommon esxcli command that lists or stops virtual machines, reboots the host or changes its maintenance mode, or reads or changes the welcome message was executed on a virtualization host. Ransomware operators use these commands to find and stop running virtual machines before encrypting the datastores, and to replace the welcome message with a ransom note.",
+      "attackers_goals": "Stop virtual machines or the host to disrupt services or prepare the datastores for encryption.",
+      "investigative_actions": "Confirm whether the command is part of a planned maintenance task on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines on the host were stopped, whether the host rebooted or entered maintenance mode, and whether the welcome message of the host changed."
+    },
+    {
+      "name": "Possible ESXi defacement via uncommon welcome message change",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Defacement: Internal Defacement (T1491.001)"
+      ],
+      "description": "An uncommon esxcli command that lists or stops virtual machines, reboots the host or changes its maintenance mode, or reads or changes the welcome message was executed on a virtualization host. Ransomware operators use these commands to find and stop running virtual machines before encrypting the datastores, and to replace the welcome message with a ransom note.",
+      "attackers_goals": "Stop virtual machines or the host to disrupt services or prepare the datastores for encryption.",
+      "investigative_actions": "Confirm whether the command is part of a planned maintenance task on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines on the host were stopped, whether the host rebooted or entered maintenance mode, and whether the welcome message of the host changed."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Privilege Escalation (TA0004)"
+  ],
+  "attack_techniques": [
+    "Escape to Host (T1611)"
+  ],
+  "attackers_goals": "Exfiltrate sensitive host files through the trusted node logging pipeline, without generating outbound traffic from the attacker pod.",
+  "deduplication_period": "1 Day",
+  "description": "A process inside a Kubernetes pod created a symbolic link inside a directory tailed by node log collectors, indicating a potential container escape via the logging pipeline.",
+  "detection_modules": "",
+  "detector_tags": "Kubernetes - AGENT",
+  "investigative_actions": "Verify whether the symlink target is sensitive (secrets, credentials, kubeconfig, other pods' SA tokens). Check whether a node log-collector DaemonSet on this node shipped the file downstream. Review the pod's bind-mounts and privilege posture (hostPath, privileged, capabilities).",
+  "name": "Pod Escape Using Log Mounts",
+  "required_data": [
+    "XDR Agent with eXtended Threat Hunting (XTH)"
+  ],
+  "severity": "Medium",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Pod Escape Using Log Mounts with risky Kubernetes context",
+      "severity": "Low",
+      "attack_tactics": [
+        "Privilege Escalation (TA0004)"
+      ],
+      "attack_techniques": [
+        "Escape to Host (T1611)"
+      ],
+      "description": "A process inside a Kubernetes pod created a symbolic link inside a directory tailed by node log collectors, indicating a potential container escape via the logging pipeline.",
+      "attackers_goals": "Exfiltrate sensitive host files through the trusted node logging pipeline, without generating outbound traffic from the attacker pod.",
+      "investigative_actions": "Verify whether the symlink target is sensitive (secrets, credentials, kubeconfig, other pods' SA tokens). Check whether a node log-collector DaemonSet on this node shipped the file downstream. Review the pod's bind-mounts and privilege posture (hostPath, privileged, capabilities)."
+    }
+  ]
+}

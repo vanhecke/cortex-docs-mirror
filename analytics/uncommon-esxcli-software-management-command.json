@@ -1,0 +1,129 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)"
+  ],
+  "attackers_goals": "Install a persistent backdoor VIB, weaken host software integrity checks, or remove security components from the hypervisor.",
+  "deduplication_period": "1 Day",
+  "description": "An uncommon esxcli software management command (VIB, component, acceptance level, image profile, or depot) was executed on a virtualization host. Attackers manage host software to install persistent backdoors, lower integrity checks, or remove security components.",
+  "detection_modules": "",
+  "detector_tags": "Virtualization Command Execution",
+  "investigative_actions": "Confirm whether the command is part of a planned patching or driver installation on this host. Review who initiated the session on the host around the execution time. List the installed VIBs and the host acceptance level and compare them to a known-good baseline.",
+  "name": "Uncommon esxcli software management command",
+  "required_data": [
+    "VMware virtualization servers syslogs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Uncommon unsigned software installation on an ESXi host",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Compromise Host Software Binary (T1554)"
+      ],
+      "description": "An uncommon esxcli software management command (VIB, component, acceptance level, image profile, or depot) was executed on a virtualization host. Attackers manage host software to install persistent backdoors, lower integrity checks, or remove security components.",
+      "attackers_goals": "Install a persistent backdoor VIB, weaken host software integrity checks, or remove security components from the hypervisor.",
+      "investigative_actions": "Confirm whether the command is part of a planned patching or driver installation on this host. Review who initiated the session on the host around the execution time. List the installed VIBs and the host acceptance level and compare them to a known-good baseline."
+    },
+    {
+      "name": "Uncommon forced software installation on an ESXi host",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Compromise Host Software Binary (T1554)"
+      ],
+      "description": "An uncommon esxcli software management command (VIB, component, acceptance level, image profile, or depot) was executed on a virtualization host. Attackers manage host software to install persistent backdoors, lower integrity checks, or remove security components.",
+      "attackers_goals": "Install a persistent backdoor VIB, weaken host software integrity checks, or remove security components from the hypervisor.",
+      "investigative_actions": "Confirm whether the command is part of a planned patching or driver installation on this host. Review who initiated the session on the host around the execution time. List the installed VIBs and the host acceptance level and compare them to a known-good baseline."
+    },
+    {
+      "name": "Uncommon lowering of the ESXi acceptance level to allow unsigned VIBs",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Subvert Trust Controls (T1553)"
+      ],
+      "description": "An uncommon esxcli software management command (VIB, component, acceptance level, image profile, or depot) was executed on a virtualization host. Attackers manage host software to install persistent backdoors, lower integrity checks, or remove security components.",
+      "attackers_goals": "Install a persistent backdoor VIB, weaken host software integrity checks, or remove security components from the hypervisor.",
+      "investigative_actions": "Confirm whether the command is part of a planned patching or driver installation on this host. Review who initiated the session on the host around the execution time. List the installed VIBs and the host acceptance level and compare them to a known-good baseline."
+    },
+    {
+      "name": "Uncommon ESXi software integrity setting change",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Subvert Trust Controls (T1553)",
+        "Downgrade Attack (T1689)"
+      ],
+      "description": "An uncommon esxcli software management command (VIB, component, acceptance level, image profile, or depot) was executed on a virtualization host. Attackers manage host software to install persistent backdoors, lower integrity checks, or remove security components.",
+      "attackers_goals": "Install a persistent backdoor VIB, weaken host software integrity checks, or remove security components from the hypervisor.",
+      "investigative_actions": "Confirm whether the command is part of a planned patching or driver installation on this host. Review who initiated the session on the host around the execution time. List the installed VIBs and the host acceptance level and compare them to a known-good baseline."
+    },
+    {
+      "name": "Uncommon VIB or component installation on an ESXi host",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Compromise Host Software Binary (T1554)"
+      ],
+      "description": "An uncommon esxcli software management command (VIB, component, acceptance level, image profile, or depot) was executed on a virtualization host. Attackers manage host software to install persistent backdoors, lower integrity checks, or remove security components.",
+      "attackers_goals": "Install a persistent backdoor VIB, weaken host software integrity checks, or remove security components from the hypervisor.",
+      "investigative_actions": "Confirm whether the command is part of a planned patching or driver installation on this host. Review who initiated the session on the host around the execution time. List the installed VIBs and the host acceptance level and compare them to a known-good baseline."
+    },
+    {
+      "name": "Uncommon VIB or component removal from an ESXi host",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Disable or Modify Tools (T1685)"
+      ],
+      "description": "An uncommon esxcli software management command (VIB, component, acceptance level, image profile, or depot) was executed on a virtualization host. Attackers manage host software to install persistent backdoors, lower integrity checks, or remove security components.",
+      "attackers_goals": "Install a persistent backdoor VIB, weaken host software integrity checks, or remove security components from the hypervisor.",
+      "investigative_actions": "Confirm whether the command is part of a planned patching or driver installation on this host. Review who initiated the session on the host around the execution time. List the installed VIBs and the host acceptance level and compare them to a known-good baseline."
+    },
+    {
+      "name": "Uncommon VIB or acceptance level reconnaissance on an ESXi host",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Software Discovery (T1518)"
+      ],
+      "description": "An uncommon esxcli software management command (VIB, component, acceptance level, image profile, or depot) was executed on a virtualization host. Attackers manage host software to install persistent backdoors, lower integrity checks, or remove security components.",
+      "attackers_goals": "Install a persistent backdoor VIB, weaken host software integrity checks, or remove security components from the hypervisor.",
+      "investigative_actions": "Confirm whether the command is part of a planned patching or driver installation on this host. Review who initiated the session on the host around the execution time. List the installed VIBs and the host acceptance level and compare them to a known-good baseline."
+    }
+  ]
+}

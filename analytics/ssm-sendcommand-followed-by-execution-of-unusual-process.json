@@ -1,0 +1,25 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Lateral Movement (TA0008)",
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Remote Services: Direct Cloud VM Connections (T1021.008)",
+    "Command and Scripting Interpreter (T1059)"
+  ],
+  "attackers_goals": "Execute unauthorized commands on a cloud instance by leveraging AWS Systems Manager.",
+  "deduplication_period": "1 Hour",
+  "description": "An AWS SSM SendCommand was issued followed by the execution of an unusual process on the target EC2 instance.",
+  "detection_modules": "Cloud",
+  "detector_tags": "SSM Remote Management Analytics",
+  "investigative_actions": "Identify the SSM document that was executed and review its contents. Examine the unusual process that was spawned on the target instance. Validate the identity that issued the SendCommand and check for signs of compromise.",
+  "name": "SSM SendCommand followed by execution of unusual process",
+  "required_data": [
+    "AWS Audit Log",
+    "XDR Agent"
+  ],
+  "severity": "Medium",
+  "test_period": "1 Hour",
+  "variations": []
+}

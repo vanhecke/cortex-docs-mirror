@@ -1,0 +1,162 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)",
+    "Command and Control (TA0011)"
+  ],
+  "attack_techniques": [
+    "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+    "Application Layer Protocol (T1071)"
+  ],
+  "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+  "deduplication_period": "1 Day",
+  "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+  "detection_modules": "",
+  "detector_tags": "Abnormal Communication Analytics, Malicious Packages Analytics",
+  "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host.",
+  "name": "Uncommon communication from an npm package to an external host",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Uncommon communication from an npm package to an external host that is a blockchain infrastructure address",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+        "Application Layer Protocol (T1071)",
+        "Web Service: Dead Drop Resolver (T1102.001)"
+      ],
+      "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon communication from an npm package to an external host that is a messaging service API, using a command-line tool",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon communication from an npm package to an external host via a tunneling service",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+        "Application Layer Protocol (T1071)",
+        "Protocol Tunneling (T1572)"
+      ],
+      "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon communication from an npm package to an external host that is a code-sharing website",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon communication from an npm package to an external host on a dynamic DNS domain",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon communication from an npm package to an external host on a rare or commonly abused top-level domain",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon communication from an npm package to an external host using a command-line network utility",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon communication from an npm package to an external host where the domain is rare",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    },
+    {
+      "name": "Uncommon communication from an npm package to an external host where the IP address is rare",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Supply Chain Compromise: Compromise Software Dependencies and Development Tools (T1195.001)",
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "An npm package executed by Node.js or Bun initiated an outbound connection to an external host that is rarely contacted by that package within the organization. Such uncommon connections may indicate a supply-chain compromise (for example, a malicious postinstall script), command and control, data exfiltration, or other unexpected outbound activity.",
+      "attackers_goals": "Abuse an npm package executed by Node.js or Bun (for example, via a malicious postinstall script) to establish command and control or exfiltrate data to a rarely seen external host.",
+      "investigative_actions": "Review the full command line used by the package. Check the reputation of the external destination host. Verify whether the npm package is legitimate and expected on the host."
+    }
+  ]
+}

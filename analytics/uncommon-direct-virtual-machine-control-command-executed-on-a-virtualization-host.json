@@ -1,0 +1,76 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter (T1059)",
+    "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)"
+  ],
+  "attackers_goals": "Control virtual machines directly from the hypervisor shell to disrupt workloads, destroy data and backups, or hide rogue virtual machines from management tools.",
+  "deduplication_period": "1 Day",
+  "description": "An uncommon direct virtual machine control command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls virtual machines directly on the host, bypassing vCenter. It can change the power state of virtual machines, create or remove their snapshots, register or unregister them, and destroy them. Attackers use it to disrupt virtual machines and remove their recovery data before encryption.",
+  "detection_modules": "",
+  "detector_tags": "Virtualization Command Execution",
+  "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines were powered off, destroyed, unregistered, or lost their snapshots on this or other virtualization hosts around the same time.",
+  "name": "Uncommon direct virtual machine control command executed on a virtualization host",
+  "required_data": [
+    "VMware virtualization servers syslogs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Uncommon command used to disrupt multiple virtual machines on a virtualization host",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Data Destruction (T1485)",
+        "Inhibit System Recovery (T1490)",
+        "System Shutdown/Reboot (T1529)"
+      ],
+      "description": "An uncommon direct virtual machine control command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls virtual machines directly on the host, bypassing vCenter. It can change the power state of virtual machines, create or remove their snapshots, register or unregister them, and destroy them. Attackers use it to disrupt virtual machines and remove their recovery data before encryption.",
+      "attackers_goals": "Control virtual machines directly from the hypervisor shell to disrupt workloads, destroy data and backups, or hide rogue virtual machines from management tools.",
+      "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines were powered off, destroyed, unregistered, or lost their snapshots on this or other virtualization hosts around the same time."
+    },
+    {
+      "name": "Uncommon command removed a virtual machine, its disk, or its snapshots on a virtualization host",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Impact (TA0040)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Data Destruction (T1485)",
+        "Inhibit System Recovery (T1490)"
+      ],
+      "description": "An uncommon direct virtual machine control command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls virtual machines directly on the host, bypassing vCenter. It can change the power state of virtual machines, create or remove their snapshots, register or unregister them, and destroy them. Attackers use it to disrupt virtual machines and remove their recovery data before encryption.",
+      "attackers_goals": "Control virtual machines directly from the hypervisor shell to disrupt workloads, destroy data and backups, or hide rogue virtual machines from management tools.",
+      "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines were powered off, destroyed, unregistered, or lost their snapshots on this or other virtualization hosts around the same time."
+    },
+    {
+      "name": "Uncommon command modified the virtual machine inventory on a virtualization host",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
+        "Hide Artifacts (T1564)",
+        "Hide Artifacts: Run Virtual Instance (T1564.006)"
+      ],
+      "description": "An uncommon direct virtual machine control command was executed on a virtualization host, and that command is rarely seen running on virtualization hosts in the environment. The host's built-in management utility controls virtual machines directly on the host, bypassing vCenter. It can change the power state of virtual machines, create or remove their snapshots, register or unregister them, and destroy them. Attackers use it to disrupt virtual machines and remove their recovery data before encryption.",
+      "attackers_goals": "Control virtual machines directly from the hypervisor shell to disrupt workloads, destroy data and backups, or hide rogue virtual machines from management tools.",
+      "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines were powered off, destroyed, unregistered, or lost their snapshots on this or other virtualization hosts around the same time."
+    }
+  ]
+}

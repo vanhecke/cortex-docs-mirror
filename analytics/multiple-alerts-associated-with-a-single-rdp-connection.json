@@ -14,8 +14,7 @@
   "investigative_actions": "Investigate the source and destination of the RDP communication. Check if this communication is legitimate and expected. Analyze the user and process that initiated the RDP connection.",
   "name": "Multiple alerts associated with a single RDP connection",
   "required_data": [
-    "Palo Alto Networks Platform Alerts",
-    "Third-Party Alerts"
+    "Palo Alto Networks Platform Alerts"
   ],
   "severity": "Informational",
   "test_period": "3 Hours",

@@ -54,7 +54,7 @@
     },
     {
       "name": "First successful SSO access from ASN in the organization",
-      "severity": "Low",
+      "severity": "Informational",
       "attack_tactics": [
         "Initial Access (TA0001)"
       ],

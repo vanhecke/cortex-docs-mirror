@@ -18,5 +18,19 @@
   ],
   "severity": "Informational",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "MFA device was removed/deactivated from an IAM user with anomalous indicators",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Disable or Modify Tools (T1685)"
+      ],
+      "description": "Deactivate an MFA device and disassociate it from an IAM user.",
+      "attackers_goals": "This may allow an attacker to gain access to the IAM user.",
+      "investigative_actions": "Check if IAM requires MFA to be enabled."
+    }
+  ]
 }

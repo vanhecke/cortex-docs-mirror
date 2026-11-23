@@ -21,6 +21,19 @@
   "test_period": "N/A (single event)",
   "variations": [
     {
+      "name": "Cloud access key creation with anomalous indicators",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation: Additional Cloud Credentials (T1098.001)"
+      ],
+      "description": "Cloud access key creation by a cloud identity.",
+      "attackers_goals": "Persist in the environment.",
+      "investigative_actions": "investigate the identity who created the access keys. Check the access key activity in the organization."
+    },
+    {
       "name": "Successful access key creation by an unusual identity type",
       "severity": "Informational",
       "attack_tactics": [

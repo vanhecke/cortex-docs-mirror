@@ -21,8 +21,8 @@
   "test_period": "1 Hour",
   "variations": [
     {
-      "name": "A non administrative identity deleted multiple S3 objects from a project",
-      "severity": "Low",
+      "name": "An identity permanently deleted multiple S3 objects from a project",
+      "severity": "Medium",
       "attack_tactics": [
         "Impact (TA0040)"
       ],
@@ -35,8 +35,8 @@
       "investigative_actions": "Identify the deleted objects and their containing bucket. Investigate the identity that performed the deletion and review recent related activity."
     },
     {
-      "name": "An identity permanently deleted multiple S3 objects from a project",
-      "severity": "Medium",
+      "name": "A non administrative identity deleted multiple S3 objects from a project",
+      "severity": "Low",
       "attack_tactics": [
         "Impact (TA0040)"
       ],
