@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-22",
+  "sha": "3d0a23c563101a60006a7c75c0fa13d1ee406774",
+  "committed_at": "2026-11-22T18:51:14+02:00",
+  "packs": [
+    {
+      "name": "AWS-Route53",
+      "insertions": 8,
+      "deletions": 2
+    },
+    {
+      "name": "ApiModules",
+      "insertions": 34,
+      "deletions": 2
+    },
+    {
+      "name": "Azure",
+      "insertions": 1910,
+      "deletions": 9
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 16,
+      "deletions": 3
+    },
+    {
+      "name": "FeedURLhaus",
+      "insertions": 538,
+      "deletions": 53
+    },
+    {
+      "name": "MicrosoftGraphMail",
+      "insertions": 94,
+      "deletions": 1
+    },
+    {
+      "name": "NvidiaOpenshell",
+      "insertions": 310,
+      "deletions": 0
+    },
+    {
+      "name": "ServiceNow",
+      "insertions": 407,
+      "deletions": 5
+    },
+    {
+      "name": "Veeam",
+      "insertions": 1368,
+      "deletions": 1438
+    },
+    {
+      "name": "WebFileRepository",
+      "insertions": 283,
+      "deletions": 26
+    }
+  ],
+  "commits": [
+    {
+      "sha": "a3100aad2324c2fd88fddc766ca32dabf6a9406d",
+      "subject": "CIAC-18395: AWS - Route53 - add exposure_management and asm supported modules (#46564)"
+    },
+    {
+      "sha": "f30fa667410545dd1a9929a6c4c410d346a07359",
+      "subject": "MicrosoftGraphMail: keep non-ASCII characters in fetched incident rawJSON (XSUP-80831) (#46630)"
+    },
+    {
+      "sha": "eb7e50ed1ad67b130c8ca9b29bf8ba8dd87193c4",
+      "subject": "Reapply \"[CRTX-295143] NVIDIA OpenShell Modeling Rule (#46579)\" (#46660)"
+    },
+    {
+      "sha": "15a4b5f34e57c6604b721af699b18e33d4da3e2b",
+      "subject": "XSUP-81389: VerifyIPv6Indicator - preserve uppercase hex characters (#46684)"
+    },
+    {
+      "sha": "0537b95fd0a4355b5d5db0d7bd3d12f995020285",
+      "subject": "WebFileRepository: improved authentication handling (#46656)"
+    },
+    {
+      "sha": "0b4769af2d87fbdbce9400c38179bea4bf507716",
+      "subject": "URLhaus Feed - Migrate Export API (#46673)"
+    },
+    {
+      "sha": "e30acd4876b2fc23e365d03d009ee33184acfd24",
+      "subject": "CRTX-273295: Azure Storage File Share (#46049)"
+    },
+    {
+      "sha": "3534f0fdd05a0dfdeeeb112ac53b9246a3451b54",
+      "subject": "Update Veeam XSIAM Dashboards, add Modeling Rules (#46620)"
+    },
+    {
+      "sha": "3d0a23c563101a60006a7c75c0fa13d1ee406774",
+      "subject": "HY/CRTX-287602/ServicenowEvents (#46420)"
+    }
+  ]
+}
