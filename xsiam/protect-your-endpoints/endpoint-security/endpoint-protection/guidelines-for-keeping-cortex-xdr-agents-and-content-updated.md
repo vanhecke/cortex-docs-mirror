@@ -126,7 +126,7 @@ Configure one or more of the settings described in this section to keep your Cor
 {% hint style="info" %}
 ### Note
 
-These profiles can be configured on one or more endpoints, static/dynamic groups, tags, IP ranges, endpoint names, or other parameters that allow the creation of logical endpoint groups. See [how to define endpoint group](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/deployment-steps/install-cortex-xdr-agents/define-endpoint-groups).
+These profiles can be configured on one or more endpoints, static/dynamic groups, tags, IP ranges, endpoint names, or other parameters that allow the creation of logical endpoint groups. See [how to define endpoint group](../../../onboard-cortex-xsiam/deployment-steps/install-cortex-xdr-agents/define-endpoint-groups).
 {% endhint %}
 
 1. Go to **Inventory** → **Endpoints** → **Policy Management** → **Profiles**, and then edit an existing profile, add a new profile, or import from a file.

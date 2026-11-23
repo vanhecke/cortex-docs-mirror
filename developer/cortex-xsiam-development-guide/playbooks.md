@@ -8,7 +8,7 @@ tags:
 
 Playbooks are a series of tasks, conditions, scripts, commands, and loops that run in a predefined flow to save time and improve the efficiency and results of the investigation and response process.
 
-Playbooks enable you to automate complex workflows in Cortex XSIAM without requiring complicated coding, and they are created and edited directly in the UI via the Playbook Editor. For more information, see [Playbooks](https://github.com/PaloAltoNetworks/cortex-documentation/tree/gitbook-release/guides/cortex-xsiam/configure-cortex-xsiam/automations/playbooks/playbooks-overview.md).
+Playbooks enable you to automate complex workflows in Cortex XSIAM without requiring complicated coding, and they are created and edited directly in the UI via the Playbook Editor. For more information, see [Playbooks](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/configure-cortex-xsiam/automations/playbooks/playbooks-overview).
 
 After the playbook is complete, it can be downloaded and added to a content pack for submission.
 

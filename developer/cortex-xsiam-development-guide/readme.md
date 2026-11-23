@@ -26,7 +26,7 @@ Cortex XSIAM is a powerful platform with a rich set of features and customizatio
 4.  Development scope
 
     What content items do you need to develop? Content can include integrations, scripts, playbooks, dashboards, fields, layouts, classifiers, mappers, lists, and data modeling and parsing rules. In some cases, you may only need a playbook to achieve your goals. In other cases, you may need multiple content items.
-5. Verify that you have an [active tenant](https://github.com/PaloAltoNetworks/cortex-documentation/tree/gitbook-release/guides/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/README.md).
+5. Verify that you have an [active tenant](https://app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam).
 6. If you plan to publish your content to Marketplace for other customers to use, read about the [contribution process](contributing-content) and the different tiers and support levels (for example, partner vs community support). Learn about best practices and requirements for content pack contributions.
 7. Register for the [Learning Center](https://beacon.paloaltonetworks.com/student/catalog) and go through the Product Training.
 8. Access the Palo Alto Networks [DFIR Slack community](https://start.paloaltonetworks.com/join-our-slack-community) and join the **`#demisto-developers`** channel.
