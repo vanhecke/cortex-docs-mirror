@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-23",
+  "sha": "4456d48bad391685641067cb1e05cca9e48b5c39",
+  "committed_at": "2026-11-23T14:56:08+02:00",
+  "packs": [
+    {
+      "name": "GenericSQL",
+      "insertions": 23,
+      "deletions": 2
+    },
+    {
+      "name": "Gmail",
+      "insertions": 60,
+      "deletions": 14
+    },
+    {
+      "name": "GreyNoise",
+      "insertions": 1124,
+      "deletions": 232
+    },
+    {
+      "name": "SOCRadar",
+      "insertions": 935,
+      "deletions": 14
+    },
+    {
+      "name": "TheHiveProject",
+      "insertions": 158,
+      "deletions": 3
+    },
+    {
+      "name": "qualys",
+      "insertions": 191,
+      "deletions": 20
+    }
+  ],
+  "commits": [
+    {
+      "sha": "b20116633e11f35ef5a5e0bef50a94d333949ff7",
+      "subject": "Gmail: request only gmail.settings.basic for read-only settings commands (#46683)"
+    },
+    {
+      "sha": "0e539a3aeb6dea568ff049cd88fca803b3cb477a",
+      "subject": "SOCRadar v2.4.0: Add missed-alarm checks and API retries to Incidents v4 and Multi-Tenant fetch (#46690)"
+    },
+    {
+      "sha": "900aff72cf52d561f12aacec5904048b35f44212",
+      "subject": "(greynoise) fix null responses, deprecate similarity, update timeline (#46591) (#46693)"
+    },
+    {
+      "sha": "8d1079bfec856b0c2faa52ef85935a3913faf07f",
+      "subject": "[XSUP 80939] Qualys VMDR: limit fetch-assets batches by detection count (#46637)"
+    },
+    {
+      "sha": "ecfdc7df09c8c9adb63de28ab2ad654fb2877e27",
+      "subject": "Fix / XSUP-80889 / TheHive create observable fails on 207 Multi-Status when the observable already exists (#46686)"
+    },
+    {
+      "sha": "4456d48bad391685641067cb1e05cca9e48b5c39",
+      "subject": "Fix / XSUP-81404 / GenericSQL: pin PostgreSQL driver to psycopg2 (#46674)"
+    }
+  ]
+}
