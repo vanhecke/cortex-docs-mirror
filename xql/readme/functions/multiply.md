@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # multiply
 
 Use the `multiply()` function to calculate the product of two numbers.

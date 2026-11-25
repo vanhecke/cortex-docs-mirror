@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # pivot
 
 Use the `pivot` stage to rotate row-level data into columns, aligning with BigQuery's native `PIVOT` operator. The Pivot stage applies one or more aggregation functions to a specified field and transposes the distinct values of a pivot column (specified in the `FOR` / `IN` clause) into new output columns. This is useful for transforming long-format data into a wide-format summary, making it easier to compare values side by side.

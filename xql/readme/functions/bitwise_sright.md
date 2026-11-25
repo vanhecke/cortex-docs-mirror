@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # bitwise\_sright
 
 Use the `bitwise_sright()` function to perform a bitwise right shift operation on an integer value by a specified number of positions.

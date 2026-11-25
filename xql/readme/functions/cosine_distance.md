@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # cosine\_distance
 
 Use the `cosine_distance()` function to calculate the cosine distance between two numeric vectors (arrays). The cosine distance measures the dissimilarity between two vectors based on the angle between them.

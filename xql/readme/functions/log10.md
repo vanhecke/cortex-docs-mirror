@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # log10
 
 Use the `log10()` function to calculate the base-10 (common) logarithm of a numeric value.

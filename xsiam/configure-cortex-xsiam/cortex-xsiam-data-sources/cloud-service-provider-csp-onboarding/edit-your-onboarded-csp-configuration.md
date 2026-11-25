@@ -18,7 +18,7 @@ In order to make changes to your onboarded CSP configuration, you first modify t
 3. In the **Cloud Instances** page, identify the cloud instance you want to edit and click the **Configuration** pencil icon to edit the instance.
 4.  Make changes to the configuration settings. Click **Save**.
 
-    If the changes you made require re-deploying the authentication template, you will be prompted to to download the file. Click **Download CloudFormation** or **Download Terraform** as relevant to your CSP type.
+    If the changes you made require re-deploying the authentication template, you will be prompted to download the file. Click **Download CloudFormation** or **Download Terraform** as relevant to your CSP type.
 
 {% hint style="warning" %}
 #### Important

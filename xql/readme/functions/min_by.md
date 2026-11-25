@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # min\_by
 
 Use the `min_by()` function to return the value of one expression corresponding to the minimum value of another expression within a group.

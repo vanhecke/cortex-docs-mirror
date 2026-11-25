@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # power
 
 Use the `power()` function to calculate the value of a number raised to the power of another number. This function is an alias for `pow()`.

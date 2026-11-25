@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # median (comp)
 
 Use the `median()` function to return the median (middle value) of a specified numeric field across all rows in each group within the `comp` stage. For an even number of values, it returns the average of the two middle values. This is equivalent to computing the 50th percentile.

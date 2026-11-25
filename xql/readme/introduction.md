@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # Reference overview
 
 Cortex XQL (Cortex Query Language) is the query language for threat hunting, investigation, and analytics across security data in Cortex.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # first
 
 Use the first() function to retrieve the first chronologically recorded value of a specified field within a grouped set of records.

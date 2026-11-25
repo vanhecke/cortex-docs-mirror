@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # atanh
 
 Use the `atanh()` function to calculate the inverse hyperbolic tangent of a numeric value.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # Stages overview
 
 XQL pipeline stages define query structure and control query flow.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # string\_count
 
 Use the `string_count()` function to count the number of times a specified substring (pattern) appears within a given string.

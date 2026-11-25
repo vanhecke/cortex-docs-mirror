@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # ceil
 
 Use the `ceil()` function to convert a field containing a number and return an integer rounded up to the nearest whole number.

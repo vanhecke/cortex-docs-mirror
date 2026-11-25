@@ -3,7 +3,6 @@ description: >-
   Learn how the Endpoint DLP dashboard in Cortex shows where sensitive data
   leaves your endpoints and whether Endpoint DLP covers them.
 tags:
-  - cortex-xdr
   - cortex-xsiam
 ---
 

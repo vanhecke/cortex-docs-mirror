@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # concat
 
 Use the `concat()` function to join two or more strings into a single, cohesive string.

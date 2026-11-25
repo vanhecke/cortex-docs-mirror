@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # arrayindex
 
 Use the `arrayindex()` function to retrieve a single element from a specified array by its numerical position, or index.

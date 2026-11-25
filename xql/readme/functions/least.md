@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # least
 
 Use the `least()` function to return the smallest value from a list of expressions.

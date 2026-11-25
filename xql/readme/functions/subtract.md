@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # subtract
 
 Use the `subtract()` function to calculate the difference between two numbers by subtracting the second argument from the first.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # coalesce
 
 Use the `coalesce()` function to return the first non-NULL value from a defined list of input fields or expressions.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # stddev\_population (windowcomp)
 
 Use the `stddev_population()` function within the `windowcomp` stage to compute the population standard deviation of a specified numeric field over a window of rows. Unlike the `comp` stage version, the `windowcomp` version preserves all original rows and adds the computed standard deviation as a new field. This is equivalent to `STDDEV_POP() OVER(...)` in SQL.

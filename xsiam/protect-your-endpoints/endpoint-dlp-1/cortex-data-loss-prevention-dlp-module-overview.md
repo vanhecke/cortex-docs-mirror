@@ -3,7 +3,6 @@ description: >-
   Learn about the Cortex Data Loss Prevention (DLP) module in Cortex, which
   provides a solution to prevent sensitive data exfiltration.
 tags:
-  - cortex-xdr
   - cortex-xsiam
 ---
 

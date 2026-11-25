@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # arraycreate
 
 Use the `arraycreate()` function to return a new array based on the given parameters defined for its elements.

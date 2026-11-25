@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # pow
 
 Use the `pow()` function to calculate the value of a number raised to the power of another number.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # is\_ipv6
 
 Use the `is_ipv6()` function to determine if a string value represents a valid IPv6 address.

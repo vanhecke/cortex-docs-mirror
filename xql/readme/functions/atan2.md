@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # atan2
 
 Use the `atan2()` function to calculate the angle in radians between the positive x-axis and the ray from the origin to the point (x, y), using the signs of both arguments to determine the quadrant of the result.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # replace
 
 Use the `replace()` function to substitute all occurrences of a specified substring within a string field with a new replacement string.

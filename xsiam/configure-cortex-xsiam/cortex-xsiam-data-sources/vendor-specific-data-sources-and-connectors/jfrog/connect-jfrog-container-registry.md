@@ -49,11 +49,25 @@ Security scanning is done in the Cortex XSIAM environment when you select this m
 
     **JFrog Self-Hosted**
 
-    1.  Enter the JFrog Artifactory URL as the **Registry URL**.
+    1.  In **Registry URL**, enter the HTTPS URL of your JFrog Artifactory server.
 
-        For example, `https://artifactory.example.com/artifactory`, where `<artifactory.example.com>` is your server's domain or IP address.
-    2. Under **Authentication Method**, enter your JFrog user credentials (**Username** and **Password**) for authentication.
-    3. (Optional) Expand **Show Advanced Settings**, and then enter the CA certificate in PEM format for Cortex to validate the JFrog Artifactory registry.
+        For example, `https://artifactory.example.com`, where `<artifactory.example.com>` is the domain name of your server.
+
+        * If your server uses a port other than the default HTTPS port, add the port, for example, `https://artifactory.example.com:8443`.
+        * If you provide a CA certificate, enter the IP address of your server instead of the domain name, for example, `https://192.0.2.10`.
+        * Don't add `/artifactory` or any other path to the end of the URL.
+        * Cortex supports the following Docker access methods:
+          * **Repository Path:** `artifactory.example.com/<repository-key>/<image>:<tag>`
+          * **Subdomain:** `<repository-key>.example.com/<image>:<tag>`
+        * If your Artifactory server uses the Subdomain method, ensure that your environment meets the following requirements:
+          * The Registry URL contains a fully qualified domain name, not an IP address.
+          * Every repository subdomain, for example, `docker-local.example.com`, resolves in DNS and accepts HTTPS connections from Cortex.
+          * Your TLS certificate covers all repository subdomains, for example, with a wildcard certificate.
+          * If you set a **Server Name** in your Artifactory reverse proxy settings, your repository subdomains use that Server Name as the base domain.
+    2. In **Authentication Method**, enter the **Username** and **Password** of your JFrog user.
+       * Ensure that your JFrog user has read permissions on the Docker repositories that you want Cortex to scan.
+       * If your Artifactory server uses the Subdomain method, ensure that your JFrog user has **Administrator** permissions in Artifactory to allow Cortex to scan images in your repositories.
+    3. (Optional) Expand **Show Advanced Settings**, and enter the CA certificate in PEM format.
 4. Select **Next**.
 
 </details>
@@ -89,11 +103,22 @@ Ensure an [Outpost](../../cloud-service-provider-csp-onboarding/outpost-onboardi
 
     **JFrog Self-Hosted**
 
-    1.  Enter the JFrog Artifactory URL as the **Registry URL**.
-
-        For example, `https://artifactory.example.com/artifactory`, where `<artifactory.example.com>` is your server's domain or IP address.
-    2. Under **Authentication Method**, enter your JFrog user credentials (**Username** and **Password**) for authentication.
-    3. (Optional) Expand **Show Advanced Settings**, and then enter the CA certificate in PEM format for Cortex to validate the JFrog Artifactory registry.
+    1. In **Registry URL**, enter the HTTPS URL of your JFrog Artifactory server. For example, `https://artifactory.example.com`, where `<artifactory.example.com>` is the domain name of your server.
+       * If your server uses a port other than the default HTTPS port, add the port, for example, `https://artifactory.example.com:8443`.
+       * If you provide a CA certificate, enter the IP address of your server instead of the domain name, for example, `https://192.0.2.10`.
+       * Don't add `/artifactory` or any other path to the end of the URL.
+       * Cortex supports the following Docker access methods:
+         * **Repository Path:** `artifactory.example.com/<repository-key>/<image>:<tag>`
+         * **Subdomain:** `<repository-key>.example.com/<image>:<tag>`
+       * If your Artifactory server uses the Subdomain method, ensure that your environment meets the following requirements:
+         * The Registry URL contains a fully qualified domain name, not an IP address.
+         * Every repository subdomain, for example, `docker-local.example.com`, resolves in DNS and accepts HTTPS connections from Cortex.
+         * Your TLS certificate covers all repository subdomains, for example, with a wildcard certificate.
+         * If you set a **Server Name** in your Artifactory reverse proxy settings, your repository subdomains use that Server Name as the base domain.
+    2. In **Authentication Method**, enter the **Username** and **Password** of your JFrog user.
+       * Ensure that your JFrog user has read permissions on the Docker repositories that you want Cortex to scan.
+       * If your Artifactory server uses the Subdomain method, ensure that your JFrog user has **Administrator** permissions in Artifactory to allow Cortex to scan images in your repositories.
+    3. (Optional) Expand **Show Advanced Settings**, and enter the CA certificate in PEM format.
 6. Select **Next**.
 
 </details>
@@ -132,12 +157,26 @@ Ensure one of the following is configured:
 
     **JFrog Self-Hosted**
 
-    1.  Enter the JFrog Artifactory URL as the **Registry URL**.
+    1.  In **Registry URL**, enter the HTTPS URL of your JFrog Artifactory server.
 
-        For example, `https://artifactory.example.com/artifactory`, where `<artifactory.example.com>` is your server's domain or IP address.
-    2. Under **Authentication Method**, enter your JFrog user credentials (**Username** and **Password**) for authentication.
+        For example, `https://artifactory.example.com`, where `<artifactory.example.com>` is domain name of your server.
+
+        * If your server uses a port other than the default HTTPS port, add the port, for example, `https://artifactory.example.com:8443`.
+        * If you provide a CA certificate, enter the IP address of your server instead of the domain name, for example, `https://192.0.2.10`.
+        * Don't add `/artifactory` or any other path to the end of the URL.
+        * Cortex supports the following Docker access methods:
+          * **Repository Path:** `artifactory.example.com/<repository-key>/<image>:<tag>`
+          * **Subdomain:** `<repository-key>.example.com/<image>:<tag>`
+        * If your Artifactory server uses the Subdomain method, ensure that your environment meets the following requirements:
+          * The Registry URL contains a fully qualified domain name, not an IP address.
+          * Every repository subdomain, for example, `docker-local.example.com`, resolves in DNS and accepts HTTPS connections from Cortex.
+          * Your TLS certificate covers all repository subdomains, for example, with a wildcard certificate.
+          * If you set a **Server Name** in your Artifactory reverse proxy settings, your repository subdomains use that Server Name as the base domain.
+    2. In **Authentication Method**, enter the **Username** and **Password** of your JFrog user.
+       * Ensure that your JFrog user has read permissions on the Docker repositories that you want Cortex to scan.
+       * If your Artifactory server uses the Subdomain method, ensure that your JFrog user has Administrator permissions in Artifactory to allow Cortex to scan images in your repositories.
     3. (Optional) Expand **Show Advanced Settings**.
-       1. Select **Use insecure connection** to pull images if you want to allow image pull from the registry over an HTTP connection instead of HTTPS.
+       1. Select **Use insecure connection** to allow images to be pulled from the registry over an HTTP connection instead of HTTPS.
        2. Enter the **CA certificate** in PEM format for Cortex to validate the JFrog Artifactory registry.
 4. Select **Next**.
 

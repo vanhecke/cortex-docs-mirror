@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # max\_by
 
 Use the `max_by()` function to return the value of one expression corresponding to the maximum value of another expression within a group.

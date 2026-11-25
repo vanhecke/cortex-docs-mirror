@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # max (comp)
 
 Use the `max()` function to return the maximum value of a specified field across all rows in each group within the `comp` stage. This is equivalent to the SQL `MAX` aggregate function.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # extract\_url\_pub\_suffix
 
 Use the `extract_url_pub_suffix()` function to return the public suffix of a given URL string (for example, "com", "org", "net").

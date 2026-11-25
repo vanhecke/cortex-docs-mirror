@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # dedup
 
 Use the `dedup` stage to eliminate redundant records from your query's result set, ensuring that each returned record or combination of field values is unique.

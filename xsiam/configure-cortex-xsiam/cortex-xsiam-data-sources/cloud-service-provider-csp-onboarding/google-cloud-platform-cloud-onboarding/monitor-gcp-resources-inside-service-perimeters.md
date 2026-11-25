@@ -3,7 +3,7 @@ description: >-
   Learn how to grant authorization to Cortex XSIAM to scan within your GCP
   service perimeter.
 tags:
-  - cortex-cloud-runtime-security
+  - cortex-xsiam
 ---
 
 # Monitor GCP resources inside service perimeters

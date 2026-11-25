@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # timestamp\_seconds
 
 Use the `timestamp_seconds()` function to convert an integer value representing Unix epoch time in seconds into a timestamp.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # parse\_epoch
 
 Use the `parse_epoch()` function to return a Unix epoch integer value by converting a string representation of a timestamp.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # trim
 
 Use the `trim()` function to remove specified characters or whitespace from the beginning and end of a given string.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # format\_string
 
 Use the `format_string()` function to construct dynamic strings by inserting values into a predefined format.

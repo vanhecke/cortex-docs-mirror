@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # bitwise\_sleft
 
 Use the `bitwise_sleft()` function to perform a bitwise left shift operation on an integer value by a specified number of positions.

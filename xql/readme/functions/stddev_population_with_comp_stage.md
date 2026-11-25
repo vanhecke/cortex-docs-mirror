@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # stddev\_population (comp)
 
 Use the `stddev_population()` function to compute the population standard deviation of a specified numeric field across all rows in each group within the `comp` stage. Population standard deviation measures the spread of values when the data represents the entire population. This is equivalent to `STDDEV_POP` in SQL.

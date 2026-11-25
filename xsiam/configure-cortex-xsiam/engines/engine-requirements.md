@@ -29,13 +29,13 @@ If your hard drive is partitioned, we recommend a minimum of 50 GB for the `/var
 
 You can deploy a Cortex XSIAM engine on the following operating systems:
 
-| Operating System | Supported Versions                                       |
-| ---------------- | -------------------------------------------------------- |
-| Ubuntu           | 18.04, 20.04, 22.04, 24.04, 26.x                         |
-| RHEL             | <p>8.x, 9.x, 10.x</p><p>Includes all minor versions.</p> |
-| Oracle Linux     | 7.x, 8.9, 9.3, 9.4, 10.1                                 |
-| Amazon Linux     | 2, Amazon Linux 2023                                     |
-| Rocky Linux      | 9.5, 9.6                                                 |
+| Operating System | Supported Versions                                                                 |
+| ---------------- | ---------------------------------------------------------------------------------- |
+| Ubuntu           | 18.04, 20.04, 22.04, 24.04, 26.x                                                   |
+| RHEL             | <p>8.2 and later, 9.x, 10.x</p><p>Includes all minor versions of 9.x and 10.x.</p> |
+| Oracle Linux     | 7.x, 8.9, 9.3, 9.4, 10.1                                                           |
+| Amazon Linux     | 2, Amazon Linux 2023                                                               |
+| Rocky Linux      | 9.5, 9.6                                                                           |
 
 {% hint style="info" %}
 CentOS 8.x reached End of Life (EOL) on December 31, 2021, and is no longer supported as an operating system.

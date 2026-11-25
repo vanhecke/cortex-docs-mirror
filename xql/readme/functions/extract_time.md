@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # extract\_time
 
 Use the `extract_time()` function to isolate and return specific components of a timestamp, such as the year, month, or hour.

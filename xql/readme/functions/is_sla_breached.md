@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # is\_sla\_breached
 
 Use the `is_sla_breached()` function to return a boolean value indicating whether an SLA has breached its goal. The function wraps the same time-tracking logic used by [`sla_time_remaining`](sla_time_remaining)—accounting for active, paused, and completed SLAs and time spent paused—so that you can quickly filter and flag cases that are out of SLA.
@@ -133,4 +139,4 @@ dataset = cases
 ## Related articles
 
 * **Functions**: [`sla_time_remaining`](sla_time_remaining)
-* **Stages**: [`alter`](file:///0960011/Cortex_XQL_Command_Reference/Stages/alter.md), [`filter`](file:///0960011/Cortex_XQL_Command_Reference/Stages/filter.md), [`sort`](file:///0960011/Cortex_XQL_Command_Reference/Stages/sort.md), [`comp`](file:///0960011/Cortex_XQL_Command_Reference/Stages/comp.md), [`config`](file:///0960011/Cortex_XQL_Command_Reference/Stages/config.md)
+* **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter), [`sort`](../stages/sort), [`comp`](../stages/comp), [`config`](../stages/config)

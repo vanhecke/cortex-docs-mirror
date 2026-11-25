@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # ip\_to\_int
 
 Use the `ip_to_int()` function to safely convert a string representation of an IPv4 address into its signed integer equivalent.

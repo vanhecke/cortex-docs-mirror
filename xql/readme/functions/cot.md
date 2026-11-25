@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # cot
 
 Use the `cot()` function to calculate the cotangent of a numeric value specified in radians. The cotangent is the reciprocal of the tangent function.

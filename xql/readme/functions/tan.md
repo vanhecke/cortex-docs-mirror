@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # tan
 
 Use the `tan()` function to calculate the tangent of a numeric value specified in radians.

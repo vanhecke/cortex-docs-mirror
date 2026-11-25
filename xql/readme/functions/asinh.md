@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # asinh
 
 Use the `asinh()` function to calculate the inverse hyperbolic sine of a numeric value.

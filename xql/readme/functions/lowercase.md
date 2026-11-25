@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # lowercase
 
 Use the `lowercase()` function to convert all characters in a specified string field or literal to their corresponding lowercase representation.

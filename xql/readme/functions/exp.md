@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # exp
 
 Use the `exp()` function to calculate the value of Euler's number `e` raised to the power of a numeric value.

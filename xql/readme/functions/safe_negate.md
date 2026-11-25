@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # safe\_negate
 
 Use the `safe_negate()` function to negate a numeric value with overflow protection. Unlike standard negation, `safe_negate()` returns `null` instead of raising an error when the result overflows.

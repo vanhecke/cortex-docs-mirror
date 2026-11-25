@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sort
 
 Use the `sort` stage to identify the sort order for records returned in the result set.

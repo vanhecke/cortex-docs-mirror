@@ -1,5 +1,8 @@
 ---
 description: Calculates the hyperbolic cosecant of a numeric value.
+tags:
+  - cortex-xsiam
+  - cortex-xdr
 ---
 
 # csch

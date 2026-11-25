@@ -4,7 +4,6 @@ description: >-
   operational changes when opting into cross-region frontier AI models in Cortex
   XSIAM.
 tags:
-  - cortex-agentix
   - cortex-xsiam
 ---
 

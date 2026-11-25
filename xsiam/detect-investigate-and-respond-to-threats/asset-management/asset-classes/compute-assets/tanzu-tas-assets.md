@@ -3,7 +3,7 @@ description: >-
   Review Tanzu Application Service (TAS) assets and their vulnerabilities in
   your environment.
 tags:
-  - cortex-xdr
+  - cortex-xsiam
 ---
 
 # Tanzu TAS assets

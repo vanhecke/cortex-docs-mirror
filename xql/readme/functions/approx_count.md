@@ -1,5 +1,8 @@
 ---
 description: Estimates the number of distinct field values in a `comp` aggregation.
+tags:
+  - cortex-xsiam
+  - cortex-xdr
 ---
 
 # approx\_count

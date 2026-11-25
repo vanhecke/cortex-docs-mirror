@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # safe\_multiply
 
 Use the `safe_multiply()` function to perform multiplication of two numeric values with overflow protection. Unlike the standard `multiply()` function, `safe_multiply()` returns `null` instead of raising an error when the result overflows.

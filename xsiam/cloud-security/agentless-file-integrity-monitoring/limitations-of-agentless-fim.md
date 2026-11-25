@@ -1,8 +1,6 @@
 ---
 description: Learn about the limitations of agentless file integrity monitoring.
 tags:
-  - cortex-cloud
-  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 

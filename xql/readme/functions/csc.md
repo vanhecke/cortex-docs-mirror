@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # csc
 
 Use the `csc()` function to calculate the cosecant of a numeric value specified in radians. The cosecant is the reciprocal of the sine function.

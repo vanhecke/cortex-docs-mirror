@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # log
 
 Use the `log()` function to calculate the logarithm of a numeric value with a specified base.

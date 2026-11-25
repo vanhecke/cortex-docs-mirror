@@ -38,7 +38,7 @@ The following sections describe the focused dashboards that appear when clicking
 
 ### Source Coverage and Optimization
 
-The **Source Coverage & Optimization** page shows a breakdown of the vulnerability findings from each source and the overlap in findings between third-party sources and Palo Alto Networks sources. The data and and visualizations on this page show you which of your sources are most effective and help determine if you can consolidate vulnerability tools.
+The **Source Coverage & Optimization** page shows a breakdown of the vulnerability findings from each source and the overlap in findings between third-party sources and Palo Alto Networks sources. The data and visualizations on this page show you which of your sources are most effective and help determine if you can consolidate vulnerability tools.
 
 | Section                              | Description                                                                                                                                                                                                               |
 | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

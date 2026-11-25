@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # len
 
 Use the `len()` function to return the number of characters contained in a specified string.

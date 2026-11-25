@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # to\_float
 
 Use the `to_float()` function to convert a string value that represents a number or a numeric data type into a floating-point number.

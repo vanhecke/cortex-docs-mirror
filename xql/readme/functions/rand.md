@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # rand
 
 Use the `rand()` function to generate a pseudo-random floating-point number between 0 (inclusive) and 1 (exclusive).

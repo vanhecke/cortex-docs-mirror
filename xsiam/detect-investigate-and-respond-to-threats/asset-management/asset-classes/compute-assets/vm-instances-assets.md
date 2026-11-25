@@ -1,8 +1,6 @@
 ---
 description: Track the virtual machines running in your cloud and on-premises environments.
 tags:
-  - cortex-cloud
-  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 

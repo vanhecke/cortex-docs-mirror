@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # cbrt
 
 Use the `cbrt()` function to calculate the cube root of a numeric value.

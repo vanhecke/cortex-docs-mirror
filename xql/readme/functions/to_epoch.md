@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # to\_epoch
 
 Use the `to_epoch()` function to convert a timestamp value into the Unix epoch timestamp format.

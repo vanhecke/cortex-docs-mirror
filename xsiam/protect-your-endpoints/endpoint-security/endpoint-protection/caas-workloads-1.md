@@ -1,7 +1,6 @@
 ---
 description: Protect VMware TAS environments with Cortex XSIAM endpoint security.
 tags:
-  - cortex-xdr
   - cortex-xsiam
 ---
 

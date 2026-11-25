@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # safe\_divide
 
 Use the `safe_divide()` function to perform division of two numeric values with error protection. Unlike the standard `divide()` function, `safe_divide()` returns `null` instead of raising an error when dividing by zero.

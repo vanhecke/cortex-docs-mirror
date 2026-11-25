@@ -378,7 +378,7 @@ When developing an event collector, set the Parsing Rules within the collector c
   }
 ```
 
-We see that the created event property is a `str` representation of a timestamp (without milliseconds). However, The `_time` system property expects the result to be an `str` in format `%Y-%m-%dT%H:%M:%S.000Z`. So we can can transform it using the `timestamp_to_datestring` function from `CommonServerPython`.
+We see that the created event property is a `str` representation of a timestamp (without milliseconds). However, The `_time` system property expects the result to be an `str` in format `%Y-%m-%dT%H:%M:%S.000Z`. So we can transform it using the `timestamp_to_datestring` function from `CommonServerPython`.
 
 ```python
 from datetime import datetime

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # array\_length
 
 Use the `array_length()` function to return the number of elements in an array.

@@ -20,7 +20,7 @@ The **Dashboard Manager** serves as the central repository for your visualizatio
 
 *   **Configure tenant-level settings**: An administrator must first establish the sharing framework under **Settings** → **Configurations** → **Access Management** → **Objects**.
 
-    The configuration of these settings defines the authorized sharing workflows for for all custom objects, including dashboards:
+    The configuration of these settings defines the authorized sharing workflows for all custom objects, including dashboards:
 
     * **Owners can Share objects they created**: Grants owners the ability to share dashboards with specific users and user groups. In the **Dashboard Manager**, this enables the **Share** option.
     * **Owners can Share objects they created**: Restricts owners to managing only **General access** (**Public** vs. **Restricted**). In the **Dashboard Manager**, this replaces the **Share** option with the **Manage Access** option.

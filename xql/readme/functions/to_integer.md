@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # to\_integer
 
 Use the `to_integer()` function to convert a string representation of a number into an integer value.

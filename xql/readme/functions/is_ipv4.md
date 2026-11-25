@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # is\_ipv4
 
 Use the `is_ipv4()` function to determine if a string value represents a valid IPv4 address.

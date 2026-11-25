@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # windowcomp
 
 Use the `windowcomp` stage (short for window computation) to perform analytic (window) functions over a defined window of rows without collapsing or reducing the dataset. Unlike the `comp` stage, which aggregates rows into summary groups, `windowcomp` preserves all original rows and appends the computed result as a new field. This is equivalent to SQL `OVER(...)` window functions and is essential for running totals, rolling averages, ranking, and row-level comparisons against group-level statistics.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # format\_timestamp
 
 Use the `format_timestamp()` function to return a string by formatting a given timestamp according to a specified string format.

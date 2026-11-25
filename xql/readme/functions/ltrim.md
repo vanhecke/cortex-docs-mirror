@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # ltrim
 
 Use the `ltrim()` function to remove specified characters or whitespace from the beginning (left side) of a string.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # min (windowcomp)
 
 Use the `min()` function within the `windowcomp` stage to compute the minimum value of a specified field over a window of rows. Unlike the `comp` stage version, the `windowcomp` version preserves all original rows and adds the computed minimum as a new field. This is equivalent to `MIN() OVER(...)` in SQL.

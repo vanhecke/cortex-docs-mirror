@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # atan
 
 Use the `atan()` function to calculate the principal value of the inverse tangent (arctangent) of a numerical expression.

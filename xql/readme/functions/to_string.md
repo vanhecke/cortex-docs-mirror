@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # to\_string
 
 Use the `to_string()` function to convert a non-string value (such as a number, float, or boolean) into its string representation.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # cos
 
 Use the `cos()` function to calculate the cosine of a numeric value specified in radians.

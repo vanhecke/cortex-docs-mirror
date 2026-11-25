@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # arrayconcat
 
 Use the `arrayconcat()` function to combine the elements of two or more specified arrays into a single, new array.

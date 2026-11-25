@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # date\_floor
 
 Use the `date_floor()` function to return a new timestamp that is rounded down to the nearest whole value of a specified time unit.

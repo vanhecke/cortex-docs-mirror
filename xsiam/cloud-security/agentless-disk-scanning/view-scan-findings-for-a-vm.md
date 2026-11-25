@@ -3,8 +3,6 @@ description: >-
   View Agentless disk scanning findings for a VM or VM image in the asset
   inventory.
 tags:
-  - cortex-cloud
-  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 

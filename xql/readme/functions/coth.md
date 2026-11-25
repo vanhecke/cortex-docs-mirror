@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # coth
 
 Use the `coth()` function to calculate the hyperbolic cotangent of a numeric value. The hyperbolic cotangent is the reciprocal of the hyperbolic tangent function.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # split
 
 Use the `split()` function to divide a string into an array of substrings based on a specified delimiter.

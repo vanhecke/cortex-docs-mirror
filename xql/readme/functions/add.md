@@ -1,5 +1,8 @@
 ---
 description: Returns the sum of two numeric values.
+tags:
+  - cortex-xsiam
+  - cortex-xdr
 ---
 
 # add

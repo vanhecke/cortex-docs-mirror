@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # to\_json\_string
 
 Use the `to_json_string()` function to convert values of any data type into a JSON formatted string.

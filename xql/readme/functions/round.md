@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # round
 
 Use the `round()` function to take a numeric input (either a float or an integer) and return the value rounded to the nearest whole integer.

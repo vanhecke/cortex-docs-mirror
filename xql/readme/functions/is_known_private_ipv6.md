@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # is\_known\_private\_ipv6
 
 Use the `is_known_private_ipv6()` function to determine if a string value represents a known private, non-routable IPv6 address.

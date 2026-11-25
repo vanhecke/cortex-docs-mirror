@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # safe\_add
 
 Use the `safe_add()` function to perform addition of two numeric values with overflow protection. Unlike the standard `add()` function, `safe_add()` returns `null` instead of raising an error when the result overflows.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sinh
 
 Use the `sinh()` function to calculate the hyperbolic sine of a numeric value.

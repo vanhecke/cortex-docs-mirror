@@ -1,7 +1,7 @@
 ---
 description: How to use information protection labels in Cortex XSIAM
 tags:
-  - cortex-data-security
+  - cortex-xsiam
 ---
 
 # How to use information protection labels

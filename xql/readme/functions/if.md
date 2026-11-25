@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # if
 
 Use the `if()` function to evaluate a boolean condition and return a specific value based on whether the result is true or false.

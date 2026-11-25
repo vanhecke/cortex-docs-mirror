@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # ln
 
 Use the `ln()` function to calculate the natural logarithm (base `e`) of a numeric value.

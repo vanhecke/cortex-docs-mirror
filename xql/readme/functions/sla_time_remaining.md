@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sla\_time\_remaining
 
 Use the `sla_time_remaining()` function to return the duration left, in seconds, until an SLA breach occurs. The function abstracts the complex time-tracking logic for active, paused, and completed SLAs, including time spent paused, so that you can query, filter, and sort cases by real-time SLA status.
@@ -139,4 +145,4 @@ dataset = cases
 ## Related articles
 
 * **Functions**: [`is_sla_breached`](is_sla_breached)
-* **Stages**: [`alter`](file:///8951409/Cortex_XQL_Command_Reference/Stages/alter.md), [`filter`](file:///8951409/Cortex_XQL_Command_Reference/Stages/filter.md), [`sort`](file:///8951409/Cortex_XQL_Command_Reference/Stages/sort.md), [`comp`](file:///8951409/Cortex_XQL_Command_Reference/Stages/comp.md), [`config`](file:///8951409/Cortex_XQL_Command_Reference/Stages/config.md)
+* **Stages**: [`alter`](../stages/alter), [`filter`](../stages/filter), [`sort`](../stages/sort), [`comp`](../stages/comp), [`config`](../stages/config)

@@ -51,6 +51,6 @@ Do not continue to the next step unless you have copied the access token. You mu
 5. Under the **Capabilities** tab, Enter a Name for your application.
 6. Select Security Posture under **Select Capabilities**.
 7. Click **Next**.
-8. Under the **Connection** tab, enter enter your personal access key.
+8. Under the **Connection** tab, enter your personal access key.
 9. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 10. A confirmation message shows that your Asana instance is successfully connected. Confirm the **Summary** details and click **Save instance**.

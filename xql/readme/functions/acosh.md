@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # acosh
 
 Use the `acosh()` function to calculate the inverse hyperbolic cosine of a numeric value.

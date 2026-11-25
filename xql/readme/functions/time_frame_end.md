@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # time\_frame\_end
 
 Use the `time_frame_end()` function to return the timestamp object that represents the end of the time frame configured for the overall XQL query.

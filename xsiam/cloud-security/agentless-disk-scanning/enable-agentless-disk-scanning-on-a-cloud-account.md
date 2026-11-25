@@ -3,8 +3,6 @@ description: >-
   Enable Agentless disk scanning when you onboard a cloud account to Cortex
   Cloud, or add it to a cloud account that you have already onboarded.
 tags:
-  - cortex-cloud
-  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 

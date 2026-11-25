@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # convert\_to\_base\_64
 
 Use the `convert_to_base_64()` function to encode an input string into its base64 representation.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # div
 
 Use the `div()` function to perform integer division of two numeric values, returning the quotient without the remainder.

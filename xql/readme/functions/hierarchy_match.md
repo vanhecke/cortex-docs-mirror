@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # hierarchy\_match
 
 Use the `hierarchy_match()` function to determine whether an asset belongs to a specified node in the organizational (org) asset hierarchy. You can match against the hierarchy path (the ordered list of container names from the org root down to a specific node), a specific hierarchy node ID (`id_path`), or both. Calling the function with no arguments matches every asset (equivalent to `*`).

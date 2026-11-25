@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sqrt
 
 Use the `sqrt()` function to calculate the square root of a numeric value.

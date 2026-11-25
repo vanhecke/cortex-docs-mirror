@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # cosh
 
 Use the `cosh()` function to calculate the hyperbolic cosine of a numeric value.

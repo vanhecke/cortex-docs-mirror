@@ -3,8 +3,6 @@ description: >-
   Learn about the security checks and deployment capabilities of Agentless disk
   scanning.
 tags:
-  - cortex-cloud
-  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 

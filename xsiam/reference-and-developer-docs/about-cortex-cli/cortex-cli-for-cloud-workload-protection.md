@@ -100,7 +100,7 @@ This example demonstrates how to create an image archive from your Docker or Pod
 
 ## Export SBOM
 
-You can generate a Software Bill of Materials (SBOM) for your container images using the Cortex CLI and and save the output to a specified file. This functionality enables you to store the SBOM for further analysis, auditing, and compliance.
+You can generate a Software Bill of Materials (SBOM) for your container images using the Cortex CLI and save the output to a specified file. This functionality enables you to store the SBOM for further analysis, auditing, and compliance.
 
 ### Export SBOM from local Docker daemon
 

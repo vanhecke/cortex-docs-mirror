@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # min (comp)
 
 Use the `min()` function to return the minimum value of a specified field across all rows in each group within the `comp` stage. This is equivalent to the SQL `MIN` aggregate function.

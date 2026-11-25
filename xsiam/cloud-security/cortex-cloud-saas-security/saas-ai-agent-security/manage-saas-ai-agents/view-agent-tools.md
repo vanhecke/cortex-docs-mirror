@@ -19,7 +19,7 @@ The SaaS Agent Tool page and dashboard focuses exclusively on posture risks intr
 
 Utilize the SaaS Agent tools widgets to view the potential risks introduced. These widgets provide insights into the total number of Providers and the Risk Breakdown. Select any provider from the page view to see a detailed breakdown of the following:
 
-* Overview: Provides detailed information information on the tool Metadata
+* Overview: Provides detailed information on the tool Metadata
 * AI Ecosystem: This node-based graph shows the specific Parent Agent and all the Datastores and API connections accessed by the Tool.
 * Related Agents: Lists linked agents using this specific tool configuration.
 

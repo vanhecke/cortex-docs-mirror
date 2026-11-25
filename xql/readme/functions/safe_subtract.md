@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # safe\_subtract
 
 Use the `safe_subtract()` function to perform subtraction of two numeric values with overflow protection. Unlike the standard `subtract()` function, `safe_subtract()` returns `null` instead of raising an error when the result overflows.

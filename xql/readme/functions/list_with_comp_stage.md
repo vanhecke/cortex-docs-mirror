@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # list (comp)
 
 Use the `list()` function to collect all values of a specified field across grouped rows and return them as an array (list) within the `comp` stage. This is equivalent to `ARRAY_AGG` in SQL.

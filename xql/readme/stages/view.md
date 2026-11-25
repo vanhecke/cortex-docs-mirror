@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # view
 
 Use the `view` stage to customize how your query results are displayed, enabling highlighting, graphing, and column reordering.

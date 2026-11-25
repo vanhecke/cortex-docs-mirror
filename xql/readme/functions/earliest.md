@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # earliest
 
 Use the earliest() function to retrieve the chronologically oldest value of a specified field within a grouped set of records.

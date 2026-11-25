@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # replex
 
 Use the `replex()` function to identify a substring (pattern) and replace it with a new string.

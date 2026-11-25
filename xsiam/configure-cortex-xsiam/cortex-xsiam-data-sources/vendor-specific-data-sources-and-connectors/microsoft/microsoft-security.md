@@ -1,7 +1,7 @@
 ---
 description: Use Microsoft Security data with Cortex Data Security.
 tags:
-  - cortex-data-security
+  - cortex-xsiam
 ---
 
 # Microsoft Security

@@ -3,8 +3,6 @@ description: >-
   Learn about the advantages of Agentless disk scanning compared with
   agent-based security for cloud workloads.
 tags:
-  - cortex-cloud
-  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 

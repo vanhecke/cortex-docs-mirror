@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # last
 
 Use the last() function to retrieve the last chronologically recorded value of a specified field within a grouped set of records.

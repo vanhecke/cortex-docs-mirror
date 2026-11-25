@@ -4,8 +4,6 @@ description: >-
   baselines, secure VM images and find security risks in unmanaged cloud
   resources.
 tags:
-  - cortex-cloud
-  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # Stages
 
 XQL stages define how data flows through a query pipeline.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # object\_create
 
 Use the `object_create()` function to construct a new object by defining specific key-value pairs.

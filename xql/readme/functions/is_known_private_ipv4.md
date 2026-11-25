@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # is\_known\_private\_ipv4
 
 Use the `is_known_private_ipv4()` function to determine if a string value represents a known private, non-routable IPv4 address.

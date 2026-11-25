@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # asin
 
 Use the `asin()` function to calculate the principal value of the inverse sine (arcsine) of a numerical expression.

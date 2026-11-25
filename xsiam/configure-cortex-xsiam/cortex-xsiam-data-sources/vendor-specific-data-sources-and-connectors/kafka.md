@@ -6,7 +6,7 @@ tags:
 
 # Kafka
 
-You can configure collecting Kafka data using a Broker VM Kafka Collector applet applet or connector (onboarded after July 26, 2026):
+You can configure collecting Kafka data using a Broker VM Kafka Collector applet or connector (onboarded after July 26, 2026):
 
 | Collection Method                                 | Description                                                                                                                                                                                                                                                                       |
 | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

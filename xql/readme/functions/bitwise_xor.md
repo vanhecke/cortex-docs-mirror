@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # bitwise\_xor
 
 Use the `bitwise_xor()` function to perform a bitwise exclusive OR (XOR) operation between two integer values.

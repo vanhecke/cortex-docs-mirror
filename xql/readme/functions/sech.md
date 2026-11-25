@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sech
 
 Use the `sech()` function to calculate the hyperbolic secant of a numeric value. The hyperbolic secant is the reciprocal of the hyperbolic cosine function.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # mod
 
 Use the `mod()` function to calculate the remainder (modulus) of the division of two numeric values.

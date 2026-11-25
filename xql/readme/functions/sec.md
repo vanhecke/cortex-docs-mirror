@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sec
 
 Use the `sec()` function to calculate the secant of a numeric value specified in radians. The secant is the reciprocal of the cosine function.

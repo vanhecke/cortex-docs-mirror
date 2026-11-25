@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # row\_number (windowcomp)
 
 Use the `row_number()` function within the `windowcomp` stage to assign a unique sequential integer to each row within a partition, based on the specified sort order. The numbering starts at 1 for the first row in each partition. This is equivalent to `ROW_NUMBER() OVER(...)` in SQL.

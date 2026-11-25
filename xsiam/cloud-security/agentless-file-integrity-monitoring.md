@@ -4,8 +4,6 @@ description: >-
   directories on your cloud VMs are created, modified or deleted, without
   installing an agent.
 tags:
-  - cortex-cloud
-  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 

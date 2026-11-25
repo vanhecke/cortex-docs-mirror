@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # parse\_timestamp
 
 Use the `parse_timestamp()` function to convert a string representation of a timestamp into a `TIMESTAMP` object.

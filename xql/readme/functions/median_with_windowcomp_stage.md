@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # median (windowcomp)
 
 Use the `median()` function within the `windowcomp` stage to compute the median value of a specified numeric field over a window of rows. Unlike the `comp` stage version, the `windowcomp` version preserves all original rows and adds the computed median as a new field. This is equivalent to `PERCENTILE_CONT(0.5) OVER(...)` in SQL.

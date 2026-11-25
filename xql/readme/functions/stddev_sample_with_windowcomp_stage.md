@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # stddev\_sample (windowcomp)
 
 Use the `stddev_sample()` function within the `windowcomp` stage to compute the sample standard deviation of a specified numeric field over a window of rows. Unlike the `comp` stage version, the `windowcomp` version preserves all original rows and adds the computed sample standard deviation as a new field. This is equivalent to `STDDEV_SAMP() OVER(...)` in SQL.

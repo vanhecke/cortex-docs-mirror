@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # Browse the reference
 
 Use this page for quick access to the main XQL reference sections.

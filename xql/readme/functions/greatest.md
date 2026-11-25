@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # greatest
 
 Use the `greatest()` function to return the largest value from a list of expressions.

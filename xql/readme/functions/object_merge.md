@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # object\_merge
 
 Use the `object_merge()` function to construct a new object by merging the key-value pairs from two or more existing objects.

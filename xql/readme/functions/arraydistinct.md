@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # arraydistinct
 
 Use the `arraydistinct()` function to return a new array containing only the unique values found in the original input array.

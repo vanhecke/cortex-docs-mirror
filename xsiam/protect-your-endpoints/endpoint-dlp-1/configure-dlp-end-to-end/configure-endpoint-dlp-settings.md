@@ -3,7 +3,6 @@ description: >-
   Configure Endpoint DLP settings to protect sensitive data on managed
   endpoints.
 tags:
-  - cortex-xdr
   - cortex-xsiam
 ---
 

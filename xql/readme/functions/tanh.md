@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # tanh
 
 Use the `tanh()` function to calculate the hyperbolic tangent of a numeric value.

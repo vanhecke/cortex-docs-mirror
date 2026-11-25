@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # array\_all
 
 Use the `array_all()` function to determine if all elements within a specified array satisfy a defined boolean condition.

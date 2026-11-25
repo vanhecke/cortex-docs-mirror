@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # convert\_from\_base\_64
 
 Use the `convert_from_base_64()` function to decode a base64-encoded input string and return it in its original, decoded string format.

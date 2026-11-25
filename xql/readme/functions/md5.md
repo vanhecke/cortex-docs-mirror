@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # md5
 
 Use the `md5()` function to compute the MD5 (Message-Digest Algorithm 5) hash of an input string.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # replacenull
 
 Use the `replacenull` stage to ensure data completeness by replacing null (or null-equivalent) values within a specified field with a default value. The stage is schema-aware: it uses the field's metadata type to determine which replacement value is valid, and supports both primitive types (**String**, **Number**, **Boolean**, **Enum**) and complex types (**Array**, **JSON**, **Datetime**).

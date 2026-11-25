@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # timestamp\_diff
 
 Use the `timestamp_diff()` function to calculate the numerical difference between two timestamps in a specified unit.

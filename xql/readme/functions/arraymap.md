@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # arraymap
 
 Use the `arraymap()` function to apply a specified callable function to every element of an input array, returning a new array containing the transformed elements.

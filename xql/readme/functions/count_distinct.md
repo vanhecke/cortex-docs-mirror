@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # count\_distinct
 
 Use the count\_distinct() function within a comp stage to calculate and return a single count representing the number of unique values found for a specified field over a group of rows.

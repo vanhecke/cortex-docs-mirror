@@ -1,5 +1,8 @@
 ---
 description: Calculates the inverse cosine of a numeric value in radians.
+tags:
+  - cortex-xsiam
+  - cortex-xdr
 ---
 
 # acos

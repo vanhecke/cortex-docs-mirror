@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sha1
 
 Use the `sha1()` function to compute the SHA-1 (Secure Hash Algorithm 1) hash of an input string.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # to\_number
 
 Use the `to_number()` function to convert a string value that represents a number or a numeric data type into a floating-point number.

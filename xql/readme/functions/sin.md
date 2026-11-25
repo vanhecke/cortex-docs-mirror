@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sin
 
 Use the `sin()` function to calculate the sine of a numeric value specified in radians.

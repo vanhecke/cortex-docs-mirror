@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # extract\_url\_host
 
 Use the `extract_url_host()` function to return the host portion of a given URL string.

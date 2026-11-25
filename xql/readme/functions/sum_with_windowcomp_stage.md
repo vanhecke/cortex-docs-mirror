@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sum (windowcomp)
 
 Use the `sum()` function within the `windowcomp` stage to compute the sum of a specified numeric field over a window of rows. Unlike the `comp` stage version, the `windowcomp` version preserves all original rows and adds the computed sum as a new field. This is equivalent to `SUM() OVER(...)` in SQL.

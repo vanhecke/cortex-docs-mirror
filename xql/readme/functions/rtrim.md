@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # rtrim
 
 Use the `rtrim()` function to remove specific characters or whitespace from the end (right side) of a given string.

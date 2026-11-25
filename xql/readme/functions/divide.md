@@ -1,5 +1,8 @@
 ---
 description: Divides two numeric values and returns the quotient.
+tags:
+  - cortex-xsiam
+  - cortex-xdr
 ---
 
 # divide

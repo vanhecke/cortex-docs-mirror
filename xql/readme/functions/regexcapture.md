@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # regexcapture
 
 Use the `regexcapture()` function to extract from a string substrings that match specified named regular expression groups and return them as a JSON object.

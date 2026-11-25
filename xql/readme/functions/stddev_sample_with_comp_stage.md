@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # stddev\_sample (comp)
 
 Use the `stddev_sample()` function to compute the sample standard deviation of a specified numeric field across all rows in each group within the `comp` stage. Sample standard deviation uses Bessel's correction (dividing by N-1 instead of N) and is appropriate when the data represents a sample from a larger population. This is equivalent to `STDDEV_SAMP` in SQL.

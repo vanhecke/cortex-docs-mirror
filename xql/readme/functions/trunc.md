@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # trunc
 
 Use the `trunc()` function to truncate a numeric value to a specified number of decimal places by removing (not rounding) the extra digits.

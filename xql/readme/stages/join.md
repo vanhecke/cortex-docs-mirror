@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # join
 
 Use the `join` stage to combine the results of two queries into a single result set based on a specified condition.

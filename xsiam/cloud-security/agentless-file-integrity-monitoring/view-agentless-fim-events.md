@@ -3,8 +3,6 @@ description: >-
   View the file and directory changes that agentless file integrity monitoring
   detects on your cloud VMs.
 tags:
-  - cortex-cloud
-  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # sum (comp)
 
 Use the `sum()` function to compute the sum of all values of a specified numeric field across all rows in each group within the `comp` stage. This is equivalent to the SQL `SUM` aggregate function.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # to\_boolean
 
 Use the `to_boolean()` function to explicitly transform string representations of boolean values into their native boolean data type.

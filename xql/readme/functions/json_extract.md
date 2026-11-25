@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # json\_extract
 
 Use the `json_extract()` function to extract a specific JSON object or array from within a larger JSON-formatted string by navigating a specified path.

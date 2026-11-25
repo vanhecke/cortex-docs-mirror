@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # bitwise\_and
 
 Use the `bitwise_and()` function to perform a bitwise AND operation between two integer values.

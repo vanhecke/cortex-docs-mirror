@@ -4,7 +4,6 @@ description: >-
   identifying DLP requirements for creating data-in-motion rules and
   investigating issues and cases.
 tags:
-  - cortex-xdr
   - cortex-xsiam
 ---
 

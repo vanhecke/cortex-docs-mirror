@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # bitwise\_or
 
 Use the `bitwise_or()` function to perform a bitwise OR operation between two integer values.

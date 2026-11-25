@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # json\_path\_extract
 
 Use the `json_path_extract()` function to retrieve values from a JSON string based on a specified JSONPath expression.

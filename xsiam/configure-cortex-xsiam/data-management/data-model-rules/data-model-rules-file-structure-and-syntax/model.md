@@ -2,7 +2,7 @@
 description: Define models in Cortex XSIAM Data Model Rules.
 tags:
   - cortex-xsiam
-  - parsing-and-mappimg
+  - parsing-and-mapping
 ---
 
 # MODEL

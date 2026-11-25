@@ -31,7 +31,7 @@ The Asset view is available for hosts with a Cortex XDR agent installed.
 
     * **Host Insights:** View a list of the host artifacts.
     * **Network Connections:** Pivot to the **IP view** displaying the IP addresses associated with the host.
-    * **Host Risk View:** View insights and profiling information. Available with the the Identity Threat Module.
+    * **Host Risk View:** View insights and profiling information. Available with the Identity Threat Module.
 4.  Review the data.
 
     Select **Run insights collection** to initiate a new collection. The next time the Cortex XDR agent connects, the insights are collected and displayed.

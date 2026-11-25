@@ -1,5 +1,8 @@
 ---
 description: Returns approximate quantile boundaries for a field in a `comp` aggregation.
+tags:
+  - cortex-xsiam
+  - cortex-xdr
 ---
 
 # approx\_quantiles

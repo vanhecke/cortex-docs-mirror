@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # lag
 
 Use the lag() function to access data from a preceding row in the same result set, enabling comparisons between the current row and a previous one.

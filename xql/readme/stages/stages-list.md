@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # Stages list
 
 The following table lists all available XQL pipeline stages:

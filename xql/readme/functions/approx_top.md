@@ -1,5 +1,8 @@
 ---
 description: Returns approximate top values by frequency or weighted sum.
+tags:
+  - cortex-xsiam
+  - cortex-xdr
 ---
 
 # approx\_top

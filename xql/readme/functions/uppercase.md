@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # uppercase
 
 Use the `uppercase()` function to convert all characters in a given string field value or literal to their uppercase equivalents.

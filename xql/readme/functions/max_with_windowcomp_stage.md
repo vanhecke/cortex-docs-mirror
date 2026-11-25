@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # max (windowcomp)
 
 Use the `max()` function within the `windowcomp` stage to compute the maximum value of a specified field over a window of rows. Unlike the `comp` stage version, the `windowcomp` version preserves all original rows and adds the computed maximum as a new field. This is equivalent to `MAX() OVER(...)` in SQL.

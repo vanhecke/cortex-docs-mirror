@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # arraymerge
 
 Use the `arraymerge()` function to flatten an input array containing JSON strings representing arrays into a single, merged XQL array.

@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # arrayfilter
 
 Use the `arrayfilter()` function to create a new array containing only the elements from the original input array that satisfy a specified boolean condition.

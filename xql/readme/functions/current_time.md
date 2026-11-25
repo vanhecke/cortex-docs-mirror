@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # current\_time
 
 Use the `current_time()` function to return a `TIMESTAMP` value representing the exact time at which the query is executed.

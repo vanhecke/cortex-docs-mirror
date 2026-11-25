@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # arraystring
 
 Use the `arraystring()` function to convert an array into a single string by joining its elements with a specified delimiter.

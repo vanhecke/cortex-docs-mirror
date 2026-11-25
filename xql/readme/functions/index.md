@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # Functions overview
 
 XQL functions run inside stages to transform, compare, and aggregate data.

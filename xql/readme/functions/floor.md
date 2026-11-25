@@ -1,3 +1,9 @@
+---
+tags:
+  - cortex-xsiam
+  - cortex-xdr
+---
+
 # floor
 
 Use the `floor()` function to convert a field containing a number and return an integer rounded down to the nearest whole number.
