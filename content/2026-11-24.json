@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-24",
+  "sha": "4febad187672811eaf11b3ca58e830ead48562a5",
+  "committed_at": "2026-11-24T18:58:34+02:00",
+  "packs": [
+    {
+      "name": "ApiModules",
+      "insertions": 30,
+      "deletions": 3
+    },
+    {
+      "name": "AtlassianConfluenceCloud",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "Jira",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MailListener_-_POP3",
+      "insertions": 131,
+      "deletions": 9
+    },
+    {
+      "name": "Nmap",
+      "insertions": 8,
+      "deletions": 2
+    },
+    {
+      "name": "NvidiaOpenshell",
+      "insertions": 127,
+      "deletions": 37
+    },
+    {
+      "name": "Rapid7_Nexpose",
+      "insertions": 299,
+      "deletions": 22
+    },
+    {
+      "name": "RecordedFuture",
+      "insertions": 577,
+      "deletions": 83
+    },
+    {
+      "name": "ThreatMonThreatFeed",
+      "insertions": 3,
+      "deletions": 1
+    },
+    {
+      "name": "knowbe4Phisher",
+      "insertions": 219,
+      "deletions": 9
+    }
+  ],
+  "commits": [
+    {
+      "sha": "3baa53c4c67057eb4a895c4afb6e040dd64a1242",
+      "subject": "[CRTX-299814] nvidia openshell Modeling Rule (#46696)"
+    },
+    {
+      "sha": "fa98ff910d22582f9a10e7fec9e8945b0d0b8c5d",
+      "subject": "[XSUP-80326] Recorded Future Event Collector - fix duplicate events and fetch lag (#46559)"
+    },
+    {
+      "sha": "02e880aa150151f6ff01cf977525e9508733f7e4",
+      "subject": "Rapid7 InsightVM: fetch-assets fixes and configurable lookback (XSUP-77463, XSUP-79855, XSUP-71367) (#46102)"
+    },
+    {
+      "sha": "f90894cc287f112f9cc29f7da146a8c2cf0c1b2c",
+      "subject": "fix ut test_seen_cache_is_bounded (#46723)"
+    },
+    {
+      "sha": "aab2605364e906ac713e816bad9eb5d5338cfd6f",
+      "subject": "Nmap: update docker image to demisto/nmap:7.99.15071973 (#46724)"
+    },
+    {
+      "sha": "eb017d8a2dcdd3a3c5d9642a6be47164077c5c86",
+      "subject": "Jira Event Collector XSUP-80386 bug fix (#46498)"
+    },
+    {
+      "sha": "29410f2e0f3c6fe58016b50f3f88355c454638fe",
+      "subject": "CIAC-18983: MailListener - POP3 improve attachment handling and fetch stability (#46614)"
+    },
+    {
+      "sha": "4febad187672811eaf11b3ca58e830ead48562a5",
+      "subject": "[EIR-17827] PhishER: fix missed messages when look_back is unset and at fetch window boundaries (#46730)"
+    }
+  ]
+}
