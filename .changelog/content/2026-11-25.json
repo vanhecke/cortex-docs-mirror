@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-25",
+  "source": "content",
+  "sha": "ab10a79542c84d6e15227993c246a60c7004e468",
+  "headline": "Core playbooks migrate to Cortex built-in commands; GuardiCore v2 retries revoked tokens",
+  "summary_md": "- **Core** is the whole day by volume — 13,802 insertions migrating its playbooks to Cortex built-in commands.\n- **GuardiCore v2** and **Qualys** each landed a support-ticket fix for a failure mode in the field.\n- **NVIDIA DOCA Argus** gained 80 lines of README with no deletions.\n- The three cloud packs (**AWS**, **Azure**, **GCP**) moved by identical small amounts alongside a Cloud Automation licensing change.",
+  "highlights": [
+    {
+      "title": "Core playbooks rewritten onto Cortex built-in commands",
+      "detail": "CRTX-289369 accounts for 13,802 insertions against 128 deletions in the Core pack, dwarfing every other pack on the day.",
+      "paths": ["Packs/Core"]
+    },
+    {
+      "title": "GuardiCore v2 now recovers from a revoked JWT",
+      "detail": "XSUP-81871 regenerates the token and retries when the API answers 401, instead of failing the call.",
+      "paths": ["Packs/GuardiCore"]
+    },
+    {
+      "title": "Qualys fails fast on error 1960 in test-module and get-assets",
+      "detail": "XSUP-80841 stops the integration retrying past the Qualys concurrency limit in those two code paths.",
+      "paths": ["Packs/qualys"]
+    },
+    {
+      "title": "Cloud Automation opened to Data Security licence holders",
+      "detail": "A licensing change (#46707) sits alongside identical 7-insertion, 2-deletion edits in the AWS, Azure and GCP packs.",
+      "paths": ["Packs/AWS", "Packs/Azure", "Packs/GCP"]
+    }
+  ],
+  "items": {
+    "Packs/Core": "13,802 insertions migrating playbooks to Cortex built-in commands (CRTX-289369).",
+    "Packs/GuardiCore": "GuardiCore v2 regenerates its token and retries the request on a 401 from a revoked JWT.",
+    "Packs/qualys": "test-module and get-assets now fail fast on Qualys error 1960 rather than retrying.",
+    "Packs/NVIDIA_DOCA_Argus": "80 lines added to the README, no deletions — documentation only.",
+    "Packs/PaloAltoNetworksAIOps": "AUD isolation pass dated 2026-11-23.",
+    "Packs/AWS": "Seven lines changed with the Cloud Automation Data Security licence change.",
+    "Packs/Azure": "Seven lines changed with the Cloud Automation Data Security licence change.",
+    "Packs/GCP": "Seven lines changed with the Cloud Automation Data Security licence change."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
