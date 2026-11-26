@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-25",
+  "sha": "0068630b150c6d81c0674ec37f06045709083dac",
+  "committed_at": "2026-11-25T16:28:05+02:00",
+  "packs": [
+    {
+      "name": "AWS",
+      "insertions": 7,
+      "deletions": 2
+    },
+    {
+      "name": "Azure",
+      "insertions": 7,
+      "deletions": 2
+    },
+    {
+      "name": "Core",
+      "insertions": 13802,
+      "deletions": 128
+    },
+    {
+      "name": "GCP",
+      "insertions": 7,
+      "deletions": 2
+    },
+    {
+      "name": "GuardiCore",
+      "insertions": 131,
+      "deletions": 7
+    },
+    {
+      "name": "NVIDIA_DOCA_Argus",
+      "insertions": 80,
+      "deletions": 0
+    },
+    {
+      "name": "PaloAltoNetworksAIOps",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "qualys",
+      "insertions": 161,
+      "deletions": 12
+    }
+  ],
+  "commits": [
+    {
+      "sha": "6a497fe7b83cbe5e11337d1197690a4e5866a4c0",
+      "subject": "Enable Cloud Automation for customer with Data Security license (#46707)"
+    },
+    {
+      "sha": "c3e4f9ee2688b090ad1a067e48a670521af398cf",
+      "subject": "XSUP-81871: GuardiCore v2 - regenerate token and retry on 401 (revoked JWT) (#46734)"
+    },
+    {
+      "sha": "c0c08f15e06f4bacdbb2402094189843d161d4e6",
+      "subject": "XSUP-80841 | fix(qualys): fail fast on Qualys 1960 in test and get-assets (#46573)"
+    },
+    {
+      "sha": "3ba313de066035a882affeefa46547e0db9bfcb3",
+      "subject": "[AUD Isolation] PaloAltoNetworksAIOps - from 2026-11-23 (#46714)"
+    },
+    {
+      "sha": "f769431a23cf96933c6c965d525042e3f63e0783",
+      "subject": "CRTX-299721: NVIDIA DOCA Argus REAMDME.MD Enhancement (#46651)"
+    },
+    {
+      "sha": "0068630b150c6d81c0674ec37f06045709083dac",
+      "subject": "CRTX-289369: Migrate Core playbooks to Cortex built-in commands (#46470)"
+    }
+  ]
+}
