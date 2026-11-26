@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-13",
+  "source": "docs",
+  "sha": "1c59a6c4eeb37baf6d2d1fa9ffa63faa3f4d8759",
+  "headline": "XTI indicator rules document recurring retrohunting over the past 30 days",
+  "summary_md": "- A single page changed: **XTI indicator rules** gained a **Historical lookback** section.\n- A newly ingested indicator that matches an existing rule's filter query now triggers a dedicated retrohunt scan by itself.\n- That scan covers the full retrohunt duration — 30 days before the ingestion date — and raises issues for matching historical events no matter when the rule was created.\n- Nothing else moved in the documentation portal today.",
+  "highlights": [
+    {
+      "title": "Recurring retrohunting is triggered by indicator ingestion, not by the rule's age",
+      "detail": "The new section states that a new indicator matching a rule's filter query automatically starts a retrohunt over the 30 days before its ingestion date, and that issues are generated for matching historical events regardless of when the rule was originally created.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicator-rules"]
+    }
+  ],
+  "items": {
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicator-rules": "Adds a Historical lookback section describing the 30-day retrohunt a newly ingested matching indicator triggers."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
