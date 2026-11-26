@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-12",
+  "source": "content",
+  "sha": "84b5ac8bd117eb28700b2d51ba25d0bc5405954f",
+  "headline": "ThreatMon Incident Management reaches 2.0.0; Varonis gains Cortex Cloud licences",
+  "summary_md": "- **ThreatMon Incident Management 2.0.0** and **ThreatMon Threat Feed 1.1.1** are the day's largest change at 7,348 insertions and 437 deletions.\n- **Varonis Data Security Platform** adds the `cloud` and `cloud_runtime_security` licences.\n- Three support fixes landed: **SplunkPy v2** content-type, **Enterprise DLP** 2.4.1, **XSOAR mirroring** entry tags.\n- A dozen packs carry only a Docker image bump or an AUD isolation pass — 9 insertions and 2 deletions each.",
+  "highlights": [
+    {
+      "title": "ThreatMon Incident Management 2.0.0, a major-version rewrite",
+      "detail": "7,348 insertions against 437 deletions in the ThreatMon pack, with ThreatMon Threat Feed moving to 1.1.1 beside it.",
+      "paths": ["Packs/ThreatMon", "Packs/ThreatMonThreatFeed"]
+    },
+    {
+      "title": "Varonis declares the cloud and cloud_runtime_security licences",
+      "detail": "CIAC-19125 adds both licence keys, changing which Cortex entitlements surface the integration.",
+      "paths": ["Packs/VaronisDataSecurityPlatform"]
+    },
+    {
+      "title": "Enterprise DLP 2.4.1 fixes pan-dlp-update-incident, and corrects the 2.4.0 breaking-change notes",
+      "detail": "Two commits: the failure fix itself, plus a documentation correction to how the v4 incident fetch breaking change was described.",
+      "paths": ["Packs/Palo_Alto_Networks_Enterprise_DLP"]
+    },
+    {
+      "title": "SplunkPy v2 sends Mission Control v2 bodies as application/json",
+      "detail": "XSUP-80754 changes the content type on outgoing Mission Control v2 requests.",
+      "paths": ["Packs/SplunkPy"]
+    },
+    {
+      "title": "XSOAR mirroring keeps entry tags on outgoing files and notes",
+      "detail": "XSUP-80346 stops tags being dropped when files and notes mirror outward.",
+      "paths": ["Packs/XSOARmirroring"]
+    },
+    {
+      "title": "CSPM action skills removed from the cloud packs",
+      "detail": "Initial release notes only (#46580); the AWS, Azure and GCP packs each move by four insertions and one deletion.",
+      "paths": ["Packs/AWS", "Packs/Azure", "Packs/GCP"]
+    }
+  ],
+  "items": {
+    "Packs/ThreatMon": "Incident Management 2.0.0 — 7,348 insertions, 437 deletions.",
+    "Packs/ThreatMonThreatFeed": "Threat Feed 1.1.1, released alongside the 2.0.0 incident pack.",
+    "Packs/VaronisDataSecurityPlatform": "Adds the cloud and cloud_runtime_security licences (CIAC-19125).",
+    "Packs/Palo_Alto_Networks_Enterprise_DLP": "2.4.1 fixes pan-dlp-update-incident failures; 2.4.0 breaking-change notes corrected.",
+    "Packs/SplunkPy": "SplunkPy v2 posts Mission Control v2 bodies as application/json (XSUP-80754).",
+    "Packs/XSOARmirroring": "Entry tags are preserved on outgoing mirrored files and notes (XSUP-80346).",
+    "Packs/GenericSQL": "AUD isolation pass dated 2026-11-08.",
+    "Packs/PAN-OS": "AUD isolation pass dated 2026-11-08.",
+    "Packs/MISP": "AUD isolation pass dated 2026-11-08.",
+    "Packs/Active_Directory_Query": "AUD isolation pass dated 2026-11-08.",
+    "Packs/ServiceNow": "AUD isolation pass dated 2026-11-04.",
+    "Packs/Phishing": "AUD isolation pass dated 2026-11-04.",
+    "Packs/AggregatedScripts": "AUD isolation pass dated 2026-11-04.",
+    "Packs/AWS": "Four insertions with the CSPM action skill removal release notes.",
+    "Packs/MicrosoftExchangeOnline": "17 insertions, 3 deletions; no commit on the day names this pack."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
