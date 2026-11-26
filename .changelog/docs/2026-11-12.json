@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-12",
+  "source": "docs",
+  "sha": "7e3bb3b946a82b8258448ca892fd4ee69a139e8a",
+  "headline": "Compliance scoring drops \"Not Assessed\"; Azure onboarding no longer asks for resource group write",
+  "summary_md": "- Compliance assessments now score an asset as **Passed** or **Failed** only — the third **Not Assessed** status and its grey chart slice are gone.\n- The **Microsoft Azure provider permissions** list lost eleven entries, including `resourceGroups/write`, and gained two API Management read permissions.\n- **Alibaba Cloud provider permissions** added `yundun-sas:DescribeCloudCenterInstances` and a note on why the RAM prefix differs from the Security Center API product code.\n- Creating and editing **jobs** is no longer documented as Account Admin only: any role with the Jobs View/Edit permission can do it.\n- The rest of the day is an editorial pass over the Automations section — note and tip headings folded into their hint blocks, `programlisting` code fences relabelled `json`, and absolute `app.gitbook.com` links replaced with relative ones.",
+  "highlights": [
+    {
+      "title": "Compliance control status is now binary",
+      "detail": "Both compliance pages removed \"Not Assessed\": the scoring system assigns one of two statuses, and the asset, control and standards charts are color-coded green=passed and red=failed with no grey segment.",
+      "paths": [
+        "xsiam/cloud-security/monitor-and-track-compliance-adherence/view-and-manage-compliance-assessments-and-reports",
+        "xsiam/cloud-security/monitor-and-track-compliance-adherence/view-and-manage-compliance-assessments-and-reports/assessments"
+      ]
+    },
+    {
+      "title": "Azure onboarding drops the write permission and nine read permissions",
+      "detail": "`Microsoft.Resources/subscriptions/resourceGroups/write` is gone from both the permissions table and the onboarding prerequisites, along with all Data Lake Analytics and Data Lake Store reads, `Microsoft.Insights/eventtypes/values/read` and `networkWatchers/securityGroupView/action`.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/prerequisites-for-onboarding-azure"
+      ]
+    },
+    {
+      "title": "Azure API Management authorization servers and OIDC providers are now read",
+      "detail": "Two new permissions, `Microsoft.ApiManagement/service/authorizationServers/read` and `service/openidConnectProviders/read`, were added for asset discovery and posture assessment.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions"]
+    },
+    {
+      "title": "Alibaba Cloud gains a Security Center inventory permission",
+      "detail": "`yundun-sas:DescribeCloudCenterInstances` lists the assets Security Center protects with their agent and risk status; a new note explains that `yundun-sas` is the RAM authorization prefix and differs from the `Sas` API product code.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions"]
+    },
+    {
+      "title": "Job management is governed by the Jobs permission, not the Account Admin role",
+      "detail": "Both job pages now point at a Jobs permissions page under role-based access control instead of saying an administrator must grant the permission under Investigation & Response > Automation, or that only Account Admin can create jobs.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/automations/jobs/manage-jobs",
+        "xsiam/configure-cortex-xsiam/automations/jobs/access-to-jobs"
+      ]
+    },
+    {
+      "title": "Regional egress tables were reflowed but no address changed",
+      "detail": "Both PANW resource allowlist pages show a diff that is entirely column-width and line-break noise; the per-region egress, Live Terminal, EDR and API IP addresses are byte-for-byte identical, including the Saudi Arabia old/new pair.",
+      "paths": [
+        "xsiam/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/enable-access-to-required-panw-resources/regional-egress-resources",
+        "xsiam/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/enable-access-to-required-panw-resources"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/cloud-security/monitor-and-track-compliance-adherence/view-and-manage-compliance-assessments-and-reports": "The scoring system now assigns one of two statuses; the Not Assessed bullet was deleted.",
+    "xsiam/cloud-security/monitor-and-track-compliance-adherence/view-and-manage-compliance-assessments-and-reports/assessments": "Asset, control and standards charts no longer show a Not Assessed slice or explain that unassessed controls don't fail a group.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions": "Removes resourceGroups/write, all Data Lake reads, an Insights read and a Network Watcher action; adds two API Management reads.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/prerequisites-for-onboarding-azure": "Drops Microsoft.Resources/subscriptions/resourceGroups/write from the prerequisite permission list.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions": "Adds yundun-sas:DescribeCloudCenterInstances and a note on the yundun-sas RAM prefix versus the Sas API product code.",
+    "xsiam/configure-cortex-xsiam/automations/jobs/manage-jobs": "Job creation and run editing now requires a role with View/Edit permission rather than Account Admin, and links to the Jobs permissions page.",
+    "xsiam/configure-cortex-xsiam/automations/jobs/access-to-jobs": "The role prerequisite now links to Jobs permissions under role-based access control instead of naming a menu path.",
+    "xsiam/configure-cortex-xsiam/automations/jobs": "The overview gained links to the two job-creation pages (time-triggered and feed-delta triggered).",
+    "xsiam/configure-cortex-xsiam/automations/context-data": "The overview gained a seven-link list of its child pages, including Delete context data from a case.",
+    "xsiam/configure-cortex-xsiam/automations/quick-actions": "The licensing note was condensed to \"Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license\" with no change in entitlement.",
+    "xsiam/configure-cortex-xsiam/automations/automation-in-cortex-xsiam": "The XDR Automation menu note now says \"migrated from Cortex XDR 3.x to Cortex XSIAM\", dropping the 5.x version.",
+    "xsiam/configure-cortex-xsiam/automations/context-data/use-context-data-in-a-playbook": "The playbook polling reference moved from an absolute app.gitbook.com Cortex XSOAR link to a relative path in this book.",
+    "xsiam/configure-cortex-xsiam/automations/scripts/accelerate-script-development-using-the-automation-engineer-agent": "Inline screenshots became img tags, \"+ New Script\" became \"New Script\", and note headings were folded into their hint blocks.",
+    "xsiam/configure-cortex-xsiam/automations/lists": "The use-case bullets were retitled in sentence case and lifted out of a note block.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/best-practices": "A screenshot URL was repointed to a git-blob asset path; no text change."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
