@@ -6,28 +6,28 @@ tags:
 
 # XQL Query best practices
 
-Learn how to write Cortex Query Language (XQL) queries that return accurate results quickly and consume fewer compute units in Cortex XDR.
+Learn how to write Cortex Query Language (XQL) queries that return accurate results quickly and consume fewer compute units in Cortex XSIAM.
 
 XQL queries run on a columnar, distributed query engine. A query's speed and cost depend mainly on how much data it reads, how much data moves between stages, how much computation each stage performs, and how much data it returns. Queries that do less work run faster, cost less, and are less likely to hit query limits or timeouts.
 
-This guide describes how query performance works in Cortex XDR, and provides best practices, examples, and monitoring techniques that you can apply to investigation queries, widgets, correlation rules, BIOCs, scheduled queries, and XQL public API calls.
+This guide describes how query performance works in Cortex XSIAM, and provides best practices, examples, and monitoring techniques that you can apply to investigation queries, widgets, correlation rules, BIOCs, scheduled queries, and XQL public API calls.
 
-* [Why query performance matters](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#why-query-performance-matters)
-* [What affects query performance](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#what-affects-query-performance)
-* [Use the recommended stage order](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#use-the-recommended-stage-order)
-* [Reduce the data that a query reads](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#reduce-the-data-that-a-query-reads)
-* [Select the right data source](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#choose-the-right-data-source)
-* [Optimize filters](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#optimize-filters)
-* [Optimize aggregations, joins, and deduplication](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#optimize-aggregations-joins-and-deduplication)
-* [Use functions efficiently](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#use-functions-efficiently)
-* [Manage result size and query complexity](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#manage-result-size-and-query-complexity)
-* [Optimize queries for widgets and dashboards](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#optimize-queries-for-widgets-and-dashboards)
-* [Write readable, maintainable queries](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#write-readable-maintainable-queries)
-* [Monitor query performance and cost](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#monitor-query-performance-and-cost)
-* [Query limits, timeouts, and compute units](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#query-limits-timeouts-and-compute-units)
-* [Example: Optimize a query step by step](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#example-optimize-a-query-step-by-step)
-* [Common XQL syntax considerations](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#common-xql-syntax-considerations)
-* [Optimization checklist](https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices#optimization-checklist)
+* [Why query performance matters](#why-query-performance-matters)
+* [What affects query performance](#what-affects-query-performance)
+* [Use the recommended stage order](#use-the-recommended-stage-order)
+* [Reduce the data that a query reads](#reduce-the-data-that-a-query-reads)
+* [Select the right data source](#choose-the-right-data-source)
+* [Optimize filters](#optimize-filters)
+* [Optimize aggregations, joins, and deduplication](#optimize-aggregations-joins-and-deduplication)
+* [Use functions efficiently](#use-functions-efficiently)
+* [Manage result size and query complexity](#manage-result-size-and-query-complexity)
+* [Optimize queries for widgets and dashboards](#optimize-queries-for-widgets-and-dashboards)
+* [Write readable, maintainable queries](#write-readable-maintainable-queries)
+* [Monitor query performance and cost](#monitor-query-performance-and-cost)
+* [Query limits, timeouts, and compute units](#query-limits-timeouts-and-compute-units)
+* [Example: Optimize a query step by step](#example-optimize-a-query-step-by-step)
+* [Common XQL syntax considerations](#common-xql-syntax-considerations)
+* [Optimization checklist](#optimization-checklist)
 
 ***
 
@@ -35,13 +35,13 @@ This guide describes how query performance works in Cortex XDR, and provides bes
 
 Query optimization affects both cost and speed.
 
-* **Cost:** Queries that run through the XQL public API (including queries that run from integrations and playbooks) and queries against cold storage consume compute units (CU). As a general guide, querying or thawing approximately 35 GB of data consumes 1 CU. Queries that you run against hot storage from the Cortex XDR console don't consume CU, but optimizing them is still good practice.
+* **Cost:** Queries that run through the XQL public API (including queries that run from integrations and playbooks) and queries against cold storage consume compute units (CU). As a general guide, querying or thawing approximately 35 GB of data consumes 1 CU. Queries that you run against hot storage from the Cortex XSIAM tenant don't consume CU, but optimizing them is still good practice.
 * **Speed:** Query duration is critical for widgets, dashboards, BIOCs, and correlation rules, which run repeatedly and often concurrently.
 * **Capacity:** Every running query counts toward the concurrent query limit of the user who ran it. Long-running queries keep slots occupied and can block your next query.
 
-#### Tip <a href="#tip" id="tip"></a>
-
+{% hint style="info" %}
 Make optimization part of your query-writing process rather than a separate step. A few habits, such as setting a small timeframe and adding an early `fields` stage, deliver most of the benefit.
+{% endhint %}
 
 #### What affects query performance <a href="#what-affects-query-performance" id="what-affects-query-performance"></a>
 
@@ -68,7 +68,7 @@ Use the following order as a general guideline.
 
 **Example**
 
-```
+```sql
 config timeframe = 7d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and action_process_image_name = "powershell.exe"
@@ -92,7 +92,7 @@ Data is partitioned by time. A smaller timeframe means fewer partitions are read
 * Avoid running exploratory queries over a default 24-hour or longer window when a shorter window answers the question.
 * Expand the timeframe only after you validate the query logic on a small window.
 
-```
+```sql
 config timeframe = 30m
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS
@@ -112,7 +112,7 @@ This is the single most effective optimization. Storage is columnar, so fields t
 
 The following query returns Windows logon events (event ID 4624) and reads only five fields.
 
-```
+```sql
 dataset = xdr_data
 | fields event_type, event_sub_type, agent_hostname, action_evtlog_event_id, action_evtlog_data_fields
 | filter action_evtlog_event_id = 4624
@@ -120,15 +120,15 @@ dataset = xdr_data
 
 Exclude known fields during exploration.
 
-```
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
 | fields - _raw_log, _vendor
 ```
 
-#### Note <a href="#note" id="note"></a>
-
+{% hint style="info" %}
 If you omit the `fields` stage, dataset queries return all system fields, and Cortex Data Model queries return the `xdm_core` fields.
+{% endhint %}
 
 **Filter on partitioned and clustered fields**
 
@@ -137,7 +137,7 @@ In addition to time partitioning, the `xdr_data` dataset is clustered on `event_
 * Always filter `xdr_data` on `event_type` when you know the event category.
 * When you investigate specific endpoints, filter on `agent_id`.
 
-```
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and agent_id in ("<agent_id_1>", "<agent_id_2>")
@@ -162,7 +162,7 @@ For speed-sensitive queries, such as widgets, query `xdr_data` directly with an 
 
 Instead of `preset = authentication_story`, use the following.
 
-```
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.STORY
 | fields event_type, dfe_labels, event_id, actor_process_image_name, action_local_ip, action_remote_ip, action_remote_port, os_actor_effective_username, agent_hostname
@@ -179,7 +179,7 @@ The `search` stage performs free-text searches across one or more datasets. It's
 
 When you use `datamodel`, specify the datasets mapped to the Cortex Data Model that you want to query. Cortex Data Model queries search only the specified mapped datasets.
 
-```
+```sql
 datamodel dataset = microsoft_windows_raw
 | fields *host*
 | limit 100
@@ -203,7 +203,7 @@ Exact matches (`=`, `in`) are less expensive than substring matches (`contains`)
 
 Use `in` and `not in` instead of chaining multiple `or` or `and` conditions. Wildcards are supported in `in` lists for string values.
 
-```
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
 | filter action_process_image_name in ("powershell.exe", "pwsh.exe", "cmd.exe")
@@ -219,7 +219,7 @@ Empty strings are represented as `""`, and null fields are represented as `null`
 * Exclude null and empty values: `<field> != null and <field> != ""`
 * Include only null or empty values: `<field> = null or <field> = ""`
 
-```
+```sql
 config timeframe = 90d
 | dataset = endpoints
 | filter endpoint_status in (CONNECTED, DISCONNECTED)
@@ -229,7 +229,7 @@ config timeframe = 90d
 
 **Set case sensitivity deliberately**
 
-Use `config case_sensitive` to control whether string comparisons are case sensitive. Note that JSON field names are always case sensitive.
+Use `config case_sensitive` to control whether string comparisons are case sensitive. JSON field names are always case sensitive, regardless of this setting.
 
 #### Optimize aggregations, joins, and deduplication <a href="#optimize-aggregations-joins-and-deduplication" id="optimize-aggregations-joins-and-deduplication"></a>
 
@@ -244,7 +244,7 @@ A `join` combines the results of two queries and moves data between processing n
 
 **Example**
 
-```
+```sql
 dataset = playbook_tasks
 | comp count() as task_count by task_playbook_id
 | join type = left (
@@ -260,7 +260,7 @@ Joining a dataset to itself to compare each row with a group statistic duplicate
 
 The following example calculates each user's share of the total CPU time consumed by investigation queries, and a running (Pareto) total, without joining the dataset to itself.
 
-```
+```sql
 dataset = xql_query_center_history
 | filter xql_query_source = "investigation"
 | comp sum(cpu_compute_time) as total_cpu by issuer
@@ -283,7 +283,7 @@ When your goal is to count unique values, use `comp count_distinct` instead.
 
 **Less efficient**
 
-```
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
 | dedup agent_hostname
@@ -292,7 +292,7 @@ dataset = xdr_data
 
 **More efficient**
 
-```
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
 | fields agent_hostname
@@ -319,7 +319,7 @@ Use `arraycreate`, `arrayfilter`, and `array_length` to work with lists of value
 
 The following example returns events that contain at least one tag:
 
-```
+```sql
 config timeframe = 1d
 | dataset = sample_xql_raw
 | alter tags_count = array_length(string_tags)
@@ -339,7 +339,7 @@ Use `array_any` and `array_all` to test whether any or all elements of an array 
 
 **Less efficient**
 
-```
+```sql
 dataset = <dataset_name>
 | alter user_name = json_extract_scalar(raw_json, "$.user.name")
 | filter user_name contains "admin"
@@ -347,7 +347,7 @@ dataset = <dataset_name>
 
 **More efficient**
 
-```
+```sql
 dataset = <dataset_name>
 | filter raw_json contains "admin"
 | alter user_name = json_extract_scalar(raw_json, "$.user.name")
@@ -380,9 +380,9 @@ For very long time windows, for example longer than 30 days, splitting a single 
 
 Break down overly complex queries into smaller queries. Use the `target` stage to save intermediate results to a dataset or lookup, and query the saved results in subsequent steps.
 
-#### Note <a href="#note-1" id="note-1"></a>
-
+{% hint style="info" %}
 Saving intermediate results with `target` improves readability and can avoid recalculating the same results multiple times, but it doesn't guarantee a performance improvement on its own.
+{% endhint %}
 
 **Materialize large results**
 
@@ -399,13 +399,13 @@ Widgets run their queries every time a dashboard loads or refreshes, and each wi
 * **Group small values.** Select **Group additional values as Others** to limit the number of displayed values.
 * **Don't use the `search` stage.** It isn't supported in widgets.
 
-#### Note <a href="#note-2" id="note-2"></a>
-
+{% hint style="info" %}
 XQL queries generated in the **Widget Library** don't appear in the **Query Center**. Their results are used only to build the widget.
+{% endhint %}
 
 **Example: Aggregated column chart**
 
-```
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS
@@ -420,7 +420,7 @@ config timeframe = 1d
 
 To display results over time, group events into time buckets with the `bin` stage, and then display them with `view`.
 
-```
+```sql
 dataset = playbook_runs
 | bin _time span = 120m
 | comp latest(playbook_status) as playbook_status by playbook_id, start_date, _time
@@ -441,7 +441,7 @@ Readable queries are easier to review, optimize, and reuse.
 * **Rename fields for clarity.** Use `as` in the `fields` and `comp` stages.
 * **Save reusable queries.** Save queries to the **Query Library**, and use the `call` stage to reuse saved queries in other queries.
 
-```
+```sql
 // Purpose: Count PowerShell executions per host in the last 7 days
 config timeframe = 7d
 | dataset = xdr_data
@@ -482,7 +482,7 @@ The `xql_query_center_history` dataset contains the execution history of queries
 
 **Example: Find your most expensive queries**
 
-```
+```sql
 dataset = xql_query_center_history
 | fields query_name, issuer, compute_units, execution_duration_secs, is_xql
 | filter is_xql = true
@@ -495,7 +495,7 @@ dataset = xql_query_center_history
 
 The following query calculates the 99th percentile of compute units and duration in your environment. Use the results as thresholds to identify queries to optimize, and adjust them for your environment.
 
-```
+```sql
 dataset = xql_query_center_history
 | fields compute_units, is_xql, execution_duration_secs
 | filter is_xql = true
@@ -509,7 +509,7 @@ dataset = xql_query_center_history
 
 You can split the query text into stages to flag common issues. The following example identifies queries that use `dedup` in the first third of the query, where it's rarely necessary, and queries that select fields early.
 
-```
+```sql
 dataset = xql_query_center_history
 | fields query_name, xql_query, compute_units, execution_duration_secs, is_xql
 | filter is_xql = true
@@ -540,7 +540,7 @@ You can also use the **Troubleshooting Playbooks** dashboard to view playbook an
 
 **Example: Find playbooks with highly variable run times**
 
-```
+```sql
 dataset = playbook_runs
 | comp latest(_time) as _time, latest(run_time) as run_time, latest(playbook_status) as playbook_status
      by playbook_name, playbook_id, start_date, entity_trigger_type
@@ -569,9 +569,9 @@ The following queries count toward the concurrent query limit:
 
 Queries run by correlation rules aren't restricted by the query limit, and very short queries don't count toward concurrent queries.
 
-#### Tip <a href="#tip-1" id="tip-1"></a>
-
+{% hint style="info" %}
 If you're blocked, open the **Query Center**, review your **In Progress** queries, and cancel the queries you no longer need. Stagger scheduled queries and avoid opening many heavy dashboards at the same time.
+{% endhint %}
 
 **Query timeout**
 
@@ -593,7 +593,7 @@ The following example applies the practices in this guide to a query that finds 
 
 The query reads all fields, scans the default timeframe, and uses a substring match on an unclustered field.
 
-```
+```sql
 dataset = xdr_data
 | filter action_process_image_name contains "powershell"
 ```
@@ -602,7 +602,7 @@ dataset = xdr_data
 
 Filtering on `event_type` and setting a short timeframe reduces the data scanned.
 
-```
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and action_process_image_name = "powershell.exe"
@@ -612,7 +612,7 @@ config timeframe = 1d
 
 Filtering on `agent_id`, which is also a clustered field, with an `in` list further reduces the data scanned.
 
-```
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and agent_id in ("<agent_id_1>", "<agent_id_2>")
@@ -623,7 +623,7 @@ config timeframe = 1d
 
 An early `fields` stage reduces the columns read, `comp` returns a small result set, and `limit` bounds the output.
 
-```
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and agent_id in ("<agent_id_1>", "<agent_id_2>")
@@ -646,7 +646,7 @@ XQL isn't SQL, Splunk SPL, or Microsoft KQL, although it shares some concepts. U
 
 The following example counts completed and waiting playbook runs in a single `comp` stage by aggregating `if()` expressions.
 
-```
+```sql
 dataset = playbook_runs
 | comp sum(if(playbook_status = "completed", 1, 0)) as completed,
        sum(if(playbook_status = "waiting", 1, 0)) as waiting,

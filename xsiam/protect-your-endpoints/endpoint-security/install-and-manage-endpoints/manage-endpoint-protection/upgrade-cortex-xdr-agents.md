@@ -82,6 +82,6 @@ From the Action Center, you can also view additional information about the upgra
 {% hint style="info" %}
 * It is possible to cancel an upgrade if the Status is Pending. Once the Status is In Progress, the action is already received by the agent locally and cannot be canceled from the management console.
 * Custom dashboards that include upgrade status widgets and the All Endpoints page display upgrade status.
-* During the upgrade process, the endpoint operating system might request a reboot. However, you do not have to perform the reboot for the Cortex XDR agent upgrade process to complete it successfully.
+* During the upgrade process, the endpoint operating system might request a reboot. However, you do not have to perform the reboot for the Cortex XDR agent upgrade process to complete successfully.
 * After you upgrade on an endpoint with Cortex XSIAM Device Control rules, you need to reboot the endpoint for the rules to take effect.
 {% endhint %}

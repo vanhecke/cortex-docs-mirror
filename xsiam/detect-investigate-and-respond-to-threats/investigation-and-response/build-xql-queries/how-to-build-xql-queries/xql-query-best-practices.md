@@ -37,13 +37,11 @@ This guide describes how query performance works in Cortex XSIAM, and provides b
 
 Query optimization affects both cost and speed.
 
-* **Cost:** Queries that run through the XQL public API (including queries that run from integrations and playbooks) and queries against cold storage consume compute units (CU). As a general guide, querying or thawing approximately 35 GB of data consumes 1 CU. Queries that you run against hot storage from the Cortex XSIAM console don't consume CU, but optimizing them is still good practice.
+* **Cost:** Queries that run through the XQL public API (including queries that run from integrations and playbooks) and queries against cold storage consume compute units (CU). As a general guide, querying or thawing approximately 35 GB of data consumes 1 CU. Queries that you run against hot storage from the Cortex XSIAM tenant don't consume CU, but optimizing them is still good practice.
 * **Speed:** Query duration is critical for widgets, dashboards, BIOCs, and correlation rules, which run repeatedly and often concurrently.
 * **Capacity:** Every running query counts toward the concurrent query limit of the user who ran it. Long-running queries keep slots occupied and can block your next query.
 
 {% hint style="info" %}
-### Tip
-
 Make optimization part of your query-writing process rather than a separate step. A few habits, such as setting a small timeframe and adding an early `fields` stage, deliver most of the benefit.
 {% endhint %}
 
@@ -65,7 +63,7 @@ Use the following order as a general guideline:
 
 **Example**
 
-```programlisting
+```sql
 config timeframe = 7d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and action_process_image_name = "powershell.exe"
@@ -89,7 +87,7 @@ Data is partitioned by time. A smaller timeframe means fewer partitions are read
 * Avoid running exploratory queries over a default 24-hour or longer window when a shorter window answers the question.
 * Expand the timeframe only after you validate the query logic on a small window.
 
-```programlisting
+```sql
 config timeframe = 30m
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS
@@ -109,7 +107,7 @@ This is the single most effective optimization. Storage is columnar, so fields t
 
 The following query returns Windows logon events (event ID 4624) and reads only five fields:
 
-```programlisting
+```sql
 dataset = xdr_data
 | fields event_type, event_sub_type, agent_hostname, action_evtlog_event_id, action_evtlog_data_fields
 | filter action_evtlog_event_id = 4624
@@ -117,15 +115,13 @@ dataset = xdr_data
 
 Exclude known fields during exploration:
 
-```programlisting
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
 | fields - _raw_log, _vendor
 ```
 
 {% hint style="info" %}
-### Note
-
 If you omit the `fields` stage, dataset queries return all system fields, and Cortex Data Model queries return the `xdm_core` fields.
 {% endhint %}
 
@@ -136,7 +132,7 @@ In addition to time partitioning, the `xdr_data` dataset is clustered on `event_
 * Always filter `xdr_data` on `event_type` when you know the event category.
 * When you investigate specific endpoints, filter on `agent_id`.
 
-```programlisting
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and agent_id in ("<agent_id_1>", "<agent_id_2>")
@@ -161,7 +157,7 @@ For speed-sensitive queries, such as widgets, query `xdr_data` directly with an 
 
 Instead of `preset = authentication_story`, use:
 
-```programlisting
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.STORY
 | fields event_type, dfe_labels, event_id, actor_process_image_name, action_local_ip, action_remote_ip, action_remote_port, os_actor_effective_username, agent_hostname
@@ -178,7 +174,7 @@ The `search` stage performs free-text searches across one or more datasets. It's
 
 When you use `datamodel`, specify the datasets mapped to the Cortex Data Model that you want to query. Cortex Data Model queries search only the specified mapped datasets.
 
-```programlisting
+```sql
 datamodel dataset = microsoft_windows_raw
 | fields *host*
 | limit 100
@@ -202,7 +198,7 @@ Exact matches (`=`, `in`) are less expensive than substring matches (`contains`)
 
 Use `in` and `not in` instead of chaining multiple `or` or `and` conditions. Wildcards are supported in `in` lists for string values.
 
-```programlisting
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
 | filter action_process_image_name in ("powershell.exe", "pwsh.exe", "cmd.exe")
@@ -218,7 +214,7 @@ Empty strings are represented as `""`, and null fields are represented as `null`
 * Exclude null and empty values: `<field> != null and <field> != ""`
 * Include only null or empty values: `<field> = null or <field> = ""`
 
-```programlisting
+```sql
 config timeframe = 90d
 | dataset = endpoints
 | filter endpoint_status in (CONNECTED, DISCONNECTED)
@@ -228,7 +224,7 @@ config timeframe = 90d
 
 #### Set case sensitivity deliberately
 
-Use `config case_sensitive` to control whether string comparisons are case sensitive. Note that JSON field names are always case sensitive.
+Use `config case_sensitive` to control whether string comparisons are case sensitive. JSON field names are always case sensitive, regardless of this setting.
 
 ### Optimize aggregations, joins, and deduplication
 
@@ -243,7 +239,7 @@ A `join` combines the results of two queries and moves data between processing n
 
 **Example**
 
-```programlisting
+```sql
 dataset = playbook_tasks
 | comp count() as task_count by task_playbook_id
 | join type = left (
@@ -259,7 +255,7 @@ Joining a dataset to itself to compare each row with a group statistic duplicate
 
 The following example calculates each user's share of the total CPU time consumed by investigation queries, and a running (Pareto) total, without joining the dataset to itself:
 
-```programlisting
+```sql
 dataset = xql_query_center_history
 | filter xql_query_source = "investigation"
 | comp sum(cpu_compute_time) as total_cpu by issuer
@@ -282,7 +278,7 @@ When your goal is to count unique values, use `comp count_distinct` instead.
 
 **Less efficient**
 
-```programlisting
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
 | dedup agent_hostname
@@ -291,7 +287,7 @@ dataset = xdr_data
 
 **More efficient**
 
-```programlisting
+```sql
 dataset = xdr_data
 | filter event_type = ENUM.PROCESS
 | fields agent_hostname
@@ -318,7 +314,7 @@ Use `arraycreate`, `arrayfilter`, and `array_length` to work with lists of value
 
 The following example returns events that contain at least one tag:
 
-```programlisting
+```sql
 config timeframe = 1d
 | dataset = sample_xql_raw
 | alter tags_count = array_length(string_tags)
@@ -338,7 +334,7 @@ Use `array_any` and `array_all` to test whether any or all elements of an array 
 
 **Less efficient**
 
-```programlisting
+```sql
 dataset = <dataset_name>
 | alter user_name = json_extract_scalar(raw_json, "$.user.name")
 | filter user_name contains "admin"
@@ -346,7 +342,7 @@ dataset = <dataset_name>
 
 **More efficient**
 
-```programlisting
+```sql
 dataset = <dataset_name>
 | filter raw_json contains "admin"
 | alter user_name = json_extract_scalar(raw_json, "$.user.name")
@@ -380,8 +376,6 @@ For very long time windows, for example longer than 30 days, splitting a single 
 Break down overly complex queries into smaller queries. Use the `target` stage to save intermediate results to a dataset or lookup, and query the saved results in subsequent steps.
 
 {% hint style="info" %}
-### Note
-
 Saving intermediate results with `target` improves readability and can avoid recalculating the same results multiple times, but it doesn't guarantee a performance improvement on its own.
 {% endhint %}
 
@@ -401,14 +395,12 @@ Widgets run their queries every time a dashboard loads or refreshes, and each wi
 * **Don't use the `search` stage.** It isn't supported in widgets.
 
 {% hint style="info" %}
-### Note
-
 XQL queries generated in the **Widget Library** don't appear in the **Query Center**. Their results are used only to build the widget.
 {% endhint %}
 
 **Example: Aggregated column chart**
 
-```programlisting
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS
@@ -423,7 +415,7 @@ config timeframe = 1d
 
 To display results over time, group events into time buckets with the `bin` stage, and then display them with `view`:
 
-```programlisting
+```sql
 dataset = playbook_runs
 | bin _time span = 120m
 | comp latest(playbook_status) as playbook_status by playbook_id, start_date, _time
@@ -444,7 +436,7 @@ Readable queries are easier to review, optimize, and reuse.
 * **Rename fields for clarity.** Use `as` in the `fields` and `comp` stages.
 * **Save reusable queries.** Save queries to the **Query Library**, and use the `call` stage to reuse saved queries in other queries.
 
-```programlisting
+```sql
 // Purpose: Count PowerShell executions per host in the last 7 days
 config timeframe = 7d
 | dataset = xdr_data
@@ -485,7 +477,7 @@ The `xql_query_center_history` dataset contains the execution history of queries
 
 **Example: Find your most expensive queries**
 
-```programlisting
+```sql
 dataset = xql_query_center_history
 | fields query_name, issuer, compute_units, execution_duration_secs, is_xql
 | filter is_xql = true
@@ -498,7 +490,7 @@ dataset = xql_query_center_history
 
 The following query calculates the 99th percentile of compute units and duration in your environment. Use the results as thresholds to identify queries to optimize, and adjust them for your environment.
 
-```programlisting
+```sql
 dataset = xql_query_center_history
 | fields compute_units, is_xql, execution_duration_secs
 | filter is_xql = true
@@ -512,7 +504,7 @@ dataset = xql_query_center_history
 
 You can split the query text into stages to flag common issues. The following example identifies queries that use `dedup` in the first third of the query, where it's rarely necessary, and queries that select fields early:
 
-```programlisting
+```sql
 dataset = xql_query_center_history
 | fields query_name, xql_query, compute_units, execution_duration_secs, is_xql
 | filter is_xql = true
@@ -539,7 +531,7 @@ You can also use the **Troubleshooting Playbooks** dashboard to view playbook an
 
 **Example: Find playbooks with highly variable run times**
 
-```programlisting
+```sql
 dataset = playbook_runs
 | comp latest(_time) as _time, latest(run_time) as run_time, latest(playbook_status) as playbook_status
      by playbook_name, playbook_id, start_date, entity_trigger_type
@@ -569,8 +561,6 @@ The following queries count toward the concurrent query limit:
 Queries run by correlation rules aren't restricted by the query limit, and very short queries don't count toward concurrent queries.
 
 {% hint style="info" %}
-### Tip
-
 If you're blocked, open the **Query Center**, review your **In Progress** queries, and cancel the queries you no longer need. Stagger scheduled queries and avoid opening many heavy dashboards at the same time.
 {% endhint %}
 
@@ -594,7 +584,7 @@ The following example applies the practices in this guide to a query that finds 
 
 The query reads all fields, scans the default timeframe, and uses a substring match on an unclustered field.
 
-```programlisting
+```sql
 dataset = xdr_data
 | filter action_process_image_name contains "powershell"
 ```
@@ -603,7 +593,7 @@ dataset = xdr_data
 
 Filtering on `event_type` and setting a short timeframe reduces the data scanned.
 
-```programlisting
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and action_process_image_name = "powershell.exe"
@@ -613,7 +603,7 @@ config timeframe = 1d
 
 Filtering on `agent_id`, which is also a clustered field, with an `in` list further reduces the data scanned.
 
-```programlisting
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and agent_id in ("<agent_id_1>", "<agent_id_2>")
@@ -624,7 +614,7 @@ config timeframe = 1d
 
 An early `fields` stage reduces the columns read, `comp` returns a small result set, and `limit` bounds the output.
 
-```programlisting
+```sql
 config timeframe = 1d
 | dataset = xdr_data
 | filter event_type = ENUM.PROCESS and agent_id in ("<agent_id_1>", "<agent_id_2>")
@@ -647,7 +637,7 @@ XQL isn't SQL, Splunk SPL, or Microsoft KQL, although it shares some concepts. U
 
 The following example counts completed and waiting playbook runs in a single `comp` stage by aggregating `if()` expressions:
 
-```programlisting
+```sql
 dataset = playbook_runs
 | comp sum(if(playbook_status = "completed", 1, 0)) as completed,
        sum(if(playbook_status = "waiting", 1, 0)) as waiting,

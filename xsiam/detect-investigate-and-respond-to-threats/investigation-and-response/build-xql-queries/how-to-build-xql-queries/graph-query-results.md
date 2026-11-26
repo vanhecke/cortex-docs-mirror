@@ -70,6 +70,6 @@ You can express any chart preferences in XQL. This is helpful when you want to s
 
 4.  (Optional) Create a custom widget.
 
-    To easily track your query results, you can create custom widgets based on the query results. The custom widgets you create can be used in your custom dashboards and reports. For more information, see Create custom XQL widgets.<br>
+    To easily track your query results, you can create custom widgets based on the query results. The custom widgets you create can be used in your custom dashboards and reports. For more information, see [Create custom widgets](../../../monitor-dashboards-and-reports/advanced-configuration/create-custom-widgets).
 
     Select **Save to Widget Library** to pivot to the Widget Library and generate a custom widget based on the query results.

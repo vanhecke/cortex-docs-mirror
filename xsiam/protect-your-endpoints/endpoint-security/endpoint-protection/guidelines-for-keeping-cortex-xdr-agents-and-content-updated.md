@@ -115,7 +115,7 @@ Configure one or more of the settings described in this section to keep your Cor
 
     From the **Action Center** you can also view additional information about the upgrade (right-click the action and select **Additional data**) or cancel the upgrade (right-click the action and select **Cancel Agent Upgrade**).
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><ul><li>Custom dashboards that include upgrade status widgets, and the <strong>All Endpoints</strong> page display upgrade status.</li><li>During the upgrade process, the endpoint operating system might request a reboot. However, you do not have to perform the reboot for the Cortex XDR agent upgrade process to complete it successfully.</li><li>After you upgrade on an endpoint with Cortex XSIAM Device Control rules, you need to reboot the endpoint for the rules to take effect.</li></ul></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><ul><li>Custom dashboards that include upgrade status widgets, and the <strong>All Endpoints</strong> page display upgrade status.</li><li>During the upgrade process, the endpoint operating system might request a reboot. However, you do not have to perform the reboot for the Cortex XDR agent upgrade process to complete successfully.</li><li>After you upgrade on an endpoint with Cortex XSIAM Device Control rules, you need to reboot the endpoint for the rules to take effect.</li></ul></div>
 
 </details>
 

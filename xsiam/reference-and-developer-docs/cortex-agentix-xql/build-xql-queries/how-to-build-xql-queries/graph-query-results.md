@@ -9,19 +9,15 @@ tags:
 To help you better understand your Cortex Query Language (XQL) query results and share your insights with others, Cortex XSIAM enables you to generate graphs and outputs of your query data directly from query results page.
 
 {% hint style="info" %}
-### Tip
-
-Alternatively, you can use the Cortex Agentic Assistant to generate custom graphs and charts using natural language prompts. By simply prompting the agent, it will build and execute the query, returning the visual representation. For more information, see [Use natural language to query and visualize your data](../../../../detect-investigate-and-respond-to-threats/agentic-assistant-chat/use-natural-language-to-query-and-visualize-your-data).
+You can use the Cortex Agentic Assistant to generate custom graphs and charts using natural language prompts. By simply prompting the agent, it will build and execute the query, returning the visual representation. For more information, see [Use natural language to query and visualize your data](../../../../detect-investigate-and-respond-to-threats/agentic-assistant-chat/use-natural-language-to-query-and-visualize-your-data).
 {% endhint %}
 
 1. Select **Investigation & Response** → **Search** → **Query Builder** → **XQL**.
 2.  Run an XQL query.
 
-    Example 93.
-
     Enter the following query:
 
-    ```programlisting
+    ```sql
     dataset = xdr_data 
     | fields action_total_upload, _time 
     | limit 10
@@ -39,7 +35,7 @@ Navigate to **Query Results** → **Chart Editor ()** to manually build and view
 * **Main**
   *   **Graph Type**: Type of graphs and output options available: **Area**, **Bubble**, **Column**, **Funnel**, **Gauge**, **Line**, **Map**, **Pie**, **Scatter**, **Single Value**, or **Word Cloud**.
 
-      <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4>Note</h4><p>To display the result of as a time duration, choose the graph type <strong>Single Value</strong> and enable <strong>Show as Time</strong>. You can then select the <strong>Time Unit</strong> (millisecond, second, minute, or hour) and the <strong>Display format</strong>.</p></div>
+      <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>&#x3C;</p><p>To display the result of as a time duration, choose the graph type <strong>Single Value</strong> and enable <strong>Show as Time</strong>. You can then select the <strong>Time Unit</strong> (millisecond, second, minute, or hour) and the <strong>Display format</strong>.</p></div>
   * **Subtype** and **Layout**: Depending on the selected type of graph, choose from the available display options.
   * **Header**: Title your graph.
   * **Show Callouts**: Display numeric values on the graph.
@@ -62,7 +58,7 @@ You can express any chart preferences in XQL. This is helpful when you want to s
 *   Define the following query:\
     Example<br>
 
-    ```
+    ```sql
     dataset = xdr_data 
     | view graph type = column header = "Test 1" xaxis = _time yaxis = action_total_upload series = _vendor
     ```
@@ -72,6 +68,6 @@ You can express any chart preferences in XQL. This is helpful when you want to s
 
 4.  (Optional) Create a custom widget.
 
-    To easily track your query results, you can create custom widgets based on the query results. The custom widgets you create can be used in your custom dashboards and reports. For more information, see Create custom XQL widgets.<br>
+    To easily track your query results, you can create custom widgets based on the query results. The custom widgets you create can be used in your custom dashboards and reports. For more information, see [Create custom widgets](../../../../detect-investigate-and-respond-to-threats/monitor-dashboards-and-reports/advanced-configuration/create-custom-widgets).
 
     Select **Save to Widget Library** to pivot to the Widget Library and generate a custom widget based on the query results.

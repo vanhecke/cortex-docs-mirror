@@ -14,19 +14,17 @@ Review the following topics:
 The results of a Cortex Query Language (XQL) query are displayed in the **Query Results** tab. The results of queries are retained for 72 hours and then purged. To see the results, right click the query and select **Show results.**
 
 {% hint style="info" %}
-### Note
-
 It's also possible to graph the results displayed. For more information, see [Graph query results](graph-query-results).
 {% endhint %}
 
-**Real-time query results**
+## Real-time query results\*\*
 
 Cortex XSIAM displays partial results for queries run in the Query Builder as they are received, subject to the limitations below. In a long-running query, viewing the initial findings enables you to refine, validate, or stop the query.
 
 The partial results are displayed only in the **Table** tab. The results are added to the table as they are received in real time. The incremental query results aren't ordered, so they may not be in sequence.
 
 {% hint style="info" %}
-### Limitations
+## Query result limitations
 
 * Real-time query results are available only in the Query Builder and in free text query.
 * Real-time results are displayed only for queries run on hot datasets.
@@ -40,8 +38,6 @@ The partial results are displayed only in the **Table** tab. The results are add
 {% endhint %}
 
 {% hint style="info" %}
-### Note
-
 Results are received incrementally for the first 100K records, or up to 100MB worth of records, whichever comes first. After that, the next update is when the query has finished running completely.
 {% endhint %}
 

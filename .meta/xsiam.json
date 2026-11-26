@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2352,
+  "page_count": 2357,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -13195,7 +13195,38 @@
                   "title": "Datasets and presets",
                   "path": "reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/datasets-and-presets",
                   "type": "document",
-                  "children": []
+                  "children": [
+                    {
+                      "title": "System datasets",
+                      "path": "reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/datasets-and-presets/system-datasets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdr_data and its subsets",
+                      "path": "reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/datasets-and-presets/xdr-data-and-its-subsets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Integration datasets",
+                      "path": "reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/datasets-and-presets/integration-datasets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Datasets named by vendor and product",
+                      "path": "reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/datasets-and-presets/datasets-named-by-vendor-and-product",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Forensics datasets",
+                      "path": "reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/datasets-and-presets/forensics-datasets",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
                 },
                 {
                   "title": "About examples",

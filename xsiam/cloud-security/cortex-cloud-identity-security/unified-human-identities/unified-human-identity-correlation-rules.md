@@ -14,8 +14,12 @@ Each rule also has a correlation method, which defines what counts as a match: a
 
 There are two types of rule:
 
-* **System rules** are provided by Cortex and correlate identities by email address. You can enable, disable, and reorder them, but you can't edit or delete them.
+* **System rules** are provided by Cortex and correlate identities by email address. You can enable, disable, and reorder them, but you can't edit or delete them. Default system rules correlate identities by email address, as explained below.
 * **Custom rules** are rules that you create. Use them when your organization links identities by something other than email, such as a username convention or a directory naming pattern.
+
+### Default system rules
+
+Cortex default system rules correlate two identities by email address when the username (the part before the `@`) is exactly the same and the email domains share the same base domain. Upper and lower case, extra spaces, and any subdomains in front of the base domain are ignored. For example, `jdoe@example.com`, `jdoe@test.example.com`, and `jdoe@staging.eu.example.com` are all treated as the same identity, because each has the username `jdoe` and the base domain `example.com`.
 
 ### How Cortex builds Unified Human Identities
 
