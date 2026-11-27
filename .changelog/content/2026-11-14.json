@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-14",
+  "source": "content",
+  "sha": "465ee76fb9006b85fc742f1f6bbb5735bfa0b049",
+  "headline": "A quiet day: no packs moved in the content repository",
+  "summary_md": "- No packs changed and no upstream commits were attributed to this day.\n- The export's run marker is present, so this is a genuinely quiet day rather than a sync that never landed.\n- Nothing here needs a reader's attention.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
