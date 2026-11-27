@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-15",
+  "source": "content",
+  "sha": "d19749395a4063984562ce4658ae10670eebbfad",
+  "headline": "Panorays Axis MCP arrives as a new pack; HashiCorp Terraform gains a modeling rule",
+  "summary_md": "- **PanoraysMCP** is a brand-new pack: 662 insertions, no deletions, adding the Panorays Axis MCP integration.\n- **HashiCorpTerraform** gained a modeling rule (CRTX-189626) — new normalization for Terraform data.\n- Two integrations were hardened: **PAN-OS EDL Management** now escapes remote command arguments, and **Simple API Proxy** tightened request target validation.\n- **CommonScripts** carried one support-ticket fix to xlsx hyperlink extraction.\n- Five packs, five upstream commits — a small day where four of the five changes are substantive.",
+  "highlights": [
+    {
+      "title": "New pack: Panorays Axis MCP integration",
+      "detail": "662 insertions with no deletions (#46578), the largest change on the day and the only new pack.",
+      "paths": ["Packs/PanoraysMCP"]
+    },
+    {
+      "title": "HashiCorp Terraform modeling rule added",
+      "detail": "CRTX-189626 adds 115 lines against 2 deletions, so Terraform data now has normalization shipped with the pack.",
+      "paths": ["Packs/HashiCorpTerraform"]
+    },
+    {
+      "title": "PAN-OS EDL Management escapes remote command arguments",
+      "detail": "CIAC-18997 reworks 135 lines so arguments passed to remote commands are escaped rather than interpolated raw.",
+      "paths": ["Packs/PaloAltoNetworks_PAN_OS_EDL_Management"]
+    },
+    {
+      "title": "Simple API Proxy hardens request target validation",
+      "detail": "#46575 adds 256 lines validating where a proxied request may be sent.",
+      "paths": ["Packs/SimpleAPIProxy"]
+    }
+  ],
+  "items": {
+    "Packs/PanoraysMCP": "New pack adding the Panorays Axis MCP integration (#46578); 662 insertions, no deletions.",
+    "Packs/HashiCorpTerraform": "Adds a HashiCorp Terraform modeling rule (CRTX-189626).",
+    "Packs/PaloAltoNetworks_PAN_OS_EDL_Management": "Remote command arguments are now escaped (CIAC-18997).",
+    "Packs/SimpleAPIProxy": "Request target validation hardened (#46575).",
+    "Packs/CommonScripts": "ExtractHyperlinksFromOfficeFiles now skips xlsx internal links that have no target (XSUP-81071)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
