@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-26",
+  "sha": "472355df572f32eb00d0eaa520bb900d52cca3a7",
+  "committed_at": "2026-11-26T22:49:57+02:00",
+  "packs": [
+    {
+      "name": "AccentureCTI_Feed",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "ApiModules",
+      "insertions": 98,
+      "deletions": 7
+    },
+    {
+      "name": "Azure",
+      "insertions": 114,
+      "deletions": 22
+    },
+    {
+      "name": "BitSight",
+      "insertions": 196,
+      "deletions": 5
+    },
+    {
+      "name": "Core",
+      "insertions": 15,
+      "deletions": 1
+    },
+    {
+      "name": "CortexXDR",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "FeedAWS",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "FeedFastly",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "FeedGCPWhitelist",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "FeedIntel471",
+      "insertions": 11,
+      "deletions": 1
+    },
+    {
+      "name": "FeedJSON",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "FeedMalwareBazaar",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "ctf01",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "iDefense",
+      "insertions": 7,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "9fe412f61ec81140bce5b164bf8b199dbfbf0270",
+      "subject": "Bitsight Release 1.4.1 (#46658) (#46754)"
+    },
+    {
+      "sha": "c3d1310c47e74300e13235f760ccf0cd7acdc951",
+      "subject": "[CoreIRApiModule] Send user/host ID as a string in list-risky-users/hosts (XSUP-81701) (#46731)"
+    },
+    {
+      "sha": "2fa7c4a4e46b5beeea4ae9866dca40c63ab3d10d",
+      "subject": "CRTX-284059_plan_etag (#46517)"
+    },
+    {
+      "sha": "472355df572f32eb00d0eaa520bb900d52cca3a7",
+      "subject": "Fix / CIAC-18586 / JSONFeedApiModule: stop the service field from growing with every duplicate indicator (#46739)"
+    }
+  ]
+}
