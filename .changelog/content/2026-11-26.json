@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-26",
+  "source": "content",
+  "sha": "ecd0059dbefe285b6745c3db642e5ddb82b0c514",
+  "headline": "A JSONFeedApiModule fix stops the service field growing on duplicate indicators; BitSight 1.4.1",
+  "summary_md": "- Two **ApiModules** changes drive the day and explain its long tail: nine packs moved by exactly 7 insertions and 1 deletion each.\n- **JSONFeedApiModule** no longer lets an indicator's service field grow with every duplicate (CIAC-18586) — it affects every pack that ingests a JSON feed.\n- **CoreIRApiModule** now sends user and host IDs as strings in `list-risky-users` and `list-risky-hosts` (XSUP-81701).\n- **BitSight** released 1.4.1, the largest single-pack change at 196 insertions.\n- **Azure** changed 114 lines under CRTX-284059; the commit subject names a plan etag and no integration.",
+  "highlights": [
+    {
+      "title": "JSONFeedApiModule stops the service field growing with every duplicate indicator",
+      "detail": "CIAC-18586 fixes unbounded growth of that field, and is why nine JSON-feed packs bumped on the same day.",
+      "paths": ["Packs/ApiModules", "Packs/FeedJSON"]
+    },
+    {
+      "title": "list-risky-users and list-risky-hosts now send IDs as strings",
+      "detail": "XSUP-81701 changes the user/host ID type in CoreIRApiModule, so Core and CortexXDR bumped alongside it.",
+      "paths": ["Packs/ApiModules", "Packs/Core", "Packs/CortexXDR"]
+    },
+    {
+      "title": "BitSight 1.4.1",
+      "detail": "196 insertions against 5 deletions, the day's biggest pack change; the subject gives the release number only.",
+      "paths": ["Packs/BitSight"]
+    },
+    {
+      "title": "Azure changed under CRTX-284059 (plan etag)",
+      "detail": "114 insertions and 22 deletions; the commit subject is a ticket reference and does not say which integration moved.",
+      "paths": ["Packs/Azure"]
+    }
+  ],
+  "items": {
+    "Packs/ApiModules": "Carries both API-module changes: the JSONFeedApiModule duplicate-indicator fix (CIAC-18586) and the CoreIRApiModule string ID change (XSUP-81701).",
+    "Packs/BitSight": "BitSight release 1.4.1 (#46658) — 196 insertions, 5 deletions.",
+    "Packs/Azure": "114 insertions and 22 deletions under CRTX-284059, referencing a plan etag.",
+    "Packs/Core": "15 insertions following the CoreIRApiModule risky-users/hosts ID change.",
+    "Packs/CortexXDR": "Version bump following the CoreIRApiModule risky-users/hosts ID change.",
+    "Packs/FeedIntel471": "11 insertions, slightly more than the other feed packs' uniform bump.",
+    "Packs/FeedJSON": "Version bump for the JSONFeedApiModule duplicate-indicator fix.",
+    "Packs/AccentureCTI_Feed": "Uniform 7-insertion bump alongside the JSONFeedApiModule fix.",
+    "Packs/FeedAWS": "Uniform 7-insertion bump alongside the JSONFeedApiModule fix.",
+    "Packs/FeedFastly": "Uniform 7-insertion bump alongside the JSONFeedApiModule fix.",
+    "Packs/FeedGCPWhitelist": "Uniform 7-insertion bump alongside the JSONFeedApiModule fix.",
+    "Packs/FeedMalwareBazaar": "Uniform 7-insertion bump alongside the JSONFeedApiModule fix.",
+    "Packs/iDefense": "Uniform 7-insertion bump alongside the JSONFeedApiModule fix.",
+    "Packs/ctf01": "Uniform 7-insertion bump; no commit subject on the day names this pack."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
