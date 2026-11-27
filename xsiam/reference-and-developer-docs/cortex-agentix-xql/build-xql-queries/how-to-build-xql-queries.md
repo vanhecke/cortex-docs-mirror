@@ -42,7 +42,7 @@ For more information on the XDM Schema, specifically the fields, fieldsets, fiel
 
 The basic syntax structure for querying the Cortex Data Model (XDM) is either:
 
-```programlisting
+```sql
 datamodel dataset in (<dataset_name>,...) …
     | <STAGE> ...
     | <STAGE> ...
@@ -51,7 +51,7 @@ datamodel dataset in (<dataset_name>,...) …
 
 or
 
-```programlisting
+```sql
 datamodel dataset = <dataset_name> …
     | <STAGE> ...
     | <STAGE> ...
@@ -82,7 +82,7 @@ In a dataset query, unless otherwise specified, the query runs against the `xdr_
 
 The basic syntax structure for querying datasets that are not mapped to the XDM is:
 
-```programlisting
+```sql
 dataset = <dataset name> 
     | <stage1> ...
     | <stage2> ... 
@@ -91,7 +91,7 @@ dataset = <dataset name>
 
 or
 
-```programlisting
+```sql
 dataset in (<dataset name>)
     | <stage1> ...
     | <stage2> ...
@@ -102,14 +102,14 @@ You can specify a dataset using one of the following formats, which is based on 
 
 *   Hot Storage queries use the format `dataset = <dataset name>`. This is the default option.
 
-    Example 88.
+    Example
 
-    ```programlisting
+    ```sql
     dataset = xdr_data
     ```
 *   Cold Storage queries use the format `cold_dataset = <dataset name>`.
 
-    ```programlisting
+    ```sql
     cold_dataset = xdr_data
     ```
 

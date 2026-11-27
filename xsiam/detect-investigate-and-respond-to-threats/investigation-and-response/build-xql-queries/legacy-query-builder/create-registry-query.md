@@ -25,7 +25,7 @@ Some examples of a registry query you can run include:
 
        *   **KEY NAME**: Registry key name.
 
-           <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>Ensure the <strong>KEY NAME</strong> is entered as a real registry key name, and not as a symbolic link. Otherwise, the query will not retrieve results.</p><p>Example 96.</p><p>Instead of <code>HKEY_LOCAL_MACHINE\System\CurrentControlSet</code>, which is a symbolic link, use <code>KEY_LOCAL_MACHINE\System\ControlSet001</code>.</p><p>Example 97.</p><p>Instead of <code>HKEY_CURRENT_USER</code>, use <code>HKEY_USERS&#x26;#x3C;SID></code>, where SID is either a SID of the current user or an asterisk (<code>*</code>) to represent any SID.</p></div>
+           <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>Ensure the <strong>KEY NAME</strong> is entered as a real registry key name, and not as a symbolic link. Otherwise, the query will not retrieve results.</p><p>Example</p><p>Instead of <code>HKEY_LOCAL_MACHINE\System\CurrentControlSet</code>, which is a symbolic link, use <code>KEY_LOCAL_MACHINE\System\ControlSet001</code>.</p><p>Example</p><p>Instead of <code>HKEY_CURRENT_USER</code>, use <code>HKEY_USERS&#x26;#x3C;SID></code>, where SID is either a SID of the current user or an asterisk (<code>*</code>) to represent any SID.</p></div>
        * **DATA**: Registry key data value.
        * **KEY PREVIOUS NAME**: Name of the registry key before modification.
        * **VALUE NAME**: Registry value name.

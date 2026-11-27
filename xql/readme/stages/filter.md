@@ -30,7 +30,7 @@ The `filter` stage returns a subset of the original dataset containing only the 
 * The `filter` stage supports various operators to express diverse filtering conditions, including comparison operators (`=`, `!=`, `<`, `<=`, `>`, `>=`), boolean operators (`and`, `or`, `not`), and string/range operators (`in`, `not in`, `contains`, `~=`, `!~=`, `incidr`, `incidr6`).
 * Parentheses `()` can be used to explicitly define the order of evaluation for logical conditions.
 * Filters can check for the presence or absence of values using `null` or empty string `""`.
-* XQL treats string values differently based on whether single (`"`) or triple (`"""`) double quotes are used. Single double quotes treat the string literally (where `*` matches any sequence), while triple double quotes enable regex-style pattern matching and escape sequence interpretation.
+* XQL treats string values differently based on whether single (`"`) or triple (`"""`) double quotes are used. In both forms, `*` is an XQL wildcard that matches any sequence of characters. Escape sequences such as `\t` are processed only in triple double quotes; in single double quotes, a backslash is a plain character. The quote style doesn't enable regular expression matching. For that, use the `~=` operator.
 * You can employ subqueries within the `filter` stage, particularly with the `in` or `not in` operators, to define a list of values for comparison derived from another dataset or subset.
 * Functions can be used within filters (for example, `to_number()`, `json_extract_scalar()`) for complex data transformations and evaluations during the filtering process.
 
@@ -529,7 +529,7 @@ config timeframe = 1d
 | fields event_id, event_description
 ```
 
-**Explanation**: Treats the string value literally. Wildcards (`*`) match any sequence of characters. Escape sequences are treated as plain characters.
+**Explanation**: Wildcards (`*`) match any sequence of characters. Escape sequences, such as `\t`, aren't processed and are treated as plain characters.
 
 **Output**:
 
@@ -539,7 +539,7 @@ config timeframe = 1d
 
 ### Example 23: String manipulation - triple quotes
 
-**Goal**: Filter using triple double quotes (`"""text"""`) to enable regex-style pattern matching.
+**Goal**: Filter using triple double quotes (`"""text"""`) so that escape sequences are processed.
 
 **XQL code**:
 
@@ -550,7 +550,7 @@ config timeframe = 1d
 | fields event_id, raw_log_data
 ```
 
-**Explanation**: Enables regex-style pattern matching and escape sequence interpretation. Wildcards (`*`) still act as XQL wildcards.
+**Explanation**: Escape sequences, such as `\t`, are processed. Wildcards (`*`) still act as XQL wildcards.
 
 **Output**:
 

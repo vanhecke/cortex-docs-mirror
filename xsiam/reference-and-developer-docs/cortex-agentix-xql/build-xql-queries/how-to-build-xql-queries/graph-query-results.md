@@ -35,7 +35,7 @@ Navigate to **Query Results** → **Chart Editor ()** to manually build and view
 * **Main**
   *   **Graph Type**: Type of graphs and output options available: **Area**, **Bubble**, **Column**, **Funnel**, **Gauge**, **Line**, **Map**, **Pie**, **Scatter**, **Single Value**, or **Word Cloud**.
 
-      <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>&#x3C;</p><p>To display the result of as a time duration, choose the graph type <strong>Single Value</strong> and enable <strong>Show as Time</strong>. You can then select the <strong>Time Unit</strong> (millisecond, second, minute, or hour) and the <strong>Display format</strong>.</p></div>
+      <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>To display the result as a time duration, choose the graph type <strong>Single Value</strong> and enable <strong>Show as Time</strong>. You can then select the <strong>Time Unit</strong> (millisecond, second, minute, or hour) and the <strong>Display format</strong>.</p></div>
   * **Subtype** and **Layout**: Depending on the selected type of graph, choose from the available display options.
   * **Header**: Title your graph.
   * **Show Callouts**: Display numeric values on the graph.
