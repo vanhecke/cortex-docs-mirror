@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-14",
+  "source": "docs",
+  "sha": "c7200c028851f591a1a705dfd444292fbff99756",
+  "headline": "CSP onboarding reworked: Environment Scanning toggle, a licence prerequisite, and FedRAMP on GCP",
+  "summary_md": "- Cloud onboarding now states a **licence prerequisite**: a Cortex XSIAM Premium licence or a Cloud Posture Security / Cloud Runtime Security add-on, with enough protected-workload capacity for the environment.\n- The onboarding wizard gained an **Environment Scanning** toggle and renamed **Additional Security Capabilities** to **Capability Provisioning**; turning scanning on is one-way.\n- Azure moved the registry, serverless and automation roles from each subscription to the management group, and a new optional cleanup procedure removes the legacy per-subscription roles.\n- AWS organization deployments can now stage rollout with `DeploymentTargetOUs` and `MaxConcurrentPercentage` — and an update resets `DeploymentTargetOUs` to empty.\n- FedRAMP support now names **GCP Assured Workloads** alongside AWS GovCloud and Azure Government.",
+  "highlights": [
+    {
+      "title": "Cloud onboarding now requires a Premium licence or a cloud security add-on",
+      "detail": "A new prerequisite warning says onboarding and scanning cloud environments needs Cortex XSIAM Premium or the Cloud Posture Security or Cloud Runtime Security add-on, and that exceeding the licensed protected-workload count affects the full scan scope.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding"]
+    },
+    {
+      "title": "Environment Scanning is a new wizard setting, and cannot be turned off again",
+      "detail": "Scope modifications and the scanning toggles moved under a new **Environment Scanning** option that can be left off at onboarding; **Additional Security Capabilities** became **Capability Provisioning**, and the scanning toggles only take effect for capabilities that are also provisioned.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/edit-your-onboarded-csp-configuration"
+      ]
+    },
+    {
+      "title": "Azure registry, serverless and automation roles now live at the management group",
+      "detail": "Earlier templates deployed these roles into every subscription through an Azure policy; after deploying the latest template they are redundant, and a new collapsible section supplies the prerequisites and a dry-run bash script to delete the per-subscription role assignments and definitions.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/update-cloud-permissions-after-cortex-release-updates"]
+    },
+    {
+      "title": "AWS organization rollout can be staged by OU — but a template update clears the parameter",
+      "detail": "`DeploymentTargetOUs` limits member-account deployment to listed `ou-` IDs and `MaxConcurrentPercentage` (default 50) controls concurrency; removing an OU deletes the Cortex resources from its accounts, and updating the template resets `DeploymentTargetOUs` to empty, which deploys to every account under the organization root.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/deploy-the-authentication-template-in-aws",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/edit-your-onboarded-csp-configuration"
+      ]
+    },
+    {
+      "title": "FedRAMP deployments now cover GCP",
+      "detail": "\"Supported AWS GovCloud and Azure Government regions\" became \"Supported government cloud regions\" and adds a GCP row for standard GCP regions, for example with Assured Workloads; the federal compliance page lists Assured Workloads as government infrastructure.",
+      "paths": [
+        "xsiam/onboard-cortex-xsiam/deployment-steps/fedramp-overview/limitations-and-supported-regions",
+        "xsiam/onboard-cortex-xsiam/deployment-steps/fedramp-overview/cortex-xsiam-federal-compliance"
+      ]
+    },
+    {
+      "title": "The cloud permissions update page moved, and Azure's service principal flow changed",
+      "detail": "\"Update cloud permissions after Cortex release updates\" left Manage instances for the CSP onboarding section (XSIAM page count 2350 to 2349), and creating the Azure service principal now calls for the **Cloud Application Administrator** Entra ID role rather than Application Administrator, with IaC deployments able to create it from the template.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/update-cloud-permissions-after-cortex-release-updates",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding": "Adds the licence prerequisite for cloud onboarding and scanning, plus the protected-workload capacity warning.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/update-cloud-permissions-after-cortex-release-updates": "Moved here from Manage instances; adds template version info in the instance panel and the optional legacy Azure per-subscription role cleanup.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/manage-instances/update-cloud-permissions-after-cortex-release-updates": "Removed: the page now lives under CSP onboarding, so deep links here break.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure": "Adds Environment Scanning, Capability Provisioning, Secret Security Posture and Correlation, Static IP Access for Azure Functions, and a reworked service principal check.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/edit-your-onboarded-csp-configuration": "New sections for starting scanning after onboarding without it and overriding scanning per account; Azure ARM redeploy now extracts a tar.gz and runs onboard_subscription.sh.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/deploy-the-authentication-template-in-aws": "Documents DeploymentTargetOUs and MaxConcurrentPercentage, and how to expand an organization deployment to more OUs in stages.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/prerequisites-for-onboarding-gcp/required-apis": "New table of what breaks when the Cloud Asset API is off per project: BigQuery and KMS assets vanish, others lose IAM policy enrichment.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions": "The IAM permissions are re-described as asset inventory and account configuration assessment rather than identity and permissions analysis.",
+    "xsiam/onboard-cortex-xsiam/deployment-steps/fedramp-overview/limitations-and-supported-regions": "Adds GCP standard regions, for example with Assured Workloads, to the supported FedRAMP government cloud regions.",
+    "xsiam/onboard-cortex-xsiam/deployment-steps/fedramp-overview/cortex-xsiam-federal-compliance": "Government infrastructure now lists GCP Assured Workloads next to AWS GovCloud and Azure Government.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/onboard-microsoft-azure": "Mirrors the wizard rework: Environment Scanning, Capability Provisioning and the Static IP Access steps.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/manually-connect-a-cloud-instance": "Reworded for the new scanning and capability provisioning terminology.",
+    "xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-classes/code-and-ci-cd-assets/ci-cd-instances-assets": "Editorial pass fixing leftover repository-asset wording, for example \"To access repository assets\" and the pipeline dashboard and table headings.",
+    "xsiam/configure-cortex-xsiam/automations/playbooks/best-practices-for-playbooks": "Image links moved to the GitBook CDN and the three filter best practices gained bold headings.",
+    "xsiam/configure-cortex-xsiam/automations/quick-actions": "Typo fix: Quick Actions reference UAI attributes, not UIA."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
