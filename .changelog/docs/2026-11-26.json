@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-26",
+  "source": "docs",
+  "sha": "fed208991cb9402f1b9c93018b8effd2ea3c8d77",
+  "headline": "XQL quoting docs corrected: triple double quotes never enabled regex matching",
+  "summary_md": "- **Understanding string manipulation in XQL** was rewritten: the quote style never controlled regular-expression matching, and the page now says so explicitly.\n- The `filter` stage reference was corrected to match — in both quote forms `*` is an XQL wildcard; only escape sequences such as `\\t` differ.\n- The hand-written wildcard examples were replaced by a table showing that a wildcard pattern must match the *entire* field value.\n- A new agent hotfix entry covers Cortex XDR agent compatibility with Windows 24H2, 25H2 and 26H2.\n- The rest is editorial: `programlisting` code fences relabelled `sql`, stray \"Example 96.\" numbering dropped, and heading levels fixed.",
+  "highlights": [
+    {
+      "title": "Quote style does not decide whether a string is a regular expression",
+      "detail": "Both pages previously said triple double quotes \"enable regex-style pattern matching\"; they now state that regex matching is performed by specific operators and functions such as `~=` and `regextract`, and that the only difference between the two quote forms is whether backslash escape sequences like `\\t` are processed.",
+      "paths": [
+        "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/understanding-string-manipulation-in-xql",
+        "xql/readme/stages/filter"
+      ]
+    },
+    {
+      "title": "Wildcard patterns must match the whole field value",
+      "detail": "The three worked examples that claimed `\"\"\"*test\"\"\"` returns `adam.test` were replaced by a table comparing `\"test*\"`, `\"*test\"` and `\"*test*\"` against the value `adam.testadam`, where only `\"*test*\"` matches.",
+      "paths": ["xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/understanding-string-manipulation-in-xql"]
+    },
+    {
+      "title": "New hotfix: Cortex XDR agent for Windows 24H2, 25H2 and 26H2",
+      "detail": "Released 22 November 2026 as agent 9.4.0.498, 9.3.0.336, 9.2.1.334 and 9.1-CE 9.1.100.27490.",
+      "paths": ["agent-releases/cortex-xdr-agent-releases/cortex-xdr-hotfix-releases"]
+    },
+    {
+      "title": "Escaping a literal backslash is now documented",
+      "detail": "Triple double quotes need `\\\\` for a literal backslash, and the `alter` example adds that `\"\"\"\\\\test\\\\\"\"\"` is what reproduces the single-quote output.",
+      "paths": ["xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/understanding-string-manipulation-in-xql"]
+    },
+    {
+      "title": "XQL code blocks relabelled from programlisting to sql",
+      "detail": "Both copies of **How to build XQL queries** switched every `programlisting` fence to `sql`, so the datamodel and dataset syntax blocks are now syntax-highlighted.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries",
+        "xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries"
+      ]
+    },
+    {
+      "title": "Review XQL query results: headings fixed, one instruction mangled",
+      "detail": "\"Real-time query results\" lost its trailing `**`, \"Query result limitations\" was demoted to a sub-heading and a \"Note\" heading added — but the Malware Profile right-click step lost its bold formatting to escaped angle brackets, reading `\\<Add \\<path type>>`.",
+      "paths": ["xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results"]
+    }
+  ],
+  "items": {
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/understanding-string-manipulation-in-xql": "Rewritten: the quote style only affects escape sequences, regex is done by operators such as ~=, and wildcard examples became a match table.",
+    "xql/readme/stages/filter": "The filter reference now says * is an XQL wildcard in both quote forms, and that only triple double quotes process escapes like \\t.",
+    "agent-releases/cortex-xdr-agent-releases/cortex-xdr-hotfix-releases": "Adds a 22 November 2026 Windows hotfix for 24H2, 25H2 and 26H2 compatibility: 9.4.0.498, 9.3.0.336, 9.2.1.334, 9.1-CE 9.1.100.27490.",
+    "agent-releases/cortex-xdr-agent-releases/readme": "Markup only: the 9.1 row's release dates moved from a line break to separate paragraphs.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries": "All programlisting code fences relabelled sql; no text changes.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries": "Same sql relabelling, plus the stray \"Example 88.\" caption above the hot storage snippet became \"Example\".",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results": "Heading levels corrected and a Note heading added; the Malware Profile right-click step lost its bold markup.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/graph-query-results": "Typo fix: \"the result of as a time duration\" became \"the result as a time duration\".",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/graph-query-results": "Same typo fix, and the note's broken \"<\" heading placeholder was removed.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/legacy-query-builder/create-registry-query": "Drops the stray \"Example 96.\" numbering from the registry key name warning."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
