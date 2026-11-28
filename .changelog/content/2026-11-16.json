@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-16",
+  "source": "content",
+  "sha": "2f342c036e7bacf7331daa6fde0f4ed6817c7da0",
+  "headline": "An Elasticsearch event collector lands and AWS gains an SSM Parameters integration",
+  "summary_md": "- **Elasticsearch** gained an event collector (XSUP-80017) — a new ingestion path, 125 insertions in that pack.\n- **AWS** added an SSM Parameters integration (#46405), the day's largest single pack change at 554 insertions.\n- **FeedMitreAttackv2** moved 222 lines fixing MITRE indicator widget scripts that were unusable as chart widgets and failing on relative dates (CIAC-19200).\n- Seven packs moved under `[AUD Isolation]` PRs, and **Azure** and **GCP** took a cloud version bump (#46593).\n- The rest of the 46 packs are the 2026-11-15 automated Docker update, uniformly 9 insertions and 2 deletions each.",
+  "highlights": [
+    {
+      "title": "Elasticsearch Event Collector",
+      "detail": "XSUP-80017 adds an event collector to the Elasticsearch pack, which means a new source of ingested logs rather than a change to an existing one.",
+      "paths": ["Packs/Elasticsearch"]
+    },
+    {
+      "title": "AWS SSM Parameters integration added",
+      "detail": "554 insertions against 2 deletions in the AWS pack (#46405) — new commands against AWS Systems Manager Parameter Store.",
+      "paths": ["Packs/AWS"]
+    },
+    {
+      "title": "MITRE indicator widget scripts fixed for chart widgets and relative dates",
+      "detail": "CIAC-19200 rewrites 222 lines in FeedMitreAttackv2; the scripts could not be used as chart widgets and failed on relative date ranges.",
+      "paths": ["Packs/FeedMitreAttackv2"]
+    },
+    {
+      "title": "Seven packs moved under [AUD Isolation]",
+      "detail": "Base, SMB, rasterize, PaloAltoNetworksAIOps, MicrosoftGraphMail, MicrosoftExchangeOnline and AWS-SecurityHub each took an isolation PR dated 2026-11-04 to 2026-11-15.",
+      "paths": ["Packs/Base", "Packs/SMB", "Packs/rasterize", "Packs/AWS-SecurityHub"]
+    },
+    {
+      "title": "Core README rewritten",
+      "detail": "212 insertions and 1 deletion in the Core pack (#46589), documentation only.",
+      "paths": ["Packs/Core"]
+    }
+  ],
+  "items": {
+    "Packs/AWS": "Adds the AWS SSM Parameters integration (#46405) — 554 insertions, the day's biggest pack change.",
+    "Packs/FeedMitreAttackv2": "222 insertions and 27 deletions fixing MITRE indicator widget scripts for chart widgets and relative dates (CIAC-19200).",
+    "Packs/Core": "212 insertions updating the pack README (#46589); no integration or script behaviour changed.",
+    "Packs/Elasticsearch": "125 insertions adding the Elasticsearch Event Collector (XSUP-80017).",
+    "Packs/Base": "29 insertions and 6 deletions from the [AUD Isolation] PR dated 2026-11-04 (#46477).",
+    "Packs/MicrosoftGraphMail": "14 insertions from the [AUD Isolation] PR dated 2026-11-04 (#46608).",
+    "Packs/PcapAnalysis": "14 insertions and 3 deletions; no commit subject on the day names this pack.",
+    "Packs/AWS-SecurityHub": "10 insertions and 3 deletions from the [AUD Isolation] PR dated 2026-11-15 (#46612).",
+    "Packs/CloudflareMCP": "10 insertions and 3 deletions, slightly above the uniform Docker bump.",
+    "Packs/PanoraysMCP": "10 insertions and 3 deletions, slightly above the uniform Docker bump.",
+    "Packs/Azure": "4 insertions and 1 deletion from the cloud version bump (#46593).",
+    "Packs/GCP": "4 insertions and 1 deletion from the cloud version bump (#46593).",
+    "Packs/SMB": "Version bump from the [AUD Isolation] PR dated 2026-11-08 (#46527).",
+    "Packs/rasterize": "Version bump from the [AUD Isolation] PR dated 2026-11-04 (#46475).",
+    "Packs/MicrosoftExchangeOnline": "Version bump from the [AUD Isolation] PR dated 2026-11-04 (#46480)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
