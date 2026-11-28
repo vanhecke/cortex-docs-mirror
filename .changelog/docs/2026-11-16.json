@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-16",
+  "source": "docs",
+  "sha": "a82e09c0b7624c854b166719c1dd40d0582d6739",
+  "headline": "Topic tags land on all 2,564 pages; XQL Query best practices becomes a full performance guide",
+  "summary_md": "- A portal-wide metadata day: every one of the 2,564 mirrored pages gained a `tags:` front-matter block (2,406 of them `cortex-xsiam`, then `data-ingestion`, `cortex-xdr-agent`, `onboarding`). **Only 43 pages changed anything else.**\n- **XQL Query best practices** grew from eight bullets to a ~870-line guide on query cost and speed, with compute-unit figures, a stage-order recommendation, timeout and concurrency limits, and an optimization checklist.\n- The ITDR page **Monitor user risk exposure** was replaced by documentation of the **Identity Security dashboard**, including a new navigation path and a per-widget permissions table.\n- **Alibaba Cloud** onboarding now requires two more RAM permissions; **Azure** BYOA and provider-permission pages were substantially rewritten.\n- The rest is presentation: UI labels bolded, XQL code fences given languages, and the Broker VM notification list flattened out of collapsible blocks.",
+  "highlights": [
+    {
+      "title": "Every page gained topic tags in its front matter",
+      "detail": "A `tags:` block was added to all 2,564 pages — `cortex-xsiam` on 2,406, plus `data-ingestion` (172), `cortex-xdr-agent` (154), `onboarding` (92), `cortex-xdr` (41), `data-retention` (40) and a long tail; two pages carry the misspelled `parsing-and-mappimg`.",
+      "paths": []
+    },
+    {
+      "title": "XQL Query best practices rewritten as a cost-and-performance guide",
+      "detail": "The new page states that querying or thawing roughly 35 GB consumes 1 compute unit, that compute units are charged for XQL public API and cold-storage queries against a free daily quota scaled to licence size, that all queries carry a default 60-minute timeout overridable per query with `config max_runtime_minutes`, that administrators cap concurrent queries per user under Settings → Configurations → General → Query Management (correlation-rule queries are exempt), and that `xql_query_center_history` holds per-query compute units and duration.",
+      "paths": ["xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices"]
+    },
+    {
+      "title": "ITDR risk monitoring is now the Identity Security dashboard",
+      "detail": "The dashboard moved from Dashboards & Reports → Dashboards to **Modules → Identity Security → Overview**, and the page adds the permissions each widget needs (View on Dashboards and Identity Security Runtime to open it; View - Identity Security Dashboard for the overview and risk summary; View - Conditional Access Policy for the Conditional Access widget), notes widgets reload every 10 minutes while the overview widget is calculated once a day, and defines which posture and runtime cases count as identity cases.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/identity-threat-module-itdr/monitor-user-risk-exposure"]
+    },
+    {
+      "title": "Alibaba Cloud onboarding adds two Log Service permissions",
+      "detail": "The provider permission table went from 45 to 47 entries with `log:ListProject` and `log:GetProjectPolicy`; the deployment-planning page dropped its hardcoded \"46 read-only permissions\" count rather than restate a number.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-security-capabilities-and-deployment-planning"
+      ]
+    },
+    {
+      "title": "Azure BYOA page now documents the default path and its trade-offs",
+      "detail": "A new section lists what Cortex XSIAM creates in your tenant when you do not bring your own app registration (app registration and service principal, Graph API permission requests pending admin consent, federated identity credentials, scanner managed identities) and the `Application.ReadWrite.All` permission the Terraform runner then needs, replaced by a side-by-side comparison table; it also states that bringing your own app registration applies only to outpost scanning and not Cloud Scan.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa"]
+    },
+    {
+      "title": "Office 365 collector documents a beta option for all sign-in event types",
+      "detail": "Under Azure AD Authentication Logs, a new **Collect all sign-in event types** option is described as switching collection to a beta Microsoft Graph API — warning of instability and collection latency — in exchange for non-interactive, service principal and managed-identity sign-ins, with the Azure Event Hub collector recommended alongside it.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365"]
+    }
+  ],
+  "items": {
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices": "Replaced by a ~870-line guide covering compute units, stage order, filter and join tuning, widget queries, timeouts and monitoring.",
+    "xsiam/detect-investigate-and-respond-to-threats/identity-threat-module-itdr/monitor-user-risk-exposure": "Rewritten as the Identity Security dashboard: new navigation path, per-widget RBAC table, data-freshness rules and widget descriptions.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions": "Adds `log:ListProject` and `log:GetProjectPolicy` to the required RAM permissions, taking the table from 45 to 47.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa": "Adds what Cortex creates by default, a comparison table, and the limitation that BYOA is outpost-only and cannot be switched after deployment.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365": "Documents the beta **Collect all sign-in event types** option; UI labels throughout are now bolded.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions": "The agentless disk scanning role is restated as read access to compute inventory and disks, and notes its `DataActions` bar assignment at management-group level.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure": "Clarifies the private serverless functions option (`publicNetworkAccess` disabled) and that the Advanced Tools (SCM) site may need its own IP allowance.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-networks-integrations/next-generation-firewall/ingest-data-from-next-generation-firewall": "Expands \"CSP\" to Customer Support Portal, resolving a collision with Cloud Service Provider used elsewhere in the same book.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/supported-operators": "The operator reference is split into Comparison, Boolean, String and range, and Add operator for tagging sections, with SQL-highlighted examples.",
+    "xsiam/configure-cortex-xsiam/data-management/broker-vm/broker-vm-notifications": "The notification catalogue is flattened from collapsible blocks into a single bullet list; the notifications themselves are unchanged.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/json-functions": "Code fences relabelled from `programlisting` to `json` and the case-sensitivity callout changed from an Important hint to a warning.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/understanding-string-manipulation-in-xql": "Code fences relabelled to `sql`, \"backlash\" typos fixed, and a results-table column header corrected.",
+    "xsiam/configure-cortex-xsiam/data-management/broker-vm/manage-broker-vm/increase-broker-vm-storage-allocated-for-data-caching": "Steps re-bolded and the final Save step restored with the Notification Center result it produces.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql": "Section landing page now lists its eight child topics inline.",
+    "xsiam/cloud-security/container-registry-scanning/supported-container-registry-integrations": "Wording-only change to the OpenShift integrated registry note."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
