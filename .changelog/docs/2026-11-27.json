@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-27",
+  "source": "docs",
+  "sha": "1ce9179829f56ba883d6d3cbb678a45a707dd595",
+  "headline": "Azure Event Hub docs rename \"Entra ID Activity logs\" to \"Entra ID Audit logs\"",
+  "summary_md": "- A three-page day, all of it Microsoft data sources.\n- **Azure Event Hub** renames the ingestible log type \"Microsoft Entra ID Activity logs\" to \"Microsoft Entra ID Audit logs\" on both its overview and its ingestion page — the Azure portal navigation and log categories are unchanged.\n- **Microsoft Office 365** drops the paragraph pointing readers at the dedicated email data collector for email logs.",
+  "highlights": [
+    {
+      "title": "Entra ID log type is now called \"Audit logs\" in the Azure Event Hub pages",
+      "detail": "Every occurrence of \"Microsoft Entra ID Activity logs and Microsoft Entra ID Sign-in logs\" became \"Microsoft Entra ID Audit logs and …\", in the supported-log-type tables, the navigation-path table and the Logs Categories table; nothing about the configuration steps themselves changed.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/azure-event-hub",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/azure-event-hub/ingest-logs-from-microsoft-azure-event-hub"
+      ]
+    },
+    {
+      "title": "Office 365 page no longer points at the dedicated email collector",
+      "detail": "The line directing readers to \"Ingest logs and data from Microsoft 365\" for email logs was removed, leaving the page to describe only the Office 365 data collector's Management Activity API and Graph API logs.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/azure-event-hub": "Collection-method table now lists \"Microsoft Entra ID Audit logs\" instead of \"Activity logs\" among the ingestible types.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/azure-event-hub/ingest-logs-from-microsoft-azure-event-hub": "Same Entra ID rename applied across the data-type, navigation-path and log-categories tables.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365": "Removes the cross-reference telling readers to use the dedicated email data collector for Microsoft 365 email logs."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
