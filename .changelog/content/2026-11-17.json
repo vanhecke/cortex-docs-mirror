@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-17",
+  "source": "content",
+  "sha": "4338293ae9378727be7db64d4bb52a313ea470d1",
+  "headline": "A new NVIDIA OpenShell pack, DataminrPulse 2.1.0, and firewall control commands for SentinelOne",
+  "summary_md": "- **NVIDIA OpenShell** arrives as a brand new pack: 2,418 insertions and no deletions (#46497, #46626).\n- **DataminrPulse** released 2.1.0 — 1,440 insertions against 43 deletions (#46344).\n- **SentinelOne** gained firewall control rule commands, 1,089 insertions (#46585).\n- **rasterize** fixed a stale Chrome record left behind after a Chrome crash (XSUP-80780).\n- **DelineaSS** shows 1,396 insertions and 1,396 deletions — pure churn from the docs-and-tests tidy-up (#46583), not a behaviour change.",
+  "highlights": [
+    {
+      "title": "NVIDIA OpenShell pack added",
+      "detail": "2,418 insertions and zero deletions — the pack is new to the content repository as of this day.",
+      "paths": ["Packs/NVIDIA_OpenShell"]
+    },
+    {
+      "title": "DataminrPulse 2.1.0",
+      "detail": "1,440 insertions and 43 deletions (#46344); the subject gives the release number and nothing about its contents.",
+      "paths": ["Packs/DataminrPulse"]
+    },
+    {
+      "title": "SentinelOne gained firewall control rule commands",
+      "detail": "1,089 insertions against a single deletion (#46585) — new commands, so existing playbooks are unaffected.",
+      "paths": ["Packs/SentinelOne"]
+    },
+    {
+      "title": "rasterize no longer keeps a stale Chrome record after a crash",
+      "detail": "XSUP-80780, 122 insertions; this affects every playbook that rasterizes a page or PDF.",
+      "paths": ["Packs/rasterize"]
+    },
+    {
+      "title": "DelineaSS line counts are a reformat, not a rewrite",
+      "detail": "Equal insertions and deletions (1,396 each) under the docs-and-tests improvement PR (#46583); the same holds for Base and IronPort at 12 each.",
+      "paths": ["Packs/DelineaSS", "Packs/Base", "Packs/IronPort"]
+    },
+    {
+      "title": "Two automated Docker updates landed in one day",
+      "detail": "Pipelines dated 2026-11-16 and 2026-11-17 both committed, which is why so many packs show the uniform 9-insertion bump.",
+      "paths": ["Packs/CloudIncidentResponse", "Packs/Microsoft365Defender"]
+    }
+  ],
+  "items": {
+    "Packs/NVIDIA_OpenShell": "New pack, 2,418 insertions and no deletions (#46497, #46626).",
+    "Packs/DataminrPulse": "Release 2.1.0 — 1,440 insertions, 43 deletions (#46344).",
+    "Packs/DelineaSS": "1,396 insertions and 1,396 deletions: a reformat from the docs-and-tests tidy-up (#46583), with no net change.",
+    "Packs/SentinelOne": "Adds firewall control rule commands (#46585) — 1,089 insertions, 1 deletion.",
+    "Packs/rasterize": "122 insertions fixing a stale Chrome record left after a Chrome crash (XSUP-80780).",
+    "Packs/CommunityCommonScripts": "24 insertions and 5 deletions, above the uniform Docker bump.",
+    "Packs/Uptycs": "14 insertions and 7 deletions; no commit subject on the day names this pack.",
+    "Packs/Base": "12 insertions and 12 deletions — reformat only, no net change.",
+    "Packs/IronPort": "12 insertions and 12 deletions — reformat only, no net change.",
+    "Packs/Sepio": "11 insertions and 5 deletions; no commit subject on the day names this pack.",
+    "Packs/PhishLabs": "10 insertions and 4 deletions; no commit subject on the day names this pack.",
+    "Packs/GCP": "6 insertions and 2 deletions fixing a cloudfunctions v1 connectivity_test error (#46622).",
+    "Packs/Tenable_io": "4 insertions fixing a flaky retry test by comparing decompressed gzip bodies (CIAC-19264).",
+    "Packs/MicrosoftExchangeOnPremise": "Version bump from the [AUD Isolation] PR dated 2026-11-04 (#46479).",
+    "Packs/RubrikPolaris": "6 insertions and 6 deletions — reformat only, no net change."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
