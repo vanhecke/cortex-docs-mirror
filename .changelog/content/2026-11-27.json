@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-27",
+  "source": "content",
+  "sha": "2df2324b03e4f606176dc93d30189b2698f862fc",
+  "headline": "Docker image bumps only: a single auto-update commit moves 33 packs",
+  "summary_md": "- One upstream commit on the day: the automated Docker update from the 2026-11-26 GitLab pipeline (#46768).\n- All 33 packs moved for that reason alone — no new integrations, no new commands, no withdrawn content.\n- 28 of them changed by exactly 9 insertions and 2 deletions, the signature of one image reference plus a version bump and release note.\n- The five larger packs are larger only because they pin the image in more than one YAML file; nothing in them changed behaviour.",
+  "highlights": [
+    {
+      "title": "The whole day is one automated Docker image update",
+      "detail": "Pipeline 15205728 succeeded and rolled new base images across 33 packs; there is nothing else in the day to read.",
+      "paths": ["Packs/AnsibleLinux", "Packs/SuspiciousDomainHunting"]
+    }
+  ],
+  "items": {
+    "Packs/SuspiciousDomainHunting": "Largest change at 29 insertions and 6 deletions — several scripts in the pack pin the bumped image.",
+    "Packs/AnsibleLinux": "24 insertions and 5 deletions; the Ansible Linux pack carries more image-pinned YAML than its siblings.",
+    "Packs/SSLCertificates": "19 insertions and 4 deletions from the same Docker bump.",
+    "Packs/CommunityCommonScripts": "14 insertions and 3 deletions from the same Docker bump.",
+    "Packs/DeveloperTools": "14 insertions and 3 deletions from the same Docker bump."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
