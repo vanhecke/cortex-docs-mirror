@@ -1,0 +1,178 @@
+{
+  "date": "2026-11-27",
+  "sha": "f1725de96401df54edcf951c39f2f7c65fc42bee",
+  "committed_at": "2026-11-27T10:55:55+02:00",
+  "packs": [
+    {
+      "name": "AnsibleAlibabaCloud",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleAzure",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleCiscoIOS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleCiscoNXOS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleHetznerCloud",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleKubernetes",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleLinux",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "AnsibleMicrosoftWindows",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleVMware",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CommunityCommonScripts",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "CyberChef",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DeveloperTools",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "GenericSQL",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleKeyManagementService",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleVisionAPI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "IBMResilientSystems",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Lacework",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftECM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OTRS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OnboardingIntegration",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PolySwarm",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PowershellRemoting",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ReversingLabs_A1000",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ReversingLabs_TitaniumScale",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ReversingLabs_Titanium_Cloud",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SSLCertificates",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "Snowflake",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SuspiciousDomainHunting",
+      "insertions": 29,
+      "deletions": 6
+    },
+    {
+      "name": "TAXIIServer",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Tidy",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TrendMicroApex",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "dnstwist",
+      "insertions": 9,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "f1725de96401df54edcf951c39f2f7c65fc42bee",
+      "subject": "Auto Updated Docker PR from 2026-11-26 GitLab Pipeline ID 15205728 [Success] (#46768)"
+    }
+  ]
+}
