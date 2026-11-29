@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-28",
+  "source": "docs",
+  "sha": "6b4ac0bbce1061a377499e56463034523c43815e",
+  "headline": "Autonomous playbooks can now be self-enabled; eight wrong Legacy Query Builder links fixed",
+  "summary_md": "- **Autonomous Playbooks** no longer tells pre-May-2026 tenants to contact Customer Support — they can enable the feature themselves.\n- The **Legacy Query Builder** entity list had eight cross-links pointing at the wrong pages; all are corrected.\n- The whole **Build XQL queries** section was restructured: `<details>` collapsibles became real headings, `programlisting` fences became `sql`, and `Note`/`Tip` labels were dropped from hint boxes.\n- Query library sharing, Query Center and Scheduled Queries reference pages were reworded, losing the \"asterisk marks fields exposed by default\" note.\n- 25 Linux kernel support tables gained module versions for agent content build 2520-44385.",
+  "highlights": [
+    {
+      "title": "Existing tenants can enable autonomous playbooks themselves",
+      "detail": "\"Existing tenants can request access by contacting Customer Support\" is replaced by a pointer to Enable autonomous playbooks, for which you need Account Admin or Instance Administrator.",
+      "paths": ["xsiam/configure-cortex-xsiam/automations/autonomous-playbooks", "xsiam/configure-cortex-xsiam/automations/autonomous-playbooks/enable-autonomous-playbooks"]
+    },
+    {
+      "title": "Eight Legacy Query Builder links were pointing at the wrong page",
+      "detail": "Process linked to create-authentication-query, Event Log to create-network-query, Network Connections to create-process-query and so on; each now links to its own page.",
+      "paths": ["xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/legacy-query-builder"]
+    },
+    {
+      "title": "XQL macros drops its RBAC and cross-stage claims",
+      "detail": "The bullets stating that macros carry the same RBAC/SBAC controls as saved queries and that macros can be used across stages were both removed, and the worked saved-query example now expands one call_macro instead of two.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/xql-macros"]
+    },
+    {
+      "title": "Query Center and Scheduled Queries lose the exposed-by-default note",
+      "detail": "Both reference pages dropped the note that an asterisk marks every field exposed by default, while the asterisks remain in the tables.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/overview-of-the-query-center/query-center-reference-information", "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/manage-scheduled-queries/scheduled-queries-reference-information"]
+    },
+    {
+      "title": "RBAC prerequisites downgraded from warning to note",
+      "detail": "The Query Center and Manage scheduled queries View/Edit permission requirements moved from a warning hint headed \"Prerequisite\" to a plain info hint; the permissions themselves are unchanged.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/overview-of-the-query-center", "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/manage-scheduled-queries"]
+    },
+    {
+      "title": "Query library sharing dialog ends on Close, not Save",
+      "detail": "The share flow now says the users, groups and API keys you add appear under Have Access, and the final step is Click Close.",
+      "paths": ["xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/manage-your-personal-query-library"]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/automations/autonomous-playbooks": "Pre-May-2026 tenants can enable the feature themselves instead of contacting Customer Support.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/legacy-query-builder": "Eight of the eleven entity-type links were cross-wired to other query pages; all corrected.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/xql-macros": "Drops the macro RBAC/SBAC and cross-stage bullets; Related articles now links the macro and query-library pages.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/manage-your-personal-query-library": "Sharing section rewritten into tables; Restricted is now defined as explicit access only, and the dialog closes rather than saves.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/overview-of-the-query-center/query-center-reference-information": "Removes the note that an asterisk marks fields exposed by default; the field table is unchanged.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/manage-scheduled-queries/scheduled-queries-reference-information": "Same note removed, and the field table is no longer behind a collapsible.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/overview-of-the-query-center/edit-and-run-queries-in-query-center": "Five collapsible task sections became headings, so view, run, modify, schedule and cancel are now linkable.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/query-builder-templates/run-a-free-text-query": "The Fields column ordering is now a numbered list; the 90-day free-text limit is unchanged.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/create-xql-query": "Code fences retagged from programlisting to sql and the datamodel dataset=* note inlined as prose.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/query-builder-templates/create-a-query-from-a-template": "Template guidelines and field-naming notes moved from a collapsible into inline hints; the numbered steps are renumbered.",
+    "linux-kernels/ubuntu/x86_64/26": "Adds 7.0.0-44-generic plus aws, gcp, gke and ibm variants at content build 2520-44385.",
+    "linux-kernels/debian/x86_64/13": "Adds 6.12.118+deb13-amd64 and -cloud-amd64 at content build 2520-44385."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
