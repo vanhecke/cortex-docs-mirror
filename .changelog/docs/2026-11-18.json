@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-18",
+  "source": "docs",
+  "sha": "9fd89dedd60c61fc005302af0897e1afa2908903",
+  "headline": "Two book roots renamed to readme, moving all ten Compatibility Matrix pages",
+  "summary_md": "- The **Compatibility Matrix** root page moved from `where-can-i-install-the-cortex-xdr-agent` to `readme`, taking its nine sub-pages with it; the Cortex XDR agent book's `introduction` became `readme` too.\n- Cross-book links were rewritten to match: 44 now point at a `readme/` root segment where they previously named a section.\n- 27 links to end-of-life agent release notes left GitBook for the public `PaloAltoNetworks/cortex-documentation` repository on GitHub.\n- The rest of the 233 files is cosmetic: GitBook re-minted the image assets behind the endpoint protection support matrices, and markdown tables reflowed around the new link lengths.\n- No page was added or removed, and no prose changed — titles in the navigation manifests are untouched.",
+  "highlights": [
+    {
+      "title": "Every Compatibility Matrix URL changed",
+      "detail": "The root and all nine pages beneath it moved from where-can-i-install-the-cortex-xdr-agent to readme as pure renames with identical content, so existing bookmarks and deep links break.",
+      "paths": ["compatibility/readme", "compatibility/readme/endpoint-operating-systems-supported", "compatibility/readme/cloud-platforms-supported-with-cortex-xdr-agent"]
+    },
+    {
+      "title": "The Cortex XDR agent book's Introduction is now readme",
+      "detail": "agent/introduction.md became agent/readme.md with 87% similarity; the navigation title stays \"Introduction\".",
+      "paths": ["agent/readme"]
+    },
+    {
+      "title": "EOL release notes now live on GitHub, not GitBook",
+      "detail": "The past releases archive and the mobile patch release table send 8.9.1, 8.8.1, 8.5.x, 8.3-CE and iOS 9.2.1 and earlier to PaloAltoNetworks/cortex-documentation on the gitbook-release branch.",
+      "paths": ["agent-releases/cortex-xdr-agent-releases/cortex-xdr-agent-past-releases-archive", "agent-releases/cortex-xdr-agent-releases/cortex-xdr-mobile-patch-releases"]
+    },
+    {
+      "title": "The endpoint protection matrices did not actually change",
+      "detail": "Both pages show 86 and 39 changed lines, but all 146 support icons resolve to a single re-minted GitBook asset URL in both versions, so no platform's support was altered.",
+      "paths": ["xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-modules", "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-capabilities"]
+    },
+    {
+      "title": "Links into other books lost their section segment",
+      "detail": "Targets such as get-started/, detect-investigate-and-respond-to-threats/ and get-started-with-kubernetes-security/ were all replaced by readme/, suggesting the same root collapse was applied across the portal.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "compatibility/readme": "Renamed from where-can-i-install-the-cortex-xdr-agent; content byte-identical.",
+    "compatibility/readme/endpoint-operating-systems-supported": "Renamed with the book root; the Windows, Mac and Linux pages moved under it unchanged.",
+    "compatibility/readme/kubernetes-platforms-supported": "Renamed with the book root; content byte-identical.",
+    "compatibility/readme/virtual-applications-supported": "Renamed with the book root; content byte-identical.",
+    "compatibility/readme/mobile-operating-systems-supported-with-cortex-xdr": "Renamed with the book root; content byte-identical.",
+    "agent/readme": "Renamed from agent/introduction; the only agent book page whose path moved.",
+    "agent-releases/cortex-xdr-agent-releases/cortex-xdr-agent-past-releases-archive": "Archive table relinked: EOL versions go to GitHub, live spaces keep GitBook with a readme root. 9.0.1 is still a broken reference.",
+    "agent-releases/cortex-xdr-agent-releases/cortex-xdr-mobile-patch-releases": "iOS 9.2.1 and older now link to the GitHub docs repo; release dates and descriptions unchanged.",
+    "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/endpoint-protection-modules": "Largest diff of the day at 86 lines, entirely a GitBook support-icon asset URL swap.",
+    "agent/cortex-xdr-agent-for-windows/cortex-xdr-agent-for-windows-requirements": "Requirements table reflowed only; processor, RAM, disk, .NET and localization values are unchanged.",
+    ".meta/compatibility": "Navigation manifest repathed to the readme root for all ten pages; every title is unchanged.",
+    ".meta/agent": "Navigation manifest repoints the Introduction entry at readme."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
