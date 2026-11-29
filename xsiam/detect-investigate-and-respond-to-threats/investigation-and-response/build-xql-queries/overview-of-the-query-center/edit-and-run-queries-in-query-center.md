@@ -11,14 +11,10 @@ From the **Query Center** in Cortex XSIAM you can take action on the **Completed
 Right-click a query to see the available options, where some of the options differ depending on the type of query you've selected. The pivot (right-click) options described below are some of the ones that may require further explanation.
 
 {% hint style="info" %}
-### Note
-
 If query limits are applied to your tenant, the number of concurrent running queries is limited per user. If query usage is reaching the defined limit, a system message warns you that a high query load is impacting performance. If you exceed the limit, new queries are blocked until query usage drops. You can view all active queries under **Query Center** → **Active Queries**, and cancel queries to reduce the load.
 {% endhint %}
 
-<details>
-
-<summary>View the results of a query</summary>
+## View the results of a query
 
 You can view the original results of an XQL query when it was originally run in the Query Builder and added to the Query Center.
 
@@ -36,11 +32,7 @@ You can view the original results of an XQL query when it was originally run in 
 
     Right-click a value in the results table to see the options for further investigation.
 
-</details>
-
-<details>
-
-<summary>Run a query</summary>
+## Run a query
 
 You can run a query for a Graph Search query.
 
@@ -56,11 +48,7 @@ You can run a query for a Graph Search query.
 
     On the graph results, you can either hover or select different nodes for further investigation. While in the table results, you can select any cell in the table for further investigation.
 
-</details>
-
-<details>
-
-<summary>Modify a query</summary>
+## Modify a query
 
 After you view the query results of an XQL query or run a Graph Search query as explained in the tasks above, you can change your search parameters to refine the search results or correct a search parameter.
 
@@ -68,15 +56,9 @@ After you view the query results of an XQL query or run a Graph Search query as 
 * For queries created with a Query Builder template, the defined parameters are shown at the top of the **Results** page. Select **Back to edit** to modify the query with the template format or **Continue in XQL** to open the query in XQL.
 * For Graph Search queries, the graph results are displayed. Click anywhere in the Graph Search query interface, where your existing query is defined, to display the complete query, update your query, and rerun the search.
 
-</details>
-
-<details>
-
-<summary>Schedule a query to run</summary>
+## Schedule a query to run
 
 You can schedule an XQL query to run on or before a specific date. Cortex XSIAM creates a new query in the **Query Center**, and when the query completes, it displays a notification in the notification bar.
-
-**How to schedule a query**
 
 1. Select **Investigation & Response** → **Search** → **Query Center** → **Query History**.
 2. Right-click anywhere in the query and then select **Schedule**.
@@ -90,31 +72,19 @@ You can schedule an XQL query to run on or before a specific date. Cortex XSIAM 
 
     You can also make changes to the query, edit the frequency, view when the query will next run, or disable the query. For more information, see [Manage scheduled queries](../manage-scheduled-queries).
 
-</details>
-
-<details>
-
-<summary>Cancel a query</summary>
+## Cancel a query
 
 {% hint style="info" %}
-### Note
-
 You can cancel your own queries. To cancel queries run by other users, you must have **View/Edit** permissions for **Configurations** → **Query Management**. By default, Instance administrators have **View/Edit** permission.
 {% endhint %}
 
 On the **Active Queries** tab you can cancel one or more **In Progress** queries. You might want to cancel long-running queries, or cancel queries to reduce tenant consumption. If query limits are applied to your tenant and you exceed the defined limit of concurrent running queries, new queries are blocked until the number of active queries falls below the threshold. Canceling active queries allows you to unblock and run new queries.
 
-**How to cancel a query**
-
 1. Select **Investigation & Response** → **Search** → **Query Center** → **Active Queries**.
 2. Select one or more queries and click **Cancel Selected Queries**.
 
 {% hint style="info" %}
-### Note
-
 * Cancelled queries show a Canceled status. You can see details of all canceled queries in the Query History tab.
 * You cannot cancel correlation rule queries.
 * If you cancel a scheduled query, only the current query is cancelled. Future recurrences of the scheduled query are not affected.
 {% endhint %}
-
-</details>

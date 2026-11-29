@@ -6,9 +6,7 @@ tags:
 
 # XQL macros
 
-XQL macros are reusable XQL code snippets stored in the Macro Library that enable modular query design. Unlike full saved queries which are complete and executable queries, macros are code fragments designed to be inserted into other queries at specific points in the pipeline. The macro pre-processor resolves all macro calls by performing text substitution before the query is compiled and executed.
-
-A query is a complete piece of code that you wrote for a specific dataset which is kept in the library for future use. A macro is a series of functions or queries that are dataset-agnostic, and can be used instead of writing out a long query. Macros are used to simplify complex queries by breaking them down into smaller, reusable components.
+XQL macros are reusable XQL code snippets stored in the Macro Library that enable modular query design. Unlike full saved queries, which are complete, executable queries written for a specific dataset, macros are dataset-agnostic code fragments designed to be inserted into other queries at specific points in the pipeline. Macros simplify complex queries by breaking them down into smaller, reusable components. The macro pre-processor resolves all macro calls by performing text substitution before the query is compiled and executed.
 
 ## Syntax
 
@@ -50,9 +48,7 @@ The macro resolution process follows these steps:
 * A macro definition **cannot** begin with a `dataset` or `datamodel` statement. Macros are code fragments, not complete queries.
 * There's no syntax validation for macros, so be careful when you build them.
 * Macros are available in one-time queries, scheduled queries, widgets, dashboards, reports, and scheduled correlations.
-* Macros are managed through the Macro Library with the same RBAC/SBAC access controls as saved queries.
 * The Query History, Active Queries and Scheduled Queries views display the original query text with `call_macro` statements. The Query Builder displays the fully expanded (substituted) query.
-* You can use macros across stages.
 * You can use APIs to run a query that includes a macro, which will be expanded in runtime.
 
 ## Macros vs. saved queries
@@ -192,9 +188,8 @@ Assume a saved query named `daily_threat_report` contains:
 
 ```sql
 dataset = xdr_data
-| filter event_type = ENUM.EVENT_TYPE.NETWORK
+| filter event_type = ENUM.EVENT_TYPE.NETWORK and action_country != "US"
 | call_macro "classify_severity" field=action_severity
-| call_macro "network_filter"
 | comp count() as threat_count by severity_label, action_country
 | sort desc threat_count
 ```
@@ -205,7 +200,7 @@ dataset = xdr_data
 call "daily_threat_report"
 ```
 
-**Explanation**: The `call` stage executes the saved query. During execution, the pre-processor expands both `call_macro` statements within the saved query before compilation.
+**Explanation**: The `call` stage executes the saved query. During execution, the pre-processor expands the `call_macro` statement within the saved query before compilation.
 
 **Output**:
 
@@ -217,4 +212,6 @@ call "daily_threat_report"
 
 ## Related articles
 
-* **Stages**: The `call` stage, the `filter` stage, the `alter` stage, the `fields` stage
+* [Manage your macros](manage-your-macros)
+* [Manage your personal query library](manage-your-personal-query-library)
+* Stages used on this page: [`call`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/stages/call), [`filter`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/stages/filter), [`alter`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/stages/alter), [`fields`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/stages/fields)

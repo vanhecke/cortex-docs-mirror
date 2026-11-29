@@ -6,9 +6,7 @@ tags:
 
 # Overview of the Query Center
 
-{% hint style="warning" %}
-#### Prerequisite
-
+{% hint style="info" %}
 Query Center requires **View/Edit** RBAC permissions for **Query Center** (under **Investigation & Response** → **Search**).
 {% endhint %}
 
@@ -22,9 +20,7 @@ The **Query Center** displays information about all queries that were run on the
     View and manage all queries that are currently **In Progress** on the tenant. You can view details about a running query, including the user who ran the query, the context from which it ran, the source of the query, and the amount of time that the query has been running. From this tab you can also cancel active queries.
 
 {% hint style="info" %}
-### Note
-
-* Very short queries might not be listed.
-* You cannot cancel correlation queries.
-* The default retention period for historic queries is aligned with issue retention.
+- Very short queries might not be listed.
+- You cannot cancel correlation queries.
+- The default retention period for historic queries is aligned with issue retention.
 {% endhint %}
