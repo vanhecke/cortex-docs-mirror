@@ -1,0 +1,622 @@
+{
+  "date": "2026-11-28",
+  "sha": "a2463badd878362914274a1f93e51dd73c9e0012",
+  "committed_at": "2026-11-28T21:33:47+02:00",
+  "packs": [
+    {
+      "name": "ANYRUN",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "AWS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-AccessAnalyzer",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-Athena",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-CloudTrail",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-EKS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-GuardDuty",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "AWS-IAM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-IAMIdentityCenter",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-Organizations",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-Route53",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-S3",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-SNS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-SNS-Listener",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-SecurityHub",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "AWS-SecurityLake",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS_SystemManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS_WAF",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AbnormalSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Armorblox",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AtlassianCloudMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Aws-SecretsManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "BreachRx",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CarbonBlackDefense",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CiscoETDConnector",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Code42",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CommunityElasticSearch",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CommvaultSecurityIQ",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Core",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "CortexAttackSurfaceManagement",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CortexDataLake",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CortexExposureManagement",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Cribl",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CyCognito",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Cyberint",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Cybersixgill-ActionableAlerts",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Cybersixgill-DVE",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "DSPM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DatadogCloudSIEM",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "DeHashed",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Devo",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DomainTools_Iris",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DuoAdminApi",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "EDL",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Elasticsearch",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Exterro",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedCyCognito",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedCyjax",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedDomainTools",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ForcepointSecurityManagementCenter",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GCP-IAM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GLIMPS_Detect",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GLPI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GSuiteAdmin",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GSuiteSecurityAlertCenter",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GenericAPIEventCollector",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GenericMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GenericWebhook",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GitHubMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GitLab",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCalendar",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleChronicleBackstory",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "GoogleCloudLogging",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCloudSCC",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleDrive",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleDriveStandardConnector",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleGemini",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GooglePubSub",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleSheets",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GroupIB_DigitalRiskProtection",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GroupIB_ThreatIntelligenceAttribution",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "Halcyon",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "HashiCorp-Vault",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "HelloWorld",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "IBMStorageScale",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Illumio",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "JoeSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Kafka",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "KeeperSecretsManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "KeeperSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Koi",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "LookoutMobileEndpointSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MagnetForensics",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "McAfee-TIE",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MenloSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnline",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "NetskopeV2",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "NodeZeroMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OPNSense",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OPSWAT-MetaDefender-Aether",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OctoxLabs",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Okta",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OracleCloudInfrastructure",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PaloAltoNetworks_DeviceSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PanoraysMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PcapAnalysis",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "PhishingURL",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "ProofpointCloudThreatResponse",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "RubrikPolaris",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SecurityIntelligenceServicesFeed",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SecurityScorecard",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ServiceNowMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Sigma",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "Sixgill-Darkfeed",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "SocFrameworkManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Syslog",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TAXIIServer",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TaniumThreatResponse",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TeamCymru",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TrendMicroVisionOne",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TypeSafeJev",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Uptycs",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "VMware",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "WebFileRepository",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Whois",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "WindowsForensics",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Zoom",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "iManageThreatManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "iZOOlogic",
+      "insertions": 9,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "e5f2391e438bf4a1885b7bd3d23465552348531a",
+      "subject": "Auto Updated Docker PR from 2026-11-25 GitLab Pipeline ID 15114825 [Success] (#46745)"
+    },
+    {
+      "sha": "a2463badd878362914274a1f93e51dd73c9e0012",
+      "subject": "Auto Updated Docker PR from 2026-11-26 GitLab Pipeline ID 15163091 [Success] (#46755)"
+    }
+  ]
+}
