@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-28",
+  "source": "content",
+  "sha": "16741512f0d144e93052d5f1ce8d644bd9579c04",
+  "headline": "Docker image bumps only: two auto-update commits move 121 packs",
+  "summary_md": "- Both upstream commits on the day are automated Docker updates, from the 2026-11-25 (#46745) and 2026-11-26 (#46755) GitLab pipelines.\n- All 121 packs moved for that reason alone — no new integrations, no new commands, no withdrawn content.\n- 105 of them changed by exactly 9 insertions and 2 deletions, the signature of one image reference plus a version bump and release note.\n- The 16 larger packs are larger only because they pin the image in more than one YAML file; nothing in them changed behaviour.",
+  "highlights": [
+    {
+      "title": "The whole day is two automated Docker image updates",
+      "detail": "Pipelines 15114825 and 15163091 both succeeded and rolled new base images across 121 packs; there is nothing else in the day to read.",
+      "paths": [
+        "Packs/GoogleChronicleBackstory",
+        "Packs/Core"
+      ]
+    },
+    {
+      "title": "Breadth is unusual, depth is not",
+      "detail": "121 packs is several times a normal content day, but the per-pack churn is uniform and mechanical — the count reflects how many packs share the bumped images.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "Packs/GoogleChronicleBackstory": "Largest change at 24 insertions and 5 deletions — several integrations in the pack pin the bumped image.",
+    "Packs/Core": "19 insertions and 4 deletions; the Core pack carries more image-pinned YAML than most.",
+    "Packs/PcapAnalysis": "19 insertions and 4 deletions from the same Docker bumps.",
+    "Packs/Sigma": "19 insertions and 4 deletions from the same Docker bumps.",
+    "Packs/MicrosoftExchangeOnline": "17 insertions and 3 deletions from the same Docker bumps.",
+    "Packs/Zoom": "17 insertions and 3 deletions from the same Docker bumps."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
