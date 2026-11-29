@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-18",
+  "source": "content",
+  "sha": "5b1a10ddcba5ae852f73d7da5ce1e41819520993",
+  "headline": "NVIDIA OpenShell modeling rule added and reverted the same day; Forcepoint argument validation hardened",
+  "summary_md": "- A quiet day of seven packs and no Docker auto-update, so every change is a deliberate one.\n- The NVIDIA OpenShell modeling rule (#46579) landed and was reverted (#46655) within the same day, netting out at 310 insertions against 310 deletions.\n- Forcepoint is the day's real addition: tighter value-argument validation in `FPSetRule` and `FPDelete`.\n- A Pydantic V2 migration (#46586) accounts for the small, near-symmetric churn in Cribl, DeHashed, HelloWorld and MagnetForensics.",
+  "highlights": [
+    {
+      "title": "NVIDIA OpenShell modeling rule was added and then reverted",
+      "detail": "CRTX-295143 landed the rule and #46655 reverted it the same day; the exactly matching 310/310 line counts are the signature of that round trip, so the pack ends the day where it started.",
+      "paths": [
+        "Packs/NvidiaOpenshell"
+      ]
+    },
+    {
+      "title": "Forcepoint tightens value-argument validation in two commands",
+      "detail": "CRTX-298866 reworks how `FPSetRule` and `FPDelete` validate their value arguments, and is the largest net addition of the day at 215 insertions against 5 deletions.",
+      "paths": [
+        "Packs/Forcepoint"
+      ]
+    },
+    {
+      "title": "FindDuplicateEmailIncidents clarifies its email arguments",
+      "detail": "XSUP-79806 documents the script's email arguments and guards against unexpected values — worth noting for anyone whose phishing playbooks call it.",
+      "paths": [
+        "Packs/Phishing"
+      ]
+    },
+    {
+      "title": "Pydantic V2 migration touches four packs",
+      "detail": "Cribl, DeHashed, HelloWorld and MagnetForensics all show small insert-and-delete pairs from the dependency migration rather than any behaviour change.",
+      "paths": [
+        "Packs/Cribl",
+        "Packs/DeHashed",
+        "Packs/HelloWorld",
+        "Packs/MagnetForensics"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/NvidiaOpenshell": "Modeling rule added by CRTX-295143 and reverted the same day; 310 insertions against 310 deletions.",
+    "Packs/Forcepoint": "215 insertions, 5 deletions — improved value argument validation in FPSetRule and FPDelete (CRTX-298866).",
+    "Packs/Phishing": "123 insertions, 17 deletions — FindDuplicateEmailIncidents clarifies email args and guards against values.",
+    "Packs/HelloWorld": "24 insertions, 18 deletions from the Pydantic V2 migration.",
+    "Packs/Cribl": "20 insertions, 23 deletions from the Pydantic V2 migration — a net reduction.",
+    "Packs/DeHashed": "14 insertions, 11 deletions from the Pydantic V2 migration.",
+    "Packs/MagnetForensics": "10 insertions, 3 deletions from the Pydantic V2 migration."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
