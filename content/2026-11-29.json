@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-29",
+  "sha": "2166d1c64912e97c6a2811f1e2459dfbaa5a1580",
+  "committed_at": "2026-11-29T23:03:38+02:00",
+  "packs": [
+    {
+      "name": "CommonScripts",
+      "insertions": 315,
+      "deletions": 17
+    },
+    {
+      "name": "GreyNoise",
+      "insertions": 18,
+      "deletions": 7
+    },
+    {
+      "name": "JamfProtect",
+      "insertions": 32,
+      "deletions": 3
+    },
+    {
+      "name": "NvidiaOpenshell",
+      "insertions": 5,
+      "deletions": 1
+    },
+    {
+      "name": "O365Messagetrace",
+      "insertions": 138,
+      "deletions": 0
+    },
+    {
+      "name": "PaloAltoNetworks_SecurityAdvisories",
+      "insertions": 9,
+      "deletions": 3
+    },
+    {
+      "name": "Salesforce",
+      "insertions": 37,
+      "deletions": 15
+    },
+    {
+      "name": "SekoiaXDR",
+      "insertions": 135,
+      "deletions": 21
+    },
+    {
+      "name": "rasterize",
+      "insertions": 9,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "d41d653e6e78c66c2f00b6e903004f425b8be3d7",
+      "subject": "[AUD Isolation] GreyNoise - from 2026-11-26 (#46757)"
+    },
+    {
+      "sha": "752603858fd49a414967e968c45d18b46d0179e9",
+      "subject": "[AUD Isolation] rasterize - from 2026-11-23 (#46715)"
+    },
+    {
+      "sha": "3edb91bcae6567cecf9505fc002d4e11a1d3e0b8",
+      "subject": "[CRTX-240999] O365 MessageTrace Modeling Rule (#46702)"
+    },
+    {
+      "sha": "09e8c5da44dc8e7fe853c43119a0d553cae3f147",
+      "subject": "PaloAltoNetworks_SecurityAdvisories: fetch-indicators - use batch size 2000 (#46763)"
+    },
+    {
+      "sha": "1389447f4b1125b90d4591e98ad262c8123fafae",
+      "subject": "[CRTX-286697] salesforce realtime: update modeling rule (#46765)"
+    },
+    {
+      "sha": "f170a1f06a5c6ae2ed754b3f19ddef56f74d390c",
+      "subject": "Ciac 19000 fix  content script (#46753)"
+    },
+    {
+      "sha": "b3538ee615a8acfcc410ba0b06e85a3a8e20d8a7",
+      "subject": "fix the timestamp now for sekoia (#46485) (#46774)"
+    },
+    {
+      "sha": "ca7069ac3d1fa0b438cd5fb388ec07f6fbe2075c",
+      "subject": "[CRTX-302237] NVIDIA OpenShell: hide the pack in the Marketplace (#46775)"
+    },
+    {
+      "sha": "2166d1c64912e97c6a2811f1e2459dfbaa5a1580",
+      "subject": "XSUP-81782: Jamf Protect Event Collector - lower alerts page size to 100 (#46778)"
+    }
+  ]
+}
