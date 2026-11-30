@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-29",
+  "source": "docs",
+  "sha": "b30b9bb3cebcb0036b3d2595b0edd7de4de746d8",
+  "headline": "Query Builder moves to Query Templates with Legacy mode behind an ellipsis; Endpoint DLP docs restructured",
+  "summary_md": "- **Query Builder** is reached at **Investigation & Response → Search → Query Templates**, not **Query Builder**, and **Legacy mode** is now a vertical-ellipsis menu item rather than a header toggle — rewritten across 20 pages in both XQL books.\n- **New mode** is renamed **Default mode**, the mode is remembered per browser, and the Query Builder always opens in Legacy mode when you create or edit a BIOC rule.\n- **Endpoint DLP** lost four module-overview sub-pages and gained one new page, **How DLP classifies files**; the file share channel and file retrieval content moved into the task pages that use it, and the portal is three pages smaller (2,812).\n- Endpoint DLP now states it requires the **Endpoint DLP add-on license**, and its agent limitations were regrouped into Platform, Channels, Browser extension, File inspection and Issues.\n- The **Azure Event Hub** diagnostic-settings step was corrected, and the **Cloudflare** connector page was renamed **Cloudflare Automation and Collection**.",
+  "highlights": [
+    {
+      "title": "The Query Builder menu path and Legacy-mode switch both changed",
+      "detail": "Ten Legacy Query Builder task pages now open with Search → Query Templates instead of Search → Query Builder, each adding \"If the page opens in Default mode, click the vertical ellipsis (⋮) and select Switch to Legacy mode\"; the old instruction to \"switch the toggle in the header\" is gone.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/legacy-query-builder",
+        "xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/legacy-query-builder"
+      ]
+    },
+    {
+      "title": "Four DLP module-overview sub-pages were deleted and replaced by one new page",
+      "detail": "Archive file classification, True-file type detection, File share channel and File retrieval for DLP issues were removed; the first two are consolidated into the new How DLP classifies files, the file share channel moved into Create data-in-motion rules, and file retention moved into the issue card panel page.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-dlp-1/how-dlp-classifies-files",
+        "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview"
+      ]
+    },
+    {
+      "title": "Endpoint DLP is now documented as requiring an add-on license",
+      "detail": "The landing page gained a hint reading \"Requirement: Endpoint DLP add-on license\" above a rewritten overview that names Windows and macOS endpoints and the web, local-application, USB and network-file-share channels.",
+      "paths": ["xsiam/protect-your-endpoints/endpoint-dlp-1"]
+    },
+    {
+      "title": "The Prisma Browser extension conflict softened, and domain join now depends on activation mode",
+      "detail": "\"The Cortex data security extension and the Prisma Browser extension (PBX) can't be installed together\" became \"Installing both … can cause repeated scanning when users upload files\", and the blanket domain-join requirement is replaced by per-mode requirements: Forced activation (by XDR) needs a domain-joined endpoint, MDM needs Chrome and Edge managed by a supported tool.",
+      "paths": ["xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview"]
+    },
+    {
+      "title": "Azure Event Hub diagnostic-settings step rewritten, fixing a copied-wrong parameter",
+      "detail": "\"Logs Categories/Metrics\" became \"Logs\" with instructions to select the allLogs category group for Resource logs; \"Event hub namespace: Select the applicable Subscription\" now says select the namespace that contains your event hub, and Event hub name is no longer marked optional.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/azure-event-hub/ingest-logs-from-microsoft-azure-event-hub"]
+    },
+    {
+      "title": "The Cloudflare connector page was renamed Cloudflare Automation and Collection",
+      "detail": "Title, description and section link all changed, and the page moved to cloudflare/cloudflare-automation-and-collection — the old path breaks bookmarks.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/cloudflare/cloudflare-automation-and-collection"]
+    }
+  ],
+  "items": {
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/legacy-query-builder": "Adds a Switch to Legacy mode section: the mode is remembered per browser, and BIOC rule editing always opens the Query Builder in Legacy mode.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/about-the-query-builder": "The Legacy-mode header toggle is replaced by the Query Templates ellipsis menu, and New mode is renamed Default mode.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/create-xql-query": "Both collapsibles became headings; the XDM flow now says \"From Cortex XSIAM\" rather than \"From Cortex AgentiX\", and the separate \"Click XQL\" step is dropped.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/how-to-build-xql-queries/translate-to-xql": "The Splunk-to-XQL mapping table was re-emitted without HTML cells; the relative_time and top rows no longer list their multiple worked examples.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1": "States the Endpoint DLP add-on license requirement, points at the onboarding checklist, and lists the new How DLP classifies files page.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/how-dlp-classifies-files": "New page: content-based file typing on agent 9.4+, extension-based typing for text files, archive inspection 50 levels deep on 9.3+, and the password-protected data-profile filter.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview": "Requirements become a table, limitations are regrouped into five sections, and the sentence promising data-at-rest discovery and adaptive policies is removed.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-data-in-motion-rules": "Wizard pages moved into collapsibles, a File share channel rules section absorbed from the deleted page, and the page is now tagged for Cortex XDR and Cortex Cloud too.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/view-the-dlp-issue-card-panel": "File retrieval is now inline: backup copies are kept up to 186 days, oldest removed first when storage fills, and only Block and Report issues get a backup copy.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end": "Both cross-links, to Create data-in-motion rules and View the DLP issue card panel, now point at broken-reference.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/personas-workflow-for-dlp": "The data security administrator's data-in-motion rules link now points at broken-reference.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/azure-event-hub/ingest-logs-from-microsoft-azure-event-hub": "Diagnostic-settings parameters reworded; the event hub namespace instruction no longer wrongly says to select a Subscription.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/cloudflare/cloudflare-automation-and-collection": "Renamed from cloudflare; the title is now Cloudflare Automation and Collection and a \"Cloudflate\" typo in the description is fixed.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/cloudflare": "Section description and the single article link follow the Cloudflare Automation and Collection rename."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
