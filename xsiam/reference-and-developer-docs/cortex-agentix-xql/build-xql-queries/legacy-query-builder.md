@@ -7,10 +7,23 @@ tags:
 # Legacy Query Builder
 
 {% hint style="info" %}
-We recommend using the Query Builder in **New mode** to take advantage of the Query Builder templates and the ability to search the full Cortex Data Model (XDM).
-
-In **Legacy mode**, the Query Builder searches predefined datasets only. To search the full XDM, switch to New mode or select XQL Search.
+The Legacy Query Builder searches predefined datasets only. To use the Query Builder templates and search the full Cortex Data Model (XDM), use the Query Builder in **Default mode** or select **XQL Search**.
 {% endhint %}
+
+### Switch to Legacy mode
+
+The Query Builder opens in **Default mode**. To use the Legacy Query Builder:
+
+1. Select **Investigation & Response** → **Search** → **Query Templates**.
+2. On the **Query Templates** page, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**.
+
+Cortex XSIAM remembers the mode you selected in this browser. To return to Default mode, click the vertical ellipsis (⋮) and select **Switch to Default mode**.
+
+{% hint style="info" %}
+When you create or edit a BIOC rule, the Query Builder always opens in Legacy mode.
+{% endhint %}
+
+### Legacy Query Builder entities
 
 The **Legacy Query Builder** provides queries for the following types of entities:
 

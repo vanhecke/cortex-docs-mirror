@@ -19,7 +19,7 @@ Some examples of a network query you can run include:
 
 ### How to build a network connection query
 
-1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Builder**.
+1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Templates**. If the page opens in Default mode, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**.
 2. Select **NETWORK CONNECTIONS**.
 3. Enter the search criteria for the network events query.
    *   Network attributes: Define any additional process attributes for which you want to search. Use a pipe (**`|`**) to separate multiple values (for example **`80|8080`**). By default, Cortex XSIAM will return the events that match the attribute you specify. To exclude an attribute value, toggle the **`=`** option to **`=!`**. Options are:

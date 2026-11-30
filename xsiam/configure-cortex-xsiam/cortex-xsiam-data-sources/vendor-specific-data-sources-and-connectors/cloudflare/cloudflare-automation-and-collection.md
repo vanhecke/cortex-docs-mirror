@@ -1,10 +1,10 @@
 ---
-description: Use Cloudflate with Cortex XSIAM.
+description: Use the Cloudflare Automation and Collection connector with Cortex XSIAM.
 tags:
   - cortex-xsiam
 ---
 
-# Cloudflare
+# Cloudflare Automation and Collection
 
 {% hint style="warning" %}
 **Important**

@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2357,
+  "page_count": 2354,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -2211,8 +2211,8 @@
                   "type": "document",
                   "children": [
                     {
-                      "title": "Cloudflare",
-                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/cloudflare/cloudflare",
+                      "title": "Cloudflare Automation and Collection",
+                      "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/cloudflare/cloudflare-automation-and-collection",
                       "type": "document",
                       "children": []
                     }
@@ -9304,32 +9304,13 @@
               "title": "Cortex Data Loss Prevention (DLP) module overview",
               "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview",
               "type": "document",
-              "children": [
-                {
-                  "title": "Archive file classification",
-                  "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/archive-file-classification",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "True-file type detection",
-                  "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/true-file-type-detection",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "File share channel",
-                  "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-share-channel",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "File retrieval for DLP issues",
-                  "path": "protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-dlp-issues",
-                  "type": "document",
-                  "children": []
-                }
-              ]
+              "children": []
+            },
+            {
+              "title": "How DLP classifies files",
+              "path": "protect-your-endpoints/endpoint-dlp-1/how-dlp-classifies-files",
+              "type": "document",
+              "children": []
             },
             {
               "title": "Personas workflow for DLP",

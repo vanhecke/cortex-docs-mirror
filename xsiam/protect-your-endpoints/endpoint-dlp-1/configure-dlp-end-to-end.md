@@ -60,7 +60,7 @@ See [Create endpoint application groups](configure-dlp-end-to-end/create-endpoin
 
 Rules control sensitive data transfers based on context. They can block, allow, or report transfers.
 
-See [Create data-in-motion rules](configure-dlp-end-to-end/create-data-in-motion-rules).
+See [Create data-in-motion rules](broken-reference).
 {% endstep %}
 
 {% step %}
@@ -76,7 +76,7 @@ See [DLP status in all endpoints](configure-dlp-end-to-end/dlp-status-in-all-end
 
 Open the DLP issue card to review the evidence for a data-in-motion rule violation, retrieve the file that triggered the issue, and manage the issue.
 
-See [View the DLP issue card panel](configure-dlp-end-to-end/view-the-dlp-issue-card-panel).
+See [View the DLP issue card panel](broken-reference).
 {% endstep %}
 
 {% step %}

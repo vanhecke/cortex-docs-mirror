@@ -31,5 +31,5 @@ Cortex XSIAM provides different options in the Query Builder for creating querie
 {% hint style="info" %}
 ### Tip
 
-If you prefer to use the Query Builder in **Legacy mode**, switch the toggle in the header. In Legacy mode, the Query Builder searches predefined datasets only. To search the full XDM Data Model, switch to **New mode** or select **XQL Search**.
+If you prefer to use the Query Builder in **Legacy mode**, on the **Query Templates** page, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**. In Legacy mode, the Query Builder searches predefined datasets only. To search the full XDM, switch back to **Default mode** or select **XQL Search**. For more information, see [Legacy Query Builder](legacy-query-builder).
 {% endhint %}

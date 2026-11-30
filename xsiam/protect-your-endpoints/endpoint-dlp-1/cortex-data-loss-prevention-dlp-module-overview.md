@@ -13,28 +13,27 @@ tags:
 
 * Endpoint DLP add-on license
 * Cortex agent 9.1 and later for Windows and macOS
-* Cortex agent 9.4 and later for the file share channel.
 {% endhint %}
 
 The Cortex Data Loss Prevention (DLP) module provides a unified, flexible solution for preventing the exfiltration of sensitive data. It continuously enforces policies on endpoints (even offline) across web, local application, USB, and file share channels, protecting both on-premises and cloud environments.
 
 The DLP module is active only on endpoints that have the Endpoint DLP add-on and an enabled DLP rule assigned.
 
-This capability proactively safeguards sensitive information. Future enhancements will include data-at-rest discovery, adaptive policies, and broader channel support.
+This capability proactively safeguards sensitive information.
 
 <details>
 
 <summary><strong>Supported platforms and browsers</strong></summary>
 
-* Supported platforms:
-  * Windows: x64 (ARM CPU architecture not supported)
-  * macOS
-* Windows Server: Supported from Cortex agent 9.1
-* Supported browsers for the Cortex data security extension:
-  * Google Chrome (Chrome Enterprise is not supported in MDM mode)
-  * Microsoft Edge
-* Some predefined local applications are supported only on one platform. See the predefined local applications table in [Create endpoint applications](configure-dlp-end-to-end/create-endpoint-applications).
-* The endpoint must either link to a domain or use a managed browser.
+The following table lists the platform, browser, and endpoint requirements for the Cortex DLP module.
+
+| Requirement                                     | Supported                                                                                                                                                                                                           |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Operating systems                               | <ul><li>Windows: x64 (ARM CPU architecture isn't supported)</li><li>macOS</li></ul>                                                                                                                                 |
+| Windows Server                                  | Cortex agent 9.1 and later                                                                                                                                                                                          |
+| Browsers for the Cortex data security extension | <ul><li>Google Chrome (Chrome Enterprise isn't supported in MDM mode)</li><li>Microsoft Edge</li></ul>                                                                                                              |
+| Local applications                              | Some predefined local applications are supported on only one platform. For details, see the predefined local applications in [Create endpoint applications](configure-dlp-end-to-end/create-endpoint-applications). |
+| Endpoint management                             | The Cortex Data Security Extension requires the endpoint to be joined to a domain or the browser to be managed, depending on the activation mode.                                                                   |
 
 </details>
 
@@ -58,50 +57,46 @@ This capability proactively safeguards sensitive information. Future enhancement
 
 <details>
 
-<summary><strong>Key capabilities</strong></summary>
-
-The DLP module includes the following capabilities, which extend how DLP inspects files, where it enforces data-in-motion rules, and what evidence it keeps for investigation.
-
-| Capability                                                                                                     | What the capability does                                                                                                                                       | Availability                                  |
-| -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
-| [Archive file classification](cortex-data-loss-prevention-dlp-module-overview/archive-file-classification)     | Inspects the files inside archives, including compressed and nested archives up to 50 levels deep, and applies the matching rule action to the entire archive. | Cortex agent 9.3 and later                    |
-| [True-file type detection](cortex-data-loss-prevention-dlp-module-overview/true-file-type-detection)           | Identifies binary files by their content instead of their file extension, so renaming a file doesn't bypass data-in-motion rules.                              | Cortex agent 9.4 and later                    |
-| [File share channel](cortex-data-loss-prevention-dlp-module-overview/file-share-channel)                       | Applies data-in-motion rules to files that users copy from an endpoint to a network file share.                                                                | Cortex agent 9.4 and later, Windows and macOS |
-| [File retrieval for DLP issues](cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-dlp-issues) | Retrieves the exact file version that triggered a DLP issue, even after the user changes or deletes the original file.                                         | Cortex agent 9.4 and later                    |
-
-</details>
-
-<details>
-
 <summary><strong>Agent limitations</strong></summary>
 
-* Supported operating systems: Windows and macOS. Windows Server is supported from Cortex agent 9.1.
+**Platform**
+
+* Supported operating systems: Windows and macOS. Windows Server is supported from Cortex agent 9.1 and later.
 * Installation package size: 80 MB to 110 MB.
+* Performance on Windows: Copying large folders or heavy use of removable media can increase CPU load.
+
+**Channels**
+
 * USB channel on Windows:
-  * Before Windows 11 version 22H2, DLP tracks only files copied to USB drives through File Explorer, Command Prompt, PowerShell, robocopy, or xcopy.
+  * Before Windows 11 version 22H2, DLP tracks only files copied to USB drives through File Explorer, Command Prompt, PowerShell, `robocopy`, or `xcopy`.
   * On Windows 11 version 22H2 and later, DLP tracks files copied by any application that uses the Windows copy API. Third-party copy applications aren't supported.
 * File share channel:
-  * Requires Cortex agent 9.4 and later. A data-in-motion rule applies to network file shares. You can't limit the rule to specific shares or exclude approved shares.
-  * Limitation on macOS: File Share requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
-* Email: DLP inspects the content of both local Microsoft email clients and web-based email, but it does not evaluate the recipient. For example, if a user sends financial information, DLP will block the email based solely on the restricted content, regardless of who the recipient is.
-* AI coding tools on macOS: DLP at the moment doesn't track the child/helper processes of Claude Code or Cursor. So if the file is not directly uploaded into these tools, it will not be inspected. A fix is planned for the upcoming release.
-* Supported file size: up to 300 MB.
-* Enhanced file retrieval that supports deleted or backup copies for **Block** and **Report** issues requires Cortex agent 9.4 and later. On earlier agent versions, you can retrieve only the current file on disk.
+  * Requires Cortex agent 9.4 and later. A data-in-motion rule applies to all network file shares. You can't limit the rule to specific shares or exclude approved shares.
+  * Limitation on macOS: The file share channel requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
+* Email: DLP inspects the content of both local Microsoft email clients and web-based email, but it doesn't evaluate the recipient. For example, if a user sends financial information, DLP blocks the email based solely on the restricted content, regardless of the recipient.
+* AI coding tools on macOS: DLP doesn't track the child/helper processes of Claude Code or Cursor. So if the file isn't directly uploaded into these tools, it isn't inspected. A fix is planned for the upcoming release.
+
+**Browser extension**
+
+* Activation mode requirements: **Forced activation (by XDR)** requires the endpoint to be joined to a domain. **MDM** requires Chrome and Edge to be managed by a supported management tool, such as Microsoft Intune or JAMF.
+* Only custom web application groups are supported as the rule **Source**. You can't select predefined web applications.
+* Extensions aren't enabled in Incognito or InPrivate mode by default. We recommend disabling Incognito or InPrivate mode with browser policies.
+* Installing both the Cortex Data Security Extension and the Prisma Browser extension can cause repeated scanning when users upload files.
+
+**File inspection**
+
+* Supported file size: Up to 300 MB.
 * Archive file support: The system can scan up to 50 levels of nested archives.
-* True file-type detection: On Windows, content-based detection doesn't apply to files saved directly to a USB drive.
-* Handwritten text: Detection of handwritten text, such as in screenshots uploaded to AI applications, isn't supported.
+* True-file type detection: On Windows, content-based detection doesn't apply to files saved directly to a USB drive.
 * OCR: OCR doesn't run on images embedded in other files, such as Office documents.
-* Sensitivity Labels: Configuring Microsoft Office data integration is required to read specific labels. If left unconfigured, the system can only detect whether a label is present on a file, but cannot identify the specific label itself.
-* Issue card file details: File Creation Time, Last Modified, and Original File Type require Cortex agent 9.4 and later.
+* Handwritten text: Detection of handwritten text, such as in screenshots uploaded to AI applications, isn't supported.
+* Sensitivity labels: Configuring the Microsoft Office data integration is required to read specific labels. If the integration isn't configured, the system can only detect whether a label is present on a file, but can't identify the specific label.
+
+**Issues**
+
+* Enhanced file retrieval that supports deleted or backup copies for **Block** and **Report** issues requires Cortex agent 9.4 and later. On earlier agent versions, you can retrieve only the current file on disk.
+* Issue card file details: **Creation Time**, **Modification Time**, and **Original File Type** require Cortex agent 9.4 or later.
 * Issue card: **Username** and **Hostname** appear only on issues with Medium severity and higher.
-* Browser extension:
-  * The endpoint must be joined to a domain, and Chrome and Edge must be managed browsers.
-  * The extension always detects the account signed in to the browser. On Google and Microsoft websites, Cortex agent 9.4 and later detects the account signed in to the browser tab.
-  * Extensions aren't enabled in Incognito or InPrivate mode by default. It is recommended to disable Incognito or InPrivate mode with browser policies.
-  * The Cortex data security extension and the Prisma Browser extension (PBX) can't be installed together. Installing both can cause repeated scanning when users upload files.
-  * Only custom web application groups are supported as the rule's source. Predefined web applications cannot be selected.
-* Performance on Windows:
-  * Copying large folders or heavy use of removable media can increase CPU load.
 
 </details>
 

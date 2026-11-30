@@ -15,7 +15,7 @@ Some examples of event log queries you can run include:
 
 ### How to build an event log query
 
-1. From Cortex XSIAM , select **Investigation & Response** → **Search** → **Query Builder**.
+1. From Cortex XSIAM , select **Investigation & Response** → **Search** → **Query Templates**. If the page opens in Default mode, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**.
 2. Select **EVENT LOG**.
 3.  Enter the search criteria for your Windows or Linux event log query.
 

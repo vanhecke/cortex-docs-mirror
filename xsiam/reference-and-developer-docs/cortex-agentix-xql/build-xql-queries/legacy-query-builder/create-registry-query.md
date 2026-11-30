@@ -15,7 +15,7 @@ Some examples of a registry query you can run include:
 
 ### How to build a registry query
 
-1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Builder**.
+1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Templates**. If the page opens in Default mode, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**.
 2. Select **REGISTRY**.
 3. Enter the search criteria for the registry events query.
    * Registry action: Select the type or types of registry actions you want to search: **Key Create**, **Key Delete**, **Key Rename**, **Value Set**, or **Value Delete**.

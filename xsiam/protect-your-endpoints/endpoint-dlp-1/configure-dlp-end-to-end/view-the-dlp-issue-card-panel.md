@@ -3,6 +3,9 @@ description: >-
   Investigate Cortex DLP issues, review evidence, and retrieve files that
   triggered rule violations.
 tags:
+  - cortex-xdr
+  - cortex-cloud
+  - cortex-cloud-runtime
   - cortex-xsiam
 ---
 
@@ -12,7 +15,7 @@ Use the DLP issue card to triage the issue and decide whether to adjust the data
 
 ### Manage the issue
 
-The side panel shows the properties of the issue. You can change the following properties directly in the side panel:
+The side panel shows the properties. You can change the following properties directly in the side panel:
 
 * Severity
 * Status
@@ -28,7 +31,7 @@ The side panel also includes the following read-only properties:
 * **Path**. The full path of the file on the endpoint.
 * **Data Volume**
 * **Creation Time** and **Modification Time**. When the file that triggered the issue was created and last modified, in the endpoint time zone.
-* **Original File Type**. The file type that DLP detects from the file content, for example, `txt`. If Original File Type doesn't match the file name extension, the user might have renamed the file to hide its type. Original File Type appears only when DLP classified the file. DLP identifies text-based files, such as CSV, source code, and plain text files, by their file extension.
+* **Original File Type**. The file type that DLP detects from the file content, for example, `txt`. If Original File Type doesn't match the file name extension, the user might have renamed the file to hide its type. Original File Type appears only when DLP classifies the file. DLP identifies text-based files, such as CSV, source code, and plain text files, by their file extension.
 
 {% hint style="info" %}
 A field appears only when it has a value.
@@ -41,12 +44,12 @@ To get a copy of the file that triggered the issue, select **Retrieve file** und
 On endpoints running Cortex agent 9.4 and later, **Retrieve file** returns the file version that triggered the issue, even if the user modified or deleted the original file:
 
 * If the file on the endpoint is unchanged, Cortex retrieves that file.
-* If the file was modified or deleted, Cortex retrieves the backup copy that the Cortex agent saved when the issue was raised.
+* If the file was modified or deleted, Cortex retrieves the backup copy that the Cortex agent saved when the issue was raised. The Cortex agent saves a backup copy for issues with the **Block** or **Report** action, and saves each file version separately.
 * If the file was modified or deleted and no backup copy is available, the retrieval reports that the file wasn't found.
 
 On earlier agent versions, you can retrieve the file only until it's deleted. If the file was modified, Cortex retrieves the modified file with a hash mismatch error.
 
-For more information, including how long backup copies are kept, see [File retrieval for DLP issues](../cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-dlp-issues).
+By default, the Cortex agent keeps backup copies for up to 186 days. If storage limits are reached sooner, the oldest copies are removed first. After a backup copy is removed, you can retrieve the file only if the original is still unchanged on the endpoint.
 
 ### Overview tab
 
@@ -63,7 +66,7 @@ Under the graph, the **Evidence** section shows the following details:
 * **Data Profiles**. The data profiles that matched the file content, for example, `Sensitive` or `PCI`.
 * **Data Patterns**. The data patterns detected in the file, for example, `Credit Card Number (Mastercard)`. When the file matches more patterns than the card can show, select **+**_**n**_**&#x20;More** to see all of them.
 * **Classification Status**. Whether the classification of the file content succeeded.
-* **Browser User**. The account that uploaded the file. On Google and Microsoft websites with Cortex agent 9.4 and later, this is the account signed in to the browser tab. On other websites, it's the account signed in to the browser. Appears only for the web application channel.
+* **Browser User**. The account linked to the upload. On Google and Microsoft websites with Cortex agent 9.4 and later, this is the account signed in to the browser tab that uploaded the file. On other websites or earlier agent versions, it's the account signed in to the browser, which might not be the account that uploaded the file. Appears only for the web application channel.
 * **Destination Channel**. The channel through which the user tried to send the file, for example, `File Share`
 * **Profile Indicators**. The masked values in the file that matched the data profile. Select **View Profile Indicators** to see the full list of indicators.
 

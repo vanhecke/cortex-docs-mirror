@@ -12,7 +12,7 @@ For example, you can create a process query to search for processes executed on 
 
 ### How to build a process query
 
-1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Builder**.
+1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Templates**. If the page opens in Default mode, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**.
 2. Select **PROCESS**.
 3. Enter the search criteria for the process query.
    * Process action: Select the type of process action you want to search: On process **Execution** or **Injection** into another process.

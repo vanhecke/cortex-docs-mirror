@@ -18,7 +18,7 @@ Some examples of authentication queries you can run include:
 
 ### How to build an authentication query
 
-1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Builder**.
+1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Templates**. If the page opens in Default mode, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**.
 2. Select **AUTHENTICATION**.
 3.  Enter the search criteria for the authentication query.
 

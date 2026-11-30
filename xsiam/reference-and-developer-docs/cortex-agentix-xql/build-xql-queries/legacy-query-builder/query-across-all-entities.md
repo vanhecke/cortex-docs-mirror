@@ -15,7 +15,7 @@ Some examples of queries you can run across all entities include:
 
 ### How to build a query
 
-1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Builder**.
+1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Templates**. If the page opens in Default mode, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**.
 2. Select **ALL ACTIONS**.
 3.  (Optional) Limit the scope to a specific acting process:
 

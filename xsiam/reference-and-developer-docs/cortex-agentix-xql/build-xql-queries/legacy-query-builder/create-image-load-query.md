@@ -14,7 +14,7 @@ Some examples of image load queries you can run include:
 
 ### How to build an image load query
 
-1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Builder**.
+1. From Cortex XSIAM, select **Investigation & Response** → **Search** → **Query Templates**. If the page opens in Default mode, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**.
 2. Select **IMAGE LOAD**.
 3.  Enter the search criteria for the image load activity query.
 
