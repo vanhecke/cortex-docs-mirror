@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-20",
+  "source": "content",
+  "sha": "57eb123c43f1ebd46fb1d7021dacc036ba6e1588",
+  "headline": "A quiet day — no content packs changed in the 20 November window",
+  "summary_md": "- The snapshot records **no packs changed and no commits** for the window, and the export's run marker counts `0`.\n- Upstream head stayed at `e1fc2e93` of 19 November 22:48 +02:00 — the same head the 19 November export recorded, so `demisto/content` gained no commit at all between the two runs.\n- That head commit — the endpoint fix in #46519 — is counted in the 19 November window, not this one.\n- Nothing was added, updated or withdrawn, so there is nothing here to act on.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}

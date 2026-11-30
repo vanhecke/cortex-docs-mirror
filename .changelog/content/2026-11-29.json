@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-29",
+  "source": "content",
+  "sha": "e37ba35fe419a1566bf2ba48ecc4b0d1c51fea2d",
+  "headline": "New O365 Message Trace modeling rule; NVIDIA OpenShell hidden from the Marketplace",
+  "summary_md": "- Nine packs, nine upstream commits, one each — a small day with no Docker bump noise in it.\n- **O365Messagetrace** gains a modeling rule (+138/-0, upstream #46702 / CRTX-240999) — the day's only new ingestion parsing, and the pack's first movement in the 75 days of snapshots since 17 August.\n- **NvidiaOpenshell** is hidden in the Marketplace (+5/-1, upstream #46775 / CRTX-302237); the pack still exists but stops being offered.\n- Three collector-behaviour fixes: **JamfProtect** drops its alerts page size to 100, **SekoiaXDR** corrects a timestamp, and **PaloAltoNetworks_SecurityAdvisories** raises `fetch-indicators` to a batch size of 2000.\n- **CommonScripts** carries the largest churn (+315/-17) from a single content-script fix, upstream #46753.",
+  "highlights": [
+    {
+      "title": "O365 Message Trace gets a modeling rule",
+      "detail": "Purely additive at 138 insertions and no deletions, upstream #46702 under CRTX-240999 — new XDM parsing for Microsoft 365 message-trace logs rather than a change to existing parsing.",
+      "paths": [
+        "Packs/O365Messagetrace"
+      ]
+    },
+    {
+      "title": "NVIDIA OpenShell is hidden in the Marketplace",
+      "detail": "Upstream #46775 (CRTX-302237) sets the pack hidden in five lines; it is no longer discoverable to install, which is worth knowing before recommending it.",
+      "paths": [
+        "Packs/NvidiaOpenshell"
+      ]
+    },
+    {
+      "title": "Jamf Protect Event Collector lowers its alerts page size to 100",
+      "detail": "Upstream #46778 under support ticket XSUP-81782 — a fetch-sizing change on a collector already in the field, so existing tenants see the new paging after the pack updates.",
+      "paths": [
+        "Packs/JamfProtect"
+      ]
+    },
+    {
+      "title": "Salesforce realtime modeling rule updated",
+      "detail": "Upstream #46765 (CRTX-286697) rewrites part of the realtime modeling rule, 37 insertions against 15 deletions.",
+      "paths": [
+        "Packs/Salesforce"
+      ]
+    },
+    {
+      "title": "SekoiaXDR timestamp handling corrected",
+      "detail": "Upstream #46774 forward-ports the fix from #46485 at 135 insertions and 21 deletions, the day's second-largest change.",
+      "paths": [
+        "Packs/SekoiaXDR"
+      ]
+    },
+    {
+      "title": "Two packs moved only for audit isolation",
+      "detail": "GreyNoise (#46757, dated 2026-11-26) and rasterize (#46715, dated 2026-11-23) are `[AUD Isolation]` PRs with no functional change to read.",
+      "paths": [
+        "Packs/GreyNoise",
+        "Packs/rasterize"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/O365Messagetrace": "Modeling rule added, +138/-0, upstream #46702 (CRTX-240999) — new parsing for Microsoft 365 message-trace logs.",
+    "Packs/NvidiaOpenshell": "Pack set hidden in the Marketplace, +5/-1, upstream #46775 (CRTX-302237).",
+    "Packs/CommonScripts": "Content-script fix, +315/-17 and the day's largest change, upstream #46753 (\"Ciac 19000\").",
+    "Packs/SekoiaXDR": "Timestamp handling fixed, +135/-21, upstream #46774 carrying #46485.",
+    "Packs/Salesforce": "Realtime modeling rule updated, +37/-15, upstream #46765 (CRTX-286697).",
+    "Packs/JamfProtect": "Event Collector alerts page size lowered to 100, +32/-3, upstream #46778 (XSUP-81782).",
+    "Packs/PaloAltoNetworks_SecurityAdvisories": "`fetch-indicators` now uses a batch size of 2000, +9/-3, upstream #46763.",
+    "Packs/GreyNoise": "`[AUD Isolation]` PR dated 2026-11-26 (#46757), +18/-7, no functional change.",
+    "Packs/rasterize": "`[AUD Isolation]` PR dated 2026-11-23 (#46715), +9/-2, no functional change."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
