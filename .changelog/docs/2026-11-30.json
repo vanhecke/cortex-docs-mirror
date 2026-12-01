@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-30",
+  "source": "docs",
+  "sha": "d4c427e2bb6b80da284e2de75dd8cdde3cffed7a",
+  "headline": "Office 365 collector now warns of Graph API throttling and points Entra ID sign-ins at Azure Event Hub",
+  "summary_md": "- The **Microsoft Office 365** page reverses its collector advice: the \"configure both collectors\" recommendation is gone, replaced by a warning that Microsoft now strictly enforces **Graph API rate limits** and that high-volume tenants can see ingestion delays **exceeding 24 hours**.\n- The extended-life **Cortex XDR agent for Windows 7 and Windows Server 2008 R2** is now **7.9.104-CE**, not 7.9.103-CE, in every place the Windows compatibility page names it.\n- **Extended Threat Intelligence** lost its whole *Investigate Indicators* section — the Indicators page walkthrough, its screenshot and the Overview/Detections/Associations/Reports pane descriptions — with no replacement page added.\n- Four **Endpoint DLP** statements were tightened or reversed, including the Prisma Browser extension conflict going back to a hard \"can't run side by side\" one day after it was softened.\n- **Cortex CLI** installation now needs `brew trust --tap paloaltonetworks/cortexcli` on Homebrew 6.0.0 and later, and the landing page was restructured around prerequisites, a scan-module table and next steps.",
+  "highlights": [
+    {
+      "title": "Azure AD Authentication Logs is no longer the recommended path for Entra ID sign-ins",
+      "detail": "\"We recommend using the Azure Event Hub collector along with the Azure AD Authentication Logs option\" became a throttling warning recommending the Azure Event Hub collector *instead of* that option for production, and the page-level advice to run both the Office 365 and Event Hub collectors for maximum visibility was deleted outright.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365"]
+    },
+    {
+      "title": "The Windows 7 / Server 2008 R2 extended-life agent is 7.9.104-CE",
+      "detail": "Four separate statements moved from 7.9.103-CE to 7.9.104-CE — extended support to December 31, 2027 for Windows 7, Windows 8.1 support, Windows Server 2008 R2 SP1 support, and the NO_ACS_SUPPORT=1 override note, which now says \"agent versions 7.9-CE and 8.3-CE\".",
+      "paths": ["compatibility/readme/endpoint-operating-systems-supported/windows"]
+    },
+    {
+      "title": "The Investigate Indicators walkthrough was removed from XTI Indicators",
+      "detail": "Twenty-four lines went: the Threat Management → Threat Intelligence → Indicators navigation path, the per-type tabs, the type/verdict/threat-object widgets, the searchable fields, and the Overview, Detections, Associations and Reports side-pane sections. The page now ends at adding a user-managed indicator.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators"]
+    },
+    {
+      "title": "The Prisma Browser extension conflict is a hard incompatibility again",
+      "detail": "Yesterday's \"Installing both the Cortex Data Security Extension and the Prisma Browser extension can cause repeated scanning when users upload files\" is back to \"can't run side by side. If both extensions are installed, remove one of them.\"",
+      "paths": ["xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview"]
+    },
+    {
+      "title": "Cortex CLI installs now require a brew trust step",
+      "detail": "`brew trust --tap paloaltonetworks/cortexcli` was added to the Homebrew install and version-pinning recipes, required for Homebrew 6.0.0 and later; the upgrade page gained a matching note for CLIs installed before 6.0.0 that fail with an untrusted tap error.",
+      "paths": [
+        "xsiam/reference-and-developer-docs/about-cortex-cli/connect-cortex-cli/installation-workflows",
+        "xsiam/reference-and-developer-docs/about-cortex-cli/connect-cortex-cli/manage-the-cli-after-installation"
+      ]
+    },
+    {
+      "title": "Query Center drops its Graph Search instructions and gains JSON exports",
+      "detail": "In the XQL books' Query Center page the Graph Search variant of \"Run a query\" is replaced by a generic re-run that opens the query in the XQL search page via Show results, and Export to file now offers a JSON file plus optional GZIP, with very large result sets compressed automatically.",
+      "paths": [
+        "xsiam/reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/overview-of-the-query-center/edit-and-run-queries-in-query-center",
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/overview-of-the-query-center/edit-and-run-queries-in-query-center"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365": "Graph API throttling can delay Entra ID audit and sign-in ingestion past 24 hours; use the Azure Event Hub collector in production instead.",
+    "compatibility/readme/endpoint-operating-systems-supported/windows": "The extended-life agent is renumbered 7.9.103-CE to 7.9.104-CE for Windows 7, Windows 8.1 and Windows Server 2008 R2 SP1.",
+    "compatibility/readme/kubernetes-platforms-supported": "The description now covers the Kubernetes Connector alongside standard agents and the Cloud-optimized XDR Sensor.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators": "The Investigate Indicators section, its screenshot and the indicator side-pane descriptions were deleted.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/extended-threat-intelligence/xti-indicators/configure-threat-intelligence-integrations": "Restores the sentence opener that was cut mid-phrase: the page no longer begins with the word \"indicators.\"",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview": "Prerequisite hint removed (it now sits on the DLP landing page), as are the 80-110 MB package size, the email-recipient caveat and the third-party copy-app exclusion.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/how-dlp-classifies-files": "The documented 50-level cap on nested archive inspection is gone; depth is now unqualified.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/endpoint-dlp-dashboard": "Coverage widgets count only endpoints currently connected to Cortex; disconnected endpoints are excluded.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-endpoint-application-groups": "Application group types are re-examplified: a Telegram/Telegram Lite unsanctioned-chat group, and ChatGPT and Claude Code for web groups.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/best-practices": "HITS is clarified as counted when a BLOCK or REPORT rule matches, rather than appearing only then.",
+    "xsiam/reference-and-developer-docs/about-cortex-cli": "Restructured: prerequisites first, use cases and capabilities merged into one scan-module table, and a new Next steps list of the six CLI sub-pages.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/understanding-string-manipulation-in-xql": "Names the seven escape sequences triple quotes support, notes any other backslash sequence is a syntax error, and warns against ending a single-quoted string with a backslash.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/json-functions": "Now opens with links to all six JSON functions, and the worked examples switch from json to sql code blocks.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/datasets-and-presets/system-datasets": "The data_ingestion_health deprecation note drops the \"will not be updated after June 2024\" date.",
+    "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-user-scope": "Asset-group scoping adds Name to the list of attributes access can be limited by."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
