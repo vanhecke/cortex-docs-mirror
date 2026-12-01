@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-22",
+  "source": "content",
+  "sha": "d252bd674ae5a19c4b4fb77d9ebb8b78e2254284",
+  "headline": "Azure Storage File Share arrives; Veeam and NVIDIA OpenShell modeling rules land",
+  "summary_md": "- Ten packs against nine upstream commits — a heavy ingestion day, with three packs moving for XSIAM parsing alone.\n- **Azure** carries the day's largest addition (+1910/-9) for a new Azure Storage File Share integration, upstream #46049 / CRTX-273295.\n- **Veeam** is effectively rewritten (+1368/-1438): XSIAM dashboards updated and modeling rules added.\n- **NvidiaOpenshell** reapplies the modeling rule reverted earlier (+310/-0, upstream #46660 re-landing #46579) and **ServiceNow** adds an events collector (+407/-5).\n- **FeedURLhaus** migrates to the URLhaus Export API, which changes where the feed fetches from rather than what it parses.",
+  "highlights": [
+    {
+      "title": "Azure Storage File Share integration added",
+      "detail": "Upstream #46049 under CRTX-273295 adds 1,910 lines against 9 deletions — the day's largest change and a new integration inside the existing Azure pack.",
+      "paths": [
+        "Packs/Azure"
+      ]
+    },
+    {
+      "title": "Veeam gains modeling rules and refreshed XSIAM dashboards",
+      "detail": "Upstream #46620 rewrites most of the pack at 1,368 insertions against 1,438 deletions, the only pack on the day with more deletions than additions.",
+      "paths": [
+        "Packs/Veeam"
+      ]
+    },
+    {
+      "title": "ServiceNow adds an events collector",
+      "detail": "Upstream #46420 (CRTX-287602) adds 407 lines against 5 deletions for ServiceNow event collection, new ingestion rather than a change to the existing incident integration.",
+      "paths": [
+        "Packs/ServiceNow"
+      ]
+    },
+    {
+      "title": "NVIDIA OpenShell modeling rule reapplied",
+      "detail": "Upstream #46660 re-lands #46579 (CRTX-295143) at 310 insertions and no deletions, after that rule had been reverted.",
+      "paths": [
+        "Packs/NvidiaOpenshell"
+      ]
+    },
+    {
+      "title": "URLhaus Feed migrates to the Export API",
+      "detail": "Upstream #46673 reworks the feed at 538 insertions against 53 deletions, moving it onto a different upstream endpoint.",
+      "paths": [
+        "Packs/FeedURLhaus"
+      ]
+    },
+    {
+      "title": "AWS Route 53 declares exposure management and ASM support",
+      "detail": "Upstream #46564 (CIAC-18395) adds `exposure_management` and `asm` to the pack's supported modules in eight lines, so it becomes selectable in those modules.",
+      "paths": [
+        "Packs/AWS-Route53"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/Azure": "New Azure Storage File Share integration, +1910/-9 and the day's largest change, upstream #46049 (CRTX-273295).",
+    "Packs/Veeam": "XSIAM dashboards updated and modeling rules added, +1368/-1438, upstream #46620.",
+    "Packs/FeedURLhaus": "Feed migrated to the URLhaus Export API, +538/-53, upstream #46673.",
+    "Packs/ServiceNow": "ServiceNow events collector added, +407/-5, upstream #46420 (CRTX-287602).",
+    "Packs/NvidiaOpenshell": "Modeling rule reapplied, +310/-0, upstream #46660 re-landing #46579 (CRTX-295143).",
+    "Packs/WebFileRepository": "Authentication handling improved, +283/-26, upstream #46656.",
+    "Packs/MicrosoftGraphMail": "Non-ASCII characters kept in fetched incident rawJSON, +94/-1, upstream #46630 (XSUP-80831).",
+    "Packs/ApiModules": "Shared API modules moved +34/-2; no upstream subject names the pack, so it rode along with one of the day's integration changes.",
+    "Packs/CommonScripts": "VerifyIPv6Indicator preserves uppercase hex characters, +16/-3, upstream #46684 (XSUP-81389).",
+    "Packs/AWS-Route53": "Adds `exposure_management` and `asm` to supported modules, +8/-2, upstream #46564 (CIAC-18395)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
