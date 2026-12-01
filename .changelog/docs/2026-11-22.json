@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-22",
+  "source": "docs",
+  "sha": "ced748b12ad78b1ee24735283b95e71b2e693069",
+  "headline": "Cross-reference link churn only: nine pages rewrote one link each, no prose changed",
+  "summary_md": "- Every one of the day's nine changed lines is a **cross-reference URL rewrite**. No sentence, table row, procedure or page title changed anywhere in the portal.\n- Links moved **both ways** between raw `github.com/PaloAltoNetworks/cortex-documentation` tree paths and `app.gitbook.com/s/<space>` URLs — the agent release notes tables flipped some of each in a single edit, so this is link bookkeeping rather than a one-directional migration.\n- Two **Guidelines for keeping Cortex XDR agents and content updated** pages replaced an absolute `app.gitbook.com` link to *Define endpoint groups* with an in-portal relative link; the absolute form was missing the `onboard-cortex-xsiam` segment.\n- Four pages of the **Cortex XSIAM Development Guide** swapped GitHub `.md` tree links for portal links, affecting its XQL query, playbooks, active-tenant and script-settings references.",
+  "highlights": [
+    {
+      "title": "The agent release notes tables rewrote links in both directions at once",
+      "detail": "Of seven link edits across the releases index and the hotfix releases table, four turned GitHub tree paths into app.gitbook.com space URLs (the 8.3-CE addressed-issues pages) and three went the other way (the 9.4, 9.2.1 and 9.1.1 release notes), so neither URL form is being retired.",
+      "paths": [
+        "agent-releases/cortex-xdr-agent-releases/readme",
+        "agent-releases/cortex-xdr-agent-releases/cortex-xdr-hotfix-releases"
+      ]
+    },
+    {
+      "title": "Two broken absolute links to Define endpoint groups became relative",
+      "detail": "Both copies of the agent-update guidelines pointed at app.gitbook.com/s/AEIjuYE3RXcIfmuQnBbm/deployment-steps/install-cortex-xdr-agents/define-endpoint-groups, which omits the onboard-cortex-xsiam segment; they now use define-endpoint-groups and ../../../onboard-cortex-xsiam/deployment-steps/install-cortex-xdr-agents/define-endpoint-groups respectively.",
+      "paths": [
+        "xsiam/onboard-cortex-xsiam/deployment-steps/install-cortex-xdr-agents/guidelines-for-keeping-cortex-xdr-agents-and-content-updated",
+        "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/guidelines-for-keeping-cortex-xdr-agents-and-content-updated"
+      ]
+    }
+  ],
+  "items": {
+    "agent-releases/cortex-xdr-agent-releases/readme": "The releases index rewrote the 9.4, 9.2.1 and 9.1.1 release-note links from portal URLs to GitHub tree paths.",
+    "agent-releases/cortex-xdr-agent-releases/cortex-xdr-hotfix-releases": "The hotfix table's 8.3.100-CE, 8.3.101-CE and 8.3.102-CE addressed-issues links moved from GitHub tree paths to portal URLs.",
+    "xsiam/onboard-cortex-xsiam/deployment-steps/install-cortex-xdr-agents/guidelines-for-keeping-cortex-xdr-agents-and-content-updated": "The endpoint-group note now links to the sibling page define-endpoint-groups instead of an absolute portal URL.",
+    "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/guidelines-for-keeping-cortex-xdr-agents-and-content-updated": "Same endpoint-group note, resolved as a relative path up out of Endpoint protection into the onboarding book.",
+    "developer/cortex-xsiam-development-guide/readme": "The active-tenant prerequisite links to the Activate Cortex XSIAM portal page rather than its GitHub README.",
+    "developer/cortex-xsiam-development-guide/playbooks": "The Playbooks cross-reference moved from a GitHub tree path to a portal URL.",
+    "developer/cortex-xsiam-development-guide/data-modeling-rules/create-data-model-rules/test-data-model-rules": "The XQL query link for testing modeling rules moved from a GitHub tree path to a portal URL.",
+    "developer/cortex-xsiam-development-guide/readme/content-development-environments/ide-for-script-development": "The Scripts settings reference moved from a GitHub tree path to a portal URL."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
