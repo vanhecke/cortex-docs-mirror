@@ -8,7 +8,7 @@ tags:
 
 # Configure threat intelligence integrations
 
-indicators. This downloads and installs content packs including threat intelligence feeds such as MITRE ATT\&CK, AlienVault, AWS, and enrichment sources such as VirusTotal and Whois.
+You can configure threat intelligence integrations to ingest new indicators into XTI or enrich existing indicators. This downloads and installs content packs including threat intelligence feeds such as MITRE ATT\&CK, AlienVault, AWS, and enrichment sources such as VirusTotal and Whois.
 
 Each threat intelligence integration may have unique parameters. Read the documentation for specific integration for more details.
 

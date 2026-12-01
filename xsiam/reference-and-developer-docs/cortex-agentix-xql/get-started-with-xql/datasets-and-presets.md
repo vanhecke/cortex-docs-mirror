@@ -92,4 +92,4 @@ The datasets available for queries depend on your integrations. Datasets are gro
 * [xdr\_data and its subsets](datasets-and-presets/xdr-data-and-its-subsets): The default dataset, the sources that write to it, and the datasets that contain a subset of its fields.
 * [Integration datasets](datasets-and-presets/integration-datasets): Fixed dataset names for specific third-party and Palo Alto Networks integrations.
 * [Datasets named by vendor and product](datasets-and-presets/datasets-named-by-vendor-and-product): Sources that write to a dataset named in the format `<Vendor>_<Product>_raw`.
-* [Forensics datasets](datasets-and-presets/forensics-datasets): Datasets from Windows endpoints using the Cortex XDR Forensics Add-on.
+* [Forensics datasets](datasets-and-presets/forensics-datasets): Datasets from Windows endpoints using the Cortex XSIAM Forensics add-on.

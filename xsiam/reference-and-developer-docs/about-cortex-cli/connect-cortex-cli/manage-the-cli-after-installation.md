@@ -19,6 +19,8 @@ Manage Cortex CLI with a package manager or download script. Use either method i
     ```programlisting
     brew upgrade cortexcli
     ```
+
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>If you installed the CLI before Homebrew 6.0.0 and <code>brew upgrade cortexcli</code> fails with an untrusted tap error, run <code>brew trust --tap paloaltonetworks/cortexcli</code>, and then run the upgrade again.</p></div>
 *   **Pin the installed version**
 
     ```programlisting

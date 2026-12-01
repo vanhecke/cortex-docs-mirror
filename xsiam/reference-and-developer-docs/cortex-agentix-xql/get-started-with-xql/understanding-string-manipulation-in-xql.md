@@ -10,7 +10,7 @@ tags:
 
 When you define string values in Cortex Query Language (XQL) queries, it's important to understand how XQL interprets the text between the quotes, so that your queries return the results you expect.
 
-Cortex XSIAM enables you to define string values with single double quotes (`"<text>"`) or triple double quotes (`"""<text>"""`). You can use either form in stages, functions, and operators, with or without wildcards. The two forms differ only in how they handle backslash escape sequences. String values are most commonly defined in the `alter` and `filter` stages, so the examples below use these stages.
+Cortex XSIAM enables you to define string values with single double quotes (`"<text>"`) or triple double quotes (`"""<text>"""`). You can use either form in stages, functions, and operators, with or without wildcards. The two forms differ only in how they handle backslash escape sequences. String values are most commonly defined in the `alter` and `filter` stages, so the following examples use these stages.
 
 The quote style doesn't determine whether a string is treated as a regular expression. Regular expression matching is done by specific operators and functions, such as `~=` and `regextract`. XQL uses [RE2](https://github.com/google/re2/wiki/Syntax) for its regular expression implementation.
 
@@ -20,12 +20,16 @@ The quote style doesn't determine whether a string is treated as a regular expre
 
 Single double quotes (`"<text>"`) include the following functionality:
 
-* Escape sequences, such as `\n` (new line) or `\t` (tab), aren't processed. A backslash is treated as a plain character.
-* Wildcards using the asterisk (\*) are processed as XQL wildcards and match any sequence of characters.
+* Escape sequences, such as `\n` (new line) or `\t` (tab), aren't processed. A backslash is treated as a plain character. The only exception is `\"`, which produces a literal double quote.
+* When the string is used in a comparison, such as in a `filter` stage, asterisks (\*) are processed as XQL wildcards and match any sequence of characters.
+
+{% hint style="warning" %}
+Don't end a string in single double quotes with a backslash. A backslash followed by the closing quote (`\"`) is read as an escaped quote, so the string doesn't end where you expect.
+{% endhint %}
 
 Example
 
-`"\test\"` means to look for `\test\`
+`"C:\temp\logs"` means to look for `C:\temp\logs`
 
 </details>
 
@@ -35,18 +39,18 @@ Example
 
 Triple double quotes (`"""<text>"""`) include the following functionality:
 
-* Escape sequences, such as `\n` (new line) or `\t` (tab), are processed. To include a literal backslash, escape it as `\\`.
-* Wildcards using the asterisk (\*) are processed as XQL wildcards and match any sequence of characters.
+* Escape sequences are processed. The supported escape sequences are `\\` (backslash), `\"` (double quote), `\n` (new line), `\r` (carriage return), `\t` (tab), `\b` (backspace), and `\f` (form feed). To include a literal backslash, escape it as `\\`.
+* Any other backslash sequence, such as `\d` in a regular expression, causes a syntax error. A double quote inside the string must be escaped as `\"`.
+* When the string is used in a comparison, such as in a `filter` stage, asterisks (\*) are processed as XQL wildcards and match any sequence of characters.
 
 Example
 
-`"""\\test\\"""` means to look for `\test\`
+`"""C:\\temp\\logs"""` means to look for `C:\temp\logs`
 
 **Understanding the results**:
 
-* The double backslashes (`\\`) at the beginning become a single backslash (`\`), because they're processed as an escaped backslash.
-* `test` is interpreted as literal.
-* The double backslashes (`\\`) at the end become a single backslash (`\`), because they're processed as an escaped backslash.
+* Each double backslash (`\\`) becomes a single backslash (`\`), because it's processed as an escaped backslash.
+* `C:`, `temp`, and `logs` are interpreted as literal.
 
 </details>
 
@@ -75,28 +79,29 @@ When using the `alter` stage, you can use both single (`"<text>"`) and triple (`
 Example
 
 ```sql
-config timeframe = 10y 
-| dataset = test_dataset  
+config timeframe = 10y
+| dataset = test_dataset
 | limit 1
-| alter test = "\test\"
-| alter test_triple = """\\\test\\"""
+| alter test = "C:\temp\logs"
+| alter test_triple = """C:\temp\\logs"""
 | fields test, test_triple
 ```
 
 **Understanding the query and results**
 
 * `test` field using single double quotes:
-  * The string is defined as `"\test\"`.
-  * The output results display `\test\` exactly as written, because no escape sequences are processed.
+  * The string is defined as `"C:\temp\logs"`.
+  * The output results display `C:\temp\logs` exactly as written, because no escape sequences are processed.
 * `test_triple` field using triple double quotes:
-  * The string is defined as `"""\\\test\\"""`.
-  * The output results display `\ est\` (with a tab between `\` and the text `est`) because:
-    * `\\`: The first two backslashes become a single backslash `\`.
+  * The string is defined as `"""C:\temp\\logs"""`.
+  * The output results display `C: emp\logs` (with a tab between `C:` and the text `emp`) because:
+    * `C:`: Interpreted as literal.
     * `\t`: Interpreted as a tab.
-    * `est`: Interpreted as literal.
-    * `\\`: The last two backslashes become a single backslash `\`.
+    * `emp`: Interpreted as literal.
+    * `\\`: The two backslashes become a single backslash `\`.
+    * `logs`: Interpreted as literal.
 
-To get the same output as the `test` field with triple double quotes, define the string as `"""\\test\\"""`.
+To get the same output as the `test` field with triple double quotes, define the string as `"""C:\\temp\\logs"""`.
 
 </details>
 
@@ -120,8 +125,8 @@ The examples provided are based on the following data table for a dataset called
 | May 30th 2025 21:45:02 | 116       |
 
 ```sql
-config timeframe = 10y 
-| dataset = test_dataset  
+config timeframe = 10y
+| dataset = test_dataset
 | filter test = "12\t3*"
 | fields test
 ```
@@ -138,8 +143,8 @@ config timeframe = 10y
 The `\t` in `"12\t3*"` isn't processed as an escape sequence, so it matches a literal backslash followed by the letter `t`. The asterisk (`*`) is processed as an XQL wildcard, so the filter matches any value that begins with `12\t3`.
 
 ```sql
-config timeframe = 10y 
-| dataset = test_dataset  
+config timeframe = 10y
+| dataset = test_dataset
 | filter test = """12\t3*"""
 | fields test
 ```

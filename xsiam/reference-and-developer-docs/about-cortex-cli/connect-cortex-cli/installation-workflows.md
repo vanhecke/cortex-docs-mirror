@@ -24,9 +24,14 @@ Requires [Homebrew](https://brew.sh/).
 
 ```programlisting
 brew tap paloaltonetworks/cortexcli
+brew trust --tap paloaltonetworks/cortexcli
 brew install cortexcli
 cortexcli --version
 ```
+
+{% hint style="info" %}
+The `brew trust` step is required for Homebrew 6.0.0 and later. If you are running an older version of Homebrew and receive an unknown command error for `brew trust`, either run `brew update` first or skip `brew trust` and proceed directly to `brew install`.
+{% endhint %}
 
 #### Pin a specific version (optional)
 
@@ -39,16 +44,21 @@ For example, stay on the `0.18.x` release line.
 This locks the CLI to a minor version. Security patches continue automatically.
 
 ```programlisting
+brew tap paloaltonetworks/cortexcli
+brew trust --tap paloaltonetworks/cortexcli
 brew install cortexcli@0.18
+
 # keg-only — add to PATH if needed:
 echo 'export PATH="$(brew --prefix cortexcli@0.18)/bin:$PATH"' >> ~/.zprofile
 ```
 
+{% hint style="info" %}
+If you already tapped and trusted `paloaltonetworks/cortexcli` during a previous installation, you only need to run `brew install cortexcli@0.18`.
+{% endhint %}
+
 **Pin an exact version**
 
-For example, install exactly `0.18.0`.
-
-This locks the CLI to one build. It prevents automatic updates.
+For example, install exactly `0.18.0`. This locks the CLI to one build and prevents automatic updates.
 
 ### Scoop for Windows
 

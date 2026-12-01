@@ -25,34 +25,30 @@ You can view the original results of an XQL query when it was originally run in 
 
     Queries that were created from a Query Builder template are prefixed with the template name.
 3. Right-click anywhere in the XQL query row and select **Show results**. The results of queries are retained for 72 hours and then purged. You have the option to **Show results in new tab** or **Show results in same tab**.
-4. (Optional) **Export to file** to export the results to a tab-separated values (TSV) file.
+4. (Optional) **Export to file** to export the results to a tab-separated values (TSV) file or to a JSON file. You can apply GZIP compression. Very large result sets are compressed automatically to allow the download to complete reliably.
 5.  (Optional) Perform additional investigation on the issues.
 
     Right-click a value in the results table to see the options for further investigation.
 
 ## Run a query
 
-You can run a query for a Graph Search query.
+You can run a query again from the Query Center.
 
 1. Select **Investigation & Response** → **Search** → **Query Center** → **Query History**.
-2.  Identify the Graph Search query by looking in the **Query Name** and **Query Description** columns.
+2.  Identify the query by looking in the **Query Name** and **Query Description** columns.
 
     The **Query Description** column displays the parameters that were defined for a query. If necessary, use the filter on the column to reduce the number of queries displayed.
-3.  Right-click anywhere in the Graph Search query row and select **Run query**.
+3.  Right-click anywhere in the query row and select **Show results**.
 
-    You have the option to **Run in same tab** or **Show in new tab**.
-4. (Optional) The Graph Search results are displayed in a graph format by default. You can toggle to **Table** to view the results in a table format. In addition, you can always export the graph results using the icon at the top of the page to a PNG, SVG, or TSV file. Table results can only be exported to a TSV file.
-5.  (Optional) Perform additional investigation on the graph or table results.
-
-    On the graph results, you can either hover or select different nodes for further investigation. While in the table results, you can select any cell in the table for further investigation.
+    You have the option to **Show results in new tab** or **Show results in same tab**. The query opens in the XQL search page.
+4. Click **Run**.
 
 ## Modify a query
 
-After you view the query results of an XQL query or run a Graph Search query as explained in the tasks above, you can change your search parameters to refine the search results or correct a search parameter.
+After you view the query results as explained in the tasks above, you can change your search parameters to refine the search results or correct a search parameter.
 
 * For queries created in XQL, type your changes in the XQL query field where the original query is listed and the results are displayed in the **Query Results** tab. After modifying the query, you can run, schedule, or save the query.
 * For queries created with a Query Builder template, the defined parameters are shown at the top of the **Results** page. Select **Back to edit** to modify the query with the template format or **Continue in XQL** to open the query in XQL.
-* For Graph Search queries, the graph results are displayed. Click anywhere in the Graph Search query interface, where your existing query is defined, to display the complete query, update your query, and rerun the search.
 
 ## Schedule a query to run
 

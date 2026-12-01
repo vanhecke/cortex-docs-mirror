@@ -1,7 +1,7 @@
 ---
 description: >-
   View the Kubernetes platforms that are supported with standard Cortex XDR
-  agents and Cloud-optimized XDR Sensor.
+  agents, Cloud-optimized XDR Sensor, and the Kubernetes Connector.
 tags:
   - cortex-xdr-agent
   - cortex-xdr

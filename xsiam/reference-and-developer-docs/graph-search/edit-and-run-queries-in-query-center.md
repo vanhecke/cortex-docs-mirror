@@ -42,8 +42,8 @@ You can run a query for a Graph Search query.
     The **Query Description** column displays the parameters that were defined for a query. If necessary, use the filter on the column to reduce the number of queries displayed.
 3.  Right-click anywhere in the Graph Search query row and select **Run query**.
 
-    You have the option to **Run in same tab** or **Show in new tab**.
-4. (Optional) The Graph Search results are displayed in a graph format by default. You can toggle to **Table** to view the results in a table format. In addition, you can always export the graph results using the icon at the top of the page to a PNG, SVG, or TSV file. Table results can only be exported to a TSV file.
+    You have the option to **Run in same tab** or **Run in new tab**.
+4. (Optional) The Graph Search results are displayed in a graph format by default. You can select the **Table** tab to view the results in a table format. In addition, you can always export the graph results using the icon at the top of the page to a PNG, SVG, or TSV file. Table results can only be exported to a TSV file.
 5.  (Optional) Perform additional investigation on the graph or table results.
 
     On the graph results, you can either hover or select different nodes for further investigation. While in the table results, you can select any cell in the table for further investigation.

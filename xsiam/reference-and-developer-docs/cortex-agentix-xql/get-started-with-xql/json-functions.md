@@ -6,17 +6,26 @@ tags:
 
 # JSON functions
 
-The Cortex Query Language (XQL) includes a number of JSON functions. Before using any of these functions, it's important to understand how Cortex XSIAM treats JSON so you can accurately formulate your queries using the correct syntax.
+The Cortex Query Language (XQL) includes the following JSON functions:
+
+* [`json_extract`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/functions/json_extract)
+* [`json_extract_scalar`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/functions/json_extract_scalar)
+* [`json_extract_array`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/functions/json_extract_array)
+* [`json_extract_scalar_array`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/functions/json_extract_scalar_array)
+* [`json_path_extract`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/functions/json_path_extract)
+* [`to_json_string`](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/functions/to_json_string)
+
+Before using any of these functions, it's important to understand how Cortex XSIAM treats JSON so you can accurately formulate your queries using the correct syntax.
 
 {% hint style="warning" %}
-JSON field names are case-sensitive, so the key to field pairing must be identical in an XQL query for results to be found. For example, if a field value is `"TIMESTAMP"` and your query is defined to look for "timestamp", no results will be found.
+JSON field names are case-sensitive, so the key to field pairing must be identical in an XQL query for results to be found. For example, if a field name is `"TIMESTAMP"` and your query looks for `"timestamp"`, no results are found.
 {% endhint %}
 
 <details>
 
 <summary>&#x3C;json_path></summary>
 
-Each JSON function includes defining a `<json_path>` in both the regular syntax and when using the syntatic sugar format. The `<json_path>` argument identifies the data of the JSON object you want to extract using dot-notation. When using the regular syntax, the beginning of the object is represented by a `$`. This `$` is not required when using the syntatic sugar format.
+Each JSON function includes defining a `<json_path>` in both the regular syntax and when using the syntactic sugar format. The `<json_path>` argument identifies the data of the JSON object you want to extract using dot-notation. When using the regular syntax, the beginning of the object is represented by a `$`. This `$` is not required when using the syntactic sugar format.
 
 Example
 
@@ -37,13 +46,11 @@ Then the path using the regular syntax:
 $.a_field
 ```
 
-Returns `"This is a_field value"`, while the path using the regular syntax:
+Returns `"This is a_field value"`. The following path returns `"This is c_field value"`:
 
 ```json
 $.b_field.c_field
 ```
-
-Returns `"This is c_field value"`.
 
 </details>
 
@@ -59,17 +66,17 @@ For example, when using the `json_extract` function, the previous regular syntax
 
 Previous regular syntax for the `json_extract` function:
 
-```json
+```sql
 json_extract(<json_object_formatted_string>, <json_path>)
 ```
 
 Updated regular syntax for the `json_extract` function, where the `<json_field>` now includes single quotation marks as `'<json_field>'`:
 
-```json
+```sql
 json_extract(<json_object_formatted_string>, "['<json_field>']")
 ```
 
-For each JSON function, the regular syntax can change slightly, but the `"['<json_field>']"` format is the same. The `"['<json_field>']"` identifies the data you want to extract using dot-notation, where the data extracted is dependent on your syntax.
+For each JSON function, the regular syntax can change slightly, but the `"['<json_field>']"` format is the same. The `"['<json_field>']"` identifies the data you want to extract using bracket notation, where the data extracted is dependent on your syntax.
 
 Example
 
@@ -85,14 +92,14 @@ If you have the following JSON object defined:
 
 To extract the data `{"one":1}`, the `"['<json_field>']"` would need to be defined as `"$['a.b'].inn"` for all JSON functions. For example, when using the `json_extract` function, the regular syntax is:
 
-```json
-json_extract(field_json_1, "$['a.b'].inn")
+```sql
+json_extract(json_data, "$['a.b'].inn")
 ```
 
 To extract the data `{"inn": {"one":1}}`, the `"['<json_field>']"` would need to be defined as `"$['a.b']"` for all JSON functions. For example, when using the `json_extract` function, the regular syntax is:
 
-```json
-json_extract(field_json_1, "$['a.b']")
+```sql
+json_extract(json_data, "$['a.b']")
 ```
 
 Example
@@ -109,8 +116,8 @@ If you have the following JSON object defined:
 
 To extract the data `{"one":1}`, the `"['<json_field>']"` would need to be defined as `"$['a.b']['inn.inn']"` for all JSON functions. For example, when using the `json_extract` function, the regular syntax is:
 
-```programlisting
-json_extract(json_field, "$['a.b']['inn.inn']")
+```sql
+json_extract(json_data, "$['a.b']['inn.inn']")
 ```
 
 #### In the syntactic sugar format
@@ -121,17 +128,17 @@ For example, when using the `json_extract` function, the previous syntactic suga
 
 Previous syntactic sugar format for the `json_extract` function:
 
-```json
+```sql
 <json_object_formatted_string> -> <json_path>{}
 ```
 
 Updated syntactic sugar format for the `json_extract` function, where the `<json_field>` now includes quotations as `"<json_field>"`:
 
-```json
+```sql
 <json_object_formatted_string> -> ["<json_field>"]{}
 ```
 
-For each JSON function, the syntax of the syntactic sugar format can change slightly, but the `["<json_field>"]` format is the same. The `["<json_field>"]` identifies the data you want to extract using dot notation, where the data extracted is dependent on your syntax.
+For each JSON function, the syntax of the syntactic sugar format can change slightly, but the `["<json_field>"]` format is the same. The `["<json_field>"]` identifies the data you want to extract using bracket notation, where the data extracted is dependent on your syntax.
 
 Example
 
@@ -147,14 +154,14 @@ If you have the following JSON object defined:
 
 To extract the data `{"one":1}`, the `["<json_field>"]` would need to be defined as `["a.b"].inn` for all JSON functions. For example, when using the `json_extract` function, the syntactic sugar format is:
 
-```json
-json_field -> ["a.b"].inn{}
+```sql
+json_data -> ["a.b"].inn{}
 ```
 
 To extract the data `{"inn": {"one":1}}`, the `["<json_field>"]` would need to be defined as `["a.b"]` for all JSON functions. For example, when using the `json_extract` function, the syntactic sugar format is:
 
-```json
-json_field -> ["a.b"]{}
+```sql
+json_data -> ["a.b"]{}
 ```
 
 Example
@@ -171,8 +178,8 @@ If you have the following `json_object` defined:
 
 To extract the data `{"one":1}`, the `["<json_field>"]` would need to be defined as `["a.b"]["inn.inn"]` for all JSON functions. For example, when using the `json_extract` function, the syntactic sugar format is:
 
-```json
-json_field -> ["a.b"]["inn.inn"]{}
+```sql
+json_data -> ["a.b"]["inn.inn"]{}
 ```
 
 </details>

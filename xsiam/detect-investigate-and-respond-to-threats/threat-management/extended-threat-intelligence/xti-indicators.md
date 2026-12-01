@@ -106,27 +106,3 @@ To add a user-managed indicator:
    2. **Value:** Enter the specific domain, file hash, IP address or URL associated with the indicator. If an indicator with that value already exists, the UI returns an error message.
    3. **Verdict** (Optional): Select one of the following: Unknown, Benign, Suspicious, Malicious
 4. Select **Add**.
-
-## Investigate Indicators
-
-The **Indicators** page lists domains, IP addresses, URLs, and file hashes.
-
-You can access it from **Threat Management → Threat Intelligence → Indicators**.
-
-<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-ec02eb27d1943d409a37d6cf23e13cfed701b43a%2Fxti-indicators.png?alt=media" alt="This screenshot from Cortex UI shows the XTI Indicators page listing indicators." height="415" width="624"><figcaption></figcaption></figure>
-
-You can use this page to view data and discover relationships between specific indicators and the broader threat landscape. The main tab contains all indicators and you can also view dedicated tabs for **Domain**, **File Hash**, **IP**, and **URL** indicator types.
-
-The widgets at the top of the page provide visualizations that help you understand the breakdown of the indicators by type, verdict, and association with threat objects.
-
-You can search and filter by fields such as value, type, threat actors, malware families, verdict, and tags.
-
-When you select an indicator, a side pane opens, providing highlights designed for rapid tactical assessment and information about related threat actors and malware families.
-
-* **Overview**: Shows highlights such as description, summary, and tags.
-* **Detections**: Lists cases and issues associated with the specific indicator, including cases based on direct IOC observation and cases based on Behavioral Threat Analysis (BTA). Select a **Cases** or **Issues** grouping to view cases or issues in a tabular view.
-* **Associations**: Lists related threat actors and malware families.
-* **Reports**: Shows reports related to the indicator.
-
-\
-<br>

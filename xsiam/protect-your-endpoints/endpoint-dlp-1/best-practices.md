@@ -55,7 +55,7 @@ Block files originating from the internal company portal (source) that are movin
 
 <summary>Refer to HITS in the data-in-motion table to understand the impact of the rules</summary>
 
-**HITS** show the number of raised issues. This only appears when the BLOCK or REPORT action rules are matched.
+**HITS** show the number of raised issues. HITS are only counted when a BLOCK or REPORT action rule is matched.
 
 Refer to **Modules** → **Data Security** → **Data Security Issues** → **Threats**, to view the details of the alert or incident that the DLP system has flagged. The issue is raised when a user action or system event matches the conditions of the data-in-motion rule.
 

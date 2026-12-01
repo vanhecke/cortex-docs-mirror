@@ -1,12 +1,12 @@
 ---
-description: Datasets from Windows endpoints using the Cortex XDR Forensics Add-on.
+description: Datasets from Windows endpoints using the Cortex XSIAM Forensics add-on.
 tags:
   - cortex-xsiam
 ---
 
 # Forensics datasets
 
-Windows endpoints using the Cortex XDR Forensics Add-on write to the following datasets:
+Windows endpoints using the Cortex XSIAM Forensics add-on write to the following datasets:
 
 * `forensics_amcache`
 * `forensics_application_resource_usage`

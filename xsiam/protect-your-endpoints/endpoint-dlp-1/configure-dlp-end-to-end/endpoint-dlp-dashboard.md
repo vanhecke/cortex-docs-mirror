@@ -31,6 +31,10 @@ The following table describes each coverage widget and the action to take.
 | **DLP endpoints coverage**   | The number of eligible endpoints with Endpoint DLP in their policy and without it. Eligible endpoints run Windows or macOS with Cortex agent 9.1 or later. | Endpoints without DLP in their policy aren't inspected, so sensitive data can leave them without a DLP issue. Add Endpoint DLP to the policy applied to uncovered endpoints. |
 | **Web enforcement coverage** | The number of endpoints with DLP in their policy, including how many have the Cortex browser extension installed.                                          | Without the extension, Endpoint DLP doesn't inspect uploads to web apps. Deploy the extension through endpoint policy or MDM.                                                |
 
+{% hint style="info" %}
+The coverage widgets show data only for endpoints that are currently connected to Cortex. Disconnected endpoints aren't included in the coverage counts.
+{% endhint %}
+
 ### Find where sensitive data is at risk
 
 The risk widgets use DLP issues from the selected timeframe. A DLP issue is created when a data-in-motion rule matches. Each issue records the severity, the action taken (blocked or reported), the channel and destination, the matched data profiles, and the file size.

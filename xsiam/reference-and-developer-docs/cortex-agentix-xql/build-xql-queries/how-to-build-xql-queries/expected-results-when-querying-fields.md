@@ -10,7 +10,7 @@ The following are returned when querying fields:
 
 * If specific fields are stated in the [fields](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/stages/fields) stage, those exact fields will be returned.
 * If no fields are stated in the query, the `xdm_core` fieldset will be returned.
-* Unmapped fields are treated as NULL. An unmapped field is a `xdm` field that hasn't been mapped from the relevant datasets using a Data Model Rule.
+* Unmapped fields are treated as NULL. An unmapped field is an `xdm` field that hasn't been mapped from the relevant datasets using a Data Model Rule.
 * By default, the `_time` system field will be added to all data model queries. Yet, the `_time` system field will not be added to queries that contain the `comp` stage.
 * For dataset queries, all current system fields will be returned, even if they are not stated in the query.
 * For UNION between XDM and dataset, each part of the UNION will return its own fields.

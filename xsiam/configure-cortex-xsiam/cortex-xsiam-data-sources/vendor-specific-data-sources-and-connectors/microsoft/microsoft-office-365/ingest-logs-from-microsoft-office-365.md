@@ -23,7 +23,7 @@ Microsoft will retire the [Legacy Alerts (v1)](https://learn.microsoft.com/en-us
 * To ingest **email** logs and data from Microsoft Office 365, use the dedicated data collector. For more information, see [Ingest logs and data from Microsoft 365](../microsoft-office-365-email/ingest-logs-and-data-from-microsoft-365).
 {% endhint %}
 
-Cortex XSIAM can ingest the following logs and data from Microsoft Office 365 Management Activity API and Microsoft Graph API using the Office 365 data collector. Alerts are collected with a delay of 5 minutes. To ensure full detection coverage, we recommend configuring both the Microsoft Office 365 data collector and the Microsoft Azure Event Hub collector. While both collectors share some activities, each API also contains activities that are uniquely available in them; configuring both ensures no activities are missed from detections. While this can result in some data duplication, it is the recommended approach for maximum visibility. For more information, see [Ingest logs from Microsoft Azure Event Hub](../azure-event-hub/ingest-logs-from-microsoft-azure-event-hub).
+Cortex XSIAM can ingest the following logs and data from Microsoft Office 365 Management Activity API and Microsoft Graph API using the Office 365 data collector. Alerts are collected with a delay of 5 minutes.
 
 *   Microsoft Office 365 audit events from Management Activity API, which provides information about various user, administrator, system, and policy actions and events from Office 365, Microsoft Entra ID (formerly known as Azure AD) and MDO activity logs.
 
@@ -154,7 +154,7 @@ For more information on Microsoft Azure, see the following instructions in the M
           * Non-interactive user sign-ins.
           * Service principal sign-ins.
           * Managed Identities for Azure resource sign-ins.
-        * We recommend using the [Azure Event Hub collector](../azure-event-hub/ingest-logs-from-microsoft-azure-event-hub) along with the **Azure AD Authentication Logs** option to ensure optimal data delivery and full detection coverage.
+        * Microsoft recently began strictly enforcing service-specific API rate limits (throttling) on the Microsoft Graph API. Because the Office 365 data collector polls the Microsoft Graph API for Microsoft Entra ID audit and sign-in logs, high-volume environments can experience significant ingestion delays, in many cases exceeding 24 hours. For production environments, we recommend using the Microsoft Azure Event Hub collector instead of the **Azure AD Authentication Logs** option to avoid these issues. For more information, see [Ingest logs from Microsoft Azure Event Hub](../azure-event-hub/ingest-logs-from-microsoft-azure-event-hub).
       * **Azure AD Audit Logs**: [Azure AD Audit logs](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-audit-logs) includes different categories, such as User Management, Group Management and Application Management.
       * **Alerts**: When this checkbox is selected, define how alerts are collected by selecting one of the following options:
         * **Security Alerts V2** (Default): Alerts are collected via the [v2 GA](https://learn.microsoft.com/en-us/graph/api/resources/security-alert?view=graph-rest-1.0) endpoint.

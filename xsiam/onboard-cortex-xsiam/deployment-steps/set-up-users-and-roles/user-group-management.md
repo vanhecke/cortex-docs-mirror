@@ -48,40 +48,40 @@ To govern user-to-group lifecycle relationships within individual tenant workloa
 
 **Strategy A: Native local custom groups (default method)**
 
-This default method allows you to associate users with groups created and managed within Cortex XDR.
+This default method allows you to associate users with groups created and managed within Cortex XSIAM.
 
 * **Methodology**: System administrators manually build structural custom groups directly in the tenant console or the Cortex Gateway, explicitly assigning individual accounts into the member list.
 * **Prerequisites for allocation**: The user identity must first exist in the Customer Support Portal (CSP) or have finished a first Single Sign-On (SSO) authentication sequence. For CSP users, the account must also be assigned the specific **Cortex User** role within the support portal configuration. If this role is not assigned, the user will be unable to log in through the CSP and will only be able to log in through SSO (if configured). For more information, see [Set up users, groups, and roles]().
 
 **Strategy B: SAML dynamic group mapping (IdP is the source of truth)**
 
-This approach establishes your corporate Identity Provider (IdP) as the absolute source of truth, allowing group assignments defined in your enterprise directory to be seamlessly reused inside Cortex XDR.
+This approach establishes your corporate Identity Provider (IdP) as the absolute source of truth, allowing group assignments defined in your enterprise directory to be seamlessly reused inside Cortex XSIAM.
 
-* **Methodology**: Administrators create user group shells inside Cortex XDR and associate them with the user groups defined in the IdP. This allows you to reuse your existing organizational hierarchy, access permissions, and team structures directly into the security operations console without introducing operational fragmentation or duplicative group-association overhead.
+* **Methodology**: Administrators create user group shells inside Cortex XSIAM and associate them with the user groups defined in the IdP. This allows you to reuse your existing organizational hierarchy, access permissions, and team structures directly into the security operations console without introducing operational fragmentation or duplicative group-association overhead.
 * **Note on role requirements**: Users who authenticate only through Single Sign-On (SSO) do not require the **Cortex User** role in the CSP. Their access and permissions are managed via the SAML group mappings and the default role configured in your SSO settings.
 * **Configuration steps**:
   * **For Okta environments**: For step-by-step instructions, see [Set up Okta as the Identity Provider Using SAML 2.0](../set-up-authentication/set-up-okta-as-the-identity-provider-using-saml-2.0). Pay close attention to configuring the group attribute statement to pass the user's groups in the SAML assertion token.
   * **For Microsoft Entra ID (Active Directory) environments**: For step-by-step instructions, see [Set up Microsoft Entra ID as the Identity Provider Using SAML 2.0](../set-up-authentication/set-up-microsoft-entra-id-as-the-identity-provider-using-saml-2.0). You must configure Entra ID to emit user group claims in the token.
-* **Critical capitalization requirement**: String evaluation across authentication mappings, attribute configurations, and group designations enforces absolute case mapping rules. Strict attention to exact character capitalization must be maintained across all configurations. If the group name string in the IdP does not match the string in Cortex XDR with identical uppercase and lowercase letters, the mapping will fail, and users will not inherit their permissions.
-* **Active session mechanics**: This flow operates dynamically during user login and does not alter or update the permanent group mappings listed within the Cortex XDR console. The session flow works as follows:
+* **Critical capitalization requirement**: String evaluation across authentication mappings, attribute configurations, and group designations enforces absolute case mapping rules. Strict attention to exact character capitalization must be maintained across all configurations. If the group name string in the IdP does not match the string in Cortex XSIAM with identical uppercase and lowercase letters, the mapping will fail, and users will not inherit their permissions.
+* **Active session mechanics**: This flow operates dynamically during user login and does not alter or update the permanent group mappings listed within the Cortex XSIAM console. The session flow works as follows:
   1. The user logs in via SSO.
   2. Based on the SAML assertions coming from the Identity Provider (IdP), the list of IdP groups associated with that user is extracted.
   3. These extracted groups are used to associate the user with the local Cortex Groups based on the **SAML Group Mapping** field configured within the Cortex group settings.
   4. These mapped groups are associated with the user for the length of the current authenticated session.
-  5. Consequently, these groups do not appear in the persistent list of Cortex groups associated with this user inside the Cortex XDR console.
+  5. Consequently, these groups do not appear in the persistent list of Cortex groups associated with this user inside the Cortex XSIAM console.
 
 **Strategy C: Cloud Identity Engine (CIE) directory sync**
 
 This process utilizes the CIE directory to manage and arrange organizational group mappings in advance.
 
-* **Methodology**: The Cloud Identity Engine (CIE) uses the System for Cross-domain Identity Management (SCIM) protocol to automatically synchronize groups from your Identity Provider (IdP) directly into CIE. Then, Cortex XDR synchronizes the CIE groups that were selected using **Import AD Group** into its local list of groups.
+* **Methodology**: The Cloud Identity Engine (CIE) uses the System for Cross-domain Identity Management (SCIM) protocol to automatically synchronize groups from your Identity Provider (IdP) directly into CIE. Then, Cortex XSIAM synchronizes the CIE groups that were selected using **Import AD Group** into its local list of groups.
 * **Configuration steps**: To configure and connect the underlying identity engine pipeline to your enterprise directory infrastructure before mapping groups locally, see the step-by-step onboarding instructions in [Set up Cloud Identity Engine](../set-up-cloud-identity-engine).
 * **Synchronization processing delay**: Because the directory sync between CIE and the Cortex tenant runs on a periodic background schedule, a delay of a few hours may occur after the list of groups changes in your IdP, or when a mapping between groups and users changes in CIE.
 
 {% hint style="warning" %}
 ### Important
 
-The Cloud Identity Engine (CIE) is used exclusively for directory group management; it is not utilized for individual user account management, provisioning, or authentication workflows. Consequently, disabling, suspending, or removing user objects directly within CIE does not automatically disable, restrict, or delete those corresponding users inside Cortex XDR. If you use Single Sign-On (SSO) for Cortex XDR authentication, see the User De-provisioning and Restrictions section in [Authenticate users using SSO](https://app.gitbook.com/s/cyIgISZgANJYkmLlnwdK/onboard-cortex-xdr/deployment-steps/set-up-authentication#UUID-ad5006d0-cb45-2631-bed2-129d796c6a74) for complete instructions on handling directory lifecycle cleanups and managing stale accounts.
+The Cloud Identity Engine (CIE) is used exclusively for directory group management; it is not utilized for individual user account management, provisioning, or authentication workflows. Consequently, disabling, suspending, or removing user objects directly within CIE does not automatically disable, restrict, or delete those corresponding users inside Cortex XSIAM. If you use Single Sign-On (SSO) for Cortex XSIAM authentication, see the User De-provisioning and Restrictions section in [Authenticate users using SSO](../set-up-authentication/authenticate-users-using-sso) for complete instructions on handling directory lifecycle cleanups and managing stale accounts.
 {% endhint %}
 
 </details>

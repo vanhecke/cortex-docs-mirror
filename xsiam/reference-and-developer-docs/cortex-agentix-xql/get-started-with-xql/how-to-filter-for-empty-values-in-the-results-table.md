@@ -11,17 +11,17 @@ When building a query, you can filter for empty values in the results table, whi
 *   Exclude null and empty strings using the following syntax:
 
     ```sql
-    <name of field> != null and <field name> != ""
+    <field_name> != null and <field_name> != ""
     ```
 *   Include null or empty strings using the following syntax:
 
     ```sql
-    <name of field> = null or <field name> = ""
+    <field_name> = null or <field_name> = ""
     ```
 
 **Example:**
 
-Below is an example of filtering your endpoint data in the results table to exclude all null values and any empty strings for a user.
+The following example filters your endpoint data in the results table to exclude all null values and any empty strings for a user.
 
 ```sql
 config timeframe = 90d

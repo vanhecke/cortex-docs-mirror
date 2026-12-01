@@ -8,13 +8,6 @@ tags:
 
 # Cortex Data Loss Prevention (DLP) module overview
 
-{% hint style="warning" %}
-### Prerequisite
-
-* Endpoint DLP add-on license
-* Cortex agent 9.1 and later for Windows and macOS
-{% endhint %}
-
 The Cortex Data Loss Prevention (DLP) module provides a unified, flexible solution for preventing the exfiltration of sensitive data. It continuously enforces policies on endpoints (even offline) across web, local application, USB, and file share channels, protecting both on-premises and cloud environments.
 
 The DLP module is active only on endpoints that have the Endpoint DLP add-on and an enabled DLP rule assigned.
@@ -30,7 +23,7 @@ The following table lists the platform, browser, and endpoint requirements for t
 | Requirement                                     | Supported                                                                                                                                                                                                           |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Operating systems                               | <ul><li>Windows: x64 (ARM CPU architecture isn't supported)</li><li>macOS</li></ul>                                                                                                                                 |
-| Windows Server                                  | Cortex agent 9.1 and later                                                                                                                                                                                          |
+| Windows Server                                  | Supported from Cortex agent 9.1                                                                                                                                                                                     |
 | Browsers for the Cortex data security extension | <ul><li>Google Chrome (Chrome Enterprise isn't supported in MDM mode)</li><li>Microsoft Edge</li></ul>                                                                                                              |
 | Local applications                              | Some predefined local applications are supported on only one platform. For details, see the predefined local applications in [Create endpoint applications](configure-dlp-end-to-end/create-endpoint-applications). |
 | Endpoint management                             | The Cortex Data Security Extension requires the endpoint to be joined to a domain or the browser to be managed, depending on the activation mode.                                                                   |
@@ -61,19 +54,17 @@ The following table lists the platform, browser, and endpoint requirements for t
 
 **Platform**
 
-* Supported operating systems: Windows and macOS. Windows Server is supported from Cortex agent 9.1 and later.
-* Installation package size: 80 MB to 110 MB.
+* Supported operating systems: Windows and macOS.
 * Performance on Windows: Copying large folders or heavy use of removable media can increase CPU load.
 
 **Channels**
 
 * USB channel on Windows:
   * Before Windows 11 version 22H2, DLP tracks only files copied to USB drives through File Explorer, Command Prompt, PowerShell, `robocopy`, or `xcopy`.
-  * On Windows 11 version 22H2 and later, DLP tracks files copied by any application that uses the Windows copy API. Third-party copy applications aren't supported.
+  * On Windows 11 version 22H2 and later, DLP tracks files copied by any application that uses the Windows copy API.
 * File share channel:
   * Requires Cortex agent 9.4 and later. A data-in-motion rule applies to all network file shares. You can't limit the rule to specific shares or exclude approved shares.
   * Limitation on macOS: The file share channel requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
-* Email: DLP inspects the content of both local Microsoft email clients and web-based email, but it doesn't evaluate the recipient. For example, if a user sends financial information, DLP blocks the email based solely on the restricted content, regardless of the recipient.
 * AI coding tools on macOS: DLP doesn't track the child/helper processes of Claude Code or Cursor. So if the file isn't directly uploaded into these tools, it isn't inspected. A fix is planned for the upcoming release.
 
 **Browser extension**
@@ -81,7 +72,7 @@ The following table lists the platform, browser, and endpoint requirements for t
 * Activation mode requirements: **Forced activation (by XDR)** requires the endpoint to be joined to a domain. **MDM** requires Chrome and Edge to be managed by a supported management tool, such as Microsoft Intune or JAMF.
 * Only custom web application groups are supported as the rule **Source**. You can't select predefined web applications.
 * Extensions aren't enabled in Incognito or InPrivate mode by default. We recommend disabling Incognito or InPrivate mode with browser policies.
-* Installing both the Cortex Data Security Extension and the Prisma Browser extension can cause repeated scanning when users upload files.
+* The Cortex Data Security Extension and the Prisma Browser extension can't run side by side. If both extensions are installed, remove one of them.
 
 **File inspection**
 

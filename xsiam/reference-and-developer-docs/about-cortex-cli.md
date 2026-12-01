@@ -12,25 +12,6 @@ The Cortex CLI is a unified command-line tool that integrates scanning for [Clou
 
 **Scope**: The Cortex CLI evaluates findings against Unified Application Security Policies and returns structured results with policy correlation, severity breakdowns, and remediation guidance. The Cortex CLI does not create, edit, or delete policies; all policy management operations are performed through the Cortex Cloud tenant or the public API.
 
-## Primary use cases
-
-The CLI supports the following primary workflows:
-
-* **Local code development (AppSec)**: Enable developers to detect hardcoded secrets, IaC misconfigurations, and vulnerable dependencies directly from their terminal before committing code
-* **CI/CD automation**: Embed security checks into build scripts (such as Jenkins, GitHub Actions) to automatically detect issues and enforce security gates during the build process
-* **Container Workloads (CWP)**: Integrate container scanning directly into CI builds to detect vulnerabilities and malware before images are pushed to production registries
-* **API Testing**: Evaluate application endpoints for high-risk vulnerabilities and specification leaks as a standard step prior to deployment
-
-## Core capabilities
-
-The Cortex CLI consolidates multi-domain security scanning into a single executable tool:
-
-* **Unified scanning engine**: Integrates native scanning for Cloud Workload Protection (CWP), API Security, and Code Security. A single set of global flags controls authentication, output format, upload behavior, and error handling across all scan types
-* **Code security**: Detects hardcoded secrets, Infrastructure-as-Code (IaC) misconfigurations, and open-source dependency vulnerabilities (SCA) directly within developer environments. The SCA scanner generates Software Bills of Materials (SBOMs) for supply chain compliance
-* **Container security (CWP)**: Generates Software Bill of Materials (SBOMs) and detects vulnerabilities or malware in container images before registry push. Container scanning integrates directly into CI builds to prevent vulnerable images from reaching production registries
-* **API risk validation**: Identifies vulnerabilities, sensitive data leaks, and configuration errors by analyzing OpenAPI and Swagger specifications. API testing validates application endpoints for high-risk vulnerabilities and specification leaks as a standard step prior to deployment
-* **Automated security guardrails**: Enforces compliance directly within CI/CD pipelines by dynamically blocking deployments that violate organizational security policies
-
 ## Prerequisites
 
 Before installing and running the Cortex CLI, verify that your environment and account meet the following system and access requirements:
@@ -38,4 +19,28 @@ Before installing and running the Cortex CLI, verify that your environment and a
 | Prerequisite | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | License      | An active Cortex Cloud license with the Application Security add-on for Code Security if required                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| Permissions  | <p>The API key must be associated with a user or role that has <strong>CLI Tools</strong> permissions:</p><ul><li><p><strong>View</strong>: grants read-only access (sufficient for <code>--upload-mode no-upload</code>).</p><p>This role is not supported for CWP, as the CWP system does not support offline mode.</p></li><li><strong>View/Edit</strong>: grants full access including scan result upload (required for <code>--upload-mode upload</code> and --<code>upload-mode no-code</code>)</li></ul><p>There are no preconfigured CLI-specific roles. Add the CLI Tools permission to an existing role or create a dedicated custom role.</p> |
+| Permissions  | <p>The API key must be associated with a user or role that has <strong>CLI Tools</strong> permissions:</p><ul><li><p><strong>View</strong>: grants read-only access (sufficient for <code>--upload-mode no-upload</code>).</p><p>This role is not supported for CWP, as the CWP system does not support offline mode.</p></li><li><strong>View/Edit</strong>: grants full access including scan result upload (required for <code>--upload-mode upload</code> and <code>--upload-mode no-code</code>)</li></ul><p>There are no preconfigured CLI-specific roles. Add the CLI Tools permission to an existing role or create a dedicated custom role.</p> |
+
+## Capabilities and use cases
+
+The Cortex CLI runs Code Security, Cloud Workload Protection, and API Security scans from one executable. A single set of global flags controls authentication, output format, upload behavior, and error handling across all scan types.
+
+| Scan module                     | What the scan detects                                                                                                                                                                                          | Use when                                                                                                                           |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Code Security (AppSec)          | Hardcoded secrets, Infrastructure-as-Code (IaC) misconfigurations, and open-source dependency vulnerabilities (SCA). The SCA scanner generates Software Bills of Materials (SBOMs) for supply chain compliance | Developers scan from their terminal before committing code, or a CI/CD pipeline scans the repository during the build              |
+| Cloud Workload Protection (CWP) | Vulnerabilities and malware in container images. The scan generates SBOMs for the scanned image                                                                                                                | A CI build produces a container image that must be scanned before the image is pushed to a production registry                     |
+| API Security                    | Vulnerabilities, sensitive data leaks, and configuration errors in OpenAPI and Swagger specifications                                                                                                          | Application endpoints must be validated for high-risk vulnerabilities and specification leaks as a standard step before deployment |
+
+To enforce security gates in CI/CD, embed the Cortex CLI in build scripts (such as Jenkins or GitHub Actions). The Cortex CLI blocks deployments that violate organizational security policies.
+
+## Next steps
+
+1. [Connect Cortex CLI](about-cortex-cli/connect-cortex-cli): Install the Cortex CLI and authenticate it to your tenant.
+2. [Cortex CLI usage](about-cortex-cli/cortex-cli-usage): Learn the command structure and run your first scan.
+3. Configure scans for each module:
+   * [Cortex CLI for Code Security](about-cortex-cli/cortex-cli-for-code-security)
+   * [Cortex CLI for Cloud Workload Protection](about-cortex-cli/cortex-cli-for-cloud-workload-protection)
+   * [Cortex CLI for API Security](about-cortex-cli/cortex-cli-for-api-security)
+4. Look up flags and pipeline behavior:
+   * [Cortex CLI common command line reference guide](about-cortex-cli/cortex-cli-common-command-line-reference-guide)
+   * [Exit codes and error handling](about-cortex-cli/exit-codes-and-error-handling)

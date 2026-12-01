@@ -44,7 +44,7 @@ Build Graph Search queries to search your assets and findings by their relations
 8. Repeat steps **#5** to **#7** until you've finished building your query logic.
 9.  When your query is complete, or at any time that you want to view the query results, click **Search**.
 
-    The Graph Search results are displayed in a graph format by default. You can toggle to **Table** to view the results in a table format. In addition, you can export the graph results using the icon at the top of the page to a PNG, SVG, or TSV file.
+    The Graph Search results are displayed in a graph format by default. You can select the **Table** tab to view the results in a table format. In addition, you can export the graph results using the icon at the top of the page to a PNG, SVG, or TSV file.
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Tip</h3><ul><li>After running the query, you can view the complete query by hovering over the last <strong>THAT...</strong> in the Graph Search query interface, and the query is displayed in a tooltip.</li><li>If your query doesn't find any results or you want to change your query for any reason, you can always click anywhere in the Graph Search query interface, where your existing query is defined, to display the complete query, update your query, and rerun the search.</li></ul></div>
 10. You can save your query to the Query Library by clicking **Save Query**.

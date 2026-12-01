@@ -24,7 +24,7 @@ Since March 2023, Microsoft request security vendors to sign binaries using [Tru
 
 Cortex XDR agent versions later than 8.3-CE will automatically detect an ACS-unsupported OS and allow the installation to complete successfully.
 
-In agent versions 7.9.103-CE and 8.3-CE, to override the default behavior, admin must provide an MSI flag, `NO_ACS_SUPPORT=1`, as a parameter to the installer. This flag indicates that the installation is to be made on an ACS-unsupported operating system. A fresh installation is needed for using this flag.
+In agent versions 7.9-CE and 8.3-CE, to override the default behavior, admin must provide an MSI flag, `NO_ACS_SUPPORT=1`, as a parameter to the installer. This flag indicates that the installation is to be made on an ACS-unsupported operating system. A fresh installation is needed for using this flag.
 
 {% hint style="info" %}
 ### Note
@@ -39,14 +39,14 @@ If upgrading from a 7.5-CE release line, even without explicitly providing the i
 {% hint style="info" %}
 ### Note
 
-Cortex XDR agent 7.9 was the last version to support Windows 7. Release 7.9.103-CE gives extended support until December 31, 2027. No new capabilities will be developed for these OS versions.
+Cortex XDR agent 7.9 was the last version to support Windows 7. Release 7.9.104-CE gives extended support until December 31, 2027. No new capabilities will be developed for these OS versions.
 {% endhint %}
 
 <table><thead><tr><th width="307.3828125">Windows 7 Operating System</th><th width="235.59375">8.0 and later versions</th><th width="206.34765625">7.9.103‑CE</th></tr></thead><tbody><tr><td>Windows 7 Operating System</td><td>8.0 and later versions</td><td>7.9.103‑CE</td></tr><tr><td>RTM</td><td>—</td><td>—</td></tr><tr><td><p>Windows 7 SP1</p><p>(All editions except Home)</p></td><td>—</td><td>✓</td></tr><tr><td>Embedded Standard 7 SP1</td><td>—</td><td>✓</td></tr><tr><td><p>Embedded POSReady 7</p><p>(Based on Windows 7 SP1)</p></td><td>—</td><td>✓</td></tr></tbody></table>
 
 ### Windows 8
 
-All Windows 8 variants were supported until January 2023 (Microsoft EOL + 3 years). Release 7.9-CE, up to release 7.9.103-CE, supports Windows 8.1
+All Windows 8 variants were supported until January 2023 (Microsoft EOL + 3 years). Release 7.9-CE, up to release 7.9.104-CE, supports Windows 8.1
 
 No new capabilities will be developed for this OS versions.
 
@@ -89,7 +89,7 @@ The Datacenter edition is tested for compatibility. Unless specifically stated o
 
 Release 7.9-CE, up to release 7.9.102-CE, was supported Windows Server until March 19, 2025.
 
-The extended-life agent 7.9.103-CE supports Windows Server 2008 R2 SP1 until December 31, 2027.
+The extended-life agent 7.9.104-CE supports Windows Server 2008 R2 SP1 until December 31, 2027.
 {% endhint %}
 
-<table data-search="false"><thead><tr><th></th><th width="138.5">Cortex XDR agent</th><th width="109.25"></th><th width="108"></th><th width="109.25"></th><th width="105.5"></th><th width="110"></th><th width="110"></th></tr></thead><tbody><tr><td></td><td>9.4</td><td>9.3</td><td>9.2</td><td>9.1-CE</td><td>9.1</td><td>8.7-CE</td><td>7.9.103-CE</td></tr><tr><td>2025</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2022</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2019 LTSC<br>2019 Core</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2016</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2012 (Support until Oct 2027)<br>2012 R2 (Support until Oct 2027)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2012 Core</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2008 R2 SP1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>✓</td></tr></tbody></table>
+<table data-search="false"><thead><tr><th></th><th width="138.5">Cortex XDR agent</th><th width="109.25"></th><th width="108"></th><th width="109.25"></th><th width="105.5"></th><th width="110"></th><th width="110"></th></tr></thead><tbody><tr><td></td><td>9.4</td><td>9.3</td><td>9.2</td><td>9.1-CE</td><td>9.1</td><td>8.7-CE</td><td>7.9.104-CE</td></tr><tr><td>2025</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2022</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2019 LTSC<br>2019 Core</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2016</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2012 (Support until Oct 2027)<br>2012 R2 (Support until Oct 2027)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2012 Core</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>—</td></tr><tr><td>2008 R2 SP1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>✓</td></tr></tbody></table>
