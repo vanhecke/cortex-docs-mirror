@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-30",
+  "sha": "6c7348edaca66d6018ad7eccac1e6166586e1113",
+  "committed_at": "2026-11-30T19:53:08+02:00",
+  "packs": [
+    {
+      "name": "ArcherRSA",
+      "insertions": 87,
+      "deletions": 3
+    },
+    {
+      "name": "Base",
+      "insertions": 112,
+      "deletions": 4
+    },
+    {
+      "name": "Censys",
+      "insertions": 689,
+      "deletions": 41
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 62,
+      "deletions": 2
+    },
+    {
+      "name": "FeedMitreAttackv2",
+      "insertions": 12,
+      "deletions": 1
+    },
+    {
+      "name": "FortiManager",
+      "insertions": 555,
+      "deletions": 41
+    },
+    {
+      "name": "Netcraft_V2",
+      "insertions": 363,
+      "deletions": 2
+    },
+    {
+      "name": "PowerDNS",
+      "insertions": 207,
+      "deletions": 0
+    },
+    {
+      "name": "ZeroNetworksSegment",
+      "insertions": 1078,
+      "deletions": 7
+    },
+    {
+      "name": "Zscaler",
+      "insertions": 205,
+      "deletions": 7
+    }
+  ],
+  "commits": [
+    {
+      "sha": "0088d594418f21f7f7eb65eaca5a5e5e96dfe882",
+      "subject": "[CRTX-301008] PowerDNS PowerDNS Modeling Rule (#46776)"
+    },
+    {
+      "sha": "ded38c2324eb50f70bd68ea6e1a232382fc7d440",
+      "subject": "CIAC-19261: CommonServerPython - enforce three-gate check in safe_pickle_loads (#46738)"
+    },
+    {
+      "sha": "ff6a54e866ac18f40a953d0f03323c8b3e2bb06d",
+      "subject": "FortiManager: support Workspace Mode (lock/commit/unlock ADOM on write commands) (#46698)"
+    },
+    {
+      "sha": "650c2cef94a9c21cb8c440e696ab8be65149d24b",
+      "subject": "CIAC-18461: Netcraft - add impersonation_target_id and impersonation target list commands (#46624)"
+    },
+    {
+      "sha": "9000bbf83b8a9f30fdb02e7091acc5ad4e330554",
+      "subject": "Fix / CIAC-19200 / MITRE widget script still failing as a chart widget through the XSIAM wrapper (#46783)"
+    },
+    {
+      "sha": "2a6b9d29bea5ff46232201b0974f52ab9f7e9f52",
+      "subject": "XSUP-81674: Zscaler and ZscalerZIdentity denylist list/remove support blacklistUrlsDetailsList (#46728)"
+    },
+    {
+      "sha": "d350ca92cbe74ddee73091d903a435ebbdabbcdb",
+      "subject": "Censys Release 3.3.0 (#46789)"
+    },
+    {
+      "sha": "e31091b07a622144957e3cafeb97a28413a2932f",
+      "subject": "Zero Networks Segment: add Zero Networks Segment Assets integration (asset lookup, quarantine, unquarantine) (#45921) (#46780)"
+    },
+    {
+      "sha": "4572a5a5ea8a6fa9a59bfc2de9f95f4f5a32838d",
+      "subject": "ParseEmailFilesV2 - Fix Headers Only Emails Parsing (#46777)"
+    },
+    {
+      "sha": "6c7348edaca66d6018ad7eccac1e6166586e1113",
+      "subject": "ArcherRSA: fix fetch-incidents skipping incidents due to date filter (XSUP-82218) (#46781)"
+    }
+  ]
+}
