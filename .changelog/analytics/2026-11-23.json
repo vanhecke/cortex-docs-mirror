@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-23",
+  "source": "analytics",
+  "sha": "8510268a60d2a7c05940c5eb30b0f6274ecee2de",
+  "headline": "The first quiet day after the 22 November batch: no rule moved, count still 1,363",
+  "summary_md": "- **No detector changed.** The export touched no file under `analytics/` — nothing added, withdrawn or edited.\n- The run marker still reads **1,363 detectors**, the figure set the day before.\n- First quiet day after the batch; **22 November** is the last day any rule moved, when 19 rules were added and 54 edited.\n- The marker stepped from **22 to 23 November** with no gap, so this day is quiet rather than pending.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
