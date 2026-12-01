@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-23",
+  "source": "content",
+  "sha": "fd1b871276bb6d6c78717064c3fe3feb526bf3b8",
+  "headline": "GreyNoise deprecates similarity; Gmail narrows the OAuth scope it requests",
+  "summary_md": "- Six packs, six upstream commits, one each — a small Sunday, and every change is a fix or a deprecation rather than new capability.\n- **GreyNoise** carries the largest churn (+1124/-232): null responses fixed, the similarity commands deprecated and the timeline updated.\n- **Gmail** now requests only `gmail.settings.basic` for read-only settings commands, a reduction in the permissions the integration asks for.\n- Three fetch-behaviour fixes: **SOCRadar** v2.4.0 adds missed-alarm checks and API retries, **qualys** limits fetch-assets batches by detection count, and **TheHiveProject** stops failing on HTTP 207.\n- No modeling rules, no new integrations, and no ingestion parsing moved.",
+  "highlights": [
+    {
+      "title": "GreyNoise deprecates its similarity commands",
+      "detail": "Upstream #46693 (carrying #46591) fixes null responses, deprecates similarity and updates the timeline at 1,124 insertions against 232 deletions — the deprecation is the part that will break existing playbooks.",
+      "paths": [
+        "Packs/GreyNoise"
+      ]
+    },
+    {
+      "title": "Gmail requests a narrower OAuth scope",
+      "detail": "Upstream #46683 asks for only `gmail.settings.basic` on read-only settings commands (+60/-14), so the consent the integration needs is smaller than before.",
+      "paths": [
+        "Packs/Gmail"
+      ]
+    },
+    {
+      "title": "SOCRadar v2.4.0 adds missed-alarm checks and API retries",
+      "detail": "Upstream #46690 applies both to Incidents v4 and Multi-Tenant fetch at 935 insertions against 14 deletions, the day's second-largest change.",
+      "paths": [
+        "Packs/SOCRadar"
+      ]
+    },
+    {
+      "title": "Qualys VMDR limits fetch-assets batches by detection count",
+      "detail": "Upstream #46637 under XSUP-80939 changes how asset fetching is batched (+191/-20), which affects pull volume on tenants already collecting from Qualys.",
+      "paths": [
+        "Packs/qualys"
+      ]
+    },
+    {
+      "title": "TheHive no longer fails on 207 Multi-Status",
+      "detail": "Upstream #46686 (XSUP-80889) fixes observable creation when the observable already exists, +158/-3.",
+      "paths": [
+        "Packs/TheHiveProject"
+      ]
+    },
+    {
+      "title": "GenericSQL pins its PostgreSQL driver to psycopg2",
+      "detail": "Upstream #46674 under XSUP-81404 pins the driver in 23 lines, a dependency change rather than a behaviour change.",
+      "paths": [
+        "Packs/GenericSQL"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/GreyNoise": "Null responses fixed, similarity commands deprecated and timeline updated, +1124/-232, upstream #46693 (#46591).",
+    "Packs/SOCRadar": "v2.4.0 adds missed-alarm checks and API retries to Incidents v4 and Multi-Tenant fetch, +935/-14, upstream #46690.",
+    "Packs/qualys": "Qualys VMDR limits fetch-assets batches by detection count, +191/-20, upstream #46637 (XSUP-80939).",
+    "Packs/TheHiveProject": "Observable creation no longer fails on HTTP 207 when the observable already exists, +158/-3, upstream #46686 (XSUP-80889).",
+    "Packs/Gmail": "Read-only settings commands request only `gmail.settings.basic`, +60/-14, upstream #46683.",
+    "Packs/GenericSQL": "PostgreSQL driver pinned to psycopg2, +23/-2, upstream #46674 (XSUP-81404)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
