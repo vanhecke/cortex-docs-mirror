@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-24",
+  "source": "docs",
+  "sha": "230fe901f232115218101077b915d03f59b3e6c5",
+  "headline": "JFrog registry URL guidance reversed; the XQL reference gets tagged throughout",
+  "summary_md": "- **JFrog Container Registry** self-hosted setup was rewritten: the Registry URL must now *not* include `/artifactory`, and Subdomain-style Artifactory servers need DNS, TLS and Artifactory **Administrator** rights.\n- Most of the day's 258 files are a tagging sweep — all 198 pages of the Cortex XQL Command Reference gained `cortex-xsiam` and `cortex-xdr` tags, while about twenty XSIAM pages lost their non-XSIAM tags.\n- **Engine requirements** narrowed RHEL support from \"8.x\" to \"8.2 and later\", and now claims all minor versions only for 9.x and 10.x.\n- The agent release table adds **Cortex XDR agent 7.9.104-CE** (November 25, 2026) and moves its last three GitHub links to GitBook.\n- Everything else is duplicate-word typo fixes — \"the the\", \"and and\", \"to to\", \"enter enter\", \"applet applet\" — across about a dozen pages.",
+  "highlights": [
+    {
+      "title": "JFrog self-hosted Registry URL must no longer carry the /artifactory path",
+      "detail": "The example changed from https://artifactory.example.com/artifactory to https://artifactory.example.com with an explicit \"Don't add /artifactory or any other path\", plus new guidance on non-default ports, using an IP address when supplying a CA certificate, and the Repository Path versus Subdomain Docker access methods — repeated in all three setup flows on the page.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/jfrog/connect-jfrog-container-registry"
+      ]
+    },
+    {
+      "title": "JFrog scanning now states the Artifactory permissions it needs",
+      "detail": "The JFrog user must have read permissions on the Docker repositories to be scanned, and Administrator permissions in Artifactory if the server uses the Subdomain access method.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/jfrog/connect-jfrog-container-registry"
+      ]
+    },
+    {
+      "title": "RHEL support for engines is stated more narrowly",
+      "detail": "The supported-versions table went from \"8.x, 9.x, 10.x — includes all minor versions\" to \"8.2 and later, 9.x, 10.x — includes all minor versions of 9.x and 10.x\", so RHEL 8.0 and 8.1 are no longer covered.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/engines/engine-requirements"
+      ]
+    },
+    {
+      "title": "The whole Cortex XQL Command Reference is now tagged for XSIAM and XDR",
+      "detail": "198 stage, function and reference pages gained a tags block listing cortex-xsiam and cortex-xdr; most pages had no front matter at all before.",
+      "paths": [
+        "xql/readme/summary",
+        "xql/readme/stages/stages-list"
+      ]
+    },
+    {
+      "title": "Two XQL SLA function pages had unusable local-file links",
+      "detail": "Their stage cross-references pointed at file:///0960011/Cortex_XQL_Command_Reference/... paths and are now relative links.",
+      "paths": [
+        "xql/readme/functions/is_sla_breached",
+        "xql/readme/functions/sla_time_remaining"
+      ]
+    },
+    {
+      "title": "Cortex XDR agent 7.9.104-CE appears in the release table",
+      "detail": "Dated November 25, 2026, and the table's remaining GitHub cortex-documentation links were replaced with app.gitbook.com ones.",
+      "paths": [
+        "agent-releases/cortex-xdr-agent-releases/readme"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/jfrog/connect-jfrog-container-registry": "Self-hosted Registry URL rules reversed and expanded; adds Docker access method requirements and the Artifactory permissions needed to scan.",
+    "xsiam/configure-cortex-xsiam/engines/engine-requirements": "RHEL support restated as 8.2 and later, with the all-minor-versions claim limited to 9.x and 10.x.",
+    "agent-releases/cortex-xdr-agent-releases/readme": "Adds a Cortex XDR agent 7.9.104-CE row dated November 25, 2026, and retargets the last GitHub links to GitBook.",
+    "xql/readme/functions/is_sla_breached": "Stage cross-references fixed from file:/// local paths to relative links; gains cortex-xsiam and cortex-xdr tags.",
+    "xql/readme/functions/sla_time_remaining": "Stage cross-references fixed from file:/// local paths to relative links; gains cortex-xsiam and cortex-xdr tags.",
+    "xql/readme/summary": "One of 198 XQL Command Reference pages that gained a cortex-xsiam and cortex-xdr tags block this day.",
+    "xsiam/cloud-security/agentless-disk-scanning": "Agentless disk scanning and its seven child pages dropped their cortex-cloud and cortex-cloud-runtime tags.",
+    "xsiam/cloud-security/agentless-file-integrity-monitoring": "Agentless FIM and its three child pages dropped their cortex-cloud and cortex-cloud-runtime tags.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview": "One of seventeen Endpoint DLP pages that dropped the cortex-xdr tag, leaving them XSIAM-only.",
+    "xsiam/cloud-security/cortex-cloud-data-classification/how-to-use-information-protection-labels-in-cortex-data-security": "Tag remapped from cortex-data-security to cortex-xsiam, as on the Microsoft Security data source page.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/monitor-gcp-resources-inside-service-perimeters": "Tag remapped from cortex-cloud-runtime-security to cortex-xsiam.",
+    "xsiam/configure-cortex-xsiam/data-management/data-model-rules/data-model-rules-file-structure-and-syntax/model": "Misspelled parsing-and-mappimg tag corrected to parsing-and-mapping, as on the authentication story mapping page.",
+    "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/ai-hub": "AI Hub and its opt-in page dropped the cortex-agentix tag; AST Scan Now dropped cortex-xpanse and the XSOAR container registry page dropped three XSOAR tags.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/kafka": "Typo fix: \"Kafka Collector applet applet\" now reads \"Kafka Collector applet\".",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/harden-endpoint-security/device-control": "Device Control limitations table reflowed; the only text change is a \"the the\" fix."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}

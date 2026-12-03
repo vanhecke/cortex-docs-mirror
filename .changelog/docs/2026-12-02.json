@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-02",
+  "source": "docs",
+  "sha": "faa77ec413f73d959093055bec912fd83afe147a",
+  "headline": "Security controls split into nine pages; Copilot Studio onboarding loses its Salesforce copy-paste",
+  "summary_md": "- Exposure Management's **Security controls** page was broken into nine child pages — the same nine H2 sections, now at nine new URLs.\n- **Microsoft Copilot Studio** onboarding corrected two leftover Salesforce product names, one of them in the data-source search step.\n- The Broker VM **Transporter** applet no longer has a CA certificate path of its own; custom CAs move to the Broker VM's **Trusted CA Certificate** setting.\n- Smaller edits: a rewritten lookup-dataset import page, AWS Control Tower option relabelled, and three RBAC pages gained cross-links to per-area permission pages.",
+  "highlights": [
+    {
+      "title": "Security controls is now nine pages instead of one",
+      "detail": "All 323 lines below the intro moved out to child pages (NGFW as a control, Cortex XDR as a control, Create/Manage security controls, Set compensating controls, Create/Manage effectiveness rules, Establish security control roles, Improve controls coverage); every section existed as an H2 before, so this is a restructure and deep links into the old page break.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/exposure-management/security-controls",
+        "xsiam/detect-investigate-and-respond-to-threats/exposure-management/security-controls/ngfw-as-a-control",
+        "xsiam/detect-investigate-and-respond-to-threats/exposure-management/security-controls/cortex-xdr-as-a-control"
+      ]
+    },
+    {
+      "title": "Microsoft Copilot Studio onboarding told you to search for the wrong data source",
+      "detail": "\"Salesforce Microsoft Copilot Studio\" became \"Microsoft Copilot Studio\", and the Add Data Source step no longer says to search for \"Salesforce Agentforce\".",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-copilot-studio"
+      ]
+    },
+    {
+      "title": "Transporter applet drops its Provider Self Signed CA Certificate Path setting",
+      "detail": "The setting is gone from the applet's field list, replaced by a note that the applet has no CA certificate setting of its own and that an intermediate-and-root bundle must be uploaded to the Broker VM Trusted CA Certificate setting instead.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-transporter"
+      ]
+    },
+    {
+      "title": "Lookup dataset import page rewritten, and the Create Datasets prerequisite note removed",
+      "detail": "The button is now \"Lookup\" rather than \"+ Lookup\", the note saying it appears only for roles with the Create Datasets capability was dropped, and the 30 MB page / 50 MB XQL-and-API limits were reworded without changing the numbers.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/data-management/dataset-management/lookup-datasets/import-a-lookup-dataset"
+      ]
+    },
+    {
+      "title": "Drill-down queries lose the Issues-page quick action from the docs",
+      "detail": "Both correlation-rule pages now list only the right-click pivot menu and the post-investigation link as ways to open a drill-down query; the quick-action icon on the Issues page is no longer mentioned.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-correlation-rule/correlation-rule-details",
+        "xsiam/detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-correlation-rule/create-a-correlation-rule"
+      ]
+    },
+    {
+      "title": "Two Endpoint DLP pages are now tagged for Cortex XSIAM only",
+      "detail": "The cortex-xdr, cortex-cloud and cortex-cloud-runtime tags were removed from their front matter, leaving cortex-xsiam.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-data-in-motion-rules",
+        "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/view-the-dlp-issue-card-panel"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/detect-investigate-and-respond-to-threats/exposure-management/security-controls": "Keeps only the intro and key concepts; the nine procedure sections moved to child pages.",
+    "xsiam/detect-investigate-and-respond-to-threats/exposure-management/security-controls/ngfw-as-a-control": "New page carrying the former NGFW as a Control section, including firewall rule mapping and core network mapping attributes.",
+    "xsiam/detect-investigate-and-respond-to-threats/exposure-management/security-controls/cortex-xdr-as-a-control": "New page carrying the former Cortex XDR as a Control section: automatic detection, security checks and effectiveness values.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-copilot-studio": "Fixes two Salesforce product names, including the step that said to search for \"Salesforce Agentforce\".",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-transporter": "Removes the Provider Self Signed CA Certificate Path setting; custom CAs go in the Broker VM Trusted CA Certificate setting.",
+    "xsiam/configure-cortex-xsiam/data-management/dataset-management/lookup-datasets/import-a-lookup-dataset": "Reordered and reworded; the + Lookup button is now Lookup and its Create Datasets capability note is gone.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/how-to-onboard-amazon-web-services": "Renames the Custom Control Tower option to Custom - Control Tower and makes the Control Tower SNS topic a default rather than a given.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/how-to-onboard-amazon-web-services-with-foundational-configuration": "Same Custom - Control Tower relabel and SNS topic wording as the main AWS onboarding page.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-correlation-rule/correlation-rule-details": "Drill-down query description drops the Issues-page quick-action icon; the rest of the field table is a whitespace reflow.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/detection-rules/what-are-detection-rules/whats-a-correlation-rule/create-a-correlation-rule": "Drill-down query note drops the Issues-page quick-action icon and states the query opens in a new XQL Search tab.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/soc-operations-investigation-and-response-permissions": "Adds cross-links to eight per-area permission pages, including Jupyter and observability apps and Cortex Agentic Assistant.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/core-tenant-and-administrative-permissions": "Adds cross-links to the configuration, marketplace and help permission pages.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/agents-and-endpoint-protection": "Adds cross-links to the inventory agent and Endpoint DLP data security permission pages.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-data-in-motion-rules": "Front matter tags narrowed to cortex-xsiam, dropping cortex-xdr, cortex-cloud and cortex-cloud-runtime.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/view-the-dlp-issue-card-panel": "Front matter tags narrowed to cortex-xsiam, dropping cortex-xdr, cortex-cloud and cortex-cloud-runtime."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
