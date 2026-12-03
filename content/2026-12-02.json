@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-02",
+  "sha": "e7c56add305c650a01be24c17bb56c9a72fceb90",
+  "committed_at": "2026-12-02T18:54:45+02:00",
+  "packs": [
+    {
+      "name": "AbuseDB",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AggregatedScripts",
+      "insertions": 69,
+      "deletions": 14
+    },
+    {
+      "name": "ApiModules",
+      "insertions": 1,
+      "deletions": 1
+    },
+    {
+      "name": "AzureSecurityCenter",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Base",
+      "insertions": 44,
+      "deletions": 9
+    },
+    {
+      "name": "Campaign",
+      "insertions": 74,
+      "deletions": 15
+    },
+    {
+      "name": "CarbonBlackProtect",
+      "insertions": 48,
+      "deletions": 4
+    },
+    {
+      "name": "Change_Management",
+      "insertions": 26,
+      "deletions": 10
+    },
+    {
+      "name": "CloudIncidentResponse",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CommonPlaybooks",
+      "insertions": 8,
+      "deletions": 2
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 674,
+      "deletions": 135
+    },
+    {
+      "name": "CortexXDR",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "CortexXpanse",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "CrowdStrikeFalcon",
+      "insertions": 67,
+      "deletions": 13
+    },
+    {
+      "name": "DemistoRESTAPI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "EDL",
+      "insertions": 8,
+      "deletions": 2
+    },
+    {
+      "name": "FeedMitreAttackv2",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleChronicleBackstory",
+      "insertions": 7,
+      "deletions": 4
+    },
+    {
+      "name": "Jira",
+      "insertions": 52,
+      "deletions": 10
+    },
+    {
+      "name": "MailListener",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnPremise",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftExchangeOnline",
+      "insertions": 26,
+      "deletions": 5
+    },
+    {
+      "name": "MicrosoftGraphMail",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "O365Messagetrace",
+      "insertions": 5,
+      "deletions": 1
+    },
+    {
+      "name": "OpenCTI",
+      "insertions": 6344,
+      "deletions": 346
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "PaloAltoNetworks_IoT",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Palo_Alto_Networks_WildFire",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Phishing",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "PowerDNS",
+      "insertions": 5,
+      "deletions": 1
+    },
+    {
+      "name": "PrismaCloud",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "PrismaCloudCompute",
+      "insertions": 39,
+      "deletions": 8
+    },
+    {
+      "name": "PrismaSaasSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "QRadar",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "Reco",
+      "insertions": 2304,
+      "deletions": 90
+    },
+    {
+      "name": "ServiceNow",
+      "insertions": 27,
+      "deletions": 5
+    },
+    {
+      "name": "Slack",
+      "insertions": 37,
+      "deletions": 7
+    },
+    {
+      "name": "SplunkPy",
+      "insertions": 47,
+      "deletions": 9
+    },
+    {
+      "name": "TAXIIServer",
+      "insertions": 8,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "092317f98532edec6b5bce1c5db883a567548801",
+      "subject": "Auto Updated Docker PR from 2026-11-23 GitLab Pipeline ID 15067654 [Success] (#46713)"
+    },
+    {
+      "sha": "6aa0641edc3f572fe42841210b9ba4c306957c19",
+      "subject": "[AUD Isolation] MicrosoftExchangeOnline - from 2026-11-23 (#46719)"
+    },
+    {
+      "sha": "7b0e38dd8e56d9b314cc47dda54ad906b0372a4c",
+      "subject": "Domain Enrichment - Generic v2: fix client rendering error (XSUP-82277) (#46809)"
+    },
+    {
+      "sha": "f71dc5e51d93236ba3603587c1f619f8fec936e7",
+      "subject": "Auto Updated Docker indicators cloud logging (#46820)"
+    },
+    {
+      "sha": "e822b47dd4bc068f940b144eac4984e4186940dd",
+      "subject": "GoogleSecOps Release 6.0.3 (#46372) (#46826)"
+    },
+    {
+      "sha": "d35cbe58714a784f3d014c98a4ceefd7f2ae42b7",
+      "subject": "chore(PowerDNS, O365Messagetrace): hide the packs in the Marketplace [CRTX-301008] (#46834)"
+    },
+    {
+      "sha": "c2325fba12d4c48b5c4dd58f3f34259a10152e49",
+      "subject": "OpenCTI 3.0.0: reputation commands, creation commands and fixes (#46772)"
+    },
+    {
+      "sha": "92a5c6953cecdd16020fd8c009cee61c69cbef7a",
+      "subject": "bump flask-nginx for EDL, TAXII2 Server and NGINXApiModule (#46837)"
+    },
+    {
+      "sha": "957ee25705b93197476d9e21eb36c216b403bbe5",
+      "subject": "Fix playbook input and command argument names with trailing whitespace (#46811)"
+    },
+    {
+      "sha": "e7c56add305c650a01be24c17bb56c9a72fceb90",
+      "subject": "Reco: source-side alert filters and on-demand alert commands (1.9.0) (#46779)"
+    }
+  ]
+}
