@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-24",
+  "source": "content",
+  "sha": "b3e7fad80638daacd385730ced138b45a1c8d761",
+  "headline": "Event collector reliability day: Recorded Future, Rapid7, PhishER and POP3 all fix missed or duplicated fetches",
+  "summary_md": "- A small day — ten packs on eight upstream commits — but almost every change is an ingestion-reliability fix in an event collector.\n- **Recorded Future** fixes duplicate events and fetch lag (XSUP-80326); **PhishER** fixes messages missed when `look_back` is unset and at fetch-window boundaries (EIR-17827).\n- **Rapid7 InsightVM** reworks `fetch-assets` and makes the lookback configurable, the day's second-largest change at +299/-22.\n- **NvidiaOpenshell** gains a modeling rule (CRTX-299814) — the day's only new ingestion parsing.\n- **MailListener - POP3** improves attachment handling and fetch stability (CIAC-18983), and **Jira Event Collector** takes a bug fix (XSUP-80386).",
+  "highlights": [
+    {
+      "title": "Recorded Future Event Collector stops duplicating events and lagging behind",
+      "detail": "Upstream #46559 under XSUP-80326 at +577/-83, the day's largest change — both symptoms point at the fetch window, so ingestion volume from this source may shift after upgrade.",
+      "paths": [
+        "Packs/RecordedFuture"
+      ]
+    },
+    {
+      "title": "PhishER no longer misses messages at fetch-window boundaries",
+      "detail": "Upstream #46730 under EIR-17827 (+219/-9) covers both an unset `look_back` and the boundary case, so prior runs could silently drop messages.",
+      "paths": [
+        "Packs/knowbe4Phisher"
+      ]
+    },
+    {
+      "title": "Rapid7 InsightVM gains a configurable lookback and fetch-assets fixes",
+      "detail": "Upstream #46102 closes three tickets at once (XSUP-77463, XSUP-79855, XSUP-71367) at +299/-22 — a new configuration field on the asset fetch.",
+      "paths": [
+        "Packs/Rapid7_Nexpose"
+      ]
+    },
+    {
+      "title": "Nvidia Openshell gets a modeling rule",
+      "detail": "Upstream #46696 under CRTX-299814, +127/-37 — new XDM parsing for Nvidia Openshell logs and the only new ingestion mapping of the day.",
+      "paths": [
+        "Packs/NvidiaOpenshell"
+      ]
+    },
+    {
+      "title": "MailListener - POP3 improves attachment handling and fetch stability",
+      "detail": "Upstream #46614 under CIAC-18983 at +131/-9, touching the same fetch-reliability theme as the rest of the day.",
+      "paths": [
+        "Packs/MailListener_-_POP3"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/RecordedFuture": "Event Collector fixes duplicate events and fetch lag, +577/-83, upstream #46559 (XSUP-80326).",
+    "Packs/Rapid7_Nexpose": "Rapid7 InsightVM `fetch-assets` fixes plus a configurable lookback, +299/-22, upstream #46102.",
+    "Packs/knowbe4Phisher": "PhishER fixes messages missed when `look_back` is unset and at fetch-window boundaries, +219/-9, upstream #46730 (EIR-17827).",
+    "Packs/MailListener_-_POP3": "Improved attachment handling and fetch stability, +131/-9, upstream #46614 (CIAC-18983).",
+    "Packs/NvidiaOpenshell": "Modeling rule added, +127/-37, upstream #46696 (CRTX-299814) — new parsing for Nvidia Openshell logs.",
+    "Packs/ApiModules": "Shared module change at +30/-3; the day's only unattributed churn, alongside a bounded-cache unit-test fix (#46723).",
+    "Packs/Jira": "Jira Event Collector bug fix, +7/-1, upstream #46498 (XSUP-80386).",
+    "Packs/Nmap": "Docker image bumped to demisto/nmap:7.99.15071973, +8/-2, upstream #46724.",
+    "Packs/AtlassianConfluenceCloud": "Minimal change at +7/-1, matching the Jira pack's footprint; no commit subject names it.",
+    "Packs/ThreatMonThreatFeed": "Three-line change, +3/-1; no commit subject names it."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
