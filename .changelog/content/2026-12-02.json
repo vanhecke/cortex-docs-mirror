@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-02",
+  "source": "content",
+  "sha": "b25d05ac054f12792ac50f00d35cd11d113d2abd",
+  "headline": "OpenCTI 3.0.0 adds reputation and creation commands; PowerDNS and O365 Message Trace hidden in Marketplace",
+  "summary_md": "- Thirty-nine packs moved on ten upstream commits — two substantive releases on top of a wide Docker auto-update sweep.\n- **OpenCTI 3.0.0** is the day's dominant change at +6344/-346, adding reputation commands and creation commands alongside fixes.\n- **Reco 1.9.0** (+2304/-90) moves alert filtering to the source side and adds on-demand alert commands.\n- **PowerDNS** and **O365Messagetrace** are hidden in the Marketplace under CRTX-301008 — the same ticket that added the PowerDNS modeling rule two days earlier.\n- The remaining two dozen packs sit on the Docker auto-update signature (+9/-2, +14/-3) or the flask-nginx bump for the NGINX-backed servers; a playbook-wide fix also strips trailing whitespace from inputs and argument names.",
+  "highlights": [
+    {
+      "title": "OpenCTI releases 3.0.0 with reputation and creation commands",
+      "detail": "Upstream #46772 rewrites most of the pack at 6,344 insertions against 346 deletions — the largest single change of the day, and a major version bump, so existing OpenCTI playbooks are worth re-checking.",
+      "paths": [
+        "Packs/OpenCTI"
+      ]
+    },
+    {
+      "title": "PowerDNS and O365 Message Trace are hidden in the Marketplace",
+      "detail": "Upstream #46834 under CRTX-301008 hides both packs; the same ticket number added PowerDNS a modeling rule on 2026-11-30, so the pack is being reworked rather than simply withdrawn.",
+      "paths": [
+        "Packs/PowerDNS",
+        "Packs/O365Messagetrace"
+      ]
+    },
+    {
+      "title": "Reco 1.9.0 filters alerts at the source and adds on-demand alert commands",
+      "detail": "Upstream #46779 at +2304/-90 — fetching now narrows alerts upstream of the collector instead of in the integration.",
+      "paths": [
+        "Packs/Reco"
+      ]
+    },
+    {
+      "title": "flask-nginx bumped for the NGINX-backed long-running servers",
+      "detail": "Upstream #46837 touches EDL, the TAXII2 server and NGINXApiModule together, so every integration that serves over the shared NGINX module picks it up.",
+      "paths": [
+        "Packs/EDL",
+        "Packs/TAXIIServer",
+        "Packs/ApiModules"
+      ]
+    },
+    {
+      "title": "Domain Enrichment - Generic v2 client rendering error fixed",
+      "detail": "Upstream #46809 under XSUP-82277; the snapshot records the commit but no pack line count isolates it.",
+      "paths": []
+    },
+    {
+      "title": "GoogleSecOps ships release 6.0.3",
+      "detail": "Upstream #46826 carrying #46372; only +7/-4 lands in GoogleChronicleBackstory, so the snapshot records the release without its contents.",
+      "paths": [
+        "Packs/GoogleChronicleBackstory"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/OpenCTI": "Release 3.0.0 — reputation commands, creation commands and fixes, +6344/-346, upstream #46772.",
+    "Packs/Reco": "Release 1.9.0 — source-side alert filters and on-demand alert commands, +2304/-90, upstream #46779.",
+    "Packs/CommonScripts": "Largest shared-script churn of the day at +674/-135; no commit subject names the pack, so the cause is not in the snapshot.",
+    "Packs/PowerDNS": "Hidden in the Marketplace, +5/-1, upstream #46834 (CRTX-301008).",
+    "Packs/O365Messagetrace": "Hidden in the Marketplace, +5/-1, upstream #46834 (CRTX-301008).",
+    "Packs/MicrosoftExchangeOnline": "AUD isolation change dated 2026-11-23, +26/-5, upstream #46719.",
+    "Packs/EDL": "flask-nginx bumped for the long-running EDL server, +8/-2, upstream #46837.",
+    "Packs/TAXIIServer": "flask-nginx bumped for the TAXII2 server, +8/-2, upstream #46837.",
+    "Packs/ApiModules": "NGINXApiModule picks up the flask-nginx bump, +1/-1, upstream #46837.",
+    "Packs/GoogleChronicleBackstory": "GoogleSecOps release 6.0.3, +7/-4, upstream #46826 (#46372)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
