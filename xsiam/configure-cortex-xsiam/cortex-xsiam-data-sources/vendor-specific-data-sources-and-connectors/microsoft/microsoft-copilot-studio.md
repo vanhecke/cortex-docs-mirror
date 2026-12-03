@@ -15,7 +15,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 ### How to configure the Microsoft Copilot Studio connector
 
-To access Salesforce Microsoft Copilot Studio, Cortex XSIAM requires the following information, which you will specify during the connection process.
+To access Microsoft Copilot Studio, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
 * **Global Administrator or Application Administrator** rights in Microsoft Entra ID. This is established using a downladable script in the data connection process.
 * **Tenant ID:** The tenant ID associated with your Microsoft Entra ID.
@@ -62,7 +62,7 @@ Perform the following procedures in the order that they appear below.
 
 1. In Cortex Cloud navigate to **Settings** → **Data Sources & Integrations**.
 2. Click **+ Add new**.
-3. In the **Add Data Source** page, search for Salesforce Agentforce.
+3. In the **Add Data Source** page, search for Microsoft Copilot Studio.
 4. Click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, enter an **Instance Name** for your application.
 6. Select **Agent Security Scanning,** under **Capabilities**. Click **Next**.

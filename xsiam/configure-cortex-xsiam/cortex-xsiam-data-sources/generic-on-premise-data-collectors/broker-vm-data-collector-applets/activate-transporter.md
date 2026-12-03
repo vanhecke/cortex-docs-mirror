@@ -21,6 +21,7 @@ The Transporter over Broker VM enables secure communication between your self-ho
 
 * **Permissions**: To configure and manage Transporter applet settings, you must have permissions to manage **Broker Service** configurations (such as an **Instance Administrator**)
 * [Set up and configure Broker VM](../../../data-management/broker-vm/set-up-and-configure-broker-vm)
+* **Custom CA certificate**: If your services use a custom or self-signed Certificate Authority (CA), you must upload a CA certificate bundle (intermediate and root CA) to the Broker VM **Trusted CA Certificate** setting. The Transporter applet has no CA certificate setting of its own. See [Configure the Broker VM settings](../../../../data-management/broker-vm/set-up-and-configure-broker-vm#task-1-configure-the-broker-vm-settings)
 * Confirm that your Broker is v 28 or above
 * Whitelist IP addresses to enable access to Cortex XSIAM resources. The IP addresses for the Transporter are in the Broker VM Resources section of the [Enable access to required PANW resources](../../../../onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/enable-access-to-required-panw-resources) document
 * Open port `4052`, which is required for the Transporter's IP address communication
@@ -39,7 +40,6 @@ The Transporter applet is not supported for FedRAMP customers.
 2. **Select the Brokers tab** → **locate your Broker VM** → **hover and click + Add under the Apps column** → **AppSec Transporter**.
 3. Configure the Transporter connection in the provided fields:
    * **Transporter Name** (required). Requires a unique name as you can integrate multiple applets for different integrations
-   * **Provider Self Signed CA Certificate Path**: Specify the file path for a custom Certificate Authority (CA) certificate used by the Transporter to securely communicate with services
 4. Click Save.
 5. Verify connectivity: Navigate to the **Apps** column and verify that your **AppSec Transporter** applet has been added and displays a connected status.
 6.  **Next step**: After activating the Transporter, proceed to configure the Transporter applet on your self-managed VCS data source instance.

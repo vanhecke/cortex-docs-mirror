@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2354,
+  "page_count": 2363,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -11874,7 +11874,62 @@
               "title": "Security controls",
               "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls",
               "type": "document",
-              "children": []
+              "children": [
+                {
+                  "title": "Cortex XDR as a control",
+                  "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls/cortex-xdr-as-a-control",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "NGFW as a control",
+                  "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls/ngfw-as-a-control",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Establish security control roles",
+                  "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls/establish-security-control-roles",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Create a security control",
+                  "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls/create-a-security-control",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage security controls",
+                  "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls/manage-security-controls",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Set compensating controls",
+                  "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls/set-compensating-controls",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Improve controls coverage",
+                  "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls/improve-controls-coverage",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Create effectiveness rules",
+                  "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls/create-effectiveness-rules",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage effectiveness rules",
+                  "path": "detect-investigate-and-respond-to-threats/exposure-management/security-controls/manage-effectiveness-rules",
+                  "type": "document",
+                  "children": []
+                }
+              ]
             },
             {
               "title": "Cortex Network Scanner",

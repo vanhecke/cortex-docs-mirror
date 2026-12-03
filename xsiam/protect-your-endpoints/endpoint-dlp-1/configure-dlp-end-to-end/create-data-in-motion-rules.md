@@ -3,9 +3,6 @@ description: >-
   Create rules that control sensitive data as it moves between systems and
   devices.
 tags:
-  - cortex-xdr
-  - cortex-cloud-runtime
-  - cortex-cloud
   - cortex-xsiam
 ---
 
