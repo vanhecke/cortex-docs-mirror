@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-03",
+  "source": "content",
+  "sha": "771043ceaf8fb757a0fcc1300bc0e7b0a791f52d",
+  "headline": "FTP command rework; Defender for Cloud makes the client secret optional for certificate auth",
+  "summary_md": "- Forty-eight packs moved on nine upstream commits, but 37 of them sit on the exact Docker auto-update signature (+9/-2) from two GitLab pipelines — ten AWS packs among them.\n- **FTP** is the day's largest change at +254/-8: a command rework.\n- **Microsoft Defender for Cloud** (AzureSecurityCenter, +183/-13) makes the client secret optional so certificate-based authentication can stand alone.\n- **CyberArk AIM v2** now skips credentials that fail during fetch-credentials instead of failing the whole fetch.\n- **PAN-OS** runs the Security Configuration Hygiene Checks playbook tasks in parallel, and the **Unit 42 Feed** pushes indicators in smaller createIndicators batches.",
+  "highlights": [
+    {
+      "title": "FTP integration commands reworked",
+      "detail": "Upstream #46833 at +254/-8, the largest pack change of the day; the snapshot records the rework but not which commands changed shape, so existing FTP playbooks are worth re-checking.",
+      "paths": [
+        "Packs/FTP"
+      ]
+    },
+    {
+      "title": "Microsoft Defender for Cloud no longer requires a client secret",
+      "detail": "Upstream #46805 under XSUP-82295 makes the parameter optional for certificate-based auth, +183/-13 in AzureSecurityCenter.",
+      "paths": [
+        "Packs/AzureSecurityCenter"
+      ]
+    },
+    {
+      "title": "CyberArk AIM v2 skips credentials that fail in fetch-credentials",
+      "detail": "Upstream #46841 under XSUP-82372, +127/-4 — one unreadable credential no longer takes the fetch down with it.",
+      "paths": [
+        "Packs/cyberark_AIM"
+      ]
+    },
+    {
+      "title": "PAN-OS Security Configuration Hygiene Checks tasks now run in parallel",
+      "detail": "Upstream #46736 under CIAC-19013; at +32/-21 it is the only substantive pack of the day with deletions on the same order as its insertions, consistent with a playbook rewired rather than extended.",
+      "paths": [
+        "Packs/PAN-OS"
+      ]
+    },
+    {
+      "title": "Unit 42 Feed pushes indicators in smaller createIndicators batches",
+      "detail": "Upstream #46827 under CIAC-19589, +38/-4 — a change to how the feed submits, not to what it carries.",
+      "paths": [
+        "Packs/Unit42ThreatIntelligencebyPaloAltoNetworks"
+      ]
+    },
+    {
+      "title": "Two Docker auto-update pipelines account for most of the day",
+      "detail": "Pipelines 15375253 and 15406618 (#46824, #46843) leave 37 packs at exactly +9/-2, so the pack count overstates how much actually moved.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "Packs/FTP": "Command rework, +254/-8, upstream #46833 — the day's largest pack change.",
+    "Packs/Base": "Largest shared-code churn after FTP at +194/-4; the day carries #46669 (missing_permissions on CortexPermissionError) and #46846 (\"fix code\"), but no subject names the pack.",
+    "Packs/AzureSecurityCenter": "Microsoft Defender for Cloud makes the client secret optional for certificate-based auth, +183/-13, upstream #46805 (XSUP-82295).",
+    "Packs/cyberark_AIM": "CyberArk AIM v2 skips credentials that fail in fetch-credentials, +127/-4, upstream #46841 (XSUP-82372).",
+    "Packs/Unit42ThreatIntelligencebyPaloAltoNetworks": "Unit 42 Feed submits indicators in smaller createIndicators batches, +38/-4, upstream #46827 (CIAC-19589).",
+    "Packs/PAN-OS": "Security Configuration Hygiene Checks playbook tasks now run in parallel, +32/-21, upstream #46736 (CIAC-19013).",
+    "Packs/CommonScripts": "Shared-script churn at +26/-5, above the Docker signature; no commit subject names the pack.",
+    "Packs/Campaign": "+14/-3, just above the Docker auto-update signature; the snapshot does not tie it to a subject.",
+    "Packs/PcapAnalysis": "+14/-3, just above the Docker auto-update signature; the snapshot does not tie it to a subject.",
+    "Packs/Databricks": "+13/-4, just above the Docker auto-update signature; the snapshot does not tie it to a subject.",
+    "Packs/Twinwave": "+10/-3, just above the Docker auto-update signature; the snapshot does not tie it to a subject."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
