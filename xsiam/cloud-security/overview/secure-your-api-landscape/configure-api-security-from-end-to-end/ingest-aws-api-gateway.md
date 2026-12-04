@@ -50,8 +50,6 @@ Configure the settings in the AWS Management Console to integrate with Cortex XS
    2. Click the log group, and from the **Log group details**, copy the **ARN**.
 4.  Return to **Edit logs and tracing**, go to **enable the custom access logging** , and paste the ARN without the \* in the **Access log destination ARN** field.
 
-    Example 45.
-
     ARN: `arn:aws:logs:us-east-1:123456789012:log-group:API-Gateway-Execution-Logs_153tp249k2/Prod:*`
 
     Paste in **Access log destination ARN**: `arn:aws:logs:us-east-1:123456789012:log-group:API-Gateway-Execution-Logs_153tp249k2/Prod`

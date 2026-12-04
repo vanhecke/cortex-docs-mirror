@@ -62,6 +62,7 @@ Clicking a control opens a side panel that displays all the control details in t
 | Australian Cyber Security Centre (ACSC) Essential Eight - Level 2                  | –               |
 | Australian Cyber Security Centre (ACSC) Essential Eight - Level 3                  | –               |
 | Australian Cyber Security Centre's (ACSC) Information Security Manual (ISM)        | –               |
+| Australian Cyber Security Centre's (ACSC) Information Security Manual (ISM) 2026   | 2026            |
 | Australian Cyber Security Centre's (ACSC) Information Security Manual (ISM) Latest | –               |
 | Australian Energy Sector Cyber Security Framework (AESCSF)                         | 1               |
 | Australian Energy Sector Cyber Security Framework (AESCSF) v2                      | 2               |
@@ -72,6 +73,8 @@ Clicking a control opens a side panel that displays all the control details in t
 | Azure Security Benchmark                                                           | 3               |
 | Brazilian Data Protection Law (LGPD)                                               | –               |
 | California Consumer Privacy Act (CCPA)                                             | 2018            |
+| CCN-STIC 804 ENS Implementation Guide                                              | –               |
+| CCN-STIC 823 Use of Cloud Services                                                 | –               |
 | CIS Alibaba Cloud Foundation Benchmark - Level 1                                   | 2.0.0           |
 | CIS Alibaba Cloud Foundation Benchmark - Level 2                                   | 2.0.0           |
 | CIS Amazon Elastic Kubernetes Service (EKS) Benchmark                              | 1.4             |
@@ -109,7 +112,10 @@ Clicking a control opens a side panel that displays all the control details in t
 | CIS Google Cloud Platform Foundation Benchmark v4.0.0 - Level 2                    | 4.0.0           |
 | CIS Google Kubernetes Engine (GKE) Benchmark v1.6.0                                | 1.6.0           |
 | CIS Google Kubernetes Engine (GKE) Benchmark v1.8.0                                | 1.8.0           |
+| CIS IBM Cloud Foundations Benchmark v2.0.0                                         | 2.0.0           |
 | CIS Kubernetes Benchmark                                                           | 1.11.0          |
+| CIS Microsoft 365 Foundations Benchmark v7.0.0                                     | 7.0.0           |
+| CIS Microsoft Azure Database Services Benchmark v2.0.0                             | 2.0.0           |
 | CIS Microsoft Azure Foundations Benchmark v3.0.0 - Level 1                         | 3.0.0           |
 | CIS Microsoft Azure Foundations Benchmark v3.0.0 Level 2                           | 3.0.0           |
 | CIS Microsoft Azure Foundations Benchmark v4.0.0 - Level 1                         | 4.0.0           |
@@ -119,6 +125,7 @@ Clicking a control opens a side panel that displays all the control details in t
 | CIS Microsoft Azure Foundations Benchmark v.6.0.0 - Level 1                        | 6.0.0           |
 | CIS Microsoft Azure Foundations Benchmark v.6.0.0 - Level 2                        | 6.0.0           |
 | CIS Microsoft Azure Storage Services Benchmark                                     | 1.0.0           |
+| CIS Microsoft Azure Storage Services Benchmark v2.0.0                              | 2.0.0           |
 | CIS Microsoft Windows 11 Enterprise Benchmark                                      | 4.0.0           |
 | CIS Microsoft Windows Server 2016 Benchmark                                        | 3.0.0           |
 | CIS Microsoft Windows Server 2019 Benchmark                                        | 3.0.1           |
@@ -150,6 +157,7 @@ Clicking a control opens a side panel that displays all the control details in t
 | Cybersecurity Maturity Model Certification (CMMC) Level 2                          | 2               |
 | Digital Operational Resilience Act (DORA)                                          | –               |
 | EU AI Act                                                                          | –               |
+| EU Cyber Resilience Act                                                            | –               |
 | Federal Financial Institutions Examination Council (FFIEC)                         | –               |
 | FedRamp (High)                                                                     | –               |
 | Fedramp (Low)                                                                      | –               |

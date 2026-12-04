@@ -80,7 +80,7 @@ Prevention Rules are created based on the file (SHA256 and MD5) indicator type.
    3. In the **Custom Indicator Prevention Rules** tab, select the indicator rule you created in step 2.
    4. Save the Profile.
 
-Example 192. Create a prevention rule blocking indicators from a feed
+Example: Create a prevention rule blocking indicators from a feed
 
 In this example, create an Indicator Prevention rule, which blocks file indicators using the Unit 42 Feed and then generates an issue.
 
@@ -150,7 +150,7 @@ After you create a detection rule, Cortex XSIAM searches indicators in your tena
 5. Click Next and then save the rule.
 6. If the indicator rule has generated issues, right-click the rule and select **View related issues**.
 
-Example 193. Create a detection rule from feeds
+Example: Create a detection rule from feeds
 
 In this example, create a detection rule from many feeds, such as Unit 42, AzureRiskyUsers, and Mail-Sender that returns a malicious verdict.
 

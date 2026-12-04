@@ -15,7 +15,7 @@ The Cortex XDR agent protects Linux servers, there are two methods for agent pro
 Cloud Optimized agents run only in **User Mode** (eBPF based), with these Kernel versions:
 
 * x86\_64: 5.10 or later
-* aarch64: 6.0 or later
+* aarch64: 6.4 or later
 
 For more information, see [Cloud Optimized agent for Linux](https://cortex-docs.paloaltonetworks.com/cortex-xdr-agent/9.4-cortex-xdr-agent-admin-guide/cortex-xdr-agent-for-linux/cloud-optimized-agent-for-linux).
 

@@ -42,8 +42,6 @@ Cortex XSIAM tracks Remote Procedure Call (RPC) requests between processes and i
 
 Processes that are used to spawn other sub processes are called spawners. Those processes are known to start other processes as part of the normal flow of the operating system (OS). Examples of such processes are `explorer.exe`, `services.exe`, `wininit.exe`, `userinitt.exe`, and more. When spawner processes are started by a non-spawner process, they are not considered spawners. In Cortex XSIAM, we don’t distinguish between a Causality Group Owner (CGO) and spawner, calling both CGO.
 
-Example 149.
-
 * `userinit.exe` starts `explorer.exe`: `explorer.exe` is considered a spawner, as this is what we expect to see in the OS.
 * `cmd.exe` starts `explorer.exe`: `explorer.exe` is NOT considered as a spawner as it’s not the role of `cmd.exe` to start `explorer.exe`.
 

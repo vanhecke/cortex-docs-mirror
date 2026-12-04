@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2363,
+  "page_count": 2367,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -4058,7 +4058,32 @@
                           "title": "Ingest logs from Microsoft Office 365",
                           "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365",
                           "type": "document",
-                          "children": []
+                          "children": [
+                            {
+                              "title": "Prerequisites for Office 365 log collection",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/prerequisites-for-microsoft-office-365-collection",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Configure the Office 365 data collector",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/configure-the-microsoft-office-365-collector",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Office 365 collection options",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/microsoft-office-365-collection-options",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Office 365 datasets and normalization",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/microsoft-office-365-datasets-and-normalization",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
                         },
                         {
                           "title": "Microsoft 365 (new)",

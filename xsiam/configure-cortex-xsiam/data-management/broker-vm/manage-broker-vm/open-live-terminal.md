@@ -16,7 +16,7 @@ Cortex XSIAM enables you to connect remotely to a Broker VM directly from Cortex
 
 #### Logs
 
-Broker VM logs are located in `/data/logs/folder` and contain the applet name in the file name. Example 19. Folder `/data/logs/[applet name]`, containing `container_ctrl_[applet name].log`
+Broker VM logs are located in `/data/logs/folder` and contain the applet name in the file name. For example, the `/data/logs/[applet name]` folder contains `container_ctrl_[applet name].log`.
 
 #### Administration commands
 

@@ -133,8 +133,6 @@ On Windows endpoints, you cannot run GUI-based cmd commands like `winver` or `ap
 
     For example, you can manage files or launch batch files. You can enter or paste the commands into the command line interface, or you can upload a script.
 
-    Example 169.
-
     To chain multiple commands together use `&&`, as shown in the following example:
 
     ```programlisting

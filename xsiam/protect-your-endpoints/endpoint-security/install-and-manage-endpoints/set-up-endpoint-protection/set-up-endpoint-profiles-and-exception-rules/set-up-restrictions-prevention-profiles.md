@@ -163,15 +163,15 @@ The configuration of each of the resources is based on allow/deny lists.
    4. For **Description**, to provide additional context for the purpose or business reason for creating the profile, enter a profile description.
 2.  Configure **Restrictions**.
 
-    | Item                    | Method                                | Setting details                                                          |
-    | ----------------------- | ------------------------------------- | ------------------------------------------------------------------------ |
-    | Process List            | <p>Allowed list</p><p>Denied list</p> | <p>Add process</p><p>**Example 137. **null<br><br></p>                   |
-    | Networking              | <p>Allowed list</p><p>Denied list</p> |                                                                          |
-    | Listing Ports           |                                       | <p>Add ports</p><p>**Example 138. **null<br><br></p>                     |
-    | Outbound Internet Ports |                                       | <p>Add ports</p><p>**Example 139. **null<br><br></p>                     |
-    | Outbound IPs            |                                       | <p>Add IPs</p><p>**Example 140. **null<br><br></p>                       |
-    | Domains                 |                                       | <p>Add domains</p><p>**Example 141. **null<br><br></p>                   |
-    | Files & Folders         | <p>Allowed list</p><p>Denied list</p> | <p>Add file paths and/or folders</p><p>**Example 142. **null<br><br></p> |
+    | Item                    | Method                                | Setting details               |
+    | ----------------------- | ------------------------------------- | ----------------------------- |
+    | Process List            | <p>Allowed list</p><p>Denied list</p> | Add process                   |
+    | Networking              | <p>Allowed list</p><p>Denied list</p> |                               |
+    | Listing Ports           |                                       | Add ports                     |
+    | Outbound Internet Ports |                                       | Add ports                     |
+    | Outbound IPs            |                                       | Add IPs                       |
+    | Domains                 |                                       | Add domains                   |
+    | Files & Folders         | <p>Allowed list</p><p>Denied list</p> | Add file paths and/or folders |
 
 What to do next
 

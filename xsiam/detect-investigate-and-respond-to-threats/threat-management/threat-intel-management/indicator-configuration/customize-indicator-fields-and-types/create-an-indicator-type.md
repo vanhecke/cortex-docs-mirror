@@ -28,7 +28,7 @@ When you create a new indicator type, you define its properties, including wheth
 
     For more information, see [Map custom indicator fields](create-an-indicator-type/map-custom-indicator-fields).
 
-Example 191. Create a company email indicator type
+Example: Create a company email indicator type
 
 The following example describes how to create a new indicator type to manage employee emails, for example for resource management or inside threat investigation.
 
