@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-03",
+  "sha": "af3e5cf0fb13d696f68d1c983825195e756fe3d7",
+  "committed_at": "2026-12-03T23:28:26+02:00",
+  "packs": [
+    {
+      "name": "ANYRUN",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-ACM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-CloudWatchLogs",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-EC2",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-Lambda",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-NetworkFirewall",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-SQS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS-SecurityHub",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS_DynamoDB",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AWS_Sagemaker",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureSecurityCenter",
+      "insertions": 183,
+      "deletions": 13
+    },
+    {
+      "name": "Base",
+      "insertions": 194,
+      "deletions": 4
+    },
+    {
+      "name": "Campaign",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "Cloaken",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CloudflareMCP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 26,
+      "deletions": 5
+    },
+    {
+      "name": "CortexXDR",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CyCognito",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Cybersixgill-ActionableAlerts",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Databricks",
+      "insertions": 13,
+      "deletions": 4
+    },
+    {
+      "name": "FTP",
+      "insertions": 254,
+      "deletions": 8
+    },
+    {
+      "name": "FeedElasticsearch",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedGreyNoiseIndicator",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GenericWebhook_FormData",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Gmail",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GmailSingleUser",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCloudCompute",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCloudFunctions",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleCloudStorage",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleDocs",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleResourceManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleVault",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GoogleVertexAI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GraphQL",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GsuiteAuditor",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "McAfee-MAR",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "McAfee_DXL",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Microsoft365Defender",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Office365AndAzureAuditLog",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 32,
+      "deletions": 21
+    },
+    {
+      "name": "PcapAnalysis",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "PublishList",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SimpleAPIProxy",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Syslog",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Twinwave",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "Unit42ThreatIntelligencebyPaloAltoNetworks",
+      "insertions": 38,
+      "deletions": 4
+    },
+    {
+      "name": "XsoarWebserver",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "cyberark_AIM",
+      "insertions": 127,
+      "deletions": 4
+    }
+  ],
+  "commits": [
+    {
+      "sha": "00566f5112d1f91d4d0b6810a3a639667ab39bda",
+      "subject": "Auto Updated Docker PR from 2026-12-02 GitLab Pipeline ID 15406618 (#46843)"
+    },
+    {
+      "sha": "522bfc02f42f583ea8bdc386a5b66c35a2c23744",
+      "subject": "Auto Updated Docker PR from 2026-12-02 GitLab Pipeline ID 15375253 [Success] (#46824)"
+    },
+    {
+      "sha": "43567bdcbbd209264c69f09bc3ee623db789a697",
+      "subject": "CIAC-19013: PAN-OS : run the Security Configuration Hygiene Checks playbook tasks in parallel (#46736)"
+    },
+    {
+      "sha": "335147f6c51bd380ad59c74f6583013ced4753cb",
+      "subject": "FTP - Command Rework (#46833)"
+    },
+    {
+      "sha": "092f8d6d88847d0b0349611c1105d80e2a2a84b6",
+      "subject": "Unit 42 Feed: push indicators in smaller createIndicators batches (CIAC-19589) (#46827)"
+    },
+    {
+      "sha": "8659e164cbf795877902c4234f71ba60b9a7eb9f",
+      "subject": "CyberArk AIM v2: skip credentials that fail in fetch-credentials (XSUP-82372) (#46841)"
+    },
+    {
+      "sha": "18f910e5c85d10fc04288b561d809de34ed4f092",
+      "subject": "fix code (#46846)"
+    },
+    {
+      "sha": "a3e77ee72b537bd3c5b33791ed978d7d97a625e0",
+      "subject": "Add missing_permissions to CortexPermissionError (#46669)"
+    },
+    {
+      "sha": "af3e5cf0fb13d696f68d1c983825195e756fe3d7",
+      "subject": "[Microsoft Defender for Cloud] Make Client Secret optional for certificate-based auth (XSUP-82295) (#46805)"
+    }
+  ]
+}
