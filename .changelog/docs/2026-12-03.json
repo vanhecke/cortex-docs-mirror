@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-03",
+  "source": "docs",
+  "sha": "7a5098cf028907f11f1c00e0e03b2e65979e56c0",
+  "headline": "Office 365 ingestion split into four pages; aarch64 Cloud Optimized agents now need kernel 6.4",
+  "summary_md": "- **Linux agent support narrowed**: Cloud Optimized agents on aarch64 now require kernel 6.4 or later, up from 6.0.\n- The single **Ingest logs from Microsoft Office 365** page became a landing page over four new child pages, taking the XSIAM book from 2,363 to 2,367 pages.\n- Collecting Entra ID sign-ins over the Microsoft Graph API is now labelled evaluation-only, pointing production tenants at the Azure Event Hub collector instead.\n- Eight standards were added to the compliance catalog, and **Access Context Switching** gained a note that it is off by default.\n- The rest of the day is a portal-wide cleanup: the auto-numbered \"Example 47.\" style labels were stripped from eight pages.",
+  "highlights": [
+    {
+      "title": "Cloud Optimized Linux agents on aarch64 now require kernel 6.4, not 6.0",
+      "detail": "The supported-OS matrix raised the aarch64 minimum by four kernel releases; x86_64 stays at 5.10.",
+      "paths": [
+        "compatibility/readme/endpoint-operating-systems-supported/linux"
+      ]
+    },
+    {
+      "title": "Ingest logs from Microsoft Office 365 split into prerequisites, configuration, options and datasets",
+      "detail": "The parent page is now a short landing page, and its licence requirements, Entra ID app registration, API permissions, log-type reference, licence table and dataset/normalization table moved into four new child pages.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/prerequisites-for-microsoft-office-365-collection"
+      ]
+    },
+    {
+      "title": "Graph API sign-in collection is now called evaluation-only, and the April 2026 v1 retirement advisory is gone",
+      "detail": "A new Important hint says Microsoft's Graph rate limits make this option suitable for evaluation only and directs production environments to the Microsoft Azure Event Hub collector; the warning that Legacy Alerts (v1) retires in April 2026 was removed, leaving v1 marked only as deprecated.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/microsoft-office-365-collection-options"
+      ]
+    },
+    {
+      "title": "Access Context Switching is not enabled by default",
+      "detail": "A new Licenses hint says the feature has to be turned on per tenant by Customer Support.",
+      "paths": [
+        "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/access-context-switching"
+      ]
+    },
+    {
+      "title": "Eight compliance standards added to the Standards Catalog",
+      "detail": "ACSC Information Security Manual 2026, CCN-STIC 804 and 823, CIS IBM Cloud Foundations v2.0.0, CIS Microsoft 365 Foundations v7.0.0, CIS Azure Database Services v2.0.0, CIS Azure Storage Services v2.0.0, and the EU Cyber Resilience Act.",
+      "paths": [
+        "xsiam/cloud-security/monitor-and-track-compliance-adherence/choose-compliance-standards-from-the-compliance-catalog/standards-catalog"
+      ]
+    },
+    {
+      "title": "Auto-numbered \"Example NNN.\" labels stripped across eight pages",
+      "detail": "Leftover authoring artifacts — including rows reading \"Example 137. null\" in the restrictions profile table — were removed or rewritten as plain \"For example\" text, with no change to the surrounding instructions.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-restrictions-prevention-profiles"
+      ]
+    }
+  ],
+  "items": {
+    "compatibility/readme/endpoint-operating-systems-supported/linux": "Cloud Optimized agent on aarch64 now requires kernel 6.4 or later instead of 6.0 or later.",
+    "compatibility/readme/endpoint-operating-systems-supported/windows": "The Windows 7 support table now names 7.9.104-CE instead of 7.9.103-CE, and a duplicated header row was dropped from the table body.",
+    "xsiam/cloud-security/monitor-and-track-compliance-adherence/choose-compliance-standards-from-the-compliance-catalog/standards-catalog": "Adds ACSC ISM 2026, CCN-STIC 804 and 823, CIS IBM Cloud v2.0.0, CIS Microsoft 365 v7.0.0, CIS Azure Database and Storage Services v2.0.0, and the EU Cyber Resilience Act.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365": "Cut down to a landing page: the setup steps, option reference and dataset table moved to four new child pages, and the April 2026 Graph Security v1 retirement advisory was dropped.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/prerequisites-for-microsoft-office-365-collection": "New page: Azure Premium licence requirement, turning on auditing, Entra ID app registration and the full API permissions table.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/configure-the-microsoft-office-365-collector": "New page: the seven-step collector setup, from Add New through Test and Enable.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/microsoft-office-365-collection-options": "New page: every log type and option, the Defender licence table, and a new warning that Graph API sign-in collection is for evaluation only.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/microsoft-office-365-datasets-and-normalization": "New page: the dataset, vendor, product and normalization table, plus the note that Azure sign-in logs are unsupported on FedRAMP.",
+    "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/access-context-switching": "Adds a Licenses hint: Access Context Switching is off by default and must be enabled by Customer Support.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-restrictions-prevention-profiles": "The Restrictions table lost the \"Example 137. null\" placeholder cells, leaving just the setting details.",
+    "xsiam/configure-cortex-xsiam/data-management/broker-vm/manage-broker-vm/open-live-terminal": "The Broker VM log-path example is rewritten as a sentence instead of a dangling \"Example 19.\" label.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/threat-intel-management/indicator-configuration/generate-issues-from-indicators-using-indicator-rules-for-prevention-and-detection": "The two worked examples are now titled \"Example:\" rather than numbered 192 and 193.",
+    "xsiam/configure-cortex-xsiam/data-management/parsing-rules/parsing-rules-file-structure-and-syntax/extend": "Drops a stray \"Example 47.\" label above the EXTEND section walkthrough.",
+    "xsiam/onboard-cortex-xsiam/post-deployment/manage-user-roles-and-access-management/manage-user-access": "Whitespace only: the granular scoping table was reflowed with no wording change."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
