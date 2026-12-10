@@ -16,8 +16,8 @@ The Query Library contains a powerful search mechanism that enables you to searc
 
     You can do this in two ways:
 
-    * **From the Query Builder**
-      1. Select **Investigation & Response** → **Search** → **Query Builder** → **XQL**.
+    * **From XQL Search**
+      1. Select **Investigation & Response** → **Search** → **XQL Search**.
       2. In the XQL query field, define the parameters of your query.
       3. Select **Save as** → **Query to Library**.
     * **From the Query Center**
@@ -35,7 +35,7 @@ The Query Library contains a powerful search mechanism that enables you to searc
 
     The query that you added is now listed as the first entry in the **Query Library**. The query editor is opened to the right of the query.
 
-To view your saved query, select **Investigation & Response** → **Search** → **Query Builder** → **XQL**, and then select the **Query Library** tab.
+To view your saved query, select **Investigation & Response** → **Search** → **XQL Search**, and then select the **Query Library** tab.
 
 ## Manage your queries
 

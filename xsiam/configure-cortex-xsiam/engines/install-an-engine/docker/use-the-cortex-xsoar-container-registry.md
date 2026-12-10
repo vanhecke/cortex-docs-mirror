@@ -27,17 +27,17 @@ When using a custom Docker registry, including the Cortex Container Registry, yo
 
 1.  Authenticate to the Cortex Registry.
 
-    * For Docker: **` sudo -u demisto docker login -u`` `` `**_**`<license customer name>`**_**`-p`**_**`<license id>`**_**`xsoar-registry.pan.dev`**
-    * For Podman (Red Hat 8.x): **`sudo su -s /bin/bash - demisto -c 'podman login -u "<license customer name>" -p "<license id>" xsoar-registry.pan.dev'`**
+    * For Docker: **`echo "<LICENSE_ID>" | sudo -u demisto docker login -u "<LICENSE_CUSTOMER_NAME>" --password-stdin xsoar-registry.pan.dev`**
+    * For Podman (Red Hat 8.x): **`echo "<LICENSE_ID>" | sudo su -s /bin/bash - demisto -c 'podman login -u "<LICENSE_CUSTOMER_NAME>" --password-stdin xsoar-registry.pan.dev'`**
 
     If you see an error such as **`Error saving credentials: mkdir /home/demisto: permission denied`**, the demisto user is either missing the home directory or the permissions on the directory are not valid.
 
     1. To verify the home directory assigned to the demisto user, run **`echo ~demisto`** to display the home directory, such as: **`/home/demisto`**.
     2.  To ensure the directory exists and has the correct permissions, run the following commands, using the directory from **`echo ~demisto`**:
 
-        **` sudo mkdir -p`` `` `**_**`/home/demisto`**_
+        **`sudo mkdir -p /home/demisto`**
 
-        **` sudo chown -R demisto:demisto`` `` `**_**`/home/demisto`**_
+        **`sudo chown -R demisto:demisto /home/demisto`**
 2. Test that the Cortex Registry is properly authenticated.
    * For Docker: **`sudo -u demisto docker pull xsoar-registry.pan.dev/demisto/python3:3.10.4.27798`**
    * For Podman (Red Hat 8.x): **`sudo su -s /bin/bash - demisto -c 'podman pull xsoar-registry.pan.dev/demisto/python3:3.10.4.27798'`**
@@ -45,7 +45,7 @@ When using a custom Docker registry, including the Cortex Container Registry, yo
 
     ```programlisting
     {
-        “python.docker.registry”: “xsoar-registry.pan.dev"
+        "python.docker.registry": "xsoar-registry.pan.dev"
         }
     ```
 4. Test a Docker based automation or integration that is set to run on the engine.

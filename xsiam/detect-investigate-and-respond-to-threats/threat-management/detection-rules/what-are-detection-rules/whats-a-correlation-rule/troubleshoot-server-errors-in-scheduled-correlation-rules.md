@@ -28,7 +28,7 @@ Steps to perform
 
 These errors indicate that the Cortex Query Language (XQL) query for the scheduled correlations rule is complex, broad, or exceeding resource limits. To fix the query, perform the following:
 
-1. Run the query for the scheduled correlation rule in the Query Builder to identify syntax issues or logic errors introduced by any recent changes.
+1. Run the query for the scheduled correlation rule in XQL Search to identify syntax issues or logic errors introduced by any recent changes.
 2. Review your query and decide which actions you can perform to fix the query:
    * Simplify the query by removing any fields that are not essential for the required results.
    * If the query covers an extended period, reduce the time frame.

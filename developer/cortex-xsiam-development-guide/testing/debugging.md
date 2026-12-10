@@ -54,30 +54,30 @@ Apply the same approach when you need other functions. For example, `demistomock
 
 ```python
 def params():
-    return {}
+    return {}
 ```
 
 This function returns an empty dictionary when you run the Python file. Add the connection credentials needed to connect to the instance:
 
 ```python
 def params():
-    return {
-        "credentials":{
-            "identifier": "demisto",
-            "password": "password"
-        },
-        "server": "https://1.2.3.4/",
-        "insecure": True
-    }
+    return {
+        "credentials":{
+            "identifier": "demisto",
+            "password": "password"
+        },
+        "server": "https://1.2.3.4/",
+        "insecure": True
+    }
 ```
 
 Commands such as the following then retrieve those values:
 
 ```python
-    params: dict = demisto.params()
-    username = params.get('credentials').get('identifier')  # demisto
-    password = params.get('credentials').get('password')  # password
-    verify_certificate = not params.get('insecure', False)
+    params: dict = demisto.params()
+    username = params.get('credentials').get('identifier')  # demisto
+    password = params.get('credentials').get('password')  # password
+    verify_certificate = not params.get('insecure', False)
 ```
 
 Retrieve their values from the mock.

@@ -8,7 +8,7 @@ tags:
 
 # Install the DLP browser extension on your endpoint
 
-To activate DLP, you must install the CDSx browser extension on your endpoint. This extension works with the DLP agent to monitor and enforce security policies on web-based activities.
+To activate DLP, you must install the CDSx browser extension on your endpoint. This extension works with the Cortex XDR agent to monitor and enforce security policies on web-based activities.
 
 {% hint style="info" %}
 ### Note

@@ -14,8 +14,8 @@ The `commonfields` section contains the information Cortex XSIAM uses to identif
 
 ```yaml
 commonfields:
-  id: New Integration
-  version: -1
+  id: New Integration
+  version: -1
 ```
 
 This section contains these fields:
@@ -36,7 +36,7 @@ category: Data Enrichment & Threat Intelligence
 image: data:image/png;base64,**Base64 of Image Here**
 description: Enriches IP addresses
 detaileddescription: 'The MaxMind GeoIP2 integration allows you to query the MaxMind
-  API service and retrieve a JSON of all details. '
+  API service and retrieve a JSON of all details. '
 ```
 
 It includes these parameters:
@@ -58,15 +58,15 @@ The `configuration` section defines the settings required for the integration to
 ```yaml
 configuration:
 - display: API Key
-  name: apikey
-  defaultvalue: ""
-  type: 0
-  required: true
+  name: apikey
+  defaultvalue: ""
+  type: 0
+  required: true
 - display: Use system proxy
-  name: proxy
-  defaultvalue: ""
-  type: 8
-  required: false
+  name: proxy
+  defaultvalue: ""
+  type: 8
+  required: false
 ```
 
 It includes these parameters:
@@ -214,17 +214,17 @@ The `script` section contains the integration code.
 
 ```yaml
 script:
-  script: |
-    import requests
-    import collections
+  script: |
+    import requests
+    import collections
 
-    def explain_yaml():
-        if user.understands is False:
-            re_read_documentation()
+    def explain_yaml():
+        if user.understands is False:
+            re_read_documentation()
 
-  type: python
-  subtype: python3
-  dockerimage: demisto/python3:3.7.5.3066
+  type: python
+  subtype: python3
+  dockerimage: demisto/python3:3.7.5.3066
 ```
 
 It includes these parameters:
@@ -240,24 +240,24 @@ It includes these parameters:
 The `command` section defines the command arguments and outputs.
 
 ```yaml
-  commands:
-  - name: command-name
-    arguments:
-    - name: command-argument
-      required: true
-      default: false
-      isArray: false
-      secret: true
-      description: This is a description for the argument
-    outputs:
-    - contextPath: Example.Sample.Name
-      description: The name of the sample
-      type: string
-    - contextPath: Example.Sample.ID
-      description: The ID for the sample
-      type: string
-    description: Sample description for the command-name function
-  runonce: false
+  commands:
+  - name: command-name
+    arguments:
+    - name: command-argument
+      required: true
+      default: false
+      isArray: false
+      secret: true
+      description: This is a description for the argument
+    outputs:
+    - contextPath: Example.Sample.Name
+      description: The name of the sample
+      type: string
+    - contextPath: Example.Sample.ID
+      description: The ID for the sample
+      type: string
+    description: Sample description for the command-name function
+  runonce: false
 ```
 
 It includes these parameters:
@@ -298,7 +298,7 @@ The last YAML section defines supported versions and tests.
 ```yaml
 fromversion: 6.5.0
 tests:
-  - Sample Integration Test
+  - Sample Integration Test
 ```
 
 It includes these parameters:

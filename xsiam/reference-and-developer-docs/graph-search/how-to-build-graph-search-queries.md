@@ -7,28 +7,24 @@ tags:
 # How to build Graph Search queries?
 
 {% hint style="info" %}
-This feature is included with a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
-{% endhint %}
-
-{% hint style="warning" %}
-### Prerequisite
+Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 
 Graph Search requires **View** or **View/Edit** RBAC permissions for **Graph Search** under **Investigation & Response** → **Search**.
 {% endhint %}
 
-You can build Graph Search queries using the built-in query interface embedded in the Query Builder. Graph queries are composed of assets, findings, and relationship types that connect them. These data objects are represented by nodes and edges, and the paths are found based on the contextual data. Every query is structured to use a certain pattern and includes these default data objects that you define by selecting the available assets and findings that you want to query in the graph. The output is provided by default in a Graph format, but you can also view the results as a Table format. The resulting graph provides an illustration of the nodes, node attributes, and edges that can connect two nodes based on your selections in the query.
+You can build Graph Search queries using the built-in query interface embedded in XQL Search. Graph queries are composed of assets, findings, and relationship types that connect them. These data objects are represented by nodes and edges, and the paths are found based on the contextual data. Every query is structured to use a certain pattern and includes these default data objects that you define by selecting the available assets and findings that you want to query in the graph. The output is provided by default in a Graph format, but you can also view the results in a Table format. The resulting graph provides an illustration of the nodes, node attributes, and edges that can connect two nodes based on your selections in the query.
 
 To support multi-cloud and hybrid environments efficiently and intuitively, Graph Search queries use a normalized data model that attempts to optimize finding categories of assets and findings. A subset of assets and finding types, referred to as nodes and edges, is supported. For more information, see [Supported assets and findings](supported-assets-and-findings).
 
-You submit Graph Search queries using the **Investigation & Response** → **Search** → **Query Builder** → **Graph Search** built-in query interface.
+You submit Graph Search queries using **Graph Search** in **Investigation & Response** → **Search** → **XQL Search**.
 
-![How\_to\_build\_Graph\_Search\_queries\_July.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8d424a68399f60a360541171d430b28246164744%2Faf0addda0b1c5acc962952d283888668726cd1985da19c9489a3859b3a9f43e6.png?alt=media)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8d424a68399f60a360541171d430b28246164744%2Faf0addda0b1c5acc962952d283888668726cd1985da19c9489a3859b3a9f43e6.png?alt=media)
 
 <details>
 
 <summary>Show me around the Graph Search built-in query interface</summary>
 
-![How\_to\_build\_Graph\_Search\_queries\_July.gif](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2facc41d02cff3120da320e5e2a013bab7a6850b%2F04bdd76ee68f898a0c9e392c6fcea3853fb6b9a87542ea91fa97a4b9d090e87b.gif?alt=media)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2facc41d02cff3120da320e5e2a013bab7a6850b%2F04bdd76ee68f898a0c9e392c6fcea3853fb6b9a87542ea91fa97a4b9d090e87b.gif?alt=media)
 
 </details>
 
@@ -48,7 +44,7 @@ There are different key words that are included in the Graph Search query interf
 
     * Array values with `OR` relationship.
     * Multi-selection (`OR` relationship) from a predefined ENUM.
-    * Multi-selection (`OR` relationship) from a list of data objects that exist in the Graph Search database. For example, the scope of cloud accounts enables you to choose from the available cloud account object that exists in the database.
+    * Multi-selection (`OR` relationship) from a list of data objects that exist in the Graph Search database. For example, the scope of cloud accounts enables you to choose from the available cloud account objects that exist in the database.
 
     The attribute operators are used to define the standard operators, such as `Contains` and `Greater than`. Depending on the attribute selected, different attribute operators are available.
 * **THAT**: Defines the relationship between nodes as every `THAT` marks an edge to the next node type. The possible edges are selected based on the graph schema. You can add a **THAT** statement to a Graph Search query by clicking the **+** icon available on each line of the query interface.

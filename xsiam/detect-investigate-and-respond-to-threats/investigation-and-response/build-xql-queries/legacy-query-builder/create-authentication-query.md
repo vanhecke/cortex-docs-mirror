@@ -8,7 +8,7 @@ tags:
 
 # Create authentication query
 
-From the Query Builder, you can investigate authentication activity across all ingested authentication logs and data in Cortex XSIAM.
+From XQL Search, you can investigate authentication activity across all ingested authentication logs and data in Cortex XSIAM.
 
 Some examples of authentication queries you can run include:
 

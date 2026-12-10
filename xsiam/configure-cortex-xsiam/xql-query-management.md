@@ -72,7 +72,7 @@ Administrators can set query limits that control user-generated XQL queries with
 
 Administrators can restrict non-admin users and API keys to viewing and managing only their own query history, which enhances tenant privacy and reduces operational noise. By limiting access to users' own search activities, you can secure sensitive investigations and ensure that API usage adheres to strict visibility controls.
 
-The following areas in the **Query Builder** are affected when you restrict query visibility:
+The following areas in **XQL Search** are affected when you restrict query visibility:
 
 * **Query History** tab: Users and API keys see an access only the queries they initiated. Queries which are run implicitly on their behalf, such as background reports, BIOCs, or dashboards, are hidden from this view to reduce noise and maintain focus.
 * **Active Queries** tab: Users and API keys view and manage any query they initiated, regardless of the source, including dashboards and widgets, allowing them to cancel operations they triggered.

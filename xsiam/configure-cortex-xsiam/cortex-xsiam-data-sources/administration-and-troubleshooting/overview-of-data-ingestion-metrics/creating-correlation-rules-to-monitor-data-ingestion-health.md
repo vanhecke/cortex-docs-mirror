@@ -20,10 +20,10 @@ In this example, the correlation runs every hour and calculates the number of lo
 Example XQL:
 
 ```sql
-preset = metrics_view  
+preset = metrics_view  
 | comp sum(total_event_count) as total_event_count_sum by _collector_id, _collector_ip, 
 _collector_name, _collector_type, _final_reporting_device_ip, _final_reporting_device_name,
- _broker_device_id, _vendor, _product 
+ _broker_device_id, _vendor, _product 
 | filter total_event_count_sum = 0
 ```
 
@@ -48,10 +48,10 @@ In this example, the correlation runs every 20 minutes and calculates the number
 Example XQL:
 
 ```sql
-preset = metrics_view  
-| join conflict_strategy = left  type = inner (dataset = ngfw_device_Id_keepalive 
-| fields _device_id) as devices devices._device_id = _device_id  | comp sum(total_event_count)
- as total_event_count_sum by _device_id, _product,_vendor 
+preset = metrics_view  
+| join conflict_strategy = left  type = inner (dataset = ngfw_device_Id_keepalive 
+| fields _device_id) as devices devices._device_id = _device_id  | comp sum(total_event_count)
+ as total_event_count_sum by _device_id, _product,_vendor 
 | filter total_event_count_sum = 0
 ```
 

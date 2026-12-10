@@ -32,16 +32,16 @@ When Cortex XSIAM fetches credentials from a vault integration, it calls `fetch-
 
 ```python
 if demisto.command() == 'fetch-credentials':
-   fetch_credentials()
+   fetch_credentials()
 ```
 
 In `fetch_credentials`, retrieve credentials from the vault and create JSON objects in this format:
 
 ```json
 {
-  "user": "username",
-  "password": "password",
-  "name": "name"
+  "user": "username",
+  "password": "password",
+  "name": "name"
 }
 ```
 
@@ -77,10 +77,10 @@ To make vault credentials available to other integrations, support fetching mult
 ```python
 params: dict = demisto.params()
 credentials_str = params.get('credential_names')
-credentials_names_from_configuration = argToList(credentials_str)  # argToList is a wrapper to safely execute the str.split() function
+credentials_names_from_configuration = argToList(credentials_str)  # argToList is a wrapper to safely execute the str.split() function
 credentials = []
 for credentials_name in credentials_names_from_configuration:
-    credentials.append(get_credentials(credentials_name))
+    credentials.append(get_credentials(credentials_name))
 
 demisto.credentials(credentials)
 ```
@@ -101,10 +101,10 @@ Cortex XSIAM does not store these credentials in its database. Each use queries 
 args: dict = demisto.args()
 credentials_name: str = args.get('identifier')
 try:
-    credentials: list = [get_credentials(credentials_name)]
+    credentials: list = [get_credentials(credentials_name)]
 except Exception as e:
-    demisto.debug(f"Could not fetch credentials: {creds_name}. Error: {e}")
-    credentials = []
+    demisto.debug(f"Could not fetch credentials: {creds_name}. Error: {e}")
+    credentials = []
 
 demisto.credentials(credentials)
 ```
@@ -121,18 +121,18 @@ Both options together:
 params: dict = demisto.params()
 args: dict = demisto.args()
 credentials_str = params.get('credential_names')
-credentials_names_from_configuration = argToList(credentials_str)  # argToList is a wrapper to safely execute the str.split() function
+credentials_names_from_configuration = argToList(credentials_str)  # argToList is a wrapper to safely execute the str.split() function
 credentials_name: str = args.get('identifier')
 if credentials_name:
-    try:
-        credentials: list = [get_credentials(credentials_name)]
-    except Exception as e:
-        demisto.debug(f"Could not fetch credentials: {creds_name}. Error: {e}")
-        credentials = []
+    try:
+        credentials: list = [get_credentials(credentials_name)]
+    except Exception as e:
+        demisto.debug(f"Could not fetch credentials: {creds_name}. Error: {e}")
+        credentials = []
 else:
-    credentials = []
-    for credentials_name in credentials_names_from_configuration:
-        credentials.append(get_credentials(credentials_name))
+    credentials = []
+    for credentials_name in credentials_names_from_configuration:
+        credentials.append(get_credentials(credentials_name))
 
 demisto.credentials(credentials)
 ```

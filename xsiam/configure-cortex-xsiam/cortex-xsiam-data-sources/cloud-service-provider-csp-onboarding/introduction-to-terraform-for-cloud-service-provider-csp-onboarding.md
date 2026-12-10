@@ -11,7 +11,7 @@ tags:
 
 # Introduction to Terraform for Cloud service provider (CSP) onboarding
 
-Terraform is an open-source Infrastructure as Code (IaC) tool that allows you to define and provision cloud infrastructure using declarative configuration files. Instead of manually creating resources in a cloud console, you use Terraform templates to automate the setup required for Cortex Cloud.
+Terraform is an open-source Infrastructure as Code (IaC) tool that allows you to define and provision cloud infrastructure using declarative configuration files. Instead of manually creating resources in a cloud console, you use Terraform templates to automate the setup required for Cortex XSIAM.
 
 ### Key Terraform concepts
 
@@ -35,7 +35,7 @@ It is critical that you follow the following rules:
 
 #### Authentication and CLI prerequisites
 
-Terraform does not have its own login; it uses the credentials for each cloud service provider. Before executing Terraform templates provided by Cortex Cloud, configure and authenticate using your cloud provider's Command Line Interface (CLI):
+Terraform does not have its own login; it uses the credentials for each cloud service provider. Before executing Terraform templates provided by Cortex XSIAM, configure and authenticate using your cloud provider's Command Line Interface (CLI):
 
 * **AWS**: Configure the [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).
 * **Azure**: Log in to the [Azure CLI (az)](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest).
@@ -45,12 +45,12 @@ Terraform does not have its own login; it uses the credentials for each cloud se
 
 ### Core Terraform commands
 
-While Terraform has many features, the Cortex Cloud onboarding process typically only uses the following core commands.
+While Terraform has many features, the Cortex XSIAM onboarding process typically only uses the following core commands.
 
 {% hint style="warning" %}
 #### Important
 
-Always run these commands in the same folder where the original `.tf` files and `.terraform` folder live—this is where the [state](https://docs.google.com/document/d/1BmX1BEqveiHrmv-O4BIS76EyOD1BYpYfKGUbHSKYAMo/edit?tab=t.0#heading=h.jyu9w6io0myj) is stored.
+Always run these commands in the same folder where the original `.tf` files and `.terraform` folder live—this is where the state is stored.
 {% endhint %}
 
 #### The `terraform init` command
@@ -99,10 +99,10 @@ This command requests confirmation before making any changes. Type **yes** for t
 
 ### Standard Terraform deployment workflows
 
-The lifecycle of a Cortex Cloud resource involves the following primary workflows:
+The lifecycle of a Cortex XSIAM resource involves the following primary workflows:
 
 * The initial provisioning of resources.
-* The subsequent updating of those resources as requirements change, or as Cortex releases new updates and features.
+* The subsequent updating of those resources as requirements change, or as Cortex XSIAM releases new updates and features.
 
 #### Initial template onboarding
 
@@ -118,7 +118,7 @@ The onboarding process involves the initial translation of your cloud configurat
 
 #### Upgrades
 
-As Cortex releases new features or updates, or you have changes to your own cloud infrastructure, you must update the existing template. This workflow involves merging new configuration files into your existing local directory while strictly maintaining the original state file.
+As Cortex XSIAM releases new features or updates, or you have changes to your own cloud infrastructure, you must update the existing template. This workflow involves merging new configuration files into your existing local directory while strictly maintaining the original state file.
 
 This "upgrade" scenario relies on the state file to identify what has changed. By reconfiguring the initialization and applying the new files, Terraform identifies the differences and modifies the existing resources rather than recreating them from scratch.
 

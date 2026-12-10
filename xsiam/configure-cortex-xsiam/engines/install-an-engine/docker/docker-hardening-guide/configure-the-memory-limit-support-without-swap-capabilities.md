@@ -41,6 +41,4 @@ How to configure the memory limit support without swap limit capabilities
 3. Save the changes.
 4.  Restart the demisto service on the engine machine.
 
-    `sudo systemctl start d1`
-
-    (Ubuntu) `sudo service d1 restart`
+    `sudo systemctl restart d1`

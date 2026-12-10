@@ -36,7 +36,7 @@ The inventory provides several advanced tools for exploring and managing your en
 * **Query via XQL:** The entire asset inventory is available to be queried via XQL using the `asset_inventory` dataset. For advanced identity use cases, such as Cloud Infrastructure Entitlements Management permissions analysis, you should use the `ciem_permissions_with_last_access dataset`.
 * **Graph-based asset exploration:** When enabled, the inventory supports graph queries via Cypher to explore complex relationships between assets, such as asset-to-asset network paths, identity-to-resource permissions, and network exposure paths.
 * **Direct case and issue correlation:** Assets are directly linked to active security investigations, allowing analysts to immediately understand how an asset relates to active threats and view breakdowns of critical cases and issues directly on the asset profile.
-* **Asset groups and tagging:** Group assets based on shared attributes to address them collectively, or manually add tags and annotations to build out asset profiles.
+* **Asset groups and tags:** Create dynamic or static asset groups to address assets collectively. Dynamic groups use filters, and static groups contain assets that you select manually. View the tags associated with each asset in the inventory table and the asset profile.
 
 **Asset lifecycle and cleanup**
 

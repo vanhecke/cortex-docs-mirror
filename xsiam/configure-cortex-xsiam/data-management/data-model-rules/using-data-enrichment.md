@@ -38,8 +38,8 @@ We do not recommend overriding enriched fields. However, if enriched fields are 
 ```programlisting
 [MODEL: dataset=okta_sso_raw]
 | alter xdm.source.ip = actor->ip_address,
-      xdm.source.location.country = actor->country,
-      xdm.source.location.city = actor->geo.city;
+      xdm.source.location.country = actor->country,
+      xdm.source.location.city = actor->geo.city;
 ```
 
 When overriding enriched fields, ensure the following:

@@ -8,7 +8,7 @@ tags:
 
 # Create registry query
 
-From the Query Builder you can investigate connections between registry activity, processes, and endpoints.
+From XQL Search, you can investigate connections between registry activity, processes, and endpoints.
 
 Some examples of a registry query you can run include:
 

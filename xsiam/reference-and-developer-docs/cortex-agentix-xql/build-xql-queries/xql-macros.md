@@ -51,7 +51,7 @@ The macro resolution process follows these steps:
 * A macro definition **cannot** begin with a `dataset` or `datamodel` statement. Macros are code fragments, not complete queries.
 * There's no syntax validation for macros, so be careful when you build them.
 * Macros are available in one-time queries, scheduled queries, widgets, dashboards, reports, and scheduled correlations.
-* The Query History, Active Queries and Scheduled Queries views display the original query text with `call_macro` statements. The Query Builder displays the fully expanded (substituted) query.
+* The Query History, Active Queries and Scheduled Queries views display the original query text with `call_macro` statements. XQL Search displays the fully expanded (substituted) query.
 * You can use APIs to run a query that includes a macro, which will be expanded in runtime.
 
 ## Macros vs. saved queries
@@ -68,12 +68,12 @@ The macro resolution process follows these steps:
 
 ## Macro display in different views
 
-| View                 | Display behavior                                                                                                                                                         |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Query Builder Editor | Hover over a `call_macro` statement to see the macro definition in an inline overlay. Click to expand and replace the macro call with the literal code (undo supported). |
-| Query History        | Shows the fully expanded query that was executed (all macros substituted).                                                                                               |
-| Active Queries       | Shows the original query text with `call_macro` statements (pre-substitution).                                                                                           |
-| Scheduled Queries    | Shows the original query text with `call_macro` statements (pre-substitution).                                                                                           |
+| View              | Display behavior                                                                                                                                                         |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| XQL Search editor | Hover over a `call_macro` statement to see the macro definition in an inline overlay. Click to expand and replace the macro call with the literal code (undo supported). |
+| Query History     | Shows the fully expanded query that was executed (all macros substituted).                                                                                               |
+| Active Queries    | Shows the original query text with `call_macro` statements (pre-substitution).                                                                                           |
+| Scheduled Queries | Shows the original query text with `call_macro` statements (pre-substitution).                                                                                           |
 
 ## Examples
 

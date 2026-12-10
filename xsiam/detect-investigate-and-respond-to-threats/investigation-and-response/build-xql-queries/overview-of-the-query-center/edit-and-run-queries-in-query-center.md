@@ -16,7 +16,7 @@ If query limits are applied to your tenant, the number of concurrent running que
 
 ## View the results of a query
 
-You can view the original results of an XQL query when it was originally run in the Query Builder and added to the Query Center.
+You can view the original results of an XQL query when it was originally run in XQL Search and added to the Query Center.
 
 1. Select **Investigation & Response** → **Search** → **Query Center** → **Query History**.
 2.  Identify the XQL query by looking in the **Query Name** and **Query Description** columns.

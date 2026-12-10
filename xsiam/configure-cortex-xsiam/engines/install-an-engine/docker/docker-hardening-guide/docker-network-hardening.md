@@ -37,9 +37,7 @@ There are cases where you might need to provide access to the metadata service. 
 4. Save the changes.
 5.  Restart the demisto service on the engine machine.
 
-    `sudo systemctl start d1`
-
-    (Ubuntu) `sudo service d1 restart`
+    `sudo systemctl restart d1`
 6.  Verify the configuration of your new Docker network:
 
     `sudo docker network inspect aws-metadata`
@@ -71,9 +69,7 @@ In some cases, you might need to block specific integrations from accessing inte
 7. Save the changes.
 8.  Restart the demisto service on the engine machine.
 
-    `sudo systemctl start d1`
-
-    (Ubuntu) `sudo service d1 restart`
+    `sudo systemctl restart d1`
 9.  Verify the configuration of your new Docker network:
 
     `sudo docker network inspect external`

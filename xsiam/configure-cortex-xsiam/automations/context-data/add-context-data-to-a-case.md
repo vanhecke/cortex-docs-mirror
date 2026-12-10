@@ -66,7 +66,7 @@ The following example creates a new key name `AuditID` with a `90210` value into
 
 {% code overflow="wrap" %}
 ```json
-demisto.executeCommand("setParentIncidentContext", {"key":"AuditID", "value":"90210"})
+demisto.executeCommand("setParentIncidentContext", {"key":"AuditID", "value":"90210"})
 ```
 {% endcode %}
 
@@ -78,7 +78,7 @@ demisto.executeCommand("setParentIncidentContext", {"key":"AuditID", "value":"9
 
 When a playbook runs, the playbook data is written to the issue context data. To write the data to the parent case context data, use the `setParentIncidentContext` script in a standard task.
 
-The following example adds the TicketID to the case context. To see a full use case that includes this standard task, see [Use context data in a playbook](#UUID-050987be-fc55-bed7-3671-8170a9a2e58c).
+The following example adds the TicketID to the case context. To see a full use case that includes this standard task, see [Use context data in a playbook](use-context-data-in-a-playbook).
 
 ![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-65b0c21bb12e897c8991a96766fafd756a9d646b%2Fc5e398892b44a0457074fd5c29a5559824b89c93b51dc5dca04c4e0a89b6d368.png?alt=media)
 

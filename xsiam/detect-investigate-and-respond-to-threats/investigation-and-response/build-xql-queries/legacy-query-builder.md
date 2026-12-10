@@ -7,12 +7,12 @@ tags:
 # Legacy Query Builder
 
 {% hint style="info" %}
-The Legacy Query Builder searches predefined datasets only. To use the Query Builder templates and search the full Cortex Data Model (XDM), use the Query Builder in **Default mode** or select **XQL Search**.
+The Legacy Query Builder searches predefined datasets only. To use the Query Builder templates and search the full Cortex Data Model (XDM), switch to **Default mode** in XQL Search.
 {% endhint %}
 
 ### Switch to Legacy mode
 
-The Query Builder opens in **Default mode**. To use the Legacy Query Builder:
+XQL Search opens in **Default mode**. To use the Legacy Query Builder:
 
 1. Select **Investigation & Response** → **Search** → **Query Templates**.
 2. On the **Query Templates** page, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**.
@@ -37,4 +37,4 @@ The **Legacy Query Builder** provides queries for the following types of entitie
 * **Authentications**: Search on authentication events by identity, target outcome, and more. See [Create authentication query](legacy-query-builder/create-authentication-query).
 * **All Actions**: Search across all network, registry, file, and process activity by endpoint or process. See [Query across all entities](legacy-query-builder/query-across-all-entities).
 
-The **Query Builder** also provides flexibility for both on-demand query generation and scheduled queries.
+**XQL Search** also provides flexibility for both on-demand query generation and scheduled queries.

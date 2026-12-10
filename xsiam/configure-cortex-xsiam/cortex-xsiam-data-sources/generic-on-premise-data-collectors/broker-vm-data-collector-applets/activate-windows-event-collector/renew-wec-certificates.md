@@ -58,17 +58,17 @@ Install the WEF certificate on every Windows Server, whether DC or not, for the 
 6. Right-click the certificate and navigate to **All tasks** → **Manage Private Keys**.
 7.  In the **Permissions** window, select **Add** and in the **Enter the object name** section, enter **`NETWORK SERVICE`**, and then click **Check Names** to verify the object name. The object name is displayed with an underline when valid and then click **OK**.
 
-    ![certificate-permission.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/71vaKGu4o6DHJQZwBW7ntA-5CAbsl8idaK8R43ZLhoTOw/content?v=141acfed476fcf1b\&Ft-Calling-App=ft/turnkey-portal)
+    ![certificate-permission.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-9fe157689f616cb9e97bb1907489e4b6ed7a95fe%2F3a138fd67dbfc3d7550fcc4433e914142f2a9f5ac9120357eed3f9fb1653d30e.png?alt=media)
 8.  Click **OK**, verify the **Group or user names** that are displayed, and then click **Apply Permissions for private keys**.
 
-    ![verify-permissions.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/YbGRZDWrzPpY3w5zqaJKgg-5CAbsl8idaK8R43ZLhoTOw/content?v=2a9899c244fce1c9\&Ft-Calling-App=ft/turnkey-portal)
+    ![verify-permissions.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-3f49f0bb5d3de934ea1b90952268c9e4f014c7fb%2F45e23f2c247728fea6e0c3520a1062beff1646539b11195a910e2cda573e872f.png?alt=media)
 {% endstep %}
 
 {% step %}
 ### Configure the subscription manager
 
 1. Navigate to **Computer Configuration** → **Policies** → **Administrative Templates: Policy definitions** → **Windows Components** → **Event Forwarding**, right-click **Configure target Subscription Manager** and select **Edit**.\
-   ![target-subscription-manager.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/kKhpS4bCErDE4LObGKnX0w-5CAbsl8idaK8R43ZLhoTOw/content?v=fa163dd36f71564a\&Ft-Calling-App=ft/turnkey-portal)
+   ![target-subscription-manager.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c8f2ab069af7f47e3dbd583200cd2abc375355f8%2Fe8b315f4aca50dfbc5589eeae0f62978df6f8239e3920d67882dd40f07123ec7.png?alt=media)
 2. In the **Configure target Subscription Manager** window, perform the following:
    1. Mark **Configure target Subscription Manager** as **Enabled**.
    2. In the **Options** section, select **Show** and in the **Show Contents** window, paste the **Subscription Manager URL** you copied from the Cortex XSIAM console, and then click **OK**.

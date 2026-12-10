@@ -59,7 +59,7 @@ Example prompts:
 
 1. Automatic or Manual Execution: The agent displays the generated XQL query. Depending on your instructions, it will execute automatically or wait for manual confirmation.
 2. Inspect Results: View result previews directly inside the chat window.
-3. Pivot to Detailed Search: Click the query link to pivot directly to the dedicated XQL Query Builder page to analyze full dataset outputs, modify stages, or save the query.
+3. Pivot to Detailed Search: Click the query link to pivot directly to the XQL Search page to analyze full dataset outputs, modify stages, or save the query.
 {% endstep %}
 {% endstepper %}
 

@@ -120,9 +120,10 @@ In this example, we are showing each parameter in a new line. However, when you 
         "output_params":{"type":"JSON","value":[
             {"name":"output_auto_detect","friendly_name":"name1","type":"auto_detect"},
             {"name":"output_boolean","friendly_name":"name2","type":"boolean"},
-            {"name":"output_number","friendly_name":"name3","type":"number},
+            {"name":"output_number","friendly_name":"name3","type":"number"},
             {"name":"output_string","friendly_name":"name4","type":"string"},
             {"name":"output_ip","friendly_name":"name5","type":"ip"}]
+        }
     }
 }
 ```

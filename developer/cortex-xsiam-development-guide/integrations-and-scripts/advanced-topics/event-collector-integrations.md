@@ -30,7 +30,7 @@ Use the `demisto-sdk init --xsiam` command to automatically generate the necessa
 
 ```yaml
 script:
-  isfetchevents: true
+  isfetchevents: true
 fromversion: 6.8.0
 marketplaces:
 - marketplacev2
@@ -45,28 +45,28 @@ sectionOrder:
 - Connect
 - Collect
 configuration:
-  # ...
+  # ...
 - name: ...
-  # ...
-  section: Collect
+  # ...
+  section: Collect
 ```
 
 For example, since the `first_fetch` and `fetch_limit` are event collector related parameters, add them to the `Collect` section:
 
 ```yaml
 - name: first_fetch
-  defaultvalue: 3 days
-  display: First fetch time
-  required: false
-  type: 0
-  section: Collect # <--- Added
+  defaultvalue: 3 days
+  display: First fetch time
+  required: false
+  type: 0
+  section: Collect # <--- Added
 - name: fetch_limit
-  defaultvalue: '1000'
-  display: Fetch Limit
-  additionalinfo: Maximum amount of detections to fetch. Audits API does not include a fetch limit therefore this configuration is only relevant to detections.
-  required: false
-  type: 0
-  section: Collect # <--- Added
+  defaultvalue: '1000'
+  display: Fetch Limit
+  additionalinfo: Maximum amount of detections to fetch. Audits API does not include a fetch limit therefore this configuration is only relevant to detections.
+  required: false
+  type: 0
+  section: Collect # <--- Added
 ```
 
 In the integration instance modal, it looks like this:
@@ -104,25 +104,25 @@ This example assumes the events are not in `cef` or `leef` formats; therefore th
 
 ```python
 def main():
-    params = demisto.params()
+    params = demisto.params()
 
-    client = Client(params.get('insecure'),
-                    params.get('proxy'))
+    client = Client(params.get('insecure'),
+                    params.get('proxy'))
 
-    command = demisto.command()
-    demisto.info(f'Command being called is {command}')
-    # Switch case
-    try:
-        if demisto.command() == 'fetch-events':
-            events, last_run = fetch_events_command(client)
-            # we submit the indicators in batches
-            send_events_to_xsiam(events=events, vendor='MyVendor', product='MyProduct')
-            demisto.setLastRun(next_fetch)
-        else:
-            results = get_events_command(client)
-            return_results(results)
-    except Exception as e:
-        raise Exception(f'Error in {SOURCE_NAME} Integration [{e}]')
+    command = demisto.command()
+    demisto.info(f'Command being called is {command}')
+    # Switch case
+    try:
+        if demisto.command() == 'fetch-events':
+            events, last_run = fetch_events_command(client)
+            # we submit the indicators in batches
+            send_events_to_xsiam(events=events, vendor='MyVendor', product='MyProduct')
+            demisto.setLastRun(next_fetch)
+        else:
+            results = get_events_command(client)
+            return_results(results)
+    except Exception as e:
+        raise Exception(f'Error in {SOURCE_NAME} Integration [{e}]')
 ```
 
 {% hint style="warning" %}
@@ -160,16 +160,16 @@ The following example uses the `First Run` `if` statement and `query`.
 
 ```python
 # usually there will be some kind of query based on event creation date, 
-    # or get all the events with id greater than X id and their status is New
-    query = 'status=New'
+    # or get all the events with id greater than X id and their status is New
+    query = 'status=New'
 
-    day_ago = datetime.now() - timedelta(days=1) 
-    start_time = day_ago.time()
-    if last_run and 'start_time' in last_run:
-        start_time = last_run.get('start_time')
+    day_ago = datetime.now() - timedelta(days=1) 
+    start_time = day_ago.time()
+    if last_run and 'start_time' in last_run:
+        start_time = last_run.get('start_time')
 
-    # execute the query and get the events
-    events = query_events(query, start_time)
+    # execute the query and get the events
+    events = query_events(query, start_time)
 ```
 
 ### Create event collector parsing rules
@@ -179,15 +179,15 @@ When developing an event collector integration, you can implement [parsing rules
 The most common parsing rule is the `_time` system property, which indicates the event time from the remote system. For example, using the following events:
 
 ```json
-{   "id": "1234",
-    "message": "New user added 'root2'",
-    "type": "audit",
-    "op": "add",
-    "result": "success",
-    "host_info": {
+{   "id": "1234",
+    "message": "New user added 'root2'",
+    "type": "audit",
+    "op": "add",
+    "result": "success",
+    "host_info": {
         "host": "prod-01",
-        "os": "Windows"    },
-    "created": "1676764803"  }
+        "os": "Windows"    },
+    "created": "1676764803"  }
 ```
 
 The `created` event property is a `str` representation of a timestamp (without milliseconds). However, the `_time` system property expects the result to be an `str` in format `%Y-%m-%dT%H:%M:%S.000Z`. Transform it using the [`timestamp_to_datestring`](https://xsoar.pan.dev/docs/reference/api/common-server-python#timestamp_to_datestring) function from `CommonServerPython`:
@@ -195,17 +195,17 @@ The `created` event property is a `str` representation of a timestamp (without m
 ```python
 from datetime import datetime
 from CommonServerPython import *
-#  ...  
-events: List[Dict[str, Any]] = get_events()  
-for event in events:    
-   event["_time"] = timestamp_to_datestring(float(event.get("created")) * 1000)
+#  ...  
+events: List[Dict[str, Any]] = get_events()  
+for event in events:    
+   event["_time"] = timestamp_to_datestring(float(event.get("created")) * 1000)
 # ...
 ```
 
 To ensure the parsing rule has been applied and is working as expected, run an [XQL query](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/) to compare the `_time` and `created` fields:
 
 ```sql
-dataset = "MyVendor_MyProduct_raw" | fields  _time,  created
+dataset = "MyVendor_MyProduct_raw" | fields  _time,  created
 ```
 
 ### View collected event data in Cortex XSIAM

@@ -9,7 +9,7 @@ tags:
 # Cortex Data Security
 
 {% hint style="info" %}
-Requires a Data Security, Cloud Runtime Security, or Cortex XSIAM Premium license, or the Data Security add-on.
+Requires a Data Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 {% endhint %}
 
 Cortex Data Security is the unified data security solution from Palo Alto Networks for protecting sensitive data wherever it lives across your organization. It covers cloud storage, SaaS applications, on-premises file shares and databases, database-as-a-service (DBaaS) environments, code repositories, and AI pipelines. The platform discovers, classifies, and protects your data from a single console, replacing the fragmented set of point tools that organizations have traditionally needed to cover each environment.

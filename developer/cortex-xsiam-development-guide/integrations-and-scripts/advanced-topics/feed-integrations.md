@@ -22,63 +22,63 @@ Include these parameters in every feed integration YAML file:
 
 ```yaml
 - display: Fetch indicators
-  name: feed
-  defaultvalue: true
-  type: 8
-  required: false
+  name: feed
+  defaultvalue: true
+  type: 8
+  required: false
 - display: Indicator Reputation
-  name: feedReputation
-  defaultvalue: feedInstanceReputationNotSet
-  type: 18
-  required: false
-  options:
-  - None
-  - Good
-  - Suspicious
-  - Bad
-  additionalinfo: Indicators from this integration instance will be marked with this
-    reputation.
+  name: feedReputation
+  defaultvalue: feedInstanceReputationNotSet
+  type: 18
+  required: false
+  options:
+  - None
+  - Good
+  - Suspicious
+  - Bad
+  additionalinfo: Indicators from this integration instance will be marked with this
+    reputation.
 - display: Source Reliability
-  name: feedReliability
-  defaultvalue: F - Reliability cannot be judged
-  type: 15
-  required: true
-  options:
-  - A - Completely reliable
-  - B - Usually reliable
-  - C - Fairly reliable
-  - D - Not usually reliable
-  - E - Unreliable
-  - F - Reliability cannot be judged
-  additionalinfo: Reliability of the source providing the intelligence data.
+  name: feedReliability
+  defaultvalue: F - Reliability cannot be judged
+  type: 15
+  required: true
+  options:
+  - A - Completely reliable
+  - B - Usually reliable
+  - C - Fairly reliable
+  - D - Not usually reliable
+  - E - Unreliable
+  - F - Reliability cannot be judged
+  additionalinfo: Reliability of the source providing the intelligence data.
 - display: ""
-  name: feedExpirationPolicy
-  defaultvalue: indicatorType
-  type: 17
-  required: false
-  options:
-  - never
-  - interval
-  - indicatorType
-  - suddenDeath
+  name: feedExpirationPolicy
+  defaultvalue: indicatorType
+  type: 17
+  required: false
+  options:
+  - never
+  - interval
+  - indicatorType
+  - suddenDeath
 - display: ""
-  name: feedExpirationInterval
-  defaultvalue: "20160"
-  type: 1
-  required: false
+  name: feedExpirationInterval
+  defaultvalue: "20160"
+  type: 1
+  required: false
 - display: Feed Fetch Interval
-  name: feedFetchInterval
-  defaultvalue: "240"
-  type: 19
-  required: false
+  name: feedFetchInterval
+  defaultvalue: "240"
+  type: 19
+  required: false
 - display: Bypass exclusion list
-  name: feedBypassExclusionList
-  defaultvalue: ""
-  type: 8
-  required: false
-  additionalinfo: When selected, the exclusion list is ignored for indicators from
-    this feed. This means that if an indicator from this feed is on the exclusion
-    list, the indicator might still be added to the system.
+  name: feedBypassExclusionList
+  defaultvalue: ""
+  type: 8
+  required: false
+  additionalinfo: When selected, the exclusion list is ignored for indicators from
+    this feed. This means that if an indicator from this feed is on the exclusion
+    list, the indicator might still be added to the system.
 ```
 
 Set `defaultvalue` for `feedReputation`, `feedReliability`, `feedExpirationPolicy`, and `feedFetchInterval` based on the feed source.
@@ -92,13 +92,13 @@ Incremental feeds often fetch by time range. For example, a daily feed can provi
 Add `feedIncremental` to identify an incremental feed. If users should not change this setting, set `hidden` to `true` and `defaultValue` to `true`.
 
 ```yaml
-- additionalinfo: Incremental feeds pull only new or modified indicators that have been sent from the integration. The determination if the indicator is new or modified happens on the third-party vendor's side, so only indicators that are new or modified are sent to Cortex XSIAM. Therefore, all indicators coming from these feeds are labeled new or modified.
-  defaultvalue: 'true'
-  display: Incremental feed
-  hidden: true
-  name: feedIncremental
-  required: false
-  type: 8
+- additionalinfo: Incremental feeds pull only new or modified indicators that have been sent from the integration. The determination if the indicator is new or modified happens on the third-party vendor's side, so only indicators that are new or modified are sent to Cortex XSIAM. Therefore, all indicators coming from these feeds are labeled new or modified.
+  defaultvalue: 'true'
+  display: Incremental feed
+  hidden: true
+  name: feedIncremental
+  required: false
+  type: 8
 ```
 
 If the feed supports incremental and non-incremental modes, make this parameter visible. In the feed code, inspect `feedIncremental` to apply the appropriate retrieval logic.
@@ -122,29 +122,29 @@ Use `demisto.createIndicators()` in `fetch-indicators`. This example is from an 
 
 ```python
 def main():
-    params = demisto.params()
+    params = demisto.params()
 
-    client = Client(params.get('insecure'),
-                    params.get('proxy'))
+    client = Client(params.get('insecure'),
+                    params.get('proxy'))
 
-    command = demisto.command()
-    demisto.info(f'Command being called is {command}')
-    # Switch case
-    commands = {
-        'test-module': module_test_command,
-        'tor-get-indicators': get_indicators_command
-    }
-    try:
-        if demisto.command() == 'fetch-indicators':
-            indicators = fetch_indicators_command(client)
-            # we submit the indicators in batches
-            for b in batch(indicators, batch_size=2000):
-                demisto.createIndicators(b)
-        else:
-            readable_output, outputs, raw_response = commands[command](client, demisto.args())
-            return_outputs(readable_output, outputs, raw_response)
-    except Exception as e:
-        raise Exception(f'Error in {SOURCE_NAME} Integration [{e}]')
+    command = demisto.command()
+    demisto.info(f'Command being called is {command}')
+    # Switch case
+    commands = {
+        'test-module': module_test_command,
+        'tor-get-indicators': get_indicators_command
+    }
+    try:
+        if demisto.command() == 'fetch-indicators':
+            indicators = fetch_indicators_command(client)
+            # we submit the indicators in batches
+            for b in batch(indicators, batch_size=2000):
+                demisto.createIndicators(b)
+        else:
+            readable_output, outputs, raw_response = commands[command](client, demisto.args())
+            return_outputs(readable_output, outputs, raw_response)
+    except Exception as e:
+        raise Exception(f'Error in {SOURCE_NAME} Integration [{e}]')
 ```
 
 The `batch` function comes from `CommonServerPython`. `fetch_indicators_command` returns indicators, which are passed to `demisto.createIndicators` in batches.
@@ -155,11 +155,11 @@ Pass indicator objects to `demisto.createIndicators`. For example:
 
 ```python
 {
-    "value": value,
-    "type": raw_json['type'],
-    "rawJSON": raw_json,
-    "fields": {'recordedfutureevidencedetails': lower_case_evidence_details_keys},
-    "score": score
+    "value": value,
+    "type": raw_json['type'],
+    "rawJSON": raw_json,
+    "fields": {'recordedfutureevidencedetails': lower_case_evidence_details_keys},
+    "score": score
 }
 ```
 
@@ -175,25 +175,25 @@ Required. The Cortex XSIAM indicator type, for example, `"IP"`. Use the `FeedInd
 
 ```python
 class FeedIndicatorType(object):
-    """Type of Indicator (Reputations), used in TIP integrations"""
-    Account = "Account"
-    CVE = "CVE"
-    Domain = "Domain"
-    DomainGlob = "DomainGlob"
-    Email = "Email"
-    File = "File"
-    FQDN = "Domain"
-    MD5 = "File MD5"
-    SHA1 = "File SHA-1"
-    SHA256 = "File SHA-256"
-    Host = "Host"
-    IP = "IP"
-    CIDR = "CIDR"
-    IPv6 = "IPv6"
-    IPv6CIDR = "IPv6CIDR"
-    Registry = "Registry Key"
-    SSDeep = "ssdeep"
-    URL = "URL"
+    """Type of Indicator (Reputations), used in TIP integrations"""
+    Account = "Account"
+    CVE = "CVE"
+    Domain = "Domain"
+    DomainGlob = "DomainGlob"
+    Email = "Email"
+    File = "File"
+    FQDN = "Domain"
+    MD5 = "File MD5"
+    SHA1 = "File SHA-1"
+    SHA256 = "File SHA-256"
+    Host = "Host"
+    IP = "IP"
+    CIDR = "CIDR"
+    IPv6 = "IPv6"
+    IPv6CIDR = "IPv6CIDR"
+    Registry = "Registry Key"
+    SSDeep = "ssdeep"
+    URL = "URL"
 ```
 
 #### `rawJson`

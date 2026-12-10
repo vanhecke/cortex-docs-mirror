@@ -16,7 +16,7 @@ This topic describes the steps you can take to investigate a lead. A lead can be
 
 To research a known threat
 
-1.  Use threat intelligence to build a Cortex Query Language (XQL) query using the Query Builder.
+1.  Use threat intelligence to build a Cortex Query Language (XQL) query using XQL Search.
 
     For example, if external threat intelligence indicates a confirmed threat involving specific files or behaviors, search for those characteristics.
 2. Review and refine the query results by using filters and running follow-up queries to find the information you are looking for.

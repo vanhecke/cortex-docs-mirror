@@ -151,6 +151,13 @@ For example, when the working directory is `Users/test/<repo_name>`, use:
 --repo-id <repo_owner_name>/<repo_name>
 ```
 
+#### IaC requirements
+
+For supported frameworks and languages, see [Supported frameworks and languages](https://app.gitbook.com/s/8Z0RLJ1BFF5TQL8VtUeK/code-security/code-security-scanners/infrastructure-as-code-iac-misconfiguration-scanner/supported-frameworks-and-languages).
+
+* **Helm:** Requires Helm **v3.x** or **v4.x**
+* **Kustomize:** Requires either `kubectl` **v1.14 (or later)**, or any version of a standalone `kustomize` binary
+
 ## Troubleshooting
 
 ### `cortexcli --version` shows an unexpected version

@@ -55,7 +55,7 @@ This pack includes Cortex XSIAM content.
 2. Right-click the name of the DNS server in the left-hand panel and select **Properties**.
 3. In the Debug logging tab, check **Log packets for debugging**
 4. Ensure the following are checked: **Outgoing**, **Incoming**, **Queries/Transfers**, **Updates**.
-5. For long (detailed) logs, select **Details** and enter the log file path: ```c:\Windows\System32\dns\DNS.log```      
+5. For long (detailed) logs, select **Details** and enter the log file path: ```c:\Windows\System32\dns\DNS.log```      
 
    *Note: Detailed captures will heavily bloat the logs.*
 
@@ -76,13 +76,13 @@ Copy and paste the following in the *Filebeat Configuration File* section (insid
 #### Filebeat Configuration File
 
 ```filebeat.inputs:
-  - type: filestream  
+  - type: filestream  
     paths:
-     - c:\Windows\System32\dns\DNS.log
-processors:  
-  - add_fields:      
-        fields:        
-            vendor: msft        
+     - c:\Windows\System32\dns\DNS.log
+processors:  
+  - add_fields:      
+        fields:        
+            vendor: msft        
             product: dns
 ```
 

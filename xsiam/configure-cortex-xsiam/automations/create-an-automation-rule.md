@@ -62,6 +62,15 @@ To ensure critical workflows are not delayed by a high volume of lower-priority 
 * **Medium** (Default): Standard balanced queue processing.
 * **Low**: Background priority; these run only when the queue is empty of Critical, High, and Medium playbooks.
 
+**To set the priority for a playbook:**
+
+1. Select **Investigation & Response** → **Automation** → **Automation Rules**, and then click **Add Automation Rule** or edit an existing rule.
+2. In the **Then** section of the rule, click **Add Automation**, and then select the playbook to run.
+3. In the **Configure \[Playbook Name]** screen, select the desired **Priority** (Critical, High, Medium, or Low). If no priority is selected, it defaults to Medium.
+4. Click **OK**, and then click **Create**.
+
+For the complete procedure, expand **Create or edit an automation rule to trigger a Quick Action or playbook** below.
+
 Manual analyst actions such as clicking Run Playbook from a case and scheduled jobs override these priorities and execute immediately.
 
 {% hint style="info" %}
@@ -97,6 +106,8 @@ For example, if the **IF** condition is `severity=critical` and the **Then** act
           If you want to use a playbook that is not part of your **Org Playbooks**, show **Playbook Catalog** for a full list of available playbooks. For more information, see [Choose from existing playbooks or create your own](playbooks/build-your-playbook/choose-from-existing-playbooks-or-create-your-own).
 
           The list of available playbooks is filtered based on your access; you will only see playbooks that you own, that have been shared with you, or that are marked as **Public**. For more information, see [Access to playbooks](playbooks/access-to-playbooks).
+
+          **Set the playbook execution priority**: In the **Configure \[Playbook Name]** screen, select the desired **Priority** (Critical, High, Medium, or Low). If no priority is selected, it defaults to Medium. For more information, see [Set playbook execution priority](#set-playbook-execution-priority).
    4. Click **OK**.
 7. Click **Create**.
 
@@ -200,6 +211,7 @@ After you create an automation rule, it is added to the **Automation Rules** tab
 *   View details of the automation rules that have been created.
 
     By default, you can see the condition, automation, and the creation date and source. You can add columns and filters as required. To edit, disable, or delete an automation rule, right-click on the rule.
+* Filter and sort the table by playbook execution priority to quickly identify critical and lower priority workflows.
 
 <details>
 

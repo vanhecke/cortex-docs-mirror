@@ -268,7 +268,7 @@ From the user menu, you can:
 
 **Search**
 
-<table><thead><tr><th width="178.599853515625">Component</th><th>Description</th></tr></thead><tbody><tr><td>Query Builder</td><td>Build complex queries to investigate, identify connections, and expose the root cause of issues from your data sources.</td></tr><tr><td>Query Center</td><td>View and manage the results of all simple and complex queries created from the Query Builder.</td></tr><tr><td>Scheduled Queries</td><td>View and manage all scheduled and recurring queries created from the Query Builder.</td></tr></tbody></table>
+<table><thead><tr><th width="178.599853515625">Component</th><th>Description</th></tr></thead><tbody><tr><td>XQL Search</td><td>Build complex queries to investigate, identify connections, and expose the root cause of issues from your data sources.</td></tr><tr><td>Query Center</td><td>View and manage the results of all simple and complex queries created from XQL Search.</td></tr><tr><td>Scheduled Queries</td><td>View and manage all scheduled and recurring queries created from XQL Search.</td></tr></tbody></table>
 
 **Automation**
 

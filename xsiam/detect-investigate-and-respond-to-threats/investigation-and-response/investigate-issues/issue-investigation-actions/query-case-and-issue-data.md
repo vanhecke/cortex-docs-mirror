@@ -13,7 +13,7 @@ Cortex XSIAM uses Cortex Query Language (XQL) as the primary language for search
 * **Forensics:** Extract detailed information about past events for post-incident analysis and compliance audits.
 * **Reports and dashboards:** Create custom reports and dashboards to visualize security posture, track key metrics, and communicate insights to stakeholders.
 
-To view and use sample investigative queries, such as the **Top Unresolved High Severity Cases** query, go to **Investigation & Response** → **Search** → **Query Builder** → **XQL** → **Query Library**. For more information about using XQL, see [Cortex XSIAM XQL](../../../../reference-and-developer-docs/cortex-agentix-xql).
+To view and use sample investigative queries, such as the **Top Unresolved High Severity Cases** query, go to **Investigation & Response** → **Search** → **XQL Search** → **Query Library**. For more information about using XQL, see [Cortex XSIAM XQL](../../../../reference-and-developer-docs/cortex-agentix-xql).
 
 You can query case and issue data in the `cases` and `issues` datasets. When using the `issues` dataset, keep in mind the following:
 

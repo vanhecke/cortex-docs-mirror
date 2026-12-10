@@ -28,8 +28,8 @@ The following features are affected:
 
 Consider adding the following permissions:
 
-| Permission      | Permission Level  | Reason                                                                                                                                |
-| --------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Asset Inventory | View or View/Edit | <ul><li>View: Required to view assets to add to groups.</li><li>View/Edit: Recommended to manage asset tags and properties.</li></ul> |
-| Host Insights   | View              | Recommended to view endpoint details for group context                                                                                |
-| Query Center    | View              | Recommended to run XQL queries on asset group data.                                                                                   |
+| Permission      | Permission Level | Reason                                                 |
+| --------------- | ---------------- | ------------------------------------------------------ |
+| Asset Inventory | View             | Required to view assets to add to groups.              |
+| Host Insights   | View             | Recommended to view endpoint details for group context |
+| Query Center    | View             | Recommended to run XQL queries on asset group data.    |

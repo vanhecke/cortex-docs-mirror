@@ -58,7 +58,7 @@ You can highlight issues that are important to you by tagging speciﬁc issue at
 
 <summary>Issue fields</summary>
 
-To see a full list of issue fields and descriptions, run the following query in the **Query Builder**:
+To see a full list of issue fields and descriptions, run the following query in **XQL Search**:
 
 ```programlisting
 datamodel dataset = issues

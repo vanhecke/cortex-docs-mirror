@@ -28,9 +28,9 @@ As your IOC and BIOC rules generate issues, Cortex XSIAM displays the total # OF
 <summary>Use a BIOC rule as the basis of a query</summary>
 
 1. Select Detection & Threat Intel → Detection Rules and the type of rule (BIOC or IOC).
-2.  Right-click anywhere in the rule, and then select Open in query builder.
+2.  Right-click anywhere in the rule, and then select Open in XQL.
 
-    Cortex XSIAM populates a query using the criteria of the BIOC rule.
+    Cortex XSIAM opens XQL Search and populates a query using the criteria of the BIOC rule.
 3. Add or change the query criteria as required.
 4. (Optional) Test your query to see the sample results.
 5. If you are satisfied with the query, save it.

@@ -124,10 +124,10 @@ After you define the required File Integrity Monitoring profiles, configure poli
 
 ### File and Folder path configuration
 
-| Platform | Path restrictions                                                                                                                                                                                                                                                                                       |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Windows  | <ul><li>Must start with a valid root (e.g., C:\ or *&#x3C;/li></li><li>Has at least one valid segment or wildcard (asterisk) after each slash</li><li>Cannot end in a bare slash unless followed by a filename or wildcard (asterisk)</li><li>Cannot contain invalid characters: &#x3C; > : "</li></ul> |
-| Linux    | <ul><li>Must start with a valid root (/)</li><li>Rules used to monitor folders must end with a forward slash (/)</li><li>Wildcard (asterisk) is supported by regex, but only at the last element of the path (basename)</li><li>Cannot contain invalid characters: &#x3C; > : "</li></ul>               |
+| Platform | Path restrictions                                                                                                                                                                                                                                                                                                                |
+| -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Windows  | <ul><li>Must start with a valid root (for example, <code>C:\</code> or <code>*\</code>)</li><li>Has at least one valid segment or wildcard (asterisk) after each slash</li><li>Cannot end in a bare slash unless followed by a filename or wildcard (asterisk)</li><li>Cannot contain invalid characters: &#x3C; > : "</li></ul> |
+| Linux    | <ul><li>Must start with a valid root (/)</li><li>Rules used to monitor folders must end with a forward slash (/)</li><li>Wildcard (asterisk) is supported by regex, but only at the last element of the path (basename)</li><li>Cannot contain invalid characters: &#x3C; > : "</li></ul>                                        |
 
 <details>
 

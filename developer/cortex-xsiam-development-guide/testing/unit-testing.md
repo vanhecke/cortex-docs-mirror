@@ -24,7 +24,7 @@ Unit tests import the integration or script file. Prevent the file from running 
 
 ```python
 if __name__ == "builtins":
-    main()
+    main()
 ```
 
 ### Write unit tests
@@ -83,31 +83,31 @@ Most functions have edge cases. Test each edge case. For example:
 
 ```python
 def convert_string_to_type(string: str) -> Union[str, bool, int]:
-    """
-    Converts the input string to it's object type
-    :param string: The input string
-    :return: The converted object
-    """
-    if string.isnumeric():
-        return int(string)
-    elif string in ['true', 'false', 'True', 'False']:
-        return bool(string)
-    return string
+    """
+    Converts the input string to it's object type
+    :param string: The input string
+    :return: The converted object
+    """
+    if string.isnumeric():
+        return int(string)
+    elif string in ['true', 'false', 'True', 'False']:
+        return bool(string)
+    return string
 ```
 
 A basic unit test might look like this:
 
 ```python
 def test_convert_string_to_type():
-    from File import convert_string_to_type
-    string = 'true'
-    assert convert_string_to_type(string) == True
-    
-    string = '432'
-    assert convert_string_to_type(string) == 432
+    from File import convert_string_to_type
+    string = 'true'
+    assert convert_string_to_type(string) == True
+    
+    string = '432'
+    assert convert_string_to_type(string) == 432
 
-    string = 'str'
-    assert convert_string_to_type(string) == 'str'
+    string = 'str'
+    assert convert_string_to_type(string) == 'str'
 ```
 
 Use the `@pytest.mark.parametrize` fixture to test this function:
@@ -115,7 +115,7 @@ Use the `@pytest.mark.parametrize` fixture to test this function:
 ```python
 @pytest.mark.parametrize('string, output', [('true', True), ('432', 432), ('str', 'str')])
 def test_convert_string_to_type(string, output):
-    assert convert_string_to_type(string) == output
+    assert convert_string_to_type(string) == output
 ```
 
 Declare inputs and outputs using this format: `'input, output', [(case1_input, case1_output), (case2_input, case2_output), ...]`. You can provide more than two variables.
@@ -130,7 +130,7 @@ When a function raises an exception, test the exception type and message. For ex
 
 ```python
 def function():
-    raise ValueError('this is an error msg')
+    raise ValueError('this is an error msg')
 ```
 
 Import `raises` from pytest:
@@ -143,9 +143,9 @@ Then test the exception:
 
 ```python
 def test_function():
-    from File import function
-    with raises(ValueError, match='this is an error msg'):
-        function()
+    from File import function
+    with raises(ValueError, match='this is an error msg'):
+        function()
 ```
 
 The test passes when the function raises a `ValueError` with the expected message.

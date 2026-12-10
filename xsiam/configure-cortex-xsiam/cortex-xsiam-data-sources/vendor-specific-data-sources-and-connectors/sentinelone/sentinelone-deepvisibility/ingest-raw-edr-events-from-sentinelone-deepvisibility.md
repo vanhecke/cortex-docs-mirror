@@ -35,7 +35,7 @@ We are continuously enhancing our support and using advanced techniques to enric
   * **SQS**: `ChangeMessageVisibility`, `ReceiveMessage`, and `DeleteMessage`
 * Determine how you want to provide access to Cortex XSIAM to your logs and to perform API operations. You have the following options:
   * Designate an AWS IAM user, where you will need to know the Account ID for the user and have the relevant permissions to create an access key/id for the relevant IAM user. If you do not have a designated AWS IAM user configured yet, instructions for this are included in the following procedures.
-  *   Create an assumed role in AWS to delegate permissions to a Cortex XSIAM AWS service. This role grants Cortex XSIAM access to your flow logs. This is the Assumed Role option mentioned later in the procedures that follow. To create an assumed role for Cortex XSIAM, see [Create an assumed role](https://docs-cortex.paloaltonetworks.com/r/5CAbsl8idaK8R43ZLhoTOw/VoyBaGgwFQAaZsR2JlCQfQ).
+  *   Create an assumed role in AWS to delegate permissions to a Cortex XSIAM AWS service. This role grants Cortex XSIAM access to your flow logs. This is the Assumed Role option mentioned later in the procedures that follow. To create an assumed role for Cortex XSIAM, see [Create an assumed role](../../amazon/amazon-s3/create-an-assumed-role).
 
       For more information about assumed roles, see [Creating a role to delegate permissions to an AWS service](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-service.html).
 * To collect Amazon S3 logs that use server-side encryption (SSE), the user role must have an IAM policy that states that Cortex XSIAM has kms:Decrypt permissions. With this permission, Amazon S3 automatically detects if a bucket is encrypted and decrypts it. If you want to collect encrypted logs from different accounts, you must have the decrypt permissions for the user role also in the key policy for the master account Key Management Service (KMS). For more information, see [Allowing users in other accounts to use a KMS key](https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-modifying-external-accounts.html).
@@ -144,7 +144,7 @@ Ensure that you create your Amazon S3 bucket and Amazon SQS queue in the same re
 
 Task D: Configure authentication\authorization if you have not done so yet
 
-For **Assumed Role**, follow these instructions: [Create an assumed role](https://docs-cortex.paloaltonetworks.com/r/5CAbsl8idaK8R43ZLhoTOw/VoyBaGgwFQAaZsR2JlCQfQ), and then return to this page to [Configure SentinelOne DeepVisibility](https://docs-cortex.paloaltonetworks.com/r/5CAbsl8idaK8R43ZLhoTOw/WnhkcnR1li6SZWdc8TApJQ?section=UUID-cb7d2015-e6df-5be3-ba53-b4d2090fd3e4_section-idm234481154153413).
+For **Assumed Role**, follow these instructions: [Create an assumed role](../../amazon/amazon-s3/create-an-assumed-role), and then return to this page to [Configure SentinelOne DeepVisibility](#task-2-configure-sentinelone-deepvisibility).
 
 For **IAM access key**:
 
@@ -166,8 +166,8 @@ For **IAM access key**:
                        "s3:ListBucket"
                    ],
                    "Resource": [
-                       "[ARN for the S3 Bucket Name defined by AWS]", #example: "arn:aws:s3:::bucketname/xsiam-s1-edr-data/"
-                       "[ARN for the S3 Bucket path defined by AWS]" #example: "arn:aws:s3:::bucketname/xsiam-s1-edr-data/*"
+                       "[ARN for the S3 Bucket Name defined by AWS]",
+                       "[ARN for the S3 Bucket path defined by AWS]"
                    ]
                },
                {
@@ -182,6 +182,8 @@ For **IAM access key**:
            ]
        }
        ```
+
+       In `Resource`, replace the placeholders with the ARNs of your S3 bucket name and bucket path, for example `arn:aws:s3:::bucketname/xsiam-s1-edr-data/` and `arn:aws:s3:::bucketname/xsiam-s1-edr-data/*`.
    5. Click Next.
    6. For Policy name, enter a name.
    7. Click Create policy.

@@ -15,7 +15,7 @@ Integrations are mechanisms through which Cortex XSIAM connects and communicates
 Integrations are included in content packs, which you download and install from Marketplace (go to Settings → **Configurations** → **Marketplace**). After you download and install a content pack that includes an integration, you need to configure the integration by adding an instance. You can have multiple instances of an integration, for example, to connect to different environments. Additionally, if you are an MSSP and have multiple tenants, you could configure a separate instance for each tenant.
 
 {% hint style="info" %}
-* Some integrations can be downloaded directly without having to initially download a content pack from Marketplace. For more information, see Define data sources.
+* Some integrations can be downloaded directly without having to initially download a content pack from Marketplace. For more information, see [Standard data sources](../standard-data-sources).
 * In addition to content packs that you install from Marketplace, related content packs are automatically downloaded when you adopt playbooks or edit tasks that require content items such as scripts or integrations.
 {% endhint %}
 

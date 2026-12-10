@@ -26,7 +26,7 @@ See [Configure endpoint DLP settings](configure-dlp-end-to-end/configure-endpoin
 {% step %}
 ### Step 2. Install the DLP browser extension
 
-Install the DLP browser extension on your endpoint. This extension works with the DLP agent to monitor and enforce security policies on web-based activities.
+Install the DLP browser extension on your endpoint. This extension works with the Cortex XDR agent to monitor and enforce security policies on web-based activities.
 
 See [Install DLP browser extension on your endpoint.](configure-dlp-end-to-end/install-the-dlp-browser-extension-on-your-endpoint)
 {% endstep %}

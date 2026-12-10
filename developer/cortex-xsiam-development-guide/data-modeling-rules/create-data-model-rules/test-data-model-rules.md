@@ -20,31 +20,31 @@ Use the sample JSON and data model rules as described in [Create data model rule
 The JSON file represents the ingested events:
 
 ```json
-[  
-  {
-    "id": "1234",    
-    "message": "New user added 'root2'",    
-    "type": "audit",    
-    "op": "add",    
-    "result": "success",    
-    "host_info": {      
-      "host": "prod-01",      
-      "os": "Windows"    
-    },    
-    "created": "1676764803"  
-   },  
-   {    
-    "id": "1235",    
-    "message": "User 'root2' delete failed, permission denied",    
-    "type": "audit",    
-    "op": "delete",    
-    "result": "failed",    
-    "host_info": {      
-      "host": "prod-01",      
-      "os": "Windows"    
-    },    
-    "created": "1676764823"  
-    }
+[  
+  {
+    "id": "1234",    
+    "message": "New user added 'root2'",    
+    "type": "audit",    
+    "op": "add",    
+    "result": "success",    
+    "host_info": {      
+      "host": "prod-01",      
+      "os": "Windows"    
+    },    
+    "created": "1676764803"  
+   },  
+   {    
+    "id": "1235",    
+    "message": "User 'root2' delete failed, permission denied",    
+    "type": "audit",    
+    "op": "delete",    
+    "result": "failed",    
+    "host_info": {      
+      "host": "prod-01",      
+      "os": "Windows"    
+    },    
+    "created": "1676764823"  
+    }
 ]
 ```
 
@@ -52,27 +52,27 @@ The following are sample data model rules:
 
 ```sql
 [MODEL: dataset="MyVendor_MyProduct_raw"]
-ALTER  
-  xdm.event.id = id,  
-  xdm.event.description = message,  
-  xdm.event.type = type,  
-  xdm.event.operation = if(
-    op = "add", XDM_CONST.OPERATION_TYPE_CREATE,    
-    op = "delete", XDM_CONST.OPERATION_TYPE_MODIFY,    
-    op = "login", XDM_CONST.OPERATION_TYPE_LOGIN,    
-    op = null, null, to_string(op)  
-  ),  
-  xdm.event.outcome = if(    
-    result = "success", XDM_CONST.OUTCOME_SUCCESS,    
-    result = "failed", XDM_CONST.OUTCOME_FAILED,    
-    result = null, null, to_string(result)  
-  ),  
-  xdm.event.is_completed = if(result != pending),  
-  xdm.source.hostname = json_extract_scalar(host_info, "$.host"),  
-  xdm.source.os_family = if(    
-    json_extract_scalar(host_info, "$.os") = "Windows", XDM_CONST.OS_FAMILY_WINDOWS,
-    json_extract_scalar(host_info, "$.os") = null, null, to_string(json_extract_scalar(host_info, "$.os"))
-  )
+ALTER  
+  xdm.event.id = id,  
+  xdm.event.description = message,  
+  xdm.event.type = type,  
+  xdm.event.operation = if(
+    op = "add", XDM_CONST.OPERATION_TYPE_CREATE,    
+    op = "delete", XDM_CONST.OPERATION_TYPE_MODIFY,    
+    op = "login", XDM_CONST.OPERATION_TYPE_LOGIN,    
+    op = null, null, to_string(op)  
+  ),  
+  xdm.event.outcome = if(    
+    result = "success", XDM_CONST.OUTCOME_SUCCESS,    
+    result = "failed", XDM_CONST.OUTCOME_FAILED,    
+    result = null, null, to_string(result)  
+  ),  
+  xdm.event.is_completed = if(result != pending),  
+  xdm.source.hostname = json_extract_scalar(host_info, "$.host"),  
+  xdm.source.os_family = if(    
+    json_extract_scalar(host_info, "$.os") = "Windows", XDM_CONST.OS_FAMILY_WINDOWS,
+    json_extract_scalar(host_info, "$.os") = null, null, to_string(json_extract_scalar(host_info, "$.os"))
+  )
 ```
 
 **Test data model rules using the Cortex XSIAM tenant**

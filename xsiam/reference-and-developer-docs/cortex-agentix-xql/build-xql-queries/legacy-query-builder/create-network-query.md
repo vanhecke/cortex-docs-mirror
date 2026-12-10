@@ -6,7 +6,7 @@ tags:
 
 # Create network query
 
-From the Query Builder, you can investigate connections between network activity, acting processes, and endpoints.
+From XQL Search, you can investigate connections between network activity, acting processes, and endpoints.
 
 Some examples of a network query you can run include:
 

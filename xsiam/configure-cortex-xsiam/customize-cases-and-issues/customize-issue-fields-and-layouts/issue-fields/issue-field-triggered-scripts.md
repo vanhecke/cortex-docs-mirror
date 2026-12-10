@@ -148,21 +148,21 @@ You can use scripts to manipulate and populate data in a grid field. In this exa
 
        ```
        var oldField = args.old ? JSON.parse(args.old) : [];
-       var newField = args.new ? JSON.parse(args.new)  : [];
+       var newField = args.new ? JSON.parse(args.new)  : [];
        //if line(s) added, set "datelogged" to now.
        if (oldField.length < newField.length) {
-           // for each new line change date.    
+           // for each new line change date.    
            for(var i=oldField.length; i < newField.length; i++) {
-               newField[i].datelogged = new Date ().toISOString();
-           }
+               newField[i].datelogged = new Date ().toISOString();
+           }
        }
        var columnName = "findings";
        // for each old line if the "columnName" has changed, change date to now.
        for(var i=0; i < oldField.length; i++) {
-           if (newField[i] && oldField[i].fullname === newField[i].fullname &&
-           oldField[i][columnName] !== newField[i][columnName]) {
-               newField[i].datelogged = new Date().toISOString();
-           }
+           if (newField[i] && oldField[i].fullname === newField[i].fullname &&
+           oldField[i][columnName] !== newField[i][columnName]) {
+               newField[i].datelogged = new Date().toISOString();
+           }
        }
        var newVal = {};
        newVal[args.cliName] = newField;

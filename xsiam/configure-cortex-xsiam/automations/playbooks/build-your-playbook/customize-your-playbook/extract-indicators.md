@@ -32,7 +32,7 @@ This playbook parses the headers in the original email used in a phishing attack
 
     Under the **Outputs** tab, you can see all of the different data that the task extracts.
 
-    [![xsiam-playbook-extract-indicators.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/0Ddy4UXBMtq2Ba30P7XFQg-5CAbsl8idaK8R43ZLhoTOw/content?v=dc11295d912709ed\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/0Ddy4UXBMtq2Ba30P7XFQg-5CAbsl8idaK8R43ZLhoTOw)
+    ![xsiam-playbook-extract-indicators.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-53895270193b9034cf5cc84046f221548be2d258%2F6e9cc2587ad727558a2820f15e82982d1ecf4df647c4c0c58d55dc47310cda6d.png?alt=media)
 4. Click the **Advanced tab** and set **Indicator Extraction mode** to **`Inline`**. This ensures all the outputs are processed before the playbook moves ahead to the next task.
 5. Open the **Display email information in layout - Email.Headers** task. This task receives the data from the saved attachment tasks and sets the various data points to context.
 6. Click the **Advanced** tab and set **Indicator Extraction mode** to **`None`** , because the indicators were already extracted earlier in the **Extract email artifacts and attachments** task and there is no need to extract them again.

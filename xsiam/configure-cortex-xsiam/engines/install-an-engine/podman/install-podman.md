@@ -15,7 +15,7 @@ When installing a new engine on RHEL 8 or later, the shell installer configures 
 {% hint style="info" %}
 This procedure is intended for RHEL 8 or later. It may not work for other operating system types.
 
-Do not use [NAS storage](https://en.wikipedia.org/wiki/Network-attached_storage) for the $HOME directory. The directory needs to be a local directory for Podman to work.
+Do not use network-attached storage (NAS), which is storage attached over the network rather than a local disk, for the $HOME directory. The directory needs to be a local directory for Podman to work.
 {% endhint %}
 
 1.  For RHEL 8, install Podman by typing the following commands:

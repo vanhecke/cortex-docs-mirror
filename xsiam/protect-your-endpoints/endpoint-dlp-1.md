@@ -12,7 +12,7 @@ tags:
 **Requirement:** Endpoint DLP add-on license
 {% endhint %}
 
-Cortex Endpoint DLP prevents sensitive data from leaving your organization through managed Windows and macOS endpoints. When a user moves a file to a web application, a local application, a USB device, or a network file share, the Cortex agent inspects the file against the data profiles in your data-in-motion rules. The agent then blocks, reports, or allows the transfer, even when the endpoint is offline, and raises a DLP issue that you can investigate.
+Cortex Endpoint DLP prevents sensitive data from leaving your organization through managed Windows and macOS endpoints. When a user moves a file to a web application, a local application, a USB device, or a network file share, the Cortex XDR agent inspects the file against the data profiles in your data-in-motion rules. The agent then blocks, reports, or allows the transfer, even when the endpoint is offline, and raises a DLP issue that you can investigate.
 
 Endpoint DLP helps you stop accidental and intentional data leaks, and protect personal information and company assets.
 

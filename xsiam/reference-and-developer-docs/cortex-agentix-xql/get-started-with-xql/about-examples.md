@@ -10,4 +10,4 @@ The examples included in the topics are intended to illustrate the behavior or u
 
 For examples of queries that illustrate useful investigative queries, see the example Query Library that is available from the product user interface:
 
-**Investigation & Response** → **Search** → **Query Builder** → **XQL** → **Query Library**
+**Investigation & Response** → **Search** → **XQL Search** → **Query Library**

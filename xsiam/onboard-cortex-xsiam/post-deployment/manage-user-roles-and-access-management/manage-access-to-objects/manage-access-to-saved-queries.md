@@ -31,12 +31,12 @@ For more information on these tenant-level configurations, see [Manage access to
 
 <details>
 
-<summary>How access impacts the Query Builder</summary>
+<summary>How access impacts XQL Search</summary>
 
-The permissions assigned to your role, combined with the ownership of specific objects, directly change the tools available to you while working in the Query Builder:
+The permissions assigned to your role, combined with the ownership of specific objects, directly change the tools available to you while working in XQL Search:
 
 * **Restricted versus Public visibility**: Your Query Library view is personalized. You will only see queries where you are the Owner, queries that have been explicitly shared with you (or your user group or API key), or queries marked as **Public**.
-* **Context-sensitive functionality**: The permissions assigned to your role, combined with the ownership of specific objects, directly change the tools available to you while working in the Query Builder and the Query Library. UI elements like the **Save as** menu or the **Share** action only appear if you have the required functional capabilities.
+* **Context-sensitive functionality**: The permissions assigned to your role, combined with the ownership of specific objects, directly change the tools available to you while working in XQL Search and the Query Library. UI elements like the **Save as** menu or the **Share** action only appear if you have the required functional capabilities.
 
 </details>
 
@@ -48,7 +48,7 @@ Setting up access involves a two-part process: enabling the user interface (UI) 
 
 **Step 1: Define role capabilities**
 
-Role-level permissions act as the "master switch" for Query Builder functionality and determine what actions a user can take.
+Role-level permissions act as the "master switch" for XQL Search functionality and determine what actions a user can take.
 
 1. Select **Settings** → **Configurations** → **Access Management** → **Roles**.
 2. Right-click the relevant user role, and select **Edit Role**.
@@ -56,7 +56,7 @@ Role-level permissions act as the "master switch" for Query Builder functionalit
 4. Ensure **Query Library** is set to **Enabled**.
 5.  Define functional capabilities to control the UI:
 
-    * **Create Queries**: Selecting this enables the **Save as** drop-down menu in the Query Builder. This allows users to select **Save as** → **Query to Library** or **Save as** → **Widget to Library**. The user who performs this action becomes the Owner of the object and is granted the inherent right to edit, delete, and manage sharing for that specific object. By default, newly created saved queries are assigned an initial access state (**Restricted** or **Public**) based on your tenant-level access settings.
+    * **Create Queries**: Selecting this enables the **Save as** drop-down menu in XQL Search. This allows users to select **Save as** → **Query to Library** or **Save as** → **Widget to Library**. The user who performs this action becomes the Owner of the object and is granted the inherent right to edit, delete, and manage sharing for that specific object. By default, newly created saved queries are assigned an initial access state (**Restricted** or **Public**) based on your tenant-level access settings.
     *   **Edit Public Queries**: This allows a user to modify queries marked as **Public** by others.
 
         <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>If the role of a user is set to <strong>Edit Public Queries</strong> but not <strong>Create Queries</strong>, they can update existing public queries, but the <strong>Save as</strong> drop-down menu will be hidden, preventing them from creating new Query Library entries.</p></div>
@@ -69,7 +69,7 @@ Role-level permissions act as the "master switch" for Query Builder functionalit
 
 Once a query exists in the Query Library, the Owner (or an authorized Editor) can define who has permission to view (and run) or edit it.
 
-1. Select **Investigation & Response** → **Search** → **Query Builder** → **XQL**.
+1. Select **Investigation & Response** → **Search** → **XQL Search**.
 2. Under the **Query Library** tab, locate the query that you want to share in the table.
 3. Click the three dot, vertical ellipsis (⋮) and select the available action:
    * **Share**: This option appears when **Owners can Share objects they created** is enabled in tenant-level settings. It allows you to manage both **General access** and specific principals (users, user groups, and API keys).

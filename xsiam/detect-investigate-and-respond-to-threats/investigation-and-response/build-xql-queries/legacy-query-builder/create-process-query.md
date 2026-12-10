@@ -6,7 +6,7 @@ tags:
 
 # Create process query
 
-From the **Query Builder** you can investigate connections between processes, child processes, and endpoints.
+From **XQL Search**, you can investigate connections between processes, child processes, and endpoints.
 
 For example, you can create a process query to search for processes executed on a specific endpoint.
 

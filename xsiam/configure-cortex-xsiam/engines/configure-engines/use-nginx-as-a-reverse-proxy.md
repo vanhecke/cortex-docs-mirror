@@ -14,7 +14,7 @@ If you want to use an engine (d1) through the reverse proxy, you need to modify 
 
 <summary>Install NGINX</summary>
 
-You can install NGINX on Red Hat/Amazon (yum) and Ubuntu Linux distributions. For full instructions and available distributions, see [NGINX documentation](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/).
+You can install NGINX on Red Hat/Amazon (yum) and Ubuntu Linux distributions. For full instructions and available distributions, see [NGINX documentation](https://nginx.org/en/linux_packages.html).
 
 1. On the engine, run one of the following commands according to your Linux system:
    * RedHat/Amazon: `sudo yum install nginx`

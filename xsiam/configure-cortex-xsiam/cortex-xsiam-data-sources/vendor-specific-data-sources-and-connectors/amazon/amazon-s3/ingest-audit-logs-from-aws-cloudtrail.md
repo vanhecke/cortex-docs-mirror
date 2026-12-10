@@ -108,7 +108,7 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
                      "aws:SourceArn": "[ARN of your Amazon S3 bucket]"
                    }
                  }
-               },
+               }
              ]
            }
            ```

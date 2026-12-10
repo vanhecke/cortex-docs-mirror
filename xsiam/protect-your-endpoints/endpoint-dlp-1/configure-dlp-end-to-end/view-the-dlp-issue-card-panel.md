@@ -38,15 +38,15 @@ A field appears only when it has a value.
 
 To get a copy of the file that triggered the issue, select **Retrieve file** under the file **Name** in the side panel. The endpoint must be connected to Cortex.
 
-On endpoints running Cortex agent 9.4 and later, **Retrieve file** returns the file version that triggered the issue, even if the user modified or deleted the original file:
+On endpoints running Cortex XDR agent 9.4 and later, **Retrieve file** returns the file version that triggered the issue, even if the user modified or deleted the original file:
 
 * If the file on the endpoint is unchanged, Cortex retrieves that file.
-* If the file was modified or deleted, Cortex retrieves the backup copy that the Cortex agent saved when the issue was raised. The Cortex agent saves a backup copy for issues with the **Block** or **Report** action, and saves each file version separately.
+* If the file was modified or deleted, Cortex retrieves the backup copy that the Cortex XDR agent saved when the issue was raised. The Cortex XDR agent saves a backup copy for issues with the **Block** or **Report** action, and saves each file version separately.
 * If the file was modified or deleted and no backup copy is available, the retrieval reports that the file wasn't found.
 
 On earlier agent versions, you can retrieve the file only until it's deleted. If the file was modified, Cortex retrieves the modified file with a hash mismatch error.
 
-By default, the Cortex agent keeps backup copies for up to 186 days. If storage limits are reached sooner, the oldest copies are removed first. After a backup copy is removed, you can retrieve the file only if the original is still unchanged on the endpoint.
+By default, the Cortex XDR agent keeps backup copies for up to 186 days. If storage limits are reached sooner, the oldest copies are removed first. After a backup copy is removed, you can retrieve the file only if the original is still unchanged on the endpoint.
 
 ### Overview tab
 
@@ -63,7 +63,7 @@ Under the graph, the **Evidence** section shows the following details:
 * **Data Profiles**. The data profiles that matched the file content, for example, `Sensitive` or `PCI`.
 * **Data Patterns**. The data patterns detected in the file, for example, `Credit Card Number (Mastercard)`. When the file matches more patterns than the card can show, select **+**_**n**_**&#x20;More** to see all of them.
 * **Classification Status**. Whether the classification of the file content succeeded.
-* **Browser User**. The account linked to the upload. On Google and Microsoft websites with Cortex agent 9.4 and later, this is the account signed in to the browser tab that uploaded the file. On other websites or earlier agent versions, it's the account signed in to the browser, which might not be the account that uploaded the file. Appears only for the web application channel.
+* **Browser User**. The account linked to the upload. On Google and Microsoft websites with Cortex XDR agent 9.4 and later, this is the account signed in to the browser tab that uploaded the file. On other websites or earlier agent versions, it's the account signed in to the browser, which might not be the account that uploaded the file. Appears only for the web application channel.
 * **Destination Channel**. The channel through which the user tried to send the file, for example, `File Share`
 * **Profile Indicators**. The masked values in the file that matched the data profile. Select **View Profile Indicators** to see the full list of indicators.
 
@@ -105,6 +105,6 @@ Includes the **User Response** to the end-user notification, for example, `Confi
 
 <summary>Agent details</summary>
 
-Includes the **Agent ID** of the Cortex agent that raised the issue.
+Includes the **Agent ID** of the Cortex XDR agent that raised the issue.
 
 </details>

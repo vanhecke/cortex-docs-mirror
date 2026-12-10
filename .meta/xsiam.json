@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2367,
+  "page_count": 2375,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -10741,7 +10741,26 @@
                       "title": "Federated Search configuration",
                       "path": "detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/federated-search/federated-search-configuration",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "Amazon S3",
+                          "path": "detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/federated-search/federated-search-configuration/add-an-amazon-s3-external-dataset",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Google GCS",
+                          "path": "detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/federated-search/federated-search-configuration/add-a-google-gcs-external-dataset",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Azure Blob Storage",
+                          "path": "detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/federated-search/federated-search-configuration/add-an-azure-blob-storage-external-dataset",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
                     },
                     {
                       "title": "Query using Federated Search",
@@ -13477,7 +13496,26 @@
                       "title": "Federated Search configuration",
                       "path": "reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/federated-search/federated-search-configuration",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "Amazon S3",
+                          "path": "reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/federated-search/federated-search-configuration/add-an-amazon-s3-external-dataset",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Google GCS",
+                          "path": "reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/federated-search/federated-search-configuration/add-a-google-gcs-external-dataset",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Azure Blob Storage",
+                          "path": "reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/federated-search/federated-search-configuration/add-an-azure-blob-storage-external-dataset",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
                     },
                     {
                       "title": "Query using Federated Search",
@@ -14565,6 +14603,12 @@
               "type": "document",
               "children": [
                 {
+                  "title": "Optional XDM fields for authentication events",
+                  "path": "reference-and-developer-docs/reference/xdm-fields-for-mapping-authentication-events/optional-xdm-fields-for-authentication-events",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "Authentication mapping: Advanced classification and deep dives",
                   "path": "reference-and-developer-docs/reference/xdm-fields-for-mapping-authentication-events/authentication-mapping-advanced-classification-and-deep-dives",
                   "type": "document",
@@ -14577,6 +14621,12 @@
               "path": "reference-and-developer-docs/reference/xdm-fields-for-mapping-network-events",
               "type": "document",
               "children": [
+                {
+                  "title": "Optional XDM fields for network events",
+                  "path": "reference-and-developer-docs/reference/xdm-fields-for-mapping-network-events/optional-xdm-fields-for-network-events",
+                  "type": "document",
+                  "children": []
+                },
                 {
                   "title": "Advanced network mapping: deep dives",
                   "path": "reference-and-developer-docs/reference/xdm-fields-for-mapping-network-events/advanced-network-mapping-deep-dives",

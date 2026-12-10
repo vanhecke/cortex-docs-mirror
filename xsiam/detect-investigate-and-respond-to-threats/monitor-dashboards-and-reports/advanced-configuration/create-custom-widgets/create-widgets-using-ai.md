@@ -30,7 +30,7 @@ The **Agentic Assistant** parses your request and creates a widget visualization
 {% step %}
 **(Optional) Refine the widget manually in XQL.**
 
-Click the three dots icon on the widget and **Edit in XQL** to open the query in the **Query Builder**. You can edit the query or use the **Chart Editor** to change the visualization. See [Create XQL widgets](create-xql-widgets) for instructions.
+Click the three dots icon on the widget and **Edit in XQL** to open the query in **XQL Search**. You can edit the query or use the **Chart Editor** to change the visualization. See [Create XQL widgets](create-xql-widgets) for instructions.
 {% endstep %}
 
 {% step %}

@@ -11,7 +11,7 @@ tags:
 {% hint style="info" %}
 **Licenses**
 
-Access Context Switching is not enabled by default. To enable it in your tenant, contact your [Customer Support Team](https://support.paloaltonetworks.com/Support/Index).
+The option to enable **Access Context Switching** is not available by default. To enable it in your tenant, contact your [Customer Support Team](https://support.paloaltonetworks.com/Support/Index).
 {% endhint %}
 
 Access Context Switching is a session-level authorization mechanism that allows users to dynamically adjust their effective permission set and data scope within Cortex XSIAM.

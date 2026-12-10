@@ -19,9 +19,7 @@ If **`swap limit capabilities`** is enabled (see **How to check if your system s
 3. Save the changes.
 4.  Restart the demisto service on the engine machine.
 
-    `sudo systemctl start d1`
-
-    (Ubuntu) `sudo service d1 restart`
+    `sudo systemctl restart d1`
 5. Test the memory limit.
    1. Go to Investigation & Response → Automation → Scripts → New Script.
    2. In the Script Name file, type `TestMemory`.

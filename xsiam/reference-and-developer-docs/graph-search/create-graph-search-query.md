@@ -9,13 +9,7 @@ tags:
 # Create Graph Search query
 
 {% hint style="info" %}
-### Notice
-
-This feature is included with a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM license that has the Cloud Posture Security or Cloud Runtime Security add-on.
-{% endhint %}
-
-{% hint style="warning" %}
-### Prerequisite
+Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 
 Graph Search requires **View** or **View/Edit** RBAC permissions for **Graph Search** under **Investigation & Response** → **Search**.
 {% endhint %}
@@ -28,13 +22,13 @@ Review the following topics:
 * [Graph Search examples](graph-search-examples)
 * [Manage the Graph Search Query Library](manage-the-graph-search-query-library)
 
-Build Graph Search queries to search your assets and findings by their relationship types and map them out in a unified and understandable view. You can build Graph Search queries using the built-in query interface embedded in the Query Builder.
+Build Graph Search queries to search your assets and findings by relationship type and map them in a unified, easy-to-understand view. You can build Graph Search queries using the built-in query interface embedded in XQL Search.
 
-1. Select **Investigation & Response** → **Search** → **Query Builder** → **Graph Search**.
+1. Select **Investigation & Response** → **Search** → **XQL Search**, and then click **Graph Search**.
 2. From inside the Graph Search query interface at the top of the **Graph Search** page, click **Select** to open the entity picker dialog box.
 3.  Choose the assets and findings nodes that you want to query.
 
-    Keep in mind that multiple nodes are defined with an `OR` relationship between them. The top level node selection acts as the root of the query.
+    Keep in mind that multiple nodes are defined with an `OR` relationship between them. The top-level node selection acts as the root of the query.
 4.  To apply a condition to the assets or findings nodes that you've selected, click **WHERE**. Otherwise, skip to the next step.
 
     Select the applicable field (termed node attribute), operator, and value for the condition you want to define. The operators and values change according to the node attribute (field) that you select. At each level of the query, the relationship between node attribute conditions is `AND`. No other logical operator is available.
@@ -46,7 +40,7 @@ Build Graph Search queries to search your assets and findings by their relations
 
     The Graph Search results are displayed in a graph format by default. You can select the **Table** tab to view the results in a table format. In addition, you can export the graph results using the icon at the top of the page to a PNG, SVG, or TSV file.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Tip</h3><ul><li>After running the query, you can view the complete query by hovering over the last <strong>THAT...</strong> in the Graph Search query interface, and the query is displayed in a tooltip.</li><li>If your query doesn't find any results or you want to change your query for any reason, you can always click anywhere in the Graph Search query interface, where your existing query is defined, to display the complete query, update your query, and rerun the search.</li></ul></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><ul><li>After running the query, you can view the complete query by hovering over the last <strong>THAT...</strong> in the Graph Search query interface, and the query is displayed in a tooltip.</li><li>If your query doesn't find any results or you want to change your query for any reason, you can always click anywhere in the Graph Search query interface, where your existing query is defined, to display the complete query, update your query, and rerun the search.</li></ul></div>
 10. You can save your query to the Query Library by clicking **Save Query**.
 
     1. Set these parameters:
@@ -60,4 +54,4 @@ Build Graph Search queries to search your assets and findings by their relations
 
         The Graph Search query that you added is now listed as the first entry in the **Query Library**.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>For more information about the Query Library, see <a href="manage-the-graph-search-query-library">Manage the Graph Search Query Library</a>.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>For more information about the Query Library, see <a href="manage-the-graph-search-query-library">Manage the Graph Search Query Library</a>.</p></div>

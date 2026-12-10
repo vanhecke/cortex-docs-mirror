@@ -71,24 +71,24 @@ Define the `main` function as follows:
 
 ```python
 def main():
-    params = demisto.params()
+    params = demisto.params()
 
-    client = Client(params.get('insecure'),
-                    params.get('proxy'))
+    client = Client(params.get('insecure'),
+                    params.get('proxy'))
 
-    command = demisto.command()
-    demisto.info(f'Command being called is {command}')
-    # Switch case
-    try:
-        if demisto.command() == 'fetch-events':
-            events, last_run = fetch_events_command(client)
-            # we submit the indicators in batches
-            send_events_to_xsiam(events=events, vendor='MyVendor', product='MyProduct')
-        else:
-            results = get_events_command(client)
-            return_results(results)
-    except Exception as e:
-        raise Exception(f'Error in {SOURCE_NAME} Integration [{e}]')
+    command = demisto.command()
+    demisto.info(f'Command being called is {command}')
+    # Switch case
+    try:
+        if demisto.command() == 'fetch-events':
+            events, last_run = fetch_events_command(client)
+            # we submit the indicators in batches
+            send_events_to_xsiam(events=events, vendor='MyVendor', product='MyProduct')
+        else:
+            results = get_events_command(client)
+            return_results(results)
+    except Exception as e:
+        raise Exception(f'Error in {SOURCE_NAME} Integration [{e}]')
 ```
 
 </details>
@@ -106,46 +106,46 @@ Follow these best practices for defining the Client class.
 
 ```python
 class Client(BaseClient):
-    """
-    Client will implement the service API, should not contain Cortex XSIAM logic.
-    Should do requests and return data
-    """
+    """
+    Client will implement the service API, should not contain Cortex XSIAM logic.
+    Should do requests and return data
+    """
 
-    def get_ip_reputation(self, ip: str) -> Dict[str, Any]:
-        """Gets the IP reputation using the '/ip' API endpoint
+    def get_ip_reputation(self, ip: str) -> Dict[str, Any]:
+        """Gets the IP reputation using the '/ip' API endpoint
 
-        :type ip: ``str``
-        :param ip: IP address to get the reputation for
+        :type ip: ``str``
+        :param ip: IP address to get the reputation for
 
-        :return: dict containing the IP reputation as returned from the API
-        :rtype: ``Dict[str, Any]``
-        """
+        :return: dict containing the IP reputation as returned from the API
+        :rtype: ``Dict[str, Any]``
+        """
 
-        return self._http_request(
-            method='GET',
-            url_suffix=f'/ip',
-            params={
-                'ip': ip
-            }
-        )
+        return self._http_request(
+            method='GET',
+            url_suffix=f'/ip',
+            params={
+                'ip': ip
+            }
+        )
 
-    def get_alert(self, alert_id: str) -> Dict[str, Any]:
-        """Gets a specific HelloWorld alert by id
+    def get_alert(self, alert_id: str) -> Dict[str, Any]:
+        """Gets a specific HelloWorld alert by id
 
-        :type alert_id: ``str``
-        :param alert_id: id of the alert to return
+        :type alert_id: ``str``
+        :param alert_id: id of the alert to return
 
-        :return: dict containing the alert as returned from the API
-        :rtype: ``Dict[str, Any]``
-        """
+        :return: dict containing the alert as returned from the API
+        :rtype: ``Dict[str, Any]``
+        """
 
-        return self._http_request(
-            method='GET',
-            url_suffix=f'/get_alert_details',
-            params={
-                'alert_id': alert_id
-            }
-        )
+        return self._http_request(
+            method='GET',
+            url_suffix=f'/get_alert_details',
+            params={
+                'alert_id': alert_id
+            }
+        )
 ```
 
 #### Client instance using an API key
@@ -162,14 +162,14 @@ base_url = urljoin(demisto.params()['url'], '/api/v1')
 verify_certificate = not demisto.params().get('insecure', False)
 
 headers = {
-    'Authorization': f'Bearer {api_key}'
+    'Authorization': f'Bearer {api_key}'
 }
 
 client = Client(
-    base_url=base_url,
-    verify=verify_certificate,
-    headers=headers,
-    proxy=proxy
+    base_url=base_url,
+    verify=verify_certificate,
+    headers=headers,
+    proxy=proxy
 )
 ```
 
@@ -188,10 +188,10 @@ base_url = urljoin(demisto.params()['url'], '/api/v1')
 verify_certificate = not demisto.params().get('insecure', False)
 
 client = Client(
-    base_url=base_url,
-    verify=verify_certificate,
-    auth=(username, password),
-    proxy=proxy
+    base_url=base_url,
+    verify=verify_certificate,
+    auth=(username, password),
+    proxy=proxy
 )
 ```
 
@@ -216,65 +216,65 @@ Follow these best practices for defining the command functions.
 
 ```python
 def say_hello_command(client, args):
-    """
-    Returns Hello {somename}
+    """
+    Returns Hello {somename}
 
-    Args:
-        client: HelloWorld client
-        args: all command arguments
+    Args:
+        client: HelloWorld client
+        args: all command arguments
 
-    Returns:
-        Hello {someone}
+    Returns:
+        Hello {someone}
 
-        readable_output: This will be presented in Warroom - should be in markdown syntax - human readable
-        outputs: Dictionary/JSON - saved in incident context in order to be used as input for other tasks in the
-                 playbook
-        raw_response: Used for debugging/troubleshooting purposes - will be shown only if the command executed with
-                      raw-response=true
-    """
-    name = args.get('name')
+        readable_output: This will be presented in Warroom - should be in markdown syntax - human readable
+        outputs: Dictionary/JSON - saved in incident context in order to be used as input for other tasks in the
+                 playbook
+        raw_response: Used for debugging/troubleshooting purposes - will be shown only if the command executed with
+                      raw-response=true
+    """
+    name = args.get('name')
 
-    result = client.say_hello(name)
+    result = client.say_hello(name)
 
-    # readable output will be in markdown format - https://www.markdownguide.org/basic-syntax/
-    readable_output = f'## {result}'
-    outputs = {
-        'name': name,
-        'hello': result
-    }
-    
-    results = CommandResults(
-        outputs_prefix='HelloWorld.Result',
-        outputs_key_field='name',
-        outputs=outputs,
-        
-        readable_output=readable_output,
-        raw_response=result
-    )
+    # readable output will be in markdown format - https://www.markdownguide.org/basic-syntax/
+    readable_output = f'## {result}'
+    outputs = {
+        'name': name,
+        'hello': result
+    }
+    
+    results = CommandResults(
+        outputs_prefix='HelloWorld.Result',
+        outputs_key_field='name',
+        outputs=outputs,
+        
+        readable_output=readable_output,
+        raw_response=result
+    )
 
-    return results
+    return results
 
 
 def main():
-    """
-    SOME CODE HERE...
-    """
-    try:
-        client = Client(
-            base_url=server_url, 
-            verify=verify_certificate, 
-            auth=(username, password),
-            proxy=proxy)
-        
-        """
-        SOME CODE HERE...
-        """
-        if demisto.command() == 'helloworld-say-hello':
-            return_results(say_hello_command(client, demisto.args()))
+    """
+    SOME CODE HERE...
+    """
+    try:
+        client = Client(
+            base_url=server_url, 
+            verify=verify_certificate, 
+            auth=(username, password),
+            proxy=proxy)
+        
+        """
+        SOME CODE HERE...
+        """
+        if demisto.command() == 'helloworld-say-hello':
+            return_results(say_hello_command(client, demisto.args()))
 
-    # Log exceptions
-    except Exception as e:
-        return_error(f'Failed to execute {demisto.command()} command. Error: {str(e)}')
+    # Log exceptions
+    except Exception as e:
+        return_error(f'Failed to execute {demisto.command()} command. Error: {str(e)}')
 ```
 
 </details>
@@ -302,28 +302,28 @@ If the test module returns the string "ok" then the test will be green (success)
 
 ```python
 if demisto.command() == 'test-module':
-    # This is the call made when pressing the integration Test button.
-    result = test_module(client)
-    return_results(result)
+    # This is the call made when pressing the integration Test button.
+    result = test_module(client)
+    return_results(result)
 ```
 
 ```python
 def test_module(client):
-    """
-    Returning 'ok' indicates that the integration works like it suppose to. Connection to the service is successful.
+    """
+    Returning 'ok' indicates that the integration works like it suppose to. Connection to the service is successful.
 
-    Args:
-        client: HelloWorld client
+    Args:
+        client: HelloWorld client
 
-    Returns:
-        'ok' if test passed, anything else will fail the test
-    """
+    Returns:
+        'ok' if test passed, anything else will fail the test
+    """
 
-    result = client.say_hello('DBot')
-    if 'Hello DBot' == result:
-        return 'ok'
-    else:
-        return 'Test failed because ......'
+    result = client.say_hello('DBot')
+    if 'Hello DBot' == result:
+        return 'ok'
+    else:
+        return 'Test failed because ......'
 ```
 
 </details>
@@ -364,18 +364,18 @@ def get_events(client, alert_status, args):
 When developing an event collector, set the Parsing Rules within the collector code. The most common parsing rule is the `_time` system property which indicates the event time from the remote system. For example, if we use the following events as an example:
 
 ```python
- {
-    "id": "1234",
-    "message": "New user added 'root2'",
-    "type": "audit",
-    "op": "add",
-    "result": "success",
-    "host_info": {
-      "host": "prod-01",
-      "os": "Windows"
-    },
-    "created": "1676764803"
-  }
+ {
+    "id": "1234",
+    "message": "New user added 'root2'",
+    "type": "audit",
+    "op": "add",
+    "result": "success",
+    "host_info": {
+      "host": "prod-01",
+      "os": "Windows"
+    },
+    "created": "1676764803"
+  }
 ```
 
 We see that the created event property is a `str` representation of a timestamp (without milliseconds). However, The `_time` system property expects the result to be an `str` in format `%Y-%m-%dT%H:%M:%S.000Z`. So we can transform it using the `timestamp_to_datestring` function from `CommonServerPython`.
@@ -384,11 +384,11 @@ We see that the created event property is a `str` representation of a timestamp 
 from datetime import datetime
 from CommonServerPython import *
 
-#  ...
-  events: List[Dict[str, Any]] = get_events()
+#  ...
+  events: List[Dict[str, Any]] = get_events()
 
-  for event in events:
-    event["_time"] = timestamp_to_datestring(float(event.get("created")) * 1000)
+  for event in events:
+    event["_time"] = timestamp_to_datestring(float(event.get("created")) * 1000)
 
 # ...
 ```
@@ -398,8 +398,8 @@ To verify that the parsing rule has been applied and is working as expected, run
 ```sql
 dataset = "MyVendor_MyProduct_raw" | 
 fields
-  _time,
-  created
+  _time,
+  created
 ```
 
 </details>
@@ -417,16 +417,16 @@ Follow these best practices for defining exceptions and errors.
 
     ```python
     def main():
-        try:
-            if demisto.command() == 'test-module':
-                test_get_session()
-                return_results('ok')
-        
-            if demisto.command() == 'atd-login':
-                return_results(get_session_command(client, demisto.args()))
-        
-        except Exception as e:
-            return_error(f'Failed to execute {demisto.command()} command. Error: {str(e)}')
+        try:
+            if demisto.command() == 'test-module':
+                test_get_session()
+                return_results('ok')
+        
+            if demisto.command() == 'atd-login':
+                return_results(get_session_command(client, demisto.args()))
+        
+        except Exception as e:
+            return_error(f'Failed to execute {demisto.command()} command. Error: {str(e)}')
     ```
 
 </details>
@@ -463,10 +463,10 @@ Example to link context:
 
 ```python
 ec = ({
-    'URLScan(val.URL && val.URL == obj.URL)': cont_array,
-    'URL': url_array,
-    'IP': ip_array,
-    'Domain': dom_array
+    'URLScan(val.URL && val.URL == obj.URL)': cont_array,
+    'URL': url_array,
+    'IP': ip_array,
+    'Domain': dom_array
 })
 ```
 
@@ -493,8 +493,8 @@ You can also use the `@logger` decorator in Cortex XSIAM. When the decorator is 
 ```python
 @logger
 def get_ip(ip):
-    ip_data = http_request('POST', '/v1/api/ip' + ip)
-    return ip_data
+    ip_data = http_request('POST', '/v1/api/ip' + ip)
+    return ip_data
 ```
 
 {% hint style="warning" %}
@@ -549,13 +549,13 @@ When working on a command that supports pagination (usually has API parameters l
 
       ```python
       {
-        "IntegrationName":
-        {
-            "Object1NextToken": "TOKEN_VALUE",
-            "Object2NextToken": "TOKEN_VALUE",
-            "Objects1": [],
-            "Objects2": []
-        }
+        "IntegrationName":
+        {
+            "Object1NextToken": "TOKEN_VALUE",
+            "Object2NextToken": "TOKEN_VALUE",
+            "Objects1": [],
+            "Objects2": []
+        }
       }
       ```
 * Standard argument defaults: `limit` is a default of '50' in the YAML. `page_size` should be defaulted in the code to '50', if only `page` was provided.
@@ -580,9 +580,9 @@ When working on integrations that require user credentials (such as username/pas
 
     ```yaml
     - display: Username
-      name: credentials
-      type: 9
-      required: true
+      name: credentials
+      type: 9
+      required: true
     ```
 *   In the code:
 
@@ -595,11 +595,11 @@ When working on integrations that require user credentials (such as username/pas
 
     ```python
     return {
-            "base_url": "...",
-            "credentials": {"identifier": "<username>",
-                            "password": "<password>"},
-            ...
-        }
+            "base_url": "...",
+            "credentials": {"identifier": "<username>",
+                            "password": "<password>"},
+            ...
+        }
     ```
 
 #### API token or key credentials
@@ -611,10 +611,10 @@ When working on integrations that require user credentials (such as username/pas
 
     ```yaml
     - displaypassword: API Token
-      name: credentials
-      type: 9
-      required: false
-      hiddenusername: true
+      name: credentials
+      type: 9
+      required: false
+      hiddenusername: true
     ```
 
 Using the `credentials` parameter type is recommended (even when working with API token/key) because it enables using the Cortex XSIAM credentials vault feature when configuring the integration for the first time.
@@ -716,7 +716,7 @@ You may also use ```removeNull``` to remove empty columns in the table. Default 
 ```python
 headers = ['header_1', 'header_2']
 data = {
-    'header_1': 'foo',
+    'header_1': 'foo',
 }
 tableToMarkdown('removeNull Example', data, removeNull=True, headers=headers)
 |header_1|
@@ -746,13 +746,13 @@ Use the `date_fields` argument (list) of date fields to format date values to hu
 
 ````python
 data = [
-    {
-        "docker_image": "demisto/python3",
-        "create_time": '1631521313466'
-    }
+    {
+        "docker_image": "demisto/python3",
+        "create_time": '1631521313466'
+    }
 ]
 tableToMarkdown('tableToMarkdown date_fields example', data, headers=["docker_image", "create_time"],
-                date_fields=['create_time'])
+                date_fields=['create_time'])
 |---|---|
 | demisto/python3 | 2021-09-13 08:21:53 |
 
@@ -760,46 +760,46 @@ tableToMarkdown('tableToMarkdown date_fields example', data, headers=["docker_im
 Use the ```json_transform_mapping``` argument (Dict[str, JsonTransformer]), to map between a header key to the corresponding JsonTransformer.
 ```python
 data_with_list = {
-  "Machine Action Id": "5b38733b-ed80-47be-b892-f2ffb52593fd",
-  "MachineId": "f70f9fe6b29cd9511652434919c6530618f06606",
-  "Hostname": "desktop-s2455r9",
-  "Status": "Succeeded",
-  "Creation time": "2022-02-17T08:20:02.6180466Z",
-  "Commands": [
-    {
-      "startTime": null,
-      "endTime": "2022-02-17T08:22:33.823Z",
-      "commandStatus": "Completed",
-      "errors": ["error1", "error2", "error3"],
-      "command": {
-        "type": "GetFile",
-        "params": [
-          {
-            "key": "Path",
-            "value": "test.txt"
-          }
-        ]
-      }
-    },
-    {
-      "startTime": null,
-      "endTime": "2022-02-17T08:22:33.823Z",
-      "commandStatus": "Completed",
-      "errors": [],
-      "command": {
-        "type": "GetFile",
-        "params": [
-          {
-            "key": "Path",
-            "value": "test222.txt"
-          }
-        ]
-      }
-    }
-  ]
+  "Machine Action Id": "5b38733b-ed80-47be-b892-f2ffb52593fd",
+  "MachineId": "f70f9fe6b29cd9511652434919c6530618f06606",
+  "Hostname": "desktop-s2455r9",
+  "Status": "Succeeded",
+  "Creation time": "2022-02-17T08:20:02.6180466Z",
+  "Commands": [
+    {
+      "startTime": null,
+      "endTime": "2022-02-17T08:22:33.823Z",
+      "commandStatus": "Completed",
+      "errors": ["error1", "error2", "error3"],
+      "command": {
+        "type": "GetFile",
+        "params": [
+          {
+            "key": "Path",
+            "value": "test.txt"
+          }
+        ]
+      }
+    },
+    {
+      "startTime": null,
+      "endTime": "2022-02-17T08:22:33.823Z",
+      "commandStatus": "Completed",
+      "errors": [],
+      "command": {
+        "type": "GetFile",
+        "params": [
+          {
+            "key": "Path",
+            "value": "test222.txt"
+          }
+        ]
+      }
+    }
+  ]
 }
 table = tableToMarkdown("tableToMarkdown test", data_with_list,
-            json_transform_mapping={'Commands': JsonTransformer(keys=('commandStatus', 'command'))})
+            json_transform_mapping={'Commands': JsonTransformer(keys=('commandStatus', 'command'))})
 ````
 
 For example, this code snippet generates the following table:
@@ -812,27 +812,27 @@ Use the `is_auto_json_transform` argument (bool) to auto-transform a complex JSO
 
 ```python
 nested_data_example = {
-  "name": "Active Directory Query",
-  "changelog": {
-    "1.0.4": {
-      "path": "",
-      "releaseNotes": "\n#### Integrations\n##### Active Directory Query v2\nFixed an issue where the ***ad-get-user*** command caused performance issues because the *limit* argument was not defined.\n",
-      "displayName": "1.0.4 - R124496",
-      "released": "2020-09-23T17:43:26Z"
-    }
-  },
-  "nested": {
-    "item1": {
-      "a": 1,
-      "b": 2,
-      "c": 3,
-      "d": 4
-    }
-  }
+  "name": "Active Directory Query",
+  "changelog": {
+    "1.0.4": {
+      "path": "",
+      "releaseNotes": "\n#### Integrations\n##### Active Directory Query v2\nFixed an issue where the ***ad-get-user*** command caused performance issues because the *limit* argument was not defined.\n",
+      "displayName": "1.0.4 - R124496",
+      "released": "2020-09-23T17:43:26Z"
+    }
+  },
+  "nested": {
+    "item1": {
+      "a": 1,
+      "b": 2,
+      "c": 3,
+      "d": 4
+    }
+  }
 }
 table = tableToMarkdown("tableToMarkdown test", nested_data_example,
-                    headers=['name', 'changelog', 'nested'],
-                    is_auto_json_transform=True)
+                    headers=['name', 'changelog', 'nested'],
+                    is_auto_json_transform=True)
 ```
 
 For example, this code snippet generates the following table:
@@ -848,8 +848,8 @@ For example, this code snippet generates the following table:
 `demisto.command()` ties a function to a command in Cortex XSIAM, for example:
 
 ```python
-    if demisto.command() == 'ip':
-        ip_search_command()
+    if demisto.command() == 'ip':
+        ip_search_command()
 ```
 
 </details>
@@ -861,10 +861,10 @@ For example, this code snippet generates the following table:
 `demisto.params()` returns a dictionary of parameters for a given integration to grab global variables in an integration, for example:
 
 ```python
-    APIKEY = demisto.params().get('apikey')
-    ACCOUNT_ID = demisto.params().get('account')
-    MODE = demisto.params().get('mode')
-    INSECURE = demisto.params().get('insecure')
+    APIKEY = demisto.params().get('apikey')
+    ACCOUNT_ID = demisto.params().get('account')
+    MODE = demisto.params().get('mode')
+    INSECURE = demisto.params().get('insecure')
 ```
 
 </details>
@@ -876,7 +876,7 @@ For example, this code snippet generates the following table:
 `demisto.args()` returns a dictionary of arguments for a given command to get non-global variables, for example:
 
 ```python
-    url = demisto.args().get('url')
+    url = demisto.args().get('url')
 ```
 
 This argument can be seen in the integration settings as shown below:
@@ -925,35 +925,35 @@ For example:
 
 ```python
 results = [
-    CommandResults(
-        outputs_prefix='VirusTotal.IP',
-        outputs_key_field='Address',
-        outputs={
-            'Address': '8.8.8.8',
-            'ASN': 12345
-        }
-    ), 
-    CommandResults(
-        outputs_prefix='VirusTotal.IP',
-        outputs_key_field='Address',
-        outputs={
-            'Address': '1.1.1.1',
-            'ASN': 67890
-        }
-    )]
+    CommandResults(
+        outputs_prefix='VirusTotal.IP',
+        outputs_key_field='Address',
+        outputs={
+            'Address': '8.8.8.8',
+            'ASN': 12345
+        }
+    ), 
+    CommandResults(
+        outputs_prefix='VirusTotal.IP',
+        outputs_key_field='Address',
+        outputs={
+            'Address': '1.1.1.1',
+            'ASN': 67890
+        }
+    )]
 return_results(results)
 ```
 
 ```python
 timeline = IndicatorsTimeline(
-      indicators=[args.get('ips')],
-      message='Important to note'
+      indicators=[args.get('ips')],
+      message='Important to note'
 )
 
 timeline = IndicatorsTimeline(
-      indicators=[args.get('ips')],
-      category='Some category',
-      message='IP was blocked in Checkpoint'
+      indicators=[args.get('ips')],
+      category='Some category',
+      message='IP was blocked in Checkpoint'
 )
 ```
 
@@ -1009,25 +1009,25 @@ For example:
 
 ```python
 results = CommandResults(
-    outputs_prefix='VirusTotal.IP',
-    outputs_key_field='Address',
-    outputs={
-        'Address': '8.8.8.8',
-        'ASN': 12345
-    }
+    outputs_prefix='VirusTotal.IP',
+    outputs_key_field='Address',
+    outputs={
+        'Address': '8.8.8.8',
+        'ASN': 12345
+    }
 )
 return_results(results)
 ```
 
 ```python
 results = CommandResults(
-    outputs_prefix='VirusTotal.IP',
-    outputs_key_field='Address',
-    outputs={
-        'Address': '8.8.8.8',
-        'ASN': 12345
-    },
-    indicators_timeline = timeline
+    outputs_prefix='VirusTotal.IP',
+    outputs_key_field='Address',
+    outputs={
+        'Address': '8.8.8.8',
+        'ASN': 12345
+    },
+    indicators_timeline = timeline
 )
 return_results(results)
 ```
@@ -1075,9 +1075,9 @@ For example, the following code snippet returns all the results of all commands,
 
 ```python
 commands = [CommandRunner.Command('command1', {'arg': 'val'},
-            CommandRunner.Command('command2', [{'arg1': 'val2'}, {'arg2': 'val2'}])),
-            CommandRunner.Command(['command3', 'command4'], [{'arg1': 'val2'}, {'arg2': 'val2'}]),
-            CommandRunner.Command('command5', {}, instance='some_instance', brand='some_brand')]
+            CommandRunner.Command('command2', [{'arg1': 'val2'}, {'arg2': 'val2'}])),
+            CommandRunner.Command(['command3', 'command4'], [{'arg1': 'val2'}, {'arg2': 'val2'}]),
+            CommandRunner.Command('command5', {}, instance='some_instance', brand='some_brand')]
 
 return_results(CommandRunner.run_commands_with_summary(commands))
 ```
@@ -1096,14 +1096,14 @@ For example:
 
 ```python
 results = CommandResults(
-    outputs_prefix='VirusTotal.IP',
-    outputs_key_field='Address',
-    outputs={
-        'Address': '8.8.8.8',
-        'ASN': 12345
-    },
-    indicators_timeline = timeline,
-    ignore_auto_extract = True
+    outputs_prefix='VirusTotal.IP',
+    outputs_key_field='Address',
+    outputs={
+        'Address': '8.8.8.8',
+        'ASN': 12345
+    },
+    indicators_timeline = timeline,
+    ignore_auto_extract = True
 )
 return_results(results)
 ```

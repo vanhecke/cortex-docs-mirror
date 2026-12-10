@@ -46,7 +46,7 @@ Collects interactive sign-in events using the Microsoft Graph API. These logs ar
 {% hint style="warning" %}
 **Important**
 
-Microsoft enforces service-specific API rate limits on the Microsoft Graph API. This option should be used for evaluation purposes only. For production environments, use the Microsoft Azure Event Hub collector instead. For more information, see [Ingest logs from Microsoft Azure Event Hub](../../azure-event-hub/ingest-logs-from-microsoft-azure-event-hub).
+Microsoft enforces service-specific API rate limits on the Microsoft Graph API. In large environments, this option should be used for evaluation purposes only. For production environments, use the Microsoft Azure Event Hub collector instead. For more information, see [Ingest logs from Microsoft Azure Event Hub](../../azure-event-hub/ingest-logs-from-microsoft-azure-event-hub).
 {% endhint %}
 
 **Collect all sign-in event types**: When enabled, this option switches the collection to a beta version of the Microsoft Graph API. **This beta API may experience instability, collection lags, and temporary data gaps.** In addition to classic interactive user sign-ins, this option expands Azure AD Sign-in logs to include:

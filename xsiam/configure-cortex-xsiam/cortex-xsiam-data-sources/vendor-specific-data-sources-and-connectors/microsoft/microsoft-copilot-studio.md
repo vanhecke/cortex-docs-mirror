@@ -17,10 +17,11 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 To access Microsoft Copilot Studio, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
-* **Global Administrator or Application Administrator** rights in Microsoft Entra ID. This is established using a downladable script in the data connection process.
+* **Global Administrator or Application Administrator** rights in Microsoft Entra ID. This is established using a downloadable script in the data connection process.
 * **Tenant ID:** The tenant ID associated with your Microsoft Entra ID.
 * **Client ID:** The **Application (client) ID** of a registered app in Microsoft Entra ID (formerly Azure AD)
 * **Client Secret:** Generate a Client Secret for your registered app on the Microsoft Entra admin center or the Azure portal.
+* **Microsoft Graph API Permissions:** Create an app registration in your Microsoft Azure Portal to grant Palo Alto Networks® secure, read-only access to your Microsoft Copilot Studio environment.
 
 Perform the following procedures in the order that they appear below.
 
@@ -58,16 +59,32 @@ Perform the following procedures in the order that they appear below.
 **Copy the value in the "Value" column immediately**. Do not copy the _Secret ID_. Once you refresh or navigate away from this screen, the secret value is hidden forever and cannot be retrieved.
 {% endhint %}
 
-#### Task 4: Connect Microsoft Copilot Studio to Cortex XSIAM
+#### Task 4: Configure Permissions in Microsoft Azure
 
-1. In Cortex Cloud navigate to **Settings** → **Data Sources & Integrations**.
+1. Log in to Microsoft Azure Portal and select the app you created in Task 2 above.
+2. From the new app details page, select **Manage API permissions**.
+3. Click **+ Add a permission** and select **Application permissions** under Microsoft Graph.
+4. Add the following Microsoft Graph permissions:
+   * Application.Read.All
+   * AuditLog.Read.All
+   * AuditLogsQuery-CRM.Read.All
+   * AuditLogsQuery.Read.All
+5. Click Add permissions to save the app API permissions.
+6. The permissions you added require admin consent. On the Configured permissions page, Grant admin consent for \<your-organization>.
+7. On the confirmation page, select **Yes** to grant admin consent for your organization. Ensure that admin consent is granted as shown below.
+
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8eb574d3782072e4e69ebe27f487392b971c83c8%2Fcopilot-studio-configured-permissions.png?alt=media" alt="The Configured permissions page in Microsoft Azure showing the Microsoft Graph permissions with a status of Granted"><figcaption></figcaption></figure>
+
+#### Task 5: Connect Microsoft Copilot Studio to Cortex XSIAM
+
+1. In Cortex XSIAM, navigate to **Settings** → **Data Sources & Integrations**.
 2. Click **+ Add new**.
 3. In the **Add Data Source** page, search for Microsoft Copilot Studio.
 4. Click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, enter an **Instance Name** for your application.
 6. Select **Agent Security Scanning,** under **Capabilities**. Click **Next**.
 7. Under the **Connection** tab, enter the **Tenant ID**, **Client ID**, and **Client Secret** details.
-8. Under **Environment Setup Sript,** download the included script and run it in Azure Power Shell. Detailed instructions to run the script are provided below.
+8. Under **Environment Setup Script,** download the included script and run it in Azure Power Shell. Detailed instructions to run the script are provided below.
 9. Save and run the script and click **Next**.
 10. Under Summary, select **Create Instance** to complete the data connection process.
 
@@ -86,6 +103,12 @@ The script does only three things and nothing else:
 It never reads, modifies, or transmits your Copilot content, and it changes no other user, role, or permission.
 
 **Time required:** a few minutes. Tenants with many environments take longer, because the role is assigned once per environment.
+
+{% hint style="info" %}
+* When you run the script, all your environments will be added or none.
+* If you spin up a new environment, you need to rerun the script to onboard it.
+* Based on the frequency of new environment creation, you may want to run this script on a regular cadence.
+{% endhint %}
 
 ***
 
@@ -310,9 +333,9 @@ No packages need to be installed — `pip install` is never required.
 | `Failed to download portable Python`                       | The connection was interrupted or `github.com` is blocked. Re-run; if it persists, install Python 3.8+ and use Option B.             |
 | A role failed in one environment                           | Re-run the script — environments that already succeeded are skipped. If it fails again, send the log file to support.                |
 
-#### Get upport
+#### Get support
 
 * If a run fails, a file named `onboard_ms_copilot-<date>-<time>.log` is created **in the same folder as `onboard_ms_copilot.py`**. A successful run creates no log file. Attach that log when contacting Palo Alto Networks support.
-* The log records the request URL, HTTP status code, and the error message returned by Microsoft. It does **not** contain passwords, access tokens, or request headers. It does include your Tenant ID and Client ID, which appear in the request URLs — these are identifiers, not secre
+* The log records the request URL, HTTP status code, and the error message returned by Microsoft. It does **not** contain passwords, access tokens, or request headers. It does include your Tenant ID and Client ID, which appear in the request URLs — these are identifiers, not secrets.
 
 </details>

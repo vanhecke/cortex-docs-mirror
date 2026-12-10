@@ -33,6 +33,4 @@ For additional security isolation, we recommend running Docker containers as non
 4. Save the changes.
 5.  Restart the demisto service on the engine machine.
 
-    `sudo systemctl start d1`
-
-    (Ubuntu) `sudo service d1 restart`
+    `sudo systemctl restart d1`

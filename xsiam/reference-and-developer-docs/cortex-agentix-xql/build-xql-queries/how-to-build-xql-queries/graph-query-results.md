@@ -12,7 +12,7 @@ To help you better understand your Cortex Query Language (XQL) query results and
 You can use the Cortex Agentic Assistant to generate custom graphs and charts using natural language prompts. By simply prompting the agent, it will build and execute the query, returning the visual representation. For more information, see [Use natural language to query and visualize your data](../../../../detect-investigate-and-respond-to-threats/agentic-assistant-chat/use-natural-language-to-query-and-visualize-your-data).
 {% endhint %}
 
-1. Select **Investigation & Response** → **Search** → **Query Builder** → **XQL**.
+1. Select **Investigation & Response** → **Search** → **XQL Search**.
 2.  Run an XQL query.
 
     Enter the following query:

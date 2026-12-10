@@ -7,13 +7,7 @@ tags:
 # Understand Graph Search query results
 
 {% hint style="info" %}
-### Notice
-
-This feature is included with a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM license that has the Cloud Posture Security or Cloud Runtime Security add-on.
-{% endhint %}
-
-{% hint style="warning" %}
-### Prerequisite
+Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 
 Graph Search requires **View** or **View/Edit** RBAC permissions for **Graph Search** under **Investigation & Response** → **Search**.
 {% endhint %}
@@ -69,7 +63,7 @@ The Graph Search resulting graph displays the paths according to the nodes and c
 
 <summary>Show me an example of Graph Search results with general tips and tricks</summary>
 
-![Understand\_Graph\_Search\_results\_with\_general\_tips\_and\_tricks\_July\_doc.gif](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2bc05f9be63cb78cefcbdfb0b2962849e10a84b0%2F1883174d7791f52a174db539582c0e22d123cb2e20107959c222f7c111fd364d.gif?alt=media)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-2bc05f9be63cb78cefcbdfb0b2962849e10a84b0%2F1883174d7791f52a174db539582c0e22d123cb2e20107959c222f7c111fd364d.gif?alt=media)
 
 </details>
 
@@ -77,9 +71,9 @@ The Graph Search resulting graph displays the paths according to the nodes and c
 
 <summary>Show me how to use the layers and group node icons in the Graph Search results</summary>
 
-This example focuses on using the layers icon to add or remove additional information to the graph and how to group information together using the Group node icon.
+This example shows how to use the layers icon to add or remove information from the graph and how to group information using the Group node icon.
 
-![Understand\_Graph\_Search\_query\_results\_July\_Layers\_and\_Group\_Nodes.gif](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d66b667659acbfc1b85c990ef8eda3ef76153bd4%2Fab9417ecbd5a0e2a856e4bd23cd9f513275823b569158e35becb3fb2b13c6a1e.gif?alt=media)
+![](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d66b667659acbfc1b85c990ef8eda3ef76153bd4%2Fab9417ecbd5a0e2a856e4bd23cd9f513275823b569158e35becb3fb2b13c6a1e.gif?alt=media)
 
 </details>
 
@@ -114,7 +108,7 @@ Below is a list of the default columns that are displayed within any asset table
 
 Finding table
 
-Below is a list of the default columns that are displayed with in any finding table, where the names of the columns can change slightly depending on the finding selected. In addition, some findings have additional columns.
+Below is a list of the default columns that are displayed within any finding table, where the names of the columns can change slightly depending on the finding selected. In addition, some findings have additional columns.
 
 * All findings tables:
   * Finding Name

@@ -92,11 +92,11 @@ Investigate user activities in detail.
       * A dashed ribbon highlights discrepancies between regular activity hours and actual activity.
       * A colored ribbon indicates the level of activity on a specific day/hour.
       * A numbered ribbon indicates the number of issues and insights that occurred on a specific day/hour.
-  * Login Attempts: Details of the user's login attempts and whether the attempts were successful. To further investigate login activity for the user, click View In XQL to link to a prefilled query in the Query Builder. Using Cortex Query Language you can create queries to refine your search.
-  * Authentication Attempts: User's latest authentication attempts during the selected timeframe. You can see details of the related authentication attempts, and whether the attempts were successful. To further investigate authentication attempts by the user, click View In XQL to link to a prefilled query in the Query Builder. Using Cortex Query Language you can create queries to refine your search.
+  * Login Attempts: Details of the user's login attempts and whether the attempts were successful. To further investigate login activity for the user, click View In XQL to link to a prefilled query in XQL Search. Using Cortex Query Language you can create queries to refine your search.
+  * Authentication Attempts: User's latest authentication attempts during the selected timeframe. You can see details of the related authentication attempts, and whether the attempts were successful. To further investigate authentication attempts by the user, click View In XQL to link to a prefilled query in XQL Search. Using Cortex Query Language you can create queries to refine your search.
   *   SaaS Logs: User's SAAS Log activity during the selected timeframe or on the day selected in the Score Trend graph. You can see details of the SaaS logs that were ingested into the platform in the context of the user.
 
-      To further investigate SaaS log activity for the user, click View In XQL to link to a prefilled query in the Query Builder. Using Cortex Query Language you can refine your search.
+      To further investigate SaaS log activity for the user, click View In XQL to link to a prefilled query in XQL Search. Using Cortex Query Language you can refine your search.
 
 ## User View
 

@@ -6,7 +6,7 @@ tags:
 
 # Create network connections query
 
-From the Query Builder, you can investigate network events stitched across endpoints and the Palo Alto Networks Next-Generation Firewall logs.
+From XQL Search, you can investigate network events stitched across endpoints and the Palo Alto Networks Next-Generation Firewall logs.
 
 Some examples of a network query you can run include:
 

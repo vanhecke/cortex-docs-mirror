@@ -37,7 +37,7 @@ Each status change of an instance is logged in the `collection_auditing` dataset
 This example searches for status changes on Strata IOT integrations:
 
 ```sql
-dataset = collection_auditing 
+dataset = collection_auditing 
 |filter collector_type = "STRATA_IOT"
 ```
 
@@ -56,7 +56,7 @@ In this example, a correlation rule triggers a Collection issue if an integratio
 Example XQL:
 
 ```sql
-dataset = collection_auditing 
+dataset = collection_auditing 
 |filter classification = "Warning" and collector_type = "STRATA_IOT"
 ```
 

@@ -18,7 +18,7 @@ In Cortex XSIAM, you have access to view the following pages:
 
 * Cases
 * Issues
-* Query Builder
+* XQL Search
 * Query Center and Results
 * Causality View
 * Timeline View

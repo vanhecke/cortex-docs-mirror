@@ -55,7 +55,7 @@ For larger packs that provide at least one end-to-end use case, you are encourag
 
 Add the video link to the pack\_metadata.json file. For example, for the Malware Investigation and Response content pack:
 
-```programlisting
+```
 {
     "name": "Malware Investigation and Response",
     "description": "Accelerate the investigation of your endpoint malware alerts and incidents and trigger containment activities quickly.",

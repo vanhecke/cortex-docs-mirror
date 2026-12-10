@@ -18,7 +18,7 @@ To create a data-in-motion rule:
 
 <details>
 
-<summary><strong>General</strong> page:</summary>
+<summary><strong>Step 1 - General</strong></summary>
 
 1. Enter a unique name and description.
 2. Choose the **Action** to implement when the rule criteria are met, such as blocking the transfer or notifying relevant parties.
@@ -35,7 +35,7 @@ To create a data-in-motion rule:
 
 <details>
 
-<summary><strong>Context &#x26; Data</strong> page</summary>
+<summary><strong>Step 2 - Context &#x26; Data</strong></summary>
 
 1.  For **Source**, select the Custom Web Application Groups.
 
@@ -48,7 +48,7 @@ To create a data-in-motion rule:
 
     1. **Web app channel**
        * **Web application groups:** Select the web application groups to use as the destination for this rule. The rule applies when a user uploads a file to a web application in one of these groups.\
-         Selecting **Allow corporate accounts users to upload** excludes uploads from corporate accounts from this rule. The rule doesn't block or report these uploads, and doesn't create issues for them. Other rules that don't use this option still apply. The option applies to web applications only and requires **Corporate Account Domain** in the endpoint DLP settings. To identify the account, DLP uses the account signed in to the browser tab that uploads the file on Google and Microsoft websites (Cortex agent 9.4 and later). On other websites, or if the tab account isn't available, DLP uses the account signed in to the browser.
+         Selecting **Allow corporate accounts users to upload** excludes uploads from corporate accounts from this rule. The rule doesn't block or report these uploads, and doesn't create issues for them. Other rules that don't use this option still apply. The option applies to web applications only and requires **Corporate Account Domain** in the endpoint DLP settings. To identify the account, DLP uses the account signed in to the browser tab that uploads the file on Google and Microsoft websites (Cortex XDR agent 9.4 and later). On other websites, or if the tab account isn't available, DLP uses the account signed in to the browser.
     2. **Local app channel**
        * **Local application groups:** Select the local application groups to use as the destination for this rule. The rule applies when a user uploads or opens a file in a local application in one of these groups.
     3. **USB channel:** Select **File Write/Copy to USB** to enforce the rule on the USB device.
@@ -64,7 +64,7 @@ To create a data-in-motion rule:
 
 <details>
 
-<summary><strong>Target</strong> page</summary>
+<summary><strong>Step 3 - Target</strong></summary>
 
 For **Rule Target**, select the endpoints to which this rule will apply.
 
@@ -78,7 +78,7 @@ Distribution of the Endpoint DLP package is restricted to agents assigned to the
 
 <details>
 
-<summary><strong>User Interaction</strong> page</summary>
+<summary><strong>Step 4 - User Interaction</strong></summary>
 
 On the **User Interaction** page, set up the dialog that users see when this rule is enforced.
 
@@ -112,7 +112,7 @@ On the **User Interaction** page, set up the dialog that users see when this rul
 
 ### File share channel rules
 
-The file share channel applies a data-in-motion rule to files that users copy from an endpoint to a network file share. The file share channel is available on Windows and macOS endpoints running Cortex agent 9.4 and later, and covers the following locations:
+The file share channel applies a data-in-motion rule to files that users copy from an endpoint to a network file share. The file share channel is available on Windows and macOS endpoints running Cortex XDR agent 9.4 and later, and covers the following locations:
 
 * **Windows:** Shared folders accessed by UNC path, for example, `\\server\share`, and mapped network drives.
 * **macOS:** SMB and NFS network mounts.

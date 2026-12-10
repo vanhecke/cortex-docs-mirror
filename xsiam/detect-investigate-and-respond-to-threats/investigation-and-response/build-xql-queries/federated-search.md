@@ -9,8 +9,6 @@ tags:
 Federated Search is a query mechanism designed to provide unified access to distributed data sources without requiring pre-ingestion or centralization. This capability enables you to query data in place, significantly reducing the complexity and operational costs associated with the ingestion process and long-term data retention.
 
 {% hint style="info" %}
-**NOTE:**
-
 Federated Search is not enabled by default. To enable it in your tenant, contact your Customer Support Team.
 {% endhint %}
 
@@ -22,7 +20,7 @@ Modern enterprises store massive volumes of data across multiple cloud providers
 
 The main use cases for Federated Search include:
 
-* Incident investigation: Querying events that occurred a long time ago, where the data might not have been ingested into Cortex XSIAM.
+* Case investigation: Querying events that occurred a long time ago, where the data might not have been ingested into Cortex XSIAM.
 * Compliance audits: Accessing historical data needed for audits without the need for extensive ingestion.
 * Long-term data storage: Providing an integrated solution for retaining data for many years.
 * Data linking: Joining external datasets with ingested datasets for comprehensive and unified data analysis.
@@ -30,8 +28,6 @@ The main use cases for Federated Search include:
 You can keep non-critical, high-volume data types in their native storage locations while preserving the ability to query this data using Cortex Query Language (XQL). This ensures that visibility is gained into a broader spectrum of data while maintaining the core value proposition of deep analytics on ingested data.
 
 {% hint style="info" %}
-**NOTE:**
-
 Federated search queries consume compute units, which are calculated according to timeframe, complexity, and any cross-cloud egress costs that may apply.
 {% endhint %}
 
@@ -39,7 +35,7 @@ Federated search queries consume compute units, which are calculated according t
 
 Federated Search supports the following configurations.
 
-<table><thead><tr><th width="210">PROPERTY</th><th>CONFIGURATION</th></tr></thead><tbody><tr><td>Storage solutions</td><td>Amazon Web Services (AWS) S3<br>Google Cloud Storage (GCS)<br>Azure Blob Storage</td></tr><tr><td>Formats</td><td>CSV<br>Parquet<br>JSONL<br>GZIP<br><br><strong>NOTE:</strong><br>For optimal results, we recommend the Parquet format. Federated Search supports certain use cases of gzip compressed files. For additional information, please contact your support agent.</td></tr><tr><td>Partitioning/File Structure</td><td>Your data must be partitioned and must follow the Hive partitioning format, which uses key-value pairs. Partitions must be named in the yyyy-mm-dd format (for example, ds=2023-07-07).</td></tr><tr><td>Supported Regions</td><td><p><strong>AWS:</strong> All regions, see limitations below</p><p><strong>Azure Blob Storage:</strong> All regions, see limitations below<br><br><strong>GCS:</strong> africa-south1, asia-east1, asia-east2, asia-northeast1, asia-northeast2, asia-northeast3, asia-south1, asia-south2, asia-southeast1, asia-southeast2, australia-southeast1, australia-southeast2, europe-central2, europe-north1, europe-north2, europe-southwest1, europe-west1, europe-west10, europe-west12, europe-west2, europe-west3, europe-west4, europe-west5, europe-west8, europe-west9, me-central1, me-central2, me-west1, northamerica-northeast1, northamerica-northeast2, northamerica-south1, southamerica-east1, southamerica-west1, us-central1, us-east1, us-east4, us-east5, us-south1, us-west1, us-west2, us-west3, us-west4<br><br><strong>NOTE:</strong><br>The list of supported regions may change in the future.</p></td></tr></tbody></table>
+<table><thead><tr><th width="210">PROPERTY</th><th>CONFIGURATION</th></tr></thead><tbody><tr><td>Storage solutions</td><td><ul><li>Amazon Web Services (AWS) S3</li><li>Google Cloud Storage (GCS)</li><li>Azure Blob Storage</li></ul></td></tr><tr><td>Formats</td><td><ul><li>CSV</li><li>Parquet</li><li>JSONL</li></ul><p><strong>NOTE:</strong><br>For optimal results, we recommend the Parquet format. Federated Search supports certain use cases of gzip compressed files. For additional information, please contact your support agent.</p></td></tr><tr><td>Partitioning/File Structure</td><td>Your data must be partitioned and must follow the Hive partitioning format, which uses key-value pairs. Partitions must be named in the yyyy-mm-dd format (for example, ds=2023-07-07).</td></tr><tr><td>Supported Regions</td><td><ul><li><strong>AWS and Azure Blob Storage:</strong> Any region. For data residency considerations, see Limitations below.</li><li><strong>GCS:</strong> Depends on where your Cortex XSIAM tenant is hosted. See Limitations below.</li></ul><p>When you add an external dataset, the wizard lists only the regions available for your tenant. For where Cortex XSIAM tenants are hosted, see <a href="../../../onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/cortex-xsiam-supported-regions">Cortex XSIAM supported regions and data residency</a>.</p></td></tr></tbody></table>
 
 ### Limitations
 

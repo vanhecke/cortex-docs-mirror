@@ -23,7 +23,7 @@ The following table lists the platform, browser, and endpoint requirements for t
 | Requirement                                     | Supported                                                                                                                                                                                                           |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Operating systems                               | <ul><li>Windows: x64 (ARM CPU architecture isn't supported)</li><li>macOS</li></ul>                                                                                                                                 |
-| Windows Server                                  | Supported from Cortex agent 9.1                                                                                                                                                                                     |
+| Windows Server                                  | Supported from Cortex XDR agent 9.1                                                                                                                                                                                 |
 | Browsers for the Cortex data security extension | <ul><li>Google Chrome (Chrome Enterprise isn't supported in MDM mode)</li><li>Microsoft Edge</li></ul>                                                                                                              |
 | Local applications                              | Some predefined local applications are supported on only one platform. For details, see the predefined local applications in [Create endpoint applications](configure-dlp-end-to-end/create-endpoint-applications). |
 | Endpoint management                             | The Cortex Data Security Extension requires the endpoint to be joined to a domain or the browser to be managed, depending on the activation mode.                                                                   |
@@ -63,7 +63,7 @@ The following table lists the platform, browser, and endpoint requirements for t
   * Before Windows 11 version 22H2, DLP tracks only files copied to USB drives through File Explorer, Command Prompt, PowerShell, `robocopy`, or `xcopy`.
   * On Windows 11 version 22H2 and later, DLP tracks files copied by any application that uses the Windows copy API.
 * File share channel:
-  * Requires Cortex agent 9.4 and later. A data-in-motion rule applies to all network file shares. You can't limit the rule to specific shares or exclude approved shares.
+  * Requires Cortex XDR agent 9.4 and later. A data-in-motion rule applies to all network file shares. You can't limit the rule to specific shares or exclude approved shares.
   * Limitation on macOS: The file share channel requires configuring a second channel (for example, USB or local applications) in the same rule. A fix is planned for the upcoming release.
 * AI coding tools on macOS: DLP doesn't track the child/helper processes of Claude Code or Cursor. So if the file isn't directly uploaded into these tools, it isn't inspected. A fix is planned for the upcoming release.
 
@@ -85,8 +85,8 @@ The following table lists the platform, browser, and endpoint requirements for t
 
 **Issues**
 
-* Enhanced file retrieval that supports deleted or backup copies for **Block** and **Report** issues requires Cortex agent 9.4 and later. On earlier agent versions, you can retrieve only the current file on disk.
-* Issue card file details: **Creation Time**, **Modification Time**, and **Original File Type** require Cortex agent 9.4 or later.
+* Enhanced file retrieval that supports deleted or backup copies for **Block** and **Report** issues requires Cortex XDR agent 9.4 and later. On earlier agent versions, you can retrieve only the current file on disk.
+* Issue card file details: **Creation Time**, **Modification Time**, and **Original File Type** require Cortex XDR agent 9.4 or later.
 * Issue card: **Username** and **Hostname** appear only on issues with Medium severity and higher.
 
 </details>

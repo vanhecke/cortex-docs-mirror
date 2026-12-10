@@ -32,20 +32,20 @@ The following example polls `client.call_api`. A successful API response returns
 ```python
 @polling_function('cs-falcon-sandbox-result')
 def some_polling_command(args: Dict[str, Any], client: Client):
-    key = get_api_id(args)
-    api_response = client.call_api()
-    successful_response = api_response.status_code == 200
+    key = get_api_id(args)
+    api_response = client.call_api()
+    successful_response = api_response.status_code == 200
 
-    if successful_response:
-        success_return = show_successful_response()
-        return PollResult(success_return)
+    if successful_response:
+        success_return = show_successful_response()
+        return PollResult(success_return)
 
-    else:
-        error_response = CommandResults(raw_response=report_response,
-                                        readable_output='API returned an error',
-                                        entry_type=entryTypes['error'])
+    else:
+        error_response = CommandResults(raw_response=report_response,
+                                        readable_output='API returned an error',
+                                        entry_type=entryTypes['error'])
 
-        return PollResult(continue_to_poll=lambda: not should_not_keep_polling(client, key), response=error_response)
+        return PollResult(continue_to_poll=lambda: not should_not_keep_polling(client, key), response=error_response)
 ```
 
 #### `polling_function` decorator arguments
@@ -79,23 +79,23 @@ This example submits a URL for analysis, then polls for its result. Implement th
 ```python
 @polling_function('find-url')
 def find_url_command(args: Dict[str, Any], client: Client):
-    api_response = client.call_api(args.get('url')
-    successful_response = api_response.status_code == 200
+    api_response = client.call_api(args.get('url')
+    successful_response = api_response.status_code == 200
 
-    if successful_response:
-        success_return = show_successful_response(api_response)
-        return PollResult(success_return)
+    if successful_response:
+        success_return = show_successful_response(api_response)
+        return PollResult(success_return)
 
-    else:
-        error_response = CommandResults(raw_response=report_response,
-                                        readable_output='API returned an error',
-                                        entry_type=entryTypes['error'])
+    else:
+        error_response = CommandResults(raw_response=report_response,
+                                        readable_output='API returned an error',
+                                        entry_type=entryTypes['error'])
 
-        return PollResult(continue_to_poll=True, response=error_response)
-        
+        return PollResult(continue_to_poll=True, response=error_response)
+        
 def submit_url_command(args: Dict[str, Any], client: Client):
-    client.submit_url(args.get('url))
-    return find_url_command(args, client)
+    client.submit_url(args.get('url))
+    return find_url_command(args, client)
 ```
 
 ### ScheduledCommand class

@@ -15,18 +15,18 @@ You need to [configure Docker](https://docs.docker.com/config/daemon/systemd/#ht
 1. On the engine host, open the `d1.conf` file.
 2.  Add the required proxy keys.
 
-    | Key           | Value                                                                                                                                      | Description                                                                                 |
-    | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
-    | `http_proxy`  | <p><code>http://``&#x3C;user:password@proxy-server:port#></code></p><p>For example <code>http://user:password@proxy-server:3128</code></p> | Environment uses HTTP proxy. Special characters must be escaped.                            |
-    | `https_proxy` | <p><code>https://``user:password@proxy-server:port#</code></p><p>For example, <code>https://user:password@proxy-server:3128</code></p>     | Environment uses HTTPS proxy. Special characters must be escaped.                           |
-    | `no_proxy`    | <p><code>http://``&#x3C;user:password@proxy-server:port#></code></p><p>For example <code>http://user:password@proxy-server:3128</code></p> | For specific addresses, a proxy bypass will be applied. Special characters must be escaped. |
+    | Key           | Value                                                                                                                                                                                     | Description                                     |
+    | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+    | `http_proxy`  | <p><code>http://&#x3C;user:password@proxy-server:port></code><br>For example, <code>http://user:password@proxy-server:3128</code></p>                                                     | Uses an HTTP proxy. Escape special characters.  |
+    | `https_proxy` | <p><code>https://&#x3C;user:password@proxy-server:port></code><br>For example, <code>https://user:password@proxy-server:3128</code></p>                                                   | Uses an HTTPS proxy. Escape special characters. |
+    | `no_proxy`    | <p>Comma-separated list of hostnames, domains, or IP addresses that bypass the proxy. Don't use a URL or credentials.<br>For example, <code>localhost,127.0.0.1,.company.local</code></p> | Bypasses the proxy for the specified addresses. |
 3.  If the environment variables are not set, or you wish to use different settings than those specified in the environment variables, set the configuration with your specific proxy details in the **`d1.conf`** file. For example:
 
     ```json
     {
       "http_proxy": "http://proxy.host.local:8080",
-      "https_proxy": "https://proxy.host.local:8443"
-      "no_proxy": "https://proxy.host.local:8020"
+      "https_proxy": "https://proxy.host.local:8443",
+      "no_proxy": "localhost,127.0.0.1,.company.local"
     }
     ```
 4. Save `d1.conf`.

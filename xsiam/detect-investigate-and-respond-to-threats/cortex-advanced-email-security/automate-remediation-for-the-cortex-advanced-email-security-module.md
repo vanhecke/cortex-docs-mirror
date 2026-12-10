@@ -33,5 +33,5 @@ Review all the remediation actions initiated by your policy in the Email Remedia
 {% hint style="info" %}
 ### Note
 
-For extra automated actions, use the playbooks, scripts, and commands in the Cortex XSIAM automation engine. For more information, see [Automation in Cortex XSIAM](../../configure-cortex-xsiam/automations/automation-in-cortex-xsiam).
+For extra automated actions, use playbooks, scripts, and commands. For more information, see [Automation in Cortex XSIAM](../../configure-cortex-xsiam/automations/automation-in-cortex-xsiam).
 {% endhint %}

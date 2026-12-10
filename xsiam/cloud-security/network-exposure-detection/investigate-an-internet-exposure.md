@@ -35,7 +35,7 @@ Review internet exposure issues to learn which assets are exposed to the interne
 
 You can use What is Graph Search? to search for and investigate internet-exposed assets.
 
-1. Go to **Investigation and Response → Search → Query Builder → Graph Search**.
+1. Go to **Investigation & Response → Search → XQL Search**, and then click **Graph Search**.
 2. Define a query that finds selected assets where Internet Exposed = True:
    1. Select one or more specific asset types that are supported by CNA exposure detection, such as a **Virtual Machine** or a **Kubernetes Workload**.
    2. Add a condition **WHERE Internet Exposed = True**.

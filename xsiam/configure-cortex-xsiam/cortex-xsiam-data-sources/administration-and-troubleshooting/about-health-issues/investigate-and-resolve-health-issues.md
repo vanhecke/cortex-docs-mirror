@@ -21,7 +21,7 @@ A data ingestion issue identifies disruption in the data ingestion pipeline. For
 1. Identify the error: Type = Ingestion.
 2.  Right-click and select Investigate in XQL query.
 
-    The Query Builder opens and runs a prefilled query to display related data ingestion metrics entries.
+    XQL Search opens and runs a prefilled query to display related data ingestion metrics entries.
 3.  Review the query results.
 
     The results provide context for the issue and the events leading up to it. For more information about data ingestion metrics and setting up correlation rules with your own data ingestion logic, see [Monitor data ingestion health](monitor-data-ingestion-health).
@@ -61,7 +61,7 @@ A correlation issue identifies errors in your correlation rules.
 1. Identify the error: Type = Correlation.
 2.  Right-click and select Investigate Correlation Auditing.
 
-    The Query Builder opens and runs a prefilled query to display related correlation execution records.
+    XQL Search opens and runs a prefilled query to display related correlation execution records.
 3.  Review the query results.
 
     Identify the correlation rule in error and take steps to resolve the error. For more information about how Cortex XSIAM identifies correlation rule errors, see [Monitor correlation rules](monitor-correlation-rules).

@@ -19,7 +19,7 @@ The visibility of saved macros in the Macro Library is governed by RBAC (Role-Ba
 
 ## Add a macro to your macro library
 
-1. In the **Query Builder**, write the XQL code snippet you want to save as a macro. Highlight the XQL code you want to save as a macro, right-click it, and select **Save as Macro to Library**.
+1. In **XQL Search**, write the XQL code snippet you want to save as a macro. Highlight the XQL code you want to save as a macro, right-click it, and select **Save as Macro to Library**.
 2. In the dialog, provide the following details:
    * **Name** (required): A unique name for the macro. Macro names must be unique in both private and shared lists.
    * **Description** (optional): A description of what the macro does.

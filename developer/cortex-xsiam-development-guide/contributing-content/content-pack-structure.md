@@ -83,45 +83,45 @@ The following fields are populated in the pack metadata.
 
 ```json
 {
-    "name": "Palo Alto Networks Cortex XDR - Investigation and Response",
-    "description": "Cortex XDR is the world's first detection and response app that natively integrates network, endpoint and cloud data to stop sophisticated attacks.",
-    "support": "xsoar",
-    "currentVersion": "1.0.0",
-    "author": "Cortex XSOAR",
-    "url": "https://www.paloaltonetworks.com/cortex",
-    "videos": "https://www.youtube.com/watch?v=ium2969zgn8",
-    "email": "",
-    "categories": [
-        "Endpoint"
-    ],
-    "tags": [
-        "Recommended by Cortex XSOAR",
-        "xdr"
-    ],
-    "created": "2020-03-11T13:16:53Z",
-    "useCases": [
-        "Malware"
-    ],
-    "keywords": [
-        "adaptive cyber protection",
-        "apt"
-    ],
-    "dependencies": {
-        "Base": {
-            "mandatory": true,
-            "name": "Base"
-        },
-        "CortexXDR": {
-            "mandatory": false,
-            "name": "Palo Alto Networks - Cortex XDR"
-        }
-    },
-    "marketplaces": [
-        "marketplacev2"
-    ],
-    "displayedImages": [
-        "CortexXDR"
-    ]
+    "name": "Palo Alto Networks Cortex XDR - Investigation and Response",
+    "description": "Cortex XDR is the world's first detection and response app that natively integrates network, endpoint and cloud data to stop sophisticated attacks.",
+    "support": "xsoar",
+    "currentVersion": "1.0.0",
+    "author": "Cortex XSOAR",
+    "url": "https://www.paloaltonetworks.com/cortex",
+    "videos": "https://www.youtube.com/watch?v=ium2969zgn8",
+    "email": "",
+    "categories": [
+        "Endpoint"
+    ],
+    "tags": [
+        "Recommended by Cortex XSOAR",
+        "xdr"
+    ],
+    "created": "2020-03-11T13:16:53Z",
+    "useCases": [
+        "Malware"
+    ],
+    "keywords": [
+        "adaptive cyber protection",
+        "apt"
+    ],
+    "dependencies": {
+        "Base": {
+            "mandatory": true,
+            "name": "Base"
+        },
+        "CortexXDR": {
+            "mandatory": false,
+            "name": "Palo Alto Networks - Cortex XDR"
+        }
+    },
+    "marketplaces": [
+        "marketplacev2"
+    ],
+    "displayedImages": [
+        "CortexXDR"
+    ]
 }
 ```
 
@@ -133,26 +133,26 @@ The following fields are populated in the pack metadata.
 
 ```json
 {
-    "name": "Product name",
-    "description": "Pack description",
-    "support": "partner",
-    "currentVersion": "1.1.0",
-    "author": "Partner name",
-    "url": "https://support.<partner>.com",
-    "email": "support@<partner>.com",
-    "devEmail": "dev@<partner>.com",
-    "categories": [
-        "Deception"
-    ],
-    "tags": [],
-    "created": "2020-03-19T09:39:30Z",
-    "useCases": [],
-    "keywords": [],
-    "dependencies": {},
-    "marketplaces": ["marketplacev2"]
-    "githubUser": [
-        "<partner Github username>"
-    ]    
+    "name": "Product name",
+    "description": "Pack description",
+    "support": "partner",
+    "currentVersion": "1.1.0",
+    "author": "Partner name",
+    "url": "https://support.<partner>.com",
+    "email": "support@<partner>.com",
+    "devEmail": "dev@<partner>.com",
+    "categories": [
+        "Deception"
+    ],
+    "tags": [],
+    "created": "2020-03-19T09:39:30Z",
+    "useCases": [],
+    "keywords": [],
+    "dependencies": {},
+    "marketplaces": ["marketplacev2"]
+    "githubUser": [
+        "<partner Github username>"
+    ]    
 }
 ```
 
@@ -225,7 +225,7 @@ For Partners, this image is mandatory and is validated as part of the build proc
 
 ```
 - Issues with unique files in pack: $PACK_NAME
-  Packs/$PACK_NAME/Author_image.png: [IM109] - Partners must provide a non-empty author image under the path Packs/$PACK_NAME/Author_image.png
+  Packs/$PACK_NAME/Author_image.png: [IM109] - Partners must provide a non-empty author image under the path Packs/$PACK_NAME/Author_image.png
 ```
 
 If the file `Author_image.png` does not exist, the name of the author is displayed in the PUBLISHER section instead.
@@ -238,8 +238,8 @@ Example: CONTRIBUTORS.json file
 
 ```json
 [
-    "Jane Doe",
-    "John Smith"
+    "Jane Doe",
+    "John Smith"
 ]
 ```
 

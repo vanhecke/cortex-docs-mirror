@@ -22,6 +22,4 @@ You can apply more specific, fine-tuned, image-specific settings to Docker image
 3. Save the changes.
 4.  Restart the demisto service on the engine machine.
 
-    `sudo systemctl start d1`
-
-    (Ubuntu) `sudo service d1 restart`
+    `sudo systemctl restart d1`

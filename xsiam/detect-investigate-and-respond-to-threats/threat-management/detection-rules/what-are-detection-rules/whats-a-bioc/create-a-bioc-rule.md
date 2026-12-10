@@ -29,7 +29,7 @@ To ensure your BIOC rules generate issues efficiently and do not overcrowd your 
 
 <summary>Create a BIOC rule from scratch</summary>
 
-You can create a new BIOC rule in a similar way as you create a search with Query Builder or by building the rule query with XQL Search. In both methods, use Cortex Query Language (XQL) to define the rule using XQL syntax. The XQL query must at a minimum filter on the `event_type` field in order for it to be a valid BIOC rule. In addition, you can create BIOC rules using the `xdr_data` and `cloud_audit_log` datasets and presets for these datasets.
+You can create a new BIOC rule in a similar way as you create a search with the Legacy Query Builder or by building the rule query with XQL Search. In both methods, use Cortex Query Language (XQL) to define the rule using XQL syntax. The XQL query must at a minimum filter on the `event_type` field in order for it to be a valid BIOC rule. In addition, you can create BIOC rules using the `xdr_data` and `cloud_audit_log` datasets and presets for these datasets.
 
 {% hint style="info" %}
 ### Note
@@ -45,7 +45,7 @@ The following is an example of creating a BIOC rule in XQL.
 dataset = xdr_data 
 | filter event_type = PROCESS and 
         event_sub_type = PROCESS_START and 
-        action_process_image_name ~= ".*?\.(?:pdf|docx)\.exe" 
+        action_process_image_name ~= ".*?\.(?:pdf|docx)\.exe" 
 ```
 
 The following describes the `event_type` values for which you can create a BIOC rule.
@@ -79,7 +79,7 @@ To create a BIOC rule:
 
     **Build the BIOC rule query through a specific entity.**
 
-    1. Select an entity icon. Define any relevant activity or characteristics for the entity type. Create a new BIOC rule in the same way that you create a search with the Query Builder. You use XQL to define the rule. The XQL query must filter on an `event_type` in order for it to be a valid BIOC rule.
+    1. Select an entity icon. Define any relevant activity or characteristics for the entity type. Create a new BIOC rule in the same way that you create a search with the Legacy Query Builder. You use XQL to define the rule. The XQL query must filter on an `event_type` in order for it to be a valid BIOC rule.
     2.  **Test** your BIOC rule. Rules that you do not refine enough can generate thousands of issues. It is highly recommended that you test the behavior of a new or edited BIOC rule before you save it.
 
         When you test the rule, Cortex XSIAM immediately searches for rule matches across all your Cortex XSIAM Cortex XSIAM tenant data. Adjust any rule definition as needed.

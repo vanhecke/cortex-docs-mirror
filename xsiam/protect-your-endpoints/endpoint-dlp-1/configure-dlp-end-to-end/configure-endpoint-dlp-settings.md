@@ -33,7 +33,7 @@ Configure the endpoint DLP settings to manage your organization's DLP policies.
        After installation, the agent communicates with the extension to activate endpoint DLP.
    *   **Forced activation (by XDR)**: This option installs a missing browser extension automatically. The endpoint must be associated with a domain.
 
-       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><ul><li>The agent does not force-install the extension if MDM already manages it on the endpoint.</li><li>The XDR agent force-installs the extension on managed and unmanaged browsers. If a browser later becomes organization-managed, redeploy the extension through the central management console.</li></ul></div>
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><ul><li>The agent does not force-install the extension if MDM already manages it on the endpoint.</li><li>The Cortex XDR agent force-installs the extension on managed and unmanaged browsers. If a browser later becomes organization-managed, redeploy the extension through the central management console.</li></ul></div>
    *   **Disable**: The extension is disabled.
 
        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>With MDM, the extension is user-managed. Cortex does not remove an installed MDM extension. It only disables communication with the DLP extension.</p></div>

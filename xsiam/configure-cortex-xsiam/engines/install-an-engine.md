@@ -64,8 +64,8 @@ For Linux systems, use the Shell installer. For Amazon Linux 2, use the ZIP inst
 2. On the engine machine, grant execution permission by running the following command:\
    `chmod +x /<engine-file-path>`
 3. Install the engine by typing one of the following commands:
-   * With tools: ` sudo`` `` `_`<engine-file-path>`_
-   * Without tools: ` sudo`` `` `_`<engine-file-path> -- -tools=false`_
+   * With tools: `sudo <engine-file-path>`
+   * Without tools: `sudo <engine-file-path> -- -tools=false`
 
 {% hint style="info" %}
 If you receive a `permissions denied` error, it is likely that you do not have permission to access the **`/tmp`** directory.
@@ -90,9 +90,7 @@ If you set a custom path when you run the installer, you must also set a custom 
 2. Type one of the following installation commands:
    * RHEL (RPM): `sudo rpm -Uvh d1-2.5_15418-1.x86_64.rpm`
    * Ubuntu (DEB): `sudo dpkg --install d1_xxx_amd64.deb`
-3. Start the engine by running one of the following commands:
-   * RHEL (RPM): `sudo systemctl start d1`
-   * Ubuntu (DEB): `sudo service d1 restart`
+3. Start the engine by running the following command: `sudo systemctl start d1`
 {% endstep %}
 
 {% step %}

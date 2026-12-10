@@ -55,7 +55,7 @@ You can set breakpoints in parent playbooks and sub-playbooks.
 
 1.  To set a breakpoint, go to a task and click on the breakpoint button. When a breakpoint is set, the breakpoint button changes to orange.
 
-    [![debug-break.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0305988b855fa8da4e083765a924a94176ebab86%2Fdebug-break.png?alt=media)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/4oGbs8WQBk3sQNSu4JBU9g-5CAbsl8idaK8R43ZLhoTOw)
+    ![debug-break.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-0305988b855fa8da4e083765a924a94176ebab86%2Fdebug-break.png?alt=media)
 2. After a breakpoint is reached, click the task to override inputs and outputs if needed.
 3.  When you are finished with the task, run the debugger, and in the task, select an option for the playbook to continue.
 
@@ -67,7 +67,7 @@ You can set breakpoints in parent playbooks and sub-playbooks.
 
     When the playbook reaches a breakpoint, the task has an orange line at the top to indicate the breakpoint.
 
-    [![breakpoint.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c4e745dd9d08ba47c29664eb6c28f8718550c020%2Fbreakpoint.png?alt=media)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/ZUz1BTrUdf8mdrodZ87CxQ-5CAbsl8idaK8R43ZLhoTOw)
+    ![breakpoint.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c4e745dd9d08ba47c29664eb6c28f8718550c020%2Fbreakpoint.png?alt=media)
 
     Breakpoint alerts are also displayed at the top of the playbook, enabling you to navigate between multiple breakpoints that have been reached in the playbook or sub-playbooks.
 
@@ -108,7 +108,7 @@ You cannot use filters or transformers in overrides.
 
 1.  To override an input or output, open the task and hover over any existing input or output. Click Override Input.
 
-    [![debug-override.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/BTMyJ30omjbICYn~cQVV3Q-5CAbsl8idaK8R43ZLhoTOw/content?v=ab8ce26fc12c9d0d\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/BTMyJ30omjbICYn~cQVV3Q-5CAbsl8idaK8R43ZLhoTOw)
+    ![debug-override.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-5bd4b9a9d94a3f42e69c89b538c78fb1e2e75ae2%2F0f4588eed38bdd79d6ecaae8473e067aa146c24e633e3a0f6c011b5dfb55fbb9.png?alt=media)
 2. Enter a new input or output that will be used only in the debugger. For output overrides, you can enter a value, an array of values, or JSON. For input overrides, you can only enter plain text.
 3.  Click OK to save your changes.
 
@@ -139,7 +139,7 @@ How to skip a task
 
     When a task is set to skip, the ‘skip’ button will be orange.
 
-    [![skip.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-aee8339e2b18437ad85a20042496a5999f765c0b%2Fskip.png?alt=media)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/ezgiGC4h78N5vlBkp2Aohw-5CAbsl8idaK8R43ZLhoTOw)
+    ![skip.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-aee8339e2b18437ad85a20042496a5999f765c0b%2Fskip.png?alt=media)
 2. If the output is required for the playbook to proceed, click the task and override inputs and outputs.
 
 </details>
@@ -152,6 +152,6 @@ While the debugger runs, select any completed task. The **Debugger Panel** shows
 
 You can see the results of that task in the debugger panel.
 
-[![debug-results.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/g7tQqKwkPYr0fcSedNh~Aw-5CAbsl8idaK8R43ZLhoTOw/content?v=5182dd74509aee34\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/g7tQqKwkPYr0fcSedNh~Aw-5CAbsl8idaK8R43ZLhoTOw)
+![debug-results.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a38cdc395aeb9e91aab2bedbcf4fa2758f691082%2F678e2816e05c1d8badbc40a020141ae4cd1603033980f1d6cd70a24eb487dc5d.png?alt=media)
 
 </details>

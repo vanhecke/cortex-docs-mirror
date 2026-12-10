@@ -8,7 +8,7 @@ tags:
 
 # Graph Search permissions
 
-Limits access to Graph Search **Investigation & Response** → **Search** → **Query Builder** → **Graph Search)**, which enables visual exploration of cloud asset relationships, configurations, and security findings through an interactive graph interface, such as discovering cloud asset relationships, investigating security findings, and analyzing effective permissions.
+Limits access to Graph Search (**Investigation & Response** → **Search** → **XQL Search** → **Graph Search**), which enables visual exploration of cloud asset relationships, configurations, and security findings through an interactive graph interface, such as discovering cloud asset relationships, investigating security findings, and analyzing effective permissions.
 
 {% hint style="info" %}
 ### Notice

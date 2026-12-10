@@ -24,9 +24,9 @@ After an issue has been assigned to a playbook you can analyze it to see its tas
 
 From the **Cases & Issues** → **Cases** page, in the **Case War Room** tab the following command in the CLI.
 
-`!getInvPlaybookMetaData issueId=`_`<issue ID>`_` `` ``minSize= `_`<size of the data you want to return in KB. Default is 10>`_
+`!getInvPlaybookMetaData incidentId=<IssueId> minSize=<size of the data you want to return in KB. Default is 10>`
 
-To view the playbook metadata that is used in issue number 964, in the CLI type `!getInvPlaybookMetaData incidentid=”964” minSize=”0”!getInvPlaybookMetaData incidentid=”964” minSize=”0”.`
+To view the playbook metadata that is used in issue number 964, in the CLI type `!getInvPlaybookMetaData incidentid="964" minSize="0"`.
 
 ### Use the Troubleshooting Playbooks dashboard
 

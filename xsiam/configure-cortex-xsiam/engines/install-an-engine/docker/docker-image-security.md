@@ -6,7 +6,7 @@ tags:
 
 # Docker image security
 
-The project that contains the source Dockerfiles used to build the images and the accompanying files is fully open source and [available for review](https://github.com/demisto/dockerfiles). Cortex XSIAM uses the secure Docker Hub registry for its [Docker images](https://hub.docker.com/u/demisto). However, in an Engine environment, you can also use the [PANW registry](https://docs-cortex.paloaltonetworks.com/access?ft:baseId=UUID-4e9bb025-5de8-f83f-befc-b2e46a4a2dee) . You can view the Docker trust information for each image at the [image info branch](https://github.com/demisto/dockerfiles-info/blob/master/README.md).
+The project that contains the source Dockerfiles used to build the images and the accompanying files is fully open source and [available for review](https://github.com/demisto/dockerfiles). Cortex XSIAM uses the secure Docker Hub registry for its [Docker images](https://hub.docker.com/u/demisto). However, in an Engine environment, you can also use the [PANW registry](use-the-cortex-xsoar-container-registry). You can view the Docker trust information for each image at the [image info branch](https://github.com/demisto/dockerfiles-info/blob/master/README.md).
 
 ### Image signature verification
 
@@ -46,7 +46,7 @@ We remediate any critical and high-level vulnerabilities, irrespective of who fo
 
 Any vulnerability with a possible exploitation against our images would be responded to with utmost urgency. If we conclude that there is a risk for our customers we will issue an advisory with recommended actions and mitigations. Advisories are published at: [https://security.paloaltonetworks.com/](https://security.paloaltonetworks.com/).
 
-In each release (every 3 months), we publish a new version of our content, which will use the latest and secure versions of our images.
+In each release (every 3 months), we publish a new version of our content, which will use the latest and most secure versions of our images.
 
 ### **Troubleshooting**
 

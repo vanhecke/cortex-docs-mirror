@@ -57,7 +57,7 @@ When writing unit tests, you import the integration or script file from the `*.T
 ```powershell
 # Execute Main when not in Tests
 if ($MyInvocation.ScriptName -notlike "*.Tests.ps1") {
-    Main
+    Main
 }
 ```
 

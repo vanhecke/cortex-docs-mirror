@@ -115,7 +115,7 @@ Import new keys for encrypting your tenant data at rest:
     Generate a key that meets these requirements using your preferred method or use the provided OpenSSL command:
 
 ```
-openssl rand 32 <FILENAME>
+openssl rand 32 <FILENAME>
 ```
 
 When your encryption key is ready, select **I have a 32-byte symmetric encryption key ready** and click **Next**.
@@ -137,14 +137,14 @@ When your encryption key is ready, select **I have a 32-byte symmetric encryptio
           Wrap the target key using the wrapping public key:<br>
 
           ```
-          openssl pkeyutl \  
-          -encrypt \  
-          -pubin \  
-          -inkey <full path to the public wrapping key file that ends with .pem> \  
-          -in <full path to your target encryption key> \  
-          -out  <full path where you want to save the wrapped target key that is ready for import> \  
-          -pkeyopt rsa_padding_mode:oaep \  
-          -pkeyopt rsa_oaep_md:sha256 \  
+          openssl pkeyutl \  
+          -encrypt \  
+          -pubin \  
+          -inkey <full path to the public wrapping key file that ends with .pem> \  
+          -in <full path to your target encryption key> \  
+          -out  <full path where you want to save the wrapped target key that is ready for import> \  
+          -pkeyopt rsa_padding_mode:oaep \  
+          -pkeyopt rsa_oaep_md:sha256 \  
           -pkeyopt rsa_mgf1_md:sha256
           ```
       * For RSA\_OAEP\_3072\_SHA256\_AES\_256 and RSA\_OAEP\_4096\_SHA256\_AES\_256:
@@ -157,23 +157,23 @@ When your encryption key is ready, select **I have a 32-byte symmetric encryptio
         3.  Wrap the temporary AES key with the wrapping public key:<br>
 
             ```
-            openssl pkeyutl \  
-            -encrypt \  
-            -pubin \  
-            -inkey  <full path to the public wrapping key file that ends with .pem>  \  
-            -in <full path to your temporary AES key> \ 
-            -out <full path where you want to save the wrapped key> \  
-            -pkeyopt rsa_padding_mode:oaep \  
-            -pkeyopt rsa_oaep_md:sha256 \  
+            openssl pkeyutl \  
+            -encrypt \  
+            -pubin \  
+            -inkey  <full path to the public wrapping key file that ends with .pem>  \  
+            -in <full path to your temporary AES key> \ 
+            -out <full path where you want to save the wrapped key> \  
+            -pkeyopt rsa_padding_mode:oaep \  
+            -pkeyopt rsa_oaep_md:sha256 \  
             -pkeyopt rsa_mgf1_md:sha256
             ```
         4.  Wrap the target key with the temporary AES key and append it to the wrapped key:<br>
 
             ```
-            "<full path to your patched and recompiled (OpenSSL) openssl.sh script>" enc \  
-            -id-aes256-wrap-pad \  
-            -iv A65959A6 \  
-            -K $( hexdump -v -e '/1 "%02x"' < "<full path to your temporary AES key> " ) \  
+            "<full path to your patched and recompiled (OpenSSL) openssl.sh script>" enc \  
+            -id-aes256-wrap-pad \  
+            -iv A65959A6 \  
+            -K $( hexdump -v -e '/1 "%02x"' < "<full path to your temporary AES key> " ) \  
             -in "<full path to your target encryption key>" >> " <full path to the wrapped key that is now ready for import>"
             ```
    3. Upload the wrapped key and click **Complete Activation**.

@@ -59,13 +59,13 @@ coverage-pytest-analyze..................................................Passed
 [Flake8](https://flake8.pycqa.org/en/latest/) is a basic linter that runs without all dependencies and detects common errors. It also enforces the standard Python PEP 8 formatting style. In rare cases, disable an error or warning by adding an inline comment on the affected line:
 
 ```python
-#  noqa: <error-id>
+#  noqa: <error-id>
 ```
 
 For example:
 
 ```python
-example = lambda: 'example'  # noqa: E731
+example = lambda: 'example'  # noqa: E731
 ```
 
 Always include the disabled error code in an inline comment. Other errors on the same line are still reported. For more information, see [In-line Ignoring Errors](https://flake8.pycqa.org/en/latest/user/violations.html#in-line-ignoring-errors).
@@ -89,11 +89,11 @@ You can also disable and enable an entire code block. For example, `CommonServer
 ```python
 # pylint: disable=undefined-variable
 if IS_PY3:
-    STRING_TYPES = (str, bytes)  # type: ignore
-    STRING_OBJ_TYPES = (str)
+    STRING_TYPES = (str, bytes)  # type: ignore
+    STRING_OBJ_TYPES = (str)
 else:
-    STRING_TYPES = (str, unicode)  # type: ignore
-    STRING_OBJ_TYPES = STRING_TYPES  # type: ignore
+    STRING_TYPES = (str, unicode)  # type: ignore
+    STRING_OBJ_TYPES = STRING_TYPES  # type: ignore
 # pylint: enable=undefined-variable
 ```
 
@@ -128,7 +128,7 @@ For example:
 ```python
 a = 1
 b = "2"
-a = b  # type: ignore[assignment]
+a = b  # type: ignore[assignment]
 ```
 
 {% hint style="info" %}
@@ -180,9 +180,9 @@ You can also disable and enable an entire code block. The following example is f
 ```python
 # pylint: disable=sys-exit-exists
 if IS_PY3:
-    pass
+    pass
 else:
-    sys.exit(1)
+    sys.exit(1)
 # pylint: enable=sys-exit-exists
 ```
 

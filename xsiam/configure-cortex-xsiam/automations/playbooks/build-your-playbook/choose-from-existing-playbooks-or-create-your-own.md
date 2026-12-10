@@ -18,7 +18,7 @@ Playbooks in your Org Repository have already been adopted by your organization 
 
     Search for more than one exact match by including the logical operator "or" in-between your search texts in quotation marks. For example, searching for **`"Block Account - Generic" or "NGFW Scan"`** returns the two playbooks with those names. Wildcards are not supported in free text search.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Tip</h3><p>If there are additional relevant playbooks in Marketplace that are not in your Org repository, you can click <strong>Explore them now</strong> to see them in the <strong>Playbook Catalog</strong> and choose to adopt.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Tip</h3><p>If there are additional relevant playbooks in Marketplace that are not in your Org repository, you can browse them in the <strong>Playbook Catalog</strong> and choose which to adopt.</p></div>
 2. Click **Playbook Catalog** to browse all available playbooks in the Marketplace that you can adopt. Click **Playbook Library** to go back to the main **Playbooks** page.
    1. Click a playbook card for a preview of the playbook.
    2.  Click **Adopt this playbook** to add the playbook to your Org repository.

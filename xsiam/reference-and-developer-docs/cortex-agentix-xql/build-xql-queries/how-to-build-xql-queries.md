@@ -115,7 +115,7 @@ You can specify a dataset using one of the following formats, which is based on 
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>You can build a query that investigates data in both a cold dataset and a hot dataset in the same query. In addition, as the hot storage dataset format is the default option and represents the fully searchable storage, this format is used throughout this guide for investigation and threat hunting. For more information on hot and cold storage, see <a href="../../../configure-cortex-xsiam/data-management/dataset-management">Dataset management</a>.</p></div>
 
-When using the hot storage default format, this returns every `xdr_data` record contained in your Cortex XSIAM instance over the time range that you provide to the Query Builder user interface. This can be a large amount of data, which may take a long time to retrieve. You can use a `limit` stage to specify how many records you want to retrieve.
+When using the hot storage default format, this returns every `xdr_data` record contained in your Cortex XSIAM instance over the time range that you provide to the XQL Search user interface. This can be a large amount of data, which may take a long time to retrieve. You can use a `limit` stage to specify how many records you want to retrieve.
 
 There is no practical limit to the number of stages that you can specify. See [Stages](https://app.gitbook.com/s/fUtoMSNyY2P8jbK3cQsM/readme/stages) for information on all the supported stages.
 

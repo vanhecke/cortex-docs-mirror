@@ -16,8 +16,8 @@ Review the following topics:
 
 ### How to create a query from a Query Builder template
 
-1. Select **Investigation & Response** → **Search** → **Query Builder**.
-2.  In the Query Builder, select the template that you want to use.
+1. Select **Investigation & Response** → **Search** → **XQL Search**.
+2.  In XQL Search, select the template that you want to use.
 
     If you want to use the Free Text Search template, see [Run a free text query](run-a-free-text-query).
 3. (Optional) Change the **Run on** option (upper-right corner) that controls the datasets configured to run with the template. The templates are automatically configured to run on default datasets or you can choose to run them on all datasets. The templates run on the following datasets by default:
@@ -32,7 +32,7 @@ Review the following topics:
 6. Click **TIME** and select a time frame for the query.
 7.  Click **Run** to start the query, or click **Schedule** to run the query at a specific time.
 
-    You can also click **Continue in XQL** to open the XQL Query Builder showing the defined XQL fields. In XQL you have the flexibility to add additional stages and functions that are not available in the Query Builder templates.
+    You can also click **Continue in XQL** to open XQL Search showing the defined XQL fields. In XQL you have the flexibility to add additional stages and functions that are not available in the Query Builder templates.
 8.  Review the **Results**.
 
     The search is limited to 1,000 results. In the **Fields** column, you can see all of the fields that were included in the query in the following order: (1) **\_time**, (2) the filtering fields that you defined, and (3) the fields from the template-specific fieldset.

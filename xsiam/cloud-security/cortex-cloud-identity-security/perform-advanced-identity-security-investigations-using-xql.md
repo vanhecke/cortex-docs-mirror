@@ -110,7 +110,7 @@ dataset = ciem_permissions_with_last_access
 <summary>6. Policies granting wildcard permissions</summary>
 
 ```programlisting
-dataset =  ciem_permissions_with_last_access 
+dataset =  ciem_permissions_with_last_access 
 | filter dest_cloud_resource_name ~= "^\*$" and grantedby_cloud_policy_type in ("AWS_CUSTOMER_MANAGED_POLICY", "AWS_MANAGED_POLICY")
 | dedup grantedby_cloud_policy_id 
 | fields grantedby_cloud_policy_id as policy_arn

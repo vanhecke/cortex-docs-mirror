@@ -263,7 +263,7 @@ As Group Policy Management Console is not available on Core servers, it’s not 
 5. In the New GPO window, enter your group policy Name: as Windows Event Forwarding, and click OK.
 6.  Navigate to Domains → your domain name → Group Policy Objects → Windows Event Forwarding, right-click and select Edit.
 
-    ![group-policy-management.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/7VoVcp8rtrQ216Y5pPMdzw-5CAbsl8idaK8R43ZLhoTOw/content?v=888bd3d3d51f301f\&Ft-Calling-App=ft/turnkey-portal)
+    ![group-policy-management.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-446b1f4953d674bccd54ff7248e4677befe9b933%2F0ad5ba5cf96364c6c3fb15ee2af61702956d459921e1f1fd7e1025311bebc557.png?alt=media)
 7. In the Group Policy Management Editor:
    * Set the Windows Remote Management Service for automatic startup.
      1. Select Computer Configuration → Policies → Windows Settings → Security Settings → System Services, and in the view panel locate and double-click Windows Remote Management (WS-Management).
@@ -282,9 +282,9 @@ As Group Policy Management Console is not available on Core servers, it’s not 
 
     Navigate to Computer Configuration → Policies → Administrative Templates: Policy definitions → Windows Components → Event Forwarding, right-click Configure target Subscription Manager and select Edit.
 
-    ![target-subscription-manager.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/kKhpS4bCErDE4LObGKnX0w-5CAbsl8idaK8R43ZLhoTOw/content?v=fa163dd36f71564a\&Ft-Calling-App=ft/turnkey-portal)
+    ![target-subscription-manager.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c8f2ab069af7f47e3dbd583200cd2abc375355f8%2Fe8b315f4aca50dfbc5589eeae0f62978df6f8239e3920d67882dd40f07123ec7.png?alt=media)
 
-    ![target-subscription-manager.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/kKhpS4bCErDE4LObGKnX0w-5CAbsl8idaK8R43ZLhoTOw/content?v=fa163dd36f71564a\&Ft-Calling-App=ft/turnkey-portal)
+    ![target-subscription-manager.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c8f2ab069af7f47e3dbd583200cd2abc375355f8%2Fe8b315f4aca50dfbc5589eeae0f62978df6f8239e3920d67882dd40f07123ec7.png?alt=media)
 
     In the Configure target Subscription Manager window:
 
@@ -295,7 +295,7 @@ As Group Policy Management Console is not available on Core servers, it’s not 
 
     Select Computer Configuration → Preferences → Control Panel Settings → Local Users and Groups, right-click and select New → Local Group.<br>
 
-    ![event-log-readers.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/CTxRtqyW6sGQYQwidqYAXw-5CAbsl8idaK8R43ZLhoTOw/content?v=3957ccd3c535faa4\&Ft-Calling-App=ft/turnkey-portal)
+    ![event-log-readers.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a0b1bdefe9b85ed177441f351ed5cc4e57624954%2F1e80ada580aeca2c437911a5c8a9948cc13553e94cb48cc40d24b84ec7c9d096.png?alt=media)
 
     In the New Local Group Properties window:
 

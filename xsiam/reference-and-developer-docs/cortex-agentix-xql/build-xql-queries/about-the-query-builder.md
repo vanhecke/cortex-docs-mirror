@@ -8,11 +8,11 @@ tags:
 
 # About the Query Builder
 
-The Query Builder aids in the detection of threats by allowing you to search for indicators of compromise and suspicious patterns within data sources. It assists in expanding case investigations by identifying related events and entities, such as activities associated with specific user accounts or network lateral movement. In addition, the Query Builder enables data analytics on suspected threats, helping organizations analyze large volumes of data to identify trends, anomalies, and correlations that may indicate potential security issues.
+XQL Search aids in the detection of threats by allowing you to search for indicators of compromise and suspicious patterns within data sources. It assists in expanding case investigations by identifying related events and entities, such as activities associated with specific user accounts or network lateral movement. In addition, XQL Search enables data analytics on suspected threats, helping organizations analyze large volumes of data to identify trends, anomalies, and correlations that may indicate potential security issues.
 
-To support investigation and analysis, you can search all of the data ingested by Cortex XSIAM by creating queries in the Query Builder. You can create queries that investigate leads, expose the root cause of an issue, perform damage assessment, and hunt for threats from your data sources.
+To support investigation and analysis, you can search all of the data ingested by Cortex XSIAM by creating queries in XQL Search. You can create queries that investigate leads, expose the root cause of an issue, perform damage assessment, and hunt for threats from your data sources.
 
-Cortex XSIAM provides different options in the Query Builder for creating queries:
+Cortex XSIAM provides different options in XQL Search for creating queries:
 
 *   XQL (Build your own queries)
 
@@ -31,5 +31,5 @@ Cortex XSIAM provides different options in the Query Builder for creating querie
 {% hint style="info" %}
 ### Tip
 
-If you prefer to use the Query Builder in **Legacy mode**, on the **Query Templates** page, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**. In Legacy mode, the Query Builder searches predefined datasets only. To search the full XDM, switch back to **Default mode** or select **XQL Search**. For more information, see [Legacy Query Builder](legacy-query-builder).
+If you prefer to use **Legacy mode**, on the **Query Templates** page, click the vertical ellipsis (⋮) and select **Switch to Legacy mode**. In Legacy mode, queries search predefined datasets only. To search the full XDM, switch back to **Default mode**. For more information, see [Legacy Query Builder](legacy-query-builder).
 {% endhint %}

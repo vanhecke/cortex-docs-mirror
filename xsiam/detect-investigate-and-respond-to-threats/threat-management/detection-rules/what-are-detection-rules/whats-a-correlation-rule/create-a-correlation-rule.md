@@ -46,7 +46,7 @@ When setting up correlation rules, you have the following capabilities:
       1. Select Threat Management → Detection Rules → **Correlations**.
       2. Select **+Add Correlation**.
     * From **XQL Search**.
-      1. Select Investigation & Response → Search → Query Builder → **XQL Search**.
+      1. Select Investigation & Response → Search → **XQL Search**.
       2. In the XQL query field, define the parameters for your Correlation Rule.
       3.  Select Save as → **Correlation Rule**.
 

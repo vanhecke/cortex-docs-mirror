@@ -18,8 +18,8 @@ The Query Library contains a powerful search mechanism that enables you to searc
 
     You can do this in two ways:
 
-    * **From the Query Builder**
-      1. Select **Investigation & Response** → **Search** → **Query Builder** → **XQL**.
+    * **From XQL Search**
+      1. Select **Investigation & Response** → **Search** → **XQL Search**.
       2. In the XQL query field, define the parameters of your query.
       3. Select **Save as** → **Query to Library**.
     * **From the Query Center**

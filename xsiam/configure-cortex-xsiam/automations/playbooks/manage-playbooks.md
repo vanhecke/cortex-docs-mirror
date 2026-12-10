@@ -39,7 +39,12 @@ When you right-click a specific playbook, you can choose to open it in the edito
 
 Playbooks in your **Org Playbooks** can be triggered to run by automation rules, jobs, or can be manually run on one or more issues.
 
-Playbooks that you adopted are part of content packs. When a playbook is adopted, the content pack for that playbook is downloaded and appears in Marketplace. If you remove a playbook from your Org Playbooks, the content pack remains installed, but the playbook is no longer available for automation rules or manual runs.
+Every playbook you adopt from the Playbook Catalog is bundled inside a Marketplace content pack.
+
+* **When you adopt a playbook:** The system automatically downloads the parent content pack and displays it under **Marketplace** → **Installed Content Packs**.
+* **When you remove a playbook:** Removing a playbook from **Org Playbooks** immediately prevents it from being triggered manually or by new automation rules. The parent content pack, including its scripts and integrations, remains installed so that other dependent playbooks do not break.
+
+To remove the content pack completely, uninstall it manually from **Marketplace** after you verify that no active automation rules reference it.
 
 ### Find and adopt Cortex XSIAM playbooks from the Playbook Catalog
 

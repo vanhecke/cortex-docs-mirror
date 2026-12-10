@@ -8,7 +8,7 @@ tags:
 
 # Create image load query
 
-From the Query Builder, you can investigate connections between image load activity, acting processes, and endpoints.
+From XQL Search, you can investigate connections between image load activity, acting processes, and endpoints.
 
 Some examples of image load queries you can run include:
 

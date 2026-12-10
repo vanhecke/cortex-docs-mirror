@@ -10,11 +10,11 @@ The `create_relationships` parameter in integrations creates relationships betwe
 
 ```yaml
 - defaultvalue: 'true'
-  additionalinfo: Create relationships between indicators as part of enrichment.
-  display: Create relationships
-  name: create_relationships
-  required: false
-  type: 8
+  additionalinfo: Create relationships between indicators as part of enrichment.
+  display: Create relationships
+  name: create_relationships
+  required: false
+  type: 8
 ```
 
 #### To create a relationship:

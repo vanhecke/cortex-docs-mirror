@@ -6,7 +6,7 @@ tags:
 
 # Create event log query
 
-From the **Query Builder** you can search Windows and Linux event log attributes and investigate event logs across endpoints with a Cortex XDR agent installed.
+From **XQL Search**, you can search Windows and Linux event log attributes and investigate event logs across endpoints with a Cortex XDR agent installed.
 
 Some examples of event log queries you can run include:
 

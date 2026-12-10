@@ -26,18 +26,16 @@ If you have Docker networking issues when using an engine, modify the `d1.conf` 
     	"EngineURLs": [
     	"wss://1234.demisto.live/d1ws"
     	],
-    					"BindAddress": ":443",
+    	"BindAddress": ":443",
     	"EngineID": "XYZ",
-    	"ServerPublic": "ABC"
+    	"ServerPublic": "ABC",
     	"ArtifactsFolder": "",
     	"TempFolder": "",
     	"python.pass.extra.keys": "--network=host"
     	}
     ```
 3. Save the file.
-4. Restart the engine using either:
-   * `systemctl restart d1`
-   * `service d1 restart`
+4. Restart the engine using `sudo systemctl restart d1`.
 
 ### Troubleshoot Docker performance issues
 

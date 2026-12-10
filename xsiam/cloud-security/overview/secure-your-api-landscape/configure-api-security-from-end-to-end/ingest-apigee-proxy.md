@@ -174,43 +174,36 @@ If you have an existing hook and would like to integrate with the shared flow, r
 3.  Upload the `property set` to Apigee:
 
     ```programlisting
-    curl --silent -X GET 
-    "https://apigee.googleapis.com/v1/organizations/
-    <ORG>/environments/<ENVIRONMENT>/resourcefiles/
-    properties" -H 
-    "Authorization: Bearer <access_token from above>"
+    curl --silent -X GET \
+      "https://apigee.googleapis.com/v1/organizations/<ORG>/environments/<ENVIRONMENT>/resourcefiles/properties" \
+      -H "Authorization: Bearer <access_token from above>"
     ```
 4.  Generate Key Value Map (KVM), which stores the Cortex API key that's encrypted
 
     ```programlisting
-    curl --silent -X POST 
-    "https://apigee.googleapis.com/v1/organizations/
-    <ORG>/environments/<ENVIRONMENT>/keyvaluemaps" -H 
-    "Authorization: Bearer <access_token from above>" 
-    -H "Content-Type: application/json" --data-raw 
-    '{"name": "'"APISec-KVM"'", "encrypted": true}'
+    curl --silent -X POST \
+      "https://apigee.googleapis.com/v1/organizations/<ORG>/environments/<ENVIRONMENT>/keyvaluemaps" \
+      -H "Authorization: Bearer <access_token from above>" \
+      -H "Content-Type: application/json" \
+      --data-raw '{"name": "'"APISec-KVM"'", "encrypted": true}'
     ```
 
     If there's an error when creating the KVM because of an existing name, delete the KVM and recreate.
 
     ```programlisting
-    curl --silent -X DELETE 
-    "https://apigee.googleapis.com/v1/organizations/
-    <ORG>/environments/<ENVIRONMENT>/keyvaluemaps/
-    $APISEC_KVM_NAME" -H "Authorization: Bearer 
-    <access_token from above>"
+    curl --silent -X DELETE \
+      "https://apigee.googleapis.com/v1/organizations/<ORG>/environments/<ENVIRONMENT>/keyvaluemaps/$APISEC_KVM_NAME" \
+      -H "Authorization: Bearer <access_token from above>"
     ```
 
     Add the Cortex API key entry to the created KVM.
 
     ```programlisting
-    curl --silent -X POST "https://apigee.googleapis.com/
-    v1/organizations/<ORG>/environments/<ENVIRONMENT>/
-    keyvaluemaps/$APISEC_KVM_NAME/entries" -H 
-    "Authorization: Bearer <access_token from above>" 
-    -H "Content-Type: application/json" --data-raw 
-    '{"name": "api-key","value": "'"<Generated key 
-    from cortex env>"'"}'
+    curl --silent -X POST \
+      "https://apigee.googleapis.com/v1/organizations/<ORG>/environments/<ENVIRONMENT>/keyvaluemaps/$APISEC_KVM_NAME/entries" \
+      -H "Authorization: Bearer <access_token from above>" \
+      -H "Content-Type: application/json" \
+      --data-raw '{"name": "api-key","value": "'"<Generated key from cortex env>"'"}'
     ```
 5.  Upload the shared flows:
 
@@ -224,11 +217,11 @@ If you have an existing hook and would like to integrate with the shared flow, r
     Replace the `<sf>` with the shared flows:
 
     ```programlisting
-    curl --silent -X POST --data-binary "<sf>.zip" -H 
-    "Content-Type: application/octet-stream" -H 
-    "Authorization: Bearer <access_token from above>" 
-    "https://apigee.googleapis.com/v1/organizations/$ORG/
-    sharedflows?action=import&name=<sf>"
+    curl --silent -X POST \
+      --data-binary "<sf>.zip" \
+      -H "Content-Type: application/octet-stream" \
+      -H "Authorization: Bearer <access_token from above>" \
+      "https://apigee.googleapis.com/v1/organizations/$ORG/sharedflows?action=import&name=<sf>"
     ```
 
     **Deploy**
@@ -236,9 +229,9 @@ If you have an existing hook and would like to integrate with the shared flow, r
     Input:
 
     ```programlisting
-    curl --silent -X GET "https://apigee.googleapis.com/
-    v1/organizations/<ORG>/sharedflows/<sf>" -H 
-    "Authorization: Bearer <access_token from above>"
+    curl --silent -X GET \
+      "https://apigee.googleapis.com/v1/organizations/<ORG>/sharedflows/<sf>" \
+      -H "Authorization: Bearer <access_token from above>"
     ```
 
     Output:
@@ -252,20 +245,19 @@ If you have an existing hook and would like to integrate with the shared flow, r
       },
       "name": "sf-api-sec-extension-postflow",
       "revision": [
-        "1" // This is the revision number
+        "1"
       ],
       "latestRevisionId": "1"
     }
     ```
+
+    The `revision` array lists the shared flow's revision numbers. Use the latest one as `<REVISION>` in the next step.
 6.  Deploy `<sf>`:
 
     ```programlisting
-    curl --silent -X POST -H "Authorization: 
-    Bearer <access_token from above>" 
-    "https://apigee.googleapis.com/
-    v1/organizations/$ORG/environments/<ENVIRONMENT>/
-    sharedflows/$sf/revisions/<REVISION>/
-    deployments?override=true"
+    curl --silent -X POST \
+      -H "Authorization: Bearer <access_token from above>" \
+      "https://apigee.googleapis.com/v1/organizations/$ORG/environments/<ENVIRONMENT>/sharedflows/$sf/revisions/<REVISION>/deployments?override=true"
     ```
 7.  Verify API security shared flows were created:
 

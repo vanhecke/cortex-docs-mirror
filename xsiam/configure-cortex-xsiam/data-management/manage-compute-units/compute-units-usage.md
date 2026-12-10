@@ -88,4 +88,4 @@ In the **Compute Units Usage** table, you can filter all requests that were exec
 
 In the **Compute Units Usage** table, locate an XQL API query, right-click, and select **Show results**.
 
-The query is displayed in the query ﬁeld of the Query Builder, where you can view the query results. For more information, see [How to build XQL queries](../../../reference-and-developer-docs/cortex-agentix-xql).
+The query is displayed in the query ﬁeld in XQL Search, where you can view the query results. For more information, see [How to build XQL queries](../../../reference-and-developer-docs/cortex-agentix-xql).

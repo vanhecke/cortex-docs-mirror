@@ -12,12 +12,12 @@ DBot is the Cortex XSIAM machine learning bot, which ingests information about i
 
 ```json
 "DBotScore": {
-  "Indicator" : "foo@demi.com",
-  "Type": "email",
-  "Vendor": "JoeSecurity",
-  "Score": 3,
-  "Reliability": "A - Completely reliable"
-} 
+  "Indicator" : "foo@demi.com",
+  "Type": "email",
+  "Vendor": "JoeSecurity",
+  "Score": 3,
+  "Reliability": "A - Completely reliable"
+} 
 ```
 
 The DBot score must be at the root level of the context and contain all the following required keys.
@@ -82,37 +82,37 @@ If the DBot score is returned as a `3` or `Malicious`, you need to add to the co
 
 ```python
 demisto.results({
-     "Type": entryTypes["note"],
-     "EntryContext": {
-        "URL": {
-            "Data": "STRING, The URL",
-            "Malicious": {
-                "Vendor": "STRING, Vendor reporting the malicious status",
-                "Description": "STRING, Description of the malicious URL"
-            }
-        },
-         "File": {
-            " SHA1/MD5/SHA256": "STRING, The File Hash",
-            "Malicious": {
-                "Vendor": "STRING, Vendor reporting the malicious status",
-                "Description": "STRING, Description of the malicious hash"
-            }
-        },
-         "IP": {
-            "Address": "STRING, The IP",
-            "Malicious":{
-                "Vendor": "STRING, Vendor reporting malicious",
-                "Description": "STRING, Description about why an IP was determined malicious"
-        },
-        },
-         "Domain": {
-            "Name": "STRING, The Domain",
-            "Malicious": {
-                "Vendor": "STRING, Vendor reporting the malicious status",
-                "Description": "STRING, Description of the malicious domain"
-            }
-        }
-    }
+     "Type": entryTypes["note"],
+     "EntryContext": {
+        "URL": {
+            "Data": "STRING, The URL",
+            "Malicious": {
+                "Vendor": "STRING, Vendor reporting the malicious status",
+                "Description": "STRING, Description of the malicious URL"
+            }
+        },
+         "File": {
+            " SHA1/MD5/SHA256": "STRING, The File Hash",
+            "Malicious": {
+                "Vendor": "STRING, Vendor reporting the malicious status",
+                "Description": "STRING, Description of the malicious hash"
+            }
+        },
+         "IP": {
+            "Address": "STRING, The IP",
+            "Malicious":{
+                "Vendor": "STRING, Vendor reporting malicious",
+                "Description": "STRING, Description about why an IP was determined malicious"
+        },
+        },
+         "Domain": {
+            "Name": "STRING, The Domain",
+            "Malicious": {
+                "Vendor": "STRING, Vendor reporting the malicious status",
+                "Description": "STRING, Description of the malicious domain"
+            }
+        }
+    }
 })
 ```
 
@@ -120,11 +120,11 @@ Malicious has two key values: `Vendor` and `Description`. The vendor is the enti
 
 ```json
 "URL": {
-    "Data": "http://viruswarehouse.com",
-    "Malicious": {
-        "Vendor": "VirusTotal",
-        "Description": "Wannacry ransomware detected"
-    }
+    "Data": "http://viruswarehouse.com",
+    "Malicious": {
+        "Vendor": "VirusTotal",
+        "Description": "Wannacry ransomware detected"
+    }
 }
 ```
 

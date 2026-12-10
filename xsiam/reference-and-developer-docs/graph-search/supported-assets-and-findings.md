@@ -7,13 +7,7 @@ tags:
 # Supported assets and findings
 
 {% hint style="info" %}
-### Notice
-
-This feature is included with a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM license that has the Cloud Posture Security or Cloud Runtime Security add-on.
-{% endhint %}
-
-{% hint style="warning" %}
-### Prerequisite
+Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 
 Graph Search requires **View** or **View/Edit** RBAC permissions for **Graph Search** under **Investigation & Response** → **Search**.
 {% endhint %}

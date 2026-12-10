@@ -124,7 +124,7 @@ Configure OAuth 2.0 authentication to call the Salesforce API with one of the fo
 
 #### Task 5. Configure egress in Cortex Gateway
 
-An Account Admin or Instance Administrator must configure egress settings in the Cortex Gateway to allow communication with your Salesforce Domain URL. For more information, see [Egress Configurations](https://docs-cortex.paloaltonetworks.com/r/Cortex/Cortex-Gateway-Administrator-Guide/Egress-configurations).
+An Account Admin or Instance Administrator must configure egress settings in the Cortex Gateway to allow communication with your Salesforce Domain URL. For more information, see [Egress Configurations](https://app.gitbook.com/s/SqEFcjERpi4JSgB9LjVw/egress-configurations).
 
 1. Log in to the Cortex Gateway with Account Admin or Instance Administrator permissions and click **Permission Management**.
 2. From the side menu, select **Egress Configurations**.

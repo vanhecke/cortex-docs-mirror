@@ -22,14 +22,14 @@ The dashboard data updates once a day. The dashboard header shows whether the da
 
 ### Check Endpoint DLP coverage
 
-The coverage widgets use the endpoint DLP status and browser extension status that each Cortex agent reports. By default, the agent reports the browser extension status every hour. The coverage widgets show endpoint status as of the latest daily refresh, and the timeframe picker doesn't change them.
+The coverage widgets use the endpoint DLP status and browser extension status that each Cortex XDR agent reports. By default, the agent reports the browser extension status every hour. The coverage widgets show endpoint status as of the latest daily refresh, and the timeframe picker doesn't change them.
 
 The following table describes each coverage widget and the action to take.
 
-| Widget                       | What it shows                                                                                                                                              | Recommended action                                                                                                                                                           |
-| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **DLP endpoints coverage**   | The number of eligible endpoints with Endpoint DLP in their policy and without it. Eligible endpoints run Windows or macOS with Cortex agent 9.1 or later. | Endpoints without DLP in their policy aren't inspected, so sensitive data can leave them without a DLP issue. Add Endpoint DLP to the policy applied to uncovered endpoints. |
-| **Web enforcement coverage** | The number of endpoints with DLP in their policy, including how many have the Cortex browser extension installed.                                          | Without the extension, Endpoint DLP doesn't inspect uploads to web apps. Deploy the extension through endpoint policy or MDM.                                                |
+| Widget                       | What it shows                                                                                                                                                  | Recommended action                                                                                                                                                           |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **DLP endpoints coverage**   | The number of eligible endpoints with Endpoint DLP in their policy and without it. Eligible endpoints run Windows or macOS with Cortex XDR agent 9.1 or later. | Endpoints without DLP in their policy aren't inspected, so sensitive data can leave them without a DLP issue. Add Endpoint DLP to the policy applied to uncovered endpoints. |
+| **Web enforcement coverage** | The number of endpoints with DLP in their policy, including how many have the Cortex browser extension installed.                                              | Without the extension, Endpoint DLP doesn't inspect uploads to web apps. Deploy the extension through endpoint policy or MDM.                                                |
 
 {% hint style="info" %}
 The coverage widgets show data only for endpoints that are currently connected to Cortex. Disconnected endpoints aren't included in the coverage counts.

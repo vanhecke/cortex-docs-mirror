@@ -53,19 +53,19 @@ When you add multiple transformers, Cortex XSIAM applies them in displayed order
 
 In this example, we want to filter all EWS Item names that have the extension **`exe`**.
 
-[![playbook-context.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/rgUnRM4xGU~VYImG3Q2WNw-5CAbsl8idaK8R43ZLhoTOw/content?v=5050733512ad3fe5\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/rgUnRM4xGU~VYImG3Q2WNw-5CAbsl8idaK8R43ZLhoTOw)
+![playbook-context.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-635ad515520f5752f71528a365a1cc946b6fb5a6%2Fa45428fc3ac15d4bea7746ba6263b4fc41cdb2b9b6ebfa613ab8e18b59d5ade8.png?alt=media)
 
 1.  From the Filters & transformers window, in the Get field, type **`EWS.Items.Name`** to extract all Item names in EWS.
 
     The context root to filter is **`EWS,Items`**.
 
-    [![filter-name.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/jwTmxvdmPdem_X5ONmBlIw-5CAbsl8idaK8R43ZLhoTOw/content?v=cc30b7aa67c0d70f\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/jwTmxvdmPdem_X5ONmBlIw-5CAbsl8idaK8R43ZLhoTOw)
+    ![filter-name.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-91466f85a9a57818bc240ec179444244fb42dafc%2Ffeb3de026e19785efe972381bfc2ea229216ce290ce6bfe9a937064e612c80fa.png?alt=media)
 2. In the Filter section, click Add filter.
 3. In the left-hand side, add **`Extension`** to the filter.
 4. Select Equals (String) → ignore case.
 5.  In the right-hand side add **`exe`**.
 
-    [![filter-exe.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/igqRBWKQV9D7SP_GHjl5uw-5CAbsl8idaK8R43ZLhoTOw/content?v=42738521ce167791\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/igqRBWKQV9D7SP_GHjl5uw-5CAbsl8idaK8R43ZLhoTOw)
+    ![filter-exe.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-9bee4f9de08baa6e698f1aaab3b6468af89ad5e2%2Fc77a13a28562c3d4f96040a250bf744e6d70303b5bcc357814bb3df7fa4c8dab.png?alt=media)
 6. Click the tick box to save the filter.
 7.  Click Test.
 
@@ -128,24 +128,24 @@ Use the following data:
 
 1.  From the Filters & transformers window, in the Get field, type **`IP.AutoFocus.Resolutions.LastResolve`**.
 
-    | [![playbook-filter-auto.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/V~icGiDLWnFo7szpvAcoiw-5CAbsl8idaK8R43ZLhoTOw/content?v=03519d4d6a0c3664\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/V~icGiDLWnFo7szpvAcoiw-5CAbsl8idaK8R43ZLhoTOw) |
-    | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+    | ![playbook-filter-auto.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-f31f6490ae76169dca627b8a136bafb09825cf8b%2F3eb98a4aea697597e5832a5764b71b10af89667324bea74139edec2359a41e5f.png?alt=media) |
+    | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 2.  In the Filter section, click Add filter.
 
     Cortex XSIAM automatically calculates that the context root to filter is **`IP.AutoFocus.Resolutions`**.
 
-    | [![playbook-filter-autores.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/PipxoFsQUeA_F~KtiiB1fA-5CAbsl8idaK8R43ZLhoTOw/content?v=cdfd5beb4add721a\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/PipxoFsQUeA_F~KtiiB1fA-5CAbsl8idaK8R43ZLhoTOw) |
-    | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | ![playbook-filter-autores.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-cf9ef9aca07aa7848db54d5687da4d9659d74a81%2F133c77b8ca3ad4eedd0daef78afe6497274fcea0584cc28b0d6b1c5095c94041.png?alt=media) |
+    | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 3. In the left-hand side, add **`Hostname`** to the filter.
 4. Select Equals (String) → Ends with.
 5. In the right-hand side, add **`demisto.com`**.
 6.  Click the checkbox to save.
 
-    | [![playbook-filter-autofilter.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/YtAXZUsSW_HioJ_pJLx9uA-5CAbsl8idaK8R43ZLhoTOw/content?v=5a55dc026c2e2af7\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/YtAXZUsSW_HioJ_pJLx9uA-5CAbsl8idaK8R43ZLhoTOw) |
-    | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+    | ![playbook-filter-autofilter.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-8cc634dcdf7e8c73721ca836605a61545d7b060b%2Fe9b6c230f0c209d682cdc37a452bed6c326f1f6c06e85ea50d921490d53958fb.png?alt=media) |
+    | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 7.  Click Test.
 
-    | [![playbook-filter-autotest.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/woOUejDSmq0jm61SZRcAHA-5CAbsl8idaK8R43ZLhoTOw/content?v=f983673136f5f40d\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/woOUejDSmq0jm61SZRcAHA-5CAbsl8idaK8R43ZLhoTOw) |
-    | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | ![playbook-filter-autotest.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-70c19e8300fc38b059e0f3bae950763c659812a6%2F27fc9b678bc65ea121977f782fb36ab93a7394553e81d7eb6fd91bdcb5faabb8.png?alt=media) |
+    | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 </details>

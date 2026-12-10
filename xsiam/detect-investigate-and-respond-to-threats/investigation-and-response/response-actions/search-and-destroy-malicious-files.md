@@ -12,7 +12,7 @@ The agent builds a local database on the endpoint with a list of all the files, 
 
 After the initial scan is complete, the agent retains a snapshot of the endpoint files inventory. The agent maintains the files database by initiating periodic scans and closely monitoring all actions performed on the files.
 
-You can search for specific files according to the file hash, the file full path, or a partial path using regex parameters from the **Action Center** or the **Query Builder**. When you find the file, you can select it in the search results and destroy the file by hash or by path. If you already know the path or hash, you can also destroy a file from the **Action Center** without performing a search. When you destroy a file by hash, all the file instances on the endpoint are removed.
+You can search for specific files according to the file hash, the file full path, or a partial path using regex parameters from the **Action Center** or **XQL Search**. When you find the file, you can select it in the search results and destroy the file by hash or by path. If you already know the path or hash, you can also destroy a file from the **Action Center** without performing a search. When you destroy a file by hash, all the file instances on the endpoint are removed.
 
 You can validate a hash against VirusTotal and WildFire to provide additional context before initializing the File Destroy action.
 

@@ -54,10 +54,10 @@ This syntax is not mandatory, and you can map any `STRING` value, but we recomme
 
 ```sql
 [RULE: common_ngfw_modeling]
-alter xdm.source.ipv4 = json_extract_scalar(actor, "$.client_ip")
-| alter xdm.network.ip_protocol = if( 
-    proto = 6, XDM_CONST.IP_PROTOCOL_TCP, 
-    proto = 11, XDM_CONST.IP_PROTOCOL_UDP, 
+alter xdm.source.ipv4 = json_extract_scalar(actor, "$.client_ip")
+| alter xdm.network.ip_protocol = if( 
+    proto = 6, XDM_CONST.IP_PROTOCOL_TCP, 
+    proto = 11, XDM_CONST.IP_PROTOCOL_UDP, 
     proto
 );
 ```

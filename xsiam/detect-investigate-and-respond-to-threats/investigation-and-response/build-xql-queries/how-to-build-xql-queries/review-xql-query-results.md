@@ -21,14 +21,14 @@ It's also possible to graph the results displayed. For more information, see [Gr
 
 ### **Real-time query results**
 
-Cortex XSIAM displays partial results for queries run in the Query Builder as they are received, subject to the limitations below. In a long-running query, viewing the initial findings enables you to refine, validate, or stop the query.
+Cortex XSIAM displays partial results for queries run in XQL Search as they are received, subject to the limitations below. In a long-running query, viewing the initial findings enables you to refine, validate, or stop the query.
 
 The partial results are displayed only in the **Table** tab. The results are added to the table as they are received in real time. The incremental query results aren't ordered, so they may not be in sequence.
 
 {% hint style="info" %}
 ### Limitations
 
-* Real time query results are available only in the Query Builder and in free text query.
+* Real time query results are available only in XQL Search and in free text query.
 * Real time results are displayed only for queries run on hot datasets.
 * The Sort option is available only after all the data is retrieved.
 * When you formulate complex queries, the results will be displayed when the query has finished running completely, and not in real time. Some of the clauses that are included in this restriction are:

@@ -38,7 +38,7 @@ The following table lists the supported apps and services by category and platfo
 {% endhint %}
 
 {% hint style="info" %}
-**Note:** The Cortex agent excludes each predefined local application's own data folders from DLP inspection. Normal use of the application, such as the application saving its own data, doesn't trigger data-in-motion rules.
+**Note:** The Cortex XDR agent excludes each predefined local application's own data folders from DLP inspection. Normal use of the application, such as the application saving its own data, doesn't trigger data-in-motion rules.
 {% endhint %}
 
 **Custom Web application**

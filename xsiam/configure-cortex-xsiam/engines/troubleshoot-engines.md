@@ -16,7 +16,7 @@ Ensure that pop-ups are not blocked by your browser.
 
 ### **Debug engines**
 
-The **d1.log** field appears whenever an engine is running. The **d1.log** field contains information necessary for your customer success team to debug any engine-related issue. The field displays any errors and whether the engine is connected.
+The **d1.log** file is created whenever an engine is running. The **d1.log** file contains information necessary for your customer success team to debug any engine-related issue. The file records any errors and whether the engine is connected.
 
 <details>
 
@@ -48,7 +48,7 @@ After installing the engine, check that the engine is connected to the Cortex XS
     `sudo tail -f /var/log/demisto/d1.log`
 
     * If the engine service is not running, and there’s nothing relevant in the log, run `journalctl` on the engine server to understand why the installation failed.
-    *   If the engine service is running, review the errors to see if the engine is failing to connect or if there are other issues (ignore all errors related to `\d2ws`, because this is not the same as `d1ws`.) Most often, the server address is incorrect, and you will see an error like this:
+    *   If the engine service is running, review the errors to see if the engine is failing to connect or if there are other issues. Ignore errors that mention `d2ws`; they aren't related to the engine's connection to the tenant, which uses `d1ws`. Most often, the server address is incorrect, and you will see an error like this:
 
         `error Cannot connect to [wss://<mainServerIP/HostName>/d1ws]: wss://<mainServerIP/HostName>/d1ws: dial tcp: lookup localhost: no such host. . Waiting 3 seconds. Will try until…`
 

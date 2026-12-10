@@ -11,7 +11,7 @@ tags:
 
 You can forward issues to AWS Security Hub. Cortex XSIAM converts each issue to a finding in the AWS Security Finding Format (ASFF) and sends it to AWS Security Hub, where the finding appears with the product name Cortex and the company name Palo Alto Networks.
 
-For more information about the finding fields, see [AWS Security Hub finding format](about:blank).
+For more information about the finding fields, see [AWS Security Hub finding format](../../data-and-log-notification-formats/aws-security-hub-finding-format).
 
 {% hint style="info" %}
 **NOTE**

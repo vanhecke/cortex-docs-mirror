@@ -10,7 +10,7 @@ tags:
 
 XTI is integrated into the Cortex Query Language (XQL) system, empowering you to create investigations and hunt queries using the full depth of the XTI intelligence library.
 
-You can query threat intel indicators and threat objects through the XQL Search Portal by navigating to **Investigation & Response → Search → Query Builder**.
+You can query threat intel indicators and threat objects through the XQL Search Portal by navigating to **Investigation & Response → Search → XQL Search**.
 
 The following threat intel XQL datasets are available:
 

@@ -40,5 +40,5 @@ Use the **`search`** stage in the XQL editor to use scoping to query free-text s
 
 ### **What to do next**
 
-* To edit or rerun the query, click **Back to edit** to review the template in the Query Builder, or **Continue in XQL** to review the XQL.
+* To edit or rerun the query, click **Back to edit** to review the template in XQL Search, or **Continue in XQL** to review the XQL.
 * Practice running queries with [Query Builder template examples](../../../../detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/query-builder-templates/query-builder-template-examples).

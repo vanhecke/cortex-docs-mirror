@@ -19,7 +19,7 @@ from cortex.dataset import define_dataset, create_dataset_from_dataframe, delete
 from cortex.xql import start_query, get_query_results.
 ```
 
-The created datasets are available for querying in the **Query Builder** and can be used when defining rules. You can view them under **Dataset Management**, and they can be selected for access when creating a user role. Creating and deleting datasets are recorded in the **Management Audit Logs**.
+The created datasets are available for querying in **XQL Search** and can be used when defining rules. You can view them under **Dataset Management**, and they can be selected for access when creating a user role. Creating and deleting datasets are recorded in the **Management Audit Logs**.
 
 To change the schema of a dataset created using the Notebooks API, delete the dataset and create a new dataset with the updated schema.
 
@@ -34,7 +34,7 @@ The functions that are available for creating and editing datasets in Notebooks 
 Creates an XQL dataset based on an existing BQ table.
 
 ```programlisting
-define_dataset(table_name: str, client: Optional[Client] = None)
+define_dataset(table_name: str, client: Optional[Client] = None)
 ```
 
 |           |                                                                                                                                         |

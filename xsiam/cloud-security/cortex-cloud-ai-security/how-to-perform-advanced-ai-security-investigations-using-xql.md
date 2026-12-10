@@ -29,7 +29,7 @@ You can use the following AI-related datasets:
 
 To run queries on your Cloud AI Security datasets:
 
-1. In Cortex Cloud, in the navigation pane on the left, click **Investigation & Response**, then under **Search**, click **Query Builder**.
+1. In Cortex Cloud, in the navigation pane on the left, click **Investigation & Response**, then under **Search**, click **XQL Search**.
 2. Click **XQL**.
 3. You can start typing your query in the box at the top of the screen, or search for existing queries on the **Query Library** tab.
 4. Click **Run**. The results of the query appear on the **Query Results** tab.

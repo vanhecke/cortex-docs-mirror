@@ -73,7 +73,7 @@ Investigate host risk changes in detail.
         To further investigate an issue, click the issue to open the Issue Panel and click Investigate.
     *   **Related CVEs:** Details of the specified CVEs related to the host, correlating device vulnerability with identity risk. This information can help you to access and prioritize security threats on each of the endpoints.
 
-        To further investigate related CVEs, click View In XQL to link to a prefilled query in the Query Builder. Using Cortex Query Language you can create queries to refine your search.
+        To further investigate related CVEs, click View In XQL to link to a prefilled query in XQL Search. Using Cortex Query Language you can create queries to refine your search.
     *   **Mitre Att\&ck Matrix Breakdown:** Detailed visualization of the Mitre Att\&ck tactics and techniques detected on the host. This widget breaks down the attack lifecycle, allowing you to pinpoint exactly which tactics and techniques were employed and identify the progression of the threat.
 
         Click **Open Mitre Triage** to remediate the threat.
@@ -87,10 +87,10 @@ Investigate host risk changes in detail.
     * **Main section**
       *   **Login Attempts:** All login attempts onto this host. Use the widget to identify lateral movement or unauthorized access.
 
-          To further investigate login activity for the host, click View In XQL to link to a prefilled query in the Query Builder. Using Cortex Query Language you can create queries to refine your search. A table showing all user logins occurring onto this specific host, helping to identify lateral movement or unauthorized access
+          To further investigate login activity for the host, click View In XQL to link to a prefilled query in XQL Search. Using Cortex Query Language you can create queries to refine your search. A table showing all user logins occurring onto this specific host, helping to identify lateral movement or unauthorized access
       *   **Authentication Attempts:** Authentication protocols and requests processed by this host during the selected timeframe. You can see authentication. details of the related authentication attempts, and whether the attempts were successful.
 
-          To further investigate authentication attempts by the host, click View In XQL to link to a prefilled query in the Query Builder. Using Cortex Query Language, you can create queries to refine your search.
+          To further investigate authentication attempts by the host, click View In XQL to link to a prefilled query in XQL Search. Using Cortex Query Language, you can create queries to refine your search.
 
 </details>
 

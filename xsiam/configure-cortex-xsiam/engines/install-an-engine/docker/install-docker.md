@@ -18,13 +18,13 @@ Older Docker Engine releases from the past 12 months are also supported. Known c
 
 ### Docker installation by operating system
 
-* [Red Hat](#install-docker-distribution-for-red-hat-on-an-engine-server)
+* [Red Hat](install-docker-distribution-for-red-hat)
 * [Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 * [Amazon Linux](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html#install_docker)
 * [Oracle Linux](https://docs.oracle.com/en/operating-systems/oracle-linux/docker/)
 
 {% hint style="info" %}
-Red Hat Docker deployments need Mirantis Container Runtime (formerly Docker Engine- Enterprise). For Red Hat's Docker distribution, you need Mirantis Container Runtime (formerly Docker Engine - Enterprise) to run specific Docker-dependent integrations and scripts. For more information, see [Install Docker distribution for Red Hat on an engine server](install-docker-distribution-for-red-hat).
+For Red Hat's Docker distribution, you need Mirantis Container Runtime (formerly Docker Engine - Enterprise) to run specific Docker-dependent integrations and scripts. For more information, see [Install Docker distribution for Red Hat on an engine server](install-docker-distribution-for-red-hat).
 
 To use the Mirantis Container Runtime (formerly Docker Engine - Enterprise) follow the [deployment guide](https://docs.mirantis.com/welcome/mcr) for your operating system distribution.
 {% endhint %}

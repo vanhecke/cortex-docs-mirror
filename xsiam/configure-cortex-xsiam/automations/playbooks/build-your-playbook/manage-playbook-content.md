@@ -19,13 +19,13 @@ For more information about content management in Cortex XSIAM, see [Cortex XSIAM
 You can save versions of a playbook as you are developing it. When you save a version of a playbook, add a meaningful comment so that you will be able to recognize the changes you made in that version at a later time. The version is saved with the name of the playbook, your commit message, an indication of what the change was (modify, insert), the date the playbook was saved, and the name of the author who last saved it. If necessary, you can access the playbook’s version history and revert your playbook to a previous version.
 
 1. In a playbook, after making changes, click the list next to Save Playbook and then click Save version for current Playbook.\
-   ![playbook-save.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/VQCEM99yYJ~jnaITRil6Hg-5CAbsl8idaK8R43ZLhoTOw/content?v=9908dba66ff3ecde\&Ft-Calling-App=ft/turnkey-portal)
+   ![playbook-save.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-121ea3869493864fe29c0e6ccbca4ba097777091%2F0ce321c5a012cdb097032e3874f42a8859fb7f700bd452c1998973c4f738c394.png?alt=media)
 2. Enter a description of the change that was made to the current version.
 3. Click Update Playbook.
 4. To access a version of a playbook:
    1.  Click the icon next to New Playbook. The tooltip displays Version history for all Playbooks.
 
-       ![playbook-version.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/n2ZpuTU_asR132gydu0r1g-5CAbsl8idaK8R43ZLhoTOw/content?v=598c311e4ddfcc06\&Ft-Calling-App=ft/turnkey-portal)
+       ![playbook-version.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-17b467031e6dfd4b40dd3aa714b7542f56a992e4%2Fc629cce2022d83128660a45a978345a2e0218141c3ad679001277a1097cbb22e.png?alt=media)
    2. Search for the required playbook. The description that was entered when the version was saved should help you locate the version you now require.
    3. Click Restore to restore the required version of the playbook.
 

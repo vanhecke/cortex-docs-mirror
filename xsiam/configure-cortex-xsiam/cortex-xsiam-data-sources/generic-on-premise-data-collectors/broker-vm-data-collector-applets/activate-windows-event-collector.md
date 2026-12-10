@@ -92,11 +92,11 @@ You must install the WEF certificate on every Windows Server, whether DC or not,
 6. Right-click the certificate and navigate to **All tasks** → **Manage Private Keys**.
 7. In the **Permissions** window, select **Add** and in the **Enter the object name** section, enter **`NETWORK SERVICE`**, and then click **Check Names** to verify the object name. The object name is displayed with an underline when valid. and then click **OK**.
 
-<figure><img src="https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/71vaKGu4o6DHJQZwBW7ntA-5CAbsl8idaK8R43ZLhoTOw/content?v=141acfed476fcf1b&#x26;Ft-Calling-App=ft/turnkey-portal" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-9fe157689f616cb9e97bb1907489e4b6ed7a95fe%2F3a138fd67dbfc3d7550fcc4433e914142f2a9f5ac9120357eed3f9fb1653d30e.png?alt=media" alt=""><figcaption></figcaption></figure>
 
 8. Click **OK**, verify the **Group or user names** that are displayed, and then click **Apply Permissions for private keys**.
 
-![verify-permissions.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/YbGRZDWrzPpY3w5zqaJKgg-5CAbsl8idaK8R43ZLhoTOw/content?v=2a9899c244fce1c9\&Ft-Calling-App=ft/turnkey-portal)
+![verify-permissions.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-3f49f0bb5d3de934ea1b90952268c9e4f014c7fb%2F45e23f2c247728fea6e0c3520a1062beff1646539b11195a910e2cda573e872f.png?alt=media)
 
 ### Task 4. Add the Network Service account to the domain controller Event Log Readers group
 
@@ -152,7 +152,7 @@ You must install the WEF certificate on every Windows Server, whether DC or not,
 3. In the **New GPO** window, enter your group policy **Name**: as **Windows Event Forwarding**, and click **OK**.
 4.  Navigate to **Domains** → your domain name → **Group Policy Objects** → **Windows Event Forwarding**, right-click and select **Edit**.
 
-    ![group-policy-management.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/7VoVcp8rtrQ216Y5pPMdzw-5CAbsl8idaK8R43ZLhoTOw/content?v=888bd3d3d51f301f\&Ft-Calling-App=ft/turnkey-portal)
+    ![group-policy-management.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-446b1f4953d674bccd54ff7248e4677befe9b933%2F0ad5ba5cf96364c6c3fb15ee2af61702956d459921e1f1fd7e1025311bebc557.png?alt=media)
 5. In the **Group Policy Management Editor**:
    * Set the Windows Remote Management Service for automatic startup.
      1. Select **Computer Configuration** → **Policies** → **Windows Settings** → **Security Settings** → **System Services**, and in the view panel locate and double-click **Windows Remote Management (WS-Management)**.
@@ -173,7 +173,7 @@ You must install the WEF certificate on every Windows Server, whether DC or not,
 
     Navigate to **Computer Configuration** → **Policies** → **Administrative Templates: Policy definitions** → **Windows Components** → **Event Forwarding**, right-click **Configure target Subscription Manager** and select **Edit**.
 
-    ![target-subscription-manager.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/kKhpS4bCErDE4LObGKnX0w-5CAbsl8idaK8R43ZLhoTOw/content?v=fa163dd36f71564a\&Ft-Calling-App=ft/turnkey-portal)<br>
+    ![target-subscription-manager.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-c8f2ab069af7f47e3dbd583200cd2abc375355f8%2Fe8b315f4aca50dfbc5589eeae0f62978df6f8239e3920d67882dd40f07123ec7.png?alt=media)<br>
 
     In the **Configure target Subscription Manager** window, perform the following:
 
@@ -184,7 +184,7 @@ You must install the WEF certificate on every Windows Server, whether DC or not,
 
     Select **Computer Configuration** → **Preferences** → **Control Panel Settings** → **Local Users and Groups**, right-click and select **New** → **Local Group**.
 
-    ![event-log-readers.png](https://paloaltonetworks.fluidtopics.net/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/CTxRtqyW6sGQYQwidqYAXw-5CAbsl8idaK8R43ZLhoTOw/content?v=3957ccd3c535faa4\&Ft-Calling-App=ft/turnkey-portal)\
+    ![event-log-readers.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-a0b1bdefe9b85ed177441f351ed5cc4e57624954%2F1e80ada580aeca2c437911a5c8a9948cc13553e94cb48cc40d24b84ec7c9d096.png?alt=media)\
     \
     In the **New Local Group Properties** window:
 

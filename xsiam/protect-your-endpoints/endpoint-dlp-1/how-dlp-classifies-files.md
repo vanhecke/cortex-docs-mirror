@@ -18,7 +18,7 @@ For the file types that DLP classifies on Windows and macOS, see [Windows/macOS 
 
 #### How DLP identifies the file type
 
-On endpoints running Cortex agent 9.4 and later, DLP identifies a file by its content instead of its file extension. Renaming a file doesn't get the file past your rules. For example, if a user renames `report.pdf` to `report.log`, DLP still identifies the file as a PDF, scans the sensitive data inside, and applies the matching data-in-motion rule.
+On endpoints running Cortex XDR agent 9.4 and later, DLP identifies a file by its content instead of its file extension. Renaming a file doesn't get the file past your rules. For example, if a user renames `report.pdf` to `report.log`, DLP still identifies the file as a PDF, scans the sensitive data inside, and applies the matching data-in-motion rule.
 
 DLP identifies text-based files, such as CSV, source code, and plain text files, by their file extension. On Windows, DLP also uses the file extension when a file is saved to USB, or when an application opens a file that DLP hasn't classified yet.
 
@@ -26,7 +26,7 @@ When a DLP issue involves a classified file, the issue card shows the detected f
 
 #### How DLP inspects archives
 
-On endpoints running Cortex agent 9.3 and later, DLP opens archives, including compressed archives, and classifies each supported file inside them. This includes files in folders and in archives nested inside the archive.
+On endpoints running Cortex XDR agent 9.3 and later, DLP opens archives, including compressed archives, and classifies each supported file inside them. This includes files in folders and in archives nested inside the archive.
 
 DLP enforces the result on the archive as a whole. If any file inside the archive matches a data profile in a data-in-motion rule, DLP applies the rule action (**Block**, **Report**, or **Allow**) to the entire archive. DLP doesn't block or allow individual files inside the archive.
 

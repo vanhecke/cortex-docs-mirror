@@ -48,7 +48,7 @@ The macro resolution process follows these steps:
 * A macro definition **cannot** begin with a `dataset` or `datamodel` statement. Macros are code fragments, not complete queries.
 * There's no syntax validation for macros, so be careful when you build them.
 * Macros are available in one-time queries, scheduled queries, widgets, dashboards, reports, and scheduled correlations.
-* The Query History, Active Queries and Scheduled Queries views display the original query text with `call_macro` statements. The Query Builder displays the fully expanded (substituted) query.
+* The Query History, Active Queries and Scheduled Queries views display the original query text with `call_macro` statements. XQL Search displays the fully expanded (substituted) query.
 * You can use APIs to run a query that includes a macro, which will be expanded in runtime.
 
 ## Macros vs. saved queries
@@ -65,7 +65,7 @@ The macro resolution process follows these steps:
 
 ## Macro display in different views
 
-<table><thead><tr><th width="192">View</th><th>Display behavior</th></tr></thead><tbody><tr><td>Query Builder Editor</td><td>Hover over a <code>call_macro</code> statement to see the macro definition in an inline overlay. Click to expand and replace the macro call with the literal code (undo supported).</td></tr><tr><td>Query History</td><td>Shows the fully expanded query that was executed (all macros substituted).</td></tr><tr><td>Active Queries</td><td>Shows the original query text with <code>call_macro</code> statements (pre-substitution).</td></tr><tr><td>Scheduled Queries</td><td>Shows the original query text with <code>call_macro</code> statements (pre-substitution).</td></tr></tbody></table>
+<table><thead><tr><th width="192">View</th><th>Display behavior</th></tr></thead><tbody><tr><td>XQL Search editor</td><td>Hover over a <code>call_macro</code> statement to see the macro definition in an inline overlay. Click to expand and replace the macro call with the literal code (undo supported).</td></tr><tr><td>Query History</td><td>Shows the fully expanded query that was executed (all macros substituted).</td></tr><tr><td>Active Queries</td><td>Shows the original query text with <code>call_macro</code> statements (pre-substitution).</td></tr><tr><td>Scheduled Queries</td><td>Shows the original query text with <code>call_macro</code> statements (pre-substitution).</td></tr></tbody></table>
 
 ## Examples
 

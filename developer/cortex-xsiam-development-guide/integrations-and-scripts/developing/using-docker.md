@@ -24,8 +24,8 @@ If an integration or script does not use `demisto/python` or `demisto/python3`, 
 
 ```yaml
 commonfields:
-  id: MyIntegration
-  version: -1
+  id: MyIntegration
+  version: -1
 name: MyIntegration
 display: MyIntegration
 script:

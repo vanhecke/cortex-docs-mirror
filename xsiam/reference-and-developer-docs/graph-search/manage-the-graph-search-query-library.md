@@ -7,18 +7,14 @@ tags:
 # Manage the Graph Search Query Library
 
 {% hint style="info" %}
-### Notice
-
-This feature is included with a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM license that has the Cloud Posture Security or Cloud Runtime Security add-on.
-{% endhint %}
-
-{% hint style="warning" %}
-### Prerequisite
+Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 
 Graph Search requires **View** or **View/Edit** RBAC permissions for **Graph Search** under **Investigation & Response** → **Search**.
 {% endhint %}
 
-Cortex XSIAM provides as part of Graph Search a Query Library for saving and managing your own queries, queries shared with you, and built-in Graph Search queries provided by Palo Alto Networks to help illustrate how to build meaningful Graph Search queries on your data. When creating a query in Graph Search or managing your Graph Search queries from the Query Center, you can save queries to your personal query library as part of the Query Library. You can also decide whether the Graph Search query is shared with others (on the same tenant) in their Query Library or unshare it, so it is only visible to you. You can also view the Graph Search queries that are shared by others (on the same tenant) in your Query Library.
+Cortex XSIAM provides as part of Graph Search a Query Library for saving and managing your own queries, queries shared with you, and built-in Graph Search queries provided by Palo Alto Networks to help illustrate how to build meaningful Graph Search queries on your data. When creating a query in Graph Search or managing your Graph Search queries from the Query Center, you can save queries to your personal query library as part of the Query Library.
+
+You can also choose whether the Graph Search query is shared with others (on the same tenant) in their Query Library or unshare it, so it is only visible to you. You can also view the Graph Search queries that are shared by others (on the same tenant) in your Query Library.
 
 <details>
 
@@ -53,13 +49,13 @@ Graph Search queries can be added to the Query Library in multiple ways.
 
     You can do this in following ways:
 
-    * **From Graph Search in the Query Builder**
-      1. Select **Investigation & Response** → **Search** → **Query Builder** → **Graph Search**.
+    * **From Graph Search in XQL Search**
+      1. Select **Investigation & Response** → **Search** → **XQL Search**, and then click **Graph Search**.
       2. From inside the Graph Search query interface at the top of the **Graph Search** page, click **Select** to open the entity picker dialog box, and define the parameters of your query.
       3. Click **Search** to run your query and view the query results.
       4. Click **Save Query**.
     * **From Graph Search in the My Recents table of the Query Library**
-      1. Select **Investigation & Response** → **Search** → **Query Builder** → **Graph Search**.
+      1. Select **Investigation & Response** → **Search** → **XQL Search**, and then click **Graph Search**.
       2. Click **Query Library**.
       3. Toggle to **My Recents** to open your recent queries.
       4. Right-click anywhere in the Graph Search query row, and select **Save query to library**.

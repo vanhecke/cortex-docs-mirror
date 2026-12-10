@@ -7,20 +7,14 @@ tags:
 # Get started with Graph Search queries
 
 {% hint style="info" %}
-### Notice
-
-This feature is included with a Cortex XSIAM Premium license. It is also included with any other Cortex XSIAM license that has the Cloud Posture Security or Cloud Runtime Security add-on.
-{% endhint %}
-
-{% hint style="warning" %}
-### Prerequisite
+Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 
 Graph Search requires **View** or **View/Edit** RBAC permissions for **Graph Search** under **Investigation & Response** → **Search**.
 {% endhint %}
 
 Before you start to search assets and findings by their relationships by building Graph Search queries, consider the following:
 
-* **Understand your assets and findings data**: Graph Search queries are based on the current data that has been collected for assets and findings from the data sources configured and then sent to the Unified Asset Inventory (UAI), which is displayed in the **All Assets** page (**Inventory** → **Assets** → **All Assets**). The built-in query interface enables you to filter the parameter values by selecting the relevant data from your assets and findings. Ensure to familiarize yourself with this data to build your queries.
+* **Understand your assets and findings data**: Graph Search queries are based on the current data that has been collected for assets and findings from the data sources configured and then sent to the Unified Asset Inventory (UAI), which is displayed on the **All Assets** page (**Inventory** → **Assets** → **All Assets**). The built-in query interface enables you to filter the parameter values by selecting the relevant data from your assets and findings. Ensure you familiarize yourself with this data to build your queries.
   * For more information on assets, see [All assets](../../detect-investigate-and-respond-to-threats/asset-management/all-assets).
   * For more information on findings, see [Findings and events](../../detect-investigate-and-respond-to-threats/investigation-and-response/case-concepts/issues-findings-and-events).
 * **Learn more about the query structure using the built-in interface**: Although the Graph Search queries are built using a built-in interface, you should understand the query structure to ensure that you build the queries correctly. For more information, see [How to build Graph Search queries?](how-to-build-graph-search-queries).

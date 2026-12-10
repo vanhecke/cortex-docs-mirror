@@ -8,7 +8,7 @@ tags:
 
 You can use the Query Builder templates to create effective queries without using the Cortex Query Language (XQL).
 
-From the Query Builder, you can select the following templates:
+From XQL Search, you can select the following templates:
 
 * **Basic**: Search by IP address, host name, user name, and domain.
 * **Free text**: Search for a free text string.

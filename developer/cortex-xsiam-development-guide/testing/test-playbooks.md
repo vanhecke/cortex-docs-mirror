@@ -132,7 +132,7 @@ To associate integrations with a test playbook, we create or update a `conf.json
 
 The following is an example of a `conf.json` entry for an integration.:
 
-```json
+```
         {
             "integrations": "Forcepoint",
             "playbookID": "Forcepoint_Test",

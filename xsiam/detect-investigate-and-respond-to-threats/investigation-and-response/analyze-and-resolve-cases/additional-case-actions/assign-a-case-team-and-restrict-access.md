@@ -73,7 +73,7 @@ You can also run this process using these alternative methods:
 
 <summary>setCase arguments</summary>
 
-For more detailed information about using these arguments, see [setCase](broken-reference).
+For more detailed information about using these arguments, see [setCase](https://app.gitbook.com/s/BRTpZOj0R6io0DhO3abn/cortex-commands-guide/case-commands#setcase).
 
 | `case_team_operation`    | Add, replace, or remove team members                                                                                                                                                                                                                                                                                                                                                     |
 | ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

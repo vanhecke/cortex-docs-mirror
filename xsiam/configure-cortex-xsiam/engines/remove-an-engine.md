@@ -8,10 +8,38 @@ tags:
 
 You can remove an engine when it is no longer needed.
 
-*   Run one of the following commands according to your operating system:
+Run the commands for the way you installed the engine.
 
-    | Installation | Command                                                                                                                                                                    |
-    | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | RPM          | Get the full package: `rpm -qa`                                                                                                                                            |
-    | DEB          | <p>Get the full package: <code>dpkg-query -W -f='${Package}' d1_*</code></p><p>Remove the package: <code>dpkg --purge </code><em><code>&#x3C;package name></code></em></p> |
-    | SH           | Remove an Engine: ` sudo`` `` `_`<engine-file-path>`_` `` ``-- -purge `                                                                                                    |
+## RPM
+
+1.  Find the full package name:
+
+    ```bash
+    rpm -qa | grep d1
+    ```
+2.  Remove the package:
+
+    ```bash
+    sudo rpm -e <package_name>
+    ```
+
+## DEB
+
+1.  Find the full package name:
+
+    ```bash
+    dpkg-query -W -f='${Package}\n' 'd1_*'
+    ```
+2.  Remove the package:
+
+    ```bash
+    sudo dpkg --purge <package_name>
+    ```
+
+## Shell script (SH)
+
+Run the original installer script with the purge flag:
+
+```bash
+sudo <engine_file_path> -- -purge
+```

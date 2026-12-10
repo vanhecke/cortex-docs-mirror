@@ -20,39 +20,42 @@ Create a new directory named `Packs/MyVendorMyProduct/ModelingRules/MyVendorMyPr
 *   `MyVendorMyProduct_1_3.yml`: This file contains additional metadata about the data model. The file has the following structure:
 
     ```yml
-    fromversion: 4.0.0  
+    fromversion: 4.0.0  
     id: MyVendorMyProduct
     name: MyVendorMyProduct Modeling Rules
-    rules: ''  
-    schema: ''  
+    rules: ''  
+    schema: ''  
     tags: MyVendor,MyProduct
     ```
 *   `MyVendorMyProduct_1_3_schema.json`: This file contains the fields that came directly from the raw response and were used in the development of the XDM rules. The file has the following structure:
 
     ```json
     {
-        "MyVendor_MyProduct_raw": {
-          "field_1": {
-            "type": "string|int|datetime",
-            "is_array": true|false // Specify whether the field is an array/list of types.      
-          },
-          "field_2": {
-            "type": "string|int",
-            "is_array": true|false
-          }
+      "MyVendor_MyProduct_raw": {
+        "field_1": {
+          "type": "string",
+          "is_array": false
+        },
+        "field_2": {
+          "type": "int",
+          "is_array": false
+        }
+      }
     }
     ```
+
+    For each field, set `type` to `string`, `int`, or `datetime`. Set `is_array` to `true` if the field is an array (list) of values of that type, or to `false` if it holds a single value.
 
     If the raw response is not a JSON-formatted string, the schema has only a `_raw_log` attribute, for example:
 
     ```json
     {
-      "MyVendor_MyProduct_raw": {
-        "_raw_log": {
-          "type": "string",
-          "is_array": false
-        }
-      }
+      "MyVendor_MyProduct_raw": {
+        "_raw_log": {
+          "type": "string",
+          "is_array": false
+        }
+      }
     }
     ```
 
@@ -62,7 +65,7 @@ The next step is to map the data set of raw events to relevant data model rules.
 
 The data model definition begins with:
 
-```json
+```xql
 [MODEL: dataset="MyVendor_MyProduct_raw"]
 ```
 
@@ -73,31 +76,31 @@ Under the data model definition, write a query that maps the fields in the raw e
 For example, the following events are sent to Cortex XSIAM and are currently in the dataset `MyVendor_MyProduct_raw`:
 
 ```json
-[  
-  {
-    "id": "1234",    
-    "message": "New user added 'root2'",    
-    "type": "audit",    
-    "op": "add",    
-    "result": "success",    
-    "host_info": {      
-      "host": "prod-01",      
-      "os": "Windows"    
-    },    
-    "created": "1676764803"  
-   },  
-   {    
-    "id": "1235",    
-    "message": "User 'root2' delete failed, permission denied",    
-    "type": "audit",    
-    "op": "delete",    
-    "result": "failed",    
-    "host_info": {      
-      "host": "prod-01",      
-      "os": "Windows"    
-    },    
-    "created": "1676764823"  
-    }
+[  
+  {
+    "id": "1234",    
+    "message": "New user added 'root2'",    
+    "type": "audit",    
+    "op": "add",    
+    "result": "success",    
+    "host_info": {      
+      "host": "prod-01",      
+      "os": "Windows"    
+    },    
+    "created": "1676764803"  
+   },  
+   {    
+    "id": "1235",    
+    "message": "User 'root2' delete failed, permission denied",    
+    "type": "audit",    
+    "op": "delete",    
+    "result": "failed",    
+    "host_info": {      
+      "host": "prod-01",      
+      "os": "Windows"    
+    },    
+    "created": "1676764823"  
+    }
 ]
 ```
 
@@ -105,29 +108,29 @@ Map each one of the JSON keys to XDM system fields. To find the relevant XDM sys
 
 For example, the data model rules would be defined as below:
 
-```json
+```xql
 [MODEL: dataset="MyVendor_MyProduct_raw"]
-ALTER  
-  xdm.event.id = id,  
-  xdm.event.description = message,  
-  xdm.event.type = type,  
-  xdm.event.operation = if(
-    op = "add", XDM_CONST.OPERATION_TYPE_CREATE,    
-    op = "delete", XDM_CONST.OPERATION_TYPE_MODIFY,    
-    op = "login", XDM_CONST.OPERATION_TYPE_LOGIN,    
-    op = null, null, to_string(op)  
-  ),  
-  xdm.event.outcome = if(    
-    result = "success", XDM_CONST.OUTCOME_SUCCESS,    
-    result = "failed", XDM_CONST.OUTCOME_FAILED,    
-    result = null, null, to_string(result)  
-  ),  
-  xdm.event.is_completed = if(result != pending),  
-  xdm.source.hostname = json_extract_scalar(host_info, "$.host"),  
-  xdm.source.os_family = if(    
-    json_extract_scalar(host_info, "$.os") = "Windows", XDM_CONST.OS_FAMILY_WINDOWS,
-    json_extract_scalar(host_info, "$.os") = null, null, to_string(json_extract_scalar(host_info, "$.os"))
-  )
+ALTER  
+  xdm.event.id = id,  
+  xdm.event.description = message,  
+  xdm.event.type = type,  
+  xdm.event.operation = if(
+    op = "add", XDM_CONST.OPERATION_TYPE_CREATE,    
+    op = "delete", XDM_CONST.OPERATION_TYPE_MODIFY,    
+    op = "login", XDM_CONST.OPERATION_TYPE_LOGIN,    
+    op = null, null, to_string(op)  
+  ),  
+  xdm.event.outcome = if(    
+    result = "success", XDM_CONST.OUTCOME_SUCCESS,    
+    result = "failed", XDM_CONST.OUTCOME_FAILED,    
+    result = null, null, to_string(result)  
+  ),  
+  xdm.event.is_completed = if(result != pending),  
+  xdm.source.hostname = json_extract_scalar(host_info, "$.host"),  
+  xdm.source.os_family = if(    
+    json_extract_scalar(host_info, "$.os") = "Windows", XDM_CONST.OS_FAMILY_WINDOWS,
+    json_extract_scalar(host_info, "$.os") = null, null, to_string(json_extract_scalar(host_info, "$.os"))
+  )
 ```
 
 {% hint style="info" %}

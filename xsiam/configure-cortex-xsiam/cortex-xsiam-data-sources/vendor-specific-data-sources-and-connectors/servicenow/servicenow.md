@@ -95,7 +95,7 @@ Create a scope that limits Cortex XSIAM's access to only CMDB tables.
 
 #### **Task 4. Configure egress in Cortex Gateway**
 
-An Account Admin or Instance Administrator must configure egress settings in the Cortex Gateway to allow communication with your ServiceNow domain URL. For more information, see[ Egress Configurations](https://docs-cortex.paloaltonetworks.com/r/Cortex/Cortex-Gateway-Administrator-Guide/Egress-configurations).
+An Account Admin or Instance Administrator must configure egress settings in the Cortex Gateway to allow communication with your ServiceNow domain URL. For more information, see[ Egress Configurations](https://app.gitbook.com/s/SqEFcjERpi4JSgB9LjVw/egress-configurations).
 
 1. Log in to the Cortex Gateway with Account Admin or Instance Administrator permissions and click **Permission Management**.
 2. From the side menu, select **Egress Configurations**.

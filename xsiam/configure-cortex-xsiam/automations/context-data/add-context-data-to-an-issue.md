@@ -36,7 +36,7 @@ In the JSON file, add `Set` to the `demisto.executeCommand` key.
 The following example adds the key and value `hello:world` to the issue context data.
 
 ```json
-demisto.executeCommand("Set", {"key":"hello", "value":"world"})
+demisto.executeCommand("Set", {"key":"hello", "value":"world"})
 ```
 
 </details>
@@ -52,12 +52,12 @@ Example
 An issue's context data contains the following values:
 
 ```json
-{   
+{   
    "Account":
-    {
-      "firstName": "Bob",
-      "lastName": "Jones",
-    }
+    {
+      "firstName": "Bob",
+      "lastName": "Jones"
+    }
 }
 ```
 
@@ -68,13 +68,13 @@ For an automation, you need to use the full name value. You can use the `Set` sc
 Result:
 
 ```json
-{   
+{   
    "Account":
-    {
-      "firstName": "Bob",
-      "fullName": "Bob Jones"
-      "lastName": "Jones",
-    }
+    {
+      "firstName": "Bob",
+      "fullName": "Bob Jones",
+      "lastName": "Jones"
+    }
 }
 ```
 

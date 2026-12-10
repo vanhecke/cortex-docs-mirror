@@ -48,18 +48,18 @@ For example, if changes are detected in the Cortex XDR pack for the items `Incid
 ```programlisting
 #### Incident Fields
 ##### XDR Alerts
-  - %%UPDATE_RN%%
+  - %%UPDATE_RN%%
 
 #### Integrations
 ##### Cortex XDR - IR
-  - %%UPDATE_RN%%
+  - %%UPDATE_RN%%
 
 #### Playbooks
 ##### Cortex XDR - Isolate Endpoints
-  - %%UPDATE_RN%%
+  - %%UPDATE_RN%%
 
 ##### Cortex XDR - Port Scan
-  - %%UPDATE_RN%%
+  - %%UPDATE_RN%%
 ```
 
 ### Use Markdown formatting in release notes
@@ -78,8 +78,8 @@ For single-line RNs with a nested list, follow this format:
 #### Integrations
 ##### Cortex XDR - IR
 Release note here.
-  - List item 1
-  - List item 2
+  - List item 1
+  - List item 2
 ```
 
 For multiline RNs, follow this format:
@@ -87,9 +87,9 @@ For multiline RNs, follow this format:
 ```md
 #### Integrations
 ##### Cortex XDR - IR
-  - Release note 1 here.
-  - Release note 2 here.
-  - Release note 2 here.
+  - Release note 1 here.
+  - Release note 2 here.
+  - Release note 2 here.
 ```
 
 For multiline RNs with nested content, follow this format:
@@ -97,13 +97,13 @@ For multiline RNs with nested content, follow this format:
 ```markdown
 #### Integrations
 ##### Cortex XDR - IR
-  - Release note 1 here.
-    - List item 1
-    - List item 2
-  - Release note 2 here.
-    - List item 1
-    - List item 2
-  - Release note 2 here.
+  - Release note 1 here.
+    - List item 1
+    - List item 2
+  - Release note 2 here.
+    - List item 1
+    - List item 2
+  - Release note 2 here.
 ```
 
 ### Write effective content pack release notes
@@ -153,17 +153,17 @@ Log the following in the corresponding release notes file:
 
 ````markdown
 ```programlisting
-- **MISP V2**  
+- **MISP V2**  
 You can now filter an event by attribute data fields.
 
-- **WhatIsMyBrowser**  
+- **WhatIsMyBrowser**  
 Added support for the *extend-context* argument in the ***ua-parse*** command.
 
-- **Microsoft Graph Mail**   
+- **Microsoft Graph Mail**   
 Added 3 commands:
-    - ***msgraph-mail-list-folders***
-    - ***msgraph-mail-list-child-folders***
-    - ***msgraph-mail-create-folder***
+    - ***msgraph-mail-list-folders***
+    - ***msgraph-mail-list-child-folders***
+    - ***msgraph-mail-create-folder***
 ```
 ````
 
@@ -171,17 +171,17 @@ Added 3 commands:
 
 ````markdown
 ```programlisting
-- **Slack v2**  
-    - Fixed an issue where mirrored investigations contained mismatched user names.
-    - Added the **reporter** and **reporter email** labels to incidents that are created by direct messages.
+- **Slack v2**  
+    - Fixed an issue where mirrored investigations contained mismatched user names.
+    - Added the **reporter** and **reporter email** labels to incidents that are created by direct messages.
 
-- **CrowdStrike Falcon**  
+- **CrowdStrike Falcon**  
 Fixed an issue with ***fetch incidents***, which caused incident duplication.
 
-- **IBM QRadar**  
+- **IBM QRadar**  
 Fixed an issue in which the ***qradar-delete-reference-set-value*** command failed to delete reference sets with the "\" character in their names.
 
-- **GitHub**  
+- **GitHub**  
 Improved implementation of the default value for the *fetch_time* parameter.
 ```
 ````
@@ -214,7 +214,7 @@ However, you may encounter a scenario where certain changes are not necessary to
 <!--
 #### Integrations
 ##### Cortex XDR - IR
-  - Renamed an item. Not necessary to document in release notes.
+  - Renamed an item. Not necessary to document in release notes.
 -->
 ```
 

@@ -93,7 +93,7 @@ You can create different types of conditional tasks.
   * Subject of the email: The message subject that displays to message recipients. You can write the survey question in the subject field or in the message body field.
   * Message body: The text that displays in the body of the message. This field is optional, but if you don't write the survey question in the subject field, include it in the message body. This is a long-text field.
   * Reply options: Reply options are sent via the selected channels as options for an answer.
-  * Require users to authenticate: Enable this option to have your SAML or AD authenticate the recipient before allowing them to answer. You must first set up an authentication integration instance and check Use this instance for external users authentication only in the integration instance settings.
+  * Require users to authenticate: Enable this option to have your SAML or AD authenticate the recipient before allowing them to answer. You must first set up an authentication integration instance and check **Use this instance for external users authentication only** in the integration instance settings.
 * Timing: Includes the following fields.
   * Retry interval (minutes): Determines the wait time between each execution of a command. For example, the frequency (in minutes) that a message and survey are resent to recipients before the response is received.
   * Number of retries: Determines how many times a command attempts to run before generating an error. For example, the maximum number of times a message is sent. If a reply is received, no additional retry messages will be sent.

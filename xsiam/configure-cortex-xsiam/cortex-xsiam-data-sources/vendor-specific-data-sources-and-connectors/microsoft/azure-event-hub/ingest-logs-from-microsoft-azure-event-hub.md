@@ -19,7 +19,7 @@ Enhanced cloud protection provides:
 * Cloud-tailored investigations
 
 {% hint style="warning" %}
-**Warning**
+**Important**
 
 * Misconfiguration of Event Hub resources could cause ingestion delays.
 * In an existing Event Hub integration, do not change the mapping to a different Event Hub.
@@ -49,6 +49,7 @@ Ensure that you do the following tasks before you begin configuring data collect
 * Create an Azure Event Hub. We recommend using a dedicated Azure Event Hub for this Cortex XSIAM integration. For more information, see [Quickstart: Create an event hub using Azure portal](https://docs.microsoft.com/en-us/azure/event-hubs/event-hubs-create).
 * Each partition can support a throughput of up to 1 MB/s.
 * Ensure the format for the logs you want collected from the Azure Event Hub is either JSON or raw.
+* For production environments, we recommend configuring your Azure Event Hub for redundancy and high availability, following Microsoft best practices. For more information, see [Reliability in Azure Event Hubs](https://learn.microsoft.com/en-us/azure/reliability/reliability-event-hubs?source=recommendations).
 {% endhint %}
 
 ### Configure the Azure Event Hub collection in Cortex XSIAM

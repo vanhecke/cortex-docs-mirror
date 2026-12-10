@@ -14,10 +14,10 @@ A use case for modifying the engine configuration is if you want to generate eng
 
 1.  On the machine on which you installed the engine, navigate to the `d1.conf` file:
 
-    | Installation Type | Location                                                                                                                                                                                                              |
-    | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-    | RPM, DEB, Shell   | <p><code>/usr/local/demisto</code></p><p>If using multiple engines, the location is <code>/usr/local/demisto/</code><em><code>name of the engine></code></em>. For example, <code>/usr/local/demisto/d1_e1</code></p> |
-    | ZIP               | Same folder as the binary.                                                                                                                                                                                            |
+    | Installation Type | Location                                                                                                                                                                                                                    |
+    | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+    | RPM, DEB, Shell   | <p><code>/usr/local/demisto</code></p><p>If using multiple engines, the location is <code>/usr/local/demisto/</code><em><code>&#x3C;name of the engine></code></em>. For example, <code>/usr/local/demisto/d1_e1</code></p> |
+    | ZIP               | Same folder as the binary.                                                                                                                                                                                                  |
 2.  Modify the file as required. See [Common properties when editing an engine configuration](configure-engines).
 
     You can also [configure the engine to use a web proxy](https://app.gitbook.com/s/TagezMGwqCDhCuxV7351/configure-cortex-xsoar/engines/configure-engines/configure-the-engine-to-use-a-web-proxy).

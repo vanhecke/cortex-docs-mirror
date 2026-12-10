@@ -16,7 +16,7 @@ This example uses the Identity template, but you can apply it to any of the temp
 
 ### Query 1: Search for information about all users
 
-1. Select Investigation & Response → Search → Query Builder.
+1. Select Investigation & Response → Search → XQL Search.
 2. Select the Identity template.
 3.  Specify USER = \* and do not select Empty values.
 
@@ -57,7 +57,7 @@ Review the Results page and continue to refine your search by using this method.
 
 ### Query 1: Search for network information in the United States
 
-1. Select Investigation & Response → Search → Query Builder.
+1. Select Investigation & Response → Search → XQL Search.
 2. Select the Network template.
 3.  Specify COUNTRY = United States and do not select Empty values.
 
@@ -89,7 +89,7 @@ To investigate further, we could run another query, or in this case, investigate
 
 **Goal**: Search for information about IP address 175.18.7.29 in the last 24 hours.
 
-1. Select Investigation & Response → Search → Query Builder.
+1. Select Investigation & Response → Search → XQL Search.
 2. Select the Free text template.
 3. Specify Text Contains = 175.18.7.29.
 4. Specify TIME → Last 24H.

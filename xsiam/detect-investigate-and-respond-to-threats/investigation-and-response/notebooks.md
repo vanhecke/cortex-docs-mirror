@@ -60,7 +60,7 @@ The Instance Administrator role has these permissions by default.
 
     This API key is used by the underlying service (the Notebooks container environment) to communicate with Cortex XSIAM's APIs to retrieve data using XQL queries. The **App Service Account** role is generally designed for API consumption by applications or integrations. Its default permissions allow it to view and triage cases/issues and support public APIs relevant for apps. The **App Service Account** role relies on default unrestricted access.
 
-    The Notebook functions via an API key assigned to this role. If the role tied to that key is missing the dataset permission, the code will fail with an authorization error, even if an analyst can run the same query in the Query Builder. If so, you should do the following:
+    The Notebook functions via an API key assigned to this role. If the role tied to that key is missing the dataset permission, the code will fail with an authorization error, even if an analyst can run the same query in XQL Search. If so, you should do the following:
 
     1. Duplicate the **App Service Account** role and add the new dataset permissions.
     2. Update the API key with the new role.

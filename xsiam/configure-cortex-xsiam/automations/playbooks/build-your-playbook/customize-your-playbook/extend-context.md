@@ -49,7 +49,7 @@ For more information, see [Cortex XSOAR Transform Language (DT)](https://xsoar.p
 
     The following image shows the result of the **`!IPReuptation ip=20.8.1.5 raw-response=true`** command.
 
-    [![extend-context-pb.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/cvZeKEnFBUtEoFpT3l3_Xg-5CAbsl8idaK8R43ZLhoTOw/content?v=a361064acfd013db\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/cvZeKEnFBUtEoFpT3l3_Xg-5CAbsl8idaK8R43ZLhoTOw)
+    ![extend-context-pb.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-6eeff2d5fdaf4e1cc3b9e966829e64db1831ef4a%2Fcaae6a2dc48073954f4238378c98b38adb7ea303697b3d5cfce6c5d59f0c80c9.png?alt=media)
 
     To include more than one field, separate the fields with a double colon. For example: **`attributes=displayName::manager=attributes.manager`**
 3.  To output only the values for Extend context and ignore the standard output for the command, select the Ignore Outputs checkbox.
