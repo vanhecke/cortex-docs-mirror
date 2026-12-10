@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-09",
+  "source": "analytics",
+  "sha": "21e3dcae5030a1d1e55538173d7a89f42f14f643",
+  "headline": "Twelfth quiet day since the 22 November batch, and the first export since 3 December",
+  "summary_md": "- **No detector changed.** The export touched no file under `analytics/` — nothing added, withdrawn or edited.\n- The run marker still reads **1,363 detectors**, the figure it has held since 22 November.\n- Twelfth reported quiet day; **22 November** remains the last day any rule moved, when 19 rules were added and 54 edited.\n- The marker jumped from **3 December straight to 9 December**, so 4–8 December are days the export never ran rather than quiet days.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
