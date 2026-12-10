@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "sha": "45d85b04b778d8f04e542b8c19adcfc8dff9f91f",
+  "committed_at": "2026-12-09T18:39:32+02:00",
+  "packs": [
+    {
+      "name": "EndOfLifeAI",
+      "insertions": 4416,
+      "deletions": 0
+    },
+    {
+      "name": "GenericAPICall",
+      "insertions": 10,
+      "deletions": 4
+    },
+    {
+      "name": "KasperskyTIP",
+      "insertions": 2072,
+      "deletions": 0
+    },
+    {
+      "name": "PingCastle",
+      "insertions": 353,
+      "deletions": 56
+    },
+    {
+      "name": "PrismaSaasSecurity",
+      "insertions": 38,
+      "deletions": 8
+    },
+    {
+      "name": "SimpleAPIProxy",
+      "insertions": 223,
+      "deletions": 4
+    },
+    {
+      "name": "SocFrameworkManager",
+      "insertions": 421,
+      "deletions": 58
+    },
+    {
+      "name": "qualys",
+      "insertions": 24,
+      "deletions": 1
+    },
+    {
+      "name": "rasterize",
+      "insertions": 160,
+      "deletions": 20
+    }
+  ],
+  "commits": [
+    {
+      "sha": "86415c35179a28cabf7fc42913f7c104035ba2ee",
+      "subject": "fix: Convert timeout_between_retries to number type (#46858) (#46910)"
+    },
+    {
+      "sha": "c381faa681da00cf30a5ef86b356fd99b9103560",
+      "subject": "Add Kaspersky Threat Intelligence Portal (TIP) integration pack (#46784) (#46889)"
+    },
+    {
+      "sha": "a47f7a4519686cfa2b10b812a3acd1a1cb915bc3",
+      "subject": "endoflife.ai: new community pack (end-of-life dates, EOL risk score, CISA KEV exposure) (#46677) (#46914)"
+    },
+    {
+      "sha": "6e9de958b365a6cd4c3a7949e5638686498f7f47",
+      "subject": "PingCastle: harden report listener authentication and fix TLS on Python 3.12 (#46896)"
+    },
+    {
+      "sha": "c8c233cfe9904c603590f96e9f8f51c068320fe0",
+      "subject": "XSUP-82896: Make key SaaS Security incident fields searchable (#46908)"
+    },
+    {
+      "sha": "e5145cced9e0283d912e13f0e6ae7062be3165b6",
+      "subject": "Rasterize: limit full-screen capture size and honor Chrome count settings (XSUP-82427) (#46855)"
+    },
+    {
+      "sha": "738759f6fd2bdf1ed7c89e10d07451025fbef7ff",
+      "subject": "XSUP-83083 | fix(qualys): show the Qualys message instead of KeyError ITEM_LIST (#46923)"
+    },
+    {
+      "sha": "455c1ebb33243a470d1432be0875fe477225a4b1",
+      "subject": "SocFrameworkManager: restrict pack download sources (#46907)"
+    },
+    {
+      "sha": "45d85b04b778d8f04e542b8c19adcfc8dff9f91f",
+      "subject": "CRTX-295440 -  Harden allowlist matching and require explicit unauthenticated opt-in (#46916)"
+    }
+  ]
+}
