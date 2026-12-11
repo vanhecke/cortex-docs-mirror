@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-10",
+  "sha": "b5b5d0b1cfc54f6a5ca37750a3805968ce2c1c40",
+  "committed_at": "2026-12-10T21:21:47+02:00",
+  "packs": [
+    {
+      "name": "AccentureCTI_Feed",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnomaliThreatStreamFeed",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Anomali_ThreatStream",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Azure",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureDevOps",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureFirewall",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureKeyVault",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureKubernetesServices",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureLogAnalytics",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureNetworkSecurityGroups",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureResourceGraph",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureRiskyUsers",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureSQLManagement",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AzureSentinel",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CertStream",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CommonPlaybooks",
+      "insertions": 90,
+      "deletions": 26
+    },
+    {
+      "name": "CommonWidgets",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CommunityCommonScripts",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ContentManagement",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "Core",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CovalenceForSecurityProviders",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CyberArkIdentity",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "Dropbox",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "EmailCommunication",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedAzureADConnectHealth",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedDHS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedGCPWhitelist",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedMalwareBazaar",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedMicrosoftIntune",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedZoom",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FiltersAndTransformers",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Flashpoint",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GitHub",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "Gmail",
+      "insertions": 336,
+      "deletions": 3
+    },
+    {
+      "name": "GmailSingleUser",
+      "insertions": 339,
+      "deletions": 3
+    },
+    {
+      "name": "GoogleCloudFunctions",
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "name": "GoogleKeyManagementService",
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "name": "GoogleResourceManager",
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "name": "HashiCorp-Vault",
+      "insertions": 328,
+      "deletions": 27
+    },
+    {
+      "name": "JARM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "KELABrandControl",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "KELAIdentityGuard",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Microsoft365Defender",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "MicrosoftCloudAppSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftDefenderThreatIntelligence",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphAPI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphApplications",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphFiles",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphFilesStandardConnector",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphGroups",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphIdentityandAccess",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphTeamsStandardConnector",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Mimecast",
+      "insertions": 13,
+      "deletions": 4
+    },
+    {
+      "name": "NodeZero",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OktaStandardConnector",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PaloAltoNetworksAutomaticSLR_Community",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PaloAltoNetworks_Threat_Vault",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SEKOIAIntelligenceCenter",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SilentPush",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ThalesCipherTrustManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Tufin",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Workday",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Zabbix",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "jamf",
+      "insertions": 9,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "5bf7a424e83f000effd8151ff6e94b236b48db93",
+      "subject": "XSUP-82780: Gmail, Gmail Single User - add skip_unparsable_emails to fetch incidents (#46868)"
+    },
+    {
+      "sha": "5ea367ceba19535c9446ecac8aa3731f19942e8c",
+      "subject": "Feature/hashicorp vault ssh keybased authentication (#46557) (#46936)"
+    },
+    {
+      "sha": "2cdea8a317b76a5a6aa24b96312842f7395b844b",
+      "subject": "[CRTX-291324] Bump GCP standalone pack versions (#46866)"
+    },
+    {
+      "sha": "4e7e8dfa2636dbc1770b08583652cf45b61c3dcd",
+      "subject": "Search & Delete Emails - Generic v2 - empty KQL fix (#46937)"
+    },
+    {
+      "sha": "65dce2f3a68308bea06613bd78a9ead5bed8fca6",
+      "subject": "Auto Updated Docker PR from 2026-12-10 GitLab Pipeline ID 15727410 (#46944)"
+    },
+    {
+      "sha": "754add236a4594a6690ee6898983ad928fb1db37",
+      "subject": "Auto Updated Docker PR from 2026-12-10 GitLab Pipeline ID 15705809 [Success] (#46938)"
+    },
+    {
+      "sha": "b5b5d0b1cfc54f6a5ca37750a3805968ce2c1c40",
+      "subject": "[AUD Isolation] PaloAltoNetworks_Threat_Vault - from 2026-12-10 (#46942)"
+    },
+    {
+      "sha": "1d34b8d29b71f9aadb9ae9324817dc47d7fbe289",
+      "subject": "(greynoise) Update Indicator Feed to SDK 3.2.1 with GNQL feed file download, custom query and scope (#46897) (#46943)"
+    }
+  ]
+}
