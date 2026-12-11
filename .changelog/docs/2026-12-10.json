@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-10",
+  "source": "docs",
+  "sha": "ce45398569360d43e1bd2e2dff59e60b580148bb",
+  "headline": "Agentic Endpoint Security gets its own section; Network Scanner now needs the Exposure Management add-on",
+  "summary_md": "- **Agentic Endpoint Security (AES)** is documented as a module under *Protect your endpoints*: three new pages, and the tenant-pairing page moved out of *Onboard Cortex XSIAM*.\n- The AES licence text was rewritten everywhere it appears — pairing now lists Cortex XSIAM Enterprise, Premium, or the Enterprise Runtime Security (XDR) add-on, replacing \"a Cortex XDR license\".\n- **Cortex Network Scanner** is now stated to require the Exposure Management add-on licence, dropping the wording that included it with Cortex XSIAM Premium.\n- The rest of the day is cosmetic: corrected code-fence languages (`json` → `python`/`nginx`/`sql`/`yaml`), smart quotes straightened in the Amazon S3/SQS procedures, and heading levels promoted on the licences page.",
+  "highlights": [
+    {
+      "title": "Agentic Endpoint Security is now a documented module, not an onboarding step",
+      "detail": "A new \"Agentic Endpoint Security module\" overview plus \"Activate a Cortex AES tenant\" and \"Set up a Cortex AES tenant\" were added under Protect your endpoints, and the pairing page was moved there from Onboard Cortex XSIAM; the XSIAM book goes from 2,375 to 2,378 pages.",
+      "paths": [
+        "xsiam/protect-your-endpoints/cortex-aes",
+        "xsiam/protect-your-endpoints/cortex-aes/activate-a-cortex-aes-tenant",
+        "xsiam/protect-your-endpoints/cortex-aes/set-up-a-cortex-aes-tenant",
+        "xsiam/protect-your-endpoints/cortex-aes/pair-cortex-aes-for-existing-cortex-xsiam-customers"
+      ]
+    },
+    {
+      "title": "The prerequisite for pairing a Cortex AES tenant changed",
+      "detail": "Where the deleted page required that \"the Cortex XSIAM tenant includes a Cortex XDR license\", the new one requires Cortex XSIAM Enterprise, Cortex XSIAM Premium, or the Enterprise Runtime Security (XDR) add-on.",
+      "paths": [
+        "xsiam/protect-your-endpoints/cortex-aes/pair-cortex-aes-for-existing-cortex-xsiam-customers",
+        "xsiam/learn-about-cortex-xsiam/cortex-xsiam-product-licenses"
+      ]
+    },
+    {
+      "title": "Cortex Network Scanner licensing narrowed to the Exposure Management add-on",
+      "detail": "\"Requires an Exposure Management or Cortex XSIAM Premium license\" and \"included with a Cortex XSIAM Premium license… also included with an active NG SIEM and Enterprise license that has the Exposure Management add-on\" both became \"Requires the Exposure Management add-on license\".",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/exposure-management/cortex-network-scanner",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-cortex-network-scanner"
+      ]
+    },
+    {
+      "title": "AES module data residency is stated for the first time",
+      "detail": "The region chosen when activating a Cortex AES tenant determines processing location — an EU region processes AES module data in Germany, any other region in the United States — and the module requires cross-region data transfer.",
+      "paths": [
+        "xsiam/protect-your-endpoints/cortex-aes/activate-a-cortex-aes-tenant"
+      ]
+    },
+    {
+      "title": "Agent Settings profiles now require a paired AES tenant",
+      "detail": "All three AES licence notes in the profile tables were replaced with \"Requires the standalone Agentic Endpoint Security (AES) license, with the Cortex AES tenant paired with your Cortex XSIAM tenant. Legacy tenants are not supported.\"",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-agent-settings-profiles"
+      ]
+    },
+    {
+      "title": "A Cortex AES tenant is restricted to Targeted agents and Agent Settings profiles",
+      "detail": "The new setup page states that an AES tenant installs only Targeted agents from a Standalone package, offers Agent Settings as its only profile type, and exposes Viewer, Security Admin and Instance Administrator roles.",
+      "paths": [
+        "xsiam/protect-your-endpoints/cortex-aes/set-up-a-cortex-aes-tenant"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/protect-your-endpoints/cortex-aes": "New overview of the AES module: what it discovers (AI agents, AI coding tools, MCP servers, IDE extensions, browser plugins, npm/pip packages), that it rides the Cortex XDR agent, and its licence.",
+    "xsiam/protect-your-endpoints/cortex-aes/activate-a-cortex-aes-tenant": "New page on activating the AES tenant in Cortex Gateway, warning that the CSP account and region cannot be changed afterwards and documenting where AES data is processed.",
+    "xsiam/protect-your-endpoints/cortex-aes/set-up-a-cortex-aes-tenant": "New four-step setup for managing AES from the AES tenant itself: assign roles, install Targeted agents from a Standalone package, enable AES run-mode, then manage the module.",
+    "xsiam/protect-your-endpoints/cortex-aes/pair-cortex-aes-for-existing-cortex-xsiam-customers": "The pairing page in its new location, with the licence prerequisite broadened and the region requirement now described as applying to Cortex tenants.",
+    "xsiam/onboard-cortex-xsiam/pair-cortex-aes-for-existing-cortex-xsiam-customers": "Deleted — the page now lives under protect-your-endpoints/cortex-aes/, so existing bookmarks and links break.",
+    "xsiam/learn-about-cortex-xsiam/cortex-xsiam-product-licenses": "The AES section is rewritten as \"Standalone Agentic Endpoint Security (AES) license\" and defers to the new module page; headings promoted from h3 to h2.",
+    "xsiam/detect-investigate-and-respond-to-threats/exposure-management/cortex-network-scanner": "The licence notice no longer says the scanner is included with Cortex XSIAM Premium — it now simply requires the Exposure Management add-on licence.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-cortex-network-scanner": "Same change on the Broker VM applet page: \"an Exposure Management or Cortex XSIAM Premium license\" became \"the Exposure Management add-on license\".",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-agent-settings-profiles": "The AES licence note on the Windows, macOS and Cloud Optimized profile tables now also requires the Cortex AES tenant to be paired with the XSIAM tenant.",
+    "developer/cortex-xsiam-development-guide/lists": "The sample list definition is re-tagged as YAML, though the surrounding text still calls it a JSON file.",
+    "developer/cortex-xsiam-development-guide/integrations-and-scripts/developing/general-naming-conventions": "Nested quadruple-backtick fences around the output-key examples were unwrapped so the JSON samples render.",
+    "xsiam/configure-cortex-xsiam/automations/context-data/add-context-data-to-a-case": "The setParentIncidentContext examples are re-tagged from json to python; no content change.",
+    "xsiam/configure-cortex-xsiam/engines/configure-engines/use-nginx-as-a-reverse-proxy": "The reverse-proxy sample is re-tagged from json to nginx; the configuration itself is unchanged.",
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/json-functions": "The JSON-path examples are re-tagged from json to sql; no content change."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
