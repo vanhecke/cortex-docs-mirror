@@ -54,9 +54,9 @@ Perform the following tasks before you begin configuring data collection from Am
        * Type: Select Standard queue (default).
        * Name: Specify a descriptive name for your SQS queue.
        * Configuration section: Leave the default settings for the various fields.
-       *   Access policy → Choose method: Select Advanced and update the Access policy code in the editor window to enable your Amazon S3 bucket to publish event notification messages to your SQS queue. Use this sample code as a guide for defining the `“Statement”` with the following definitions.<br>
+       *   Access policy → Choose method: Select Advanced and update the Access policy code in the editor window to enable your Amazon S3 bucket to publish event notification messages to your SQS queue. Use this sample code as a guide for defining the `"Statement"` with the following definitions.<br>
 
-           -**`“Resource”`**: Leave the automatically generated ARN for the SQS queue that is set in the code, which uses the format `arn:aws:sqs:<region>:<account-id>:<queue-name>`.<br>
+           -**`"Resource"`**: Leave the automatically generated ARN for the SQS queue that is set in the code, which uses the format `arn:aws:sqs:<region>:<account-id>:<queue-name>`.<br>
 
            You can retrieve your bucket’s ARN by opening the [Amazon S3 Console](https://console.aws.amazon.com/s3/) in a browser window. In the Buckets section, select the bucket that you created for collecting the generic logs, click Copy ARN, and paste the ARN in the field.
 
@@ -120,9 +120,9 @@ Perform the following tasks before you begin configuring data collection from Am
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> Skip this step if you are using an Assumed Role or Workload Federated Identity for Cortex XSIAM.</p></div>
 
     1. In the [Amazon SQS Console](https://console.aws.amazon.com/sqs/), select the SQS queue that you created when you configured an Amazon Simple Queue Service (SQS).
-    2. Select the Access policy tab, and edit the Access policy code in the editor window to enable the IAM user to perform operations on the Amazon SQS with permissions to `SQS:ChangeMessageVisibility`, `SQS:DeleteMessage`, `SQS:ReceiveMessage`, and `SQS:GetQueueAttributes`. Use this sample code as a guide for defining the `“Sid”: “__receiver_statement”` with the following definitions.
-       * `“Principal”: {“AWS”: …}`: Specify the ARN of the AWS IAM user. You can retrieve the User ARN from the Security credentials tab, which you accessed when you configured access keys for the AWS API user.
-       *   `“Resource”`: Leave the automatically generated ARN for the SQS queue that is set in the code, which uses the format `arn:aws:sqs:<region>:<account-id>:<queue-name>`.
+    2. Select the Access policy tab, and edit the Access policy code in the editor window to enable the IAM user to perform operations on the Amazon SQS with permissions to `SQS:ChangeMessageVisibility`, `SQS:DeleteMessage`, `SQS:ReceiveMessage`, and `SQS:GetQueueAttributes`. Use this sample code as a guide for defining the `"Sid": "__receiver_statement"` with the following definitions.
+       * `"Principal": {"AWS": …}`: Specify the ARN of the AWS IAM user. You can retrieve the User ARN from the Security credentials tab, which you accessed when you configured access keys for the AWS API user.
+       *   `"Resource"`: Leave the automatically generated ARN for the SQS queue that is set in the code, which uses the format `arn:aws:sqs:<region>:<account-id>:<queue-name>`.
 
            <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> For more information on granting permissions to publish messages to an SQS queue, see <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/grant-destinations-permissions-to-s3.html">Granting permissions to publish event notification messages to a destination</a>.</p></div>
 

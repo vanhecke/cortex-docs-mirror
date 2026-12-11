@@ -130,7 +130,7 @@ Cortex Network Scanner is installed as an applet on a Broker VM.
 {% hint style="info" %}
 ### Notice
 
-This feature is included with a Cortex XSIAM Premium license. It is also included with an active Cortex XSIAM NG SIEM and Cortex XSIAM Enterprise license that has the Exposure Management add-on.
+This feature is included with the Exposure Management add-on license.
 {% endhint %}
 
 {% hint style="info" %}

@@ -15,7 +15,7 @@ In Cortex XSIAM you can use context data (from an issue or case) in playbooks, a
 
       To access the `status` value in the issue context data, use the following syntax:
 
-      ```json
+      ```
       ${issue.status}
       ```
   *   To access data that is stored in the parent case context data, use the keyword `parentIncidentContext`.
@@ -24,7 +24,7 @@ In Cortex XSIAM you can use context data (from an issue or case) in playbooks, a
 
       To access the `hostname` value in the case context data, use the following syntax:
 
-      ```json
+      ```
       ${parentIncidentContext.hostname}
       ```
 *   Set a breakpoint in a playbook that reviews context data after a specific task.

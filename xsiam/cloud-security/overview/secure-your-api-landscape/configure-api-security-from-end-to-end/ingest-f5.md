@@ -65,7 +65,7 @@ In Cortex XSIAM, set up the **F5** data source to integrate with the F5 API Gate
    * Click **panw\_apisec\_config**.
    *   In **Definition**, fill in the values for the following:
 
-       ```programlisting
+       ```
        "context_account_id" := "",
        "context_provider" := "",
        "context_region" := "",
@@ -81,7 +81,7 @@ In Cortex XSIAM, set up the **F5** data source to integrate with the F5 API Gate
 
            <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><ul><li>The provider for <code>"context_provider"</code> should always be uppercase.</li><li>Supported providers: AWS, GCP, Azure, On-prem.</li></ul></div>
 
-           ```programlisting
+           ```
            "context_account_id" := "12345",
            "context_provider" := "AWS",
            "context_region" := "us-east-2",

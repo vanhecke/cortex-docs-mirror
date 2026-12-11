@@ -25,7 +25,6 @@ When naming integrations, commands, arguments and outputs, use the following con
 
     After the Vendor and Object blocks, use the same format as your product's API, but do not include any spaces or dots in the key names, as dots are interpreted as object separators. For example, Cortex XSIAM correctly parses:
 
-    ````json
     ```json
     {
       "HelloWorld": {
@@ -38,16 +37,16 @@ When naming integrations, commands, arguments and outputs, use the following con
       }
     }
     ```
+
     as:
+
     ```
     HelloWorld.Alert.owner.name: "Francesco"
     HelloWorld.Alert.owner.email: "francesco@cortex.local"
     ```
-    ````
 
     Cortex XSIAM does NOT correctly parse:
 
-    ````json
     ```json
         {
       "HelloWorld": {
@@ -58,4 +57,3 @@ When naming integrations, commands, arguments and outputs, use the following con
       }
     }
     ```
-    ````

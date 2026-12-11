@@ -42,13 +42,13 @@ If you have the following object:
 
 Then the path using the regular syntax:
 
-```json
+```sql
 $.a_field
 ```
 
 Returns `"This is a_field value"`. The following path returns `"This is c_field value"`:
 
-```json
+```sql
 $.b_field.c_field
 ```
 

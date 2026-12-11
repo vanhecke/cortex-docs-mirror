@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2375,
+  "page_count": 2378,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -656,12 +656,6 @@
               ]
             }
           ]
-        },
-        {
-          "title": "Pair Cortex AES for existing Cortex XSIAM customers",
-          "path": "onboard-cortex-xsiam/pair-cortex-aes-for-existing-cortex-xsiam-customers",
-          "type": "document",
-          "children": []
         }
       ]
     },
@@ -9317,6 +9311,31 @@
                   ]
                 }
               ]
+            }
+          ]
+        },
+        {
+          "title": "Agentic Endpoint Security module",
+          "path": "protect-your-endpoints/cortex-aes",
+          "type": "document",
+          "children": [
+            {
+              "title": "Activate a Cortex AES tenant",
+              "path": "protect-your-endpoints/cortex-aes/activate-a-cortex-aes-tenant",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Pair Cortex AES for existing Cortex XSIAM customers",
+              "path": "protect-your-endpoints/cortex-aes/pair-cortex-aes-for-existing-cortex-xsiam-customers",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Set up a Cortex AES tenant",
+              "path": "protect-your-endpoints/cortex-aes/set-up-a-cortex-aes-tenant",
+              "type": "document",
+              "children": []
             }
           ]
         },

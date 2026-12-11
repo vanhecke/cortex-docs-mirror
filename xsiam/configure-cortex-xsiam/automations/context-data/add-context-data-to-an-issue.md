@@ -35,7 +35,7 @@ In the JSON file, add `Set` to the `demisto.executeCommand` key.
 
 The following example adds the key and value `hello:world` to the issue context data.
 
-```json
+```python
 demisto.executeCommand("Set", {"key":"hello", "value":"world"})
 ```
 

@@ -49,7 +49,7 @@ You should not use self-signed certificates for production systems. It is recomm
 
     Replace **`DEMISTO_ENGINE`** with the appropriate hostname.
 
-    ```json
+    ```nginx
     # Replace DEMISTO_ENGINE with the appropriate hostname. If needed, change port 443 to the port on which the engine is listening.
 
     upstream demisto {

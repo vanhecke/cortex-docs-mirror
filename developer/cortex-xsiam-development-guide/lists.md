@@ -14,7 +14,7 @@ After creating a list in Cortex XSIAM, you can download it and add it to your co
 
     Your JSON file should include the following:
 
-    ```json
+    ```yaml
     id: <name of your list>
     version: -1
     name: <name of your list>

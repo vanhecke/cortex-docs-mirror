@@ -11,7 +11,7 @@ The Cortex Network Scanner identifies and analyzes devices, services, and vulner
 Cortex Network Scanner is installed as an applet on a Broker VM.
 
 {% hint style="warning" %}
-Requires an Exposure Management or Cortex XSIAM Premium license.
+Requires the Exposure Management add-on license.
 
 The Cortex Network Scanner applet is not supported for FedRAMP customers.
 

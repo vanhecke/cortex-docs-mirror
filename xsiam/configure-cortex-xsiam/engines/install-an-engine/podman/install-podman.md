@@ -56,7 +56,7 @@ Do not use network-attached storage (NAS), which is storage attached over the ne
 
     `"container.engine.type": "podman"`
 
-    ```json
+    ```
     "Server": {
                     "HttpsPort": "443",
                     "ProxyMode": true
