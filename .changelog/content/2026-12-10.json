@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-10",
+  "source": "content",
+  "sha": "cefcfcf7888789a8630c58f23106140a0480a208",
+  "headline": "Gmail can skip unparsable emails on fetch; HashiCorp Vault adds SSH key-based auth",
+  "summary_md": "- 66 packs on 8 upstream commits, +1,674/-191 — but 56 of those packs are the day's two automated Docker image PRs, at +9/-2 or +10/-3 each.\n- **Gmail** and **Gmail Single User** both gain a `skip_unparsable_emails` option on fetch-incidents, +336 and +339 lines — the day's largest change by volume.\n- **HashiCorp Vault** adds SSH key-based authentication at +328/-27, the only substantive change with deletions on the scale of a rewrite.\n- **Common Playbooks** fixes an empty-KQL case in Search & Delete Emails - Generic v2, +90/-26.\n- The three GCP standalone packs take a coordinated version bump; **Palo Alto Networks Threat Vault** moves under AUD isolation.",
+  "highlights": [
+    {
+      "title": "Gmail and Gmail Single User can skip unparsable emails when fetching incidents",
+      "detail": "XSUP-82780 (#46868) adds a skip_unparsable_emails option to both packs at +336/-3 and +339/-3 — a fetch that previously stalled or errored on a malformed message can now be configured to pass over it.",
+      "paths": [
+        "Packs/Gmail",
+        "Packs/GmailSingleUser"
+      ]
+    },
+    {
+      "title": "HashiCorp Vault gains SSH key-based authentication",
+      "detail": "Upstream #46557 (merged as #46936) at +328/-27 — a new authentication path for the integration, and the only non-Gmail change of the day large enough to alter existing instance configuration.",
+      "paths": [
+        "Packs/HashiCorp-Vault"
+      ]
+    },
+    {
+      "title": "Search & Delete Emails - Generic v2 no longer breaks on an empty KQL query",
+      "detail": "Upstream #46937 at +90/-26 in Common Playbooks, the day's largest change outside the three integration packs.",
+      "paths": [
+        "Packs/CommonPlaybooks"
+      ]
+    },
+    {
+      "title": "The three GCP standalone packs are version-bumped together",
+      "detail": "CRTX-291324 (#46866) moves Google Cloud Functions, Google Key Management Service and Google Resource Manager in lockstep at +6/-1 each.",
+      "paths": [
+        "Packs/GoogleCloudFunctions",
+        "Packs/GoogleKeyManagementService",
+        "Packs/GoogleResourceManager"
+      ]
+    },
+    {
+      "title": "Palo Alto Networks Threat Vault moves under AUD isolation",
+      "detail": "Commit #46942 is the day's tip and touches the pack at +9/-2, the same shape as the Docker bumps around it.",
+      "paths": [
+        "Packs/PaloAltoNetworks_Threat_Vault"
+      ]
+    },
+    {
+      "title": "56 of the day's 66 packs are automated Docker image updates",
+      "detail": "Two GitLab-pipeline PRs (#46938 and #46944) account for 51 packs at exactly +9/-2 and five more at +10/-3 — version bump, dockerimage line and release note, nothing else.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "Packs/GmailSingleUser": "skip_unparsable_emails added to fetch-incidents, +339/-3, XSUP-82780 (#46868).",
+    "Packs/Gmail": "skip_unparsable_emails added to fetch-incidents, +336/-3, XSUP-82780 (#46868).",
+    "Packs/HashiCorp-Vault": "SSH key-based authentication added, +328/-27, upstream #46557 (#46936).",
+    "Packs/CommonPlaybooks": "Search & Delete Emails - Generic v2 fixed for an empty KQL query, +90/-26, upstream #46937.",
+    "Packs/ContentManagement": "Changed at +24/-5, above the Docker-bump baseline; no commit subject of the day names it.",
+    "Packs/Microsoft365Defender": "Changed at +17/-3, above the Docker-bump baseline; no commit subject of the day names it.",
+    "Packs/Mimecast": "Changed at +13/-4, above the Docker-bump baseline; no commit subject of the day names it.",
+    "Packs/PaloAltoNetworks_Threat_Vault": "Moved under AUD isolation, +9/-2, commit #46942.",
+    "Packs/GoogleCloudFunctions": "GCP standalone pack version bump, +6/-1, CRTX-291324 (#46866).",
+    "Packs/GoogleKeyManagementService": "GCP standalone pack version bump, +6/-1, CRTX-291324 (#46866).",
+    "Packs/GoogleResourceManager": "GCP standalone pack version bump, +6/-1, CRTX-291324 (#46866)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
