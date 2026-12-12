@@ -68,6 +68,41 @@ Cortex Xpanse at Palo Alto Networks takes an outside-in approach to network secu
 
 Our scanning activity on the ranges below is CFAA-compliant. You can mark our ranges as non-malicious in your system so that you stop getting alerts, or configure your firewall to drop traffic from our ranges.
 
+**Web Crawler IP address ranges**
+
+```programlisting
+34.9.68.172/32
+34.10.239.243/32
+34.27.211.173/32
+34.27.225.155/32
+34.30.190.3/32
+34.41.11.186/32
+34.59.252.78/32
+34.61.250.66/32
+34.68.144.43/32
+34.70.92.31/32
+34.72.176.129/32
+34.122.147.229/32
+34.123.2.157/32
+34.123.170.104/32
+34.134.147.26/32
+34.135.21.42/32
+34.170.62.41/32
+34.172.231.216/32
+35.188.181.143/32
+35.225.160.130/32
+35.226.154.235/32
+35.253.67.164/32
+104.197.69.115/32
+136.64.85.154/32
+136.65.232.232/32
+136.71.30.226/32
+136.112.50.228/32
+136.116.116.163/32
+```
+
+**Core Xpanse scanning ranges**
+
 ```programlisting
 35.203.210.0/23
 144.86.173.0/24
@@ -79,9 +114,9 @@ Our scanning activity on the ranges below is CFAA-compliant. You can mark our ra
 205.210.31.0/24
 216.25.88.0/21
 
-2604:a940:300:5b6:0:0:0:0/64 
-2604:a940:301:225:0:0:0:0/64 
-2604:a940:302:118:0:0:0:0/64 
+2604:a940:300:5b6::/64
+2604:a940:301:225::/64
+2604:a940:302:118::/64
 ```
 
 If you believe you have discovered abuse associated with Cortex Xpanse scans, please contact us at scaninfo@paloaltonetworks.com.
