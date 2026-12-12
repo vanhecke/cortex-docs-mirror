@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "sha": "d28c30e9c44e6f6f4c31524caf27331c4a6f03a0",
+  "committed_at": "2026-12-11T11:22:37+02:00",
+  "packs": [
+    {
+      "name": "Cyberint",
+      "insertions": 900,
+      "deletions": 20
+    },
+    {
+      "name": "FeedGreyNoiseIndicator",
+      "insertions": 694,
+      "deletions": 194
+    },
+    {
+      "name": "GoogleThreatIntelligence",
+      "insertions": 18271,
+      "deletions": 3
+    }
+  ],
+  "commits": [
+    {
+      "sha": "2227b21426cdcec4f668cb1a59191e7c9a06bc08",
+      "subject": "Cyberint: add Login URL, Domain and Related Asset fields to alerts (#46619) (#46949)"
+    },
+    {
+      "sha": "d28c30e9c44e6f6f4c31524caf27331c4a6f03a0",
+      "subject": "GTI Release 4.0.0 (#46919)"
+    }
+  ]
+}
