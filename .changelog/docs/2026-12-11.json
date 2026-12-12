@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "source": "docs",
+  "sha": "eb815b32ac26a1bdaf7071292a01fa2dde881337",
+  "headline": "Xpanse scanning page splits out 28 Web Crawler IPs; the rest of the day is image-URL churn",
+  "summary_md": "- **Attack Surface Management** now lists 28 **Web Crawler** IP addresses separately from the Xpanse scanning ranges, which are relabelled \"Core Xpanse scanning ranges\". Worth adding to an allowlist.\n- The three Xpanse IPv6 /64 ranges were rewritten in compressed notation (`2604:a940:300:5b6::/64`); the same ranges, now parseable by tools that reject the padded form.\n- The remaining 9 pages changed only in their GitBook image URLs, which gained a signed `token=` parameter. Same images, no prose change.",
+  "highlights": [
+    {
+      "title": "Xpanse scanning ranges now distinguish web crawling from core scanning",
+      "detail": "A new block of 28 single-host /32 addresses (34.x, 35.x, 104.197.69.115, 136.x) is published as Web Crawler IP address ranges, above the pre-existing list which is now headed Core Xpanse scanning ranges; the existing ranges themselves are unchanged.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/attack-surface-management/get-started-with-attack-surface-management/scanning"]
+    },
+    {
+      "title": "Xpanse IPv6 ranges restated in compressed form",
+      "detail": "2604:a940:300:5b6:0:0:0:0/64 and its two siblings became 2604:a940:300:5b6::/64, and the trailing whitespace after each went away.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/attack-surface-management/get-started-with-attack-surface-management/scanning"]
+    },
+    {
+      "title": "Nine pages changed only in image CDN URLs",
+      "detail": "The offline triage, dashboard/report/query sharing-icon and Windows 4662 auditing pages all re-emitted their GitBook image links with a signed token appended; the underlying blob hashes are identical.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "xsiam/detect-investigate-and-respond-to-threats/attack-surface-management/get-started-with-attack-surface-management/scanning": "Adds 28 Web Crawler /32 addresses as their own allowlist block and compresses the three IPv6 /64 ranges."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
