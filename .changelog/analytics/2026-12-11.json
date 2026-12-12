@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-11",
+  "source": "analytics",
+  "sha": "fe3583e2e9639ee033a1ca02f088cdca87e1cd7a",
+  "headline": "No detector changed; a third consecutive export after the 4–8 December gap",
+  "summary_md": "- **No detector changed.** The export touched no file under `analytics/` — nothing added, withdrawn or edited.\n- The run marker still reads **1,363 detectors**, the figure it has held since 22 November.\n- Thirteenth reported quiet day since the 22 November batch; **22 November** remains the last day any rule moved.\n- The marker advanced **10 → 11 December**, a third export in a row after the 4–8 December gap.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
