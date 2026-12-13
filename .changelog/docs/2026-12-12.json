@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-12",
+  "source": "docs",
+  "sha": "ea78d512106a5def62448cf3ac4e9f4c2c79b7a9",
+  "headline": "Kubernetes 1.37 added to agent compatibility; Salesforce batch dataset name corrected; SentinelOne S3 setup rewritten",
+  "summary_md": "- **Kubernetes 1.37** replaces 1.36 as the compatibility-tested version for BottleRocket, CBL-Mariner 2, Container-Optimized OS and GKE Autopilot.\n- The **Salesforce** batch collection dataset is corrected to `salesforce_eventlogfile_raw` (singular).\n- The **SentinelOne DeepVisibility** ingestion page was substantially rewritten: corrected SQS/S3 ARNs, an expanded IAM policy sample, and leftover \"network flow logs\" text replaced.\n- Housekeeping elsewhere: heading levels and broken cross-references fixed on the software package assets page, a `broken-reference` link resolved, and one diagram removed.",
+  "highlights": [
+    {
+      "title": "Kubernetes 1.37 is now the listed supported version for five Linux Kubernetes platforms",
+      "detail": "BottleRocket OS (x86_64 and aarch64), CBL-Mariner 2 x86_64, Google Container-Optimized OS and GKE Autopilot all moved from 1.36 to 1.37; no platform was added or dropped.",
+      "paths": ["compatibility/readme/kubernetes-platforms-supported"]
+    },
+    {
+      "title": "Salesforce batch ingestion writes to salesforce_eventlogfile_raw, not salesforce_eventlogfiles_raw",
+      "detail": "The documented dataset for the legacy EventLogFiles collection method lost its plural, so any XQL written against the old name would not resolve.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/salesforce/ingest-logs-and-data-from-salesforce"]
+    },
+    {
+      "title": "SentinelOne DeepVisibility IAM sample policy now grants sqs:DeleteMessage and sqs:ChangeMessageVisibility",
+      "detail": "The access-key policy sample previously granted only ReceiveMessage and GetQueueAttributes, short of the three SQS permissions the same page lists as required.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/sentinelone/sentinelone-deepvisibility/ingest-raw-edr-events-from-sentinelone-deepvisibility"]
+    },
+    {
+      "title": "SentinelOne DeepVisibility SQS ARN format and bucket resource placeholders corrected",
+      "detail": "The queue ARN pattern changes from the SNS-shaped `arn:sns:Region:account-id:topic-name` to `arn:aws:sqs:region:account-id:queue-name`, the S3 resources become the bucket ARN plus `/*`, and the receiver statement's `aws:SourceArn` is now identified as the bucket ARN.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/sentinelone/sentinelone-deepvisibility/ingest-raw-edr-events-from-sentinelone-deepvisibility"]
+    }
+  ],
+  "items": {
+    "compatibility/readme/kubernetes-platforms-supported": "Five cells in the Linux Kubernetes platform table move from version 1.36 to 1.37; standard and cloud-optimized columns are unchanged.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/salesforce/ingest-logs-and-data-from-salesforce": "Batch (legacy) collection dataset renamed from salesforce_eventlogfiles_raw to salesforce_eventlogfile_raw.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/sentinelone/sentinelone-deepvisibility/ingest-raw-edr-events-from-sentinelone-deepvisibility": "Adds a Before you begin heading, fixes the SQS and S3 ARNs and permissions, replaces copied-in flow-log wording, and names the integration SentinelOne - DeepVisibility.",
+    "xsiam/detect-investigate-and-respond-to-threats/asset-management/asset-classes/code-and-ci-cd-assets/software-package-assets": "Promotes bold paragraphs to real headings, retitles the filtering section away from VCS organizations, and swaps unlinked references for links to SCA and Code-to-Cloud.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/build-xql-queries/manage-your-personal-query-library": "Query Library sharing icons become plain images with descriptive alt text instead of links; no change to the sharing rules themselves.",
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/analytics/coverage-of-mitre-attack-tactics": "Removes the MITRE ATT&CK diagram above the tactics table; the tactic list itself is untouched.",
+    "xsiam/insights-and-tips-cortex-xsiam/detection-engineering-and-threat-intelligence/mitre-att-and-ck-mapping": "The threat-hunting tip's broken-reference link now points at the Custom detection rules page."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
