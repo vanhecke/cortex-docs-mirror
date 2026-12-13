@@ -10,8 +10,6 @@ tags:
 
 Network attacks follow predictable patterns. If you interfere with any portion of this pattern, you can neutralize the attack. The adversarial behaviors making up these patterns are collected in a universally accessible, continuously updated knowledge base called the [MITRE ATT\&CK™ knowledge base of tactics](https://attack.mitre.org/).
 
-<p align="center"><a href="https://docs-cortex.paloaltonetworks.com/viewer/attachment/5CAbsl8idaK8R43ZLhoTOw/U1c4kKBM4CcFgjQyvScQjw-5CAbsl8idaK8R43ZLhoTOw"><img src="https://docs-cortex.paloaltonetworks.com/api/khub/maps/5CAbsl8idaK8R43ZLhoTOw/resources/U1c4kKBM4CcFgjQyvScQjw-5CAbsl8idaK8R43ZLhoTOw/content?v=2d3b67e8f40a0d6e&#x26;Ft-Calling-App=ft/turnkey-portal" alt="attack-tactics.png"></a></p>
-
 The Analytics Engine can generate an issue for any of the following attack tactics as defined in the MITRE Attack database.
 
 | Tactic              | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |

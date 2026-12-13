@@ -17,7 +17,7 @@ The Salesforce data collector utilizes two primary methods for data ingestion:
 * Streaming (Default): Collects Salesforce near "Real-Time Events" via streaming or SOQL queries. Events are generated in near-real-time and collected every minute.
   * **Dataset**: `salesforce_realtime_raw`
 * Batch (Legacy): Collects Salesforce `EventLogFiles`. Files are generated every hour or 24 hours and collected by Cortex XSIAM every 30 seconds.
-  * **Dataset**: `salesforce_eventlogfiles_raw`
+  * **Dataset**: `salesforce_eventlogfile_raw`
 
 {% hint style="info" %}
 ### Note

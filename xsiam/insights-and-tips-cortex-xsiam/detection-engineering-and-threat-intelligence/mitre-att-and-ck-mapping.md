@@ -22,4 +22,4 @@ The **MITRE ATT\&CK Framework Coverage** dashboard shows detection rules and pro
 
 ### Use MITRE in threat hunting
 
-Use the coverage dashboard to find techniques with little coverage, then hunt for them with XQL and turn successful queries into correlation rules. See [Build custom detection logic](broken-reference).
+Use the coverage dashboard to find techniques with little coverage, then hunt for them with XQL and turn successful queries into correlation rules. See [Custom detection rules](custom-detection-rules).
