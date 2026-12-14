@@ -17,7 +17,7 @@ The workflow outlines the responsibilities of the data security administrator an
 
 The data security administrator views and manages all data security information, including objects and data patterns.
 
-They are responsible for creating and managing [data-in-motion rules](broken-reference) and identifying and investigating DLP-type threats and attacks within an organization.
+They are responsible for creating and managing [data-in-motion rules](configure-dlp-end-to-end/create-data-in-motion-rules) and identifying and investigating DLP-type threats and attacks within an organization.
 
 **Steps**:
 

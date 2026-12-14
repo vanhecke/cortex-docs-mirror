@@ -100,7 +100,8 @@ In the following procedure, general information is provided for NGFW and Panoram
 {% hint style="info" %}
 ### Note
 
-It can take an hour or longer after connecting the firewall in Cortex XSIAM until you start seeing notifications that the certificate has been approved, and that the logging service license has appeared on the firewall.
+* Delete removes a firewall that you added with **Add NGFW Device** (listed under **Standalone Firewall Devices**). Firewalls that you added through a Panorama device can't be deleted one at a time; you would have to remove the firewall from Panorama. If you may need to offboard firewalls one by one, add them with **Add NGFW Device** instead of through the Panorama device. To change an existing setup, first add the firewalls you want to keep with **Add NGFW Device**, and only then delete the Panorama device. If you delete the Panorama device first, its firewalls can stop sending logs to Cortex until they are added again.
+* It can take an hour or longer after connecting the firewall in Cortex XSIAM until you start seeing notifications that the certificate has been approved, and that the logging service license has appeared on the firewall.
 {% endhint %}
 
 When Cortex XSIAM begins receiving detection data, the console begins stitching logs with other Palo Alto Networks-generated logs to form stories. Use the XQL Search dataset `panw_ngfw_*_raw` to query your data, where the following logs are supported:

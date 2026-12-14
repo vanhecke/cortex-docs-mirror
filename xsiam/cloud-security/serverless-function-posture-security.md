@@ -17,7 +17,9 @@ The following events trigger Cortex Cloud serverless function scans:
 
 ### Supported platforms
 
-* Supported architecture: x86\_64
+* Supported architectures:
+  * x86\_64
+  * ARM64
 * Supported cloud providers:
   * Amazon Web Services (AWS): Lambda functions
   * Google Cloud Platform (GCP): Google Cloud Functions (1st-gen and 2nd-gen Cloud Functions API

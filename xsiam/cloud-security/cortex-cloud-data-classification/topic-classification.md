@@ -36,19 +36,19 @@ The feature applies to all unstructured textual files of these file types:
 * .txt
 * .rtf
 
-## Supported topics and profile mapping
+## Supported topics
 
-Each file is assigned a single, primary topic based on its content. To ensure you can easily manage risk, each topic is automatically mapped to a single data profile.
+Each file is assigned a single, primary topic based on its content. You can use a topic as a condition when you [create a custom data profile](how-to-create-and-validate-a-custom-data-profile).
 
-| Topic                               | Descriptions                                                                                                                                                                               | Mapped data profile |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------- |
-| Legal Agreements                    | Formal contracts and service terms between parties. These files define legal obligations related to business operations.                                                                   | Sensitive           |
-| CVs-Resumes of Potential Applicants | Professional profiles detailing candidate work history and qualifications. These documents contain personal information and are subject to privacy regulations.                            | PII                 |
-| Medical Certificates-Records        | Private health information and clinical documentation for individuals. This sensitive data requires high-level protection to maintain patient confidentiality and regulatory compliance.   | PHI                 |
-| Payroll & Transactions              | Financial transaction records including invoices, receipts, and payment confirmations, as well as Employee compensation records including salary details, deductions, and payment history. | Financial           |
-| Tax Documents                       | Tax filings, returns, and related financial documents. These contain sensitive financial data subject to regulatory requirements.                                                          | Financial           |
-| Corporate Filings                   | Official corporate registration documents, annual reports, and regulatory filings. These records are essential for legal compliance and corporate governance.                              | Sensitive           |
-| Business Continuity Plans           | Business continuity and disaster recovery plans. These strategic documents outline procedures for maintaining operations during disruptions.                                               | Sensitive           |
+| Topic                               | Descriptions                                                                                                                                                                               |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Legal Agreements                    | Formal contracts and service terms between parties. These files define legal obligations related to business operations.                                                                   |
+| CVs-Resumes of Potential Applicants | Professional profiles detailing candidate work history and qualifications. These documents contain personal information and are subject to privacy regulations.                            |
+| Medical Certificates-Records        | Private health information and clinical documentation for individuals. This sensitive data requires high-level protection to maintain patient confidentiality and regulatory compliance.   |
+| Payroll & Transactions              | Financial transaction records including invoices, receipts, and payment confirmations, as well as Employee compensation records including salary details, deductions, and payment history. |
+| Tax Documents                       | Tax filings, returns, and related financial documents. These contain sensitive financial data subject to regulatory requirements.                                                          |
+| Corporate Filings                   | Official corporate registration documents, annual reports, and regulatory filings. These records are essential for legal compliance and corporate governance.                              |
+| Business Continuity Plans           | Business continuity and disaster recovery plans. These strategic documents outline procedures for maintaining operations during disruptions.                                               |
 
 ## Custom topics
 

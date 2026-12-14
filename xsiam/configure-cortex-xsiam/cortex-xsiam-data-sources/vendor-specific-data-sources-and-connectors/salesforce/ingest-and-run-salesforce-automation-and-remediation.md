@@ -132,7 +132,7 @@ An Account Admin or Instance Administrator must configure egress settings in the
 4. Click **+Path** to initiate a new path request.
 5. In the **New Path** dialog box, configure the following:
    * **Requester**: In the dropdown, select the requester from the list of users.
-   * **Flow**: In the dropdown, select the appropriate data service option for a generic webhook/host out (or Salesforce if it is explicitly listed).
+   * **Flow**: In the dropdown, select **Data Source Domain**.
    *   **Path**: Enter the domain name or host of your Salesforce instance (for example, your-company.my.salesforce.com).
 
        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Do not include https:// or trailing slashes.</p></div>
