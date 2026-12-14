@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-13",
+  "sha": "13f617240ac25e0b1bcb2f11584efc5e5fea9f70",
+  "committed_at": "2026-12-13T18:20:24+02:00",
+  "packs": [
+    {
+      "name": "AkamaiEventViewer",
+      "insertions": 994,
+      "deletions": 0
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "HelloWorld",
+      "insertions": 53,
+      "deletions": 4
+    },
+    {
+      "name": "TrendMicroVisionOne",
+      "insertions": 797,
+      "deletions": 21
+    },
+    {
+      "name": "Zendesk",
+      "insertions": 44,
+      "deletions": 7
+    }
+  ],
+  "commits": [
+    {
+      "sha": "a13589bd94177454ad273f1da131379fa151b7df",
+      "subject": "[Zendesk] bugfix when uploading attachments (#46950)"
+    },
+    {
+      "sha": "2cb5ddefec2f8f47cfebe5dcbc2b87a6657ca06c",
+      "subject": "Auto RN: CRTX-291839-searchcases-toversion (#46911)"
+    },
+    {
+      "sha": "8c21a41090cd14d25f733f109875b71fddb50453",
+      "subject": "XSUP-82604: Trend Micro Vision One Event Collector - recover Search Detections from the 100k records per query limit (#46852)"
+    },
+    {
+      "sha": "1499b18e008a97de399b272a84adbef124987241",
+      "subject": "CIAC-17063: Add Akamai Event Viewer Event Collector (#46035)"
+    },
+    {
+      "sha": "13f617240ac25e0b1bcb2f11584efc5e5fea9f70",
+      "subject": "feat(HelloWorldV2): return parsed events in context from helloworld-get-events (#46930)"
+    }
+  ]
+}
