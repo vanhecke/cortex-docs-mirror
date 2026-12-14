@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-13",
+  "source": "content",
+  "sha": "f61c23e80775b8f60744e90efa00819d99f345c4",
+  "headline": "New Akamai Event Viewer event collector; Trend Micro Vision One recovers from a 100k-record query cap",
+  "summary_md": "- **AkamaiEventViewer** arrives as a new pack — 994 insertions, nothing deleted — adding an Akamai Event Viewer event collector.\n- **TrendMicroVisionOne** is the day's largest rework (+797/-21): its event collector now recovers Search Detections that the upstream 100,000-records-per-query limit was cutting off.\n- **Zendesk** fixes attachment upload, and **HelloWorld** returns parsed events in context from `helloworld-get-events`.\n- Five packs in total; **CommonScripts** moved only by an auto-generated release note.",
+  "highlights": [
+    {
+      "title": "Akamai Event Viewer event collector added",
+      "detail": "A brand new pack of 994 added lines with no deletions, landing a collector for a log source the catalog did not previously carry (CIAC-17063).",
+      "paths": [
+        "Packs/AkamaiEventViewer"
+      ]
+    },
+    {
+      "title": "Trend Micro Vision One stops losing detections past 100,000 records",
+      "detail": "The Event Collector's Search Detections path was rewritten (+797/-21) to recover records beyond the upstream per-query limit, so high-volume tenants were previously under-collecting (XSUP-82604).",
+      "paths": [
+        "Packs/TrendMicroVisionOne"
+      ]
+    },
+    {
+      "title": "Zendesk attachment upload bugfix",
+      "detail": "A 44-insertion, 7-deletion fix to the attachment upload flow (#46950).",
+      "paths": [
+        "Packs/Zendesk"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/AkamaiEventViewer": "New pack: adds the Akamai Event Viewer event collector (+994/-0).",
+    "Packs/TrendMicroVisionOne": "Event Collector recovers Search Detections beyond the 100k-records-per-query limit (+797/-21).",
+    "Packs/Zendesk": "Fixes a bug when uploading attachments (+44/-7).",
+    "Packs/HelloWorld": "HelloWorldV2 now returns parsed events in context from helloworld-get-events (+53/-4).",
+    "Packs/CommonScripts": "Auto-generated release note only, capping a SearchCases script's toversion (+4/-1)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
