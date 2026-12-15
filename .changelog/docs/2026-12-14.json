@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-14",
+  "source": "docs",
+  "sha": "c44195711bc144069c251c543e8ce8980f984f11",
+  "headline": "Cortex mobile agents now FedRAMP Moderate; CEF/LEEF log formats moved out of tables into code blocks",
+  "summary_md": "- The compatibility matrix now states that Cortex mobile agents for iOS and Android are compliant and available for FedRAMP Moderate; 32-bit Windows and 7.5-CE agents remain non-compliant.\n- The CEF and LEEF custom log formats for NGFW, Zscaler Internet Access and Zscaler Private Access left their markdown/HTML tables for plain code blocks, dropping the escaped pipes and wrapped lines that made them unsafe to copy.\n- The Azure APIM policy procedure was re-nested into one numbered list, and its duplicated `<inbound>` snippet now appears once.\n- Everything else is GitBook presentation: hint boxes lost their redundant **Note** headings, inline UI icons were unwrapped from links, and several docs-portal attachment URLs were rehosted onto GitBook storage.\n- One wording fix: the F5 page now says F5 BIG-IP LTM where it said \"VIG-IP\".",
+  "highlights": [
+    {
+      "title": "Cortex mobile agents for iOS and Android are compliant and available for FedRAMP Moderate",
+      "detail": "The single note listing iOS, Android, 32-bit Windows and 7.5-CE agents as not FedRAMP compliant was split in two, with mobile moved to the compliant side; the spelling \"FedRamp\" was corrected at the same time.",
+      "paths": [
+        "compatibility/readme"
+      ]
+    },
+    {
+      "title": "NGFW CEF custom log formats are now code blocks rather than table cells",
+      "detail": "Both copies of the syslog-collector page replaced the Log Type table with one code block per Traffic, Threat, URL and File Data format, so the copied text no longer carries the table's escaped pipes.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/syslog-collector-applet/next-generation-firewall/ingest-next-generation-firewall-logs-using-the-syslog-collector",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-networks-integrations/next-generation-firewall/ingest-next-generation-firewall-logs-using-the-syslog-collector"
+      ]
+    },
+    {
+      "title": "Zscaler Private Access LEEF templates no longer carry the table's line breaks",
+      "detail": "The four ZPA log templates sat in an HTML table that wrapped each one across dozens of lines, against the page's own instruction to remove line breaks; they are now single-line code blocks.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/syslog-collector-applet/zscaler-private-access/ingest-logs-from-zscaler-private-access",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/syslog-collector-applet/zscaler-internet-access/ingest-logs-from-zscaler-internet-access"
+      ]
+    },
+    {
+      "title": "Azure APIM policy procedure re-nested, duplicated inbound snippet removed",
+      "detail": "Steps 3 to 6 became one numbered list with the sub-steps indented under them, and the `<inbound>` example, which previously repeated its set-variable lines twice, now appears once.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/api-security/ingest-data-for-api-security/ingest-azure-apim"
+      ]
+    },
+    {
+      "title": "Inline UI icons unwrapped from links and attachment images rehosted",
+      "detail": "Across seven pages `[![icon]](...)` link wrappers became plain images and several docs-portal attachment URLs were replaced with GitBook file-storage URLs, with no change to the surrounding text.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-netflow-collector",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-network-mapper",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/syslog-collector-applet/activate-syslog-collector",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow-cdmb/ingest-data-from-servicenow-cmdb",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/xdr-collectors/manage-xdr-collectors/create-an-xdr-collector-installation-package"
+      ]
+    }
+  ],
+  "items": {
+    "compatibility/readme": "Mobile agents move from the FedRAMP non-compliant list to a new line stating iOS and Android are available for FedRAMP Moderate.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/syslog-collector-applet/next-generation-firewall/ingest-next-generation-firewall-logs-using-the-syslog-collector": "Traffic, Threat, URL and File Data CEF formats move from a table into code blocks; the syslog settings screenshot is rehosted.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-networks-integrations/next-generation-firewall/ingest-next-generation-firewall-logs-using-the-syslog-collector": "Same CEF format table replaced by per-log-type code blocks on the Palo Alto Networks integrations copy of the page.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/syslog-collector-applet/zscaler-private-access/ingest-logs-from-zscaler-private-access": "The four LEEF log templates leave a line-wrapping HTML table for single-line code blocks, and the App Connector prerequisite becomes a warning box.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/syslog-collector-applet/zscaler-internet-access/ingest-logs-from-zscaler-internet-access": "The firewall and web NSS feed output formats move from a table into code blocks; the Add NSS Feed screenshot is rehosted.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/api-security/ingest-data-for-api-security/ingest-azure-apim": "Procedure re-nested as one numbered list, headings promoted to H2, and the repeated inbound set-variable lines reduced to one copy.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/api-security/ingest-data-for-api-security/ingest-f5": "Corrects \"F5 VIG-IP LTM\" to \"F5 BIG-IP LTM\" in the collector key step; headings promoted to H2 and config snippets become wrapping pre blocks.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/amazon/amazon-s3/ingest-audit-logs-from-aws-cloudtrail": "Adds Prerequisites and configuration headings, corrects \"Cloudtrail\" to \"CloudTrail\", and fixes the indentation of one SQS access policy statement.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-netflow-collector": "Custom Settings table repadded and its inline save icon unwrapped from a link; no wording change.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-network-mapper": "Scanned Ranges row's inline icon unwrapped from a docs-portal attachment link; no wording change.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/syslog-collector-applet/activate-syslog-collector": "Both \"after each configuration, select\" steps have their inline arrow icon unwrapped from a link.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/xdr-collectors/manage-xdr-collectors/create-an-xdr-collector-installation-package": "Step 2 drops a duplicate figure of the Create screen and unwraps the Settings icon from a link.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/servicenow/servicenow-cdmb/ingest-data-from-servicenow-cmdb": "Table selection step has its inline arrow icon unwrapped from a link."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
