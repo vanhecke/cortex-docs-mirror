@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "source": "content",
+  "sha": "9fbb24b374a4342fe9d8ad0de9504f090909a56a",
+  "headline": "Stairwell pack v2.0.0 deprecates Inception; Certificate Manager SaaS and Docker AI Governance packs added",
+  "summary_md": "- **Stairwell** is reworked to v2.0.0 (+6161/-16): a new Stairwell integration lands and the Inception integration is deprecated.\n- Two brand new packs arrive with no deletions at all — **CertificateManagerSaaS** (+4356) and **DockerAIGov** (+349, a mapping pack for Docker AI Governance).\n- **FeedIntel471** is the day's largest churn (+6694/-716), adding credentials incidents from a contribution.\n- **AWS-GuardDuty**'s event collector declares the `cloud_posture` and `cloud_runtime_security` licences.\n- A security hardening commit restricting pickle deserialization of input files is in the day's log; **Base** and **CommonScripts** are the only script-library packs that moved.",
+  "highlights": [
+    {
+      "title": "Stairwell Inception integration deprecated in pack v2.0.0",
+      "detail": "The pack's major-version rework replaces Inception with a new Stairwell integration, so tenants running the Inception instance need to migrate (#46959).",
+      "paths": [
+        "Packs/Stairwell"
+      ]
+    },
+    {
+      "title": "Certificate Manager SaaS is a new pack",
+      "detail": "4,356 added lines and no deletions — a data source the catalog did not previously carry (#46927).",
+      "paths": [
+        "Packs/CertificateManagerSaaS"
+      ]
+    },
+    {
+      "title": "AWS GuardDuty Event Collector now names two Cortex licences",
+      "detail": "The collector adds cloud_posture and cloud_runtime_security to its licence declarations, tying it to the Cortex Cloud add-ons rather than leaving it unlicensed (CIAC-19879).",
+      "paths": [
+        "Packs/AWS-GuardDuty"
+      ]
+    },
+    {
+      "title": "Intel 471 feed gains credentials incidents",
+      "detail": "A contributed rework of +6694/-716, the largest diff of the day, extending the feed beyond indicators into credential incident ingestion (#46913).",
+      "paths": [
+        "Packs/FeedIntel471"
+      ]
+    },
+    {
+      "title": "Pickle deserialization of input files restricted",
+      "detail": "A hardening change (CIAC-19682, CIAC-19681) landed alongside Base and CommonScripts moving, affecting scripts that unpickle uploaded files.",
+      "paths": [
+        "Packs/Base",
+        "Packs/CommonScripts"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/Stairwell": "Pack v2.0.0: new Stairwell integration added, Inception integration deprecated (+6161/-16).",
+    "Packs/FeedIntel471": "Adds Intel 471 credentials incidents from a contribution (+6694/-716).",
+    "Packs/CertificateManagerSaaS": "New pack for Certificate Manager SaaS (+4356/-0).",
+    "Packs/DockerAIGov": "New mapping pack for Docker AI Governance (+349/-0).",
+    "Packs/AWS-GuardDuty": "Event Collector declares the cloud_posture and cloud_runtime_security licences (+164/-27).",
+    "Packs/Base": "Moved by 112 insertions on the day the pickle-deserialization restriction landed (+112/-4).",
+    "Packs/CommonScripts": "Bumps the office-utils docker image (+23/-5)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
