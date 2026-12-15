@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-07",
+  "source": "content",
+  "sha": "d18de0a96fdf1623da81c01d6f5b888b47fa4168",
+  "headline": "A quiet day: no content pack changed",
+  "summary_md": "- No pack changed on this date — the snapshot lists no packs and no commits.\n- Its upstream head (`d401bb96`) is the same one the 2026-11-06 snapshot recorded, so nothing landed in demisto/content between the two exports.\n- The export itself ran and reported, so this is a confirmed quiet day rather than a missed sync.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
