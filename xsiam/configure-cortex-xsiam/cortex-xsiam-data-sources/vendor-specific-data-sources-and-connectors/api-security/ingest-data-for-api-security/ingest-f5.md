@@ -10,7 +10,7 @@ Integrate F5 with Cortex XSIAM to start scanning its APIs for potential threats 
 
 You need to integrate a dedicated F5 log plugin. This plugin enables seamless traffic ingestion from your F5 gateway to Cortex XSIAM, allowing for comprehensive security measures such as OWASP Top-10, bot detection, access control, and more.
 
-### Settings in Cortex XSIAM
+## Settings in Cortex XSIAM
 
 In Cortex XSIAM, set up the F5 data source to integrate with the F5 API Gateway.
 
@@ -20,7 +20,7 @@ In Cortex XSIAM, set up the F5 data source to integrate with the F5 API Gateway.
 4. Click the Download iRules LX Plugin link to download the plugin to upload it from the F5 Gateway.
 5. Click Close.
 
-### Settings in F5 BIG-IP LTM
+## Settings in F5 BIG-IP LTM
 
 1. Log in to your F5 environment.
 2. Verify that the following is configured: Navigate to System → Resource Provisioning and enable iRules Language Extensions (iRulesLX) . Check Provisioning and set to Nominal.
@@ -52,30 +52,28 @@ In Cortex XSIAM, set up the F5 data source to integrate with the F5 API Gateway.
    * Click panw\_apisec\_config.
    *   In Definition, fill in the values for the following:
 
-       ```
-       "context_account_id" := "",
+       <pre data-overflow="wrap"><code>"context_account_id" := "",
        "context_provider" := "",
        "context_region" := "",
        "cortex_collector_key" := "",
        "cortex_collector_url" := "",
-       ```
+       </code></pre>
 
-       * Paste the F5 VIG-IP LTM Collector key you copied from Cortex XSIAM in the `"cortex_collector_key"`.
+       * Paste the F5 BIG-IP LTM Collector key you copied from Cortex XSIAM in the `"cortex_collector_key"`.
        *   From Cortex XSIAM, go to Data Sources & Integrations and from F5 BIG\_IP LTM , copy the API URL and paste it in the `"cortex_collector_url"`.
 
-           [![F5\_data\_source.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/GD6sG6FlxDWxAn13_eZuUQ/resources/Xo1bGgS5DlY6NNvBMhlnQQ-GD6sG6FlxDWxAn13_eZuUQ/content?v=cf4695010465a6a5\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/GD6sG6FlxDWxAn13_eZuUQ/Xo1bGgS5DlY6NNvBMhlnQQ-GD6sG6FlxDWxAn13_eZuUQ)
+           ![F5\_data\_source.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-6f876e92190ad6809c33bad87f270f0a63d220a9%2F27d19c4b65fcd7a092590c1bb8d09b0279a80e7a9b7abf1af8710dbd40bdf1b3.png?alt=media)
        *   The `context_account_id`, `context_provider`, and `context_region` depend on the cloud environment. In this instance, AWS is the example:
 
            * The provider for `"context_provider"` should always be uppercase.
            * Supported providers: AWS, GCP, Azure, On-prem.
 
-           ```
-           "context_account_id" := "12345",
+           <pre data-overflow="wrap"><code>"context_account_id" := "12345",
            "context_provider" := "AWS",
            "context_region" := "us-east-2",
            "cortex_collector_key" := "collector key",
            "cortex_collector_url" := "API URL",
-           ```
+           </code></pre>
        * Click Update.
 6. Navigate to Local Traffic → Virtual Servers → Virtual Server List. The virtual server functions as an API Gateway, handling all incoming and outgoing requests and responses, then forwarding that data to the Cortex XSIAM collector.
    * From the virtual server that serves as the gateway, click Edit.

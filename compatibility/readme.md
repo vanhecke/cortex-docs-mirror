@@ -21,7 +21,8 @@ Until a Cortex XDR agent release reaches its end-of-life status, the following s
 {% hint style="info" %}
 ### Note
 
-The Cortex XDR agents for iOS, Android, 32-bit Windows, and version 7.5-CE agents, are not FedRamp compliant.
+* The Cortex XDR agents for 32-bit Windows and version 7.5-CE agents, are not FedRAMP compliant.
+* Cortex mobile agents for iOS and Android are compliant and available for FedRAMP Moderate.
 {% endhint %}
 
 #### Agent releases

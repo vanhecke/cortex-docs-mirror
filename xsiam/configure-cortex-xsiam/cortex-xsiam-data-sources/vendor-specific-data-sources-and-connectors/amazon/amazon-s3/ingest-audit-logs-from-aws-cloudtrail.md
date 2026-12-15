@@ -11,8 +11,6 @@ You can forward audit logs for the relative service to Cortex XSIAM from AWS Clo
 To receive audit logs from Amazon Simple Storage Service (Amazon S3) via AWS CloudTrail, you must first configure data collection from Amazon S3. You can then configure the Data Sources & Integrations settings in Cortex XSIAM for Amazon S3. After you set up collection integration, Cortex XSIAM begins receiving new logs and data from the source.
 
 {% hint style="info" %}
-**Note**
-
 For more information on configuring data collection from Amazon S3 using AWS CloudTrail, see the [AWS CloudTrail Documentation](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html).
 {% endhint %}
 
@@ -28,7 +26,7 @@ Enhanced cloud protection provides the following:
 * Detection based on cloud analytics
 * Cloud-tailored investigations
 
-**Prerequisite Steps**
+## Prerequisites
 
 Be sure you do the following tasks before you begin configuring data collection from Amazon S3 via AWS CloudTrail.
 
@@ -41,13 +39,15 @@ Be sure you do the following tasks before you begin configuring data collection 
   * Create an assumed role in AWS to delegate permissions to a Cortex XSIAM AWS service. This role grants Cortex XSIAM access to your logs. For more information, see [Creating a role to delegate permissions to an AWS service](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-service.html). This is the **STS AssumeRole** option in the Amazon S3 collection configuration. To collect Amazon S3 logs that use server-side encryption (SSE), the user role must have an IAM policy that states that Cortex XSIAM has kms:Decrypt permissions. With this permission, Amazon S3 automatically detects if a bucket is encrypted and decrypts it. If you want to collect encrypted logs from different accounts, you must have the decrypt permissions for the user role also in the key policy for the master account Key Management Service (KMS). For more information, see [Allowing users in other accounts to use a KMS key](https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-modifying-external-accounts.html).
 * If you use **Workload Federated Identity**, ensure that you have IAM permissions to create identity providers, policies, and roles in your AWS account. Google (`accounts.google.com`) must be registered as an OIDC identity provider in your AWS account with `sts.amazonaws.com` as an audience. If it isn't registered yet, you register it when you create the role. You also need the Cortex XSIAM service account identifier, which you copy from the Amazon S3 collection configuration in Cortex XSIAM before you save the configuration. To collect logs that use server-side encryption with AWS KMS, add a statement that allows `kms:Decrypt` on the key ARN to the permissions policy of the IAM role.
 
-To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrail:
+## Configure Cortex XSIAM to receive audit logs
+
+To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS CloudTrail:
 
 1. Log in to the [AWS Management Console](https://console.aws.amazon.com/).
 2. From the menu bar, ensure that you have selected the correct region for your configuration.
 3.  Configure an AWS CloudTrail trail with audit logs.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><ul><li>For more information on creating an AWS CloudTrail trail, see <a href="https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html">Create a trail</a>.</li><li>If you already have an Amazon S3 bucket configured with AWS CloudTrail audit logs, skip this step and go to Configure an Amazon Simple Queue Service (SQS).</li></ul></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><ul><li>For more information on creating an AWS CloudTrail trail, see <a href="https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html">Create a trail</a>.</li><li>If you already have an Amazon S3 bucket configured with AWS CloudTrail audit logs, skip this step and go to Configure an Amazon Simple Queue Service (SQS).</li></ul></div>
 
     1. Open the [CloudTrail Console](https://console.aws.amazon.com/cloudtrail/), and click Create trail.
     2.  Configure the following settings for your CloudTrail trail, where the default settings should be configured unless otherwise indicated.
@@ -55,11 +55,11 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
         * Trail name: Specify a descriptive name for your CloudTrail trail.
         *   Storage location: Select Create new S3 bucket to configure a new Amazon S3 bucket, and specify a unique name in the Trail log bucket and folder field, or select Use existing S3 bucket and Browse to the S3 bucket you already created. If you select an existing Amazon S3 bucket, the bucket policy must grant CloudTrail permission to write to it. For information about manually editing the bucket policy, see [Amazon S3 Bucket Policy for CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/create-s3-bucket-policy-for-cloudtrail.html).
 
-            <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>It is your organization's responsibility to define a retention policy for your Amazon S3 bucket by creating a Lifecycle rule in the Management tab. We recommend setting the retention policy to at least 7 days to ensure that the data is retrieved under all circumstances.</p></div>
+            <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>It is your organization's responsibility to define a retention policy for your Amazon S3 bucket by creating a Lifecycle rule in the Management tab. We recommend setting the retention policy to at least 7 days to ensure that the data is retrieved under all circumstances.</p></div>
         * Customer managed AWS KMS key: You can either select a New key and specify the AWS KMS alias, or select an Existing key, and select the AWS KMS alias. The KMS key and S3 bucket must be in the same region.
         * SNS notification delivery: (Optional) If you want to be notified whenever CloudTrail publishes a new log to your Amazon S3 bucket, click Enabled. Amazon Simple Notification Service (Amazon SNS) manages these notifications, which are sent for every log file delivery to your S3 bucket, as opposed to every event. When you enable this option, you can either Create a new SNS topic by selecting New and the SNS topic is displayed in the field, or use an Existing topic and select the SNS topic. For more information, see [Configure SNS Notifications for CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/configure-sns-notifications-for-cloudtrail.html).
 
-        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>The CloudWatch Logs - optional settings are not supported and should be left disabled.</p></div>
+        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>The CloudWatch Logs - optional settings are not supported and should be left disabled.</p></div>
     3. Click **Next**, and configure the following Choose log events settings.
        * Event type: Leave the default Management events checkbox selected to capture audit logs. Depending on your system requirements, you can also select Data events to log the resource operations performed on or within a resource, or Insights events to identify unusual activity, errors, or user behavior in your account. Based on your selection, additional fields are displayed on the screen to configure under section headings with the same name as the event type.
        *   Management events section: Configure the following settings.
@@ -75,7 +75,7 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
         The new trail is listed in the Trails page, which lists the trails in your account from all Regions. It can take up to 15 minutes for CloudTrail to begin publishing log files. You can see the log files in the S3 bucket that you specified. For more information, see [Creating a trail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-create-a-trail-using-the-console-first-time.html).
 4.  Configure an Amazon Simple Queue Service (SQS).
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>Ensure that you create your Amazon S3 bucket and Amazon SQS queue in the same region.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Ensure that you create your Amazon S3 bucket and Amazon SQS queue in the same region.</p></div>
 
     1. In the [Amazon SQS Console](https://console.aws.amazon.com/sqs/), click Create Queue.
     2. Configure the following settings, where the default settings should be configured unless otherwise indicated.
@@ -90,10 +90,9 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
 
            <figure><img src="https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-b05c361ab7ff71feace2a133c6f5111f0c4193d7%2Fbuckets.png?alt=media" alt=""><figcaption></figcaption></figure>
 
-           <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>For more information on granting permissions to publish messages to an SQS queue, see <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/grant-destinations-permissions-to-s3.html">Granting permissions to publish event notification messages to a destination</a>.</p></div>
+           <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>For more information on granting permissions to publish messages to an SQS queue, see <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/grant-destinations-permissions-to-s3.html">Granting permissions to publish event notification messages to a destination</a>.</p></div>
 
-           ```
-           {
+           <pre class="language-json" data-overflow="wrap"><code class="lang-json">{
              "Version": "2012-10-17",
              "Statement": [
                {
@@ -111,7 +110,7 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
                }
              ]
            }
-           ```
+           </code></pre>
        * Dead-letter queue section: We recommend that you configure a queue for sending undeliverable messages by selecting Enabled, and then in the Choose queue field selecting the queue to send the messages. You may need to create a new queue for this, if you do not already have one set up. For more information, see [Amazon SQS dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html).
     3.  Click Create queue.
 
@@ -127,22 +126,22 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
 
           You can retrieve your SQS queue ARN by opening another instance of the AWS Management Console in a browser window, and opening the [Amazon SQS Console](https://console.aws.amazon.com/sqs/), and selecting the Amazon SQS that you created. In the Details section, under ARN, click the copy icon (![copy-icon.png](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABEAAAATCAYAAAB2pebxAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAB3RJTUUH5QYcBzsjhEi12QAAAIlJREFUOI1j/P///38GCgETpQYMLkNYsAnWt3YzXLt+i6BmbU11hobqEuwuIcYABgYGhqvXb+J2CQysXjIbp1xoTCqcDTcEmxeQFcIAzAvIAO4dUr2ADDC8Q6wXsLqEEjDEDUEPG4pcoqWpxsDAQCCx4QLoMYhhCK5oxAfg3oE5jRDApo6RGiUbANIcKtiGO7bCAAAAAElFTkSuQmCC)), and paste the ARN in the field.
 
-          ![sqs-arn2.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/GD6sG6FlxDWxAn13_eZuUQ/resources/Uwrw8tPTiwt~g2r7GVJ4oQ-GD6sG6FlxDWxAn13_eZuUQ/content?v=ae47fe6bece0aed5\&Ft-Calling-App=ft/turnkey-portal)
+          ![sqs-arn2.png](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-413f88c95189243d8083abf64fe441d1684b3adc%2Fc35a0934b6bfba844d44f45e2aa3ad83b3422238b57ec94183350bd8d20e1ac7.png?alt=media)
    3.  Click **Save changes**.
 
        Once the event notification is created, a message indicating that the event notification was successfully created is displayed at the top of the page.
 
-       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>If you receive an error when trying to save your changes, you should ensure that the permissions are set up correctly.</p></div>
+       <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If you receive an error when trying to save your changes, you should ensure that the permissions are set up correctly.</p></div>
 6.  Configure access keys for the AWS IAM user that Cortex XSIAM uses for API operations.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><ul><li>It your organization's responsibility to ensure that the user who performs this task of creating the access key is designated with the relevant permissions. Otherwise, this can cause the process to fail with errors.</li><li>Skip this step if you are using an <strong>Assumed Role</strong> or <strong>Workload Federated Identity</strong> for Cortex XSIAM.</li></ul></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><ul><li>It your organization's responsibility to ensure that the user who performs this task of creating the access key is designated with the relevant permissions. Otherwise, this can cause the process to fail with errors.</li><li>Skip this step if you are using an <strong>Assumed Role</strong> or <strong>Workload Federated Identity</strong> for Cortex XSIAM.</li></ul></div>
 
     1. Open the [AWS IAM Console](https://console.aws.amazon.com/iam/), and in the navigation pane, select Access management → Users.
     2. Select the User name of the AWS IAM user.
     3. Select the Security credentials tab, scroll down to the Access keys section, and click Create access key.
     4.  Click the copy icon next to the Access key ID and Secret access key keys, where you must click Show secret access key to see the secret key and record them somewhere safe before closing the window. You will need to provide these keys when you edit the Access policy of the SQS queue and when setting the AWS Client ID and AWS Client Secret in Cortex XSIAM. If you forget to record the keys and close the window, you will need to generate new keys and repeat this process.
 
-        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>For more information, see <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html">Managing access keys for IAM users</a>.</p></div>
+        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>For more information, see <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html">Managing access keys for IAM users</a>.</p></div>
 7.  Update the Access policy of your Amazon SQS queue.
 
     Skip this step if you are using an **Assumed Role** or **Workload Federated Identity** for Cortex XSIAM.
@@ -152,10 +151,9 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
        * **`"aws:SourceArn"`**: Specify the ARN of the AWS IAM user. You can retrieve the User ARN from the Security credentials tab, which you accessed when configuring access keys for the AWS API user.
        *   **`"Resource"`**: Leave the automatically generated ARN for the SQS queue that is set in the code, which uses the format `"arn:sqs:region:account-id:queue-name"`.
 
-           <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>For more information on granting permissions to publish messages to an SQS queue, see <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/grant-destinations-permissions-to-s3.html">Granting permissions to publish event notification messages to a destination</a>.</p></div>
+           <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>For more information on granting permissions to publish messages to an SQS queue, see <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/grant-destinations-permissions-to-s3.html">Granting permissions to publish event notification messages to a destination</a>.</p></div>
 
-           ```
-           {
+           <pre class="language-json" data-overflow="wrap"><code class="lang-json">{
              "Version": "2012-10-17",
              "Statement": [
                {
@@ -171,7 +169,7 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
                    }
                  }
                },
-              {
+               {
                  "Sid": "__receiver_statement",
                  "Effect": "Allow",
                  "Principal": {
@@ -187,7 +185,7 @@ To configure Cortex XSIAM to receive audit logs from Amazon S3 via AWS Cloudtrai
                }
              ]
            }
-           ```
+           </code></pre>
 8. Configure the Amazon S3 collection in Cortex XSIAM.
    1. Navigate to Settings → Data Sources & Integrations.
    2. On the Data Sources & Integrations page, click + Add New, search for Amazon S3, then hover over it and click Add.
