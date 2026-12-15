@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-06",
+  "source": "content",
+  "sha": "513aff695db729064d0671c5ff38b0879b2adeb7",
+  "headline": "A single-pack day: Darktrace is the only content pack that moved",
+  "summary_md": "- **Darktrace** is the day's only changed pack (+111/-6).\n- No other pack moved, and the snapshot records no upstream commit subjects for the day, so the diff's size is all there is to go on.\n- Nothing was added or removed at pack granularity: no new packs, no deprecations.",
+  "highlights": [],
+  "items": {
+    "Packs/Darktrace": "The only pack to move on this date (+111/-6); the snapshot carries no upstream commit subject explaining it."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
