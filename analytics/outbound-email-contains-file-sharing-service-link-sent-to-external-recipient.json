@@ -1,12 +1,10 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Execution (TA0002)",
-    "Credential Access (TA0006)"
+    "Exfiltration (TA0010)"
   ],
   "attack_techniques": [
-    "User Execution (T1204)",
-    "Brute Force: Password Cracking (T1110.002)"
+    "Exfiltration Over Web Service: Exfiltration to Cloud Storage (T1567.002)"
   ],
   "attackers_goals": "Exfiltrate data by sharing a link to a file-sharing service with external recipients, bypassing attachment inspection and potentially evading visibility controls.",
   "deduplication_period": "1 Hour 30 Minutes",
@@ -25,12 +23,10 @@
       "name": "Outbound email to external recipient(s) uses first-seen for organization file-sharing service",
       "severity": "Informational",
       "attack_tactics": [
-        "Execution (TA0002)",
-        "Credential Access (TA0006)"
+        "Exfiltration (TA0010)"
       ],
       "attack_techniques": [
-        "User Execution (T1204)",
-        "Brute Force: Password Cracking (T1110.002)"
+        "Exfiltration Over Web Service: Exfiltration to Cloud Storage (T1567.002)"
       ],
       "description": "Identifies outbound emails that include links to file-sharing services sent externally.",
       "attackers_goals": "Exfiltrate data by sharing a link to a file-sharing service with external recipients, bypassing attachment inspection and potentially evading visibility controls.",
@@ -40,12 +36,10 @@
       "name": "Outbound email to external recipient(s) uses first-seen for sender file-sharing service",
       "severity": "Informational",
       "attack_tactics": [
-        "Execution (TA0002)",
-        "Credential Access (TA0006)"
+        "Exfiltration (TA0010)"
       ],
       "attack_techniques": [
-        "User Execution (T1204)",
-        "Brute Force: Password Cracking (T1110.002)"
+        "Exfiltration Over Web Service: Exfiltration to Cloud Storage (T1567.002)"
       ],
       "description": "Identifies outbound emails that include links to file-sharing services sent externally.",
       "attackers_goals": "Exfiltrate data by sharing a link to a file-sharing service with external recipients, bypassing attachment inspection and potentially evading visibility controls.",

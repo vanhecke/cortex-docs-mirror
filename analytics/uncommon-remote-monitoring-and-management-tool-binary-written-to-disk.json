@@ -1,0 +1,101 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Command and Control (TA0011)"
+  ],
+  "attack_techniques": [
+    "Remote Access Tools (T1219)"
+  ],
+  "attackers_goals": "Establishing persistent remote access to the endpoint via a legitimate RMM tool.",
+  "deduplication_period": "1 Day",
+  "description": "A known Remote Monitoring and Management (RMM) tool binary was written to disk. Attackers deploy RMM tools to gain persistent remote access to a compromised endpoint.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Check if the RMM product usage is approved in the organization. Ask the owners of the machine if they knowingly installed this software. Investigate the process that wrote the file to disk.",
+  "name": "Uncommon Remote Monitoring and Management Tool Binary Written to Disk",
+  "required_data": [
+    "XDR Agent with eXtended Threat Hunting (XTH)"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Uncommon Remote Monitoring and Management Tool Binary Written to Disk by a Web Server Process",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Remote Access Tools (T1219)"
+      ],
+      "description": "A known Remote Monitoring and Management (RMM) tool binary was written to disk. Attackers deploy RMM tools to gain persistent remote access to a compromised endpoint.",
+      "attackers_goals": "Establishing persistent remote access to the endpoint via a legitimate RMM tool.",
+      "investigative_actions": "Check if the RMM product usage is approved in the organization. Ask the owners of the machine if they knowingly installed this software. Investigate the process that wrote the file to disk."
+    },
+    {
+      "name": "Uncommon Remote Monitoring and Management Tool Binary Written to Disk by an MSI Package from an Unmanaged Location",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Remote Access Tools (T1219)"
+      ],
+      "description": "A known Remote Monitoring and Management (RMM) tool binary was written to disk. Attackers deploy RMM tools to gain persistent remote access to a compromised endpoint.",
+      "attackers_goals": "Establishing persistent remote access to the endpoint via a legitimate RMM tool.",
+      "investigative_actions": "Check if the RMM product usage is approved in the organization. Ask the owners of the machine if they knowingly installed this software. Investigate the process that wrote the file to disk."
+    },
+    {
+      "name": "Uncommon Remote Monitoring and Management Tool Binary Written to Disk by a Script Host",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Remote Access Tools (T1219)"
+      ],
+      "description": "A known Remote Monitoring and Management (RMM) tool binary was written to disk. Attackers deploy RMM tools to gain persistent remote access to a compromised endpoint.",
+      "attackers_goals": "Establishing persistent remote access to the endpoint via a legitimate RMM tool.",
+      "investigative_actions": "Check if the RMM product usage is approved in the organization. Ask the owners of the machine if they knowingly installed this software. Investigate the process that wrote the file to disk."
+    },
+    {
+      "name": "Uncommon Remote Monitoring and Management Tool Binary Written to Disk by an Office Application",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Remote Access Tools (T1219)"
+      ],
+      "description": "A known Remote Monitoring and Management (RMM) tool binary was written to disk. Attackers deploy RMM tools to gain persistent remote access to a compromised endpoint.",
+      "attackers_goals": "Establishing persistent remote access to the endpoint via a legitimate RMM tool.",
+      "investigative_actions": "Check if the RMM product usage is approved in the organization. Ask the owners of the machine if they knowingly installed this software. Investigate the process that wrote the file to disk."
+    },
+    {
+      "name": "Uncommon Remote Monitoring and Management Tool Binary Written to Disk to a Temporary Folder by an Uncommon Process",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Remote Access Tools (T1219)"
+      ],
+      "description": "A known Remote Monitoring and Management (RMM) tool binary was written to disk. Attackers deploy RMM tools to gain persistent remote access to a compromised endpoint.",
+      "attackers_goals": "Establishing persistent remote access to the endpoint via a legitimate RMM tool.",
+      "investigative_actions": "Check if the RMM product usage is approved in the organization. Ask the owners of the machine if they knowingly installed this software. Investigate the process that wrote the file to disk."
+    },
+    {
+      "name": "Uncommon Remote Monitoring and Management Tool Binary Written to Disk on a Domain Controller",
+      "severity": "Low",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Remote Access Tools (T1219)"
+      ],
+      "description": "A known Remote Monitoring and Management (RMM) tool binary was written to disk. Attackers deploy RMM tools to gain persistent remote access to a compromised endpoint.",
+      "attackers_goals": "Establishing persistent remote access to the endpoint via a legitimate RMM tool.",
+      "investigative_actions": "Check if the RMM product usage is approved in the organization. Ask the owners of the machine if they knowingly installed this software. Investigate the process that wrote the file to disk."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Container Administration Command (T1609)"
+  ],
+  "attackers_goals": "Perform lateral movement to new hosts to expand the foothold within a network and gain higher privileges.",
+  "deduplication_period": "1 Day",
+  "description": "A process was executed in a privileged Docker container for the first time in the past 30 days.",
+  "detection_modules": "",
+  "detector_tags": "Containers",
+  "investigative_actions": "Investigate the processes being spawned on the host for malicious activities. Correlate the command run from the host and understand which software initiated it. Check whether the container was started interactively (e.g., via docker exec -it) and identify who initiated the session. Review the container image and verify whether the process is expected to run inside it. Inspect the container's privilege level and assess whether running in privileged mode is justified for this workload. Look for follow-on activity from the same host or container, such as network connections, file writes, or additional process executions. Check if the same process has been seen in other containers or hosts in the organization. Determine how many hosts (agent IDs) have seen this process run in this privileged container image. A spread across many hosts suggests a fleet-wide automation pattern, while a single host is more likely a targeted or interactive reach-in.",
+  "name": "First time seen process execution in a privileged Docker container",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "First time seen process execution in a privileged Docker container by a rare process",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Container Administration Command (T1609)"
+      ],
+      "description": "A process was executed in a privileged Docker container for the first time in the past 30 days.",
+      "attackers_goals": "Perform lateral movement to new hosts to expand the foothold within a network and gain higher privileges.",
+      "investigative_actions": "Investigate the processes being spawned on the host for malicious activities. Correlate the command run from the host and understand which software initiated it. Check whether the container was started interactively (e.g., via docker exec -it) and identify who initiated the session. Review the container image and verify whether the process is expected to run inside it. Inspect the container's privilege level and assess whether running in privileged mode is justified for this workload. Look for follow-on activity from the same host or container, such as network connections, file writes, or additional process executions. Check if the same process has been seen in other containers or hosts in the organization. Determine how many hosts (agent IDs) have seen this process run in this privileged container image. A spread across many hosts suggests a fleet-wide automation pattern, while a single host is more likely a targeted or interactive reach-in."
+    },
+    {
+      "name": "First time seen process execution in a privileged Docker container via an interactive shell",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Container Administration Command (T1609)"
+      ],
+      "description": "A process was executed in a privileged Docker container for the first time in the past 30 days.",
+      "attackers_goals": "Perform lateral movement to new hosts to expand the foothold within a network and gain higher privileges.",
+      "investigative_actions": "Investigate the processes being spawned on the host for malicious activities. Correlate the command run from the host and understand which software initiated it. Check whether the container was started interactively (e.g., via docker exec -it) and identify who initiated the session. Review the container image and verify whether the process is expected to run inside it. Inspect the container's privilege level and assess whether running in privileged mode is justified for this workload. Look for follow-on activity from the same host or container, such as network connections, file writes, or additional process executions. Check if the same process has been seen in other containers or hosts in the organization. Determine how many hosts (agent IDs) have seen this process run in this privileged container image. A spread across many hosts suggests a fleet-wide automation pattern, while a single host is more likely a targeted or interactive reach-in."
+    }
+  ]
+}

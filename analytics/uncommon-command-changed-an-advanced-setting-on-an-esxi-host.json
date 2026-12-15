@@ -13,7 +13,7 @@
   "detection_modules": "",
   "detector_tags": "Virtualization Command Execution",
   "investigative_actions": "Confirm whether the setting change is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether the changed setting weakens a host protection, and whether unknown binaries were executed on the host after the change.",
-  "name": "Uncommon command changed an advanced setting on a virtualization host",
+  "name": "Uncommon command changed an advanced setting on an ESXi host",
   "required_data": [
     "VMware virtualization servers syslogs"
   ],
@@ -21,7 +21,7 @@
   "test_period": "N/A (single event)",
   "variations": [
     {
-      "name": "Uncommon command allowed unsigned binaries to run on a virtualization host",
+      "name": "Uncommon command allowed unsigned binaries to run on an ESXi host",
       "severity": "High",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -37,7 +37,7 @@
       "investigative_actions": "Confirm whether the setting change is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether the changed setting weakens a host protection, and whether unknown binaries were executed on the host after the change."
     },
     {
-      "name": "Uncommon command hid shell access warnings on a virtualization host",
+      "name": "Uncommon command hid shell access warnings on an ESXi host",
       "severity": "Medium",
       "attack_tactics": [
         "Execution (TA0002)",

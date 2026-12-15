@@ -7,7 +7,7 @@
     "Disable or Modify System Firewall: Cloud Firewall (T1686.001)"
   ],
   "attackers_goals": "Access restricted resources.",
-  "deduplication_period": "3 Hours",
+  "deduplication_period": "1 Day",
   "description": "A GCP VPN firewall rule was created. An attacker might use this technique to block or open access to/from restricted areas.",
   "detection_modules": "Cloud",
   "detector_tags": "",

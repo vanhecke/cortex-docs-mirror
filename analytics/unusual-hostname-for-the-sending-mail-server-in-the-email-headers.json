@@ -7,7 +7,7 @@
     "Social Engineering: Impersonation (T1684.001)"
   ],
   "attackers_goals": "Disguise the email's origin by spoofing the received header to appear as a trusted sender, impersonating a trusted source, aims to mislead recipients into disclosing private data or performing unsafe acts.",
-  "deduplication_period": "1 Day",
+  "deduplication_period": "1 Hour 30 Minutes",
   "description": "The detected mail server hostname had not been observed in the organization's emails in the past 30 days.",
   "detection_modules": "Email",
   "detector_tags": "Spoofing",

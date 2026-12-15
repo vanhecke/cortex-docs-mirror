@@ -1,12 +1,10 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Execution (TA0002)",
-    "Credential Access (TA0006)"
+    "Exfiltration (TA0010)"
   ],
   "attack_techniques": [
-    "User Execution (T1204)",
-    "Brute Force: Password Cracking (T1110.002)"
+    "Exfiltration Over Alternative Protocol (T1048)"
   ],
   "attackers_goals": "Extracting valuable information outside the company.",
   "deduplication_period": "1 Day",
@@ -25,12 +23,10 @@
       "name": "Outbound email to a single address hosted by a public email service provider",
       "severity": "Informational",
       "attack_tactics": [
-        "Execution (TA0002)",
-        "Credential Access (TA0006)"
+        "Exfiltration (TA0010)"
       ],
       "attack_techniques": [
-        "User Execution (T1204)",
-        "Brute Force: Password Cracking (T1110.002)"
+        "Exfiltration Over Alternative Protocol (T1048)"
       ],
       "description": "Internal sender emailed to a single recipient with public email service provider.",
       "attackers_goals": "Extracting valuable information outside the company.",

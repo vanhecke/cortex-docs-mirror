@@ -20,19 +20,6 @@
   "test_period": "N/A (single event)",
   "variations": [
     {
-      "name": "Uncommon driver loaded by a Web server process",
-      "severity": "High",
-      "attack_tactics": [
-        "Stealth (TA0005)"
-      ],
-      "attack_techniques": [
-        "Rootkit (T1014)"
-      ],
-      "description": "An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit by a Web server process.",
-      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
-      "investigative_actions": "Investigate which process created the driver or how it has been loaded."
-    },
-    {
       "name": "Known malicious driver loaded",
       "severity": "High",
       "attack_tactics": [
@@ -46,8 +33,21 @@
       "investigative_actions": "Investigate which process created the driver or how it has been loaded."
     },
     {
-      "name": "Uncommon and known vulnerable driver loaded",
+      "name": "Uncommon driver loaded by a Web server process",
       "severity": "High",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Rootkit (T1014)"
+      ],
+      "description": "An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit by a Web server process.",
+      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+      "investigative_actions": "Investigate which process created the driver or how it has been loaded."
+    },
+    {
+      "name": "Uncommon and known vulnerable driver loaded",
+      "severity": "Medium",
       "attack_tactics": [
         "Stealth (TA0005)"
       ],
@@ -107,6 +107,19 @@
         "Rootkit (T1014)"
       ],
       "description": "An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit from a non-standard path.",
+      "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
+      "investigative_actions": "Investigate which process created the driver or how it has been loaded."
+    },
+    {
+      "name": "Uncommon driver loaded with test signing mode enabled",
+      "severity": "Low",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Rootkit (T1014)"
+      ],
+      "description": "An uncommon driver was loaded on an endpoint running in test signing mode which may be an attempt to terminate the EDR or install rootkit.",
       "attackers_goals": "Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.",
       "investigative_actions": "Investigate which process created the driver or how it has been loaded."
     }

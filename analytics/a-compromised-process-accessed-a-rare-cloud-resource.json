@@ -21,7 +21,20 @@
   "test_period": "2 Hours",
   "variations": [
     {
-      "name": "A process compromised by DLL sideloading accessed a rare cloud resource and demonstrated abnormal communication patters",
+      "name": "An injected process accessed a rare cloud resource",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "An injected process accessed a rare cloud resource.",
+      "attackers_goals": "Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.",
+      "investigative_actions": "Investigate the compromised process. Identify the rare cloud resource accessed, is it managed by your organization?"
+    },
+    {
+      "name": "A process sideloading a DLL accessed a rare cloud resource with unusual parameters",
       "severity": "Medium",
       "attack_tactics": [
         "Command and Control (TA0011)"
@@ -29,7 +42,7 @@
       "attack_techniques": [
         "Application Layer Protocol (T1071)"
       ],
-      "description": "A process compromised by DLL sideloading accessed a rare cloud resource and demonstrated abnormal communication patters.",
+      "description": "A process sideloading a DLL accessed a rare cloud resource with unusual parameters.",
       "attackers_goals": "Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.",
       "investigative_actions": "Investigate the compromised process. Identify the rare cloud resource accessed, is it managed by your organization?"
     },
@@ -43,19 +56,6 @@
         "Application Layer Protocol (T1071)"
       ],
       "description": "A process compromised by DLL sideloading accessed a rare cloud resource.",
-      "attackers_goals": "Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.",
-      "investigative_actions": "Investigate the compromised process. Identify the rare cloud resource accessed, is it managed by your organization?"
-    },
-    {
-      "name": "An injected process accessed a rare cloud resource",
-      "severity": "Informational",
-      "attack_tactics": [
-        "Command and Control (TA0011)"
-      ],
-      "attack_techniques": [
-        "Application Layer Protocol (T1071)"
-      ],
-      "description": "An injected process accessed a rare cloud resource.",
       "attackers_goals": "Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.",
       "investigative_actions": "Investigate the compromised process. Identify the rare cloud resource accessed, is it managed by your organization?"
     }

@@ -7,7 +7,7 @@
     "Social Engineering: Impersonation (T1684.001)"
   ],
   "attackers_goals": "Impersonate internal users or familiar individuals. Trick users into clicking on malicious links or attachments.",
-  "deduplication_period": "1 Day",
+  "deduplication_period": "1 Hour 30 Minutes",
   "description": "The email has a suspicious DMARC result of either fail or none, which may indicate a potential domain misconfiguration or spoofing.",
   "detection_modules": "Email",
   "detector_tags": "Spoofing",
@@ -29,19 +29,6 @@
         "Social Engineering: Impersonation (T1684.001)"
       ],
       "description": "An email was sent from a domain that has historically passed DMARC checks but returned a suspicious DMARC result of either fail or none for the first time in the past 30 days. This deviation may indicate an attempt to spoof or impersonate a legitimate external sender. Such sudden DMARC outcome from a previously trusted external domain warrants further investigation.",
-      "attackers_goals": "Impersonate internal users or familiar individuals. Trick users into clicking on malicious links or attachments.",
-      "investigative_actions": "Check the email address for any unusual spellings. Check the email address for any missing letters. Check the reason DMARC didn't pass and the action. Check if the email was delivered to the recipients based on the action taken, even though DMARC did not pass. Verify whether the sender's IP address has appeared in different log sources before and its reputation. If the message contains attachments or links, scrutinize them for any suspicious indications. Monitor further actions taken, such as file downloads or access to potentially malicious links."
-    },
-    {
-      "name": "DMARC failure bypassed domain policy",
-      "severity": "Informational",
-      "attack_tactics": [
-        "Stealth (TA0005)"
-      ],
-      "attack_techniques": [
-        "Social Engineering: Impersonation (T1684.001)"
-      ],
-      "description": "An email with a DMARC result of fail was delivered to a user's Inbox, despite the sender domain having a DMARC policy of reject. This indicates the message should have been rejected according to the domain owner policy, but was instead accepted and delivered, potentially exposing the user to email spoofing or phishing. This suggests a potential policy bypass or misconfiguration in mail filtering.",
       "attackers_goals": "Impersonate internal users or familiar individuals. Trick users into clicking on malicious links or attachments.",
       "investigative_actions": "Check the email address for any unusual spellings. Check the email address for any missing letters. Check the reason DMARC didn't pass and the action. Check if the email was delivered to the recipients based on the action taken, even though DMARC did not pass. Verify whether the sender's IP address has appeared in different log sources before and its reputation. If the message contains attachments or links, scrutinize them for any suspicious indications. Monitor further actions taken, such as file downloads or access to potentially malicious links."
     },

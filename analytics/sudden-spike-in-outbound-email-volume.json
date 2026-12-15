@@ -1,12 +1,11 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Execution (TA0002)",
-    "Credential Access (TA0006)"
+    "Exfiltration (TA0010)"
   ],
   "attack_techniques": [
-    "User Execution (T1204)",
-    "Brute Force: Password Cracking (T1110.002)"
+    "Exfiltration Over Alternative Protocol (T1048)",
+    "Data Transfer Size Limits (T1030)"
   ],
   "attackers_goals": "Extracting valuable information outside the company. Bypass Data Loss Prevention (DLP) by splitting data across multiple emails.",
   "deduplication_period": "2 Hours",
@@ -25,12 +24,11 @@
       "name": "Sudden spike in outbound emails sent to external recipients",
       "severity": "Informational",
       "attack_tactics": [
-        "Execution (TA0002)",
-        "Credential Access (TA0006)"
+        "Exfiltration (TA0010)"
       ],
       "attack_techniques": [
-        "User Execution (T1204)",
-        "Brute Force: Password Cracking (T1110.002)"
+        "Exfiltration Over Alternative Protocol (T1048)",
+        "Data Transfer Size Limits (T1030)"
       ],
       "description": "Unusual amount of emails sent by an internal sender to one or more external recipients within a short timeframe.",
       "attackers_goals": "Extracting valuable information outside the company. Bypass Data Loss Prevention (DLP) by splitting data across multiple emails.",
@@ -40,12 +38,11 @@
       "name": "Sudden spike in outbound emails sent to internal recipients",
       "severity": "Informational",
       "attack_tactics": [
-        "Execution (TA0002)",
-        "Credential Access (TA0006)"
+        "Exfiltration (TA0010)"
       ],
       "attack_techniques": [
-        "User Execution (T1204)",
-        "Brute Force: Password Cracking (T1110.002)"
+        "Exfiltration Over Alternative Protocol (T1048)",
+        "Data Transfer Size Limits (T1030)"
       ],
       "description": "Unusual amount of emails sent by an internal sender to one or more external recipients within a short timeframe.",
       "attackers_goals": "Extracting valuable information outside the company. Bypass Data Loss Prevention (DLP) by splitting data across multiple emails.",

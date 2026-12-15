@@ -1,0 +1,53 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Command and Control (TA0011)"
+  ],
+  "attack_techniques": [
+    "Application Layer Protocol: DNS (T1071.004)"
+  ],
+  "attackers_goals": "Communicate with malware running on your network to control its activities, deliver updates, or take inventory of infected machines.",
+  "deduplication_period": "1 Day",
+  "description": "An internal host resolved an external domain that a Palo Alto Networks firewall categorized as malware-related, the firewall only detected the resolution without blocking it, and the domain is rarely resolved across the organization and globally. This pattern is consistent with malware reaching its infrastructure while prevention was not in effect.",
+  "detection_modules": "",
+  "detector_tags": "Analytics Enhanced NGFW",
+  "investigative_actions": "Identify the process or user that triggered the resolution of the domain and determine whether the traffic is malicious. Determine whether the domain belongs to a reputable organization or is used by a legitimate service. Check whether the firewall subsequently blocked or should block traffic to this domain. Look for other endpoints in the organization that are also resolving this domain.",
+  "name": "NGFW: Internal Host Resolved a Rare Malicious Domain",
+  "required_data": [
+    "Palo Alto Networks Firewall EAL Logs",
+    "Palo Alto Networks Firewall traffic Logs",
+    "Third-Party Firewalls",
+    "XDR Agent",
+    "Palo Alto Networks Firewall threat Logs"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "NGFW: Internal Host Resolved a Rare Malicious Domain (Ransomware)",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Application Layer Protocol: DNS (T1071.004)"
+      ],
+      "description": "An internal host resolved an external domain that a Palo Alto Networks firewall categorized as malware-related, the firewall only detected the resolution without blocking it, and the domain is rarely resolved across the organization and globally. This pattern is consistent with malware reaching its infrastructure while prevention was not in effect.",
+      "attackers_goals": "Communicate with malware running on your network to control its activities, deliver updates, or take inventory of infected machines.",
+      "investigative_actions": "Identify the process or user that triggered the resolution of the domain and determine whether the traffic is malicious. Determine whether the domain belongs to a reputable organization or is used by a legitimate service. Check whether the firewall subsequently blocked or should block traffic to this domain. Look for other endpoints in the organization that are also resolving this domain."
+    },
+    {
+      "name": "NGFW: Internal Host Resolved a Rare Malicious Domain (Compromised Website)",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Application Layer Protocol: DNS (T1071.004)"
+      ],
+      "description": "An internal host resolved an external domain that a Palo Alto Networks firewall categorized as malware-related, the firewall only detected the resolution without blocking it, and the domain is rarely resolved across the organization and globally. This pattern is consistent with malware reaching its infrastructure while prevention was not in effect.",
+      "attackers_goals": "Communicate with malware running on your network to control its activities, deliver updates, or take inventory of infected machines.",
+      "investigative_actions": "Identify the process or user that triggered the resolution of the domain and determine whether the traffic is malicious. Determine whether the domain belongs to a reputable organization or is used by a legitimate service. Check whether the firewall subsequently blocked or should block traffic to this domain. Look for other endpoints in the organization that are also resolving this domain."
+    }
+  ]
+}

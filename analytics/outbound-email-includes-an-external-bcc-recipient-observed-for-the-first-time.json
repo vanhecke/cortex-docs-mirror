@@ -1,12 +1,10 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Execution (TA0002)",
-    "Credential Access (TA0006)"
+    "Exfiltration (TA0010)"
   ],
   "attack_techniques": [
-    "User Execution (T1204)",
-    "Brute Force: Password Cracking (T1110.002)"
+    "Exfiltration Over Alternative Protocol (T1048)"
   ],
   "attackers_goals": "Use BCC to covertly exfiltrate data to an unusual external recipient without visibility to other recipients or monitoring systems.",
   "deduplication_period": "1 Day",
@@ -25,12 +23,10 @@
       "name": "Outbound email sent to an unknown external BCC recipient with no To or CC addresses",
       "severity": "Low",
       "attack_tactics": [
-        "Execution (TA0002)",
-        "Credential Access (TA0006)"
+        "Exfiltration (TA0010)"
       ],
       "attack_techniques": [
-        "User Execution (T1204)",
-        "Brute Force: Password Cracking (T1110.002)"
+        "Exfiltration Over Alternative Protocol (T1048)"
       ],
       "description": "Internal sender BCC'd an external recipient whose address has not been observed in prior communications.",
       "attackers_goals": "Use BCC to covertly exfiltrate data to an unusual external recipient without visibility to other recipients or monitoring systems.",

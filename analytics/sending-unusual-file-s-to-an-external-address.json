@@ -1,11 +1,9 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Initial Access (TA0001)",
     "Exfiltration (TA0010)"
   ],
   "attack_techniques": [
-    "Phishing (T1566)",
     "Exfiltration Over Alternative Protocol (T1048)"
   ],
   "attackers_goals": "Extracting sensitive credentials, potentially leading to account takeover or unauthorized access to internal services. Extracting valuable information outside the company.",

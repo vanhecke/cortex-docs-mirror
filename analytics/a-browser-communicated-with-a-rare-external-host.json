@@ -1,0 +1,39 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Command and Control (TA0011)"
+  ],
+  "attack_techniques": [
+    "Application Layer Protocol (T1071)"
+  ],
+  "attackers_goals": "Redirect the user to an attacker-controlled landing page to deliver a social-engineering lure or payload.",
+  "deduplication_period": "1 Day",
+  "description": "A browser process connected to an external host that is rarely accessed within the organization. This pattern can indicate a user being redirected to an attacker-controlled site, such as the landing page of a ClickFix or malvertising lure.",
+  "detection_modules": "",
+  "detector_tags": "Abnormal Communication Analytics, ClickFix Analytics",
+  "investigative_actions": "Identify the browser and the destination host, and determine whether the traffic is malicious. Look for other endpoints on your network that are also contacting the destination host. Inspect the host or URL for suspicious indicators or its presence in malicious reputation lists. Check whether a terminal command (e.g. a curl one-liner) followed shortly after, which would indicate a ClickFix paste.",
+  "name": "A browser communicated with a rare external host",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "A browser communicated with a rare external host involving a known advertising click domain",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Command and Control (TA0011)",
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Application Layer Protocol (T1071)",
+        "User Execution (T1204)",
+        "User Execution: Malicious Link (T1204.001)"
+      ],
+      "description": "A browser process connected to an external host that is rarely accessed within the organization. This pattern can indicate a user being redirected to an attacker-controlled site, such as the landing page of a ClickFix or malvertising lure, where the host is a known advertising click domain reached through a sponsored ad click.",
+      "attackers_goals": "Redirect the user to an attacker-controlled landing page to deliver a social-engineering lure or payload.",
+      "investigative_actions": "Identify the browser and the destination host, and determine whether the traffic is malicious. Look for other endpoints on your network that are also contacting the destination host. Inspect the host or URL for suspicious indicators or its presence in malicious reputation lists. Check whether a terminal command (e.g. a curl one-liner) followed shortly after, which would indicate a ClickFix paste."
+    }
+  ]
+}

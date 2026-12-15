@@ -13,7 +13,7 @@
   "detection_modules": "",
   "detector_tags": "Virtualization Command Execution",
   "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines were powered off, destroyed, unregistered, or lost their snapshots on this or other virtualization hosts around the same time.",
-  "name": "Uncommon direct virtual machine control command executed on a virtualization host",
+  "name": "Uncommon direct virtual machine control command executed on an ESXi host",
   "required_data": [
     "VMware virtualization servers syslogs"
   ],
@@ -21,7 +21,7 @@
   "test_period": "N/A (single event)",
   "variations": [
     {
-      "name": "Uncommon command used to disrupt multiple virtual machines on a virtualization host",
+      "name": "Uncommon command used to disrupt multiple virtual machines on an ESXi host",
       "severity": "High",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -39,7 +39,7 @@
       "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines were powered off, destroyed, unregistered, or lost their snapshots on this or other virtualization hosts around the same time."
     },
     {
-      "name": "Uncommon command removed a virtual machine, its disk, or its snapshots on a virtualization host",
+      "name": "Uncommon command removed a virtual machine, its disk, or its snapshots on an ESXi host",
       "severity": "Medium",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -56,7 +56,7 @@
       "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check whether virtual machines were powered off, destroyed, unregistered, or lost their snapshots on this or other virtualization hosts around the same time."
     },
     {
-      "name": "Uncommon command modified the virtual machine inventory on a virtualization host",
+      "name": "Uncommon command modified the virtual machine inventory on an ESXi host",
       "severity": "Medium",
       "attack_tactics": [
         "Execution (TA0002)",

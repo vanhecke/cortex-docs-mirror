@@ -1,12 +1,10 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Execution (TA0002)",
-    "Credential Access (TA0006)"
+    "Initial Access (TA0001)"
   ],
   "attack_techniques": [
-    "User Execution (T1204)",
-    "Brute Force: Password Cracking (T1110.002)"
+    "Phishing (T1566)"
   ],
   "attackers_goals": "BCC enables sending the same email to multiple hidden recipients without revealing them to each other.",
   "deduplication_period": "1 Hour 30 Minutes",
@@ -25,12 +23,10 @@
       "name": "External email with only a hidden internal BCC recipient",
       "severity": "Informational",
       "attack_tactics": [
-        "Execution (TA0002)",
-        "Credential Access (TA0006)"
+        "Initial Access (TA0001)"
       ],
       "attack_techniques": [
-        "User Execution (T1204)",
-        "Brute Force: Password Cracking (T1110.002)"
+        "Phishing (T1566)"
       ],
       "description": "External email with no visible recipients, mailbox owner is hidden in BCC.",
       "attackers_goals": "BCC enables sending the same email to multiple hidden recipients without revealing them to each other.",

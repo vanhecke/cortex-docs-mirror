@@ -63,20 +63,6 @@
       "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
     },
     {
-      "name": "AI-determined combination of risky alerts under the same actor process: unsigned dll hijack into a microsoft process and possible dll side loading into a microsoft process from a suspicious folder",
-      "severity": "High",
-      "attack_tactics": [
-        "Execution (TA0002)"
-      ],
-      "attack_techniques": [
-        "User Execution (T1204)",
-        "Native API (T1106)"
-      ],
-      "description": "A combination of the following alerts detected under the same actor process: Unsigned DLL Hijack into a Microsoft process, Possible DLL Side-Loading into a Microsoft process from a suspicious folder.",
-      "attackers_goals": "Perform multiple activities to achieve the attacker's goals in the target environment.",
-      "investigative_actions": "Investigate the actor process of these alerts. Track down other suspicious activity under this actor process."
-    },
-    {
       "name": "AI-determined combination of risky alerts under the same actor process: commonly abused process launched as a system service and elevation to system via service creation",
       "severity": "High",
       "attack_tactics": [

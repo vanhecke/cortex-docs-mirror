@@ -20,6 +20,19 @@
   "test_period": "N/A (single event)",
   "variations": [
     {
+      "name": "Globally uncommon high entropy process was executed by an untrusted CGO",
+      "severity": "Low",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Obfuscated Files or Information (T1027)"
+      ],
+      "description": "A process with high entropy and a globally uncommon hash was executed by an untrusted CGO.",
+      "attackers_goals": "Adversaries may attempt to make an executable difficult to discover or analyze by compressing, encrypting, encoding, or otherwise obfuscating its contents.",
+      "investigative_actions": "Check if the process' file is either compressed, encrypted, obfuscated or packed."
+    },
+    {
       "name": "Globally uncommon high entropy process was executed by a web server process or CGO",
       "severity": "Low",
       "attack_tactics": [

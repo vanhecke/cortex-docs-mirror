@@ -18,12 +18,12 @@
   "required_data": [
     "Microsoft 365 Emails"
   ],
-  "severity": "Low",
+  "severity": "Informational",
   "test_period": "N/A (single event)",
   "variations": [
     {
       "name": "External email with file-sharing link containing auto-download parameter",
-      "severity": "Low",
+      "severity": "Informational",
       "attack_tactics": [
         "Initial Access (TA0001)",
         "Execution (TA0002)"

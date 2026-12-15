@@ -23,7 +23,7 @@
   "variations": [
     {
       "name": "Unusual file-sharing links for organization",
-      "severity": "Low",
+      "severity": "Informational",
       "attack_tactics": [
         "Initial Access (TA0001)",
         "Execution (TA0002)"

@@ -1,0 +1,22 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Lateral Movement (TA0008)"
+  ],
+  "attack_techniques": [
+    "Remote Services: Windows Remote Management (T1021.006)"
+  ],
+  "attackers_goals": "Attacker may use Evil-WinRM, as a post-exploitation tool, to execute commands on a remote hosts, in an attempt to gain persistence or move laterally in the network.",
+  "deduplication_period": "1 Day",
+  "description": "The post exploitation tool Evil-WinRM was executed by a remote host.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Track the WinRM HTTP/S traffic (ports 5985/5986) to the host to identify the remote host. Inspect the system for additional suspicious activity by WinRM (for example by wsmprovhost.exe).",
+  "name": "Evil-WinRM execution",
+  "required_data": [
+    "XDR Agent with eXtended Threat Hunting (XTH)"
+  ],
+  "severity": "Medium",
+  "test_period": "N/A (single event)",
+  "variations": []
+}

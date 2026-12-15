@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Stealth (TA0005)"
+  ],
+  "attack_techniques": [
+    "Social Engineering: Impersonation (T1684.001)"
+  ],
+  "attackers_goals": "Impersonate trusted email domains to conduct phishing, fraud, or credential theft.",
+  "deduplication_period": "1 Hour 30 Minutes",
+  "description": "The email has a suspicious DKIM result of none, fail, or policy, which may indicate a potential domain misconfiguration or spoofing.",
+  "detection_modules": "Email",
+  "detector_tags": "Spoofing",
+  "investigative_actions": "Check the email address for any unusual spellings, missing letters, or unknown domains. Examine the sender's IP address and reputation, and check why DKIM didn't pass. Verify whether the sender's IP address has appeared in different log sources before, and if it is recognizable. If the message contains attachments or links, scrutinize them for any suspicious indications. Monitor further actions taken, such as file downloads or access to potentially malicious links.",
+  "name": "Suspicious DKIM outcome",
+  "required_data": [
+    "Microsoft 365 Emails"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Known domain DKIM deviation",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Social Engineering: Impersonation (T1684.001)"
+      ],
+      "description": "An email was sent from a domain that historically passed DKIM checks, but returned a suspicious DKIM result of fail, none or policy. This deviation may indicate an attempt to spoof or impersonate a legitimate external sender. Such sudden DKIM outcome from a previously trusted external domain warrants further investigation.",
+      "attackers_goals": "Impersonate trusted email domains to conduct phishing, fraud, or credential theft.",
+      "investigative_actions": "Check the email address for any unusual spellings, missing letters, or unknown domains. Examine the sender's IP address and reputation, and check why DKIM didn't pass. Verify whether the sender's IP address has appeared in different log sources before, and if it is recognizable. If the message contains attachments or links, scrutinize them for any suspicious indications. Monitor further actions taken, such as file downloads or access to potentially malicious links."
+    }
+  ]
+}

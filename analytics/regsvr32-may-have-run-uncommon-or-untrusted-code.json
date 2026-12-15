@@ -1,0 +1,62 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Stealth (TA0005)"
+  ],
+  "attack_techniques": [
+    "System Binary Proxy Execution: Regsvr32 (T1218.010)"
+  ],
+  "attackers_goals": "Proxy execution of arbitrary code or remote scriptlets via a Microsoft-signed binary.",
+  "deduplication_period": "1 Day",
+  "description": "Regsvr32 may be used to run arbitrary code by passing it's path as a parameter.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Inspect the URL/scriptlet referenced by the '/i' parameter. Verify whether scrobj.dll (COM scriptlet) was loaded.* Check if the remote location is known to be malicious.* Investigate the process execution chain leading to this event.* Investigate all actions triggered by Regsvr32.",
+  "name": "Regsvr32 may have run uncommon or untrusted code",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Regsvr32 may have run code from an uncommon remote location",
+      "severity": "High",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Binary Proxy Execution: Regsvr32 (T1218.010)"
+      ],
+      "description": "Regsvr32 may be used to run arbitrary code by passing it's path as a parameter. The code may also be hosted on an uncommon remote location.",
+      "attackers_goals": "Proxy execution of arbitrary code or remote scriptlets via a Microsoft-signed binary.",
+      "investigative_actions": "Inspect the URL/scriptlet referenced by the '/i' parameter. Verify whether scrobj.dll (COM scriptlet) was loaded.* Check if the remote location is known to be malicious.* Investigate the process execution chain leading to this event.* Investigate all actions triggered by Regsvr32."
+    },
+    {
+      "name": "Regsvr32 may have loaded a scriptlet from an uncommon location",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Binary Proxy Execution: Regsvr32 (T1218.010)"
+      ],
+      "description": "Regsvr32 may be used to run arbitrary code by passing it's path as a parameter. The code is a scriptlet loaded from an uncommon location.",
+      "attackers_goals": "Proxy execution of arbitrary code or remote scriptlets via a Microsoft-signed binary.",
+      "investigative_actions": "Inspect the URL/scriptlet referenced by the '/i' parameter. Verify whether scrobj.dll (COM scriptlet) was loaded.* Check if the remote location is known to be malicious.* Investigate the process execution chain leading to this event.* Investigate all actions triggered by Regsvr32."
+    },
+    {
+      "name": "Regsvr32 may have run code from an uncommon local path",
+      "severity": "Low",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Binary Proxy Execution: Regsvr32 (T1218.010)"
+      ],
+      "description": "Regsvr32 may be used to run arbitrary code by passing it's path as a parameter. The code may also be loaded from a rare path.",
+      "attackers_goals": "Proxy execution of arbitrary code or remote scriptlets via a Microsoft-signed binary.",
+      "investigative_actions": "Inspect the URL/scriptlet referenced by the '/i' parameter. Verify whether scrobj.dll (COM scriptlet) was loaded.* Check if the remote location is known to be malicious.* Investigate the process execution chain leading to this event.* Investigate all actions triggered by Regsvr32."
+    }
+  ]
+}

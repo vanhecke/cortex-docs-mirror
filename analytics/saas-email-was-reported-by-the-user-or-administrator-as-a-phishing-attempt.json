@@ -1,10 +1,10 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Collection (TA0009)"
+    "Initial Access (TA0001)"
   ],
   "attack_techniques": [
-    "Email Collection (T1114)"
+    "Phishing (T1566)"
   ],
   "attackers_goals": "Trick the user into interacting with a malicious email by disguising it as legitimate, potentially leading to credential theft, malware infection, or data exfiltration.",
   "deduplication_period": "1 Hour",
@@ -23,10 +23,10 @@
       "name": "SAAS - Phishing report with suspicious verdict on internal domain sender",
       "severity": "Low",
       "attack_tactics": [
-        "Collection (TA0009)"
+        "Initial Access (TA0001)"
       ],
       "attack_techniques": [
-        "Email Collection (T1114)"
+        "Phishing (T1566)"
       ],
       "description": "An email with an internal sender domain was reported as a phishing attempt.This may indicate either a compromised internal account or an external attacker impersonating an internal user.",
       "attackers_goals": "Trick the user into interacting with a malicious email by disguising it as legitimate, potentially leading to credential theft, malware infection, or data exfiltration.",
@@ -36,10 +36,10 @@
       "name": "SAAS - Phishing report with with suspicious verdict",
       "severity": "Low",
       "attack_tactics": [
-        "Collection (TA0009)"
+        "Initial Access (TA0001)"
       ],
       "attack_techniques": [
-        "Email Collection (T1114)"
+        "Phishing (T1566)"
       ],
       "description": "An email with a Malware/Block verdict reported by the user or administrator has been detected.",
       "attackers_goals": "Trick the user into interacting with a malicious email by disguising it as legitimate, potentially leading to credential theft, malware infection, or data exfiltration.",

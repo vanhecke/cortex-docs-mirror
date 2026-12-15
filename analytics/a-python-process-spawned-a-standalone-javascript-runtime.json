@@ -1,0 +1,40 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "Command and Scripting Interpreter (T1059)",
+    "Command and Scripting Interpreter: JavaScript (T1059.007)",
+    "Command and Scripting Interpreter: Python (T1059.006)"
+  ],
+  "attackers_goals": "Hand execution over from a compromised Python environment to a standalone JavaScript runtime to run a malicious payload and steal developer or cloud credentials.",
+  "deduplication_period": "1 Day",
+  "description": "A Python process spawned a standalone JavaScript runtime (Bun or Deno). This cross-runtime execution is uncommon in legitimate workflows and is associated with supply-chain campaigns.",
+  "detection_modules": "",
+  "detector_tags": "",
+  "investigative_actions": "Determine whether it is legitimate for this Python environment to invoke a Bun or Deno runtime. Review the JavaScript payload executed by the runtime and the package that triggered it. Inspect the environment for malicious python scripts. Check for follow-on activity such as reading Git authentication tokens or cloud credentials.",
+  "name": "A Python process spawned a standalone JavaScript runtime",
+  "required_data": [
+    "XDR Agent"
+  ],
+  "severity": "Low",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "A Python process spawned a standalone JavaScript runtime with an anomalous process chain",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter (T1059)",
+        "Command and Scripting Interpreter: JavaScript (T1059.007)",
+        "Command and Scripting Interpreter: Python (T1059.006)"
+      ],
+      "description": "A Python process spawned a standalone JavaScript runtime (Bun or Deno). This cross-runtime execution is uncommon in legitimate workflows and is associated with supply-chain campaigns.",
+      "attackers_goals": "Hand execution over from a compromised Python environment to a standalone JavaScript runtime to run a malicious payload and steal developer or cloud credentials.",
+      "investigative_actions": "Determine whether it is legitimate for this Python environment to invoke a Bun or Deno runtime. Review the JavaScript payload executed by the runtime and the package that triggered it. Inspect the environment for malicious python scripts. Check for follow-on activity such as reading Git authentication tokens or cloud credentials."
+    }
+  ]
+}

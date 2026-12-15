@@ -21,6 +21,19 @@
   "test_period": "2 Hours",
   "variations": [
     {
+      "name": "An injected process accessed a rare external host",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "An injected process accessed a rare external host.",
+      "attackers_goals": "Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.",
+      "investigative_actions": "Investigate the compromised process. Check the rare remote host."
+    },
+    {
       "name": "A process compromised by DLL sideloading accessed a rare external host and transferred a large amount of data",
       "severity": "High",
       "attack_tactics": [
@@ -34,8 +47,21 @@
       "investigative_actions": "Investigate the compromised process. Check the rare remote host."
     },
     {
-      "name": "A process compromised by DLL sideloading accessed a rare external host",
+      "name": "A process sideloading a DLL accessed a rare external host with unusual characteristics",
       "severity": "Medium",
+      "attack_tactics": [
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Application Layer Protocol (T1071)"
+      ],
+      "description": "A process sideloading a DLL accessed a rare external host with unusual characteristics.",
+      "attackers_goals": "Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.",
+      "investigative_actions": "Investigate the compromised process. Check the rare remote host."
+    },
+    {
+      "name": "A process compromised by DLL sideloading accessed a rare external host",
+      "severity": "Informational",
       "attack_tactics": [
         "Command and Control (TA0011)"
       ],
@@ -43,19 +69,6 @@
         "Application Layer Protocol (T1071)"
       ],
       "description": "A process compromised by DLL sideloading accessed a rare external host.",
-      "attackers_goals": "Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.",
-      "investigative_actions": "Investigate the compromised process. Check the rare remote host."
-    },
-    {
-      "name": "An injected process accessed a rare external host",
-      "severity": "Medium",
-      "attack_tactics": [
-        "Command and Control (TA0011)"
-      ],
-      "attack_techniques": [
-        "Application Layer Protocol (T1071)"
-      ],
-      "description": "An injected process accessed a rare external host.",
       "attackers_goals": "Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.",
       "investigative_actions": "Investigate the compromised process. Check the rare remote host."
     }

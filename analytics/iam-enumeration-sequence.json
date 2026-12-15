@@ -9,7 +9,7 @@
     "Cloud Service Discovery (T1526)"
   ],
   "attackers_goals": "Gather information about the cloud environment, including IAM users, groups, roles, and policies.",
-  "deduplication_period": "7 Days",
+  "deduplication_period": "1 Day",
   "description": "An identity has executed a sequence of events which may be related to an IAM recon enumeration.",
   "detection_modules": "Cloud",
   "detector_tags": "",
@@ -23,6 +23,36 @@
   "test_period": "10 Minutes",
   "variations": [
     {
+      "name": "Suspicious IAM enumeration sequence",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "Account Discovery (T1087)",
+        "Permission Groups Discovery (T1069)",
+        "Cloud Service Discovery (T1526)"
+      ],
+      "description": "A sequence of events which may be related to an IAM recon enumeration was executed by an identity performing suspicious activity.",
+      "attackers_goals": "Gather information about the cloud environment, including IAM users, groups, roles, and policies.",
+      "investigative_actions": "Verify whether the API calls were made by the identity and check for any additional related calls."
+    },
+    {
+      "name": "IAM Enumeration sequence by a workload identity",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "Account Discovery (T1087)",
+        "Permission Groups Discovery (T1069)",
+        "Cloud Service Discovery (T1526)"
+      ],
+      "description": "An identity has executed a sequence of events which may be related to an IAM recon enumeration.",
+      "attackers_goals": "Gather information about the cloud environment, including IAM users, groups, roles, and policies.",
+      "investigative_actions": "Verify whether the API calls were made by the identity and check for any additional related calls."
+    },
+    {
       "name": "IAM Enumeration sequence executed from a cloud Internet facing instance",
       "severity": "Low",
       "attack_tactics": [
@@ -34,6 +64,51 @@
         "Cloud Service Discovery (T1526)"
       ],
       "description": "A cloud Internet facing instance performed an unusual IAM enumeration.",
+      "attackers_goals": "Gather information about the cloud environment, including IAM users, groups, roles, and policies.",
+      "investigative_actions": "Verify whether the API calls were made by the identity and check for any additional related calls."
+    },
+    {
+      "name": "IAM Enumeration sequence by an identity that was not seen before",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "Account Discovery (T1087)",
+        "Permission Groups Discovery (T1069)",
+        "Cloud Service Discovery (T1526)"
+      ],
+      "description": "An identity has executed a sequence of events which may be related to an IAM recon enumeration.",
+      "attackers_goals": "Gather information about the cloud environment, including IAM users, groups, roles, and policies.",
+      "investigative_actions": "Verify whether the API calls were made by the identity and check for any additional related calls."
+    },
+    {
+      "name": "IAM Enumeration sequence on OCI",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "Account Discovery (T1087)",
+        "Permission Groups Discovery (T1069)",
+        "Cloud Service Discovery (T1526)"
+      ],
+      "description": "An identity has executed a sequence of events on OCI which may be related to an IAM recon enumeration.",
+      "attackers_goals": "Gather information about the cloud environment, including IAM users, groups, roles, and policies.",
+      "investigative_actions": "Verify whether the API calls were made by the identity and check for any additional related calls."
+    },
+    {
+      "name": "IAM Enumeration sequence on OCI without principal enumeration",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "Account Discovery (T1087)",
+        "Permission Groups Discovery (T1069)",
+        "Cloud Service Discovery (T1526)"
+      ],
+      "description": "An identity has executed a sequence of OCI IAM read operations without enumerating principals or credentials.",
       "attackers_goals": "Gather information about the cloud environment, including IAM users, groups, roles, and policies.",
       "investigative_actions": "Verify whether the API calls were made by the identity and check for any additional related calls."
     }

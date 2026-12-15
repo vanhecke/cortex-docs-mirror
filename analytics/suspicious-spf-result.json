@@ -7,7 +7,7 @@
     "Social Engineering: Impersonation (T1684.001)"
   ],
   "attackers_goals": "Impersonate internal users or familiar individuals. Trick users into clicking on malicious links or attachments.",
-  "deduplication_period": "1 Day",
+  "deduplication_period": "1 Hour 30 Minutes",
   "description": "The email has a suspicious SPF result of fail, soft fail, or policy, which may indicate a potential domain misconfiguration or spoofing.",
   "detection_modules": "Email",
   "detector_tags": "Spoofing",

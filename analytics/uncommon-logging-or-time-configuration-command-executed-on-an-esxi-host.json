@@ -8,11 +8,11 @@
   ],
   "attackers_goals": "Backdate malicious activity on the hypervisor, or stop the host from recording or forwarding logs to hide evidence.",
   "deduplication_period": "1 Day",
-  "description": "An uncommon esxcli logging or time configuration command (syslog, audit records, system time, clock, NTP, or PTP) was executed on a virtualization host. Attackers change the host clock or its time source to backdate their activity, or change logging to stop the host from recording or forwarding evidence.",
+  "description": "An uncommon logging or time configuration command (syslog, audit records, system time, clock, NTP, or PTP) was executed on a virtualization host. Attackers change the host clock or its time source to backdate their activity, or change logging to stop the host from recording or forwarding evidence.",
   "detection_modules": "",
   "detector_tags": "Virtualization Command Execution",
   "investigative_actions": "Confirm whether the command is part of a planned logging or time configuration change on this host. Review who initiated the session on the host around the execution time. Compare the current syslog, audit record, time, and NTP/PTP settings of the host to a known-good baseline.",
-  "name": "Uncommon esxcli logging or time configuration command",
+  "name": "Uncommon logging or time configuration command executed on an ESXi host",
   "required_data": [
     "VMware virtualization servers syslogs"
   ],
@@ -20,7 +20,7 @@
   "test_period": "N/A (single event)",
   "variations": [
     {
-      "name": "Uncommon ESXi system time or time source change",
+      "name": "Uncommon command changed the system time or time source of an ESXi host",
       "severity": "Medium",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -30,12 +30,12 @@
         "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
         "Indicator Removal: Timestomp (T1070.006)"
       ],
-      "description": "An uncommon esxcli logging or time configuration command (syslog, audit records, system time, clock, NTP, or PTP) was executed on a virtualization host. Attackers change the host clock or its time source to backdate their activity, or change logging to stop the host from recording or forwarding evidence.",
+      "description": "An uncommon logging or time configuration command (syslog, audit records, system time, clock, NTP, or PTP) was executed on a virtualization host. Attackers change the host clock or its time source to backdate their activity, or change logging to stop the host from recording or forwarding evidence.",
       "attackers_goals": "Backdate malicious activity on the hypervisor, or stop the host from recording or forwarding logs to hide evidence.",
       "investigative_actions": "Confirm whether the command is part of a planned logging or time configuration change on this host. Review who initiated the session on the host around the execution time. Compare the current syslog, audit record, time, and NTP/PTP settings of the host to a known-good baseline."
     },
     {
-      "name": "Uncommon ESXi log forwarding or retention tampering",
+      "name": "Uncommon command tampered with log forwarding or retention on an ESXi host",
       "severity": "Medium",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -45,12 +45,12 @@
         "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
         "Disable or Modify Tools (T1685)"
       ],
-      "description": "An uncommon esxcli logging or time configuration command (syslog, audit records, system time, clock, NTP, or PTP) was executed on a virtualization host. Attackers change the host clock or its time source to backdate their activity, or change logging to stop the host from recording or forwarding evidence.",
+      "description": "An uncommon logging or time configuration command (syslog, audit records, system time, clock, NTP, or PTP) was executed on a virtualization host. Attackers change the host clock or its time source to backdate their activity, or change logging to stop the host from recording or forwarding evidence.",
       "attackers_goals": "Backdate malicious activity on the hypervisor, or stop the host from recording or forwarding logs to hide evidence.",
       "investigative_actions": "Confirm whether the command is part of a planned logging or time configuration change on this host. Review who initiated the session on the host around the execution time. Compare the current syslog, audit record, time, and NTP/PTP settings of the host to a known-good baseline."
     },
     {
-      "name": "Uncommon ESXi syslog configuration change",
+      "name": "Uncommon command changed the syslog configuration of an ESXi host",
       "severity": "Low",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -60,7 +60,7 @@
         "Command and Scripting Interpreter: Hypervisor CLI (T1059.012)",
         "Disable or Modify Tools (T1685)"
       ],
-      "description": "An uncommon esxcli logging or time configuration command (syslog, audit records, system time, clock, NTP, or PTP) was executed on a virtualization host. Attackers change the host clock or its time source to backdate their activity, or change logging to stop the host from recording or forwarding evidence.",
+      "description": "An uncommon logging or time configuration command (syslog, audit records, system time, clock, NTP, or PTP) was executed on a virtualization host. Attackers change the host clock or its time source to backdate their activity, or change logging to stop the host from recording or forwarding evidence.",
       "attackers_goals": "Backdate malicious activity on the hypervisor, or stop the host from recording or forwarding logs to hide evidence.",
       "investigative_actions": "Confirm whether the command is part of a planned logging or time configuration change on this host. Review who initiated the session on the host around the execution time. Compare the current syslog, audit record, time, and NTP/PTP settings of the host to a known-good baseline."
     }

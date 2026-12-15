@@ -14,12 +14,15 @@
   "investigative_actions": "Review the email headers and metadata of to identify potential spoofing techniques or unusual routing patterns. Analyze any URLs or attachments in a secure sandbox environment to detect possible malware or phishing attempts. Correlate findings with recent alerts in the SIEM to assess whether similar accumulation patterns are forming. Engage potentially affected users to understand if any actions were taken in response to this email, which could increase the overall risk. Document and escalate findings if the accumulation of warnings suggests a broader phishing campaign.",
   "name": "Suspicious theme and sentiment in email",
   "required_data": [
-    "Box Audit Log",
-    "DropBox",
-    "Google Workspace Audit Logs",
+    "AzureAD",
+    "Azure SignIn Log",
+    "Idira",
+    "Duo",
+    "Okta",
+    "OneLogin",
+    "PingOne",
     "Microsoft 365 Emails",
-    "Office 365 Audit",
-    "Okta Audit Log"
+    "Office 365 Audit"
   ],
   "severity": "Informational",
   "test_period": "1 Hour",

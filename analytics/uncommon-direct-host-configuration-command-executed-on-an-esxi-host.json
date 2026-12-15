@@ -13,7 +13,7 @@
   "detection_modules": "",
   "detector_tags": "Virtualization Command Execution",
   "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time.",
-  "name": "Uncommon direct host configuration command executed on a virtualization host",
+  "name": "Uncommon direct host configuration command executed on an ESXi host",
   "required_data": [
     "VMware virtualization servers syslogs"
   ],
@@ -21,7 +21,7 @@
   "test_period": "N/A (single event)",
   "variations": [
     {
-      "name": "Uncommon command weakened host security and enabled shell access on a virtualization host",
+      "name": "Uncommon command weakened host security and enabled shell access on an ESXi host",
       "severity": "High",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -41,7 +41,7 @@
       "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time."
     },
     {
-      "name": "Uncommon command destroyed or removed a datastore on a virtualization host",
+      "name": "Uncommon command destroyed or removed a datastore on an ESXi host",
       "severity": "Medium",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -58,7 +58,7 @@
       "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time."
     },
     {
-      "name": "Uncommon command weakened host security controls on a virtualization host",
+      "name": "Uncommon command weakened host security controls on an ESXi host",
       "severity": "Medium",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -75,7 +75,7 @@
       "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time."
     },
     {
-      "name": "Uncommon command enabled shell access on a virtualization host",
+      "name": "Uncommon command enabled shell access on an ESXi host",
       "severity": "Medium",
       "attack_tactics": [
         "Execution (TA0002)",
@@ -92,7 +92,7 @@
       "investigative_actions": "Confirm whether the command is part of a legitimate change / maintenance activity on this host. Review who initiated the session on the host around the execution time. Check for SSH or ESXi Shell logins to the host after the command, and for changes to the host security settings or datastores on this or other virtualization hosts around the same time."
     },
     {
-      "name": "Uncommon command put a virtualization host into maintenance mode",
+      "name": "Uncommon command put an ESXi host into maintenance mode",
       "severity": "Low",
       "attack_tactics": [
         "Execution (TA0002)",

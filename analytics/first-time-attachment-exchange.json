@@ -1,12 +1,12 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Execution (TA0002)",
-    "Credential Access (TA0006)"
+    "Initial Access (TA0001)",
+    "Execution (TA0002)"
   ],
   "attack_techniques": [
-    "User Execution (T1204)",
-    "Brute Force: Password Cracking (T1110.002)"
+    "Phishing: Spearphishing Attachment (T1566.001)",
+    "User Execution: Malicious File (T1204.002)"
   ],
   "attackers_goals": "Trick the user on clicking the link or opening attachments, while avoiding detection.",
   "deduplication_period": "1 Hour 30 Minutes",

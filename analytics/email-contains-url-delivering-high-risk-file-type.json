@@ -1,12 +1,12 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Execution (TA0002)",
-    "Credential Access (TA0006)"
+    "Initial Access (TA0001)",
+    "Execution (TA0002)"
   ],
   "attack_techniques": [
-    "User Execution (T1204)",
-    "Brute Force: Password Cracking (T1110.002)"
+    "Phishing: Spearphishing Link (T1566.002)",
+    "User Execution: Malicious File (T1204.002)"
   ],
   "attackers_goals": "To bypass attachment-based blocking by delivering malware or exploiting payloads via URLs pointing to file types commonly blocked by email vendors.",
   "deduplication_period": "1 Hour 30 Minutes",
@@ -25,12 +25,12 @@
       "name": "External email with URL delivers blocked file types",
       "severity": "Low",
       "attack_tactics": [
-        "Execution (TA0002)",
-        "Credential Access (TA0006)"
+        "Initial Access (TA0001)",
+        "Execution (TA0002)"
       ],
       "attack_techniques": [
-        "User Execution (T1204)",
-        "Brute Force: Password Cracking (T1110.002)"
+        "Phishing: Spearphishing Link (T1566.002)",
+        "User Execution: Malicious File (T1204.002)"
       ],
       "description": "Emails with URLs linking to file types commonly blocked by email vendors due to their use in malware delivery.",
       "attackers_goals": "To bypass attachment-based blocking by delivering malware or exploiting payloads via URLs pointing to file types commonly blocked by email vendors.",

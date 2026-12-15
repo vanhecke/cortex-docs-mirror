@@ -16,7 +16,8 @@
   "required_data": [
     "AWS Audit Log",
     "Azure Audit Log",
-    "Gcp Audit Log"
+    "Gcp Audit Log",
+    "Kubernetes Audit Logs"
   ],
   "severity": "Low",
   "test_period": "N/A (single event)",

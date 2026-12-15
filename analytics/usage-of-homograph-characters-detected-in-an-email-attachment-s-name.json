@@ -1,12 +1,12 @@
 {
   "activation_period": "14 Days",
   "attack_tactics": [
-    "Execution (TA0002)",
-    "Credential Access (TA0006)"
+    "Initial Access (TA0001)",
+    "Stealth (TA0005)"
   ],
   "attack_techniques": [
-    "User Execution (T1204)",
-    "Brute Force: Password Cracking (T1110.002)"
+    "Phishing: Spearphishing Attachment (T1566.001)",
+    "Masquerading (T1036)"
   ],
   "attackers_goals": "Evade file scanner defenses, tricking recipients into running malicious attachments.",
   "deduplication_period": "1 Day",
@@ -25,12 +25,12 @@
       "name": "Usage of homograph characters detected in an email attachment(s) extension",
       "severity": "Low",
       "attack_tactics": [
-        "Execution (TA0002)",
-        "Credential Access (TA0006)"
+        "Initial Access (TA0001)",
+        "Stealth (TA0005)"
       ],
       "attack_techniques": [
-        "User Execution (T1204)",
-        "Brute Force: Password Cracking (T1110.002)"
+        "Phishing: Spearphishing Attachment (T1566.001)",
+        "Masquerading (T1036)"
       ],
       "description": "Detected non-latin characters within an email attachment's extension(s). Detected characters resembling Latin letters within an email attachment(s) name. This method could be used as a method to evade text or file scanners and analyzers.",
       "attackers_goals": "Evade file scanner defenses, tricking recipients into running malicious attachments.",

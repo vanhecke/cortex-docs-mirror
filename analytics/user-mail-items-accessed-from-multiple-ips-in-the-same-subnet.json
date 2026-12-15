@@ -11,7 +11,7 @@
   "attackers_goals": "An adversary may access user mail items from multiple IP addresses within the same subnet, which can aid in evading per-IP rate limits and avoiding detection while maintaining persistent access to a compromised mailbox.",
   "deduplication_period": "1 Day",
   "description": "A user's Exchange mailbox was accessed from multiple distinct caller IPs that all reside in the same /16 subnet within a short time window. This pattern is characteristic of VPS abuse and IP rotation designed to evade per-IP velocity controls.",
-  "detection_modules": "Identity Threat Module",
+  "detection_modules": "Identity Threat Module, Email",
   "detector_tags": "Extortion",
   "investigative_actions": "Enumerate every caller IP in the subnet that accessed the user's mailbox in the past 24h and check their SPUR/threat-intel reputation. Inspect the user's sessions: look for new OAuth grants, new inbox rules, MFA changes and revoke active sessions. Correlate the subnet/ASN with other tenant users to determine the scope.",
   "name": "User mail items accessed from multiple IPs in the same subnet",
