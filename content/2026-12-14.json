@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-14",
+  "sha": "89c7c9f3f33a200a5d3f35e29d78090a37a98230",
+  "committed_at": "2026-12-14T23:09:07+02:00",
+  "packs": [
+    {
+      "name": "AWS-GuardDuty",
+      "insertions": 164,
+      "deletions": 27
+    },
+    {
+      "name": "Base",
+      "insertions": 112,
+      "deletions": 4
+    },
+    {
+      "name": "CertificateManagerSaaS",
+      "insertions": 4356,
+      "deletions": 0
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 23,
+      "deletions": 5
+    },
+    {
+      "name": "DockerAIGov",
+      "insertions": 349,
+      "deletions": 0
+    },
+    {
+      "name": "FeedIntel471",
+      "insertions": 6694,
+      "deletions": 716
+    },
+    {
+      "name": "Stairwell",
+      "insertions": 6161,
+      "deletions": 16
+    }
+  ],
+  "commits": [
+    {
+      "sha": "f97dc96800c74e1564398130108b4152dc9e4bb9",
+      "subject": "[Mapping] Add Docker AI Governance pack (#46182)"
+    },
+    {
+      "sha": "64c77ccd6d585f8191067434e159e5a996d6b7fc",
+      "subject": "CIAC-19879 AWS GuardDuty Event Collector - add cloud_posture and cloud_runtime_security licenses (#46934)"
+    },
+    {
+      "sha": "75a58c572e2581dd2a3f4a4372f601d9ec4ca85e",
+      "subject": "Contrib intel471 credentials incidents (#46913)"
+    },
+    {
+      "sha": "e9877c6b26f4459b4e8d55223e74295ef68709aa",
+      "subject": "Add the Certificate Manager SaaS pack (#46927)"
+    },
+    {
+      "sha": "394f1c4f7eb39a7611980e68ec28eef002b3d7f7",
+      "subject": "CIAC-19682 and CIAC-19681 - Restrict pickle deserialization of input files (#46920)"
+    },
+    {
+      "sha": "f5c47ab4c7e07c771c0523c0cfdd2238b5eedd44",
+      "subject": "CommonScripts: bump office-utils docker image (#46921)"
+    },
+    {
+      "sha": "89c7c9f3f33a200a5d3f35e29d78090a37a98230",
+      "subject": "Stairwell pack v2.0.0: new Stairwell integration, Inception deprecated (#46959)"
+    }
+  ]
+}
