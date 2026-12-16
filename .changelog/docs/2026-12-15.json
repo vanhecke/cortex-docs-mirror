@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "source": "docs",
+  "sha": "f050d2125cff70e193e3960d2d0788b356715720",
+  "headline": "New cidr_contains_cidr XQL operator; GCP Pub/Sub ingestion rewritten and its normalized-log dataset corrected",
+  "summary_md": "- A new boolean operator, `cidr_contains_cidr`, appears in the Cortex Agentix XQL operator reference.\n- The GCP Pub/Sub ingestion page was rewritten end to end, and two of its stated facts changed along the way.\n- The `cortexcli image sbom` usage line was corrected: options now precede the image name.\n- The GitLab, Harbor and JFrog container registry pages dropped a stale screenshot and fixed list nesting — no procedural change.",
+  "highlights": [
+    {
+      "title": "`cidr_contains_cidr` added to the XQL boolean operators",
+      "detail": "It checks whether one CIDR range is fully contained within another, returning true when every address of the inner range falls inside the outer one; both arguments are strings in CIDR notation.",
+      "paths": [
+        "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/supported-operators"
+      ]
+    },
+    {
+      "title": "Normalized GCP flow and DNS logs are now queried from `xdr_data`, not `xdr_dataset`",
+      "detail": "Every reference to the dataset holding the `network_story` preset changed name on the Pub/Sub page, so a query copied from the old text would not have resolved.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google/google-cloud-platform/ingest-logs-and-data-from-a-gcp-pub-sub"
+      ]
+    },
+    {
+      "title": "`cortexcli image sbom` ignores options placed after the image name",
+      "detail": "The usage line moved `[command options]` ahead of `<image name>` and a new note states that trailing options are ignored.",
+      "paths": [
+        "xsiam/reference-and-developer-docs/about-cortex-cli/cortex-cli-for-cloud-workload-protection"
+      ]
+    },
+    {
+      "title": "GCP Pub/Sub setup is split into a GCP-side and a Cortex-side procedure",
+      "detail": "The cloud shell path no longer repeats the Cortex data collector steps inside it, per-log-type fields moved into a separate Log type settings section, and the cloud shell commands are now shown with the publisher role binding spelled out.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google/google-cloud-platform/ingest-logs-and-data-from-a-gcp-pub-sub"
+      ]
+    },
+    {
+      "title": "The Pub/Sub page no longer calls GCP \"Global Cloud Platform\"",
+      "detail": "The opening sentence now reads Google Cloud Platform.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google/google-cloud-platform/ingest-logs-and-data-from-a-gcp-pub-sub"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/reference-and-developer-docs/cortex-agentix-xql/get-started-with-xql/supported-operators": "Adds `cidr_contains_cidr` to the boolean operators table.",
+    "xsiam/reference-and-developer-docs/about-cortex-cli/cortex-cli-for-cloud-workload-protection": "Reorders the SBOM usage to `image sbom [command options] <image name>` and notes that options after the image name are ignored.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google/google-cloud-platform/ingest-logs-and-data-from-a-gcp-pub-sub": "Rewritten: GCP-side and Cortex-side setup are now separate procedures, and the normalized-log dataset is named `xdr_data`.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/gitlab/connect-gitlab-container-registry": "Re-nests the Next Steps bullets under step 8 and drops a duplicate Registry Scanner applet screenshot.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/harbor/connect-harbor-registry": "Drops a duplicate Registry Scanner applet screenshot from the Next Steps list.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/jfrog/connect-jfrog-container-registry": "Drops a duplicate Registry Scanner applet screenshot and flattens the Broker VM bullet.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/crowdstrike/crowdstrike-falcon-data-replicator/ingest-raw-edr-events-from-crowdstrike-falcon-data-replicator": "The CrowdStrike Falcon logo in Task 2 is no longer wrapped in a link; the procedure is unchanged."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
