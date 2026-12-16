@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-09",
+  "source": "content",
+  "sha": "501eab0215a026e00a15e9f2d6d294a6b878066c",
+  "headline": "Core migrates two scripts to Cortex built-in commands; 27 packs move only for docker image bumps",
+  "summary_md": "- **Core** is the day's largest change (+956/-93): SearchIndicatorInEvents and DiagnoseSyslogCollector are migrated to Cortex built-in commands (CRTX-289366).\n- 34 packs moved, but 27 of them by exactly +9/-2 — two auto-updated docker PRs from the 2026-11-05 and 2026-11-08 pipelines, nothing more.\n- **Workday** escapes XML special characters in credentials (+299/-28), a fix for a support escalation (XSUP-78452).\n- **PhishLabs** extends attachment handling (+91/-6) and **SentinelOne** skips directory entries when extracting fetched-file zips (+49/-3).\n- **XMatters** declares the `cloud` and `cloud_runtime_security` modules (CIAC-18880).",
+  "highlights": [
+    {
+      "title": "SearchIndicatorInEvents and DiagnoseSyslogCollector become Cortex built-in commands",
+      "detail": "A 956-line rework of the Core pack migrating both scripts off the content pack and onto the platform (CRTX-289366).",
+      "paths": [
+        "Packs/Core"
+      ]
+    },
+    {
+      "title": "Workday now escapes XML special characters in credentials",
+      "detail": "A 299-line fix from a support escalation, affecting any tenant whose Workday credentials contain characters XML reserves (XSUP-78452).",
+      "paths": [
+        "Packs/Workday"
+      ]
+    },
+    {
+      "title": "SentinelOne skips directory entries in fetched-file zip extraction",
+      "detail": "A 49-line fix to file retrieval, where directory members of the archive were previously treated as files (#46203).",
+      "paths": [
+        "Packs/SentinelOne"
+      ]
+    },
+    {
+      "title": "xMatters adds the cloud and cloud_runtime_security module declarations",
+      "detail": "An eight-line change tying the pack to the Cortex Cloud licences rather than leaving it unlicensed (CIAC-18880).",
+      "paths": [
+        "Packs/XMatters"
+      ]
+    },
+    {
+      "title": "27 packs changed by docker image bump alone",
+      "detail": "Two auto-updated docker PRs from the 2026-11-05 and 2026-11-08 GitLab pipelines account for every +9/-2 pack in the list; their behaviour is unchanged.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "Packs/Core": "Migrates SearchIndicatorInEvents and DiagnoseSyslogCollector to Cortex built-in commands (+956/-93).",
+    "Packs/Workday": "Escapes XML special characters in credentials (+299/-28).",
+    "Packs/PhishLabs": "Extended attachment handling (+91/-6).",
+    "Packs/SentinelOne": "Skips directory entries when extracting fetched-file zips (+49/-3).",
+    "Packs/XMatters": "Declares the cloud and cloud_runtime_security modules (+8/-2).",
+    "Packs/CommunityCommonScripts": "Moved by 19 insertions alongside the day's docker updates (+19/-4).",
+    "Packs/DeveloperTools": "Moved by 14 insertions alongside the day's docker updates (+14/-3).",
+    "Packs/ImageOCR": "An AUD isolation change from 2026-11-04 (+9/-2)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
