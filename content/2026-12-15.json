@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-15",
+  "sha": "9fb0b0d18b3185989a03efb6fbbc9000626b89e0",
+  "committed_at": "2026-12-15T23:37:12+02:00",
+  "packs": [
+    {
+      "name": "Azure",
+      "insertions": 7,
+      "deletions": 5
+    },
+    {
+      "name": "ContrastSecurity",
+      "insertions": 19696,
+      "deletions": 0
+    },
+    {
+      "name": "CortexXDR",
+      "insertions": 28,
+      "deletions": 107
+    },
+    {
+      "name": "GenericAPICall",
+      "insertions": 62,
+      "deletions": 2
+    },
+    {
+      "name": "GroupIB_AttackSurfaceManagement",
+      "insertions": 51916,
+      "deletions": 0
+    },
+    {
+      "name": "PaloAltoNetworks_Broker_API_Management",
+      "insertions": 4356,
+      "deletions": 0
+    },
+    {
+      "name": "SpecterOpsBloodHoundEnterprise",
+      "insertions": 3371,
+      "deletions": 19
+    },
+    {
+      "name": "Wiz",
+      "insertions": 72,
+      "deletions": 164
+    }
+  ],
+  "commits": [
+    {
+      "sha": "75c3431de4ee7bdb74fc4ab2a31a7c3a6616dd51",
+      "subject": "Fix in the genericapicall integration to support custom file names (#46906) (#46962)"
+    },
+    {
+      "sha": "483dd1af4f001460b26aa961a16ceb9855a3f9d3",
+      "subject": "Contrast Security Release 1.0.0 (#46687) (#46971)"
+    },
+    {
+      "sha": "4266f84175dbc969ef137627b2713dd606632884",
+      "subject": "pb fix (#46974)"
+    },
+    {
+      "sha": "7855c8be97753aa7359e403381a99ab443f5bc56",
+      "subject": "Wiz content pack v2.1.1: save reject/resolve notes as the Issue resolution note (#46633) (#46980)"
+    },
+    {
+      "sha": "7c9d440d6a9c03991c0bba7ed64c91be4e6e32b3",
+      "subject": "GroupIB_AttackSurfaceManagement 1.0.0: new Group-IB Attack Surface Management pack (#46788) (#46977)"
+    },
+    {
+      "sha": "d1a4b5627e3ed526293955d6cb467574bfb0444b",
+      "subject": "SpecterOps BloodHound Enterprise v1.1.0 (#46800) (#46975)"
+    },
+    {
+      "sha": "b677d39f767f99286fad9d8c42a18e3a2328a611",
+      "subject": "CRTX-305688: unhide Azure FileShare directory create/delete commands on platform (#46969)"
+    },
+    {
+      "sha": "9fb0b0d18b3185989a03efb6fbbc9000626b89e0",
+      "subject": "PaloAltoNetworks_Broker_API_Management: add PaloAltoNetworks_Broker_API_Management (#46979)"
+    }
+  ]
+}
