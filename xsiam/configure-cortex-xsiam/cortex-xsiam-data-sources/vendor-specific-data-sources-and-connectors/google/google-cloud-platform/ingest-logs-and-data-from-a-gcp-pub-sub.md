@@ -6,7 +6,7 @@ tags:
 
 # Ingest logs and data from a GCP Pub/Sub
 
-If you use the Pub/Sub messaging service from Global Cloud Platform (GCP), you can send logs and data from your GCP instance to Cortex XSIAM. Data from GCP is then searchable in Cortex XSIAM to provide additional information and context to your investigations using the GCP Cortex Query Language (XQL) dataset, which is dependent on the type of GCP logs collected. For example queries, refer to the in-app XQL Library. You can configure a Google Cloud Platform collector to receive generic, flow, audit, or Google Cloud DNS logs. When configuring generic logs, you can receive logs in a Raw, JSON, CEF, LEEF, Cisco, or Corelight format.
+If you use the Pub/Sub messaging service from Google Cloud Platform (GCP), you can send logs and data from your GCP instance to Cortex XSIAM. Data from GCP is then searchable in Cortex XSIAM to provide additional information and context to your investigations using the GCP Cortex Query Language (XQL) dataset, which is dependent on the type of GCP logs collected. For example queries, refer to the in-app XQL Library. You can configure a Google Cloud Platform collector to receive generic, flow, audit, or Google Cloud DNS logs. When configuring generic logs, you can receive logs in a Raw, JSON, CEF, LEEF, Cisco, or Corelight format.
 
 {% hint style="info" %}
 **Note**
@@ -14,7 +14,7 @@ If you use the Pub/Sub messaging service from Global Cloud Platform (GCP), you c
 As per design, Cortex XSIAM does not support storage notifications for the Pub/Sub integration.
 {% endhint %}
 
-You can also configure Cortex XSIAM to normalize different GCP logs as part of the enhanced cloud protection, which you can query with XQL Search using the applicable dataset. Cortex XSIAM can also generate Cortex XSIAM issues (Analytics, IOC, BIOC, and Correlation Rules), when relevant, from GCP logs. While Correlation Rules isssues are generated on non-normalized and normalized logs, Analytics, IOC, and BIOC issues are only raised on normalized logs.
+You can also configure Cortex XSIAM to normalize different GCP logs as part of the enhanced cloud protection, which you can query with XQL Search using the applicable dataset. Cortex XSIAM can also generate Cortex XSIAM issues (Analytics, IOC, BIOC, and Correlation Rules), when relevant, from GCP logs. While Correlation Rules issues are generated on non-normalized and normalized logs, Analytics, IOC, and BIOC issues are only raised on normalized logs.
 
 Enhanced cloud protection provides the following:
 
@@ -24,14 +24,14 @@ Enhanced cloud protection provides the following:
 * Detection based on cloud analytics
 * Cloud-tailored investigations
 
-The following table lists the various GCP log types the XQL datasets you can use to query in XQL Search:
+The following table lists the GCP log types and the XQL datasets you can use to query them in XQL Search:
 
-| GCP log type                                                    | Dataset                                                                                                                                                                                                                                                                                                                                                                                                 | Dataset with normalized data                                                                                                                                                                                        |
-| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Audit logs, including Google Kubernetes Engine (GKE) audit logs | `google_cloud_logging_raw`                                                                                                                                                                                                                                                                                                                                                                              | `cloud_audit_logs`                                                                                                                                                                                                  |
-| Generic logs                                                    | <p>Log Format types:</p><ul><li><strong>CEF</strong> or <strong><code>LEEF</code></strong>: Automatically detected from either the logs or the user's input in the User Interface.</li><li><strong>Cisco</strong>: <code>cisco_asa_raw</code></li><li><strong>Corelight</strong>: <code>corelight_zeek_raw</code></li><li><strong>JSON or Raw</strong>: <code>google_cloud_logging_raw</code></li></ul> | N/A                                                                                                                                                                                                                 |
-| Google Cloud DNS logs                                           | `google_dns_raw`                                                                                                                                                                                                                                                                                                                                                                                        | `xdr_data`: Once configured, Cortex XSIAM ingests Google Cloud DNS logs as XDR network connection stories, which you can query with XQL Search using the `xdr_data` dataset with the preset called `network_story`. |
-| Network flow logs                                               | `google_cloud_logging_raw`                                                                                                                                                                                                                                                                                                                                                                              | `xdr_data`: Once configured, Cortex XSIAM ingests network flow logs as XDR network connection stories, which you can query with XQL Search using the `xdr_data` dataset with the preset called `network_story`.     |
+| GCP log type                                                    | Dataset                                                                                                                                                                                                                                                                                                                                                                                    | Dataset with normalized data                                                                                                                                                                                    |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Audit logs, including Google Kubernetes Engine (GKE) audit logs | `google_cloud_logging_raw`                                                                                                                                                                                                                                                                                                                                                                 | `cloud_audit_logs`                                                                                                                                                                                              |
+| Generic logs                                                    | <p>Log Format types:</p><ul><li><strong>CEF</strong> or <strong>LEEF</strong>: Automatically detected from either the logs or the user's input in the User Interface.</li><li><strong>Cisco</strong>: <code>cisco_asa_raw</code></li><li><strong>Corelight</strong>: <code>corelight_zeek_raw</code></li><li><strong>JSON or Raw</strong>: <code>google_cloud_logging_raw</code></li></ul> | N/A                                                                                                                                                                                                             |
+| Google Cloud DNS logs                                           | `google_dns_raw`                                                                                                                                                                                                                                                                                                                                                                           | `xdr_data`: Once configured, Cortex XSIAM ingests Google Cloud DNS logs as network connection stories, which you can query with XQL Search using the `xdr_data` dataset with the preset called `network_story`. |
+| Network flow logs                                               | `google_cloud_logging_raw`                                                                                                                                                                                                                                                                                                                                                                 | `xdr_data`: Once configured, Cortex XSIAM ingests network flow logs as network connection stories, which you can query with XQL Search using the `xdr_data` dataset with the preset called `network_story`.     |
 
 {% hint style="info" %}
 **Note**
@@ -39,112 +39,109 @@ The following table lists the various GCP log types the XQL datasets you can use
 When collecting flow logs, we recommend that you include GKE annotations in your logs, which enable you to view the names of the containers that communicated with each other. GKE annotations are only included in logs if appended manually using the custom metadata configuration in GCP. For more information, see [VPC Flow Logs Overview](https://cloud.google.com/vpc/docs/flow-logs#customizing_metadata_fields). In addition, to customize metadata fields, you must use the gcloud command-line interface or the API. For more information, see [Using VPC Flow Logs](https://cloud.google.com/vpc/docs/using-flow-logs#enabling_vpc_flow_logging_for_an_existing_subnet).
 {% endhint %}
 
-To receive logs and data from GCP, you must first set up log forwarding using a Pub/Sub topic in GCP. You can configure GCP settings using either the GCP web interface or a GCP cloud shell terminal. After you set up your service account in GCP, you configure the Data Collection settings in Cortex XSIAM. The setup process requires the subscription name and authentication key from your GCP instance.
+## How to set up log collection
+
+Setting up log collection from GCP has two parts:
+
+1. **In GCP**, set up log forwarding to a Pub/Sub topic, create a pull subscription for the topic, and create a service account with a JSON authentication key. You can do this using either the GCP web interface or the GCP cloud shell terminal:
+   * [Set up log forwarding using the GCP web interface](#set-up-log-forwarding-using-the-gcp-web-interface)
+   * [Set up log forwarding using the GCP cloud shell terminal](#set-up-log-forwarding-using-the-gcp-cloud-shell-terminal)
+2. **In Cortex XSIAM**, [configure the Google Cloud Platform data collector](#configure-the-google-cloud-platform-data-collector-in-cortex-xsiam) using the subscription name and the JSON key file from GCP.
 
 After you set up log collection, Cortex XSIAM immediately begins receiving new logs and data from GCP.
 
 ### Set up log forwarding using the GCP web interface
 
-*   In Cortex XSIAM, set up Data Collection.
+1. Log in to the Google Cloud console.
+2. Create a logging sink that forwards logs to a new Pub/Sub topic.
+   1. Select **Logging → Log Router**, and then click **Create Sink**.
+   2. Enter a descriptive **Sink name**, and then click **Next**.
+   3. For the **Sink service**, select **Cloud Pub/Sub topic**.
+   4. Under **Select a Cloud Pub/Sub topic**, select **Create a topic**, enter a descriptive **Topic ID** that identifies the topic's purpose for Cortex XSIAM, and then click **Create**.
+   5. (Optional) To forward only specific types of data, define an inclusion filter.
+   6. Click **Create Sink**.
+3. Create a subscription for your Pub/Sub topic.
+   1. Select **Pub/Sub → Topics**, and then select the topic you created in the previous step.
+   2. Click **Create subscription**.
+   3. Enter a unique **Subscription ID**.
+   4. Select **Pull** as the **Delivery type**.
+   5. Click **Create**.
+   6. In the subscription details, note or copy the **Subscription name**. You need it when you configure the data collector in Cortex XSIAM.
+4. Create a service account and authentication key. Cortex XSIAM uses the key to authenticate with the subscription service.
+   1. Select **IAM & Admin → Service Accounts**, and then click **Create Service Account**.
+   2. Enter a **Service account name**, and then click **Create and continue**.
+   3. Select the **Pub/Sub → Pub/Sub Subscriber** role, and then click **Continue → Done**.
+   4. Locate the service account by name. Use the filters to refine the results, if needed.
+   5. In the row for the service account, click the **Actions** menu (three dots), and then select **Manage keys**.
+   6. Click **Add key → Create new key**, select **JSON** as the key type, and then click **Create**. The JSON key file downloads automatically.
+5. [Configure the Google Cloud Platform data collector in Cortex XSIAM](#configure-the-google-cloud-platform-data-collector-in-cortex-xsiam).
 
-    a. Navigate to **Settings → Data Sources & Integrations**.
+### Set up log forwarding using the GCP cloud shell terminal
 
-    b. On the **Data Sources & Integrations** page, click **+ Add New**, search for **Google Cloud Platform**, then hover over it and click **Add**.
+1.  Launch the GCP cloud shell terminal, or use your preferred shell with the gcloud CLI installed.
 
-    c. Specify the **Subscription Name** that you previously noted or copied.
+    To open the cloud shell in the Google Cloud console, click the **Activate Cloud Shell** icon in the top toolbar.
 
-    d. Browse to the **JSON** file containing your authentication key for the service account.
+    ![The Activate Cloud Shell icon in the Google Cloud console toolbar, and the Cloud Shell terminal that opens.](https://2786854933-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FAEIjuYE3RXcIfmuQnBbm%2Fuploads%2Fgit-blob-d121d98d6798f339251b318b3918874359662941%2F68be54179344660c23cb62b98814706141121a520ab7ee71ca8b0ac453b59686.png?alt=media)
+2.  Define your project ID.
 
-    e. Select the **Log Type** as one of the following, where your selection changes the options displayed.
+    <pre class="language-bash" data-overflow="wrap"><code class="lang-bash">gcloud config set project &#x3C;PROJECT_ID>
+    </code></pre>
+3.  Create a Pub/Sub topic.
 
-    * **Flow or Audit Logs:** When selecting this log type, you can decide whether to normalize and enrich the logs as part of the enhanced cloud protection.
-      * **(Optional)** You can Normalize and enrich flow and audit logs by selecting the checkbox (default). If selected, Cortex XSIAM ingests the network flow logs as XSIAM network connection stories, which you can query using XQL Search from the `xdr_dataset` dataset with the preset called `network_story`. In addition, you can configure Cortex XSIAM to normalize GCP audit logs, which you can query with XQL Search using the `cloud_audit_logs` dataset.
-      * The **Vendor** is automatically set to **Google** and **Product** to **Cloud Logging**, which is not configurable. This means that all GCP data for the flow and audit logs, whether it's normalized or not, can be queried in XQL Search using the `google_cloud_logging_raw` dataset.
-    * **Generic:** When selecting this log type, you can configure the following settings.
-      * **Log Format:** Select the log format type as **Raw, JSON, CEF, LEEF, Cisco, or Corelight.**
-        *   **CEF or LEEF:** The **Vendor** and **Product** defaults to **Auto-Detect.**
+    <pre class="language-bash" data-overflow="wrap"><code class="lang-bash">gcloud pubsub topics create &#x3C;TOPIC_NAME>
+    </code></pre>
+4.  Create a pull subscription for the topic.
 
-            <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note</strong></p><p>For a Log Format set to CEF or LEEF, Cortex XSIAM reads events row by row to look for the Vendor and Product configured in the logs. When the values are populated in the event log row, Cortex XSIAM uses these values even if you specified a value in the Vendor and Product fields in the GCP data collector settings. Yet, when the values are blank in the event log row, Cortex XSIAM uses the Vendor and Product that you specified in the GCP data collector settings. If you did not specify a Vendor or Product in the GCP data collector settings, and the values are blank in the event log row, the values for both fields are set to unknown.</p></div>
-        *   **Cisco:** The following fields are automatically set and not configurable.
+    <pre class="language-bash" data-overflow="wrap"><code class="lang-bash">gcloud pubsub subscriptions create &#x3C;SUBSCRIPTION_NAME> --topic=&#x3C;TOPIC_NAME>
+    </code></pre>
 
-            * **Vendor:** Cisco
-            * **Product:** ASA
+    Note the subscription name. You need it when you configure the data collector in Cortex XSIAM.
+5.  Create a logging sink that forwards logs to the topic.
 
-            Cisco data can be queried in XQL Search using the `cisco_asa_raw` dataset.
-        *   **Corelight:** The following fields are automatically set and not configurable.
+    <pre class="language-bash" data-overflow="wrap"><code class="lang-bash">gcloud logging sinks create &#x3C;SINK_NAME> pubsub.googleapis.com/projects/&#x3C;PROJECT_ID>/topics/&#x3C;TOPIC_NAME>
+    </code></pre>
 
-            * **Vendor:** Corelight
-            * **Product:** Zeek
+    (Optional) To forward only specific logs, add `--log-filter=<LOG_FILTER>` to the command.
 
-            Corelight data can be queried in XQL Search using the `corelight_zeek_raw` dataset.
-        *   **Raw or JSON:** The following fields are automatically set and are configurable.
+    If the sink is created successfully, the output includes the sink's service account, which you need in the next step:
 
-            * **Vendor:** Google
-            * **Product:** Cloud Logging
+    <pre data-overflow="wrap"><code>Created [https://logging.googleapis.com/v2/projects/&#x3C;PROJECT_ID>/sinks/&#x3C;SINK_NAME>].
+    Please remember to grant `serviceAccount:&#x3C;LOGS_SINK_SERVICE_ACCOUNT>` the Pub/Sub Publisher role on the topic.
+    More information about sinks can be found at https://cloud.google.com/logging/docs/export/configure_export
+    </code></pre>
+6.  Grant the sink's service account permission to publish to the topic, using the `serviceAccount` value from the previous step.
 
-            Raw or JSON data can be queried in XQL Search using the `google_cloud_logging_raw` dataset.Cortex XSIAM supports logs in single line format or multiline format. For a JSON format, multiline logs are collected automatically when the Log Format is configured as JSON. When configuring a Raw format, you must also define the Multiline Parsing Regex as explained below.
-      * **Vendor:** (Optional) Specify a particular vendor name for the GCP generic data collection, which is used in the GCP XQL dataset `<Vendor>_<Product>_raw` that Cortex XSIAM creates as soon as it begins receiving logs.
-      * **Product:** (Optional) Specify a particular product name for the GCP generic data collection, which is used in the GCP XQL dataset name `<Vendor>_<Product>_raw` that Cortex XSIAM creates as soon as it begins receiving logs.
-      * **Multiline Parsing Regex:** (Optional) This option is only displayed when the Log Format is set to Raw, where you can set the regular expression that identifies when the multiline event starts in logs with multilines. It is assumed that when a new event begins, the previous one has ended.
-    * **Google Cloud DNS:** When selecting this log type, you can configure whether to normalize the logs as part of the enhanced cloud protection.
-      * **Optional)** You can Normalize DNS logs by selecting the checkbox (default). If selected, Cortex XSIAM ingests the Google Cloud DNS logs as XSIAM network connection stories, which you can query using XQL Search from the `xdr_dataset` dataset with the preset called `network_story`.
-      * The **Vendor** is automatically set to **Google** and **Product** to **DNS** , which is not configurable. This means that all Google Cloud DNS logs, whether it's normalized or not, can be queried in XQL Search using the `google_dns_raw` dataset.
+    <pre class="language-bash" data-overflow="wrap"><code class="lang-bash">gcloud pubsub topics add-iam-policy-binding &#x3C;TOPIC_NAME> --member=serviceAccount:&#x3C;LOGS_SINK_SERVICE_ACCOUNT> --role=roles/pubsub.publisher
+    </code></pre>
 
-    f. Test the provided settings and, if successful, proceed to **Enable** log collection.
+    If you didn't note the service account, you can display it with `gcloud logging sinks describe <SINK_NAME> --format="value(writerIdentity)"`.
+7.  Create a service account for Cortex XSIAM, for example with the name `cortex-xsiam-sa` and the display name `Cortex XSIAM Service Account`.
 
-1. Log in to your GCP account.
-2.  Set up log forwarding from GCP to Cortex XSIAM.
+    <pre class="language-bash" data-overflow="wrap"><code class="lang-bash">gcloud iam service-accounts create &#x3C;SERVICE_ACCOUNT> --description="&#x3C;DESCRIPTION>" --display-name="&#x3C;DISPLAY_NAME>"
+    </code></pre>
+8.  Grant the service account the Pub/Sub Subscriber role on the subscription.
 
-    a. Select **Logging → Logs Router**.
+    <pre class="language-bash" data-overflow="wrap"><code class="lang-bash">gcloud pubsub subscriptions add-iam-policy-binding &#x3C;SUBSCRIPTION_NAME> --member=serviceAccount:&#x3C;SERVICE_ACCOUNT>@&#x3C;PROJECT_ID>.iam.gserviceaccount.com --role=roles/pubsub.subscriber
+    </code></pre>
+9.  Create a JSON key for the service account. Cortex XSIAM uses the key to authenticate with the GCP service. For `<OUTPUT_FILE>`, specify the file path and a file name with a `.json` extension.
 
-    b. Select **Create Sink → Cloud Pub/Sub topic**, and then click **Next**.
+    <pre class="language-bash" data-overflow="wrap"><code class="lang-bash">gcloud iam service-accounts keys create &#x3C;OUTPUT_FILE> --iam-account=&#x3C;SERVICE_ACCOUNT>@&#x3C;PROJECT_ID>.iam.gserviceaccount.com
+    </code></pre>
+10. [Configure the Google Cloud Platform data collector in Cortex XSIAM](#configure-the-google-cloud-platform-data-collector-in-cortex-xsiam).
 
-    c. To filter only specific types of data, select the filter or desired resource.
+### Configure the Google Cloud Platform data collector in Cortex XSIAM
 
-    d. In the **Edit Sink** configuration, define a descriptive **Sink Name**.
+Before you begin, make sure you have the subscription name and the JSON key file from GCP.
 
-    e. Select **Sink Destination → Create new Cloud Pub/Sub topic**.
+1. Navigate to **Settings → Data Sources & Integrations**.
+2. On the **Data Sources & Integrations** page, click **+ Add New**, search for **Google Cloud Platform**, then hover over it and click **Add**.
+3. Specify the **Subscription Name**.
+4. Browse to the **JSON** file containing the authentication key for the service account.
+5. Select the **Log Type**, and configure its settings. The settings displayed depend on the log type you select. For details, see [Log type settings](#log-type-settings).
+6. Test the provided settings and, if successful, **Enable** log collection.
 
-    f. Enter a descriptive **Name** that identifies the sink purpose for Cortex XSIAM, and then **Create**.
-
-    g. **Create Sink** and then **Close** when finished.
-3.  Create a subscription for your Pub/Sub topic.
-
-    a. Select the menu icon in G Cloud, and then select **Pub/Sub → Topics**.
-
-    b. Select the name of the topic you created in the previous steps. Use the filters if necessary.
-
-    c. Select **Create Subscription → Create subscription**.
-
-    d. Enter a unique **Subscription ID**.
-
-    e. Choose **Pull** as the **Delivery Type**.
-
-    f. Create the subscription. After the subscription is set up, G Cloud displays statistics and settings for the service.
-
-    g. In the subscription details, identify and note your **Subscription Name**.
-
-    Optionally, use the copy button to copy the name to the clipboard. You will need the name when you configure Collection in Cortex XSIAM.
-4.  Create a service account and authentication key.
-
-    You will use the key to enable Cortex XSIAM to authenticate with the subscription service.
-
-    a. Select the menu icon, and then select **IAM & Admin → Service Accounts**.
-
-    b. **Create Service Account**.
-
-    c. Enter a **Service account name** and then **Create**.
-
-    d. Select a role for the account: **Pub/Sub → Pub/Sub Subscriber**.
-
-    e. Click **Continue → Done**.
-
-    f. Locate the service account by name, using the filters to refine the results, if needed.
-
-    g. Click the **Actions** menu identified by the three dots in the row for the service account and then **Create Key**.
-
-    h. Select **JSON** as the key type, and then **Create**. After you create the service account key, G Cloud automatically downloads it.
-5. After Cortex XSIAM begins receiving information from the GCP Pub/Sub service, you can use the XQL Query language to search for specific data.
+After Cortex XSIAM begins receiving information from the GCP Pub/Sub service, you can use XQL Search to query the data.
 
 {% hint style="info" %}
 **Note**
@@ -152,111 +149,33 @@ After you set up log collection, Cortex XSIAM immediately begins receiving new l
 If you encounter errors while enabling this integration due to VPC Service Controls (VPC SC) in your Google Cloud organization, configure the required ingress rules. For detailed technical guidance, contact our [Customer Support team](https://support.paloaltonetworks.com/Support/Index).
 {% endhint %}
 
-### Set up log forwarding using the GCP cloud shell terminal
+#### Log type settings
 
-In Cortex XSIAM, set up Data Collection.
+##### Flow or Audit Logs
 
-1. Navigate to **Settings → Data Sources & Integrations**.
-2. On the **Data Sources & Integrations** page, click **+ Add New**, search for **Google Cloud Platform**, then hover over it and click **Add**.
-3. Specify the **Subscription Name** that you previously noted or copied.
-4. Browse to the **JSON** file containing your authentication key for the service account.
-5. Select the **Log Type** as one of the following, where your selection changes the options displayed.
-   * **Flow or Audit Logs:** When selecting this log type, you can decide whether to normalize and enrich the logs as part of the enhanced cloud protection.
-     * **(Optional)** You can Normalize and enrich flow and audit logs by selecting the checkbox (default). If selected, Cortex XSIAM ingests the network flow logs as XSIAM network connection stories, which you can query using XQL Search from the `xdr_dataset` dataset with the preset called `network_story`. In addition, you can configure Cortex XSIAM to normalize GCP audit logs, which you can query with XQL Search using the `cloud_audit_logs` dataset.
-     * The **Vendor** is automatically set to **Google** and **Product** to **Cloud Logging**, which is not configurable. This means that all GCP data for the flow and audit logs, whether it's normalized or not, can be queried in XQL Search using the `google_cloud_logging_raw` dataset.
-   * **Generic:** When selecting this log type, you can configure the following settings.
-     * **Log Format:** Select the log format type as **Raw, JSON, CEF, LEEF, Cisco, or Corelight.**
-       *   **CEF or LEEF:** The **Vendor** and **Product** defaults to **Auto-Detect.**
+* **Normalize and enrich flow and audit logs**: (Optional, selected by default) Normalizes and enriches the logs as part of the enhanced cloud protection. Cortex XSIAM ingests normalized network flow logs as network connection stories, which you can query in the `xdr_data` dataset with the `network_story` preset, and normalized audit logs in the `cloud_audit_logs` dataset.
+* The **Vendor** is set to **Google** and the **Product** to **Cloud Logging**, and aren't configurable. All flow and audit log data, whether normalized or not, can be queried in the `google_cloud_logging_raw` dataset.
 
-           For a Log Format set to CEF or LEEF, Cortex XSIAM reads events row by row to look for the Vendor and Product configured in the logs. When the values are populated in the event log row, Cortex XSIAM uses these values even if you specified a value in the Vendor and Product fields in the GCP data collector settings. Yet, when the values are blank in the event log row, Cortex XSIAM uses the Vendor and Product that you specified in the GCP data collector settings. If you did not specify a Vendor or Product in the GCP data collector settings, and the values are blank in the event log row, the values for both fields are set to unknown.
-       *   **Cisco:** The following fields are automatically set and not configurable.
+##### Generic
 
-           * **Vendor:** Cisco
-           * **Product:** ASA
+*   **Log Format**: Select **Raw**, **JSON**, **CEF**, **LEEF**, **Cisco**, or **Corelight**. The format determines the default vendor, product, and dataset:
 
-           Cisco data can be queried in XQL Search using the `cisco_asa_raw` dataset.
-       *   **Corelight:** The following fields are automatically set and not configurable.
+    | Log Format | Vendor and Product                                         | Dataset                                        |
+    | ---------- | ---------------------------------------------------------- | ---------------------------------------------- |
+    | CEF, LEEF  | **Auto-Detect** by default. See the note below.            | Based on the vendor and product                |
+    | Cisco      | **Cisco** and **ASA**. Not configurable.                   | `cisco_asa_raw`                                |
+    | Corelight  | **Corelight** and **Zeek**. Not configurable.              | `corelight_zeek_raw`                           |
+    | Raw, JSON  | **Google** and **Cloud Logging** by default. Configurable. | `google_cloud_logging_raw` (with the defaults) |
+* **Vendor** and **Product**: (Optional) Specify a vendor and product name for the GCP generic data collection. Cortex XSIAM uses them to name the dataset `<Vendor>_<Product>_raw`, which it creates as soon as it begins receiving logs.
+* **Multiline Parsing Regex**: (Optional, Raw format only) The regular expression that identifies where a multiline event starts. When a new event begins, the previous one is assumed to have ended. Cortex XSIAM supports logs in single-line or multiline format. For the JSON format, multiline logs are collected automatically. For the Raw format, you must define this regex to collect multiline logs.
 
-           * **Vendor:** Corelight
-           * **Product:** Zeek
+{% hint style="info" %}
+**Note**
 
-           Corelight data can be queried in XQL Search using the `corelight_zeek_raw` dataset.
-       *   **Raw or JSON:** The following fields are automatically set and are configurable.
+For a Log Format set to CEF or LEEF, Cortex XSIAM reads events row by row to look for the Vendor and Product configured in the logs. When the values are populated in the event log row, Cortex XSIAM uses these values even if you specified a value in the Vendor and Product fields in the GCP data collector settings. When the values are blank in the event log row, Cortex XSIAM uses the Vendor and Product that you specified in the GCP data collector settings. If you did not specify a Vendor or Product in the GCP data collector settings, and the values are blank in the event log row, the values for both fields are set to unknown.
+{% endhint %}
 
-           * **Vendor:** Google
-           * **Product:** Cloud Logging
+##### Google Cloud DNS
 
-           Raw or JSON data can be queried in XQL Search using the `google_cloud_logging_raw` dataset.
-
-           Cortex XSIAM supports logs in single line format or multiline format. For a JSON format, multiline logs are collected automatically when the Log Format is configured as JSON. When configuring a Raw format, you must also define the Multiline Parsing Regex as explained below.
-     * **Vendor:** (Optional) Specify a particular vendor name for the GCP generic data collection, which is used in the GCP XQL dataset `<Vendor>_<Product>_raw` that Cortex XSIAM creates as soon as it begins receiving logs.
-     * **Product:** (Optional) Specify a particular product name for the GCP generic data collection, which is used in the GCP XQL dataset name `<Vendor>_<Product>_raw` that Cortex XSIAM creates as soon as it begins receiving logs.
-     * **Multiline Parsing Regex:** (Optional) This option is only displayed when the Log Format is set to Raw, where you can set the regular expression that identifies when the multiline event starts in logs with multilines. It is assumed that when a new event begins, the previous one has ended.
-   * **Google Cloud DNS:** When selecting this log type, you can configure whether to normalize the logs as part of the enhanced cloud protection.
-     * Optional) You can Normalize DNS logs by selecting the checkbox (default). If selected, Cortex XSIAM ingests the Google Cloud DNS logs as XSIAM network connection stories, which you can query using XQL Search from the `xdr_dataset` dataset with the preset called `network_story`.
-     * The **Vendor** is automatically set to **Google** and **Product** to **DNS** , which is not configurable. This means that all Google Cloud DNS logs, whether it's normalized or not, can be queried in XQL Search using the `google_dns_raw` dataset.
-6. Test the provided settings and, if successful, proceed to **Enable** log collection.
-7.  Launch the GCP cloud shell terminal or use your preferred shell with gcloud installed.
-
-    [![gcp-cli.png](https://docs-cortex.paloaltonetworks.com/api/khub/maps/GD6sG6FlxDWxAn13_eZuUQ/resources/bZCGuan1equcIHdGD~icMA-GD6sG6FlxDWxAn13_eZuUQ/content?v=ef2817efc42b48d1\&Ft-Calling-App=ft/turnkey-portal)](https://docs-cortex.paloaltonetworks.com/viewer/attachment/GD6sG6FlxDWxAn13_eZuUQ/bZCGuan1equcIHdGD~icMA-GD6sG6FlxDWxAn13_eZuUQ)
-8.  Define your project ID.
-
-    ```
-    gcloud config set project <PROJECT_ID>
-                         
-    ```
-9.  Create a Pub/Sub topic.
-
-    ```
-    gcloud pubsub topics create <TOPIC_NAME>
-                         
-    ```
-10. Create a subscription for this topic.
-
-    ```
-    gcloud pubsub subscriptions create <SUBSCRIPTION_NAME> --topic=<TOPIC_NAME>
-                         
-    ```
-
-    Note the subscription name you define in this step as you will need it to set up log ingestion from Cortex XSIAM.
-11. Create a logging sink.
-
-    During the logging sink creation, you can also define additional log filters to exclude specific logs. To filter logs, supply the optional parameter `--log-filter=<LOG_FILTER>`
-
-    ```
-    gcloud logging sinks create <SINK_NAME> pubsub.googleapis.com/projects/<PROJECT_ID>/topics/<TOPIC_NAME> --log-filter=<LOG_FILTER>
-                         
-    ```
-
-    If setup is successful, the console displays a summary of your log sink settings:
-
-    ```
-    Created [https://logging.googleapis.com/v2/projects/PROJECT_ID/sinks/SINK_NAME]. Please remember to grant `serviceAccount:LOGS_SINK_SERVICE_ACCOUNT` \ the Pub/Sub Publisher role on the topic. More information about sinks can be found at /logging/docs/export/configure_export
-    ```
-12. Grant log sink service account to publish to the new topic.
-
-    Note the `serviceAccount` name from the previous step and use it to define the service for which you want to grant publish access.
-
-    ```
-    gcloud pubsub topics add-iam-policy-binding <TOPIC_NAME> --member serviceAccount:<LOGS_SINK_SERVICE_ACCOUNT> --role=roles/pubsub.publisher
-    ```
-13. Create a service account.
-
-    For example, use cortex-xdr-sa as the service account name and Cortex XSIAM Service Account as the display name.
-
-    ```
-    gcloud iam service-accounts create <SERVICE_ACCOUNT> --description="<DESCRIPTION>" --display-name="<DISPLAY_NAME>"
-    ```
-14. Grant the IAM role to the service account.
-
-    ```
-    gcloud pubsub subscriptions add-iam-policy-binding <SUBSCRIPTION_NAME> --member serviceAccount:<SERVICE_ACCOUNT>@<PROJECT_ID>.iam.gserviceaccount.com --role=roles/pubsub.subscriber
-    ```
-15. Create a JSON key for the service account.
-
-    You will need the JSON file to enable Cortex XSIAM to authenticate with the GCP service. Specify the file destination and filename using a .json extension.
-
-    ```
-    gcloud iam service-accounts keys create <OUTPUT_FILE> --iam-account <SERVICE_ACCOUNT>@<PROJECT_ID>.iam.gserviceaccount.com
-    ```
-16. After Cortex XSIAM begins receiving information from the GCP Pub/Sub service, you can use the XQL Query language to search for specific data.
+* **Normalize DNS logs**: (Optional, selected by default) Normalizes the logs as part of the enhanced cloud protection. Cortex XSIAM ingests normalized Google Cloud DNS logs as network connection stories, which you can query in the `xdr_data` dataset with the `network_story` preset.
+* The **Vendor** is set to **Google** and the **Product** to **DNS**, and aren't configurable. All Google Cloud DNS logs, whether normalized or not, can be queried in the `google_dns_raw` dataset.

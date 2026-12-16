@@ -107,12 +107,18 @@ You can generate a Software Bill of Materials (SBOM) for your container images u
 To export an SBOM for an image from your local Docker daemon:
 
 ```programlisting
-./cortexcli --api-base-url <API URL> --api-key <API key from the "Authenticate" step in the CLI connector screen> --api-key-id <API key ID from the "Authenticate" step in the CLI connector screen> image sbom <image name> [command options]
+./cortexcli --api-base-url <API URL> --api-key <API key from the "Authenticate" step in the CLI connector screen> --api-key-id <API key ID from the "Authenticate" step in the CLI connector screen> image sbom [command options] <image name>
 ```
+
+{% hint style="info" %}
+### Note
+
+Place command options before the image name. Options that follow the image name are ignored.
+{% endhint %}
 
 **Command**: `cortexcli image sbom`: Exports a Software Bill of Materials (SBOM) document for a container image archive.
 
-**Usage**: `cortexcli image sbom [command options]`
+**Usage**: `cortexcli image sbom [command options] <image name>`
 
 **Options**:
 
