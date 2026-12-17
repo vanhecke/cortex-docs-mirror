@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-07",
+  "source": "docs",
+  "sha": "90983a5b016ec39feec62201d3d44f7259481054",
+  "headline": "Endpoint DLP docs restructured around a file share channel; Cloud AI Security discovers MCP servers",
+  "summary_md": "- 45 files changed across three areas: Endpoint DLP, Cortex Cloud AI Security, and the Cortex XSIAM development guide.\n- **Endpoint DLP** gained a `configure-dlp-end-to-end` subsection — six new pages, with two existing pages moved into it, so bookmarks break.\n- A new **file share channel** is documented and requires **Cortex agent 9.4 or later**.\n- **Cortex Cloud AI Security** now discovers **MCP servers** and flags inactive agents and model endpoints.\n- The development guide took a copy-edit pass across 21 pages: \"Note\" headings dropped from hint blocks, screenshots replaced by inline JSON.",
+  "highlights": [
+    {
+      "title": "Endpoint DLP configuration was split into a configure-dlp-end-to-end subsection",
+      "detail": "Six pages were added — endpoint DLP settings, data-in-motion rules, endpoint applications, endpoint application groups, the DLP dashboard, and installing the browser extension — and the threat detection and all-endpoints status pages moved under it from the DLP root.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/install-the-dlp-browser-extension-on-your-endpoint",
+        "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-data-in-motion-rules"
+      ]
+    },
+    {
+      "title": "The file share channel requires Cortex agent 9.4 or later",
+      "detail": "A new prerequisite line was added alongside the existing agent 9.1 requirement for Windows and macOS, and the DLP module overview gained a dedicated file share channel page.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview",
+        "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-share-channel"
+      ]
+    },
+    {
+      "title": "Cortex Cloud AI Security discovers MCP servers",
+      "detail": "MCP servers are found on compute assets and in SaaS applications and listed under a new MCP Servers entry in the AI Inventory; discovery requires Agentless Disk Scanning and DSPM.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-ai-security/cortex-cloud-ai-security-use-cases",
+        "xsiam/cloud-security/cortex-cloud-ai-security/supported-services-in-cortex-cloud-ai-security"
+      ]
+    },
+    {
+      "title": "The supported AI services list grew on all three clouds",
+      "detail": "AWS added Amazon Bedrock AgentCore and renamed SageMaker to SageMaker AI, GCP added Gemini Enterprise Agent Platform and the VERTEX_AI_REASONING_ENGINE resource, and MCP servers were added as a supported asset type; nothing was dropped.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-ai-security/supported-services-in-cortex-cloud-ai-security"
+      ]
+    },
+    {
+      "title": "Inactive agents and model endpoints are now tracked and flagged",
+      "detail": "Last-used dates and 30-day invocation counts appear in the Agents and Model Endpoints inventories and on asset cards, with assets lacking activity data shown as Unknown rather than inactive.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-ai-security/cortex-cloud-ai-security-use-cases"
+      ]
+    },
+    {
+      "title": "The Cortex XSIAM development guide was copy-edited across 21 pages",
+      "detail": "Redundant \"Note\" headings were removed from hint blocks, PowerShell was recapitalized, and the content pack dependencies page swapped two GitBook screenshots for inline JSON code blocks showing mandatory and optional dependencies.",
+      "paths": [
+        "developer/cortex-xsiam-development-guide/contributing-content/content-pack-dependencies"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/install-the-dlp-browser-extension-on-your-endpoint": "New page, the day's largest at 178 lines: installing the Cortex data security browser extension on an endpoint.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-data-in-motion-rules": "New page covering creation of data-in-motion DLP rules.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-endpoint-applications": "New page covering endpoint application definitions, including a predefined local applications table.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/create-endpoint-application-groups": "New page covering grouping of endpoint applications.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/configure-endpoint-dlp-settings": "New page covering the endpoint DLP settings themselves.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/endpoint-dlp-dashboard": "New page describing the Endpoint DLP dashboard.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/cortex-dlp-threat-detection-and-issues": "Moved under configure-dlp-end-to-end and partly rewritten.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/dlp-status-in-all-endpoints": "Moved under configure-dlp-end-to-end with no content change.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview": "Adds a Cortex agent 9.4 prerequisite for the file share channel and Windows Server support from agent 9.1.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-share-channel": "New page documenting the file share channel.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-block-and-report-issues": "New page on retrieving files associated with block and report issues.",
+    "xsiam/cloud-security/cortex-cloud-ai-security/supported-services-in-cortex-cloud-ai-security": "Adds Amazon Bedrock AgentCore, SageMaker AI, Gemini Enterprise Agent Platform and MCP servers; MCP discovery needs ADS and DSPM.",
+    "xsiam/cloud-security/cortex-cloud-ai-security/cortex-cloud-ai-security-use-cases": "Adds MCP server discovery and inactive agent and model endpoint identification, including the Top Active Agents widget tab.",
+    "xsiam/cloud-security/cortex-cloud-ai-security/cortex-cloud-ai-security-concepts": "Adds an MCP server concept entry with examples from Google Agent Registry and self-hosted Kubernetes containers.",
+    "developer/cortex-xsiam-development-guide/contributing-content/content-pack-dependencies": "Replaces two screenshots with inline JSON showing mandatory and optional pack dependencies."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
