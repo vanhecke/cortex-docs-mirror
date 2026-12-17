@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-16",
+  "source": "docs",
+  "sha": "b0e3c64a8d665cadb34e4f179a942fe7ade84b49",
+  "headline": "Quiet day: one reworded sentence on the Cortex Assistant layout page",
+  "summary_md": "- One documentation page changed, in Cortex XSIAM: **Cortex Assistant layout**.\n- The suggestions area is no longer described as \"three columns, each with specific functionalities\" — now simply \"columns\".\n- No pages were added, removed or renamed; navigation and support matrices are untouched.",
+  "highlights": [
+    {
+      "title": "Cortex Assistant's suggestions area loses its column count",
+      "detail": "The sentence introducing the suggestions area dropped \"three columns, each with specific functionalities\" in favour of \"columns\", while the Investigate and Respond bullets below it were left as they were.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/cortex-assistant/cortex-assistant-layout"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/cortex-assistant/cortex-assistant-layout": "Describes the suggestions area as divided into \"columns\" rather than \"three columns, each with specific functionalities\"."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
