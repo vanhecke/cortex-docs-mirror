@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-16",
+  "source": "content",
+  "sha": "e8773ef6c7ef2a3a5755d5ede6dc6851a8232c7a",
+  "headline": "Hydden Control arrives as a new pack; Axonius drops to REST API v2 only",
+  "summary_md": "- **Hydden** is a new pack — Hydden Control v1.0.0, 1,636 added lines and nothing removed (#46319).\n- **Axonius** is restricted to the REST API v2 alone (+763/-299), the day's one change that can break an existing integration (#46931, #47000).\n- **RecordedFutureV3** is the largest churn of the day (+3497/-1086) and adds new incident types (#46984).\n- **FortiGate** has a modified parsing rule (+11/-5), which affects how its logs are ingested (#46991).\n- Five packs moved in total; the fifth is a one-line-class **ArcherRSA** escaping fix.",
+  "highlights": [
+    {
+      "title": "Hydden Control ships as pack 1.0.0",
+      "detail": "A first release of 1,636 lines with no deletions, adding a data source the catalog did not previously carry (#46319).",
+      "paths": [
+        "Packs/Hydden"
+      ]
+    },
+    {
+      "title": "Axonius now uses only the REST API v2",
+      "detail": "299 deletions against 763 insertions, so the older API path is removed rather than deprecated alongside the new one (#46931, #47000).",
+      "paths": [
+        "Packs/Axonius"
+      ]
+    },
+    {
+      "title": "Recorded Future v3 gains new incident types",
+      "detail": "The day's heaviest pack at +3497/-1086, a rework rather than a pure addition (#46984).",
+      "paths": [
+        "Packs/RecordedFutureV3"
+      ]
+    },
+    {
+      "title": "FortiGate parsing rule modified",
+      "detail": "An eleven-insertion change to the pack's parsing rule, which determines how FortiGate logs are normalized on ingestion (#46991).",
+      "paths": [
+        "Packs/FortiGate"
+      ]
+    },
+    {
+      "title": "ArcherRSA fixes escaped backslash before escaped quote in fieldsToValues",
+      "detail": "A 20-line support fix to field parsing (XSUP-83269, #46954).",
+      "paths": [
+        "Packs/ArcherRSA"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/Hydden": "New pack, Hydden Control 1.0.0 (+1636/-0).",
+    "Packs/RecordedFutureV3": "New incident types (+3497/-1086), the day's largest pack change.",
+    "Packs/Axonius": "The pack now uses only the REST API v2 (+763/-299).",
+    "Packs/ArcherRSA": "Fixes an escaped backslash before an escaped quote in fieldsToValues (+20/-2).",
+    "Packs/FortiGate": "Parsing rule modified (+11/-5)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
