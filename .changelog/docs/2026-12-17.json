@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-17",
+  "source": "docs",
+  "sha": "47c98a20c227562b007d30426446326f581b5665",
+  "headline": "Microsoft Security's DLP capability renamed to DLP Orchestration; custom-integration upload guide rewritten",
+  "summary_md": "- The Microsoft Security connector's **Data Loss Prevention** capability is now called **DLP Orchestration** — the beta notice moved with it.\n- **Manage custom content for connectors** was rewritten end to end: new `demisto-sdk` version check, corrected SDK and contributing links, and a `DEMISTO_BASE_URL` example without the `/xsoar` suffix.\n- Two compliance sections were split out of their parent pages into standalone XSIAM pages, taking the book from 2,378 to 2,380 pages.\n- **Microsoft Copilot Studio** corrects the Entra app registration path for public client flows and now says Cortex XSIAM, not Cortex Cloud.",
+  "highlights": [
+    {
+      "title": "Microsoft Security: \"Data Loss Prevention\" is now \"DLP Orchestration\"",
+      "detail": "Both the capability name and the beta hint were renamed, so the sub-capability under it is now DLP Orchestration → Policies Discovery.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-security"]
+    },
+    {
+      "title": "The demisto-sdk base URL example no longer ends in /xsoar",
+      "detail": "The `DEMISTO_BASE_URL` sample changed from `https://api-your-tenant-url.xdr.us.paloaltonetworks.com/xsoar` to a bare `https://api-mytenant.xdr.us.paloaltonetworks.com`.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/manage-custom-content-for-connectors"]
+    },
+    {
+      "title": "Version check for the upload command changed",
+      "detail": "`demisto-sdk upload-custom-integration --version` was replaced by `demisto-sdk --version` plus a separate `upload-custom-integration --help` availability check.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/manage-custom-content-for-connectors"]
+    },
+    {
+      "title": "Copilot Studio: public client flows live under Advanced settings",
+      "detail": "Step C now routes to Authentication → Advanced settings → Allow public client flows and tells you to set it to Yes rather than flipping an Enable toggle.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-copilot-studio"]
+    },
+    {
+      "title": "Two compliance procedures became pages of their own",
+      "detail": "\"View compliance issues\" left the custom detection rule page and the custom-standard assessment guidance left the assessment profile page; both now sit under Use an assessment profile to run compliance checks on your assets.",
+      "paths": [
+        "xsiam/cloud-security/monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets/view-compliance-issues",
+        "xsiam/cloud-security/monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets/configure-assessments-for-custom-compliance-standards-based-on-custom-cloud-security-rules"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-security": "Renames the Data Loss Prevention capability to DLP Orchestration, in both the beta notice and the capability list.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/manage-custom-content-for-connectors": "Rewritten: new version check, shell/YAML code blocks, a /xsoar-free base URL example, and the broken SDK and contributing links repointed.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-copilot-studio": "Corrects the Entra path to Allow public client flows and replaces Cortex Cloud with Cortex XSIAM in the setup script description.",
+    "xsiam/cloud-security/monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets/view-compliance-issues": "New page, moved verbatim out of Create a new custom detection rule: filtering the Issues page by compliance standard, category and control.",
+    "xsiam/cloud-security/monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets/configure-assessments-for-custom-compliance-standards-based-on-custom-cloud-security-rules": "New page carrying the component table and cloud security policy procedure that the assessment profile page used to hold.",
+    "xsiam/cloud-security/monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets": "Loses its custom-standard assessment section to the new child page; the rest of the page is unchanged.",
+    "xsiam/cloud-security/monitor-and-track-compliance-adherence/choose-compliance-standards-from-the-compliance-catalog/create-a-new-custom-detection-rule": "Loses the View compliance issues section, which is now a page under the assessment profile guide.",
+    "README": "Cortex XSIAM Documentation page count rises from 2,378 to 2,380."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
