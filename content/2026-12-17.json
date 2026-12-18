@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-17",
+  "sha": "3d0ab8c8a3b6affba6bb524cacd9dfb7ca60db5f",
+  "committed_at": "2026-12-17T18:32:48+02:00",
+  "packs": [
+    {
+      "name": "ApiModules",
+      "insertions": 6566,
+      "deletions": 1
+    },
+    {
+      "name": "Base",
+      "insertions": 9,
+      "deletions": 3
+    },
+    {
+      "name": "Bitbucket",
+      "insertions": 9,
+      "deletions": 3
+    },
+    {
+      "name": "GitHub",
+      "insertions": 9,
+      "deletions": 3
+    },
+    {
+      "name": "GitLab",
+      "insertions": 20,
+      "deletions": 3
+    },
+    {
+      "name": "OpenAI",
+      "insertions": 50,
+      "deletions": 5660
+    },
+    {
+      "name": "OpenAIStandardConnector",
+      "insertions": 1301,
+      "deletions": 0
+    },
+    {
+      "name": "ProofpointCloudThreatResponse",
+      "insertions": 2363,
+      "deletions": 51
+    },
+    {
+      "name": "Vega",
+      "insertions": 635,
+      "deletions": 43
+    },
+    {
+      "name": "XSOARIncidentExporter",
+      "insertions": 1388,
+      "deletions": 95
+    },
+    {
+      "name": "{OpenAI",
+      "insertions": 0,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "6e8bcd942e3ae1360332a0717c3efbc3f3084aaf",
+      "subject": "CRTX-258516: Set integration categories to Code Repositories / CI/CD (#46968)"
+    },
+    {
+      "sha": "095a0dd2e22c9fab43d4ad6bdb04fc921e6728c2",
+      "subject": "update GetMLModelEvaluation due to pandas 3.x upgrade (#47004)"
+    },
+    {
+      "sha": "7dfa09cd4998211d43dd695ba9e9bf9d96afe514",
+      "subject": "Partner/vega v1.0.5 (#46506) (#47009)"
+    },
+    {
+      "sha": "fb833751b667db2cdcca47eb974d91bb9451c819",
+      "subject": "XSOARIncidentExporter: War Room sync, rate limit retry, API fixes (continues #46450) (#46953) (#47011)"
+    },
+    {
+      "sha": "12fde37a856fc8229c6b8627efbbd184e020d885",
+      "subject": "Proofpoint Cloud Threat Response: Add new commands (#45474)"
+    },
+    {
+      "sha": "3d0ab8c8a3b6affba6bb524cacd9dfb7ca60db5f",
+      "subject": "CIAC-19304: OpenAI standard connector and shared OpenAiChatGPTApiModule (#46848)"
+    }
+  ]
+}
