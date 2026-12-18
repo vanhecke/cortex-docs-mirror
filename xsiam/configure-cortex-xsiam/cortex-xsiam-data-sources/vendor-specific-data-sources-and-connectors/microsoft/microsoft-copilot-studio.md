@@ -92,7 +92,7 @@ Perform the following procedures in the order that they appear below.
 
 <summary>Detailed Environment Setup Script Instructions</summary>
 
-Run this script once to give Cortex Cloud **read-only** access to your Microsoft Copilot Studio (Power Platform) environments.
+Run this script once to give Cortex XSIAM **read-only** access to your Microsoft Copilot Studio (Power Platform) environments.
 
 The script does only three things and nothing else:
 
@@ -166,8 +166,8 @@ The application does **not** need the Power Platform (BAP) API permission — th
 **Step C — Enable public client flows**
 
 1. In the same app registration, select **Authentication**.
-2. Scroll to **Allow public client flows**.
-3. Set the toggle to Enable, then select **Save**.
+2. Scroll to **Advanced settings** → **Allow public client flows**.
+3. Set it to **Yes**, then select **Save**.
 
 This allows the browser sign-in the script uses. It can be set back to **No** after onboarding, but must be **Yes** again for any future re-run.
 

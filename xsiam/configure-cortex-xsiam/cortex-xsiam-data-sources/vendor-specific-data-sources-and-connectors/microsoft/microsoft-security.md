@@ -9,12 +9,12 @@ tags:
 {% hint style="warning" %}
 ## **Beta**
 
-Data Loss Prevention - Policies Discovery is currently in beta.
+DLP Orchestration - Policies Discovery is currently in beta.
 {% endhint %}
 
 This connector includes the following capabilities and sub-capabilities:
 
-* **Data Loss Prevention**
+* **DLP Orchestration**
   * **Policies Discovery:** Discover the Microsoft Purview DLP policies, normalize them into the Cortex DLP schema, and list them alongside every other connected DLP provider on the Unified Policies page. This sub-capability is available on the Cortex Data Security, Cortex XSIAM Premium, or Cortex Cloud Runtime Security licenses, or licenses with the Data Security add-on.
 
 Setting up the connector required running a script that Cortex generates for you in Azure Cloud Shell.

@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2378,
+  "page_count": 2380,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -12501,7 +12501,20 @@
               "title": "Use an assessment profile to run compliance checks on your assets",
               "path": "cloud-security/monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets",
               "type": "document",
-              "children": []
+              "children": [
+                {
+                  "title": "Configure assessments for custom compliance standards based on custom cloud security rules",
+                  "path": "cloud-security/monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets/configure-assessments-for-custom-compliance-standards-based-on-custom-cloud-security-rules",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "View compliance issues",
+                  "path": "cloud-security/monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets/view-compliance-issues",
+                  "type": "document",
+                  "children": []
+                }
+              ]
             },
             {
               "title": "View and manage compliance assessments and reports",

@@ -259,20 +259,6 @@ Only Custom Detection Rules (not built-in rules) can be assigned to custom contr
 
 Under **Posture Management → Policies → Cloud Workload**, add the Custom Detection Rule to a **Policy**. This policy automatically runs the rule and creates an issue if the check fails.
 
-### View compliance issues
-
-When a detection rule that is associated with a compliance control creates an issue, the issue is linked to the compliance standard, category, and control that it violates. You can use this information to find all the issues that affect a specific standard or control.
-
-Use the compliance filters on the **Issues** page to narrow the issues table to a specific standard, category, or control.
-
-1. Go to **Cases & Issues** → **Issues**.
-2. Add the **Compliance Standard** filter and select one or more standards, for example, PCI-DSS or NIST SP 800-53.\
-   The table displays only the issues that violate controls in the selected standards.
-3. (Optional) To narrow the results to a group of related controls, add the **Compliance Category** filter and select one or more categories.
-4. (Optional) To find the issues for a specific control, add the **Compliance Control** filter and select one or more controls.
-5. (Optional) You can combine the compliance filters with other **Issues** page filters, such as severity or status, to focus on the issues that matter most.
-6. Review the filtered results. To see the standards and controls that an issue violates, click the issue to open its card. For more information, see [Issue card](../../../detect-investigate-and-respond-to-threats/investigation-and-response/investigate-issues/issue-card).
-
 ### Monitor compliance adherence
 
 Under **Posture Management → Compliance → Catalogs → Standards**, create a custom standard that includes the custom control associated with the Custom Detection Rule, and then create an assessment profile that runs the custom standard. You can then monitor the compliance results in a report. For more information, see [Monitor and track compliance adherence](..).

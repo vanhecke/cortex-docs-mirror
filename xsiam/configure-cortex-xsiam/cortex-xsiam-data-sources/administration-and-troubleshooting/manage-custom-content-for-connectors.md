@@ -34,7 +34,7 @@ If you only need to review the code without making changes:
 
 1. Copy the **Integration Name** provided for the sub-capability (integration) on the **Data Sources & Integrations** page in Cortex XSIAM.
 2. Navigate to the official [Cortex Content GitHub Repository](https://github.com/demisto/content).
-3. Search for the integration folder under the `Packs/ directory` using the name you copied (such as, `Packs/<PackName>/Integrations/<IntegrationName>/`).
+3. Search for the integration folder under the `Packs/` directory using the name you copied (such as `Packs/<PackName>/Integrations/<IntegrationName>/`).
 4. Review the `YAML` and `Python/PowerShell` files directly in the repository.
 
 #### **Option 2: Duplicate and modify using the SDK**
@@ -44,7 +44,7 @@ To modify an existing sub-capability (integration) and upload it as custom conte
 {% hint style="warning" %}
 #### Important
 
-**Recommended AI-assisted workflow**: It is recommended to use the[ upload-custom-integration skill](https://github.com/demisto/content/blob/master/.ai/skills/upload-custom-integration/SKILL.md) to complete this procedure by copying the skill to an agentic AI coding assistant. The skill is tool-agnostic, is compatible with any agentic AI coding assistant, and provides step-by-step guidance through the entire workflow.
+**Recommended AI-assisted workflow**: It is recommended to use the [upload-custom-integration skill](https://github.com/demisto/content/blob/master/.ai/skills/upload-custom-integration/SKILL.md) to complete this procedure by copying the skill to an agentic AI coding assistant. The skill is tool-agnostic, is compatible with any agentic AI coding assistant, and provides step-by-step guidance through the entire workflow.
 {% endhint %}
 
 {% hint style="warning" %}
@@ -59,114 +59,129 @@ Before starting, ensure you have:
 
 **Step 1: Install or update demisto-sdk**
 
-The custom upload flow requires `demisto-sdk` **version 1.39.10 or higher**.
+You need `demisto-sdk` version 1.39.10 or later.
 
-1. Run the following command to install or upgrade:\
-   `pip install --upgrade demisto-sdk`
-2. Verify the version and confirm the command is available:\
-   `demisto-sdk upload-custom-integration --version`
+1.  Install or upgrade `demisto-sdk`:
+
+    ```bash
+    pip install --upgrade demisto-sdk
+    ```
+2.  Check the installed version:
+
+    ```bash
+    demisto-sdk --version
+    ```
+3.  Confirm that the `upload-custom-integration` command is available:
+
+    ```bash
+    demisto-sdk upload-custom-integration --help
+    ```
+
+For full installation instructions and system requirements, see [Install Demisto SDK](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/install-demisto-sdk).
+
+**Step 2: Get a local copy of the content repository**
 
 {% hint style="info" %}
 #### Note
 
-For full installation instructions and system requirements, see the [Demisto-SDK Installation Guide](https://cortex-docs.paloaltonetworks.com/demisto-sdk-development-guide/demisto-sdk-guide/install-demisto-sdk).
+If you plan to contribute your changes back to `demisto/content` with a pull request, fork the repository instead of cloning it. See the [Contributing guide](https://xsoar.pan.dev/docs/contributing/contributing).
 {% endhint %}
 
-**Step 2: Clone or sync the content repository**
+*   **If you don't have a local copy**, clone the repository using SSH or HTTPS:
+
+    ```bash
+    # SSH
+    git clone git@github.com:demisto/content.git
+
+    # HTTPS
+    git clone https://github.com/demisto/content.git
+    ```
+*   **If you already have a local copy**, update it:
+
+    ```bash
+    cd content
+    git checkout master
+    git pull origin master --rebase
+    ```
+
+**Step 3: Configure your Cortex XSIAM credentials**
+
+`demisto-sdk` reads your credentials from a `.env` file in the root of your local content repository (`content/.env`).
+
+1. In Cortex XSIAM, go to **Settings** → **Configurations**, and search for **API Keys**.
+2.  Get the API URL (`DEMISTO_BASE_URL`): Click **Copy API URL** and save the URL.
+
+    Use the copied URL, not the URL in your browser's address bar.
+3. Get an API key (`DEMISTO_API_KEY`):
+   1. Click **New Key**.
+   2. Set **Key Type** to **Standard**.
+   3. Set **Role** to **Instance Administrator**.
+   4.  Click **Generate**, and then copy the key.
+
+       The key is shown only once. Save it before you close the window.
+4. Get the API key ID (`XSIAM_AUTH_ID`): Close the window. In the **API Keys** table, find the row for your new key and copy the number in the **ID** column (for example, `4`).
+5.  Create `content/.env` and add the three values you copied:
+
+    ```bash
+    DEMISTO_BASE_URL=<API URL>
+    DEMISTO_API_KEY=<API key>
+    XSIAM_AUTH_ID=<API key ID>
+    ```
+
+    For example:
+
+    ```bash
+    DEMISTO_BASE_URL=https://api-mytenant.xdr.us.paloaltonetworks.com
+    DEMISTO_API_KEY=XXXXXXXXXXXXXXXXXXXXXX
+    XSIAM_AUTH_ID=4
+    ```
+
+For more about these variables, see [Set up Demisto SDK environment variables](https://app.gitbook.com/s/nozw5MT5S8KZD2eF8roV/demisto-sdk-guide/install-demisto-sdk/environment-variables-setup).
+
+**Step 4: Duplicate the integration and rename it**
+
+1. In your local repository, find the integration folder: `Packs/<PackName>/Integrations/<IntegrationName>/`.
+2. Open the integration's YAML file in your code editor.
+3.  Add `_copy` to the end of the `commonfields.id` and `name` values.
+
+    For example:
+
+    ```yaml
+    # Before
+    commonfields:
+      id: PolarSecurity
+    name: Polar Security
+
+    # After
+    commonfields:
+      id: PolarSecurity_copy
+    name: Polar Security_copy
+    ```
+
+    If either value is missing `_copy`, `demisto-sdk` stops the upload.
+4. (Recommended) Add `_copy` to the `display` value too, so you can tell your copy apart from the original in Cortex XSIAM.
 
 {% hint style="warning" %}
-#### Warning
+#### Why the `_copy` marker is required
 
-If you intend to submit your changes as a pull request to `demisto/content`, you should fork the repository first instead of cloning it directly. See the[ Contributing Guide](https://xsoar-pan-dev--pull-request-1877-lm46g8g7.web.app/docs/contributing/contributing) for the full fork-based contribution workflow.
+If your custom integration has the same ID as an official integration, every later attempt to install or update the pack that contains the official integration fails with a system error. The `_copy` marker keeps the IDs different.
 {% endhint %}
 
-Clone the official[ demisto/content repository](https://github.com/demisto/content) locally.
+**Step 5: Upload your custom integration**
 
-* **Option A SSH** (recommended for local uploads only):\
-  `git clone git@github.com:demisto/content.git`
-* **Option B (HTTPS)**:\
-  `git clone https://github.com/demisto/content.git`
+Run `upload-custom-integration` with the path to your integration folder:
 
-{% hint style="info" %}
-#### Note
+```bash
+demisto-sdk upload-custom-integration -i 'Packs/<PackName>/Integrations/<IntegrationName>'
+```
 
-If you already have a local copy, ensure it is up to date before proceeding:\
-`git checkout master`
+You can also pass the path to the YAML file instead of the folder:
 
-`git pull origin master --rebase`
-{% endhint %}
+```bash
+demisto-sdk upload-custom-integration -i 'Packs/<PackName>/Integrations/<IntegrationName>/<IntegrationName>.yml'
+```
 
-**Step 3: Configure environment variables**
-
-To allow `demisto-sdk` to authenticate with your platform instance, create a `.env` file in the `root` directory of your cloned content repository (`content/.env`).
-
-**How to obtain credentials from Cortex XSIAM:**
-
-1. Log in to Cortex XSIAM.
-2. Navigate to **Settings** → **Configurations** → search for **API Keys**.
-3. **API URL** (`DEMISTO_BASE_URL`): Click **Copy API URL** in the top right corner.
-4. **API Key** (`DEMISTO_API_KEY`):\
-   a. Click **New Key** (top right corner).\
-   b. Set **Key Type** to **Standard**.\
-   c. Set **Role** to **Instance Administrator**.\
-   d. Click **Generate** and copy the key immediately from the window.
-5. **Auth ID** (`XSIAM_AUTH_ID`):\
-   a. Close the key window to view the API Keys table.\
-   b. Locate the row for your newly created API key.\
-   c. Copy the numerical ID in the **ID** column (such as, 4).
-
-**Populate content/.env**\
-Add your credentials to `content/.env`:
-
-`DEMISTO_BASE_URL=https://api-your-tenant-url.xdr.us.paloaltonetworks.com/xsoar`
-
-`DEMISTO_API_KEY=your_copied_api_key_here`
-
-`XSIAM_AUTH_ID=your_key_id_number_here`
-
-**Step 4: Duplicate and update YAML**
-
-1. **Locate the sub-capability (integration)**: Find the directory you want to duplicate under the `Packs` directory (such as, `Packs/<PackName>/Integrations/<IntegrationName>/`).
-2. **Add the \_copy marker**: Open the integration's `.yml` file in your favorite IDE (such as, VS Code) and update both the `commonfields.id` and `name` fields to include the `_copy` marker. If either field is missing this marker, the upload command will block execution to prevent tenant corruption.
-
-{% hint style="info" %}
-#### Note
-
-Updating the display field with the `_copy` marker is optional but recommended. It helps distinguish your custom duplicate from the original sub-capability (integration) in Cortex XSIAM.
-{% endhint %}
-
-{% hint style="warning" %}
-#### Important
-
-**Warning Critical System ID Conflict Risk**: If you upload a custom sub-capability (integration) whose ID matches an official system integration's ID, any subsequent attempt to update or install the system pack containing that integration will fail with a platform system error. The `_copy` marker suffix is required to protect your instance.
-{% endhint %}
-
-For example:
-
-`# BEFORE`
-
-`commonfields:`
-
-`id: PolarSecurity`
-
-`name: Polar Security`
-
-`# AFTER (Required Duplication Convention)`
-
-`commonfields:`
-
-`id: PolarSecurity_copy`
-
-`name: Polar Security_copy`
-
-**Step 5: Upload the custom sub-capability (integration)**
-
-Run the `upload-custom-integration` command, passing the path to your modified directory or direct YAML file.
-
-* **Recommended (upload using directory path)**: `demisto-sdk upload-custom-integration -i 'Packs/MyPack/Integrations/MyIntegration'`
-* **Alternative (upload using direct YAML file)**: `demisto-sdk upload-custom-integration -i 'Packs/MyPack/Integrations/MyIntegration/MyIntegration.yml'`
-
-**Expected command output**:
+A successful upload shows output similar to this:
 
 ```
 Running Demisto-SDK CLI
@@ -177,36 +192,45 @@ NAME                TYPE          PACK NAME     PACK VERSION
 MyIntegration.yml   Integration   My Pack       1.0.0
 ```
 
-\
-**Step 6: Verify in Cortex XSIAM**
+**Step 6: Verify the upload in Cortex XSIAM**
 
-1. Log in to Cortex XSIAM.
-2. Select **Settings** → **Data Sources & Integrations** → **Add New**.
-3. Locate your sub-capability (integration); it will display a **Custom** badge.
-4. Click **Add** to configure and use your custom duplicate.
+1. In Cortex XSIAM, go to **Settings** → **Data Sources & Integrations**, and click **Add New**.
+2. Find your integration. It has a **Custom** badge.
+3. Click **Add** to configure your custom integration.
 
-### Troubleshooting & FAQ
+### Troubleshooting
 
-**Error: Missing \_copy Marker**
+#### Upload fails with a missing `_copy` marker error
 
-If you see an error like the one below, the SDK has blocked the upload to prevent ID conflicts: `Invalid value: Integration field(s) missing the '_copy' marker: commonfields.id = 'MyIntegration' and name = 'MyIntegration'`\
-**Fix**: Open your YAML file and append `_copy` to both `commonfields.id` and `name`.
+If the YAML file is missing the `_copy` marker, `demisto-sdk` blocks the upload to prevent an ID conflict with an official integration, and shows an error similar to this:
 
-**Bypassing Validation (--force-id)**
+```
+Invalid value: Integration field(s) missing the '_copy' marker: commonfields.id = 'MyIntegration' and name = 'MyIntegration'
+```
 
-{% hint style="warning" %}
-#### Important
+To fix it, open the integration's YAML file, add `_copy` to the end of the `commonfields.id` and `name` values, and upload again.
 
-Using `--force-id` is strongly discouraged. Only use this flag if you are an advanced administrator explicitly maintaining custom IDs outside standard system pack boundaries.\
-Before using this flag, verify ALL of the following:
+#### Upload without the `_copy` marker (not recommended)
 
-1. Your chosen ID is completely unique and does NOT match the original integration ID.
-2. Your chosen ID does NOT match any integration ID published on Marketplace.
+The `--force-id` flag lets you upload an integration whose ID doesn't have the `_copy` marker.
+
+{% hint style="danger" %}
+#### Warning
+
+Use `--force-id` only if you're an advanced administrator who maintains custom IDs outside the official packs. Before you use it, make sure that your ID:
+
+* Doesn't match the ID of the original integration.
+* Doesn't match the ID of any integration published on Marketplace.
 {% endhint %}
 
-If you must upload without the `_copy` marker, pass the `--force-id` flag:\
-`demisto-sdk upload-custom-integration -i <path> --force-id`\
-This will log a high-visibility CLI warning before proceeding:\
-`[WARNING] Uploading custom content without the '_copy' marker risks conflicting with official system pack IDs... Proceeding because --force-id was explicitly set.`
+To upload without the `_copy` marker, add `--force-id` to the upload command:
 
-<br>
+```bash
+demisto-sdk upload-custom-integration -i <path> --force-id
+```
+
+`demisto-sdk` shows this warning and then uploads:
+
+```
+[WARNING] Uploading custom content without the '_copy' marker risks conflicting with official system pack IDs... Proceeding because --force-id was explicitly set.
+```
