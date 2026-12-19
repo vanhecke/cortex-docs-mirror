@@ -94,7 +94,7 @@ Perform the following procedures in the order that they appear below.
 
 Run this script once to give Cortex XSIAM **read-only** access to your Microsoft Copilot Studio (Power Platform) environments.
 
-The script does only three things and nothing else:
+The script enables the following:
 
 * Registers your application with Power Platform so it can list your environments.
 * Creates an Application User for your application in each environment (if missing).
@@ -105,7 +105,7 @@ It never reads, modifies, or transmits your Copilot content, and it changes no o
 **Time required:** a few minutes. Tenants with many environments take longer, because the role is assigned once per environment.
 
 {% hint style="info" %}
-* When you run the script, all your environments will be added or none.
+* When you run the script, all your environments will be added.
 * If you spin up a new environment, you need to rerun the script to onboard it.
 * Based on the frequency of new environment creation, you may want to run this script on a regular cadence.
 {% endhint %}
@@ -209,7 +209,6 @@ If your network inspects HTTPS traffic (Zscaler, Netskope, etc.), the corporate 
 |                                 | **Option A — Launcher**                                 | **Option B — Python directly**                            |
 | ------------------------------- | ------------------------------------------------------- | --------------------------------------------------------- |
 | Python needed on the machine    | **No**                                                  | **Yes — 3.8 or later**                                    |
-| Files to download               | 2                                                       | 1                                                         |
 | Also needs `https://github.com` | Yes, only if Python is missing                          | No                                                        |
 | Choose this if                  | You do not have Python, or prefer not to use a terminal | You already have Python, or are on a server / Cloud Shell |
 
