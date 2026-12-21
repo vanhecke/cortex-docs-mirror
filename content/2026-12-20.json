@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-20",
+  "sha": "130bfe3cc61784eb3b7283ddb74d1eac48532910",
+  "committed_at": "2026-12-20T23:28:29-08:00",
+  "packs": [
+    {
+      "name": "AggregatedScripts",
+      "insertions": 8,
+      "deletions": 2
+    },
+    {
+      "name": "AnthropicClaude",
+      "insertions": 42,
+      "deletions": 36
+    },
+    {
+      "name": "AnthropicClaudeStandardConnector",
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "name": "ApiModules",
+      "insertions": 442,
+      "deletions": 14
+    },
+    {
+      "name": "AzureSentinel",
+      "insertions": 42,
+      "deletions": 5
+    },
+    {
+      "name": "AzureWAF",
+      "insertions": 110,
+      "deletions": 13
+    },
+    {
+      "name": "Base",
+      "insertions": 108,
+      "deletions": 6
+    },
+    {
+      "name": "BitcoinAbuse",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "Cisco-umbrella-enforcement",
+      "insertions": 83,
+      "deletions": 7
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 485,
+      "deletions": 64
+    },
+    {
+      "name": "CortexDataLake",
+      "insertions": 85,
+      "deletions": 25
+    },
+    {
+      "name": "FeedAlienVault",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "FeedBambenekConsulting",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "FeedCSV",
+      "insertions": 31,
+      "deletions": 3
+    },
+    {
+      "name": "FeedMajesticMillion",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "FeedZeroDayLiveTIFusion",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "Feedsslabusech",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "GoogleThreatIntelligence",
+      "insertions": 76,
+      "deletions": 8
+    },
+    {
+      "name": "GoogleVault",
+      "insertions": 102,
+      "deletions": 5
+    },
+    {
+      "name": "McAfee_Advanced_Threat_Defense",
+      "insertions": 132,
+      "deletions": 8
+    },
+    {
+      "name": "MicrosoftGraphCalendar",
+      "insertions": 89,
+      "deletions": 7
+    },
+    {
+      "name": "MicrosoftGraphGroups",
+      "insertions": 121,
+      "deletions": 11
+    },
+    {
+      "name": "NextGenTrustSecurity",
+      "insertions": 4139,
+      "deletions": 0
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 492,
+      "deletions": 48
+    },
+    {
+      "name": "PhishingURL",
+      "insertions": 10,
+      "deletions": 2
+    },
+    {
+      "name": "QuestKace",
+      "insertions": 81,
+      "deletions": 8
+    },
+    {
+      "name": "SophosXGFirewall",
+      "insertions": 82,
+      "deletions": 5
+    },
+    {
+      "name": "TOPdesk",
+      "insertions": 104,
+      "deletions": 8
+    },
+    {
+      "name": "ThreatMonThreatFeed",
+      "insertions": 548,
+      "deletions": 31
+    },
+    {
+      "name": "VirusTotal",
+      "insertions": 127,
+      "deletions": 11
+    },
+    {
+      "name": "WindowsForensics",
+      "insertions": 81,
+      "deletions": 6
+    },
+    {
+      "name": "XSOARmirroring",
+      "insertions": 44,
+      "deletions": 10
+    },
+    {
+      "name": "XsoarWebserver",
+      "insertions": 121,
+      "deletions": 7
+    },
+    {
+      "name": "Yara",
+      "insertions": 9,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "0af29844145c7369e0b510920555ca64edbd48fa",
+      "subject": "CSV Feed: set a per-indicator verdict from a CSV score field (XSUP-83317) (#46970)"
+    },
+    {
+      "sha": "296ea416236b5a0d574ecc948b14fcfacd2d17d9",
+      "subject": "Document extractIndicators 1000-value limit in all wrapping scripts (#47007)"
+    },
+    {
+      "sha": "bf166c68d4f5c1f49469845bf353473930a0dad8",
+      "subject": "panorama command improvements (#46976)"
+    },
+    {
+      "sha": "201bffd21473dbd0b658e73cd9fadc2b02054e99",
+      "subject": "XSUP-83599: send entry tags in the upload form on outgoing mirrored files (#46997)"
+    },
+    {
+      "sha": "faf3904155ab320a998b1b9e8592a558112d7ed9",
+      "subject": "Microsoft Sentinel: fix valid_until and IP filters in indicator query (#46926)"
+    },
+    {
+      "sha": "e727d8aa1a8d228662246a83dbb7cb4063dff4a0",
+      "subject": "Add the Next-Gen Trust Security pack (#46990)"
+    },
+    {
+      "sha": "b4a7e0e0b60c822e12aababdb1146d67558f4380",
+      "subject": "SLS - Improve Authentication Documentation (#46992)"
+    },
+    {
+      "sha": "52cfbaba35c8c96e059d6d6080ad20542ae40e7d",
+      "subject": "ThreatMon Threat Feed 1.2.0: map ThreatMon IOC details to indicator fields (#46617) (#47025)"
+    },
+    {
+      "sha": "18c051ef28b07d5697db68e0805efa68998695ec",
+      "subject": "XSUP-83263 Anthropic Claude: replace retired models in model list (#47012)"
+    }
+  ]
+}
