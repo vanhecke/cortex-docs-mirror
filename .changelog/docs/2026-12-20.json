@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-20",
+  "source": "docs",
+  "sha": "266b16d22a5974c8514450ab35d5646b8c9684b2",
+  "headline": "Cortex AES activation adds pairing with an existing Cortex XSIAM tenant; Okta connector moves to okta_sso_raw",
+  "summary_md": "- **Cortex AES** activation is rewritten: Cortex Gateway now offers **Pair with an existing Cortex tenant** alongside activating a standalone AES tenant, with new CSP role and licence prerequisites.\n- The **Okta connector** gains a migration warning: System Log events land in `okta_sso_raw`, not `okta_okta_raw`.\n- Generic **Amazon S3** ingestion now states that AWS Config files are skipped entirely.\n- The 14 **Cortex CLI** pages are mostly an editorial pass — \"Cortex Cloud\" renamed to \"Cortex XSIAM\", `programlisting` fences retagged by language — but the licence requirement and two Settings navigation paths changed with them.\n- The data-freshness page was rewritten, correcting two of its XQL examples.",
+  "highlights": [
+    {
+      "title": "Cortex AES can now be paired with an existing Cortex XSIAM tenant at activation time",
+      "detail": "Activation previously always provisioned a separate Cortex AES tenant; Cortex Gateway now presents a choice between pairing with an eligible Cortex XSIAM tenant and activating a standalone tenant, and the page gained full step-by-step instructions for both.",
+      "paths": ["xsiam/protect-your-endpoints/cortex-aes/activate-a-cortex-aes-tenant"]
+    },
+    {
+      "title": "Pairing prerequisites are now spelled out, and cross-region pairing is excluded for data residency regions",
+      "detail": "Pairing requires Cortex XSIAM Enterprise, Cortex XSIAM Premium or the Enterprise Runtime Security (XDR) add-on, a CSP account with the Super User and Cortex User roles, and Account Admin on both support accounts; FedRAMP and government regions cannot pair across regions.",
+      "paths": ["xsiam/protect-your-endpoints/cortex-aes", "xsiam/protect-your-endpoints/cortex-aes/activate-a-cortex-aes-tenant"]
+    },
+    {
+      "title": "Okta connector stores System Log events in okta_sso_raw instead of okta_okta_raw",
+      "detail": "A new migration warning tells anyone moving off the Okta Event Collector to update correlation rules, XQL queries and dashboards that reference the old dataset, and notes that parsing and data model rules now arrive through the connector rather than a Marketplace content pack.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/okta/okta-connector"]
+    },
+    {
+      "title": "AWS Config files are not supported for generic Amazon S3 log ingestion",
+      "detail": "Configuration history, configuration snapshots and oversized change notifications are skipped because their single-line records exceed the maximum supported line length, including AWS Control Tower files delivered to a CloudTrail bucket; other files in the bucket are still collected.",
+      "paths": ["xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/amazon/amazon-s3/ingest-generic-logs-from-amazon-s3"]
+    },
+    {
+      "title": "Cortex CLI licence requirement restated as Cloud Posture Security, Cloud Runtime Security or Cortex XSIAM Premium",
+      "detail": "\"An active Cortex Cloud license with the Application Security add-on\" was replaced by the three named licences on both the CLI overview and the pre-commit hooks page.",
+      "paths": ["xsiam/reference-and-developer-docs/about-cortex-cli", "xsiam/reference-and-developer-docs/about-cortex-cli/cortex-cli-for-code-security/cortex-cli-pre-commit-hooks"]
+    },
+    {
+      "title": "ITDR conditional access rules gain an End-User Notifications setting",
+      "detail": "Available when Block or MFA Verification is selected, it sends the end user an email notification, an on-screen alert via an endpoint agent pop-up, or both.",
+      "paths": ["xsiam/detect-investigate-and-respond-to-threats/identity-threat-module-itdr/conditional-access-policy"]
+    }
+  ],
+  "items": {
+    "xsiam/protect-your-endpoints/cortex-aes/activate-a-cortex-aes-tenant": "Retitled \"Activate Cortex AES\" in the navigation and rewritten around two Cortex Gateway choices: pair with an existing Cortex tenant, or activate a new standalone AES tenant.",
+    "xsiam/protect-your-endpoints/cortex-aes/pair-cortex-aes-for-existing-cortex-xsiam-customers": "Now scoped to pairing a standalone AES tenant after the fact, and points readers who have not activated yet at the Cortex Gateway pairing option instead.",
+    "xsiam/protect-your-endpoints/cortex-aes/set-up-a-cortex-aes-tenant": "Applies only to a standalone tenant now, with a note redirecting paired customers; several app.gitbook.com links were replaced by in-book relative links.",
+    "xsiam/protect-your-endpoints/cortex-aes": "\"License requirements\" renamed \"Licensing\" and rewritten around the pairing choice; the AES tenant is now consistently called a standalone tenant.",
+    "xsiam/learn-about-cortex-xsiam/cortex-xsiam-product-licenses": "The AES module licence no longer always comes with a dedicated tenant — it can be paired with an existing Cortex XSIAM tenant instead.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/okta/okta-connector": "Names okta_sso_raw as the dataset, states the connector delivers its own parsing and data model rules, and adds an Okta Event Collector migration warning.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/amazon/amazon-s3/ingest-generic-logs-from-amazon-s3": "Adds an Important block saying AWS Config files are skipped because their single-line records exceed the maximum supported line length.",
+    "xsiam/detect-investigate-and-respond-to-threats/identity-threat-module-itdr/conditional-access-policy": "Adds the End-User Notifications option for Block and MFA Verification rules: email notification, on-screen agent alert, or both.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics/understanding-data-freshness-metrics-vs.-ingestion-latency": "Largely rewritten: freshness is described as 5-minute aggregated windows, the bracket query gained a negative clock-drift bucket, and the metrics_view query now filters total_event_count > 0.",
+    "xsiam/reference-and-developer-docs/about-cortex-cli": "The licence row now names Cloud Posture Security, Cloud Runtime Security or Cortex XSIAM Premium rather than \"an active Cortex Cloud license\".",
+    "xsiam/reference-and-developer-docs/about-cortex-cli/connect-cortex-cli/installation-workflows": "Two UI paths changed: data sources are added under Settings → Data Sources & Integrations → Add New, and the API URL under Settings → Configurations → Integrations → API Keys.",
+    "xsiam/reference-and-developer-docs/about-cortex-cli/connect-cortex-cli/self-service-api-keys-for-cli-scans": "API key verification moves to Settings → Configurations → Integrations → API Keys, and a real-looking tenant hostname in the sample curl was replaced with a placeholder.",
+    "xsiam/reference-and-developer-docs/about-cortex-cli/cortex-cli-for-code-security/cortex-cli-pre-commit-hooks": "The licence prerequisite is restated as Cloud Posture Security, Cloud Runtime Security or Cortex XSIAM Premium; the rest is fence retagging and wording.",
+    "xsiam/cloud-security/cortex-cloud-ai-security/how-to-perform-advanced-ai-security-investigations-using-xql": "All ten example queries retagged as SQL, and the stale-asset example's filter was corrected from timestamp_diff(...) >= 7 to >= -7.",
+    "xsiam/cloud-security/cortex-cloud-ai-security/cortex-cloud-ai-security-use-cases": "Product name shortened from \"Cortex Cloud AI Security\" to \"Cloud AI Security\" throughout; no behaviour described differently."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
