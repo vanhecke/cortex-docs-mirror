@@ -6,16 +6,16 @@ tags:
 
 # Cortex CLI Cortex Cloud Application Security command line reference
 
-Use these command-line flags to configure Cortex Cloud Application Security scans. They are scoped to the `code scan` command and define what to scan and how results are reported. Their environment variables use the `CORTEX_CODE_` prefix. The Application Security CLI also accepts flags that apply across modules, including authentication, TLS, proxy, logging, upload behavior, and exit-code policy.
+Use these command-line flags to configure Application Security scans. They are scoped to the `code scan` command and define what to scan and how results are reported. Their environment variables use the `CORTEX_CODE_` prefix. The Application Security CLI also accepts flags that apply across modules, including authentication, TLS, proxy, logging, upload behavior, and exit-code policy.
 
 `--upload-mode` and `--no-fail-on-crash` are the only flags supported in both global and command positions. They use the global variables `$CORTEX_UPLOAD_MODE` and `$CORTEX_NO_FAIL_ON_CRASH`, not `CORTEX_CODE_` variables. Command-position support is retained for backward compatibility.
 
 For global and common CLI commands, refer to [Cortex CLI common command line reference guide](../cortex-cli-common-command-line-reference-guide).
 
-{% hint style="info" %}
+{% hint style="warning" %}
 ### Important
 
-The Cortex CLI Cortex Cloud Application Security only supports single occurrences of each flag. If the same flag is passed multiple times, only the last provided value will be used. For example, in the following command, only TF CloudFormation will be the scanned framework.
+The Cortex CLI Application Security only supports single occurrences of each flag. If the same flag is passed multiple times, only the last provided value will be used. For example, in the following command, only TF CloudFormation will be the scanned framework.
 
 EXAMPLE
 
@@ -66,16 +66,18 @@ EXAMPLE
 
 Remove any trailing `.git` and take the final two path segments. For example, [https://github.com/my-org/my-repo.git](https://github.com/my-org/my-repo.git) yields `my-org/my-repo`. This matches the exact logic the CLI uses to auto-derive the value.
 
-### Option 2: From the Cortex Cloud console
+### Option 2: From Cortex XSIAM
 
 1. Navigate to **Inventory → All Assets → Repositories**.
 2. Select the repository row to open the side card.
 3. Copy the title displayed at the top of the side card (in `owner/repo` format).
 
-> Note: Two console fields are commonly mistaken for this value and neither is valid:
->
-> * Asset ID (in the side card _Properties_ section) is an internal platform hash, not a repository path. Passing it will fail validation
-> * Repository Name (in the table column) is only the repository name without the owner
+{% hint style="info" %}
+Two console fields are commonly mistaken for this value, and neither is valid:
+
+* Asset ID (in the side card _Properties_ section) is an internal platform hash, not a repository path. Passing it will fail validation
+* Repository Name (in the table column) is only the repository name without the owner
+{% endhint %}
 
 ### Option 3: From the Public API
 

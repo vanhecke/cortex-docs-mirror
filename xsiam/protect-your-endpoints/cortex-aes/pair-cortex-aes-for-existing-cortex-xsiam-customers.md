@@ -8,7 +8,13 @@ tags:
 
 # Pair Cortex AES for existing Cortex XSIAM customers
 
-If you already have a Cortex XSIAM tenant and purchase the standalone Agentic Endpoint Security (AES) license, you receive a separate Cortex AES tenant. To manage the AES module from your Cortex XSIAM tenant, [activate the Cortex AES tenant](activate-a-cortex-aes-tenant), and then pair it with your Cortex XSIAM tenant. After pairing, the AES module from your Cortex AES tenant appears in your Cortex XSIAM tenant.
+If you activated a standalone Cortex AES tenant, you can pair it with your Cortex XSIAM tenant later, from inside the Cortex AES tenant, to manage the AES module from your Cortex XSIAM tenant. After pairing, the AES module from your Cortex AES tenant appears in your Cortex XSIAM tenant.
+
+{% hint style="info" %}
+#### Note
+
+If you haven't activated Cortex AES yet, choose **Pair with an existing Cortex tenant** in Cortex Gateway instead. This option doesn't require both tenants to be in the same support account and region. For more information, see [Activate Cortex AES](activate-a-cortex-aes-tenant).
+{% endhint %}
 
 ## Prerequisites
 
@@ -45,4 +51,8 @@ After pairing, the AES module remains in your Cortex AES tenant and shows that p
 
 To run the AES module on your Standard agents, set **AES run-mode** to **Enabled** on the **Standard** tab of the Agent Settings profile, and apply the profile to your endpoints. For more information, see [Set up agent settings profiles](../endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-agent-settings-profiles).
 
-Agents that you installed from the Cortex AES tenant before pairing no longer run the AES module, but they still appear in the Cortex AES tenant. Uninstall these agents from your endpoints.
+{% hint style="info" %}
+#### Note
+
+If you paired a standalone Cortex AES tenant, agents that you installed from the Cortex AES tenant before pairing no longer run the AES module, but they still appear in the Cortex AES tenant. Uninstall these agents from your endpoints.
+{% endhint %}

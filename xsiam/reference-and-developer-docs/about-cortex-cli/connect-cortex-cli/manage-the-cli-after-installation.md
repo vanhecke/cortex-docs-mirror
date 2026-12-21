@@ -16,19 +16,19 @@ Manage Cortex CLI with a package manager or download script. Use either method i
 
 *   **Upgrade to the latest version**
 
-    ```programlisting
+    ```bash
     brew upgrade cortexcli
     ```
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>If you installed the CLI before Homebrew 6.0.0 and <code>brew upgrade cortexcli</code> fails with an untrusted tap error, run <code>brew trust --tap paloaltonetworks/cortexcli</code>, and then run the upgrade again.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>If you installed the CLI before Homebrew 6.0.0 and <code>brew upgrade cortexcli</code> fails with an untrusted tap error, run <code>brew trust --tap paloaltonetworks/cortexcli</code>, and then run the upgrade again.</p></div>
 *   **Pin the installed version**
 
-    ```programlisting
+    ```bash
     brew pin cortexcli
     ```
 *   **Uninstall the CLI**
 
-    ```programlisting
+    ```bash
     brew uninstall cortexcli
     ```
 
@@ -36,22 +36,22 @@ Manage Cortex CLI with a package manager or download script. Use either method i
 
 *   **Upgrade to the latest version**
 
-    ```programlisting
+    ```powershell
     scoop update cortexcli
     ```
 *   **Prevent upgrades**
 
-    ```programlisting
+    ```powershell
     scoop hold cortexcli
     ```
 *   **Allow upgrades again**
 
-    ```programlisting
+    ```powershell
     scoop unhold cortexcli
     ```
 *   **Uninstall the CLI**
 
-    ```programlisting
+    ```powershell
     scoop uninstall cortexcli
     ```
 
@@ -59,7 +59,7 @@ Manage Cortex CLI with a package manager or download script. Use either method i
 
 Use this script for a manual installation. It downloads the latest release for your operating system and architecture. Replace your existing binary with the downloaded file. On macOS and Linux, make it executable with `chmod +x`.
 
-```programlisting
+```bash
 crtx_resp=$(curl --fail "<CORTEX_API_URL>/public_api/v1/unified-cli/releases/download-link?os=<OS>&architecture=<ARCH>" \
   -H "x-xdr-auth-id: <AUTH_ID>" \
   -H "Authorization: ${CORTEX_API_KEY}") \
@@ -82,6 +82,6 @@ For credential configuration options, see [Authenticate credentials](authenticat
 
 The script:
 
-1. Requests a signed download link from Cortex Cloud for the latest release matching your OS and architecture.
+1. Requests a signed download link from Cortex XSIAM for the latest release matching your OS and architecture.
 2. Uses `jq` to extract the signed URL and binary filename.
 3. Downloads the binary from the signed URL.

@@ -29,7 +29,7 @@ Pre-receive hooks are supported for GitHub Enterprise, GitLab self-managed, and 
 Before you begin, ensure you have:
 
 * **Administrator** access to the VCS server and console
-* A valid license for Cortex Cloud Application Security
+* A valid license for Application Security
 * The **Cortex Cloud CLI binary** or Docker image installed on the server (requires `GLIBC (GNU C library) version 2.35` or greater). Refer to [Connect Cortex CLI](../connect-cortex-cli) for information about onboarding the CLI
 * **Cortex Cloud API credentials** (API Key ID and API Key) and your API base URL. For more information on creating API keys, refer to [Create a new API key](https://app.gitbook.com/s/1ZrobAtcwfCDWAJAWeuj/create-a-new-api-key)
 * **Git** installed on your machine. For installation instructions, refer to the [official Git website](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
@@ -41,11 +41,11 @@ It is recommended to configure credentials for the Cortex Cloud Application Secu
 
 1.  Create a directory:
 
-    ```programlisting
+    ```bash
     mkdir -p ~/.cortexcli/.cortex.yaml
     ```
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Make sure to create the directory under the home directory of the Linux user that runs the Git hooks. This user is typically not the root user.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>Make sure to create the directory under the home directory of the Linux user that runs the Git hooks. This user is typically not the root user.</p></div>
 2. Configure credentials: Open the `.cortex.yaml` file in the `~/.cortexcli/` directory and add the following configuration parameters:
    * `CORTEX_API_BASE_URL`: \<API base URL>
    * `CORTEX_API_KEY_ID`: < API key ID >
@@ -61,9 +61,10 @@ To set up the Cortex CLI as a pre-receive hook on supported third-party platform
 
 #### Reference script
 
-Use the script below as reference to extend or modify your existing pre-receive hooks in your VCS provider.
+Use the script below as a reference to extend or modify your existing pre-receive hooks in your VCS provider.
 
-```programlisting
+{% code overflow="wrap" %}
+```bash
 #!/usr/bin/env bash
 
 # This script is used to run Cortex CLI in a pre-receive hook.
@@ -82,3 +83,4 @@ exit_code=$?
 
 exit $exit_code
 ```
+{% endcode %}

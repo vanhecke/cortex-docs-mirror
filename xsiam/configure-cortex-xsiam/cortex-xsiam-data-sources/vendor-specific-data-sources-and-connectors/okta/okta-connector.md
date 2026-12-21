@@ -10,9 +10,9 @@ Secure identity configurations, monitor identity risks, and respond to threats a
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
-*   **Log Collection**: Collects Okta System Log events. This capability is available with any Cortex XSIAM, Cloud Runtime Security with Data Collection add-on, Cloud Posture, Cortex XDR with Data Collection add-on, or Data Security license.
+*   **Log Collection**: Collects Okta System Log events. This capability is available with any Cortex XSIAM, Cloud Runtime Security with Data Collection add-on, Cloud Posture, Cortex XDR with Data Collection add-on, or Data Security license. Okta System Log events are stored in the `okta_sso_raw` dataset. The connector also delivers the parsing and data model rules for this data, so you don't need to install a content pack. To ingest Okta Advanced Server Access (ASA) events, use the [Okta Automation and Collection](okta-automation-and-collection) connector.
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>To ingest Okta Advanced Server Access (ASA) events, use the <a href="okta-automation-and-collection">Okta Automation and Collection</a> connector.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><h3>Important</h3><p>If you are migrating from the Okta Event Collector, note the following changes:</p><ul><li>The Okta connector stores logs in the <code>okta_sso_raw</code> dataset instead of <code>okta_okta_raw</code>. Update any custom content that references the previous dataset, such as correlation rules, XQL queries, and dashboards.</li><li>Parsing and data model rule updates are delivered through the connector, not through content packs in Marketplace. Monitor the <strong>Data Sources &#x26; Integrations</strong> page to apply content updates.</li></ul></div>
 * **Fetch Assets**: Collects Okta organization configuration data for asset and vulnerability analysis. This capability is available with any active Cortex XSIAM, Cloud Posture, or Data Security license.
 * **Security Posture**: Detect, monitor and alert on settings of your SaaS application. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
@@ -21,7 +21,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>The <strong>Okta - Automation and Collection</strong> connector remains fully supported and available to use as an additional option to the Okta connector.</p></div>
 
-To configure this connector for your specific capabilities, follow the steps outlined in the configuration wizard.
+To configure this connector, expand the section below for each capability you want to set up and follow the steps.
 
 <details>
 

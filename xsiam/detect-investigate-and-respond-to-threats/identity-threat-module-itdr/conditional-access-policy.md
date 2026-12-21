@@ -93,6 +93,7 @@ Define a new rule to control access based on contextual conditions. Your entire 
 5. Select the rule action:
    * **Allow:** Approve the access request.
    * **Block** : Deny the access request entirely. You can select whether to interact with the user, to send an email or to trigger a message on the screen.
+   * **End-User Notifications**: (available when Block or MFA Verification is selected) Select whether to notify the end user when the rule blocks or challenges their session. You can select **Send email notification**, **Show on-screen alert** (via an endpoint agent pop-up), or both.
    * **MFA Verification** : Requires the user to complete an MFA challenge before granting access. Select how to interact with the user, by sending an email or by triggering a message on the screen. Configure the following MFA settings:
    * **MFA Provider**: Okta or Entra ID. You must have an integration with the MFA provider configured. If you don’t, click **Add MFA Integration** to configure the integration. After you have integrated an MFA provider, continue with the rule configuration.
    * **MFA Challenge Duration**: How often the user must re-authenticate using MFA. This value can be every 4 hours, every 8 hours, every 12 hours, every 24 hours, or every week.

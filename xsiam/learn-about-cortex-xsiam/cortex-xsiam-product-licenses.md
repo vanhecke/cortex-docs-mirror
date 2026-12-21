@@ -64,6 +64,6 @@ Cortex offers a modular set of license packages that work interchangeably, allow
 
 ## Standalone Agentic Endpoint Security (AES) license
 
-The Agentic Endpoint Security (AES) module secures AI agents, AI coding tools, and other agentic software on your endpoints. The AES module requires a separate license, which comes with a dedicated Cortex AES tenant, even if you already have a Cortex XSIAM tenant. If you have Cortex XSIAM Enterprise, Cortex XSIAM Premium, or the Enterprise Runtime Security (XDR) add-on, you can pair the tenants to manage the AES module from your Cortex XSIAM tenant.
+The Agentic Endpoint Security (AES) module secures AI agents, AI coding tools, and other agentic software on your endpoints. The AES module requires a separate license. When you activate the license, you either pair it with your Cortex XSIAM tenant to manage the AES module from there, or activate a standalone Cortex AES tenant. Pairing requires Cortex XSIAM Enterprise, Cortex XSIAM Premium, or the Enterprise Runtime Security (XDR) add-on.
 
 For more information, see [Agentic Endpoint Security module](../protect-your-endpoints/cortex-aes).

@@ -9320,7 +9320,7 @@
           "type": "document",
           "children": [
             {
-              "title": "Activate a Cortex AES tenant",
+              "title": "Activate Cortex AES",
               "path": "protect-your-endpoints/cortex-aes/activate-a-cortex-aes-tenant",
               "type": "document",
               "children": []

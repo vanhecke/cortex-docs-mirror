@@ -26,7 +26,7 @@ Use the following flags with the pre-receive command to customize scanner behavi
 
 **Example command structure:**
 
-```programlisting
+```bash
 $ cortexcli code pre-receive [options]
 ```
 
@@ -46,28 +46,24 @@ The breakglass feature allows you to intentionally bypass the pre-receive hook s
 
 1.  Configure your server to accept custom push options:
 
-    ````programlisting
     ```bash
     git config receive.advertisePushOptions true
     ```
-    ````
 2.  Add the `-o breakglass` option to your `git push` command:
 
-    ````programlisting
     ```bash
     git push -o breakglass
     ```
-    ````
 
 ## Troubleshooting and recommendations
 
-* Refer to the [Cortex CLI](../..) for more information on the Cortex CLI.
+* For more information about the Cortex CLI, see [Cortex CLI](../..).
 * Modify the script as required based on the server running the VCS
 * The Cortex CLI must be available on the server. This documentation does not describe the CLI installation process
 * Update the Cortex CLI periodically
 *   Instead of adding the API URL and credentials directly in the script, consider creating a `~/.cortexcli/.cortex.yaml` configuration file (owned by the git user and group) with the following contents:
 
-    ```programlisting
+    ```yaml
     CORTEX_API_BASE_URL: <api base url>
     CORTEX_API_KEY: <api key>
     CORTEX_API_KEY_ID: <api key id>

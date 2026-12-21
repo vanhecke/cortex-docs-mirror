@@ -45,9 +45,9 @@ Using the Primary Key, developers can now make calls to the Public API to genera
 
 The following `curl` command demonstrates how developers can use the Primary Key to generate a new API key assigned with the `CLI Read-Only Custom` role:
 
-```programlisting
+```bash
  curl --request POST \
-  --url https://api-viso-k2ibu8behynsxbzuncdau6.xdr-qa2-uat.us.paloaltonetworks.com/public_api/v1/api_keys/generate \
+  --url https://api-viso-k2123456xxxxx.xdr-qa2-uat.us.paloaltonetworks.com/public_api/v1/api_keys/generate \
   --header 'Accept: application/json' \
   --header 'Content-Type: application/json' \
   --header 'authorization: <YOUR_PRIMARY_KEY_HERE>' \
@@ -66,4 +66,4 @@ The following `curl` command demonstrates how developers can use the Primary Key
 
 For more information about generating API Keys, refer to [Manage API keys](../../../learn-about-cortex-xsiam/manage-api-keys).
 
-To ensure the keys are configured correctly, privileged users can verify their status by navigating to **Settings** → **API Keys**. Locate the generated key in the API Keys inventory and confirm that the Role column reflects the specific custom role assigned rather than a broad administrative role.
+To ensure the keys are configured correctly, privileged users can verify their status by navigating to **Settings** → **Configurations** → **Integrations** → **API Keys**. Locate the generated key in the API Keys inventory and confirm that the Role column reflects the specific custom role assigned rather than a broad administrative role.

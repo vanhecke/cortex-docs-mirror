@@ -27,10 +27,13 @@ Perform the following tasks before you begin configuring data collection from Am
 *   Create a dedicated Amazon S3 bucket, which collects the generic logs that you want to capture. For more information, see [Creating a bucket using the Amazon S3 Console](https://docs.aws.amazon.com/AmazonS3/latest/userguide/create-bucket-overview.html).
 
     <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p><strong>Note:</strong> It is the customer’s responsibility to define a retention policy for your Amazon S3 bucket by creating a Lifecycle rule in the Management tab. We recommend setting the retention policy to at least 7 days to ensure that the data is retrieved under all circumstances.</p></div>
-* The logs collected by your dedicated Amazon S3 bucket must adhere to the following guidelines.
-  * Each log file must use the 1 log per line format. By default, multi-line format is not supported. It can only be used for `raw` format when you specifically configure your environment for that use case.
-  * The log format must be compressed as gzip or uncompressed.
-  * For best performance, we recommend limiting each file size to up to 50 MB (compressed).
+*   The logs collected by your dedicated Amazon S3 bucket must adhere to the following guidelines.
+
+    * Each log file must use the 1 log per line format. By default, multi-line format is not supported. It can only be used for `raw` format when you specifically configure your environment for that use case.
+    * The log format must be compressed as gzip or uncompressed.
+    * For best performance, we recommend limiting each file size to up to 50 MB (compressed).
+
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p><strong>Important</strong></p><p>AWS Config files are not supported, because their single-line records can exceed the maximum supported line length. Cortex XSIAM skips the files that AWS Config delivers to Amazon S3 (configuration history, configuration snapshots, and oversized change notifications), including files that AWS Control Tower delivers to the same bucket as your CloudTrail logs. Other files in the bucket are still collected.</p></div>
 * Ensure that you have at a minimum the following permissions in AWS for an Amazon S3 bucket and Amazon Simple Queue Service (SQS).
   * **Amazon S3 bucket**: `GetObject`
   * **SQS**: `ChangeMessageVisibility`, `ReceiveMessage`, `GetQueueAttributes`, and `DeleteMessage`.

@@ -54,28 +54,34 @@ For advanced error handling, suppression flags (`--soft-fail`), and module-speci
 
 Global flags apply to all modules. Place them between `cortexcli` and the module name.
 
+{% code overflow="wrap" %}
 ```shell
 # Authenticate and scan with global authentication flags
 cortexcli --api-base-url https://api.xdr.us.paloaltonetworks.com --api-key <KEY> --api-key-id <KEY_ID> code scan --directory .
 ```
+{% endcode %}
 
 #### Global flags for AppSec and CWP
 
 Upload mode, exit-code handling, and log output are not supported by WAAS.
 
+{% code overflow="wrap" %}
 ```shell
 # Run an AppSec scan in no-upload mode with soft-fail and log output
-cortexcli --upload-mode no-upload --soft-fail --no-fail-on-crash --log code scan --directory .
+cortexcli --upload-mode no-upload --soft-fail --no-fail-on-crash --log code scan --directory
 ```
+{% endcode %}
 
 #### Cortex Cloud Application Security scan
 
 Scan source code for IaC misconfigurations, SCA vulnerabilities, and secrets:
 
+{% code overflow="wrap" %}
 ```shell
 # Scan a repository directory and filter results to critical and high severity
 cortexcli --upload-mode no-upload code scan --directory /path/to/repo --severity critical,high
 ```
+{% endcode %}
 
 See [Cortex CLI usage for Cortex Cloud Application Security](cortex-cli-for-code-security/cortex-cli-usage-for-application-security).
 

@@ -6,12 +6,12 @@ tags:
 
 # Cortex CLI pre-commit hooks
 
-Integrate the Cortex Cloud Application Security secrets scanner as a pre-commit hook by installing the Cortex CLI. The scanner executes the hook locally before a commit. This setup ensures that secrets checks are enforced before any changes are committed.
+Integrate the Application Security secrets scanner as a pre-commit hook by installing the Cortex CLI. The scanner executes the hook locally before a commit. This setup ensures secrets checks are enforced before you commit any changes.
 
 When setting up pre-commit hooks, you can choose between local hooks and global hooks.
 
 * **Local**: Installs the hook in the `.git/hooks` directory of the **current** repository, ensuring that Cortex Cloud secrets scans automatically run on your code before every commit
-* **Global**: Installs the hook for **all** Git repositories on your machine, so Cortex Cloud secrets scans will automatically run on your code before every commit, regardless of the project
+* **Global**: Installs the hook for **all** Git repositories on your machine, so Cortex XSIAM secrets scans will automatically run on your code before every commit, regardless of the project
 
 ## How to configure pre-commit hooks
 
@@ -20,15 +20,15 @@ When setting up pre-commit hooks, you can choose between local hooks and global 
 
 These common prerequisites are required for all types of installation (both local and global) of the Cortex CLI pre-commit hook.
 
-* Ensure you have a license for Cortex Cloud Application Security
-* Install the Cortex Cloud CLI binary locally. Refer to [Connect Cortex CLI](../connect-cortex-cli) for information about onboarding the CLI
-* Obtain Cortex Cloud API credentials (API Key ID and API Key) available from the CLI onboarding process (see above), and your API base URL. For more information on creating API keys, refer to [Create a new API key](https://app.gitbook.com/s/1ZrobAtcwfCDWAJAWeuj/create-a-new-api-key)
+* Ensure you have a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
+* Install the CLI binary locally. Refer to [Connect Cortex CLI](../connect-cortex-cli) for information about onboarding the CLI
+* Obtain Cortex XSIAM API credentials (API Key ID and API Key) available from the CLI onboarding process (see above), and your API base URL. For more information on creating API keys, refer to [Create a new API key](https://app.gitbook.com/s/1ZrobAtcwfCDWAJAWeuj/create-a-new-api-key)
 * **Git**: You must have Git installed on your machine. For installation instructions, refer to the [official Git website](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 {% endhint %}
 
 1.  Create a directory:
 
-    ```programlisting
+    ```bash
      mkdir -p ~/.cortexcli
     ```
 2. Create a `.cortex.yaml` file in the `~/.cortexcli/` directory.
@@ -38,30 +38,29 @@ These common prerequisites are required for all types of installation (both loca
     * `CORTEX_API_KEY_ID`: \<replace with API Key ID>
     * `CORTEX_API_KEY`: \<replace with API Key>
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>It is recommended you configure credentials for the Cortex CLI using a configuration file.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>We recommend configuring Cortex CLI credentials using a configuration file.</p></div>
 4.  **For local hooks**: Install the Cortex CLI pre-commit hook package to set up a local hook for the current Git repository:
 
-    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><h3>Prerequisite</h3><p>For local installation: Install the <strong>pre-commit</strong> framework version 3.2.0 or greater. Refer to <a href="https://pre-commit.com/">https://pre-commit.com/</a> for installation instructions.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>For local installation: Install the <strong>pre-commit</strong> framework version 3.2.0 or greater. Refer to <a href="https://pre-commit.com/">https://pre-commit.com/</a> for installation instructions.</p></div>
 
     1.
        *   For **macOS**, you can use **Homebrew**:
 
-           ```programlisting
+           ```bash
             brew install pre-commit
            ```
-       *   For other installations run:
+       *   For other installations, run:
 
-           ```programlisting
+           ```bash
             pip install pre-commit
            ```
-    2.  **Navigate to the root of your repository** → **run the following command**:
+    2.  Navigate to the root of your repository → run the following command:
 
-        ```programlisting
-         cortexcli code pre-commit install --mode local
-        ```
+        <pre class="language-bash"><code class="lang-bash"><strong> cortexcli code pre-commit install --mode local
+        </strong></code></pre>
 5.  **For Global hooks**: Install the Cortex CLI pre-commit hook package to set up hooks for all Git repositories on your machine.
 
-    ```programlisting
+    ```bash
     cortexcli code pre-commit install --mode global
     ```
 

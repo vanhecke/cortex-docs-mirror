@@ -22,7 +22,7 @@ Requires [Homebrew](https://brew.sh/).
 
 #### Standard installation
 
-```programlisting
+```bash
 brew tap paloaltonetworks/cortexcli
 brew trust --tap paloaltonetworks/cortexcli
 brew install cortexcli
@@ -43,7 +43,7 @@ For example, stay on the `0.18.x` release line.
 
 This locks the CLI to a minor version. Security patches continue automatically.
 
-```programlisting
+```bash
 brew tap paloaltonetworks/cortexcli
 brew trust --tap paloaltonetworks/cortexcli
 brew install cortexcli@0.18
@@ -68,7 +68,7 @@ Requires [Scoop](https://scoop.sh/).
 
 #### Standard installation
 
-```programlisting
+```powershell
 scoop bucket add cortexcli https://github.com/PaloAltoNetworks/homebrew-cortexcli
 scoop install cortexcli
 cortexcli --version
@@ -78,7 +78,7 @@ cortexcli --version
 
 If your workflow requires a specific version, use:
 
-```programlisting
+```powershell
 scoop install cortexcli@0.18.0
 ```
 
@@ -96,15 +96,15 @@ Download the archive from the [releases page](https://github.com/PaloAltoNetwork
 
 ## UI-based installation
 
-Install the CLI directly from your Cortex tenant. The UI generates a tenant-specific command that downloads and authenticates the binary.
+Install the CLI directly from Cortex XSIAM. The UI generates a tenant-specific command that downloads and authenticates the binary.
 
 {% stepper %}
 {% step %}
 ### Generate the installation command
 
-1. Navigate to **Settings** → **Data Sources** → **+ Data Source**.
+1. Navigate to **Settings** → **Data Sources** **& Integrations** → **Add New**.
 2. Search for **Cortex CLI**.
-3. Select **Connect** or **Connect Another Instance** on the Cortex CLI card.
+3. On the Cortex CLI card, click **Add** or **Connect Another Instance**.
 4. In **Configure**, select your operating system. Then click **Next**.
 5. In **Authenticate**, generate an API key.
    * Select **With upload results permissions** to create a **CLI View/Edit** role.
@@ -130,14 +130,16 @@ On macOS ARM64, unpack the download to access the executable.
 Before you run the command, replace any placeholders with your credentials:
 
 1. Replace `${API_KEY}` with the saved API key.
-2. If needed, copy the API URL from **Settings** → **Configurations** → **API Keys**.
+2. If needed, copy the API URL from **Settings** → **Configurations** → **Integrations** → **API Keys**.
 3. Paste the completed command into your terminal. Then press Enter.
 
 The generated command follows this syntax:
 
-```programlisting
+{% code overflow="wrap" %}
+```bash
 curl -k -u $CORTEX_API_ID::$CORTEX_API_KEY --output ./cortexcli $CORTEX_FQDN/api/v2/remote-li/{version}/{platform}/artifacts
 ```
+{% endcode %}
 
 This securely connects to your specific Cortex tenant (`$CORTEX_FQDN`) and downloads the `cortexcli` application directly to your current folder.
 {% endstep %}
@@ -147,7 +149,7 @@ This securely connects to your specific Cortex tenant (`$CORTEX_FQDN`) and downl
 
 On macOS and Linux, allow the downloaded binary to run:
 
-```programlisting
+```bash
 chmod +x cortexcli
 ```
 {% endstep %}
@@ -159,13 +161,13 @@ Run the command that matches the binary location:
 
 {% tabs %}
 {% tab title="On your PATH" %}
-```programlisting
+```bash
 cortexcli -v
 ```
 {% endtab %}
 
 {% tab title="Current directory" %}
-```programlisting
+```bash
 ./cortexcli -v
 ```
 {% endtab %}

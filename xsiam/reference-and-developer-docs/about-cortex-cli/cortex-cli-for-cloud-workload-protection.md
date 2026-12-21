@@ -13,7 +13,7 @@ Integrate Cloud Workload Protection (CWP) scans for secrets, vulnerabilities and
 
 * Ensure you have the required user permissions. Refer to [Cortex CLI]() for more information
 * Onboard and install the Cortex CLI. Refer to [Connect Cortex CLI](connect-cortex-cli) for more information
-* Verify that `Java` version 11 and above is installed: Run `java -version` in your terminal. If not, refer to [Java SE Development Kit 11.0.25](https://www.oracle.com/java/technologies/downloads/#java11?er=221886) for information about installing Java
+* Verify that `Java` version 11 or above is installed: Run `java -version` in your terminal. If not, refer to [Java SE Development Kit 11.0.25](https://www.oracle.com/java/technologies/downloads/#java11?er=221886) for information about installing Java
 {% endhint %}
 
 ## Run CWP security scans
@@ -25,8 +25,6 @@ The `cortexcli image scan` command allows you to perform CWP scans on container 
 Before you begin, ensure you have `sudo` privileges to execute the image scan.
 
 {% hint style="info" %}
-### Note
-
 CWP does not support container image secret scanning for systems running on ARM architecture.
 {% endhint %}
 
@@ -34,58 +32,60 @@ CWP does not support container image secret scanning for systems running on ARM 
 
 For direct scanning from your Docker daemon, the image must already exist in your local Docker repository. The CLI will not pull a new image if it does not exist locally.
 
-To scan an image that exists in your local Docker daemon, simply provide its name:
+To scan an image that exists in your local Docker daemon, provide its name:
 
-```programlisting
+{% code overflow="wrap" %}
+```bash
 ./cortexcli --api-base-url <API URL> --api-key <API key from the "Authenticate" step in the CLI connector screen> --api-key-id <API key ID from the "Authenticate" step in the CLI connector screen> image scan <image name>    
 ```
+{% endcode %}
 
 The image scan accepts the following arguments:
 
-* `--api-base-url`: Required - true. The public facing API URL. Refer to [Connect Cortex CLI](connect-cortex-cli) for more information
-* `--api-key`: Required - true. Your Cortex Cloud API key. Refer to [Connect Cortex CLI](connect-cortex-cli) for more information
-* `--api-key-id`: Required - true. Your Cortex Cloud API key ID
+* `--api-base-url`: Required - true. The public-facing API URL. Refer to [Connect Cortex CLI](connect-cortex-cli) for more information
+* `--api-key`: Required - true. Your Cortex XSIAM API key. Refer to [Connect Cortex CLI](connect-cortex-cli) for more information
+* `--api-key-id`: Required - true. Your Cortex XSIAM API key ID
 * `image scan`: Required - true. Refers to CWP as the type of scan
 
 {% hint style="info" %}
-### Note
-
-For available CWP commands, refer to [Cloud Workload Protection command line reference](cortex-cli-for-cloud-workload-protection/cloud-workload-protection-command-line-reference).
+For available CWP commands, see [Cloud Workload Protection command line reference](cortex-cli-for-cloud-workload-protection/cloud-workload-protection-command-line-reference).
 {% endhint %}
 
 EXAMPLE
 
-```programlisting
+{% code overflow="wrap" %}
+```bash
 ./cortexcli --api-base-url https://api.cortex.example.com --api-key your-api-key --api-key-id 1 image scan docker.io/library/nginx:latest
 ```
+{% endcode %}
 
 EXAMPLE
 
-```programlisting
+{% code overflow="wrap" %}
+```bash
 ./cortexcli --api-base-url https://api.cortex.example.com --api-key your-api-key --api-key-id 1 image scan --docker-host unix:///var/snap/docker/common/run/docker.sock my-custom-image:latest
 ```
+{% endcode %}
 
-By default, Cortex Cloud looks for the Docker socket at `unix:///var/run/docker.sock`.
+By default, Cortex XSIAM looks for the Docker socket at `unix:///var/run/docker.sock`.
 
 `--docker-host <path>` specifies the path to the Docker socket. Use this flag if your Docker socket is located elsewhere, for example `unix:///var/snap/docker/common/run/docker.sock`.
 
 ### Scan from an image archive file
 
 {% hint style="warning" %}
-### Danger
-
 Before you begin, ensure you have sudo privileges to execute the image scan.
 {% endhint %}
 
 To scan an image from a previously saved archive file (such as a .tar file), use the `--archive` flag:
 
-```programlisting
+{% code overflow="wrap" %}
+```bash
 ./cortexcli --api-base-url <API URL> --api-key <API key from the "Authenticate" step in the CLI connector screen> --api-key-id <API key ID from the "Authenticate" step in the CLI connector screen> image scan --archive <archive file of container image>
 ```
+{% endcode %}
 
 {% hint style="info" %}
-### Note
-
 * `--archive`: When used with image scan, sets the scan source to an archive file. When used with image sbom, indicates the SBOM should be exported from an archive file
 * The `--archive` flag can also be explicitly set as `--archive=true`
 * `--archive-format <value>`: The image archive format (such as `docker-archive` or `oci-archive`). Default: `docker-archive`.
@@ -106,13 +106,13 @@ You can generate a Software Bill of Materials (SBOM) for your container images u
 
 To export an SBOM for an image from your local Docker daemon:
 
-```programlisting
+{% code overflow="wrap" %}
+```bash
 ./cortexcli --api-base-url <API URL> --api-key <API key from the "Authenticate" step in the CLI connector screen> --api-key-id <API key ID from the "Authenticate" step in the CLI connector screen> image sbom [command options] <image name>
 ```
+{% endcode %}
 
 {% hint style="info" %}
-### Note
-
 Place command options before the image name. Options that follow the image name are ignored.
 {% endhint %}
 
@@ -125,22 +125,26 @@ Place command options before the image name. Options that follow the image name 
 * `--archive-format value`: Specifies the image archive format. Values: `docker-archive` (default), `oci-archive`
 * `--output-format value`: Specifies the SBOM document output format. Values: `json` (default), `xml`
 * `--output-file value`: Specifies the path to the file where the SBOM document will be saved
-* -`-fields value` `[--fields value]`: Specifies the fields to include in the SBOM document. Multiple fields can be specified including: author, binaries, license, name, purl, sourcePackage, type, version
+* -`-fields value` `[--fields value]`: Specifies the fields to include in the SBOM document. Multiple fields can be specified, including author, binaries, license, name, purl, sourcePackage, type, version
 * -`-help`, `-h`: Displays help information for the command
 
 EXAMPLE
 
-```programlisting
+{% code overflow="wrap" %}
+```bash
 ./cortexcli --api-base-url https://api.cortex.example.com --api-key your-api-key --api-key-id 1 image sbom docker.io/library/alpine:latest
 ```
+{% endcode %}
 
 ### Export from an image archive
 
 To export an SBOM from an image archive file, use the `--archive` flag:
 
-```programlisting
+{% code overflow="wrap" %}
+```bash
 ./cortexcli --api-base-url <API URL> --api-key <API key from the "Authenticate" step in the CLI connector screen> --api-key-id <API key ID from the "Authenticate" step in the CLI connector screen> image sbom --archive <archive file of container image>
 ```
+{% endcode %}
 
 **NAME**: `cortexcli image sbom` - Exports an SBOM document for an image from the local Docker daemon or an image archive.
 

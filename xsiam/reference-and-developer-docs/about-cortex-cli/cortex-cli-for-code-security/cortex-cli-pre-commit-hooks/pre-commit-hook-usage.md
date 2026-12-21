@@ -32,7 +32,7 @@ You can suppress secrets directly within your code by adding a comment. This is 
 
 The comment format is:
 
-```programlisting
+```
  cortex:skip=<SECRET_ID>:<suppression justification>
 ```
 
@@ -44,12 +44,12 @@ Comments in a Dockerfile begin with (`#`). Note the comment in the **After suppr
 
 *   **Before suppression**:
 
-    ```programlisting
+    ```dockerfile
     ENV SEC_1="ghp_3xyKmc3W7XanE82IKHJ3Z3AfHbV"
     ```
 *   **After suppression**:
 
-    ```programlisting
+    ```dockerfile
     # cortex:skip=APPSEC_SECRET_43: Suppress this key for testing purposes
     ENV SEC_1="ghp_3xyKmc3W7XanE82IKHJ3Z3AfHbV"           
     ```
