@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-20",
+  "source": "content",
+  "sha": "cf0fbb286f30ea17549b1da575d803b5717bbbed",
+  "headline": "A new Next-Gen Trust Security pack lands at +4,139 lines; Anthropic Claude drops retired models",
+  "summary_md": "- 34 packs on 9 upstream commits, +7,842/-358 — over half the day's volume is one brand-new pack.\n- **Next-Gen Trust Security** is added whole at +4,139/-0 (#46990), by far the largest single change.\n- **ThreatMon Threat Feed 1.2.0** (+548/-31) maps IOC details onto indicator fields, and **CSV Feed** (+31/-3) can now set a per-indicator verdict from a score column.\n- **Anthropic Claude** replaces retired models in its model list (+42/-36) — the only change of the day that removes nearly as much as it adds.\n- Nine small packs move at +6 to +10 lines each, the shape of the day's `extractIndicators` documentation pass (#47007).",
+  "highlights": [
+    {
+      "title": "A Next-Gen Trust Security pack is added",
+      "detail": "Commit #46990 creates the pack at +4,139 insertions and no deletions — 53% of the day's total volume, and the only new pack in the snapshot.",
+      "paths": [
+        "Packs/NextGenTrustSecurity"
+      ]
+    },
+    {
+      "title": "ThreatMon Threat Feed 1.2.0 maps IOC details to indicator fields",
+      "detail": "Upstream #46617 (merged as #47025) at +548/-31 — feed output that previously arrived unmapped now populates indicator fields, so existing ThreatMon indicators will look different after the upgrade.",
+      "paths": [
+        "Packs/ThreatMonThreatFeed"
+      ]
+    },
+    {
+      "title": "CSV Feed can set a per-indicator verdict from a CSV score field",
+      "detail": "XSUP-83317 (#46970) at +31/-3 in Feed CSV — a reputation that was uniform per feed can now vary per row.",
+      "paths": [
+        "Packs/FeedCSV"
+      ]
+    },
+    {
+      "title": "Anthropic Claude's model list drops retired models",
+      "detail": "XSUP-83263 (#47012) at +42/-36 across the pack, with +6/-1 in the Standard Connector — an instance pinned to a removed model id will need reconfiguring.",
+      "paths": [
+        "Packs/AnthropicClaude",
+        "Packs/AnthropicClaudeStandardConnector"
+      ]
+    },
+    {
+      "title": "PAN-OS panorama commands and the shared script layer both take large edits",
+      "detail": "PAN-OS moves +492/-48 on \"panorama command improvements\" (#46976), alongside Common Scripts at +485/-64 and API Modules at +442/-14 — three of the day's five biggest packs.",
+      "paths": [
+        "Packs/PAN-OS",
+        "Packs/CommonScripts",
+        "Packs/ApiModules"
+      ]
+    },
+    {
+      "title": "Fifteen unrelated integration packs change by a similar +76 to +132 lines",
+      "detail": "McAfee ATD, VirusTotal, TOPdesk, Google Vault, Sophos XG, Quest KACE, both Microsoft Graph packs and others move in the same narrow band with few deletions; no commit subject of the day names any of them.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "Packs/NextGenTrustSecurity": "New pack added whole, +4,139/-0, commit #46990.",
+    "Packs/ThreatMonThreatFeed": "Version 1.2.0 maps ThreatMon IOC details to indicator fields, +548/-31, upstream #46617 (#47025).",
+    "Packs/PAN-OS": "Panorama command improvements, +492/-48, upstream #46976.",
+    "Packs/CommonScripts": "Changed at +485/-64; the day's extractIndicators 1000-value documentation pass (#47007) touches the wrapping scripts.",
+    "Packs/ApiModules": "Changed at +442/-14, the day's second-largest edit after the new pack; no commit subject names it directly.",
+    "Packs/McAfee_Advanced_Threat_Defense": "Changed at +132/-8, top of the unattributed mid-size band; no commit subject of the day names it.",
+    "Packs/VirusTotal": "Changed at +127/-11; no commit subject of the day names it.",
+    "Packs/MicrosoftGraphGroups": "Changed at +121/-11; no commit subject of the day names it.",
+    "Packs/XsoarWebserver": "Changed at +121/-7; no commit subject of the day names it.",
+    "Packs/AzureWAF": "Changed at +110/-13; no commit subject of the day names it.",
+    "Packs/Base": "Changed at +108/-6; no commit subject of the day names it.",
+    "Packs/CortexDataLake": "Changed at +85/-25, the highest deletion ratio in the mid-size band; no commit subject of the day names it.",
+    "Packs/XSOARmirroring": "Entry tags now sent in the upload form on outgoing mirrored files, +44/-10, XSUP-83599 (#46997).",
+    "Packs/AnthropicClaude": "Retired models replaced in the model list, +42/-36, XSUP-83263 (#47012).",
+    "Packs/AzureSentinel": "valid_until and IP filters fixed in the Microsoft Sentinel indicator query, +42/-5, upstream #46926."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
