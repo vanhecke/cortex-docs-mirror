@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-21",
+  "source": "content",
+  "sha": "f2c7383d13eb86396102ec6017993e7ce8967c13",
+  "headline": "AWS WAF gains 19 commands at +4,059 lines; a DarkEye pack is added and Brandefense moves to IOC Lookup API v2",
+  "summary_md": "- A small day by pack count — 9 packs on 8 upstream commits, +8,790/-644 — but almost half the volume is one pack.\n- **AWS WAF** adds 19 new commands for WAF v2 API coverage (+4,059/-206), the day's largest change by a wide margin.\n- **DarkEye** is added whole at +1,130/-0, the only brand-new pack in the snapshot.\n- **Anthropic Claude Standard Connector** takes +1,390/-50 on an \"Anthropic standard connector\" commit, with a small matching edit in **Anthropic Claude**.\n- **Brandefense DRPS** migrates its IP, domain, URL and file commands to IOC Lookup API v2 (+883/-264) — the highest deletion ratio of the day.",
+  "highlights": [
+    {
+      "title": "AWS WAF adds 19 new commands for WAF v2 API coverage",
+      "detail": "Upstream #46993 at +4,059/-206 — 46% of the day's volume, and the kind of change that widens what an existing AWS WAF instance can be asked to do.",
+      "paths": [
+        "Packs/AWS_WAF"
+      ]
+    },
+    {
+      "title": "A DarkEye pack is added",
+      "detail": "Commit #46760 (merged as #47040) creates the pack at +1,130 insertions and no deletions — the only new pack of the day.",
+      "paths": [
+        "Packs/DarkEye"
+      ]
+    },
+    {
+      "title": "Brandefense IP, domain, URL and file commands move to IOC Lookup API v2",
+      "detail": "Commit #47039 at +883/-264 — a reputation command set repointed at a new upstream API, so existing Brandefense enrichment output may change shape.",
+      "paths": [
+        "Packs/BrandefenseDRPS"
+      ]
+    },
+    {
+      "title": "The Anthropic Claude Standard Connector takes the day's second-largest edit",
+      "detail": "Commit #46623, \"Anthropic standard connector\", at +1,390/-50 in the connector pack and +15/-6 in Anthropic Claude itself.",
+      "paths": [
+        "Packs/AnthropicClaudeStandardConnector",
+        "Packs/AnthropicClaude"
+      ]
+    },
+    {
+      "title": "Gurucul supports the GRA Search Big Data Event",
+      "detail": "Upstream #46808 (merged as #47027) at +749/-9 — a new event type the pack can search, added with almost nothing removed.",
+      "paths": [
+        "Packs/Gurucul"
+      ]
+    },
+    {
+      "title": "azure-log-analytics-table-run is unhidden on Cortex Platform",
+      "detail": "CRTX-289716 (#46985) at +6/-3 in the Azure pack — a command that existed but was not surfaced becomes available on the platform.",
+      "paths": [
+        "Packs/Azure"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/AWS_WAF": "19 new commands for comprehensive WAF v2 API coverage, +4,059/-206, upstream #46993.",
+    "Packs/AnthropicClaudeStandardConnector": "Anthropic standard connector work, +1,390/-50, upstream #46623.",
+    "Packs/DarkEye": "New pack added whole, +1,130/-0, commit #46760 (#47040).",
+    "Packs/BrandefenseDRPS": "IP, domain, URL and file commands migrated to IOC Lookup API v2, +883/-264, commit #47039.",
+    "Packs/Gurucul": "Support added for the GRA Search Big Data Event, +749/-9, upstream #46808 (#47027).",
+    "Packs/ApiModules": "Changed at +451/-80, the shared script layer's largest edit of the day; the only unattributed commit subject is \"Improve Context Lookup Handling\" (#46933).",
+    "Packs/SplunkPy": "SplunkPy v2 fetch timeout on large raw events and notes HTTP 414 fixed, +107/-26, XSUP-83561 (#46987).",
+    "Packs/AnthropicClaude": "Small edit alongside the Standard Connector change, +15/-6, upstream #46623.",
+    "Packs/Azure": "azure-log-analytics-table-run unhidden on Cortex Platform, +6/-3, CRTX-289716 (#46985)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
