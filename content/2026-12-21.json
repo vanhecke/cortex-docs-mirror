@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-21",
+  "sha": "35e663df8679ccd349df7f30e4ae1ef3fc9b4c38",
+  "committed_at": "2026-12-21T21:30:34+02:00",
+  "packs": [
+    {
+      "name": "AWS_WAF",
+      "insertions": 4059,
+      "deletions": 206
+    },
+    {
+      "name": "AnthropicClaude",
+      "insertions": 15,
+      "deletions": 6
+    },
+    {
+      "name": "AnthropicClaudeStandardConnector",
+      "insertions": 1390,
+      "deletions": 50
+    },
+    {
+      "name": "ApiModules",
+      "insertions": 451,
+      "deletions": 80
+    },
+    {
+      "name": "Azure",
+      "insertions": 6,
+      "deletions": 3
+    },
+    {
+      "name": "BrandefenseDRPS",
+      "insertions": 883,
+      "deletions": 264
+    },
+    {
+      "name": "DarkEye",
+      "insertions": 1130,
+      "deletions": 0
+    },
+    {
+      "name": "Gurucul",
+      "insertions": 749,
+      "deletions": 9
+    },
+    {
+      "name": "SplunkPy",
+      "insertions": 107,
+      "deletions": 26
+    }
+  ],
+  "commits": [
+    {
+      "sha": "cf566e344aa71e7a29717a9eaa2891b7be90d708",
+      "subject": "Gurucul pack - Supporting GRA Search Big Data Event (#46808) (#47027)"
+    },
+    {
+      "sha": "0946c60e9b7f80a11a5b8398cf2fe85cbbabe871",
+      "subject": "CRTX-289716: Unhide azure-log-analytics-table-run on Cortex Platform (#46985)"
+    },
+    {
+      "sha": "130bfe3cc61784eb3b7283ddb74d1eac48532910",
+      "subject": "Improve Context Lookup Handling (#46933)"
+    },
+    {
+      "sha": "926622a55c55c3e09556581036536e47458a05a3",
+      "subject": "XSUP-83561: SplunkPy v2 - fix fetch timeout on large raw events and notes HTTP 414 (#46987)"
+    },
+    {
+      "sha": "99abeee498420c761681acb4bba8ef472cc5b973",
+      "subject": "Anthropic standard connector (#46623)"
+    },
+    {
+      "sha": "a36dc8f39d40318d5a9017952d74d068c5a8190f",
+      "subject": "AWS WAF: Add 19 new commands for comprehensive WAF v2 API coverage (#46993)"
+    },
+    {
+      "sha": "f92f98de5b58bfb467b94a192c5de4d8a1e6b7b8",
+      "subject": "Add DarkEye pack (#46760) (#47040)"
+    },
+    {
+      "sha": "35e663df8679ccd349df7f30e4ae1ef3fc9b4c38",
+      "subject": "Migrate Brandefense IP/domain/URL/file commands to IOC Lookup API v2 (#47039)"
+    }
+  ]
+}
