@@ -54,7 +54,7 @@ The tasks below are organized according to the operating systems used by your or
 
     Define and confirm an encrypted password that the user must specify to uninstall the Cortex XDR agent. The uninstall password, also known as the supervisor password, is also used to protect against tampering attempts using Cytool commands. The password must contain:
 
-    * 15 to 64 characters
+    * 15 to 32 characters
     * At least one of each of the following:
       * Lower-case letter
       * Upper-case letter
@@ -223,7 +223,7 @@ If you are ready to apply your new profile to endpoints, you do this by adding i
 
     Define and confirm an encrypted password that the user must specify to uninstall the Cortex XDR agent. The uninstall password, also known as the supervisor password, is also used to protect against tampering attempts via Cytool commands. The password must contain:
 
-    * 15 to 64 characters
+    * 15 to 32 characters
     * At least one of each of the following:
       * Lower-case letter
       * Upper-case letter
@@ -369,7 +369,7 @@ To see which of these settings are available on the **Cloud Optimized** tab, see
 
     Define and confirm an encrypted password that the user must specify to uninstall the Cortex XDR agent. The uninstall password, also known as the supervisor password, is also used to protect against tampering attempts using Cytool commands. The password must contain:
 
-    * 15 to 64 characters
+    * 15 to 32 characters
     * At least one of each of the following:
       * Lower-case letter
       * Upper-case letter

@@ -6,6 +6,10 @@ tags:
 
 # Investigate an issue using Cortex Response and Remediation playbooks
 
+{% hint style="warning" %}
+The Cortex Response and Remediation content pack has been superseded and is deprecated in favor of [Autonomous Playbooks](../../../../../configure-cortex-xsiam/automations/autonomous-playbooks). While maintenance updates may still appear in the Marketplace for existing deployments, this topic applies only to tenants where the pack is already installed. To transition to autonomous playbooks, see [Enable autonomous playbooks](../../../../../configure-cortex-xsiam/automations/autonomous-playbooks/enable-autonomous-playbooks).
+{% endhint %}
+
 Issues help you to monitor and control the security of your system framework by alerting you to security risks in your framework. Cortex XSIAM generates issues from the following:
 
 * Agents
@@ -50,11 +54,11 @@ The Cortex Response and Remediation playbooks are a series of tasks, scripts, co
 
 <details>
 
-<summary>Adopt a automation rule suggestion</summary>
+<summary>Adopt an automation rule suggestion</summary>
 
 An automation rule is a filter on an issue that creates conditions, so if an issue with specific characteristics is created (for example by source, severity, or MITRE TTP), a suitable response is issued via a playbook. This saves the analyst time and expense when investigating an issue.
 
-You can assign a playbook to an issue so that whenever the same issue is triggered in the future, the same playbook will automatically run. You can add an automation rule from the **Automation R Recommendations** table. These playbooks are recommended to run whenever the issue is triggered. These recommendations are part of the _Cortex Response and Remediation_ content pack.
+You can assign a playbook to an issue so that whenever the same issue is triggered in the future, the same playbook will automatically run. You can add an automation rule from the **Automation Rule Recommendations** table. These playbooks are recommended to run whenever the issue is triggered. These recommendations are part of the _Cortex Response and Remediation_ content pack.
 
 1. Go to **Investigation & Response** → **Automation** → **Automation Rules**.
 2. Click **View Recommendations**.

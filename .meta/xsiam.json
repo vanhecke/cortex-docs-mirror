@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2380,
+  "page_count": 2482,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -3217,12 +3217,6 @@
                   "children": []
                 },
                 {
-                  "title": "Grammarly",
-                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/grammarly",
-                  "type": "document",
-                  "children": []
-                },
-                {
                   "title": "GraphQL",
                   "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/graphql",
                   "type": "document",
@@ -6120,7 +6114,161 @@
                       "title": "Amazon Web Services (AWS) provider permissions",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "Base permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/base",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Cortex XSIAM Platform Role (CortexPlatformRole)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/base/cortex-xsiam-platform-role-cortexplatformrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Onboarding Lambda Execution Role (CortexTemplateCustomLambdaExecutionRole)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/base/onboarding-lambda-execution-role-cortextemplatecustomlambdaexecutionrole",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Discovery Engine permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/discovery-engine",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Discovery Policy (Cortex-DISCOVERY-Policy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/discovery-engine/discovery-policy-cortex-discovery-policy",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Log Collection permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "CloudTrail Read Role (cortex-logs-ingestion-access)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection/cloudtrail-read-role-cortex-logs-ingestion-access",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "CloudTrail Read Policy (CloudTrailReadAccessPolicy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection/cloudtrail-read-policy-cloudtrailreadaccesspolicy",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Stack Lifecycle Role (EmptyBucketLambdaExecutionRole)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection/stack-lifecycle-role-emptybucketlambdaexecutionrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Bucket Cleanup Policy (EmptyS3BucketPolicy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection/bucket-cleanup-policy-emptys3bucketpolicy",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Agentless Disk Scanning (ADS) permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/agentless-disk-scanning-ads",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "ADS Policy (Cortex-ADS-Policy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/agentless-disk-scanning-ads/ads-policy-cortex-ads-policy",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Registry Scan permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/registry-scan",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Cortex XSIAM Scanner Role (CortexPlatformScannerRole)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/registry-scan/cortex-xsiam-scanner-role-cortexplatformscannerrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Registry Scanning Policy (ECRAccessPolicy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/registry-scan/registry-scanning-policy-ecraccesspolicy",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Serverless Scan permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/serverless-scan",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Serverless Scanning Policy (LAMBDAAccessPolicy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/serverless-scan/serverless-scanning-policy-lambdaaccesspolicy",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Data Security Posture Management (DSPM) permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/data-security-posture-management-dspm",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "DSPM Policy (Cortex-DSPM-Policy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/data-security-posture-management-dspm/dspm-policy-cortex-dspm-policy",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "DSPM Policy (Cortex-DSPM-Scanner-Policy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/data-security-posture-management-dspm/dspm-policy-cortex-dspm-scanner-policy",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Kubernetes Security permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/kubernetes-security",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Kubernetes Security Policy (Cortex-K8s-Security-Policy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/kubernetes-security/kubernetes-security-policy-cortex-k8s-security-policy",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Automations permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/automations",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Automation Policy (Cortex-Automation-Policy)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/automations/automation-policy-cortex-automation-policy",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -6194,7 +6342,198 @@
                       "title": "Microsoft Azure provider permissions",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "Base permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Onboarding Managed Identity Role (cortex-mi-role-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base/onboarding-managed-identity-role-cortex-mi-role-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Policy Remediation Role (cortex-policy-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base/policy-remediation-role-cortex-policy-suffix",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Discovery Engine permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Actions Role (cortex-actions-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine/actions-role-cortex-actions-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reader Role (cortex-reader-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine/reader-role-cortex-reader-suffix",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Log Collection permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Azure Event Hubs Data Receiver (Built-in role)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection/azure-event-hubs-data-receiver-built-in-role",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Storage Blob Data Contributor (Built-in role)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection/storage-blob-data-contributor-built-in-role",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Agentless Disk Scanning (ADS) permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/agentless-disk-scanning-ads",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "ADS Scanned Assets Role (ADSScannedAssetsRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/agentless-disk-scanning-ads/ads-scanned-assets-role-adsscannedassetsrole-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "ADS Outpost Role (ADSOutpostRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/agentless-disk-scanning-ads/ads-outpost-role-adsoutpostrole-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "ADS Ephemeral Resources Role (ADSEphemeralResourcesRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/agentless-disk-scanning-ads/ads-ephemeral-resources-role-adsephemeralresourcesrole-suffix",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Serverless Scan permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/serverless-scan",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Serverless Scanning Role (serverlessScanningRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/serverless-scan/serverless-scanning-role-serverlessscanningrole-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Private serverless role (PrivateServerlessRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/serverless-scan/private-serverless-role-privateserverlessrole-suffix",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Registry Scan permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/registry-scan",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Registry Scanning Role (registryScanningRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/registry-scan/registry-scanning-role-registryscanningrole-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Private Registry Role (azurePrivateRegistryRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/registry-scan/private-registry-role-azureprivateregistryrole-suffix",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Data Security Posture Management (DSPM) permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "DSPM Resource Group Connector Role (dspmConnectorRGRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm/dspm-resource-group-connector-role-dspmconnectorrgrole-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "DSPM Connector Role (dspmConnectorRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm/dspm-connector-role-dspmconnectorrole-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "DSPM Read Role (dspmRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm/dspm-read-role-dspmrole-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Key Vault Crypto Service Encryption User (Built-in)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm/key-vault-crypto-service-encryption-user-built-in",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Kubernetes Security permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/kubernetes-security",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "KSPMAgentlessK8sReader",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/kubernetes-security/kspmagentlessk8sreader",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Secret Security Posture and Correlation permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/secret-security-posture-and-correlation",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Key Vault Asset Discovery Role (assetDiscoveryKeyVaultRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/secret-security-posture-and-correlation/key-vault-asset-discovery-role-assetdiscoverykeyvaultrole-suffix",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Automations permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/automations",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Automation Role (automationRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/automations/automation-role-automationrole-suffix",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -6256,7 +6595,233 @@
                       "title": "Google Cloud Platform (GCP) provider permissions",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "Discovery Engine permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "CortexPlatformCloudViewer",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/cortexplatformcloudviewer",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/viewer (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-viewer-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/cloudfunctions.viewer (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-cloudfunctions-viewer-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/container.clusterViewer (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-container-clusterviewer-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/firebaserules.viewer (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-firebaserules-viewer-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/iam.organizationRoleViewer (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-iam-organizationroleviewer-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/resourcemanager.folderViewer (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-resourcemanager-folderviewer-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/storage.objectViewer (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-storage-objectviewer-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Log Collection permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/log-collection",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/log-collection/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/pubsub.publisher (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/log-collection/roles-pubsub-publisher-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/pubsub.subscriber (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/log-collection/roles-pubsub-subscriber-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Agentless Disk Scanning permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/agentless-disk-scanning",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "ADSConnectorRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/agentless-disk-scanning/adsconnectorrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "ADSScannedAssetsRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/agentless-disk-scanning/adsscannedassetsrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "ADSOutpostRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/agentless-disk-scanning/adsoutpostrole",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Serverless Scan permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/serverless-scan",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "OutpostServerlessScannerConnectorRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/serverless-scan/outpostserverlessscannerconnectorrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/serverless-scan/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Registry Scan permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/registry-scan",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "OutpostRegistryScannerConnectorRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/registry-scan/outpostregistryscannerconnectorrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/registry-scan/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "DSPM permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "DSPMConnectorRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/dspmconnectorrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "DSPMOutpostRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/dspmoutpostrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "OutpostDSPMScannerConnectorRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/outpostdspmscannerconnectorrole",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "roles/storage.objectViewer (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-storage-objectviewer-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Kubernetes Security permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/kubernetes-security",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "KubernetesSecurityRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/kubernetes-security/kubernetessecurityrole",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Automations permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/automations",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "AutomationRole",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/automations/automationrole",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Outpost Scanner permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/outpost-scanner",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "roles/viewer (Built-in role, managed by GCP)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/outpost-scanner/roles-viewer-built-in-role-managed-by-gcp",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -6299,7 +6864,39 @@
                       "title": "Oracle Cloud Infrastructure (OCI) provider permissions",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "Discovery engine permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/discovery-engine",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "ADS permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/ads",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Registry scan permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/registry-scan",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Dynamic group permissions",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/registry-scan/dynamic-group-permissions",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Inherited base permissions for registry scanning",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/registry-scan/inherited-base-permissions-for-registry-scanning",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -6354,7 +6951,21 @@
                       "title": "Alibaba Cloud provider permissions",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "Base (Including Discovery Engine) permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions/base-including-discovery-engine",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Base Cortex XSIAM platform role (CortexPlatformRole-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding/alibaba-cloud-provider-permissions/base-including-discovery-engine/base-cortex-xsiam-platform-role-cortexplatformrole-suffix",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -6433,7 +7044,51 @@
                       "title": "IBM Cloud provider permissions",
                       "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions",
                       "type": "document",
-                      "children": []
+                      "children": [
+                        {
+                          "title": "Base (including Discovery Engine) permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions/base-including-discovery-engine",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Cortex XSIAM service ID (cortex-{suffix}-service-id)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions/base-including-discovery-engine/cortex-xsiam-service-id-cortex-suffix-service-id",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Access policies",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions/base-including-discovery-engine/access-policies",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "CortexKmsRole{SUFFIX} (Key Protect)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions/base-including-discovery-engine/cortexkmsrole-suffix-key-protect",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "CortexSmRole{SUFFIX} (Secrets Manager)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions/base-including-discovery-engine/cortexsmrole-suffix-secrets-manager",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "CortexIamRole{SUFFIX} (IAM Identity)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions/base-including-discovery-engine/cortexiamrole-suffix-iam-identity",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "CortexCosRole{SUFFIX} (Cloud Object Storage)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding/ibm-cloud-provider-permissions/base-including-discovery-engine/cortexcosrole-suffix-cloud-object-storage",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -6651,12 +7306,6 @@
                 {
                   "title": "Troubleshoot errors on cloud instances",
                   "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/troubleshoot-errors-on-cloud-instances",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Cloud service provider permissions",
-                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/cloud-service-provider-permissions",
                   "type": "document",
                   "children": []
                 }

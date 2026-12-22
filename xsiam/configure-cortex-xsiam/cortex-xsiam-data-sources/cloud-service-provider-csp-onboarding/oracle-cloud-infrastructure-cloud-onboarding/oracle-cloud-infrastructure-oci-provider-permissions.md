@@ -6,54 +6,49 @@ tags:
 
 # Oracle Cloud Infrastructure (OCI) provider permissions
 
-When you set up Cortex XSIAM to collect data from your cloud environments, the onboarding wizard will ensure that the correct permissions are granted for Cortex XSIAM. The following tables list the permissions required for each of the options available in the onboarding wizards.
+When you onboard an OCI tenancy, the onboarding wizard generates an authentication template. When you deploy it, the template creates the IAM policies that Cortex XSIAM needs for the capabilities you selected. You don't need to create or assign the permissions for the policies yourself. Review them only to confirm that they meet your organization's security requirements, and then deploy with confidence.
 
-The following reference tables are organized by capability and then the list of the CSP permissions being requested.
+Each capability page lists the permissions and policy statements that Cortex XSIAM requests.
 
-* [Discovery engine](#discovery-engine)
-* [ADS](#ads)
-* [Registry scan](#registry-scan)
+| Capability                                                                                | Description                                                                                                                                                                                  |
+| ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Discovery engine](oracle-cloud-infrastructure-oci-provider-permissions/discovery-engine) | Mandatory. "Discovery Engine" read only access. Grants read-only access to OCI tenancy and resources.                                                                                        |
+| [ADS](oracle-cloud-infrastructure-oci-provider-permissions/ads)                           | Conditional. Agentless disk scanning (ADS) permissions are policy statements that admit the `CortexOutpostGroup` group of the `CortexOutpost` tenancy to your OCI tenancy for disk scanning. |
+| [Registry scan](oracle-cloud-infrastructure-oci-provider-permissions/registry-scan)       | Conditional. Registry scanning permissions for OCI consist of policy statements for the registry scanning dynamic group, plus base permissions that registry scanning inherits.              |
 
-## Discovery engine
+{% hint style="warning" %}
+**Important:** Don't remove or change the permissions that the template creates. Each capability needs all of its permissions. If one is missing, the capability stops working, and the problem might not appear until later, for example during a compliance check. In the **Security Capabilities** section of the cloud instance, the **Permissions** status changes to **Warning**, and the **Missing Permissions** tab lists what's missing.
+{% endhint %}
 
-"Discovery Engine" read only access. Grants read-only access to OCI tenancy and resources.
+Take the following into consideration:
 
-## ADS
+* Discovery Engine is mandatory and always deployed. Every other capability is deployed only when you enable it.
+* A permission can appear in more than one capability. Its purpose can differ in each.
+* Make sure that your organization-level policies don't block these permissions. Organization-level restrictions override the permissions granted in the tenancy.
+* Permissions can change with each release. Cortex XSIAM notifies you in the product and in the [Cloud Onboarding Template Releases](https://app.gitbook.com/s/O5zpvPxVdYHEZzsPwqkr/) release notes. To apply new permissions, download the updated template and redeploy it. See [Update cloud permissions after Cortex XSIAM release updates](../update-cloud-permissions-after-cortex-release-updates).
+* This topic doesn't cover the following permissions:
+  * The administrator permissions needed to run the onboarding wizard. See [Prerequisites for onboarding OCI](prerequisites-for-onboarding-oci).
 
-| Permission                                                                                                                                                                                 | Module | Scope                                                                        | Purpose                                                                       |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ | ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| Admit group CortexOutpostGroup of tenancy CortexOutpost to use volumes in tenancy                                                                                                          | ADS    | In tenancy                                                                   | Allow creation of backups from volumes                                        |
-| Admit group CortexOutpostGroup of tenancy CortexOutpost to use key-delegate in tenancy                                                                                                     | ADS    | In tenancy                                                                   | Re-encrypt backups during copy/restore operations                             |
-| Admit group CortexOutpostGroup of tenancy CortexOutpost to associate keys in tenancy with volumes in tenancy CortexOutpost                                                                 | ADS    | Volumes in tenancy                                                           | Associate encryption keys with volumes during backup/restore                  |
-| Admit group CortexOutpostGroup of tenancy CortexOutpost to use tag-namespaces in tenancy                                                                                                   | ADS    | In tenancy                                                                   | Enable tagging for permission scoping, resource tracking, and cost visibility |
-| Admit group CortexOutpostGroup of tenancy CortexOutpost to manage boot-volume-backups in tenancy where request.operation != 'DeleteBootVolumeBackup'                                       | ADS    | Excludes delete                                                              | Allow full management of boot volume backups except deletion                  |
-| Admit group CortexOutpostGroup of tenancy CortexOutpost to manage boot-volume-backups in tenancy where target.resource.tag.cortex\_m-o-lcaas\_id.panw\_capability = 'cortex-scan-platform' | ADS    | Only boot-volume-backups tagged with panw\_capability = cortex-scan-platform | Restrict deletion to Cortex scan-related resources only                       |
-| Admit group CortexOutpostGroup of tenancy CortexOutpost to read all-resources in tenancy                                                                                                   | ADS    | In tenancy                                                                   | Read-only access to all resources                                             |
+## References
 
-## Registry scan
+### How Cortex XSIAM uses permissions
 
-### Dynamic group permissions
+Cortex XSIAM doesn't receive permissions directly. They flow through a layered trust model that the template creates:
 
-| Permission                                                          | Scope                    | Purpose                                                  |
-| ------------------------------------------------------------------- | ------------------------ | -------------------------------------------------------- |
-| Allow dynamic-group registry-scan to manage buckets in tenancy      | Tag-scoped (project\_id) | Manage Object Storage buckets for scan artifacts/results |
-| Allow dynamic-group registry-scan to manage objects in tenancy      | Tag-scoped (project\_id) | Upload/download image layers, manifests, and reports     |
-| Allow dynamic-group registry-scan to read secret-bundles in tenancy | Tag-scoped (project\_id) | Retrieve registry credentials from OCI Vault             |
-| Endorse dynamic-group registry-scan to read repos in any-tenancy    | Cross-tenancy            | Allow cross-tenancy image pulls for scans                |
+* **Identity:** The identity that Cortex XSIAM authenticates as, such as an IAM role (AWS), a service account (GCP and OCI), or a managed identity (Azure).
+* **Role:** A named collection of permissions assigned to the identity.
+* **Permissions:** The individual actions that the role allows.
 
-### Inherited base permissions for registry scanning
+Cortex XSIAM uses these permissions to discover and inventory cloud assets, scan workloads for vulnerabilities, misconfigurations, and sensitive data, monitor audit logs and security events, and run remediation actions when you enable automation.
 
-| Permission                                                                   | Scope                    | Purpose                                             |
-| ---------------------------------------------------------------------------- | ------------------------ | --------------------------------------------------- |
-| Allow any-user to manage buckets in tenancy                                  | Tag-scoped (project\_id) | Create/manage buckets for scan data                 |
-| Allow any-user to manage objects in tenancy                                  | Tag-scoped (project\_id) | Read/write objects (artifacts, logs, results)       |
-| Allow any-user to use keys in tenancy                                        | Tag-scoped (project\_id) | Decrypt secrets for registry access                 |
-| Allow any-user to manage secret-versions in tenancy                          | Tag-scoped (project\_id) | Rotate credentials and manage secret versions       |
-| Allow any-user to manage secrets in tenancy                                  | Tag-scoped (project\_id) | Create/update secrets for scanners                  |
-| Allow any-user to manage secret-family in tenancy                            | Tag-scoped (project\_id) | Broader secret-management rights                    |
-| Allow any-user to manage vaults in tenancy                                   | Tag-scoped (project\_id) | Create/administer Vaults for key and secret storage |
-| Allow any-user to inspect tag-family in tenancy                              | Global                   | Discover tag namespaces/definitions                 |
-| Allow any-user to use tag-family (namespace=cortex\_cloud, managed\_by=PANW) | Restricted               | Restrict tag usage to Palo Alto-managed groups      |
-| Endorse any-group to use tag-namespaces in any-tenancy                       | Cross-tenancy            | Allow tag namespace usage across tenancies          |
+### Foundational and conditional permissions
 
-***
+Foundational permissions (Discovery Engine) are always deployed. They let Cortex XSIAM authenticate, inventory assets, check that granted permissions are still valid, and confirm that the connection is active.
+
+All other permissions are conditional. Cortex XSIAM requests them only for the capabilities you enable and the scope you choose. To reduce the permission footprint, enable only the capabilities you need. Each capability's permissions are independent, so disabling a capability removes the need for its permissions.
+
+### Least privilege and its trade-offs
+
+Cortex XSIAM requests only the permissions that each enabled capability needs, and scopes each one as narrowly as possible.
+
+Least privilege is weighed against maintenance cost, time to value, and the constraints of each CSP. Sometimes a read permission is still considered intrusive, and Cortex XSIAM uses it only because OCI offers no narrower alternative.

@@ -1,14 +1,18 @@
 ---
 description: >-
-  Use Response and Remediation playbooks to automate incident workflows in
-  Cortex XSIAM.
+  The Cortex Response and Remediation content pack is deprecated and replaced by
+  autonomous playbooks in Cortex XSIAM.
 tags:
   - cortex-xsiam
 ---
 
 # Cortex Response and Remediation content pack
 
-The Cortex Response and Remediation content pack delivers a powerful collection of automated playbooks designed to streamline incident response and remediation processes, built to support an Autonomous SOC vision in Cortex XSIAM.
+{% hint style="warning" %}
+The Cortex Response and Remediation content pack has been superseded and is deprecated in favor of [Autonomous Playbooks](../../../../configure-cortex-xsiam/automations/autonomous-playbooks). While maintenance updates may still appear in the Marketplace for existing deployments, this topic applies only to tenants where the pack is already installed. To transition to autonomous playbooks, see [Enable autonomous playbooks](../../../../configure-cortex-xsiam/automations/autonomous-playbooks/enable-autonomous-playbooks).
+{% endhint %}
+
+The Cortex Response and Remediation content pack contains the earlier version of autonomous playbooks and their automation rules. The pack provides automated playbooks that streamline incident response and remediation in Cortex XSIAM.
 
 The playbooks in this pack are tightly coupled to Issues, leveraging detector logic to provide highly accurate and context-aware responses. This ensures seamless integration with Cortex XSIAM, enabling SOC teams to focus on high-priority threats while automating repetitive tasks.
 

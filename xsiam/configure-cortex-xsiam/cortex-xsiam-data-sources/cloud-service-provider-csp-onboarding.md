@@ -20,12 +20,12 @@ You must ensure your license capacity for protected workloads is sufficient to c
 
 Cortex XSIAM currently supports onboarding the following cloud service providers (CSPs):
 
-* Amazon Web Services (AWS)
-* Microsoft Azure
-* Google Cloud Platform (GCP)
-* Oracle Cloud Infrastructure (OCI)
-* Alibaba Cloud
-* IBM Cloud
+* [Amazon Web Services (AWS)](cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding)
+* [Microsoft Azure](cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding)
+* [Google Cloud Platform (GCP)](cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding)
+* [Oracle Cloud Infrastructure (OCI)](cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding)
+* [Alibaba Cloud](cloud-service-provider-csp-onboarding/alibaba-cloud-cloud-onboarding)
+* [IBM Cloud](cloud-service-provider-csp-onboarding/ibm-cloud-cloud-onboarding)
 
 The onboarding process has the following main phases: configuring your template in Cortex XSIAM, deploying it in your CSP environment, and performing post-deployment tasks. This topic describes the high-level process of these phases and the considerations to consider before you start onboarding.
 

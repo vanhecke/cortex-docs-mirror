@@ -19,7 +19,7 @@ In addition to the customizable Agent Settings Profiles for each Operating Syste
 
     The password must contain:
 
-    * 15 to 64 characters.
+    * 15 to 32 characters.
     * At least one of the following:
       * Lower-case letter
       * Upper-case letter

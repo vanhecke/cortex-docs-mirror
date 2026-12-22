@@ -9,7 +9,8 @@ Cortex XSIAM has standardized password security requirements to ensure a consist
 Unless otherwise specified for a specific feature (such as external third-party connectors), all internal password fields in Cortex XSIAM must meet the following minimum security requirements.
 
 * **Length**:
-  * Human identities (including uninstall password): 15 to 64 characters.
+  * Human identities: 15 to 64 characters.
+  * Uninstall password: 15 to 32 characters.
   * Non-human/service identities: 20 to 64 characters.
 * **Complexity**: Must contain at least one of each:
   * Lower-case letter (a-z)

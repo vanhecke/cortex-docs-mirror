@@ -22,7 +22,7 @@ The uninstall password is required to remove a Cortex XDR agent and to grant acc
 
 A new password must satisfy the following Password Strength indicator requirements:
 
-* It must be 8 to 32 characters.
+* It must be 15 to 32 characters.
 * It must contain at least one upper-case, at least one lower-case letter, at least one number, and at least one of the following characters: **`!@#%`**.
 {% endstep %}
 

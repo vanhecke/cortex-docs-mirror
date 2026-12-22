@@ -6,6 +6,10 @@ tags:
 
 # Example use cases
 
+{% hint style="warning" %}
+The Cortex Response and Remediation content pack has been superseded and is deprecated in favor of [Autonomous Playbooks](../../../../../configure-cortex-xsiam/automations/autonomous-playbooks). While maintenance updates may still appear in the Marketplace for existing deployments, this topic applies only to tenants where the pack is already installed. To transition to autonomous playbooks, see [Enable autonomous playbooks](../../../../../configure-cortex-xsiam/automations/autonomous-playbooks/enable-autonomous-playbooks).
+{% endhint %}
+
 The following are examples of Cortex Response and Remediation use cases in Cortex XSIAM.
 
 ### **SSO password spray**

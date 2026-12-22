@@ -14,7 +14,7 @@ After you uninstall the agent, the endpoint is no longer protected by Cortex XDR
 {% hint style="warning" %}
 ### Danger
 
-To uninstall the agent, you need the uninstall password or a temporary token. See [Manage Agent Tokens](https://github.com/iKettles/palo-alto-networks-gitbook/tree/iain/import/document/preview/403317/README.md#UUID-862fecd8-73ec-1856-c849-f5c37860aec3) to obtain a temporary token.
+To uninstall the agent, you need the uninstall password or a temporary token. See Manage Agent Tokens to obtain a temporary token.
 
 Ensure that you extract the uninstaller from the installer package which is the same version as the Cortex XDR agent for Mac currently installed on the endpoint.
 

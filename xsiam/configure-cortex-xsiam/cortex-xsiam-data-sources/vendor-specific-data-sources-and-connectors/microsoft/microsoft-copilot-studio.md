@@ -17,7 +17,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 To access Microsoft Copilot Studio, Cortex XSIAM requires the following information, which you will specify during the connection process.
 
-* **Global Administrator or Application Administrator** rights in Microsoft Entra ID. This is established using a downloadable script in the data connection process.
+* **System Administrator** rights are required per environment. The Environment Setup script listed below handles temporary self-elevation via the Power Platform Admin role, which Microsoft logs in Purview.
 * **Tenant ID:** The tenant ID associated with your Microsoft Entra ID.
 * **Client ID:** The **Application (client) ID** of a registered app in Microsoft Entra ID (formerly Azure AD)
 * **Client Secret:** Generate a Client Secret for your registered app on the Microsoft Entra admin center or the Azure portal.
@@ -115,12 +115,12 @@ It never reads, modifies, or transmits your Copilot content, and it changes no o
 ### Prerequisites
 
 * The person running the script must be a **Power Platform Administrator** _or_ a **Global Administrator** in Microsoft Entra ID. This single tenant-wide role covers everything the script does — including the per-environment work. **You do not need to grant yourself any permission inside individual environments.**
-
-> **No per environment action is needed.** Avoiding manual, per-environment setup is the entire purpose of this script. It discovers your environments and, in each one, creates the Application User and assigns the `Service Reader` role for you — whether you have 5 environments or 200.
+* Tenant-level role: The person running the script must be a Power Platform Administrator or a Global Administrator in Microsoft Entra ID (active, not just PIM-eligible). This is required to register the application with Power Platform and discover your environments. &#x20;
+* Per-environment role: The same account must also hold the System Administrator role inside each Dataverse environment you want to onboard. (Microsoft does not automatically grant this to tenant-level admins. If the account lacks System Administrator in an environment, that environment will fail with HTTP 403.)
 
 ***
 
-**Step A — Check / grant the tenant-level admin role**
+**Check / grant the tenant-level admin role**
 
 Prefer **Power Platform Administrator** — it is the least-privilege option that works. **Global Administrator** also works if the account already has it.
 
@@ -142,35 +142,6 @@ Prefer **Power Platform Administrator** — it is the least-privilege option tha
 
 **To see which environments will be processed** (optional, for your awareness): go to the [Power Platform admin center](https://admin.powerplatform.microsoft.com) → **Manage** → **Environments**. Every environment listed there with a Dataverse database will be processed. Environments without one are skipped automatically — they cannot host Copilot agents.
 
-***
-
-#### Application settings (Microsoft Entra ID → your scanning app)
-
-Two settings must be configured on the application registration that Cortex will use to scan. Both require a Global Administrator (or an Application Administrator plus consent rights).
-
-**Step B — Add the Dynamics CRM permission**
-
-1. Go to the [Microsoft Entra admin center](https://entra.microsoft.com).
-2. Select **Applications** → **App registrations** → open your scanning app.
-3. Select **API permissions** → **+ Add a permission**.
-4. Choose **Dynamics CRM**.
-5. Choose **Delegated permissions**.
-6. Tick **`user_impersonation`**, then select **Add permissions**.
-7. Select **Grant admin consent for \<your tenant>** and confirm.
-8. Check the **Status** column now shows a green **Granted for \<your tenant>**.
-
-> Step 7 is mandatory. Adding the permission without granting consent leaves it inactive and the role-assignment step will fail.
-
-The application does **not** need the Power Platform (BAP) API permission — the script uses a Microsoft-published client for that step.
-
-**Step C — Enable public client flows**
-
-1. In the same app registration, select **Authentication**.
-2. Scroll to **Advanced settings** → **Allow public client flows**.
-3. Set it to **Yes**, then select **Save**.
-
-This allows the browser sign-in the script uses. It can be set back to **No** after onboarding, but must be **Yes** again for any future re-run.
-
 #### Information you will need
 
 Both values come from the same app registration page (**App registrations** → your app → **Overview**):
@@ -184,10 +155,8 @@ Copy both — you will paste them into the script when prompted.
 
 #### Final checklist — confirm all of these before running
 
-* [ ] **Step A** — the account has **Power Platform Administrator** or **Global Administrator**, and the role is **active** (not just PIM-eligible).
-* [ ] **Step B** — `user_impersonation` is added **and** admin consent shows **Granted**.
-* [ ] **Step C** — **Allow public client flows** is set to **Yes**.
-* [ ] You have the **Tenant ID** and **Client ID** to hand.
+* [ ] The account has **Power Platform Administrator** or **Global Administrator**, and the role is **active** (not just PIM-eligible).
+* [ ] You have the **Tenant ID** and **Client ID** on hand.
 * [ ] You can sign in to that account in a browser on the machine running the script.
 
 > Nothing needs to be configured inside individual environments — the script handles that.
