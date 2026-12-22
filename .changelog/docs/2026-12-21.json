@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-21",
+  "source": "docs",
+  "sha": "77427ec9a9d964c14b64378a940e7e45d0020044",
+  "headline": "Cloud provider permissions split per capability; agent uninstall password capped at 32 characters",
+  "summary_md": "- A restructure dominates the day: the single **Cloud service provider permissions** page is deleted and split into 102 new per-capability and per-role pages across all six supported CSPs.\n- Two substantive changes land behind it — the agent **uninstall password** maximum drops from 64 to 32 characters, and the **Cortex Response and Remediation content pack** is marked deprecated.\n- Two data sources move: **Grammarly** is withdrawn entirely, and **Microsoft Copilot Studio** has its onboarding prerequisites rewritten.\n- 131 files changed; the Cortex XSIAM book grows from 2,380 to 2,482 pages.",
+  "highlights": [
+    {
+      "title": "Agent uninstall password is now capped at 32 characters",
+      "detail": "Three pages that said 15 to 64 characters now say 15 to 32, the endpoint page that still said 8 to 32 now says 15 to 32, and the global requirements page breaks the uninstall password out of the human-identity row into one of its own.",
+      "paths": [
+        "xsiam/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/global-password-requirements",
+        "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-agent-settings-profiles",
+        "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/configure-global-agent-settings",
+        "xsiam/onboard-cortex-xsiam/deployment-steps/install-cortex-xdr-agents/configure-global-agent-settings"
+      ]
+    },
+    {
+      "title": "Cortex Response and Remediation content pack is deprecated",
+      "detail": "All three of its pages gain a warning that the pack is superseded by Autonomous Playbooks, with Marketplace maintenance updates continuing for existing deployments only.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases/resolve-the-case/cortex-response-and-remediation-content-pack",
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases/resolve-the-case/cortex-response-and-remediation-content-pack/example-use-cases",
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases/resolve-the-case/cortex-response-and-remediation-content-pack/investigate-an-issue-using-cortex-response-and-remediation-playbooks"
+      ]
+    },
+    {
+      "title": "Cloud service provider permissions is deleted and replaced per provider",
+      "detail": "Each provider's permissions page now carries a capability table linking to one page per capability and one per role, and the AWS, GCP, OCI and agentless disk scanning pages repoint their links accordingly.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/cloud-service-provider-permissions"
+      ]
+    },
+    {
+      "title": "Grammarly is withdrawn as a SaaS data source",
+      "detail": "Its vendor page is deleted and the entry is removed from the list of connectable SaaS applications.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/grammarly"
+      ]
+    },
+    {
+      "title": "Microsoft Copilot Studio now requires System Administrator in each environment",
+      "detail": "Global or Application Administrator in Entra ID is replaced by a tenant-level Power Platform Administrator plus per-environment System Administrator, and the Dynamics CRM user_impersonation and Allow public client flows steps are dropped.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-copilot-studio"
+      ]
+    },
+    {
+      "title": "Azure documents a Secret Security Posture and Correlation capability, GCP an Outpost Scanner",
+      "detail": "Both appear as conditional capabilities in the new permission tables, with GCP's Outpost Scanner deployed whenever Registry Scan, DSPM or Serverless Scan is enabled.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/secret-security-posture-and-correlation",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/outpost-scanner"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/cloud-service-provider-permissions": "Deleted. The shared permissions reference is split into per-provider, per-capability and per-role pages; inbound links were repointed, so old bookmarks break.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/grammarly": "Deleted. The Grammarly connector page is removed.",
+    "xsiam/cloud-security/cortex-cloud-saas-security/connect-a-saas-application": "Grammarly is dropped from the list of SaaS applications you can connect.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-copilot-studio": "Prerequisites rewritten: per-environment System Administrator is now required, and the Dynamics CRM permission and public-client-flow steps are removed.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases/resolve-the-case/cortex-response-and-remediation-content-pack": "A deprecation warning is added and the description now says the pack is replaced by Autonomous Playbooks.",
+    "xsiam/onboard-cortex-xsiam/deployment-steps/activate-cortex-xsiam/global-password-requirements": "The uninstall password gets its own length row at 15 to 32 characters, separate from the 15 to 64 for human identities.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/configure-global-agent-settings": "The uninstall password minimum rises from 8 to 15 characters; the 32-character maximum is unchanged.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/set-up-endpoint-protection/set-up-endpoint-profiles-and-exception-rules/set-up-agent-settings-profiles": "The uninstall password maximum drops from 64 to 32 characters in all three operating-system sections.",
+    "xsiam/onboard-cortex-xsiam/deployment-steps/install-cortex-xdr-agents/configure-global-agent-settings": "The uninstall password maximum drops from 64 to 32 characters.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions": "Rewritten as a capability index of ten linked capabilities, with notes on scope, Azure Policy blocking, and a new Secret Security Posture and Correlation capability.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions": "Rewritten as a capability index of nine linked capabilities, warning that Service Control Policies can override the granted permissions.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions": "Rewritten as a capability index of nine capabilities, adding Outpost Scanner and a list of four role-binding exceptions to the chosen onboarding scope.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions": "Split into ADS, Discovery Engine and Registry Scan pages; Alibaba Cloud and IBM Cloud each gain a combined base-and-discovery page.",
+    "xsiam/cloud-security/agentless-disk-scanning/enable-agentless-disk-scanning-on-a-cloud-account": "The AWS, Azure, GCP and OCI ADS permission links now point at the new per-capability pages instead of anchors on the old shared page.",
+    "agent/cortex-xdr-agent-for-macos/uninstall-the-cortex-xdr-agent-for-mac": "A broken internal GitBook preview link behind Manage Agent Tokens is replaced with plain text."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
