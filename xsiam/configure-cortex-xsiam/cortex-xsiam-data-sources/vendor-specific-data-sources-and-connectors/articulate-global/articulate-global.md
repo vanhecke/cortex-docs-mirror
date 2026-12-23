@@ -6,7 +6,10 @@ tags:
 
 # Articulate Global
 
-The capability and sub-capability listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+This connector requires either:
+
+* A Cortex XSIAM Enterprise license plus the Cloud Posture add-on license, or
+* A Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 

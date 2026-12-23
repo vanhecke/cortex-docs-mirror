@@ -18,7 +18,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
     * **External**: Documents shared with one or more users outside the organization.
     * **Restricted:** Documents shared with Internal Users.
-* **Security Posture:** Detect, monitor and alert on settings of your Microsoft Teams application. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+* **Security Posture:** Detect, monitor and alert on settings of your Microsoft Teams application. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license, or a Cortex XSIAM Enterprise license plus the Cloud Posture add-on license.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your Microsoft Teams application. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
 
 <details>

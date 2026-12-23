@@ -25,7 +25,7 @@ Each dashboard comprises the following main components:
 * **Time range:** Located on the right side of the header, this defines the data window for all widgets on the dashboard.
 * **Data refresh:** You can update visual data at multiple levels:
   * **Dashboard level:** Click the **Refresh** icon in the header to update all widgets simultaneously.
-  * **Widget level:** Hover over an individual widget to view its last refresh time and specific refresh rate. Click to manually trigger a targeted data refresh.
+  * **Widget level:** Hover over an individual widget to see its footer, which shows when the widget was last updated and how often it refreshes. Click the refresh icon to manually refresh its data. XQL widgets are assigned a refresh rate automatically, based on the quality of the widget query. For more information, see [Create XQL widgets](../advanced-configuration/create-custom-widgets/create-xql-widgets).
   * **Pause automatic refresh:** Select this option to temporarily stop automatic updates.
 * **Filters:** Predefined dashboard-specific filters are displayed in the header. These filters do not persist when switching between dashboards. If a widget displays a filter icon, this indicates that the widget data is being filtered.
 

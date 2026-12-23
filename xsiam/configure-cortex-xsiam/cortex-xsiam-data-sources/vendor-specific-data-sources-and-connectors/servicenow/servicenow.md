@@ -15,14 +15,14 @@ This connector includes the following capabilities and sub-capabilities (if appl
     This capability authenticates with the OAuth 2.0 Client Credentials you configure on the Connection step. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, or Cortex Cloud Runtime Security license.
 
     * **Asset Enrichment**: Match fetched CIs to Cortex assets and apply their attributes as tags in the format ServiceNow:\<key>:\<value> for filtering, SBAC, and investigation context.
-* **Agent Security Scanning**: This capability is available with any active Cortex Cloud Posture Security license.
-  * **agent-activity-scan**: Agent Activity Monitoring. This sub-capability is available with any active Cortex Cloud Posture Security license.
+* **Agent Security Scanning**: This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, Cortex Cloud Posture Security license, or Cortex XSIAM Enterprise license with Cloud Posture Security license.
+  * **agent-activity-scan**: Agent Activity Monitoring. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license, or a Cortex XSIAM Enterprise license plus the Cloud Posture add-on license.
 * **Identity Posture**: Maintain visibility and control over ServiceNow identities, including users, groups and roles. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
   * **Groups**: Ingest groups from ServiceNow. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
   * **Roles**: Ingest roles from ServiceNow. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
   * **Users**: Ingest users from ServiceNow. This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
-* **Security Posture**: Detect, monitor and alert on settings of your SAAS application. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
-  * **saas-posture-config-remediation**: Help remediate the misconfigured security settings of your SAAS application. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+* **Security Posture**: Detect, monitor and alert on settings of your SAAS application. This capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license, or Cortex XSIAM Enterprise license with Cloud Posture Security license.
+  * **saas-posture-config-remediation**: Help remediate the misconfigured security settings of your SAAS application. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, Cortex Cloud Posture Security license, or Cortex XSIAM Enterprise license with Cloud Posture Security license.
 
 <details>
 
@@ -104,7 +104,7 @@ An Account Admin or Instance Administrator must configure egress settings in the
 5. In the **New Path** dialog box, configure the following:
    * **Requester**: In the dropdown, select the requester from the list of users.
    * **Flow**: In the dropdown, select the appropriate data service option for a generic webhook/host out (or ServiceNow if it is explicitly listed).
-   *   **Path**: Enter the domain name or host of your ServiceNow instance (for example, [your-company.service-now.com](http://your-company.my.salesforce.com)).
+   *   **Path**: Enter the domain name or host of your ServiceNow instance (for example, [your-company.service-now.com](https://your-company.service-now.com)).
 
        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Do not include https:// or trailing slashes. The domain must match the standard ServiceNow domain format.</p></div>
 

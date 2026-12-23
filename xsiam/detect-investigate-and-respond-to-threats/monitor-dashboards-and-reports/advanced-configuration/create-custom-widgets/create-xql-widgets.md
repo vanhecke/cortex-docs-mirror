@@ -72,3 +72,7 @@ In the **Widget** tab, select **Graph** and use the **Chart Editor** to configur
 2. Click **Save widget** to add the widget to your library.
 {% endstep %}
 {% endstepper %}
+
+{% hint style="info" %}
+**Note:** Each XQL widget is assigned a refresh rate automatically, based on the quality of the widget query. No manual action is required. To see how often a widget refreshes and when it was last updated, hover over the widget on the dashboard and check its footer.
+{% endhint %}

@@ -9,10 +9,10 @@ tags:
 This connector includes the following capabilities and sub-capabilities, if applicable:
 
 * SaaS Posture Configuration Monitoring: Detect, monitor and alert on settings of your SaaS application.
-  * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application.
+  * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application. The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license, or a Cortex XSIAM Enterprise license plus the Cloud Posture add-on license.
 * Identity Posture: Maintain visibility and control over Couchbase identities, including users, groups, roles, and privileges.
 
-### How to configure the Couchbase connector <a href="#how-to-configure-the-asana-connector" id="how-to-configure-the-asana-connector"></a>
+### How to configure the Couchbase connector
 
 Cortex XSIAM supports the following Couchbase account plans:
 

@@ -10,10 +10,10 @@ Secure configurations, monitor identity risks, and manage agent security across 
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
-* **Agent Security Scanning (Atlassian Rovo):** This capability is available with any active Cortex Cloud Posture Security license.
+* **Agent Security Scanning (Atlassian Rovo):** This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license, or a Cortex XSIAM Enterprise license plus the Cloud Posture add-on license.
 * **Identity Posture:** Maintain visibility and control over Atlassian identities, including users, groups, roles, and policies. This capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud Runtime Security, or Cortex Data Security license.
-* **Security Posture:** Detect, monitor and alert on settings of your SaaS application. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
-  * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
+* **Security Posture:** Detect, monitor and alert on settings of your SaaS application. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license or a Cortex XSIAM Enterprise license plus the Cloud Posture add-on license.
+  * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application. This sub-capability is available with any active Cortex XSIAM or Cortex Cloud Posture Security license, or a Cortex XSIAM Enterprise license plus the Cloud Posture add-on license.
 
 #### How to configure the Atlassian connector <a href="#how-to-configure-the-salesforce-connector" id="how-to-configure-the-salesforce-connector"></a>
 

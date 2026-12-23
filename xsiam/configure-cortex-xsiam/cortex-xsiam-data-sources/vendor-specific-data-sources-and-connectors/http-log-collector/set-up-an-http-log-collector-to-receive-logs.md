@@ -8,7 +8,7 @@ tags:
 
 In addition to logs from supported vendors, you can set up a custom HTTP log collector to receive logs in Raw, JSON, CEF, or LEEF format. The HTTP Log Collector can ingest up to 80,000 events per sec.
 
-When Cortex XSIAM begins receiving logs from the third-party source, Cortex XSIAM automatically parses the logs and creates a dataset with the name `<Vendor>_< Product>_raw`. You can then use XQL Search queries to view logs and create new Correlation rules.
+When Cortex XSIAM begins receiving logs from the third-party source, Cortex XSIAM automatically parses the logs and creates a dataset with the name `<Vendor>_<Product>_raw`. You can then use XQL Search queries to view logs and create new Correlation rules.
 
 To set up an HTTP log collector to receive logs from an external source.
 

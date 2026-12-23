@@ -74,7 +74,7 @@ The internal network for the Broker VM must be unique and reserved. Other device
 | **`distributions.traps.paloaltonetworks.com`** HTTPS over TCP port 443                                                                                                                              | Information needed to communicate with your Cortex XSIAM tenant. Used by tenants deployed in all regions.                                                                          |
 | **`br-`**_**`<xdr-tenant>`**_**`.xdr.federal.paloaltonetworks.com`**&#x48;TTPS over TCP port 443                                                                                                    | Broker Service server for Federal (US Government) deployment.                                                                                                                      |
 | <p><strong><code>distributions-prod-fed.traps.paloaltonetworks.com</code></strong></p><p>HTTPS over TCP port 443</p>                                                                                | Used by tenants with Federal (US Government) deployment                                                                                                                            |
-| From Broker VM version 19.x.x and later, you can navigate to the following URL to open the Broker VM web console: **`https://<broker_vm_ip_address>.:4443`** HTTPS over TCP port 4443               | Broker VM web console                                                                                                                                                              |
+| From Broker VM version 19.x.x and later, you can navigate to the following URL to open the Broker VM web console: **`https://<broker_vm_ip_address>:4443`** HTTPS over TCP port 4443                | Broker VM web console                                                                                                                                                              |
 
 {% hint style="info" %}
 #### Note
@@ -136,7 +136,7 @@ When a Broker VM is disconnected for more than 30 days, it will have to go throu
 
 Depending on the Broker VM version, navigate to either of the following URLs:
 
-* From Broker VM version 19.x.x and later: **`https://<broker_vm_ip_address>.:4443`**
+* From Broker VM version 19.x.x and later: **`https://<broker_vm_ip_address>:4443`**
 * From Broker VM version 18.x.x and earlier: **`https://<broker_vm_ip_address>/`**
 
 {% hint style="info" %}

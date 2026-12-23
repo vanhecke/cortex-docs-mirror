@@ -106,7 +106,7 @@ Cortex XDR agent data is always ingested into, and queryable from, the `xdr_data
 
 ```xql
 dataset = xdr_data 
-| filter _time > to_timestamp(to_epoch(current_time()) - 3600, "SECONDS") 
+| filter _time > to_timestamp(subtract(to_epoch(current_time()), 3600), "SECONDS") 
 | comp count() as events by agent_hostname 
 | sort desc events 
 | limit 50

@@ -4,7 +4,7 @@ description: Use Salesforce Agentforce data with Cortex XSIAM.
 
 # Salesforce Agentforce
 
-The capabilities and sub-capabilities listed for this connector are available with any active Cortex Cloud Posture Security license.
+This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, Cortex Cloud Posture Security license, or Cortex XSIAM Enterprise license with Cloud Posture Security license.
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 

@@ -12,7 +12,7 @@ This feature is included with a Cortex XSIAM Premium license. It is also include
 
 This connector includes the following capabilities and sub-capabilities (if applicable):
 
-* **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license.
+* **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, or Cortex Cloud Posture Security license, or a Cortex XSIAM Enterprise license plus the Cloud Posture add-on license.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
 * **Identity Posture:** Maintain visibility and control over \[app name] identities, including users, groups, roles, and privileges. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, Cortex Cloud Posture Security, or Cortex Data Security license.
 * **Data Security:** Discover and classify sensitive data across your Snowflake environment. This capability is available with any active Cortex XSIAM, Cortex Cloud Runtime Security, Cortex Cloud Posture Security, or Cortex Data Security license.
