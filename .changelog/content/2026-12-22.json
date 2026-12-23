@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-22",
+  "source": "content",
+  "sha": "079408bd454e5edd884393b7a4544dcfdf0ddb05",
+  "headline": "A Tessian event collector and a Discern Security MCP pack arrive; Single Connect is rebranded Kron PAM",
+  "summary_md": "- 12 packs on 11 upstream commits, +3,661/-296 — two new capabilities account for nearly half the volume.\n- **Tessian** gains an event collector at +1,289/-4 (#43760), the day's largest change and a new XSIAM ingestion source.\n- **Discern Security MCP** is added whole at +403/-0 as a new partner pack (#47041).\n- **Single Connect** is rebranded to **Kron PAM** at +369/-55 (#46682, merged as #47030) — a renamed integration, not a functional change.\n- The rest is collector and tooling fixes: **rasterize** Chrome port collisions, **Darktrace** duplicate model breaches, **SekoiaXDR** last_run handling, and two **CommonScripts** repairs.",
+  "highlights": [
+    {
+      "title": "Tessian gains an event collector",
+      "detail": "Upstream #43760 at +1,289/-4 — 35% of the day's volume and a data source that could not previously be ingested into XSIAM.",
+      "paths": [
+        "Packs/Tessian"
+      ]
+    },
+    {
+      "title": "Discern Security MCP is added as a new partner pack",
+      "detail": "Commit #47041 creates the pack at +403 insertions and no deletions, the only wholly new pack in the snapshot.",
+      "paths": [
+        "Packs/DiscernSecurityMCP"
+      ]
+    },
+    {
+      "title": "Single Connect is rebranded to Kron PAM",
+      "detail": "Upstream #46682 (merged as #47030) at +369/-55 — the integration name changes, so playbooks and instances referencing Single Connect will need checking.",
+      "paths": [
+        "Packs/SingleConnect"
+      ]
+    },
+    {
+      "title": "Darktrace Event Collector stops duplicating and dropping model breaches",
+      "detail": "XSUP-82415 (#46922) at +137/-16 — an ingestion correctness fix, so Darktrace breach counts before and after the upgrade are not comparable.",
+      "paths": [
+        "Packs/Darktrace"
+      ]
+    },
+    {
+      "title": "Rasterize fixes a Chrome port collision on shared host networks",
+      "detail": "XSUP-83919 (#47029) at +467/-29, the day's second-largest edit — rasterization failures on hosts running multiple engines on one network.",
+      "paths": [
+        "Packs/rasterize"
+      ]
+    },
+    {
+      "title": "OpenAI GPT no longer validates event collector settings for non-collector commands",
+      "detail": "XSUP-83720 (#47010) at +8/-1 in OpenAI and +15/-1 in the Standard Connector — instances configured without collector fields stop erroring on ordinary commands.",
+      "paths": [
+        "Packs/OpenAI",
+        "Packs/OpenAIStandardConnector"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/Tessian": "New event collector added, +1,289/-4, upstream #43760.",
+    "Packs/rasterize": "Chrome port collision on a shared host network fixed, +467/-29, XSUP-83919 (#47029).",
+    "Packs/DiscernSecurityMCP": "New partner pack added whole, +403/-0, commit #47041.",
+    "Packs/SingleConnect": "Integration rebranded to Kron PAM, +369/-55, upstream #46682 (#47030).",
+    "Packs/SekoiaXDR": "Alerts awaiting their events are kept in last_run, +353/-112 — the day's highest deletion count, upstream #47013 (#47048).",
+    "Packs/ApiModules": "Changed at +288/-40, the shared module layer behind the day's new collectors; no commit subject names it directly.",
+    "Packs/CommonScripts": "Library name input handling improved (#47036) and archive self-containment fixed (#47053), +188/-36 together.",
+    "Packs/CarbonBlackProtect": "Approve File Locally edits, +143/-2, commit #47031.",
+    "Packs/Darktrace": "Event collector no longer duplicates or misses model breaches, +137/-16, XSUP-82415 (#46922).",
+    "Packs/OpenAIStandardConnector": "Event collector settings no longer validated for non-collector commands, +15/-1, XSUP-83720 (#47010).",
+    "Packs/OpenAI": "GPT integration half of the same non-collector validation fix, +8/-1, XSUP-83720 (#47010).",
+    "Packs/DarkEye": "A single inserted line, the day's smallest change; no commit subject names it."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
