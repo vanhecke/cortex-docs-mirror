@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-23",
+  "sha": "390f23164a81ea1b0042f2ad7465a82001e4576f",
+  "committed_at": "2026-12-23T22:07:13+02:00",
+  "packs": [
+    {
+      "name": "AWS-SNS-Listener",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "AkamaiProlexic",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleAlibabaCloud",
+      "insertions": 13,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleAzure",
+      "insertions": 17,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleCiscoIOS",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleCiscoNXOS",
+      "insertions": 205,
+      "deletions": 193
+    },
+    {
+      "name": "AnsibleHetznerCloud",
+      "insertions": 13,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleKubernetes",
+      "insertions": 15,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleLinux",
+      "insertions": 203,
+      "deletions": 147
+    },
+    {
+      "name": "AnsibleMicrosoftWindows",
+      "insertions": 14,
+      "deletions": 2
+    },
+    {
+      "name": "AnsibleVMware",
+      "insertions": 16,
+      "deletions": 3
+    },
+    {
+      "name": "ApiModules",
+      "insertions": 161,
+      "deletions": 8
+    },
+    {
+      "name": "AzureSecurityCenter",
+      "insertions": 53,
+      "deletions": 4
+    },
+    {
+      "name": "AzureSentinel",
+      "insertions": 69,
+      "deletions": 4
+    },
+    {
+      "name": "CertificateManagerCommon",
+      "insertions": 7631,
+      "deletions": 10
+    },
+    {
+      "name": "Core",
+      "insertions": 18,
+      "deletions": 5
+    },
+    {
+      "name": "DemistoRESTAPI",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "EDL",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "GenericWebhook",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "GitGuardian",
+      "insertions": 1810,
+      "deletions": 70
+    },
+    {
+      "name": "Gmail",
+      "insertions": 247,
+      "deletions": 31
+    },
+    {
+      "name": "ImageOCR",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "MagnetForensics",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "Microsoft365Defender",
+      "insertions": 55,
+      "deletions": 4
+    },
+    {
+      "name": "MicrosoftGraphCalendar",
+      "insertions": 51,
+      "deletions": 4
+    },
+    {
+      "name": "MicrosoftGraphDeviceManagement",
+      "insertions": 53,
+      "deletions": 5
+    },
+    {
+      "name": "MicrosoftGraphFiles",
+      "insertions": 13,
+      "deletions": 3
+    },
+    {
+      "name": "MicrosoftGraphFilesStandardConnector",
+      "insertions": 13,
+      "deletions": 3
+    },
+    {
+      "name": "MicrosoftGraphGroups",
+      "insertions": 59,
+      "deletions": 4
+    },
+    {
+      "name": "MicrosoftGraphMail",
+      "insertions": 99,
+      "deletions": 7
+    },
+    {
+      "name": "MicrosoftGraphSearch",
+      "insertions": 79,
+      "deletions": 8
+    },
+    {
+      "name": "MicrosoftGraphSecurity",
+      "insertions": 53,
+      "deletions": 5
+    },
+    {
+      "name": "MicrosoftGraphUser",
+      "insertions": 56,
+      "deletions": 5
+    },
+    {
+      "name": "MicrosoftManagementActivity",
+      "insertions": 55,
+      "deletions": 5
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 330,
+      "deletions": 7
+    },
+    {
+      "name": "PaloAltoNetworks_DeviceSecurity",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "Palo_Alto_Networks_Enterprise_DLP",
+      "insertions": 857,
+      "deletions": 1
+    },
+    {
+      "name": "Palo_Alto_Networks_WildFire",
+      "insertions": 6,
+      "deletions": 2
+    },
+    {
+      "name": "SalesforceFusion",
+      "insertions": 7,
+      "deletions": 3
+    },
+    {
+      "name": "TAXIIServer",
+      "insertions": 11,
+      "deletions": 4
+    },
+    {
+      "name": "Workday",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "Zendesk",
+      "insertions": 80,
+      "deletions": 1
+    },
+    {
+      "name": "Zoom",
+      "insertions": 7,
+      "deletions": 3
+    },
+    {
+      "name": "rasterize",
+      "insertions": 6,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "b0d24db47ed220b2725f1c2f011318630e4c0bb5",
+      "subject": "CRTX-288889: Unmask the Client/Application ID parameter in Microsoft … (#46704)"
+    },
+    {
+      "sha": "1a247df455ffd36fe2d7d59f41e4e5ca84b24e07",
+      "subject": "remove exclude from tightly coupled (#47051)"
+    },
+    {
+      "sha": "fa6b47f361ce012e70272d7031c7a9ecbab9e6c7",
+      "subject": "XSUP-83168 Ansible: parse the task result after the ansible-core 2.19+ error block (#47014)"
+    },
+    {
+      "sha": "55a149c8aaa87f042da1a5b57eed2c1e3acbcfad",
+      "subject": "[Zendesk] add comment_author_id when updating or creating a ticket. (#47038) (#47057)"
+    },
+    {
+      "sha": "21147a564e793ce16ff5cb1b980a9d3ed06e2969",
+      "subject": "Add the Certificate Manager Common playbooks (#46416) (#47061)"
+    },
+    {
+      "sha": "6353dce6fc99451d6923143803f89c16532b4469",
+      "subject": "XSUP-83877: Gmail fetch skips emails dated before their arrival (#47043)"
+    },
+    {
+      "sha": "0e63de4c28257d6319dbd9ea2d92ed6374acf0a8",
+      "subject": "CIAC-19884: Enterprise DLP - add pan-dlp-get-incident-details command (#47001)"
+    },
+    {
+      "sha": "2d7065c34bf1e07682cd31b386a5d5f1df93091c",
+      "subject": "Microsoft Teams - validate the next_link argument (#47002)"
+    },
+    {
+      "sha": "390f23164a81ea1b0042f2ad7465a82001e4576f",
+      "subject": "CIAC-10744: Add GitGuardian SaaS event collector (#46389)"
+    }
+  ]
+}
