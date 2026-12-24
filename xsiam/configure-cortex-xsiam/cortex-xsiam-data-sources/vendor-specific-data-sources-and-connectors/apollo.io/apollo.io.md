@@ -15,6 +15,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 * **Security Posture:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
+* **Identity Posture:** Maintain visibility and control over Apollo.io identities, including users, groups, roles, and privileges.
 
 To configure this connector, follow the steps outlined in the configuration wizard.
 
@@ -43,7 +44,7 @@ To access Apollo.io, Cortex XSIAM requires the following information, which you 
 3. On the **Add Data Sources or Integrations** page, search for **Apollo.io**.
 4. Hover over the Apollo.io integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, enter a **Name** for your application.
-6. Select **Security Posture** under **Default Capabilities**. Click **Next**.
+6. Under **Default Capabilities**, select Security Posture, Identity Posture, or both. Click **Next**.
 7. Under **Connection**, provide the following:
    * **API key**: The master API key generated for the Apollo.io administrator account.
 8. Click **Next**.

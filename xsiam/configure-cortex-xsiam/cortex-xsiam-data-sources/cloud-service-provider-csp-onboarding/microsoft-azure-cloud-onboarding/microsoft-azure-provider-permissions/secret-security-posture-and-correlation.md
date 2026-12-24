@@ -14,7 +14,7 @@ Opt-in. When you enable the **Secret Security Posture and Correlation** capabili
 The role contains Azure data actions. Azure doesn't allow custom roles with data actions at management group scope, so Cortex XSIAM defines and assigns the role in each subscription:
 
 * **Subscription scope:** The authentication template creates the role in the subscription.
-* **Management group or tenant scope:** The Azure policy deploys the role into each subscription, including subscriptions that you create after onboarding. When you enable this capability at these scopes, Cortex XSIAM also creates the Azure policy and its roles. For details, see [Base](base) and [Automated deployment per subscription with Azure policy](../../onboard-microsoft-azure#automated-deployment-per-subscription-with-azure-policy).
+* **Management group or tenant scope:** The Azure policy deploys the role into each subscription, including subscriptions that you create after onboarding. When you enable this capability at these scopes, Cortex XSIAM also creates the Azure policy and its roles. For details, see [Automatic subscription deployment (Azure Policy) permissions](base) and [Automated deployment per subscription with Azure policy](../../onboard-microsoft-azure#automated-deployment-per-subscription-with-azure-policy).
 
 {% hint style="info" %}
 If you onboarded before this capability became optional, your connector already has this role, and Cortex XSIAM keeps the capability turned on for it.

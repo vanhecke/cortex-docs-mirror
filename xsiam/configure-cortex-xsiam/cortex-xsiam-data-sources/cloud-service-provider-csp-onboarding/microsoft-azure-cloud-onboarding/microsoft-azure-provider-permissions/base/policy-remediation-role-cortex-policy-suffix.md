@@ -1,7 +1,8 @@
 ---
 description: >-
   Review the Microsoft Azure permissions that Cortex XSIAM requests for the
-  Policy Remediation Role (cortex-policy-{suffix}) in the Base capability.
+  Policy Remediation Role (cortex-policy-{suffix}) in automatic subscription
+  deployment (Azure Policy).
 tags:
   - cortex-xsiam
 ---
@@ -10,12 +11,12 @@ tags:
 
 This custom Azure RBAC role has the minimal permissions needed for the Cortex XSIAM Service Principal to trigger Azure Policy remediation tasks. The service principal cannot modify the policy definition or the embedded Azure Resource Manager (ARM) template; it can only request that Azure Policy re-evaluate compliance and run the existing remediation.
 
-|                  |                                                                                                                                                                              |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Created when     | Management Group or Tenant scope only.                                                                                                                                       |
-| Assigned to      | Cortex XSIAM Service Principal.                                                                                                                                              |
-| Assignment scope | Management Group (Tenant Root Management Group for Tenant onboarding).                                                                                                       |
-| Used by          | Cortex XSIAM to trigger periodic Azure Policy remediation, which in turn causes the Onboarding UAMI to deploy Cortex XSIAM resources into any newly-discovered subscription. |
+|                  |                                                                                                                                                                                                                                                                                                                                                                             |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Created when     | Management group or tenant scope, when at least one of ADS, DSPM, Kubernetes Security, or Secret Security Posture and Correlation is enabled. Not created for Entra ID-only onboarding.                                                                                                                                                                                     |
+| Assigned to      | Cortex XSIAM Service Principal.                                                                                                                                                                                                                                                                                                                                             |
+| Assignment scope | Management Group (Tenant Root Management Group for Tenant onboarding).                                                                                                                                                                                                                                                                                                      |
+| Used by          | Cortex XSIAM to trigger periodic Azure Policy remediation. The remediation causes the onboarding UAMI to deploy Cortex XSIAM resources into any subscription where the Cortex XSIAM resource group is missing or out of date. This happens, for example, when you add a subscription, after a Cortex XSIAM template upgrade, or when a previous deployment didn't complete. |
 
 **`cortex-policy-{suffix}`: permissions**
 

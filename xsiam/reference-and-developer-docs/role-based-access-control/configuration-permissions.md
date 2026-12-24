@@ -26,4 +26,5 @@ tags:
 * [credentials-permissions](configuration-permissions/credentials-permissions "mention")
 * [network-scanners-permissions](configuration-permissions/network-scanners-permissions "mention")
 * [apps-instance-permissions](configuration-permissions/apps-instance-permissions "mention")
+* [trusted-entities-permissions](configuration-permissions/trusted-entities-permissions "mention")
 * [object-setup-permissions](configuration-permissions/object-setup-permissions "mention")

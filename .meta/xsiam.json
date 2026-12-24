@@ -2,7 +2,7 @@
   "book": "xsiam",
   "title": "Cortex XSIAM Documentation",
   "section": "cortex-xsiam",
-  "page_count": 2482,
+  "page_count": 2491,
   "tree": [
     {
       "title": "Learn about Cortex XSIAM",
@@ -1616,6 +1616,12 @@
                   ]
                 },
                 {
+                  "title": "Aptible",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/aptible",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "ArcSight",
                   "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/arcsight",
                   "type": "document",
@@ -1750,6 +1756,12 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "title": "BambooHR",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/bamboohr",
+                  "type": "document",
+                  "children": []
                 },
                 {
                   "title": "Basecamp",
@@ -2800,6 +2812,12 @@
                       "children": []
                     }
                   ]
+                },
+                {
+                  "title": "Featureos",
+                  "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/featureos",
+                  "type": "document",
+                  "children": []
                 },
                 {
                   "title": "Fidelis",
@@ -6344,25 +6362,6 @@
                       "type": "document",
                       "children": [
                         {
-                          "title": "Base permissions",
-                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base",
-                          "type": "document",
-                          "children": [
-                            {
-                              "title": "Onboarding Managed Identity Role (cortex-mi-role-{suffix})",
-                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base/onboarding-managed-identity-role-cortex-mi-role-suffix",
-                              "type": "document",
-                              "children": []
-                            },
-                            {
-                              "title": "Policy Remediation Role (cortex-policy-{suffix})",
-                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base/policy-remediation-role-cortex-policy-suffix",
-                              "type": "document",
-                              "children": []
-                            }
-                          ]
-                        },
-                        {
                           "title": "Discovery Engine permissions",
                           "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine",
                           "type": "document",
@@ -6376,6 +6375,31 @@
                             {
                               "title": "Reader Role (cortex-reader-{suffix})",
                               "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine/reader-role-cortex-reader-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Microsoft Graph Application (GRAPH_API)",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine/microsoft-graph-application-graph-api",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Automatic subscription deployment (Azure Policy) permissions",
+                          "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Onboarding Managed Identity Role (cortex-mi-role-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base/onboarding-managed-identity-role-cortex-mi-role-suffix",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Policy Remediation Role (cortex-policy-{suffix})",
+                              "path": "configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base/policy-remediation-role-cortex-policy-suffix",
                               "type": "document",
                               "children": []
                             }
@@ -14640,6 +14664,12 @@
                   "children": []
                 },
                 {
+                  "title": "Trusted Entities permissions",
+                  "path": "reference-and-developer-docs/role-based-access-control/configuration-permissions/trusted-entities-permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
                   "title": "Object Setup permissions",
                   "path": "reference-and-developer-docs/role-based-access-control/configuration-permissions/object-setup-permissions",
                   "type": "document",
@@ -15099,6 +15129,37 @@
               ]
             },
             {
+              "title": "Identity Security permissions",
+              "path": "reference-and-developer-docs/role-based-access-control/identity-security-permissions",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Identity Security Dashboard permissions",
+                  "path": "reference-and-developer-docs/role-based-access-control/identity-security-permissions/identity-security-dashboard-permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Correlation Rules permissions",
+                  "path": "reference-and-developer-docs/role-based-access-control/identity-security-permissions/correlation-rules-permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Identity Security Runtime permissions",
+                  "path": "reference-and-developer-docs/role-based-access-control/identity-security-permissions/identity-security-runtime-permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Conditional Access Policy permissions",
+                  "path": "reference-and-developer-docs/role-based-access-control/identity-security-permissions/conditional-access-policy-permissions",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
               "title": "Cloud Security and Posture Management permissions",
               "path": "reference-and-developer-docs/role-based-access-control/cloud-security-and-posture-management-permissions",
               "type": "document",
@@ -15185,12 +15246,6 @@
                 {
                   "title": "Data Classification permissions",
                   "path": "reference-and-developer-docs/role-based-access-control/cloud-security-and-posture-management-permissions/data-classification-permissions",
-                  "type": "document",
-                  "children": []
-                },
-                {
-                  "title": "Identity Security permissions",
-                  "path": "reference-and-developer-docs/role-based-access-control/cloud-security-and-posture-management-permissions/identity-security-permissions",
                   "type": "document",
                   "children": []
                 }

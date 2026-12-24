@@ -13,6 +13,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
+* **Identity Posture:** Maintain visibility and control over Smartsheet identities, including users, groups, roles, and privileges.
 
 ### How to configure the Smartsheet connector
 
@@ -42,7 +43,7 @@ To access Smartsheet, Cortex XSIAM requires the following information, which you
 3. On the **Add Data Sources or Integrations** page, search for **Smartsheet**.
 4. Hover over the Smartsheet integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, enter a **Name** for your application.
-6. Select **Security Posture** under **Default Capabilities**. Click **Next**.
+6. Under **Default Capabilities**, select Security Posture, Identity Posture, or both. Click **Next**.
 7. Under **Connection**, provide the following:
    * **Client ID**: The Client ID of the OAuth app.
    * **Client Secret**: The Client Secret of the OAuth app.

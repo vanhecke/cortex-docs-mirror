@@ -15,6 +15,8 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
 
+**Identity Posture:** Maintain visibility and control over Zoom identities, including users, groups, roles, and privileges.
+
 ### How to configure the Zoom connector
 
 To access Zoom, Cortex XSIAM requires the following information, which you will specify during the connection process.
@@ -50,7 +52,7 @@ Perform the following procedures in the order that they appear below.
 3. In the **Add Data Source** page, search for Zoom.
 4. Under **Recommended**, hover over the new Zoom integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, enter a name for your application.
-6. Select **Security Posture** under **Default Capabilities**. Click **Next**.
+6. Under **Default Capabilities**, select Security Posture, Identity Posture, or both. Click **Next**.
 7. Under the **Connection** tab, enter the **Account ID**, **Client ID**, and **Client Secret** details.
 8. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 9. A confirmation message shows that Zoom is successfully connected. Confirm the **Summary** details and click **Save instance**.

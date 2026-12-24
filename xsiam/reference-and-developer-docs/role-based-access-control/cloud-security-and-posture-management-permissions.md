@@ -18,4 +18,3 @@ For detailed access guidance, see:
 * [data-security-permissions](cloud-security-and-posture-management-permissions/data-security-permissions "mention")
 * [ai-security-permissions](cloud-security-and-posture-management-permissions/ai-security-permissions "mention")
 * [data-classification-permissions](cloud-security-and-posture-management-permissions/data-classification-permissions "mention")
-* [identity-security-permissions](cloud-security-and-posture-management-permissions/identity-security-permissions "mention")

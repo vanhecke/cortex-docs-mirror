@@ -8,39 +8,49 @@ tags:
 
 # How does Effective Permission Calculation work?
 
-{% hint style="info" %}
 Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
+
+One of the core capabilities of Cloud Identity Security is its ability to analyze cloud and SaaS permissions. Once you have onboarded your cloud organization or supported SaaS application, Cloud Identity Security gathers all the relevant information necessary for calculating permissions and then calculates the net effective permissions in your environment, which is a precise depiction of which identity can perform which specific actions and where can they be performed. Net effective permissions are used to provide context for other product features such as access tables, access to cloud resources and services count, as well as detection rules and issues.
+
+{% hint style="info" %}
+**Note:** Currently, Google Workspace is the only SaaS application supported for effective permission calculation.
 {% endhint %}
 
-#### Effective permission calculation
+For example, when assessing whether a user has access to an Amazon S3 bucket, you must make sure that the permissions actually exist somewhere, while there is nothing that could deny access. A user can be granted access via a policy that is attached to the user (via direct attachment, a role the user can assume, or a group where they're a member), an inline policy, or a resource-based policy. Permissions can be denied via service control policies (SCPs), permission boundaries, a deny statement on a relevant policy, a deny statement on the resource-based policy and much more. The net effective permission calculator takes all these and more into account when determining effective permissions in your environment.
 
-One of the core capabilities of Cloud Identity Security is its ability to analyze cloud permissions. Once you have onboarded your cloud organization, Cloud Identity Security gathers all the relevant information necessary for calculating permissions and then calculates the net effective permissions in your environment, which is a precise depiction of which identity can perform which specific actions and where can they be performed. Net effective permissions are used to provide context for other product features such as access tables, access to cloud resources and services count, as well as detection rules and issues.
-
-When assessing whether a user has access to an Amazon S3 bucket, you must make sure that the permissions actually exist somewhere, while there is nothing that could deny access. A user can be granted access via a policy that is attached to the user (via direct attachment, a role the user can assume, or a group where they're a member), an inline policy, or a resource-based policy. Permissions can be denied via service control policies (SCPs), permission boundaries, a deny statement on a relevant policy, a deny statement on the resource-based policy and much more. The net effective permission calculator takes all these and more into account when determining effective permissions in your environment.
+### Permission components
 
 A permission consists of five main components:
 
 *   **Source:** The identity that can perform an action. This can be a human identity or a non-human identity. In certain cases, permissions for cloud service accounts are calculated as sources as well. In some special cases, such as where public access is granted, or when permissions are granted to an entire specific cloud account, a source can be named “all”. In such cases, notice the source’s cloud account to identify whether the permissions are granted to the public or to all entities within an account.
 
-    For Oracle Cloud Infrastructure (OCI), sources include users, groups, and dynamic groups, which allow resources like Compute instances to act as identities."
-* **Destination:** The resource on which the source can perform actions. In cases of wildcards, the relevant wildcard appears.
-* **Policy:** The document where permissions are written, such as an IAM policy, Azure or GCP role, resource-based policy, or inline policy. OCI policies follow this syntax: `Allow <subject> to <verb> <resource-type> in <location>`
+    For Oracle Cloud Infrastructure (OCI), sources include users, groups, and dynamic groups, which allow resources like Compute instances to act as identities.
+
+    For Google Workspace, sources are users, groups, and external identities (users from outside your domain who are members of your groups).
+*   **Destination:** The resource on which the source can perform actions. In cases of wildcards, the relevant wildcard appears.
+
+    For Google Workspace, admin privileges apply to the entire Google Workspace instance, which is shown as the destination.
+*   **Policy:** The document where permissions are written, such as an IAM policy, Azure or GCP role, resource-based policy, or inline policy. OCI policies follow this syntax: `Allow <subject> to <verb> <resource-type> in <location>`
+
+    For Google Workspace, permissions are defined by admin roles (system or custom), each containing a set of privileges.
 *   **Granter:** The asset that connects the source and the policy. Traditionally, this can be a group or a cloud service account. In the case of a direct attachment, or the use of inline policy, the granter and the source would be the same asset. In the case of a resource-based policy, the granter and the destination would be the same asset.
 
     In OCI, this is typically a group or dynamic group.
-* **Action:** The specific action that a source can perform on a destination.
+*   **Action:** The specific action that a source can perform on a destination.
 
-#### Cloud permission calculations
+    For Google Workspace, actions are the privileges in the assigned role.
+
+### Cloud permission calculations
 
 A wide variety of tools are used by security teams to grant or revoke permissions. Cloud Identity Security takes the following parameters into consideration when calculating effective permissions.
 
-**Organization policy**
+#### Organization policy
 
-Using organization policies, you can enable and turn off various types of policies across accounts and organization units. Cloud Identity Security analyzes organization policies as part of the permission calculation for:
+Using organization policies, you can enable and disable various types of policies across accounts and organization units. Cloud Identity Security analyzes organization policies as part of the permission calculation for:
 
 * **Amazon AWS:** Service control policies (SCPs) are supported.
 
-**Deny statements**
+#### Deny statements
 
 Deny statements can appear in the various permission tools in different cloud providers and are taken into consideration in the effective permissions calculation, when they appear in the following:
 
@@ -49,13 +59,13 @@ Deny statements can appear in the various permission tools in different cloud pr
 * **GCP:** Block actions and configurations are supported in the scope of organizations, folders, and projects. Hierarchies can be applied across hierarchy levels. Overrides are allowed.
 * **OCI:** Deny statements are not supported.
 
-**"NotAction" element**
+#### "NotAction" element
 
 * In a policy, actions specified under the `NotAction` policy element are subtracted from the permissions that are granted in that policy.
 * The `NotAction` element is supported in AWS and Microsoft Azure.
 * The `NotAction` element is **not supported** in OCI.
 
-**Permissions boundary tool**
+#### Permissions boundary tool
 
 You can use the IAM permissions boundary tool to limit the amount or scope of permissions granted to a principal.
 
@@ -63,7 +73,7 @@ The permissions boundaries tool is supported in AWS and Azure.
 
 The permissions boundaries tool is **not supported** in OCI.
 
-**Resource-based policies**
+#### Resource-based policies
 
 Resource-based policies are permissions that are configured on the destination resource. You can use resource-based policies to grant or deny permissions on a resource that is based on multiple parameters; for example, allowing or preventing a certain principal from acting on a resource.
 
@@ -72,11 +82,17 @@ Resource-based policies are permissions that are configured on the destination r
 * **GCP:** Resource-based policies are calculated for the following Google Cloud services: Cloud Storage, BigQuery, Cloud Pub/Sub, Cloud Key Management (KMS), Cloud Spanner, Cloud Run, Compute Engine, Cloud Functions, and Dataproc.
 *   **OCI:** Permissions are calculated based on policies attached at the tenancy or compartment level. OCI does not use separate resource-based policies. Instead, access to specific resources is defined within the IAM policy using the `in` clause (specifying a tenancy or compartment) and the `WHERE` clause (specifying individual resource IDs or tags).
 
-    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Note</h3><p>Unlike GCP (organizations/folders/projects) or Azure (management groups/subscriptions), OCI uses a nested compartment structure.</p></div>
+    <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h4>Note</h4><p>Unlike GCP (organizations/folders/projects) or Azure (management groups/subscriptions), OCI uses a nested compartment structure.</p></div>
 
-#### **Effective permissions in graph search results**
+### SaaS permission calculations
 
-Net effective permissions are represented in graph search results by the **Has permissions on** connection, which links a source identity to the destination asset it can act on. This connection is the end result of the effective permission calculation described above, so it tells you what an identity can ultimately do, without you having to trace how that access is granted.
+#### Google Workspace
+
+Effective permissions are calculated from admin role assignments. A user's effective roles combine roles assigned directly to the user and roles inherited from the groups they belong to, including nested groups.
+
+### Effective permissions in graph search results
+
+Net effective permissions are represented in graph search results by the **Has permissions on** connection, which links a source identity to the destination asset it can act on. This connection is the end result of the effective permission calculation described above, so it tells you what an identity can ultimately do, without you having to trace how that access is granted. The **Has permissions on** connection is currently available for AWS, Azure, and GCP.
 
 One connection can represent a path that passes through several assets. The connections along that path include **Allows access**, which represents a policy as it is written in your cloud environment; for example, a policy that allows a service account to read objects in a storage bucket. To see the assets in the path and the connections that link them, select the plus (**+**) icon on the connection to expand the full permission path.
 

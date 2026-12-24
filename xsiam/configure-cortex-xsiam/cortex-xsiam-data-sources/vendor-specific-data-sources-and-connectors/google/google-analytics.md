@@ -13,6 +13,7 @@ This connector includes the following capabilities and sub-capabilities (if appl
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
+* **Identity Posture:** Maintain visibility and control over Google Analytics identities, including users, groups, roles, and privileges.
 
 ### How to configure the Google Analytics connector
 
@@ -63,7 +64,7 @@ Perform the following procedures in the order that they appear below.
 3. In the **Add Data Source** page, search for Google Analytics.
 4. Under **Recommended**, hover over the new Google Analytics integration and click **Add Instance** to launch the configuration wizard.
 5. Under the **Capabilities** tab, enter a name for your application.
-6. Select **Security Posture** under **Default Capabilities**. Click **Next**.
+6. Under **Default Capabilities**, select Security Posture, Identity Posture, or both. Click **Next**.
 7. Under the **Connection** tab, enter the **Service Account Email** (`client_email` from the downloaded JSON file) and upload the **Service Account JSON Credential File**.
 8. Under the **Configuration** tab, select a **Sync Interval**. Choose a meaningful **Tag** to distinguish between various applications in different environments.
 9. A confirmation message shows that Google Analytics is successfully connected. Confirm the **Summary** details and click **Save instance**.
