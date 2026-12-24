@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-23",
+  "source": "docs",
+  "sha": "15dcddc4627df9cb31db57ae975db75394a4c89d",
+  "headline": "Identity Posture added to a dozen SaaS connectors; Azure Base permissions become conditional",
+  "summary_md": "- **Identity Security RBAC was rebuilt**: the permission page moved out of Cloud Security and Posture Management to the top level of role-based access control and split into six documented permissions, two of them new ITDR pages.\n- **Identity Posture** became a selectable capability on eleven existing SaaS connectors, alongside Security Posture at connect time.\n- **Azure onboarding dropped Base from the mandatory set**: Discovery Engine is now the only capability required at all scopes.\n- Three new SaaS Posture connectors — **Aptible**, **BambooHR** and **featureOS** — and about twenty more applications listed as connectable.\n- Cortex XSIAM is 2,491 pages, up 9.",
+  "highlights": [
+    {
+      "title": "Identity Security permissions moved to the top level of RBAC and split into six",
+      "detail": "The page under Cloud Security and Posture Management permissions was deleted and rewritten as a root page that routes to Identity Security, Identity Security Dashboard, Correlation Rules, Trusted Entities, Identity Security Runtime and Conditional Access Policy — splitting what was one Cloud/ITDR permission into per-feature ones, and breaking links to the old path.",
+      "paths": [
+        "xsiam/reference-and-developer-docs/role-based-access-control/identity-security-permissions",
+        "xsiam/reference-and-developer-docs/role-based-access-control/cloud-security-and-posture-management-permissions/identity-security-permissions"
+      ]
+    },
+    {
+      "title": "Azure \"Base permissions\" is now \"Automatic subscription deployment (Azure Policy)\" and is no longer mandatory",
+      "detail": "The capability page was retitled and reframed: Cortex sets it up only for tenant or management group onboarding with Agentless Disk Scanning, DSPM, Kubernetes Security or Secret Security Posture and Correlation enabled, and not for subscription or Entra ID-only onboarding.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions"
+      ]
+    },
+    {
+      "title": "Identity Posture joined eleven SaaS connectors",
+      "detail": "Apollo.io, DocuSign, GitLab, Google Analytics, LastPass, Miro, Qualtrics, Smartsheet, Terraform, Zendesk and Zoom each gained an Identity Posture capability covering users, groups, roles and privileges; their wizard steps now read \"select Security Posture, Identity Posture, or both\".",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/apollo.io/apollo.io",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/gitlab/gitlab",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/zoom/zoom-posture"
+      ]
+    },
+    {
+      "title": "Three new SaaS Posture connectors: Aptible, BambooHR and featureOS",
+      "detail": "All three require either XSIAM Enterprise plus the Cloud Posture add-on or a Cloud Posture Security, Cloud Runtime Security or XSIAM Premium licence; Aptible and featureOS authenticate with an account email and password, BambooHR with a subdomain and API key.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/aptible",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/bamboohr",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/featureos"
+      ]
+    },
+    {
+      "title": "Google Workspace is the first SaaS application supported for effective permission calculation",
+      "detail": "The Cloud Identity Security page extended source, destination and policy to Google Workspace — users, groups and external identities as sources, the whole instance as the destination for admin privileges, and admin roles as the policy — and states it is currently the only SaaS application supported.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-identity-security/how-does-effective-permission-calculation-work"
+      ]
+    },
+    {
+      "title": "About twenty applications added to the SaaS connector list",
+      "detail": "Connect a SaaS application gained Aptible, Articulate Global, BambooHR, Convo, Crowdin Enterprise, Customer.io, DocHub, Envoy, Expiration Reminder, featureOS, IDrive, Informatica, Kanban Tool, Microsoft Outlook/Exchange Online, Microsoft SharePoint, RingCentral, Syncplicity, Tableau, TextExpander and Webex, with nothing removed.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-saas-security/connect-a-saas-application"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/reference-and-developer-docs/role-based-access-control/identity-security-permissions": "New top-level page splitting Identity Security into six permissions and marking each as Cloud Identity Security or ITDR.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/cloud-security-and-posture-management-permissions/identity-security-permissions": "Deleted; the content moved up one level, so links to the old path break.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/configuration-permissions/trusted-entities-permissions": "New permission for the Allowed Domains and Allowed Users lists, capped at 1,000 each; the ITDR built-in roles don't include it.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/identity-security-permissions/conditional-access-policy-permissions": "New ITDR permission covering Conditional Access Policy rules and logs, the identity profile section, and the dashboard widget.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/identity-security-permissions/correlation-rules-permissions": "New permission for the identity correlation rules that link accounts into one human identity; system rules can't be edited or deleted.",
+    "xsiam/reference-and-developer-docs/role-based-access-control/identity-security-permissions/identity-security-runtime-permissions": "New ITDR permission covering Issues → Threats, Detection Rules → Threats and the User Risk View.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions": "Base is out of the required set: Discovery Engine alone is required at all scopes, with Azure Policy deployment conditional on scope and capabilities.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base": "Retitled to automatic subscription deployment and limited to tenant or management group onboarding with ADS, DSPM, Kubernetes Security or Secret Security enabled.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base/onboarding-managed-identity-role-cortex-mi-role-suffix": "Adds that the ARM policy definition lists the built-in Owner role, but Cortex assigns only the custom role and never Owner.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine/microsoft-graph-application-graph-api": "New page holding the Microsoft Graph (GRAPH_API) permissions for CIEM and Entra ID posture, split out of the Reader role page.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/aptible": "New SaaS Posture connector authenticating with an Aptible account email and password.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/bamboohr": "New SaaS Posture connector authenticating with a company subdomain and API key.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/featureos": "New SaaS Posture connector authenticating with an org name, email and password.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365": "Capabilities restated as SaaS Security Posture across OneDrive, SharePoint, Teams and Entra ID, plus SaaS Agent Security Scanning for Copilot Studio.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/articulate-global/articulate-global": "Replaces \"follow the configuration wizard\" with a full procedure requiring an Account Admin email and password."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
