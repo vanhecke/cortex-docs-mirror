@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-23",
+  "source": "content",
+  "sha": "e170ca9cbb79f84c7c94c2db802f781fb6e0b714",
+  "headline": "GitGuardian SaaS gains an event collector; Microsoft unmasks the Client/Application ID across 14 packs",
+  "summary_md": "- 44 packs on 9 upstream commits, +12,442/-582 — the widest content day of the month, but three commits carry 82% of the volume.\n- **GitGuardian** gains a SaaS event collector at +1,810/-70 (CIAC-10744, #46389), a new XSIAM ingestion source.\n- **Certificate Manager Common** adds playbooks at +7,631/-10 (#46416, merged as #47061), the day's largest change by far.\n- One Microsoft commit (CRTX-288889, #46704) unmasks the Client/Application ID parameter across 14 Microsoft and Azure packs plus **ApiModules** — a credential-handling change, not a feature.\n- The remaining breadth is maintenance: 9 **Ansible** packs reparse task results for ansible-core 2.19+, and 10 packs take a bare version bump.",
+  "highlights": [
+    {
+      "title": "GitGuardian SaaS event collector added",
+      "detail": "CIAC-10744 (#46389) at +1,810/-70 — secret-scanning events from GitGuardian SaaS can now be ingested, where previously they could not.",
+      "paths": [
+        "Packs/GitGuardian"
+      ]
+    },
+    {
+      "title": "Certificate Manager Common playbooks added",
+      "detail": "Upstream #46416 (merged as #47061) at +7,631/-10, 61% of the day's insertions and the single biggest pack change in the snapshot.",
+      "paths": [
+        "Packs/CertificateManagerCommon"
+      ]
+    },
+    {
+      "title": "The Client/Application ID parameter is unmasked in Microsoft integrations",
+      "detail": "CRTX-288889 (#46704) touches 14 Microsoft and Azure packs and the shared ApiModules — the parameter stops being handled as a masked credential, so existing instances should be checked after upgrade.",
+      "paths": [
+        "Packs/ApiModules",
+        "Packs/MicrosoftGraphMail",
+        "Packs/AzureSentinel",
+        "Packs/Microsoft365Defender"
+      ]
+    },
+    {
+      "title": "Enterprise DLP adds pan-dlp-get-incident-details",
+      "detail": "CIAC-19884 (#47001) at +857/-1 — a new command on the Palo Alto Networks Enterprise DLP integration, with almost no deletions.",
+      "paths": [
+        "Packs/Palo_Alto_Networks_Enterprise_DLP"
+      ]
+    },
+    {
+      "title": "Gmail no longer skips emails dated before their arrival",
+      "detail": "XSUP-83877 (#47043) at +247/-31 — a fetch correctness fix, so Gmail event counts before and after the upgrade are not comparable.",
+      "paths": [
+        "Packs/Gmail"
+      ]
+    },
+    {
+      "title": "Ansible packs reparse task results for ansible-core 2.19+",
+      "detail": "XSUP-83168 (#47014) rewrites result parsing after the new error block across 9 Ansible packs; AnsibleCiscoNXOS (+205/-193) and AnsibleLinux (+203/-147) carry nearly all of the churn.",
+      "paths": [
+        "Packs/AnsibleCiscoNXOS",
+        "Packs/AnsibleLinux",
+        "Packs/AnsibleAzure",
+        "Packs/AnsibleKubernetes"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/CertificateManagerCommon": "Certificate Manager Common playbooks added, +7,631/-10, upstream #46416 (#47061).",
+    "Packs/GitGuardian": "SaaS event collector added, +1,810/-70, CIAC-10744 (#46389).",
+    "Packs/Palo_Alto_Networks_Enterprise_DLP": "New pan-dlp-get-incident-details command, +857/-1, CIAC-19884 (#47001).",
+    "Packs/MicrosoftTeams": "next_link argument now validated (#47002), plus the Client/Application ID unmask, +330/-7.",
+    "Packs/Gmail": "Fetch no longer skips emails dated before their arrival, +247/-31, XSUP-83877 (#47043).",
+    "Packs/AnsibleCiscoNXOS": "Task-result parsing reworked for ansible-core 2.19+, +205/-193 — the day's highest deletion count, XSUP-83168 (#47014).",
+    "Packs/AnsibleLinux": "Same ansible-core 2.19+ result parsing rework, +203/-147, XSUP-83168 (#47014).",
+    "Packs/ApiModules": "Shared Microsoft module layer carries the Client/Application ID unmask, +161/-8, CRTX-288889 (#46704).",
+    "Packs/MicrosoftGraphMail": "Client/Application ID unmasked, +99/-7, the largest of the Graph pack edits, CRTX-288889 (#46704).",
+    "Packs/Zendesk": "comment_author_id now set when creating or updating a ticket, +80/-1, upstream #47038 (#47057).",
+    "Packs/MicrosoftGraphSearch": "Client/Application ID unmasked, +79/-8, CRTX-288889 (#46704).",
+    "Packs/AzureSentinel": "Client/Application ID unmasked, +69/-4, CRTX-288889 (#46704).",
+    "Packs/Core": "Changed at +18/-5; no commit subject names it directly.",
+    "Packs/rasterize": "A bare +6/-2 version bump, one of 10 packs carrying only the tightly-coupled exclusion removal (#47051)."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
