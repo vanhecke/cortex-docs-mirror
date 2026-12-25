@@ -18,7 +18,6 @@ Cortex XSIAM FedRAMP Government deployments support specific cloud services and 
   * DBaaS: Snowflake, Databricks
   * Microsoft 365
   * Azure: All services (**this is not supported for both DSPM and AISPM services**)
-* **Environmental restrictions**: Multi-tenant or MSSP environments are not currently supported by FedRAMP.
 * **Permitted capabilities**: Other capabilities, such as registry scanning, serverless scanning, and agentless disk scanning, are allowed.
 
 ### Supported government cloud regions
