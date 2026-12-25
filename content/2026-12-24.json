@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-24",
+  "sha": "91d07d640a8e65666e1a9439181938c70db06d72",
+  "committed_at": "2026-12-24T17:48:55+02:00",
+  "packs": [
+    {
+      "name": "AWS-GuardDuty",
+      "insertions": 111,
+      "deletions": 16
+    },
+    {
+      "name": "AbuseDB",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Active_Directory_Query",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AggregatedScripts",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "AlienVault_OTX",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Base",
+      "insertions": 39,
+      "deletions": 8
+    },
+    {
+      "name": "BreachNotification-US",
+      "insertions": 2,
+      "deletions": 1
+    },
+    {
+      "name": "Campaign",
+      "insertions": 39,
+      "deletions": 8
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 289,
+      "deletions": 58
+    },
+    {
+      "name": "Core",
+      "insertions": 12,
+      "deletions": 4
+    },
+    {
+      "name": "CortexDataLake",
+      "insertions": 123,
+      "deletions": 8
+    },
+    {
+      "name": "CortexXDR",
+      "insertions": 79,
+      "deletions": 16
+    },
+    {
+      "name": "CrowdStrikeFalcon",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CrowdStrikeFalconX",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CrowdStrikeIntel",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DemistoRESTAPI",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "FeedOffice365",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FortiGate",
+      "insertions": 29,
+      "deletions": 19
+    },
+    {
+      "name": "Jira",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MailSenderNew",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftDefenderAdvancedThreatProtection",
+      "insertions": 34,
+      "deletions": 7
+    },
+    {
+      "name": "MicrosoftExchangeOnPremise",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphMail",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "OpenPhish",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 24,
+      "deletions": 5
+    },
+    {
+      "name": "PANWComprehensiveInvestigation",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PaloAltoNetworks_IoT",
+      "insertions": 27,
+      "deletions": 5
+    },
+    {
+      "name": "Palo_Alto_Networks_WildFire",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Phishing",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "PrismaCloud",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PrismaCloudCompute",
+      "insertions": 47,
+      "deletions": 9
+    },
+    {
+      "name": "PrismaSaasSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "QRadar",
+      "insertions": 32,
+      "deletions": 6
+    },
+    {
+      "name": "ServiceNow",
+      "insertions": 42,
+      "deletions": 8
+    },
+    {
+      "name": "Shodan",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SingleConnect",
+      "insertions": 1,
+      "deletions": 0
+    },
+    {
+      "name": "Slack",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SplunkPy",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "URLHaus",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "XForceExchange",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ZscalerZPA",
+      "insertions": 11,
+      "deletions": 3
+    },
+    {
+      "name": "ipinfo",
+      "insertions": 9,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "45d373a266ba242c9d3009beeeb81e48f74f67f1",
+      "subject": "Auto Updated Docker PR from 2026-12-21 GitLab Pipeline ID 16132143 (#47035)"
+    },
+    {
+      "sha": "7147a5a07f7f01a77823b43848a2578d1c783ab7",
+      "subject": "Removed parsing rule and added time parsing to the collection (#47060)"
+    },
+    {
+      "sha": "b200d8123c43f06b91aa78a7b61df83c3f72fa68",
+      "subject": "XSUP-83485: Enhance FortiGate modeling rule XDM mappings (#47059)"
+    },
+    {
+      "sha": "7e6a5ddcc311b3d901b7bcbe4ef296ed5d2f17dc",
+      "subject": "internal improvments (#47074)"
+    },
+    {
+      "sha": "9e2c410966491ef6e48d5b697df9bb276a349d10",
+      "subject": "SLS - FedRAMP Commercial Access (#47032)"
+    },
+    {
+      "sha": "094fe672550f239397794e4de2e671fac802a15d",
+      "subject": "[XSUP-84178] - xdm.source.location.country resolves to different country when ClientCountryCode is empty (#47072)"
+    },
+    {
+      "sha": "91d07d640a8e65666e1a9439181938c70db06d72",
+      "subject": "XSUP-84059: clarify core-get-case-extra-data case_id accepts a single ID (#47071)"
+    }
+  ]
+}
