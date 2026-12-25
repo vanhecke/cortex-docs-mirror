@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24",
+  "source": "content",
+  "sha": "cf62e9dd927e546556a7fcd8d8a830107332527a",
+  "headline": "Half the day is one Docker image bump across 21 packs; FortiGate XDM mappings reworked",
+  "summary_md": "- 42 packs on 7 upstream commits, +1,201/-238 — a quiet day, and a sixth of the volume of 2026-12-23.\n- Exactly 21 of the 42 packs move by an identical +9/-2: the signature of the day's Docker auto-update (#47035), which carries no functional change.\n- **FortiGate** reworks its modeling rule XDM mappings at +29/-19 (XSUP-83485, #47059) — the only pack of the day deleting nearly as much as it adds.\n- **Common Scripts** (+289/-58) and **Cortex Data Lake** (+123/-8) are the two largest edits; the snapshot attributes neither to a commit subject.\n- The rest is corrective: a parsing rule removed in favour of time parsing in the collection (#47060), a country that resolved wrongly on empty input (XSUP-84178), and one argument clarification (XSUP-84059).",
+  "highlights": [
+    {
+      "title": "FortiGate modeling rule XDM mappings enhanced",
+      "detail": "XSUP-83485 (#47059) at +29/-19 — the day's highest deletion ratio, so FortiGate events will not map to the same XDM fields before and after the upgrade.",
+      "paths": [
+        "Packs/FortiGate"
+      ]
+    },
+    {
+      "title": "A source country resolved to the wrong country when ClientCountryCode was empty",
+      "detail": "XSUP-84178 (#47072) fixes xdm.source.location.country on an empty ClientCountryCode; the snapshot names no pack, so which collector carries the fix cannot be read from this day.",
+      "paths": []
+    },
+    {
+      "title": "A parsing rule is removed and time parsing moved into the collection",
+      "detail": "Upstream #47060 — a removal rather than an addition, which changes how that source's timestamps are derived, but no pack in the snapshot is attributed to it.",
+      "paths": []
+    },
+    {
+      "title": "Strata Logging Service gains FedRAMP commercial access",
+      "detail": "Commit #47032 is the only subject of the day naming an integration the Cortex Data Lake pack carries, and that pack is the day's second-largest at +123/-8 — but the snapshot does not tie the two together.",
+      "paths": [
+        "Packs/CortexDataLake"
+      ]
+    },
+    {
+      "title": "core-get-case-extra-data is documented as taking a single case ID",
+      "detail": "XSUP-84059 (#47071) clarifies that case_id accepts one ID, not a list; the Core pack moves +12/-4, the only pack whose name matches the command's prefix.",
+      "paths": [
+        "Packs/Core"
+      ]
+    },
+    {
+      "title": "Twenty-one packs carry nothing but the Docker image bump",
+      "detail": "From AbuseDB to ipinfo, 21 packs change by exactly +9/-2 under the auto-updated Docker PR of 2026-12-21 (#47035, GitLab pipeline 16132143) — a base-image refresh, not a behaviour change.",
+      "paths": [
+        "Packs/CrowdStrikeFalcon",
+        "Packs/MicrosoftGraphMail",
+        "Packs/PrismaCloud",
+        "Packs/Slack"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/CommonScripts": "The day's largest edit at +289/-58, a quarter of its insertions; no commit subject names it directly.",
+    "Packs/CortexDataLake": "Second-largest at +123/-8; the day's \"SLS - FedRAMP Commercial Access\" commit (#47032) is the only subject naming an integration this pack carries.",
+    "Packs/AWS-GuardDuty": "Third-largest at +111/-16; no commit subject of the day names it.",
+    "Packs/CortexXDR": "Changed at +79/-16; no commit subject of the day names it.",
+    "Packs/PrismaCloudCompute": "Changed at +47/-9; no commit subject of the day names it.",
+    "Packs/ServiceNow": "Changed at +42/-8; no commit subject of the day names it.",
+    "Packs/Base": "Changed at +39/-8, the shared base layer; no commit subject of the day names it.",
+    "Packs/Campaign": "Changed at +39/-8; no commit subject of the day names it.",
+    "Packs/MicrosoftDefenderAdvancedThreatProtection": "Changed at +34/-7; no commit subject of the day names it.",
+    "Packs/QRadar": "Changed at +32/-6; no commit subject of the day names it.",
+    "Packs/FortiGate": "Modeling rule XDM mappings enhanced, +29/-19 — the day's highest deletion ratio, XSUP-83485 (#47059).",
+    "Packs/PaloAltoNetworks_IoT": "Changed at +27/-5; no commit subject of the day names it.",
+    "Packs/Core": "core-get-case-extra-data documented as accepting a single case ID, +12/-4, XSUP-84059 (#47071).",
+    "Packs/SingleConnect": "A single added line, +1/-0, the smallest change in the snapshot.",
+    "Packs/AbuseDB": "A bare +9/-2 Docker image bump, one of 21 identical pack changes from #47035."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
