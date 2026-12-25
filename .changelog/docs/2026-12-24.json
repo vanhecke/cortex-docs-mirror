@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-24",
+  "source": "docs",
+  "sha": "a583a70945f83f1e931a9fb7dc3ac743ed8a1dda",
+  "headline": "FedRAMP docs drop the bullet barring multi-tenant and MSSP environments",
+  "summary_md": "- A single page moved: the FedRAMP limitations page in the **Cortex XSIAM Documentation** lost one bullet and gained nothing.\n- The removed line read that multi-tenant or MSSP environments *are not currently supported by FedRAMP*. The page no longer states that restriction either way.\n- No pages were added, removed or renamed, and no navigation manifest or book index changed.",
+  "highlights": [
+    {
+      "title": "The multi-tenant / MSSP exclusion is gone from the FedRAMP limitations list",
+      "detail": "The bullet was deleted outright rather than reworded, so the page is now silent on multi-tenant and MSSP deployments instead of excluding them; the surrounding supported-services and permitted-capabilities bullets are untouched.",
+      "paths": ["xsiam/onboard-cortex-xsiam/deployment-steps/fedramp-overview/limitations-and-supported-regions"]
+    }
+  ],
+  "items": {
+    "xsiam/onboard-cortex-xsiam/deployment-steps/fedramp-overview/limitations-and-supported-regions": "Deletes the \"Environmental restrictions\" bullet stating that multi-tenant or MSSP environments are not supported by FedRAMP."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
