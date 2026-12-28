@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-27",
+  "source": "content",
+  "sha": "78b481817a335e695a529c8c89f4d518c05a3bd8",
+  "headline": "Prisma AIRS gains AI Gateway support and playbooks; InternetData lands as a new pack; four Azure packs deprecated",
+  "summary_md": "- 17 packs moved after two quiet days, and two of them account for almost all of it.\n- **Prisma AIRS** took 16,468 insertions against 29 deletions for AI Gateway support plus new playbooks.\n- **InternetData** arrives whole as a new community pack — 1,709 insertions, no deletions — for IP enrichment, ASN and domain lookups.\n- Four Azure packs — Firewall, Storage File Share, Storage Table and WAF — each carry a deprecation notice.\n- Two indicator-handling fixes: **RDAP** empty ARIN IP results, and IPv4 CIDRs with host bits set no longer treated as URLs.",
+  "highlights": [
+    {
+      "title": "InternetData is added as a new community pack",
+      "detail": "1,709 insertions and no deletions — the pack arrives complete, offering IP enrichment plus ASN and domain lookups.",
+      "paths": [
+        "Packs/InternetData"
+      ]
+    },
+    {
+      "title": "Prisma AIRS adds AI Gateway support and playbooks",
+      "detail": "16,468 insertions against 29 deletions makes this the day's largest change by two orders of magnitude over the median pack.",
+      "paths": [
+        "Packs/PaloAltoNetworks_Prisma_AIRs"
+      ]
+    },
+    {
+      "title": "Four Azure packs are marked deprecated",
+      "detail": "AzureFirewall, AzureStorageFileShare, AzureStorageTable and AzureWAF each took the same six-insertion deprecation notice in one commit.",
+      "paths": [
+        "Packs/AzureFirewall",
+        "Packs/AzureStorageFileShare",
+        "Packs/AzureStorageTable",
+        "Packs/AzureWAF"
+      ]
+    },
+    {
+      "title": "IPv4 CIDRs with host bits set are classified as CIDRs rather than URLs",
+      "detail": "XSUP-81949 reworks that extraction across ApiModules and CommonScripts, 144 insertions against 14 deletions between them.",
+      "paths": [
+        "Packs/ApiModules",
+        "Packs/CommonScripts"
+      ]
+    },
+    {
+      "title": "RDAP returns ARIN IP results and the raw response again",
+      "detail": "XSUP-84298 rewrites a substantial part of the pack — 257 insertions against 50 deletions — to fix empty ARIN lookups.",
+      "paths": [
+        "Packs/RDAP"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/PaloAltoNetworks_Prisma_AIRs": "AI Gateway support and new playbooks; 16,468 insertions against 29 deletions, the day's dominant change.",
+    "Packs/InternetData": "New community pack for IP enrichment, ASN and domain lookups, added whole at 1,709 insertions.",
+    "Packs/RDAP": "XSUP-84298 fixes empty ARIN IP results and a missing raw response (257 insertions, 50 deletions).",
+    "Packs/ApiModules": "XSUP-81949 treats IPv4 CIDRs with host bits set as CIDRs instead of URLs (120 insertions, 7 deletions).",
+    "Packs/CommonScripts": "Carries the same IPv4 CIDR reclassification as ApiModules (24 insertions, 7 deletions).",
+    "Packs/AzureFirewall": "Deprecation notice added.",
+    "Packs/AzureStorageFileShare": "Deprecation notice added.",
+    "Packs/AzureStorageTable": "Deprecation notice added.",
+    "Packs/AzureWAF": "Deprecation notice added.",
+    "Packs/ML": "Updated by the AUD Isolation pass dated 7 December (14 insertions, 3 deletions).",
+    "Packs/F5Silverline": "README typo fixes only."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
