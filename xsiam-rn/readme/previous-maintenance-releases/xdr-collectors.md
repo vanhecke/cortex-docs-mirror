@@ -13,8 +13,9 @@ The table below lists the most recent XDR Collectors versions that are compatibl
 
 | XDR Collectors Version | Cortex XSIAM Version | Release Date (GA) |
 | ---------------------- | -------------------- | ----------------- |
-| 1.5.3 (Current)        | 4.0                  | October 18, 2026  |
+| 1.6.0 (Current)        | 4.0                  | January 18, 2027  |
 | 1.4.3 (Current)        | 4.0                  | October 18, 2026  |
+| 1.5.3                  | 4.0                  | October 18, 2026  |
 | 1.5.3                  | 3.6                  | July 20, 2026     |
 | 1.4.3                  | 3.6                  | July 20, 2026     |
 | 1.5.2                  | 3.5                  | May 3, 2026       |

@@ -1,0 +1,14 @@
+{
+  "book": "cortex-api",
+  "title": "Cortex API Documentation",
+  "section": "cortex-api-overview",
+  "page_count": 1,
+  "tree": [
+    {
+      "title": "Cortex API Documentation",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    }
+  ]
+}

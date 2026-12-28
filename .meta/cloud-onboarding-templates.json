@@ -1,0 +1,50 @@
+{
+  "book": "cloud-onboarding-templates",
+  "title": "Cloud Onboarding Templates",
+  "section": "cloud-onboarding-template-releases",
+  "page_count": 7,
+  "tree": [
+    {
+      "title": "Cloud Onboarding Templates",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "AWS",
+      "path": "cloud-onboarding-templates-aws-rn",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Azure",
+      "path": "cloud-onboarding-templates-azure-rn",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "GCP",
+      "path": "cloud-onboarding-templates-gcp-rn",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "OCI",
+      "path": "cloud-onboarding-templates-oci-rn",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Alibaba Cloud",
+      "path": "cloud-onboarding-templates-alibaba-rn",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "IBM Cloud",
+      "path": "cloud-onboarding-templates-ibm-rn",
+      "type": "document",
+      "children": []
+    }
+  ]
+}

@@ -2,13 +2,26 @@
   "book": "xsiam-rn",
   "title": "Cortex XSIAM Release Information",
   "section": "cortex-xsiam-rn",
-  "page_count": 95,
+  "page_count": 98,
   "tree": [
     {
       "title": "Cortex XSIAM Release Information",
       "path": "readme",
       "type": "document",
       "children": [
+        {
+          "title": "Features introduced in 2027",
+          "path": "readme/features-introduced-in-2027-xsiam",
+          "type": "document",
+          "children": [
+            {
+              "title": "January 4, 2027",
+              "path": "readme/features-introduced-in-2027-xsiam/january-4-2027",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
         {
           "title": "Features introduced in 2026",
           "path": "readme/features-introduced-in-2026-xsiam",
@@ -314,6 +327,12 @@
             {
               "title": "Broker VM 31.200.1",
               "path": "readme/maintenance-releases/broker-vm-312001",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "XDR Collectors 1.6.0 (Major)",
+              "path": "readme/maintenance-releases/xdr-collectors-160-major",
               "type": "document",
               "children": []
             },

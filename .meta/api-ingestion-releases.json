@@ -1,0 +1,44 @@
+{
+  "book": "api-ingestion-releases",
+  "title": "API Ingestion",
+  "section": "api-ingestion-releases",
+  "page_count": 6,
+  "tree": [
+    {
+      "title": "API Ingestion",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "November 2026",
+      "path": "november-2026",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "October 2026",
+      "path": "october-2026",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "September 2026",
+      "path": "september-2026",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "August 2026",
+      "path": "august-2026",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "July 2026",
+      "path": "july-2026",
+      "type": "document",
+      "children": []
+    }
+  ]
+}

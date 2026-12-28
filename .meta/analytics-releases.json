@@ -1,0 +1,501 @@
+{
+  "book": "analytics-releases",
+  "title": "Cortex Analytics Content Release Notes",
+  "section": "cortex-analytics-content-releases",
+  "page_count": 82,
+  "tree": [
+    {
+      "title": "Cortex Analytics Content Release Notes",
+      "path": "cortex-analytics-content-release-notes",
+      "type": "document",
+      "children": [
+        {
+          "title": "2026.12.16",
+          "path": "cortex-analytics-content-release-notes/2026-12-16",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.12.02",
+          "path": "cortex-analytics-content-release-notes/2026-12-02",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.11.11",
+          "path": "cortex-analytics-content-release-notes/2026-11-11",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.10.21",
+          "path": "cortex-analytics-content-release-notes/2026-10-21",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.10.07",
+          "path": "cortex-analytics-content-release-notes/2026-10-07",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.09.30",
+          "path": "cortex-analytics-content-release-notes/2026-09-30",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.09.23",
+          "path": "cortex-analytics-content-release-notes/2026-09-23",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.08.26",
+          "path": "cortex-analytics-content-release-notes/2026-08-26",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.08.12",
+          "path": "cortex-analytics-content-release-notes/2026-08-12",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.08.05",
+          "path": "cortex-analytics-content-release-notes/2026-08-05",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.07.29",
+          "path": "cortex-analytics-content-release-notes/2026-07-29",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.07.22",
+          "path": "cortex-analytics-content-release-notes/2026-07-22",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.07.15",
+          "path": "cortex-analytics-content-release-notes/2026-07-15",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.07.08",
+          "path": "cortex-analytics-content-release-notes/2026-07-08",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.07.01",
+          "path": "cortex-analytics-content-release-notes/2026-07-01",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.06.10",
+          "path": "cortex-analytics-content-release-notes/2026-06-10",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.05.28",
+          "path": "cortex-analytics-content-release-notes/2026-05-28",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.05.06",
+          "path": "cortex-analytics-content-release-notes/2026-05-06",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.04.29",
+          "path": "cortex-analytics-content-release-notes/2026-04-29",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.04.22",
+          "path": "cortex-analytics-content-release-notes/2026-04-22",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.04.15",
+          "path": "cortex-analytics-content-release-notes/2026-04-15",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.03.18",
+          "path": "cortex-analytics-content-release-notes/2026-03-18",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.03.04",
+          "path": "cortex-analytics-content-release-notes/2026-03-04",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.02.25",
+          "path": "cortex-analytics-content-release-notes/2026-02-25",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.02.18",
+          "path": "cortex-analytics-content-release-notes/2026-02-18",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.02.11",
+          "path": "cortex-analytics-content-release-notes/2026-02-11",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.02.04",
+          "path": "cortex-analytics-content-release-notes/2026-02-04",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.01.28",
+          "path": "cortex-analytics-content-release-notes/2026-01-28",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.01.21",
+          "path": "cortex-analytics-content-release-notes/2026-01-21",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2026.01.07",
+          "path": "cortex-analytics-content-release-notes/2026-01-07",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.12.31",
+          "path": "cortex-analytics-content-release-notes/2025-12-31",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.12.03",
+          "path": "cortex-analytics-content-release-notes/2025-12-03",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.11.26",
+          "path": "cortex-analytics-content-release-notes/2025-11-26",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.11.19",
+          "path": "cortex-analytics-content-release-notes/2025-11-19",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.11.12",
+          "path": "cortex-analytics-content-release-notes/2025-11-12",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.11.05",
+          "path": "cortex-analytics-content-release-notes/2025-11-05",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.10.22",
+          "path": "cortex-analytics-content-release-notes/2025-10-22",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.10.08",
+          "path": "cortex-analytics-content-release-notes/2025-10-08",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.09.03",
+          "path": "cortex-analytics-content-release-notes/2025-09-03",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.08.20",
+          "path": "cortex-analytics-content-release-notes/2025-08-20",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.08.13",
+          "path": "cortex-analytics-content-release-notes/2025-08-13",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.07.23",
+          "path": "cortex-analytics-content-release-notes/2025-07-23",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.07.16",
+          "path": "cortex-analytics-content-release-notes/2025-07-16",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.07.09",
+          "path": "cortex-analytics-content-release-notes/2025-07-09",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.06.11",
+          "path": "cortex-analytics-content-release-notes/2025-06-11",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.06.04",
+          "path": "cortex-analytics-content-release-notes/2025-06-04",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.05.28",
+          "path": "cortex-analytics-content-release-notes/2025-05-28",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.05.21",
+          "path": "cortex-analytics-content-release-notes/2025-05-21",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.04.23",
+          "path": "cortex-analytics-content-release-notes/2025-04-23",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.04.16",
+          "path": "cortex-analytics-content-release-notes/2025-04-16",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.03.26",
+          "path": "cortex-analytics-content-release-notes/2025-03-26",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.03.12",
+          "path": "cortex-analytics-content-release-notes/2025-03-12",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.03.05",
+          "path": "cortex-analytics-content-release-notes/2025-03-05",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.02.26",
+          "path": "cortex-analytics-content-release-notes/2025-02-26",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.02.19",
+          "path": "cortex-analytics-content-release-notes/2025-02-19",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.02.05",
+          "path": "cortex-analytics-content-release-notes/2025-02-05",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.01.29",
+          "path": "cortex-analytics-content-release-notes/2025-01-29",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2025.01.15",
+          "path": "cortex-analytics-content-release-notes/2025-01-15",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.12.25",
+          "path": "cortex-analytics-content-release-notes/2024-12-25",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.11.20",
+          "path": "cortex-analytics-content-release-notes/2024-11-20",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.11.06",
+          "path": "cortex-analytics-content-release-notes/2024-11-06",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.10.09",
+          "path": "cortex-analytics-content-release-notes/2024-10-09",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.09.25",
+          "path": "cortex-analytics-content-release-notes/2024-09-25",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.09.18",
+          "path": "cortex-analytics-content-release-notes/2024-09-18",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.09.04",
+          "path": "cortex-analytics-content-release-notes/2024-09-04",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.08.28",
+          "path": "cortex-analytics-content-release-notes/2024-08-28",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.08.14",
+          "path": "cortex-analytics-content-release-notes/2024-08-14",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.07.31",
+          "path": "cortex-analytics-content-release-notes/2024-07-31",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.07.24",
+          "path": "cortex-analytics-content-release-notes/2024-07-24",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.07.17",
+          "path": "cortex-analytics-content-release-notes/2024-07-17",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.07.10",
+          "path": "cortex-analytics-content-release-notes/2024-07-10",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.06.05",
+          "path": "cortex-analytics-content-release-notes/2024-06-05",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.05.22",
+          "path": "cortex-analytics-content-release-notes/2024-05-22",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.05.15",
+          "path": "cortex-analytics-content-release-notes/2024-05-15",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.05.08",
+          "path": "cortex-analytics-content-release-notes/2024-05-08",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.05.01",
+          "path": "cortex-analytics-content-release-notes/2024-05-01",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.04.03",
+          "path": "cortex-analytics-content-release-notes/2024-04-03",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.03.27",
+          "path": "cortex-analytics-content-release-notes/2024-03-27",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.03.20",
+          "path": "cortex-analytics-content-release-notes/2024-03-20",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.03.06",
+          "path": "cortex-analytics-content-release-notes/2024-03-06",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "2024.02.28",
+          "path": "cortex-analytics-content-release-notes/2024-02-28",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}
