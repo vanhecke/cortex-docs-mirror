@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "The GitHub Workflow utilizes a specific step powered by an external Action repository that has been officially marked as Archived by its maintainer. Because archived repositories are read-only, this component will no longer receive security patches or compatibility updates, creating a static vulnerability within your Software Supply Chain.",
+  "mapped_rule": "",
+  "name": "An archived GitHub action is used",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-343",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_343",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

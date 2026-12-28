@@ -1,0 +1,20 @@
+{
+  "category": "Kubernetes",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "The Terraform provider for Azure provides the capability to disable the Kubernetes dashboard on an AKS cluster. This is achieved by providing the Kubernetes dashboard as an AKS add-on like the Azure Monitor for containers integration, AKS virtual nodes, or HTTP application routing. The dashboard add-on is disabled by default for all new clusters created on Kubernetes 1.18 or greater. In mid-2019 Tesla was hacked and their Kubernetes dashboard was open to the internet. Hackers browsed around and found credentials, eventually managing to deploy pods running bitcoin mining software. We recommend you disable the Kubernetes dashboard to prevent the need to manage its individual access interface, eliminating it as an attack vector.",
+  "mapped_rule": "",
+  "name": "Kubernetes dashboard is not disabled misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-8",
+  "provider": "AZURE",
+  "remediation": "Resource: Microsoft.ContainerService/managedClusters Arguments: kubeDashboard",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_8",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Management Services Exposure",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

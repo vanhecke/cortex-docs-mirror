@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule is checking to ensure that Tensor Processing Units (TPU) virtual machines are set to private in a Google Cloud Platform (GCP) environment. TPUs are Google's custom-developed application-specific integrated circuits (ASICs) used to accelerate machine learning workloads. Keeping TPU VMs set to private is necessary as it makes sure the TPU resources are not exposed to the public internet, thereby reducing the risk of unauthorized access. If a TPU is not private, it can be exposed to potential cyber threats including data breaches, hacking, and data corruption. Hence, the non-compliance with this rule can lead to potential security vulnerabilities.",
+  "mapped_rule": "",
+  "name": "TPU v2 VM is public misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec2-gcp-32",
+  "provider": "GCP",
+  "remediation": "Resource: google_tpu_v2_vm Arguments: network_config.enable_external_ips To fix this issue, set the \"enable_external_ips\" attribute to \"false\" in your resource configuration. resource \"google_tpu_v2_vm\" \"tpu_good\" { ... network_config { ... enable_external_ips = false } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC2_GCP_32",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

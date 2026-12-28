@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "An MCP Server configured in a developer's IDE uses high-risk flags that enable shell execution, root access, or file system modifications beyond standard scope. These capabilities allow the server to execute arbitrary system commands, modify critical files, or escalate privileges.",
+  "mapped_rule": "",
+  "name": "MCP Server with Dangerous Capability Request is detected in IDE",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-375",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_375",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Ensure Azure Cognitive Search service uses managed identities to access Azure resources",
+  "mapped_rule": "",
+  "name": "Azure Cognitive Search Without Managed Identities misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-azure-207",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_search_service Arguments: identity resource \"azurerm_search_service\" \"example\" { name = \"example-search-service\" # ... other configurations ... + identity { + type = \"SystemAssigned\" + } # ... other configurations ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_207",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Authentication Policies",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Some resources require a record of who access them and when.",
+  "mapped_rule": "5c1b3dec-df2d-4254-8c7d-37425f2c617a",
+  "name": "GCP Storage Bucket does not have Access and Storage Logging enabled misconfiguration detected in cod",
+  "path": "iac-security/storage/appsec-gcp-62",
+  "provider": "GCP",
+  "remediation": "Resource: google_storage_bucket Arguments: logging/log_bucket to specify a Bucket to store access log in. resource \"google_storage_bucket\" \"logging\" { name = \"jgwloggingbucket\" location = var.location uniform_bucket_level_access = true + logging { + log_bucket = \"mylovelybucket\" + } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_62",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Alerting",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

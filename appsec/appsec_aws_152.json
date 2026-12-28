@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Cross-zone load balancing is a feature that distributes incoming traffic evenly across the healthy targets in all enabled availability zones. This can help to ensure that your application is able to handle more traffic and reduce the risk of any single availability zone becoming overloaded and might be impact Load balancer's performance",
+  "mapped_rule": "451f1e52-5b46-4ef7-8341-6055e3066398",
+  "name": "AWS Elastic Load Balancer v2 (ELBv2) with cross-zone load balancing disabled misconfiguration detect",
+  "path": "iac-security/networking/appsec-aws-152",
+  "provider": "AWS",
+  "remediation": "Resource: aws_lb Arguments: enable_cross_zone_load_balancing resource \"aws_secretsmanager_secret\" \"example\" { name = \"example\" + kms_key_id = \"arn:kuku:kisi\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_152",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Load Balancing",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

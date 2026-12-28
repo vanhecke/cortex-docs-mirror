@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "DOCKER",
+  "impact": "The Copy instruction simply copies files from the local host machine to the container file system. The Add instruction could potentially retrieve files from remote URLs and perform operations such as unpacking them. The Add instruction, therefore, introduces security risks. For example, malicious files may be directly accessed from URLs without scanning, or there may be vulnerabilities associated with decompressing them We recommend you use the Copy instruction instead of the Add instruction in the Dockerfile.",
+  "mapped_rule": "",
+  "name": "Copy is not used instead of Add in Dockerfiles misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-docker-4",
+  "provider": "OTHER",
+  "remediation": "- ADD config.txt /app/",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_DOCKER_4",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Startup Script Leaks",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

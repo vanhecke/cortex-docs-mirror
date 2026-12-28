@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "This rule identifies the OCI Network Security Groups (NSG) security rules that have stateful ingress rules configured. It is recommended that Network Security Groups (NSG) security rules are configured with stateless ingress rules to slow the impact of a denial-of-service (DoS) attack.",
+  "mapped_rule": "",
+  "name": "OCI Network Security Groups (NSG) has stateful security rules misconfiguration detected in code",
+  "path": "iac-security/networking/appsec-oci-21",
+  "provider": "ORACLE",
+  "remediation": "To fix this issue, you should avoid setting the \"stateless\" attribute for ingress security rules to false. The above code is secure because it sets the ingress security rule to stateless which is more secure. resource \"oci_core_network_security_group_security_rule\" \"example\" { ... direction = \"INGRESS\" - stateless = false + stateless = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_21",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Ingress Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

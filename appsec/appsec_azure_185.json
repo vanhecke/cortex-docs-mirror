@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Ensure 'Public Access' is not Enabled for App configuration",
+  "mapped_rule": "",
+  "name": "App Configuration Public Access Enabled misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-185",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_app_configuration Arguments: public_network_access resource \"azurerm_app_configuration\" \"example\" { name = \"example-app-configuration\" location = azurerm_resource_group.example.location resource_group_name = azurerm_resource_group.example.name # ... other configurations ... + public_network_access = \"Disabled\" // Ensure public access is disabled }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_185",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

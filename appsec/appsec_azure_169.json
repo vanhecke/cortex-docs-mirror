@@ -1,0 +1,20 @@
+{
+  "category": "Kubernetes",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Ensure Azure Kubernetes Cluster (AKS) nodes use scale sets",
+  "mapped_rule": "",
+  "name": "Azure Kubernetes Cluster (AKS) Nodes Do Not Use Scale Sets misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-azure-169",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_kubernetes_cluster Arguments: default_node_pool/type resource \"azurerm_kubernetes_cluster\" \"example\" { ... default_node_pool { ... + type = \"AvailabilitySet\" } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_169",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Resource Management",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

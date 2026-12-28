@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "",
+  "impact": "Anonymous visitors with network access to the Jenkins instance has read access to it without being required to authenticate, allowing anonymous attackers to expose information on the instance, such as: • Console outputs of executed jobs. • Job names. • Credentials IDs. • Registered users. • Available nodes.",
+  "mapped_rule": "",
+  "name": "Jenkins provides read access to anonymous visitors",
+  "path": "ci-cd-security/identity-access-management/appsec-cicd-50",
+  "provider": "",
+  "remediation": "Prevent anonymous visitors from having read access on the Jenkins instance. On the Jenkins instance, under Manage Jenkins, browse to Configure Global Security. Under Authorization, uncheck the Allow anonymous read access checkbox.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_50",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

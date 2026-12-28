@@ -1,0 +1,20 @@
+{
+  "category": "Logging",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "It is recommended to have a proper logging process for AWS MWAA environment scheduler in order to track configuration changes conducted manually and programmatically and trace back unapproved changes.",
+  "mapped_rule": "",
+  "name": "AWS MWAA environment has scheduler logs disabled misconfiguration detected in code",
+  "path": "iac-security/logging/appsec-aws-242",
+  "provider": "AWS",
+  "remediation": "resource \"aws_mwaa_environment\" \"pass\" { dag_s3_path = \"dags/\" execution_role_arn = \"aws_iam_role.example.arn\" logging_configuration { dag_processing_logs { enabled = true log_level = \"DEBUG\" } scheduler_logs { enabled = true log_level = \"INFO\" } } name = \"example\" network_configuration { security_group_ids = [\"aws_security_group.example.id\"] subnet_ids = \"aws_subnet.private[*].id\" } source_bucket_arn = \"aws_s3_bucket.example.arn\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_242",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Disabled or missing",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

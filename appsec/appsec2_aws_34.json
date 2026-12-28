@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "As a best practice enable encryption for your AWS SSM Parameter to improve data security without making changes to your business or applications.",
+  "mapped_rule": "22fc52a7-6446-4cf4-b5ac-c1631c52922d",
+  "name": "AWS SSM Parameter is not encrypted misconfiguration detected in code",
+  "path": "iac-security/storage/appsec2-aws-34",
+  "provider": "AWS",
+  "remediation": "resource \"aws_ssm_parameter\" \"aws_ssm_parameter_ok\" { name = \"sample\" * type = \"SecureString\" value = \"test\" description = \"policy test\" tier = \"Standard\" allowed_pattern = \".*\" data_type = \"text\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC2_AWS_34",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

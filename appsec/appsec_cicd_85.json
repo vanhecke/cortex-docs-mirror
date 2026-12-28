@@ -1,0 +1,20 @@
+{
+  "category": "Credential Hygiene",
+  "details": {},
+  "framework": "",
+  "impact": "Secrets exposed in build log files can be used by an attacker that has taken over an account with access to the system in order to move laterally in the organization. Exposed secrets can be caused by not using the relevant feature to protect credentials or by printing credentials in a way that bypasses the feature's ability to detect credentials.",
+  "mapped_rule": "",
+  "name": "Secrets found in console output of a CircleCI pipeline",
+  "path": "ci-cd-security/credential-hygiene/appsec-cicd-85",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_85",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "The Transfer Acceleration feature in Object Storage Service (OSS) enables faster access and transfer of stored objects for global users by leveraging optimized network routes. However, it can result in higher data transfer costs compared to standard transfer rates. If cost control is a priority and accelerated transfer speeds are not required, consider disabling Transfer Acceleration to avoid additional expenses.",
+  "mapped_rule": "",
+  "name": "Alibaba Cloud OSS bucket has transfer Acceleration disabled misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-ali-11",
+  "provider": "ALIBABA_CLOUD",
+  "remediation": "Resource: alicloud_oss_bucket Arguments: transfer_acceleration.enabled To mitigate this issue, ensure the transfer_acceleration.enabled attribute is set to true in the alicloud_oss_bucket resource. Example: resource \"alicloud_oss_bucket\" \"example\" { ... transfer_acceleration { + enabled = true } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_ALI_11",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Redundancy",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

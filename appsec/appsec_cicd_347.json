@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "A Jenkins plugin is in Rejected status in the Cortex-Cloud Supply Chain Tools portal, yet, it is still being used in the Jenkins Instance",
+  "mapped_rule": "",
+  "name": "Jenkins instance is using rejected plugin",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-347",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_347",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Credential Hygiene",
+  "details": {},
+  "framework": "",
+  "impact": "Long-term credentials intended to be used by GitLab CI/CD to authenticate to a cloud provider account are stored on GitLab as variables. This increases the impact of credential theft, since stolen credentials can be used long after a pipeline run is complete.",
+  "mapped_rule": "",
+  "name": "GitLab CI/CD accesses cloud provider using insecure long-term credentials",
+  "path": "ci-cd-security/credential-hygiene/appsec-cicd-78",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_78",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

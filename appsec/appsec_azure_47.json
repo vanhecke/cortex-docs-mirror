@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Azure Database for MariaDB supports connecting your Azure Database for MariaDB server to client applications using Secure Sockets Layer (SSL). Enforcing SSL connections between your database server and your client applications helps protect against 'man in the middle' attacks by encrypting the data stream between the server and your application. This configuration enforces that SSL is always enabled for accessing your database server.",
+  "mapped_rule": "221dd55b-2020-4d55-a8d2-b51a74efaa56",
+  "name": "Azure MariaDB database server with SSL connection disabled misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-47",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_mariadb_server Arguments: ssl_enforcement_enabled resource \"azurerm_mariadb_server\" \"example\" { ... + ssl_enforcement_enabled = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_47",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

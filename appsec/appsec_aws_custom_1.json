@@ -1,0 +1,20 @@
+{
+  "category": "Monitoring",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Many AWS resources support tags. Without tags, it is difficult to organize, manage and track resources. Tags allow you to add metadata to a resource to help identify ownership, perform cost / billing analysis, and to enrich a resource with other valuable information, such as descriptions and environment names. While there are many ways that tags can be used, we recommend you follow a tagging practice. View AWS's recommended tagging best practices here.",
+  "mapped_rule": "",
+  "name": "AWS resources that support tags do not have Tags misconfiguration detected in code",
+  "path": "iac-security/monitoring/appsec-aws-custom-1",
+  "provider": "AWS",
+  "remediation": "The example below shows how to tag a security group in Terraform. The syntax is generally the same for any taggable resource type. resource \"aws_security_group\" \"sg\" { name = \"my-sg\" ... + tags = { + Environment = \"dev\" + Owner = \"apps-team\" + } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_CUSTOM_1",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Tags and metadata",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

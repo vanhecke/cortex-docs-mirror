@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "A public key in Trusted Public Keys has been registered for longer than the customer's configured Key Rotation Reminder Period without being rotated.",
+  "mapped_rule": "",
+  "name": "Key has not been rotated within the required period",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-11",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-11",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Signing Key & Trust Misconfiguration",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

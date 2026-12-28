@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Disabling the admin account for your Azure Container Registry (ACR) can help improve the security of your registry. The admin account has full access to all resources within the registry, and can make any changes to the registry and its contents.",
+  "mapped_rule": "",
+  "name": "Azure CosmosDB does not have Local Authentication disabled misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-azure-140",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_container_registry Arguments: admin_enabled resource \"azurerm_cosmosdb_account\" \"pass\" { name = \"pike-sql\" location = \"uksouth\" resource_group_name = \"pike\" offer_type = \"Standard\" kind = \"GlobalDocumentDB\" local_authentication_disabled = true enable_free_tier = true consistency_policy { consistency_level = \"Session\" max_interval_in_seconds = 5 max_staleness_prefix = 100 }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_140",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Authentication Policies",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

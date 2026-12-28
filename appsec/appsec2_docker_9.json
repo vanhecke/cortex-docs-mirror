@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "DOCKER",
+  "impact": "Using the --nogpgcheck option with the YUM package manager (yum) in Dockerfiles introduces security risks. This flag instructs YUM to bypass GPG signature verification when installing packages. By skipping the GPG signature check, the container could be exposed to tampered or malicious packages. This bypass can result in the inclusion of compromised software or vulnerable versions in the container image, potentially undermining the container's security and the integrity of applications contained within.",
+  "mapped_rule": "",
+  "name": "Dockerfile YUM package manager is configured to skip GPG signature checks misconfiguration detected",
+  "path": "iac-security/compute/appsec2-docker-9",
+  "provider": "OTHER",
+  "remediation": "- RUN yum install -y --nogpgcheck somepackage + RUN yum install -y somepackage",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC2_DOCKER_9",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

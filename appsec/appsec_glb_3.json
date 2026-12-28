@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "In GitLab, administrators can turn on the capability to identify and block secrets in merge requests (MR).",
+  "mapped_rule": "",
+  "name": "Gitlab project defined in Terraform does not prevent secrets misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-glb-3",
+  "provider": "OTHER",
+  "remediation": "Resource: gitlab_project Attribute: prevent_secrets resource \"gitlab_project\" \"example-two\" { ... push_rules { ... + prevent_secrets = true } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GLB_3",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Permissions",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "CloudSearch is a managed search service for your web service. CloudSearch Domains allow you to enforce that requests come over HTTPS, encrypting those requests.",
+  "mapped_rule": "",
+  "name": "AWS Cloudsearch does not use HTTPs misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-220",
+  "provider": "AWS",
+  "remediation": "Terraform resource \"aws_cloudsearch_domain\" \"example\" { ... ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_220",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "A new artifact was pushed to a configured registry without any cosign signature attached. Maps to OWASP CICD-SEC-09 (Improper Artifact Integrity Validation).",
+  "mapped_rule": "",
+  "name": "Unsigned artifact push to registry detected in pipeline",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-5",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-5",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Missing Attestation Enforcement",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

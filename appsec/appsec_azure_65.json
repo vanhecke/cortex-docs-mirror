@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Detailed error messages provide more information about an error that occurs in your app, such as the error code, the line of code where the error occurred, and a description of the error. This information can be very useful for debugging issues with your app and identifying the root cause of the problem.",
+  "mapped_rule": "",
+  "name": "App service disables detailed error messages misconfiguration detected in code",
+  "path": "iac-security/logging/appsec-azure-65",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_app_service Arguments: detailed_error_messages_enabled resource \"azurerm_app_service\" \"example\" { ... + logs { + detailed_error_messages_enabled = true + } ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_65",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

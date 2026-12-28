@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "It's essential to restrict this level of access because providing root or admin rights can lead to misuse, intentional or accidental damage, or severe security breaches. These privileges allow users to perform actions on the platform that could modify or extract sensitive data, change configuration settings, or install unauthorized apps, among other things. Root access should only be given to trusted administrators who need such privileges to manage and secure systems.",
+  "mapped_rule": "a701f33c-1c37-45d3-a5a2-4ef4126c618a",
+  "name": "AWS SageMaker notebook instance with root access enabled misconfiguration detected in code",
+  "path": "iac-security/ai-and-machine-learning/appsec-aws-307",
+  "provider": "AWS",
+  "remediation": "Resource: aws_sagemaker_notebook_instance Arguments: root_access To fix the issue, you need to make sure the root_access attribute should set to Disabled. resource \"aws_sagemaker_notebook_instance\" \"secure_instance\" { name = \"secure_instance\" role_arn = aws_iam_role.role.arn instance_type = \"ml.t3.xlarge\" + root_access = Disabled }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_307",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Default Credentials Or Auth",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

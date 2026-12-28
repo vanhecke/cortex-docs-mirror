@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "By allowing all ingress traffic on all ports, AWS security group permits unrestricted internet access. Make sure that ports are defined properly",
+  "mapped_rule": "",
+  "name": "AWS Security Group allows all traffic on all ports misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-277",
+  "provider": "AWS",
+  "remediation": "resource \"aws_security_group\" \"example\" { name = \"allow-all-ingress\" ingress { cidr_blocks = [\"0.0.0.0/0\"] - from_port = -1 - to_port = -1 + from_port = 443 + to_port = 443 protocol = \"tcp\" } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_277",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Ingress Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

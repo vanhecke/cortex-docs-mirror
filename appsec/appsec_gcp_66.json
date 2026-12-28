@@ -1,0 +1,20 @@
+{
+  "category": "Kubernetes",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Binary Authorization helps to protect supply-chain security by only allowing images with verifiable cryptographically signed metadata into the cluster. Binary Authorization provides software supply-chain security for images that you deploy to GKE from Google Container Registry (GCR) or another container image registry. Binary Authorization requires images to be signed by trusted authorities during the development process. These signatures are then validated at deployment time. By enforcing validation, you can gain tighter control over your container environment by ensuring only verified images are integrated into the build-and-release process.",
+  "mapped_rule": "7073068c-5abc-454a-b176-2ef92f09dff0",
+  "name": "GCP Kubernetes Engine Clusters have binary authorization disabled misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-gcp-66",
+  "provider": "GCP",
+  "remediation": "Resource: google_container_cluster Arguments: enable_binary_authorization resource \"google_container_cluster\" \"success\" { name = var.name location = var.location initial_node_count = 1 project = data.google_project.project.name + enable_binary_authorization = true \", }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_66",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Native Security Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

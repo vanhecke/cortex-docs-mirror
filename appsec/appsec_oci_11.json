@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule identifies Oracle Cloud Infrastructure(OCI) accounts that do not have a lowercase character in the password policy for local (non-federated) users. As a security best practice, configure a strong password policy for secure access to the OCI console.",
+  "mapped_rule": "",
+  "name": "OCI IAM password policy for local (non-federated) users does not have a lowercase character misconfi",
+  "path": "iac-security/iam/appsec-oci-11",
+  "provider": "ORACLE",
+  "remediation": "Resource: oci_identity_authentication_policy Arguments: password_policy.is_lowercase_characters_required resource \"oci_identity_authentication_policy\" \"pass\" { ... password_policy { is_lowercase_characters_required = true ... } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_11",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Authentication Policies",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

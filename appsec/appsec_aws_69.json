@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "This rule identifies the AWS MQ brokers which are publicly accessible. It is advisable to use MQ brokers privately only from within your AWS Virtual Private Cloud (VPC). Ensure that the AWS MQ brokers provisioned in your AWS account are not publicly accessible from the Internet to avoid sensitive data exposure and minimize security risks.",
+  "mapped_rule": "ac5e8046-6e9f-4eba-8132-9a6500fd760e",
+  "name": "AWS MQ is publicly accessible misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-69",
+  "provider": "AWS",
+  "remediation": "To fix this issue, ensure that the publicly_accessible property in the aws_mq_broker resource is set to false. Example: Resources: MyMQBroker: Type: AWS::AmazonMQ::Broker Properties: ... PubliclyAccessible: false ... [source,go] resource \"aws_mq_broker\" \"example\" { ... publicly_accessible = false ... } CloudFormation To fix this issue, ensure that the PubliclyAccessible property in the AWS::AmazonMQ::Broker resource is set to false. Example:",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_69",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Database Endpoints",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "DOCKER",
+  "impact": "When possible, it is recommended to pin the version for the base image in your Dockerfiles. There are a number of potential issues that may be caused when using the latest tag. Since latest is the default tag when a tag is not specified, it does not automatically refer to the latest version of the image. This can lead to the use of outdated images and in the case of production deployments, using a dynamic version can cause unexpected behavior and difficulty in determining which version is being currently used. It is best practice to be specific as possible about what is running to make operations predictable and reliable",
+  "mapped_rule": "",
+  "name": "Base image uses a latest version tag misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-docker-7",
+  "provider": "OTHER",
+  "remediation": "- FROM alpine:latest",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_DOCKER_7",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

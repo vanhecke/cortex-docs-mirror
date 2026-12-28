@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "This rule examines the resource aws_rds_cluster to check that encryption is set up. The property storage_encrypted is examined.",
+  "mapped_rule": "",
+  "name": "Not all data stored in Aurora is securely encrypted at rest misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-96",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::RDS::DBCluster Arguments: Properties.StorageEncrypted Resources: Aurora: Type: 'AWS::RDS::DBCluster' Properties: ... Engine: 'aurora' + StorageEncrypted: true ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_96",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

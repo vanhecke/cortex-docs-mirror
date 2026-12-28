@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "Executables are downloaded and executed during a pipeline run without being validated for integrity, a check which verifies the executable's content. An attacker who compromises the executable can execute code in the pipeline that can exfiltrate credentials or affect the build process in order to ship malicious code or artifacts to production.",
+  "mapped_rule": "",
+  "name": "Missing integrity check for downloaded executable in pipeline",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-cicd-106",
+  "provider": "",
+  "remediation": "Follow the vendor’s instructions on how to validate the signature of the downloaded executable. For Codecov see https://docs.codecov.com/docs/codecov-uploader#integrity-checking-the-uploader.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_106",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

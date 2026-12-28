@@ -1,0 +1,20 @@
+{
+  "category": "Licenses",
+  "details": {},
+  "framework": "SCA",
+  "impact": "This policy identifies software packages distributed under weak copyleft licenses. Weak copyleft licenses permit combining code with other licenses, including proprietary licenses, without mandating the entire derivative work to be released under the same copyleft license. Please contact the legal team for further investigation.",
+  "mapped_rule": "",
+  "name": "Weak copyleft license found in code",
+  "path": "license-compliance/appsec-lic-3",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_LIC_3",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

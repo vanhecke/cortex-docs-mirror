@@ -1,0 +1,20 @@
+{
+  "category": "Dependency Chains",
+  "details": {},
+  "framework": "",
+  "impact": "Downloading packages using HTTP instead of HTTPS can make them vulnerable to man-in-the-middle attacks, which could potentially allow malicious code to be injected into the packages and executed on the CI or developer's endpoints. This could also expose internal packages to tampering. The dependency's download URL can be found in the package-lock.json file.",
+  "mapped_rule": "",
+  "name": "Unencrypted channel used in BitBucket repository to download dependencies from NPM registry",
+  "path": "ci-cd-security/dependency-chains/appsec-cicd-167",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_167",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

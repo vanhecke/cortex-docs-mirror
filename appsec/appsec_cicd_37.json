@@ -1,0 +1,20 @@
+{
+  "category": "Data Protection",
+  "details": {},
+  "framework": "",
+  "impact": "SSL Verification is disabled for a repository webhook, which instructs Bitbucket to not verify the identity of the remote server. The lack of verification enables attackers to perform a Man In The Middle attack, and to expose the transmitted data.",
+  "mapped_rule": "",
+  "name": "BitBucket repository webhook SSL verification is disabled",
+  "path": "ci-cd-security/data-protection/appsec-cicd-37",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_37",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

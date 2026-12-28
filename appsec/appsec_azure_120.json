@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "WAF is a security feature that provides protection for web applications by inspecting incoming traffic and blocking malicious requests before they reach the application. When WAF is enabled on an Azure application gateway, it analyzes incoming traffic to the gateway and blocks requests that are determined to be malicious based on a set of rules. This can help to protect your application from a variety of threats, such as SQL injection attacks, cross-site scripting (XSS) attacks, and other types of attacks.",
+  "mapped_rule": "",
+  "name": "Azure application gateway does not have WAF enabled misconfiguration detected in code",
+  "path": "iac-security/networking/appsec-azure-120",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_application_gateway Arguments: waf_configuration.enabled resource \"azurerm_application_gateway\" \"network\" { ... + waf_configuration { + enabled = true } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_120",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Ingress Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

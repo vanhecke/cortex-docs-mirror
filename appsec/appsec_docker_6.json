@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "DOCKER",
+  "impact": "The LABEL instruction is much more flexible and recommended to replace the MAINTAINER (deprecated) instruction in a Dockerfile.",
+  "mapped_rule": "",
+  "name": "LABEL maintainer is used instead of MAINTAINER (deprecated) misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-docker-6",
+  "provider": "OTHER",
+  "remediation": "FROM base - MAINTAINER bad",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_DOCKER_6",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

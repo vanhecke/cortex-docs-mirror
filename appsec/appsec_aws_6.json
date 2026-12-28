@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "The AWS Elasticsearch Service allows you to host sensitive workloads with node-to-node encryption using Transport Layer Security (TLS) for all communications between instances in a cluster. Node-to-node encryption ensures that any data sent to the Amazon Elasticsearch Service domain over HTTPS remains encrypted in-flight while it is being distributed and replicated between the nodes.",
+  "mapped_rule": "",
+  "name": "AWS Elasticsearch does not have node-to-node encryption enabled misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-6",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::Elasticsearch::Domain Argument: Properties.NodeToNodeEncryptionOptions.Enabled { \"Resources: ElasticsearchDomain: Type: AWS::Elasticsearch::Domain Properties: ... NodeToNodeEncryptionOptions: + Enabled: True\", }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_6",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

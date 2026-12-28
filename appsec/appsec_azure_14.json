@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Azure Web Apps by default allows sites to run under both HTTP and HTTPS, and can be accessed by anyone using non-secure HTTP links. Non-secure HTTP requests can be restricted and all HTTP requests redirected to the secure HTTPS port. We recommend you enforce HTTPS-only traffic to increase security. This will redirect all non-secure HTTP requests to HTTPS ports. HTTPS uses the SSL/TLS protocol to provide a secure connection, which is both encrypted and authenticated.",
+  "mapped_rule": "c6c62207-dbf7-45a1-b809-e1c896eb28fb",
+  "name": "Azure App Service Web app doesn't redirect HTTP to HTTPS misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-14",
+  "provider": "AZURE",
+  "remediation": "Resource*: azurerm_app_service Argument: https_only resource \"azurerm_app_service\" \"example\" { ... + https_only = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_14",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

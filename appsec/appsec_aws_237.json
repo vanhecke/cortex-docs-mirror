@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "It is recommended to enable create_before_destroy argument inside the resource lifecycle configuration block to avoid a possible outage when the API Gateway needs to be recreated during an update.",
+  "mapped_rule": "",
+  "name": "Ensure AWS API gateway enables Create before Destroy misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-aws-237",
+  "provider": "AWS",
+  "remediation": "resource \"aws_api_gateway_rest_api\" \"example\" { name = \"example\" + lifecycle { + create_before_destroy = true + } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_237",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

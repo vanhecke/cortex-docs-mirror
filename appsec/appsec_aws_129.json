@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "It is generally a good security practice to ensure that the respective logs of your Amazon RDS instances are enabled, as this can help you to monitor and track activity on your RDS instances. Logging can provide valuable information about the activity on your RDS instances, including details about connections, queries, and other types of events.",
+  "mapped_rule": "",
+  "name": "Respective logs of Amazon RDS are disabled misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-129",
+  "provider": "AWS",
+  "remediation": "Resource: aws_db_instance Arguments: enabled_cloudwatch_logs_exports resource \"aws_db_instance\" \"mysql\" { allocated_storage = 5 ... + enabled_cloudwatch_logs_exports = [\"general\", \"error\", \"slowquery\"] }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_129",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unused",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

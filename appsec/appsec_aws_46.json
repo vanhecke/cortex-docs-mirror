@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "User Data is a metadata field of an EC2 instance that allows custom code to run after the instance is launched. It contains code exposed to any entity which has the most basic access to EC2, even read-only configurations. This code is not encrypted. Removing secrets from easily-accessed unencrypted places reduces the risk of passwords, private keys and more from being exposed to third parties.",
+  "mapped_rule": "",
+  "name": "EC2 user data exposes secrets misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-46",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::EC2::Instance Argument: Properties.UserData Resources: Instance: Type: AWS::EC2::Instance Properties: ... - UserData: \"...\"",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_46",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

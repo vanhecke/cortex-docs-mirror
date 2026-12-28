@@ -1,0 +1,20 @@
+{
+  "category": "Kubernetes",
+  "details": {},
+  "framework": "Helm, Kubernetes, Kustomize, Terraform, Terraform Plan",
+  "impact": "Namespaces provide isolation for running processes and limit access to system resources, without the running process agnostic to its limitations. To limit an attacker's options to escalate privileges from within a container, we recommend you configure containers to refrain from sharing the host process ID namespace.",
+  "mapped_rule": "",
+  "name": "Containers share host process ID namespace misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-k8s-17",
+  "provider": "OTHER",
+  "remediation": "Resource: Pod / Deployment / DaemonSet / StatefulSet / ReplicaSet / ReplicationController / Job / CronJob Arguments: hostPID (Optional) If true, the Pod uses the host's PID namespace. Default to false. apiVersion: v1 kind: Pod metadata: name: <name> spec: - hostPID: true",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_K8S_17",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Access Control",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

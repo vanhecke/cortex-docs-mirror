@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "Auto-merge logic in pipelines is usually executed when conditions that check for minor changes in the code are met. These conditions may contain flaws, allowing attackers with \"write\" access to take advantage of them in order to bypass pull request reviews and to merge malicious code to protected branches.",
+  "mapped_rule": "",
+  "name": "Auto-merge configured in pipeline",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-cicd-118",
+  "provider": "",
+  "remediation": "We recommend removing auto-merge logic from pipelines.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_118",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

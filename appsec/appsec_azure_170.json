@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "For production-grade Azure Kubernetes Service (AKS) deployments, it's recommended to use the Paid SKU to enable an Uptime SLA for the control plane components. The Uptime SLA ensures availability and redundancy for your AKS cluster, making it more resilient to outages. This rule checks to make sure that AKS clusters are configured to use the \"Standard\" SKU tier, which includes the Uptime SLA.",
+  "mapped_rule": "",
+  "name": "AKS Doesn't Use the Paid SKU for its SLA misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-azure-170",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_kubernetes_cluster Arguments: sku_tier resource \"azurerm_kubernetes_cluster\" \"example\" { name = \"example-aks1\" location = azurerm_resource_group.example.location resource_group_name = azurerm_resource_group.example.name + sku_tier = \"Standard\" default_node_pool { name = \"default\" node_count = 1 vm_size = \"Standard_D2_v2\" } identity { type = \"SystemAssigned\" } tags = { Environment = \"production\" } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_170",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Ingress Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

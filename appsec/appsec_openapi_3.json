@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "OpenAPI",
+  "impact": "Sending credentials over HTTP in cleartext exposes API calls to attacks including man-in-the-middle attacks. Ensure that you are using an encrypted channel for sending credentials.",
+  "mapped_rule": "",
+  "name": "Cleartext credentials over unencrypted channel should not be accepted for the operation misconfigura",
+  "path": "iac-security/public-exposure/appsec-openapi-3",
+  "provider": "OTHER",
+  "remediation": "OpenAPI Ensure that you aren’t using the unencryptedScheme. For example: components: securitySchemes: - unencryptedScheme: - type: http - scheme: basic paths: \"/\": get: security: - - unencryptedScheme: []",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OPENAPI_3",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

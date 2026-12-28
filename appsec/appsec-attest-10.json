@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "An image was signed with a key whose Trusted Public Keys entry is marked expired. New verifications against this signing key will fail.",
+  "mapped_rule": "",
+  "name": "Expired signing key found",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-10",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-10",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Signing Key & Trust Misconfiguration",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "IAM authentication uses AWS Identity and Access Management (IAM) to authenticate users and applications that connect to your RDS database. This can be more secure than traditional password-based authentication, as it allows you to use IAM policies and multi-factor authentication to control access to your database.",
+  "mapped_rule": "",
+  "name": "RDS database does not have IAM authentication enabled misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-161",
+  "provider": "AWS",
+  "remediation": "Resource: \"AWS::RDS::DBInstance Arguments: Properties.EnableIAMDatabaseAuthentication Resources: DB: Type: 'AWS::RDS::DBInstance' Properties: Engine: 'mysql' # or 'postgres' ... + EnableIAMDatabaseAuthentication: true",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_161",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Authentication Policies",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

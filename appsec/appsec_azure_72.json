@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Remote debugging allows you to remotely connect to a running app and debug it from a different location. While this can be useful for developers who need to troubleshoot issues with their app, it also introduces a potential security risk because it allows someone to remotely access your app and potentially modify its code or behavior. If remote debugging is enabled for your app services, it could potentially be exploited by an attacker to gain unauthorized access to your app and potentially compromise it. This could result in data loss, financial damage, or other negative consequences.",
+  "mapped_rule": "1feba014-ed3b-46ed-8a7c-4c03ec1469b7",
+  "name": "Azure App Services Remote debugging is enabled misconfiguration detected in code",
+  "path": "iac-security/networking/appsec-azure-72",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_app_service Arguments: remote_debugging_enabled resource \"azurerm_app_service\" \"example\" { ... + remote_debugging_enabled = false }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_72",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

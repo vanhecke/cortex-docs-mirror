@@ -1,0 +1,20 @@
+{
+  "category": "Kubernetes",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Stackdriver is the default logging solution for clusters deployed on GKE. Stackdriver logging is deployed to a new cluster by default, explicitly set to opt-out. Stackdriver logging collects only the container's standard output and standard error streams. To ingest logs, Stackdriver logging agent must be deployed to each node in the cluster. Stackdriver provides a single-pane-of-glass view of metrics, logs, and traces through Kubernetes Engine clusters and workloads. We recommend you use Stackdriver logging as a unified data logging solution for GKE workloads unless additional observability tooling is already in place.",
+  "mapped_rule": "8a072630-8e86-45eb-98cf-c4c234a1cccc",
+  "name": "GCP Kubernetes Engine Clusters have Cloud Logging disabled misconfiguration detected in code",
+  "path": "iac-security/logging/appsec-gcp-1",
+  "provider": "GCP",
+  "remediation": "resource \"google_container_cluster\" \"primary\" { name = \"my-gke-cluster\" location = \"us-central1\" remove_default_node_pool = true initial_node_count = 1 logging_service = \"logging.googleapis.com/kubernetes\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_1",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Logging And Monitoring",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

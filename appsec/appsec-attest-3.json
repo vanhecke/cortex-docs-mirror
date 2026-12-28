@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "The cortex-cli attest verify command run in the pipeline (pre-deploy gate) detected an artifact signed by a signing key NOT in the customer's Trusted Public Keys. Deployment should not proceed.",
+  "mapped_rule": "",
+  "name": "Image signature verification failed due to untrusted public key in pipeline",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-3",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-3",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Signing Key & Trust Misconfiguration",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

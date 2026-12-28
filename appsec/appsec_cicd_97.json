@@ -1,0 +1,20 @@
+{
+  "category": "Supply Chain",
+  "details": {},
+  "framework": "",
+  "impact": "A GitHub App with 'write' permissions to an organization that has not performed any actions requiring 'write' permissions for more than 30 days may not require these permissions. This poses a threat, as attackers who gain control of the GitHub App can potentially access the organization and its repositories, thereby enlarging the surface of the attack.",
+  "mapped_rule": "",
+  "name": "Excessive GitHub App permissions",
+  "path": "ci-cd-security/third-party-services/appsec-cicd-97",
+  "provider": "",
+  "remediation": "If the GitHub App is not in use, delete the app from the organization. If the app is in use, but is not using its granted write permissions, consider asking the app creator to reduce the requested permissions to read. 📌 NOTE\\ App creators, not organization admins, control the level of permission granted to GitHub Apps.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_97",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This policy identifies Azure CDN Endpoint Custom domains which has not configured with HTTPS. Enabling HTTPS would allow sensitive data to be delivered securely via TLS/SSL encryption when it is sent across the internet. It is recommended to enable HTTPS in Azure CDN Endpoint Custom domains which will provide additional security and protects your web applications from attacks.",
+  "mapped_rule": "037748a3-155b-4fca-b286-5fa6a4f07dc9",
+  "name": "Azure CDN Endpoint Custom domains is not configured with HTTPS misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-198",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_cdn_endpoint Arguments: is_https_allowed resource \"azurerm_cdn_endpoint\" \"example\" { name = \"example-cdn-endpoint\" # ... other configurations ... + is_https_allowed = true # ... other configurations ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_198",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

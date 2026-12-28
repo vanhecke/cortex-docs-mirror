@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule identifies AWS RDS DB (Relational Database Service Database) cluster snapshots which are not encrypted. It is highly recommended to implement encryption at rest when you are working with production data that have sensitive information, to protect from unauthorized access.",
+  "mapped_rule": "",
+  "name": "Session Manager data is not encrypted in transit misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-112",
+  "provider": "AWS",
+  "remediation": "Resource: aws_ssm_document Arguments: kmsKeyId resource \"aws_ssm_document\" \"enabled\" { name = \"SSM-SessionManagerRunShell\" document_type = \"Session\" content = <<DOC { ... \"inputs\": { ... \"s3EncryptionEnabled\": true, + \"kmsKeyId\": \"${var.kms_key_id}\", \"runAsEnabled\": false, ... } } } DOC }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_112",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

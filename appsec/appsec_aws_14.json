@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Password policies are used to enforce the creation and use of password complexity. Your IAM password policy should be set for passwords to require the inclusion of different character types. The password policy should enforce passwords contain at least one symbol, this increases security, especially from a brute force attack.",
+  "mapped_rule": "fd4dae57-509e-4374-96d3-e136821fc3f3",
+  "name": "AWS IAM password policy does not have a symbol misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-14",
+  "provider": "AWS",
+  "remediation": "resource \"aws_iam_account_password_policy\" \"strict\" { ... + require_symbols = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_14",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Authentication Policies",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Supply Chain",
+  "details": {},
+  "framework": "",
+  "impact": "Allowing all GitHub Actions to be used in all repositories across the organization regardless of their author, exposes the organization to the risk of a malicious actor taking control over an action's repository. A hijacked action in use in your pipeline can potentially execute malicious code which can reach the production environment.",
+  "mapped_rule": "",
+  "name": "Unrestricted usage of GitHub Actions allowed across the organization",
+  "path": "ci-cd-security/third-party-services/appsec-cicd-130",
+  "provider": "",
+  "remediation": "Enforce policies to control how organization repositories can use GitHub Actions: Navigate to organization Settings > Actions > General tab. If only using actions defined in repositories within the enterprise, select the Allow enterprise actions and reusable workflows policy setting. If this policy is too restrictive, consider allowing specific actions, allowing actions created by GitHub and/or allowing actions by Marketplace verified creators. Prisma Cloud recommends configuring permissions at the highest level possible, that is Enterprise, if your license supports it. If Enterprise is not available, configure permissions at the organization level, as all child entities will by default inherit the parent permissions. For more information refer to: https://docs.github.com/en/organizations/managing-organization-settings/disabling-or-limiting-github-actions-for-your-organization.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_130",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

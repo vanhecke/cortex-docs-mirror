@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Deleting a key vault without soft delete enabled permanently deletes all secrets, keys, and certificates stored in the key vault. Accidental deletion of a key vault can lead to permanent data loss. Soft delete allows you to recover an accidentally deleted key vault for a configurable retention period.",
+  "mapped_rule": "",
+  "name": "Key vault does not enable soft-delete misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-azure-111",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_key_vault Arguments: soft_delete_retention_days - (Optional) The number of days that items should be retained for once soft-deleted. This value can be between 7 and 90 (the default) days. resource \"azurerm_key_vault\" \"example\" { ... + soft_delete_retention_days = 7 }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_111",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Backups",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

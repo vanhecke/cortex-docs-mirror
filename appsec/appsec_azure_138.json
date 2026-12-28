@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Disabling anonymous image pulling for your Azure Container Registry (ACR) can help improve the security of your registry. When anonymous image pulling is enabled, anyone can pull images from your registry without needing to authenticate or have authorization.",
+  "mapped_rule": "",
+  "name": "Azure ACR enables anonymous image pulling misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-azure-138",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_container_registry Arguments: anonymous_pull_enabled resource \"azurerm_container_registry\" \"ckv_unittest_pass_1\" { name = \"containerRegistry1\" resource_group_name = azurerm_resource_group.rg.name location = azurerm_resource_group.rg.location sku = \"Premium\" anonymous_pull_enabled = false }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_138",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Overly Permissive",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

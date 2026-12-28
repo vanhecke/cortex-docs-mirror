@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "Ensure that Cloud KMS Key Rings are not anonymously or publicly accessible",
+  "mapped_rule": "",
+  "name": "GCP Cloud KMS Key Rings are anonymously or publicly accessible misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec2-gcp-8",
+  "provider": "GCP",
+  "remediation": "Resource: google_kms_key_ring_iam_member Field: member Resource: google_kms_key_ring_iam_binding Field: members { \" //Option 1 resource \"google_kms_key_ring_iam_member\" \"member\" { key_ring_id = google_kms_key_ring.default.id role = \"roles/cloudkms.cryptoKeyEncrypter\" - member = \"allUsers\" - member = \"allAuthenticatedUsers\" } //Option 2 resource \"google_kms_key_ring_iam_binding\" \"binding\" { key_ring_id = google_kms_key_ring.default.id role = \"roles/cloudkms.cryptoKeyEncrypter\" members = [ - \"allUsers\", - \"allAuthenticatedUsers\" ] } \", }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC2_GCP_8",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "DOCKER",
+  "impact": "Containers should be kept as lightweight and secure as possible. Installing and enabling sudo can potentially make the container more vulnerable. By default, Docker containers run as the root user, which means that sudo is not needed. Running applications within the container as a non-root user, without sudo, limits the potential damage if the application is compromised. Additionally, installing sudo increases the size of your container image. It might seem like a small addition, but for the sake of efficiency, best practices advise keeping container images as small as possible.",
+  "mapped_rule": "",
+  "name": "Dockerfile contains the use of 'sudo' misconfiguration detected in code",
+  "path": "iac-security/compute/appsec2-docker-1",
+  "provider": "OTHER",
+  "remediation": "Since containers run commands as the root user by default, we don't need sudo to fetch the application or change its permissions. FROM ubuntu:20.04 RUN apt-get update && apt-get install -y sudo curl - RUN sudo curl -o /usr/local/bin/myapp https://example.com/myapp && \\ - sudo chmod +x /usr/local/bin/myapp + RUN curl -o /tmp/myapp https://example.com/myapp && \\ + chmod +x /tmp/myapp && \\ + mv /tmp/myapp /usr/local/bin/ CMD [\"/usr/local/bin/myapp\"]",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC2_DOCKER_1",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Default Credentials Or Auth",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "An image was signed with a public key that was previously in the Trusted Public Keys list but has since been removed. This typically indicates a key compromise response, employee offboarding, or deprecated build system.",
+  "mapped_rule": "",
+  "name": "Image signed by a recently removed trusted public key found",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-9",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-9",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "Signing Key & Trust Misconfiguration",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

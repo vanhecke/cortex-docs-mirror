@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "By ensuring that your Azure Event Grid domain is not public, you can help protect your data from unauthorized access or tampering. Public Azure Event Grid domains are accessible over the internet, which can make them vulnerable to external threats such as hackers or malware. By making it private, you can help ensure that only authorized users can access the data.",
+  "mapped_rule": "",
+  "name": "Azure Event Grid domain public network access is enabled misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-106",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_eventgrid_domain Arguments: public_network_access_enabled resource \"azurerm_eventgrid_domain\" \"example\" { ... + public_network_access_enabled = false }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_106",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

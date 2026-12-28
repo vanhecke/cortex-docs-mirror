@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Use encryption at host to get end-to-end encryption for your virtual machine and virtual machine scale set data. Encryption at host enables encryption at rest for your temporary disk and OS/data disk caches. Temporary and ephemeral OS disks are encrypted with platform-managed keys when encryption at host is enabled. OS/data disk caches are encrypted at rest with either customer-managed or platform-managed key, depending on the encryption type selected on the disk.",
+  "mapped_rule": "",
+  "name": "Virtual machine scale sets do not have encryption at host enabled misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-azure-97",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_windows_virtual_machine_scale_set Arguments: encryption_at_host_enabled resource \"azurerm_windows_virtual_machine_scale_set\" \"example\" { ... + encryption_at_host_enabled = true ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_97",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "An existing image in the customer's registry has no signature attached. Covers legacy images and images that bypassed the CI/CD signing pipeline.",
+  "mapped_rule": "",
+  "name": "Unsigned image detected in registry",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-7",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-7",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Missing Attestation Enforcement",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

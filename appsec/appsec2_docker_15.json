@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "DOCKER",
+  "impact": "Using the command yum-config-manager --save --setopt=sslverify=false in Dockerfiles is insecure. This command configures YUM (Yellowdog Updater Modified) to bypass SSL certificate verification when interacting with repositories. Disabling SSL verification for YUM can put the container and its underlying applications at risk of man-in-the-middle (MitM) attacks. In such scenarios, unauthorized individuals can intercept, modify, or listen in on the traffic between the YUM package manager and the repository servers. This can lead to the installation of malicious or compromised packages, introducing vulnerabilities into the Docker image.",
+  "mapped_rule": "",
+  "name": "Dockerfile sets YUM configuration to disable SSL verification misconfiguration detected in code",
+  "path": "iac-security/compute/appsec2-docker-15",
+  "provider": "OTHER",
+  "remediation": "- RUN yum-config-manager --save --setopt=sslverify=false + RUN yum-config-manager --save --setopt=sslverify=true",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC2_DOCKER_15",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "This rule ensures that Alibaba Cloud API Gateway APIs are configured to only accept HTTPS traffic. HTTPS ensures that communications between the clients and the API Gateway are securely encrypted, protecting against potential eavesdropping and man-in-the-middle attacks. Failing to enforce HTTPS can result in sensitive data being transmitted over unsecure connections, making it vulnerable to interception and tampering.",
+  "mapped_rule": "",
+  "name": "Alibaba Cloud API Gateway API Protocol does not use HTTPS misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-ali-21",
+  "provider": "ALIBABA_CLOUD",
+  "remediation": "Resource: alicloud_api_gateway_api Attribute: request_config.protocol To mitigate this issue, ensure that the protocol attribute in the request_config block of the alicloud_api_gateway_api resource is set to HTTPS. Example: resource \"alicloud_api_gateway_api\" \"example\" { ... request_config { ... + protocol = \"HTTPS\" } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_ALI_21",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

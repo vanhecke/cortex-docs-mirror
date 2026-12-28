@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "A potential security problem using SSH over the Internet is that attackers can use various brute force techniques to gain access to Azure Virtual Machines. Once the attackers gain access, they can use a virtual machine as a launch point for compromising other machines on the Azure Virtual Network. The attackers could also access and attack networked devices outside of Azure. We recommend you disable SSH access over the internet to Network Security Groups.",
+  "mapped_rule": "3beed53c-3f2d-47b6-bb6f-95da39ff0f26",
+  "name": "Azure Network Security Group allows all traffic on SSH port 22 misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-10",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_network_security_rule Arguments: access + protocol + destination_port_range + source_address_prefix resource \"azurerm_network_security_rule\" \"example\" { - access = \"Allow\" - protocol = \"TCP\" - destination_port_range = [\"22\" / <port range including 22>]] - source_address_prefix = \"*\" / \"0.0.0.0\" / \"<nw>/0\" / \"/0\" / \"internet\" / \"any\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_10",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Sensitive Ports",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

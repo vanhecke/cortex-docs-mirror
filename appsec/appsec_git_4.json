@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "In the GitHub Terraform provider, there is an optional field to include a plaintext string of the secret. If this is checked into code, it will expose the secret.",
+  "mapped_rule": "",
+  "name": "GitHub Actions Environment Secrets defined in Terraform are not encrypted misconfiguration detected",
+  "path": "iac-security/storage/appsec-git-4",
+  "provider": "OTHER",
+  "remediation": "Resource: github_actions_environment_secret, github_actions_organization_secret, github_actions_secret Attribute: plaintext_value resource \"github_actions_environment_secret\" \"test_secret\" { ... - plaintext_value = \"example%value\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GIT_4",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

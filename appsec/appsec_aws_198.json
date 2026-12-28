@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "By ensuring that AWS RDS security groups are defined, you can help protect your instances from unauthorized access and ensure that only authorized traffic is allowed to reach your instances. This can help prevent data breaches and other security incidents, and can also help ensure that your instances are not overwhelmed by unwanted traffic.",
+  "mapped_rule": "",
+  "name": "AWS RDS security groups are not defined misconfiguration detected in code",
+  "path": "iac-security/networking/appsec-aws-198",
+  "provider": "AWS",
+  "remediation": "resource \"aws_db_security_group\" \"exists\" { name = \"rds_sg\" ingress { cidr = \"10.0.0.0/24\" } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_198",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Ingress Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

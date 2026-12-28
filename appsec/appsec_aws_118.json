@@ -1,0 +1,20 @@
+{
+  "category": "Monitoring",
+  "details": {},
+  "framework": "CloudFormation, Terraform, Terraform Plan",
+  "impact": "This rule ensures that enhanced monitoring is enabled for Amazon RDS instances. Enhanced monitoring provides detailed metrics in real-time for the operating system that your DB instance runs on, which helps in identifying and diagnosing performance issues. This rule checks whether the MonitoringInterval property is set to a valid value for enabling enhanced monitoring.",
+  "mapped_rule": "",
+  "name": "AWS Amazon RDS instances Enhanced Monitoring is disabled misconfiguration detected in code",
+  "path": "iac-security/monitoring/appsec-aws-118",
+  "provider": "AWS",
+  "remediation": "To fix this issue, ensure that the MonitoringInterval property in the AWS::RDS::DBInstance resource is set to a valid value (1, 5, 10, 15, 30, or 60 seconds). Example: Resources: MyRDSInstance: Type: AWS::RDS::DBInstance Properties: DBInstanceIdentifier: example-instance + MonitoringInterval: 60 ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_118",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Performance Monitoring",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

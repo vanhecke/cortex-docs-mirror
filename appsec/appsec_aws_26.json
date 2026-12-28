@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Amazon SNS is a publishers and subscribers messaging service. When you publish messages to encrypted topics, customer master keys (CMK), powered by AWS KMS, can be used to encrypt your messages. If you operate in a regulated market, such as HIPAA for healthcare, PCI DSS for finance, or FedRAMP for government, you need to ensure sensitive data messages passed in this service are encrypted at rest.",
+  "mapped_rule": "",
+  "name": "AWS SNS topic has SSE disabled misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-26",
+  "provider": "AWS",
+  "remediation": "Type: AWS::SNS::Topic Properties: ... + KmsMasterKeyId: \"kms_id\"",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_26",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

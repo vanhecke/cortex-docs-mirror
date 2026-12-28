@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Enabling point-in-time recovery (PITR) for Amazon DynamoDB global tables can help to protect against data loss due to accidental write or delete operations, or due to data corruption. With PITR enabled, you can restore a global table to any point in time within the specified recovery window (typically up to 35 days). This can be helpful if you need to undo unintended changes or recover from data corruption.",
+  "mapped_rule": "",
+  "name": "Dynamodb point in time recovery is not enabled for global tables misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-165",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::DynamoDB::GlobalTable Arguments: Properties.DistributionConfig.Logging/Bucket Resources: MyCloudFrontDistribution: Type: AWS::DynamoDB::GlobalTable Properties: ... Replicas: + - PointInTimeRecoverySpecification: + - PointInTimeRecoveryEnabled",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_165",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Backups",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "An MCP Server configured in a developer's IDE has not received updates or security patches for more than 180 days. Unmaintained software is vulnerable to known exploits and may contain unpatched CVEs.",
+  "mapped_rule": "",
+  "name": "Unmaintained MCP Server is detected in IDE",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-373",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_373",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

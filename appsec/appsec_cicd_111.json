@@ -1,0 +1,20 @@
+{
+  "category": "Data Protection",
+  "details": {},
+  "framework": "",
+  "impact": "Pipeline commands transmitting data over an unencrypted layer such as HTTP allow attackers to perform a man-in-the-middle attack to intercept, tamper with and/or steal information, to possibly run code in the build system and to reach the production environment.",
+  "mapped_rule": "",
+  "name": "GitHub Actions pipeline commands transmit data over an unencrypted channel",
+  "path": "ci-cd-security/data-protection/appsec-cicd-111",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_111",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

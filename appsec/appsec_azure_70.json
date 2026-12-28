@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "By ensuring that function apps are only accessible over HTTPS, you can help to protect the data transmitted to and from your app from being accessed or modified by unauthorized parties. This can help to improve the security of your app and protect it from potential threats such as man-in-the-middle attacks or data breaches.",
+  "mapped_rule": "82d945cb-49c0-4163-89ef-7ac3c194d4cb",
+  "name": "Azure Function App doesn't redirect HTTP to HTTPS misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-70",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_app_service Arguments: https_only resource \"azurerm_app_service\" \"example\" { ... + https_only = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_70",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

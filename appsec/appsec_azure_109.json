@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Key vault's firewall prevents unauthorized traffic from reaching your key vault and provides an additional layer of protection for your secrets. Enable the firewall to make sure that only traffic from allowed networks can access your key vault. By defining \"bypass=AzureServices\" and \"default_action= \"deny\" - only matched ip_rules and/or virtual_network_subnet_ids will be passed",
+  "mapped_rule": "",
+  "name": "Key vault does not allow firewall rules settings misconfiguration detected in code",
+  "path": "iac-security/networking/appsec-azure-109",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_key_vault Arguments: network_acls.default_action resource \"azurerm_key_vault\" \"example\" { ... + network_acls { + default_action = \"Deny\" + bypass = \"AzureServices\" } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_109",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Logging",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "Associating AWS Codecommit with an approval rule ensures that code changes are reviewed by other team members before being merged into the main branch of a repository. This can help identify problems or issues with the code before it is deployed, and can also serve as a means of knowledge sharing among team members.",
+  "mapped_rule": "",
+  "name": "AWS Codecommit is not associated with an approval rule misconfiguration detected in code",
+  "path": "iac-security/logging/appsec2-aws-37",
+  "provider": "AWS",
+  "remediation": "resource \"aws_codecommit_repository\" \"pass\" { repository_name = \"MyTestRepository\" description = \"This is the Sample App Repository\" } resource \"aws_codecommit_approval_rule_template_association\" \"example\" { approval_rule_template_name = aws_codecommit_approval_rule_template.example.name repository_name = aws_codecommit_repository.pass.repository_name }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC2_AWS_37",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Permissions",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

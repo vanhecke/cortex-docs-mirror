@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "When an API Gateway stage has the active tracing feature enabled, Amazon API Gateway service automatically samples API invocation requests based on the sampling algorithm specified by AWS X-Ray. With tracing enabled X-Ray can provide an end-to-end view of an entire HTTP request. You can use this to analyze latencies in APIs and their backend services.",
+  "mapped_rule": "",
+  "name": "API Gateway does not have X-Ray tracing enabled misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-aws-73",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::ApiGateway::Stage Arguments: Properties.TracingEnabled { \"Resources: MyStage: Type: AWS::ApiGateway::Stage Properties: ... + TracingEnabled: true ...\", }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_73",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

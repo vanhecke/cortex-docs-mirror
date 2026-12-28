@@ -1,0 +1,20 @@
+{
+  "category": "Logging",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Cloudfront access logs contain detailed information (requested object name, date and time of the access, client IP, access point, error code, etc) about each request made for your web content. This information can be extremely useful during security audits, or as input data for various analytics/reporting tools. Pairing with Lambda and WAF logs could help expedite a response process and possibly enable blocking requests coming from IP addresses that generate multiple errors. These spikes in errors could possibly indicate they were made by attackers trying to find vulnerabilities within your web application.",
+  "mapped_rule": "81e103d7-6ba6-42d6-ace7-dfdcff88693a",
+  "name": "AWS CloudFront distribution with access logging disabled misconfiguration detected in code",
+  "path": "iac-security/logging/appsec-aws-86",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::CloudFront::Distribution Arguments: Properties.DistributionConfig.Logging/Bucket Resources: MyCloudFrontDistribution: Type: 'AWS::CloudFront::Distribution' Properties: ... DistributionConfig: ... + Logging: + Bucket: myawslogbucket.s3.amazonaws.com",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_86",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Disabled or missing",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

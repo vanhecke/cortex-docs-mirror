@@ -1,0 +1,20 @@
+{
+  "category": "System Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "IP allow lists enable admins to restrict access to the organization's assets by listing IP/CIDR addresses that are allowed to access the organization’s resources. If an allow list is not configured, a malicious actor who has compromised an access token could access the organization’s resources from any IP address.",
+  "mapped_rule": "",
+  "name": "Push restrictions are not enforced on the default branch in GitHub",
+  "path": "ci-cd-security/system-configurations/appsec-cicd-208",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_208",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Amazon Quantum Ledger Database (Amazon QLDB) is a fully managed ledger database for cryptographically verifiable transaction logging. You can use the QLDB API or the AWS Command Line Interface (AWS CLI) to create, update, and delete ledgers in Amazon QLDB. You can also list all the ledgers in your account, or get information about a specific ledger.",
+  "mapped_rule": "",
+  "name": "QLDB ledger permissions mode is not set to STANDARD misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-170",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::QLDB::Ledger Arguments: Properties.PermissionsMode Resources: Default: Type: \"AWS::QLDB::Ledger\" Properties: ... +[source,go] PermissionsMode: \"STANDARD\"",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_170",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Permissions",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

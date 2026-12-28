@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Azure App Service web applications developed with the Java software stack should use the latest available version of Java to ensure the latest security fixes are in use.",
+  "mapped_rule": "",
+  "name": "Azure App Service Web app does not use latest Java version misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-azure-83",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_app_service Arguments: java_version - (Optional) The version of Java to use. If specified java_container and java_container_version must also be specified. Possible values are 1.7, 1.8 and 11 and their specific versions - except for Java 11 (e.g. 1.7.0_80, 1.8.0_181, 11) resource \"azurerm_app_service\" \"example\" { ... site_config { + java_version = \"11\" } } \", }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_83",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Ensure that the behaviour of the Load balancer is redirect any traffic from the encrypted endpoint rather than handling on http or failing to respond.",
+  "mapped_rule": "",
+  "name": "ALB does not redirect HTTP requests into HTTPS ones misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec2-aws-20",
+  "provider": "AWS",
+  "remediation": "Resource: aws_lb, aws_lb_listener Arguments: redirect of aws_lb_listener { \" resource \"aws_lb\" \"lb_good\" { } resource \"aws_lb_listener\" \"listener_good\" { load_balancer_arn = aws_lb.lb_good.arn port = \"80\" protocol = \"HTTP\" default_action { type = \"redirect\" redirect { port = \"443\" protocol = \"HTTPS\" status_code = \"HTTP_301\" } } } \", }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC2_AWS_20",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Load Balancing",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Flow Control Mechanism",
+  "details": {},
+  "framework": "",
+  "impact": "User accounts granted with Write permissions on an actively used repository can directly push code to the default branch, not required for pull request reviews before code is merged. Attackers compromising such a user account can directly push code to the default branch, which is likely to flow through the pipeline and be used in production systems. An actively used repository has at least two contributors, over 50 commits, and was updated in the last 90 days.",
+  "mapped_rule": "",
+  "name": "Pull request reviews in BitBucket not required before merging code to default branch",
+  "path": "ci-cd-security/flow-control-mechanism/appsec-cicd-68",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_68",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "A Supply Chain Tool which is used within a Remote Script is in Rejected status in the Cortex-Cloud Supply Chain Tools portal, yet, it is still being used in a pipeline",
+  "mapped_rule": "",
+  "name": "A pipeline is using a rejected tool within a Remote Script",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-351",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_351",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "A Jenkins plugin with a HIGH severity CVE is used in a Jenkins Instance. Using such plugin is a tier-one security risk. Because Jenkins often serves as the \"keys to the kingdom\"—holding credentials for production servers, cloud environments, and proprietary source code—a single vulnerable plugin can compromise your entire organization.",
+  "mapped_rule": "",
+  "name": "A Jenkins plugin with HIGH severity CVE is installed on a Jenkins Instance",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-356",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_356",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

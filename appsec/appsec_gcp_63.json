@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "A check to ensure that the specified logging bucket is not itself. A bucket must not log access to itself, logging requires a second separate bucket.",
+  "mapped_rule": "f86eb55e-e113-4248-9471-774d5f0e7f0b",
+  "name": "GCP storage bucket is logging to itself misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-gcp-63",
+  "provider": "GCP",
+  "remediation": "Resource: google_storage_bucket This check will trigger if you attempt to self reference: resource \"google_storage_bucket\" \"mylovelybucket\" { name = \"mylovelybucket\" location = var.location uniform_bucket_level_access = true logging { log_bucket = \"mylovelybucket\" } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_63",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Alerting",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

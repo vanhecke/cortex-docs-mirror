@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "OpenAPI",
+  "impact": "If security schemes are not defined in OpenAPI Security Objects for Operations, the API may be exposed without proper authentication, which could lead to unauthorized access. This could result in security vulnerabilities that can be exploited by attackers to gain access to sensitive data or perform unauthorized actions.",
+  "mapped_rule": "",
+  "name": "OpenAPI Security object for operations, if defined, must define a security scheme, otherwise it shou",
+  "path": "iac-security/iam/appsec-openapi-5",
+  "provider": "OTHER",
+  "remediation": "OpenAPI Ensure that you have an authentication type in the security section of your path. For example: paths: \"/\": get: operationId: id summary: example - security: [] + security: + - OAuth2: + - write",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OPENAPI_5",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

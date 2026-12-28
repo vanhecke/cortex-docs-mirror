@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "As a best practice, enable encryption for your Alibaba Cloud launch template data disks to enhance data security. This ensures that sensitive data at rest is protected from unauthorized access, all while requiring no changes to your business processes or applications.",
+  "mapped_rule": "",
+  "name": "Alibaba Cloud launch template data disks are not encrypted misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-ali-32",
+  "provider": "ALIBABA_CLOUD",
+  "remediation": "Resource: alicloud_ecs_launch_template Arguments: data_disks.encrypted To mitigate this issue, ensure that the encrypted attribute for each data disk in the data_disks block is set to true. Example: resource \"alicloud_ecs_launch_template\" \"example\" { ... data_disks = [ { ... + encrypted = true } ] }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_ALI_32",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

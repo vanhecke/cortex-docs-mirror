@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "An image's signature is cryptographically valid, but the signing key (key fingerprint) is NOT in the customer's Trusted Public Keys.",
+  "mapped_rule": "",
+  "name": "Image signed by an untrusted public key found",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-8",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-8",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Signing Key & Trust Misconfiguration",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

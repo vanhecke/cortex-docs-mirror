@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "With Allow Version Upgrade feature enabled, the Amazon Redshift engine upgrades (also known as major version upgrades) will occur automatically so the data warehouse service engine can get the newest features, bug fixes or the latest security patches released.",
+  "mapped_rule": "",
+  "name": "Redshift clusters version upgrade is not default misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-141",
+  "provider": "AWS",
+  "remediation": "Resource: aws_redshift_cluster Arguments: allow_version_upgrade resource \"aws_redshift_cluster\" \"default\" { ... + allow_version_upgrade = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_141",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Versioning",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

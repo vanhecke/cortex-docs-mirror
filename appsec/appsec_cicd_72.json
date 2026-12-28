@@ -1,0 +1,20 @@
+{
+  "category": "Data Protection",
+  "details": {},
+  "framework": "",
+  "impact": "SSL Verification is disabled for a project webhook, which instructs GitLab to not verify the identity of the remote server. The lack of verification enables attackers to perform a Man In The Middle attack, and to expose the transmitted data.",
+  "mapped_rule": "",
+  "name": "Project webhook SSL verification disabled",
+  "path": "ci-cd-security/data-protection/appsec-cicd-72",
+  "provider": "",
+  "remediation": "Enable SSL Verification for the webhook: Browse to the project Settings. Under Webhooks, select the relevant webhook, and select Edit. Check the Enable SSL verification setting.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_72",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

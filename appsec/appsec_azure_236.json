@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "This rule checks whether local authentication is disabled in Azure Cognitive Services accounts. Local authentication, when enabled, allows any authenticated user to make changes, regardless of location. This can be risky because it doesn't enforce additional security measures beyond basic authentication, and can potentially lead to unauthorized access, data breaches, and other security issues. Disabling local authentication strengthens security by requiring users to utilize more secure methods.",
+  "mapped_rule": "9f9c1a6b-7138-48ae-a910-00a839b614ef",
+  "name": "Azure Cognitive Services account configured with local authentication misconfiguration detected in c",
+  "path": "iac-security/ai-and-machine-learning/appsec-azure-236",
+  "provider": "AZURE",
+  "remediation": "Resource: Microsoft.CognitiveServices/accounts Arguments: disableLocalAuth Set the disableLocalAuth parameter to True for the cognitive services resource. ... \"resources\": [ { \"type\": \"Microsoft.CognitiveServices/accounts\", \"kind\": \"CognitiveServices\", ... \"properties\": { + \"disableLocalAuth\": True } } ] }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_236",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Admin Interfaces",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

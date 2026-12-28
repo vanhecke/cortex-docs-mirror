@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "Ensure replicated backups are encrypted at rest using KMS CMKs",
+  "mapped_rule": "",
+  "name": "AWS replicated backups are not encrypted at rest by Key Management Service (KMS) using a Customer Ma",
+  "path": "iac-security/storage/appsec-aws-245",
+  "provider": "AWS",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_AWS_245",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

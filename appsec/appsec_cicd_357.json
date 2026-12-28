@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "An MCP Server configured in the development environment could not be verified as published by the approved vendor listed in the Palo Alto Supply Chain Catalog. The server's package namespace, repository origin, or registry verification status does not match the expected vendor identity, indicating a potential typosquatting or supply-chain substitution risk.",
+  "mapped_rule": "",
+  "name": "Unverified MCP Server Vendor is detected in an SCM Repository",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-357",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_357",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

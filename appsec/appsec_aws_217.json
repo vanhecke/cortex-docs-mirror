@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "It is recommended to enable create_before_destroy argument inside the resource lifecycle configuration block to avoid possible return errors such as BadRequestException: Active stages pointing to this deployment must be moved or deleted on recreation.",
+  "mapped_rule": "",
+  "name": "AWS API deployments do not enable Create before Destroy misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-aws-217",
+  "provider": "AWS",
+  "remediation": "resource \"aws_api_gateway_deployment\" \"example\" { rest_api_id = aws_api_gateway_rest_api.example.id stage_name = \"example\" + lifecycle { + create_before_destroy = true + } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_217",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

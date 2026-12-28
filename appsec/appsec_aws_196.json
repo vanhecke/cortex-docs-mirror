@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "By ensuring that AWS Elasticache security groups are defined, you can help protect your clusters from unauthorized access and ensure that only authorized traffic is allowed to reach your clusters. This can help prevent data breaches and other security incidents, and can also help ensure that your clusters are not overwhelmed by unwanted traffic.",
+  "mapped_rule": "",
+  "name": "AWS Elasticache security groups are not defined misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-196",
+  "provider": "AWS",
+  "remediation": "resource \"aws_elasticache_security_group\" \"exists\" { name = \"elasticache-security-group\" security_group_names = [aws_security_group.bar.name] } resource \"aws_security_group\" \"bar\" { name = \"security-group\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_196",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Ingress Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "It is generally a good security practice to ensure that your MariaDB servers do not have public network access enabled, as this means that they are only accessible from within your private network. This can help to protect your database servers from unauthorized access, as external parties will not be able to connect to them over the internet. It is especially important to ensure that public network access is disabled if your MariaDB servers contain sensitive or confidential data.",
+  "mapped_rule": "",
+  "name": "MariaDB servers do not have public network access enabled set to False misconfiguration detected in",
+  "path": "iac-security/public-exposure/appsec-azure-48",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_mariadb_server Arguments: public_network_access_enabled is set to False. resource \"azurerm_mariadb_server\" \"example\" { ... + public_network_access_enabled = false }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_48",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Database Endpoints",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

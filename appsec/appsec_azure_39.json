@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Ensure that no custom subscription owner roles are created",
+  "mapped_rule": "",
+  "name": "Azure subscriptions with custom roles does not have minimum permissions misconfiguration detected in",
+  "path": "iac-security/iam/appsec-azure-39",
+  "provider": "AZURE",
+  "remediation": "Option 1 Resource: azurerm_role_definition Arguments: actions Option 2 Resource: azurerm_role_definition Arguments: assignable_scopes resource \"azurerm_role_definition\" \"example\" { name = \"my-custom-role\" scope = data.azurerm_subscription.primary.id description = \"This is a custom role created via Terraform\" permissions { actions = [ - \"*\" + <selected actions> ] not_actions = [] } assignable_scopes = [ \"/\" ] } --- resource \"azurerm_role_definition\" \"example\" { name = \"my-custom-role\" scope = data.azurerm_subscription.primary.id description = \"This is a custom role created via Terraform\" permissions { actions = [ \"*\" ] not_actions = [] } assignable_scopes = [ + <narrower scopes than subscriptions> - \"/\" - data.azurerm_subscription.primary.id - resource.azurerm_subscription.primary.id ] }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_39",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Overly Permissive",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

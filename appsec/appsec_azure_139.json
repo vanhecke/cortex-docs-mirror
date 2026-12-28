@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Disabling public network access improves security for your Azure Container Registry (ACRs).",
+  "mapped_rule": "b16fd635-a38f-4525-a4e0-ae3e01415095",
+  "name": "Azure Container registries Public access to All networks is enabled misconfiguration detected in cod",
+  "path": "iac-security/public-exposure/appsec-azure-139",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_container_registry Arguments: public_network_access_enabled resource \"azurerm_container_registry\" \"ckv_unittest_pass\" { name = \"containerRegistry1\" resource_group_name = azurerm_resource_group.rg.name location = azurerm_resource_group.rg.location public_network_access_enabled = false }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_139",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Storage Buckets",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

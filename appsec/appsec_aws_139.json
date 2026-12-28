@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Enabling deletion protection on Amazon Relational Database Service (RDS) clusters and instances can help to prevent accidental deletion. When deletion protection is enabled, you cannot delete the RDS cluster or instance using the AWS Management Console, the AWS CLI, or the RDS API. This can be helpful if you want to ensure that your RDS resources are not deleted accidentally, either by yourself or by someone else with access to your AWS account.",
+  "mapped_rule": "e27af8ed-2e01-4daa-84a6-5e3f56d9ba78",
+  "name": "AWS RDS cluster delete protection is disabled misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-139",
+  "provider": "AWS",
+  "remediation": "Resource: aws_rds_cluster Arguments: deletion_protection resource \"aws_rds_cluster\" \"default\" { ... + deletion_protection = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_139",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Database Endpoints",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

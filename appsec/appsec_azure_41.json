@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Ensure that the expiration date is set on all secrets",
+  "mapped_rule": "",
+  "name": "Azure Key Vault secrets does not have expiration date misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-azure-41",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_key_vault_secret Arguments: expiration_date resource \"azurerm_key_vault_secret\" \"example\" { ... + expiration_date = \"2020-12-30T20:00:00Z\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_41",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Alerting",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

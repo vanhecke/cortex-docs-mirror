@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Ensure that Azure Event Grid Domain local Authentication is disabled",
+  "mapped_rule": "",
+  "name": "Azure Event Grid Domain Local Authentication Enabled misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-azure-195",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_eventgrid_domain Arguments: local_auth_enabled resource \"azurerm_eventgrid_domain\" \"example\" { name = \"example-domain\" location = azurerm_resource_group.example.location resource_group_name = azurerm_resource_group.example.name # ... other configurations ... + local_auth_enabled = false # ... other configurations ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_195",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Authentication Policies",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

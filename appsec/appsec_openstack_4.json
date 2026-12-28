@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "When managing a compute instance in Terraform, you can override the root password using admin_pass. However, this is stored in plaintext and therefore exposes the root password to credential theft.",
+  "mapped_rule": "",
+  "name": "OpenStack instance use basic credentials misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-openstack-4",
+  "provider": "OTHER",
+  "remediation": "Resource: openstack_compute_instance_v2 Arguments: admin_pass resource \"openstack_compute_instance_v2\" \"fail\" { name = \"basic\" image_id = \"ad091b52-742f-469e-8f3c-fd81cadf0743\" flavor_id = \"3\" - admin_pass = \"N0tSoS3cretP4ssw0rd\" security_groups = [\"default\"] user_data = \"#cloud-config hostname: instance_1.example.com fqdn: instance_1.example.com\" network { name = \"my_network\" } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OPENSTACK_4",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "ElastiCache for Redis offers default encryption at rest as a service, as well as the ability to use your own symmetric customer-managed customer master keys in AWS Key Management Service (KMS). ElastiCache for Redis at-rest encryption encrypts the following aspects: Disk during sync, backup and swap operations Backups stored in Amazon S3",
+  "mapped_rule": "f22216ac-8065-43fc-81d4-18ea427af666",
+  "name": "AWS ElastiCache Redis cluster with encryption for data at rest disabled misconfiguration detected in",
+  "path": "iac-security/storage/appsec-aws-29",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::ElastiCache::ReplicationGroup Arguments: AtRestEncryptionEnabled Resources: ReplicationGroup: Type: 'AWS::ElastiCache::ReplicationGroup' Properties: ... + AtRestEncryptionEnabled: True",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_29",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

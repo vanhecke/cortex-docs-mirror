@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Ensure that Service Account has no Admin privileges",
+  "mapped_rule": "",
+  "name": "GCP IAM Service account does have admin privileges misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-gcp-42",
+  "provider": "GCP",
+  "remediation": "Resource: google_project_iam_member Arguments: role + member resource \"google_project_iam_member\" \"project\" { project = \"your-project-id\" - role = \"roles/owner\" - member = \"user:test@example-project.iam.gserviceaccount.com\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_42",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Overly Permissive",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

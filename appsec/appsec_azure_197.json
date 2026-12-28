@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Ensure the Azure CDN disables the HTTP endpoint",
+  "mapped_rule": "",
+  "name": "Azure CDN Doesn't Disable HTTP Endpoint misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-197",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_cdn_endpoint Arguments: is_http_allowed resource \"azurerm_cdn_endpoint\" \"example\" { name = \"example-cdn-endpoint\" # ... other configurations ... + is_http_allowed = false # ... other configurations ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_197",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

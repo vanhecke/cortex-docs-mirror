@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Ensure that no sensitive credentials are exposed in VM custom_data",
+  "mapped_rule": "",
+  "name": "Secrets are exposed in Azure VM customData misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-azure-45",
+  "provider": "AZURE",
+  "remediation": "Remove the following attribute from the Terraform resource. resource \"azurerm_virtual_machine\" \"main\" { name = \"${var.prefix}-vm\" ... os_profile { ... - custom_data = \"MY_SECRET_VALUE\" } ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_45",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

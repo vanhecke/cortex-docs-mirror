@@ -1,0 +1,20 @@
+{
+  "category": "Logging",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "This rule ensures that logging is enabled for Amazon Neptune clusters. Enabling logging for your Neptune clusters is critical for auditing and monitoring purposes. It helps in capturing database activities that can be useful for debugging and compliance requirements. This check validates that enable_cloudwatch_logs_exports includes the required log types.",
+  "mapped_rule": "",
+  "name": "Neptune logging is not enabled misconfiguration detected in code",
+  "path": "iac-security/logging/appsec-aws-101",
+  "provider": "AWS",
+  "remediation": "Resource: aws_neptune_cluster Arguments: enable_cloudwatch_logs_exports resource \"aws_neptune_cluster\" \"Pike\" { cluster_identifier = var.DBClusterIdentifier ... + enable_cloudwatch_logs_exports = [\"audit\"] } ---",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_101",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Disabled or missing",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

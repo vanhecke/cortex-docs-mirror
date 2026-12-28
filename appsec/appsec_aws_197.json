@@ -1,0 +1,20 @@
+{
+  "category": "Logging",
+  "details": {},
+  "framework": "CloudFormation, Terraform, Terraform Plan",
+  "impact": "This rule ensures that Amazon MQ Brokers have audit logging enabled. Audit logging is crucial for tracking access and changes to your MQ Brokers, thereby providing visibility into security-relevant events and supporting compliance requirements. This rule checks whether the logs property is configured to enable audit logging. Note that audit logging is not supported for RabbitMQ engine types.",
+  "mapped_rule": "",
+  "name": "AWS MQBroker audit logging is disabled misconfiguration detected in code",
+  "path": "iac-security/logging/appsec-aws-197",
+  "provider": "AWS",
+  "remediation": "To fix this issue, ensure that the Audit property in the Logs configuration of the AWS::AmazonMQ::Broker resource is set to true, unless the engine type is RabbitMQ. Example: Resources: MyMQBroker: Type: AWS::AmazonMQ::Broker Properties: ... Logs: Audit: true ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_197",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Disabled or missing",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

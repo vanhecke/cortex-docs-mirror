@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "When accessing OCI programmatically, users can use a password protected certificate. Including that password in your files that are checked into a repository leaves you exposed to account hijacking. We recommend using a secrets store or security tokens for secure access.",
+  "mapped_rule": "",
+  "name": "OCI private keys are hard coded in the provider misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-oci-1",
+  "provider": "ORACLE",
+  "remediation": "provider \"oci\" { - private_key_password = \"secretPassword\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_1",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

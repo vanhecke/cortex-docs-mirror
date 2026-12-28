@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Password policies are used to enforce the creation and use of password complexity. Your IAM password policy should be set for passwords to require the inclusion of different character types. The password policy should enforce passwords contain at least one lowercase letter, this increases security, especially from a brute force attack.",
+  "mapped_rule": "ef7c537b-72eb-42a7-bab7-cb2d22c76a0d",
+  "name": "AWS IAM password policy does not have a lowercase character misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-11",
+  "provider": "AWS",
+  "remediation": "resource \"aws_iam_account_password_policy\" \"strict\" { ... + require_lowercase_characters = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_11",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Authentication Policies",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

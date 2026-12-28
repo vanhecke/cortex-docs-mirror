@@ -1,0 +1,20 @@
+{
+  "category": "Data Protection",
+  "details": {},
+  "framework": "",
+  "impact": "SSL Verification is disabled for a repository webhook, which instructs GitHub to not verify the identity of the remote server. The lack of verification enables attackers to perform a Man In The Middle attack, and to expose the transmitted data.",
+  "mapped_rule": "",
+  "name": "Repository webhook SSL verification is disabled",
+  "path": "ci-cd-security/data-protection/appsec-cicd-39",
+  "provider": "",
+  "remediation": "To enable SSL Verification for a webhook: Browse to the repository settings. Under Webhooks, click the relevant webhook. Check the Enable SSL Verification setting.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_39",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

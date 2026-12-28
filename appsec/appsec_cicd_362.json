@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "An MCP Server is in Rejected status in the Cortex-Cloud Supply Chain Tools portal, yet, it is still being used.",
+  "mapped_rule": "",
+  "name": "A Rejected MCP Server is in-use (recognized in SCM Repository config file)",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-362",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_362",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

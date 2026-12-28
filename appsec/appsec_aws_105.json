@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "This rule identifies Redshift databases in which data connection to and from is occurring on an insecure channel. SSL connections ensures the security of the data in transit.",
+  "mapped_rule": "7446ad28-8502-4d71-b334-18cef8d85a2b",
+  "name": "AWS Redshift does not have require_ssl configured misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-105",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::Redshift::ClusterParameterGroup Arguments: Properties.Parameters Type: AWS::Redshift::ClusterParameterGroup Properties: ... Parameters: + - ParameterName: \"require_ssl\" + ParameterValue: \"true\"",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_105",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

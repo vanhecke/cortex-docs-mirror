@@ -1,0 +1,20 @@
+{
+  "category": "Kubernetes",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Azure Policy Add-on for AKS extends Gatekeeper v3, an admission controller webhook for Open Policy Agent (OPA), to apply at-scale enforcements and safeguards on your clusters in a centralized, consistent manner.",
+  "mapped_rule": "",
+  "name": "AKS does not use Azure policies add-on misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-azure-116",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_kubernetes_cluster Arguments: addon_profile.azure_policy.enabled resource \"azurerm_kubernetes_cluster\" \"example\" { ... + addon_profile { + azure_policy { + enabled = true } } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_116",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Native Security Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

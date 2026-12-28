@@ -1,0 +1,20 @@
+{
+  "category": "Logging",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Audit Logs can be used to check for anomalies and give insight into suspected breaches or misuse of information and access. We recommend you configure SQL server audit retention to be greater than 90 days.",
+  "mapped_rule": "",
+  "name": "Azure SQL Server audit log retention is not greater than 90 days misconfiguration detected in code",
+  "path": "iac-security/logging/appsec-azure-24",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_sql_server, azurerm_mssql_server Arguments: retention_in_days* resource \"azurerm_sql_server\" \"example\" { ... extended_auditing_policy { storage_endpoint = azurerm_storage_account.example.primary_blob_endpoint storage_account_access_key = azurerm_storage_account.example.primary_access_key storage_account_access_key_is_secondary = true + retention_in_days = <90 or greater> } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_24",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Retention",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule identifies the OCI Object Storage buckets that are disabled with object events emission. Monitoring and alerting on object events of bucket objects will help in identifying changes bucket objects. It is recommended that buckets should be enabled to emit object events.",
+  "mapped_rule": "",
+  "name": "OCI Object Storage bucket does not emit object events misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-oci-7",
+  "provider": "ORACLE",
+  "remediation": "Resource: oci_objectstorage_bucket Arguments: agent_config.is_monitoring_disabled resource \"oci_objectstorage_bucket\" \"pass\" { ... object_events_enabled = true ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_7",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Alerting",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

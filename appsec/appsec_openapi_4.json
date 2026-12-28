@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "OpenAPI",
+  "impact": "OpenAPI uses security schemes to reference authentication and authorization schemes. Your APIs should have authentication schemes in place and documented in the OpenAPI specification, as well as applied to individual operations or the entire API in the security details.",
+  "mapped_rule": "",
+  "name": "OpenAPI Security object needs to have defined rules in its array and rules should be defined in the",
+  "path": "iac-security/iam/appsec-openapi-4",
+  "provider": "OTHER",
+  "remediation": "OpenAPI Ensure that you have a securityScheme component and application. For example: components: security:",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OPENAPI_4",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

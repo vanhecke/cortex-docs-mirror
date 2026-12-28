@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "It is recommended to enable create_before_destroy argument inside the resource lifecycle configuration block to avoid a possible outage when the certificate needs to be recreated during an update.",
+  "mapped_rule": "",
+  "name": "AWS ACM certificate does not enable Create before Destroy misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-aws-233",
+  "provider": "AWS",
+  "remediation": "resource \"aws_acm_certificate\" \"example\" { domain_name = \"example.com\" validation_method = \"DNS\" + lifecycle { + create_before_destroy = true + } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_233",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

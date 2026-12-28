@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "AWS API Gateway Domain allows you to set the security policy. Using TLS 1_0 allows you to use insecure cypher suites.",
+  "mapped_rule": "",
+  "name": "AWS API Gateway Domain does not use a modern security policy misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-206",
+  "provider": "AWS",
+  "remediation": "resource \"aws_api_gateway_domain_name\" \"example\" { ... ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_206",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Data Protection",
+  "details": {},
+  "framework": "",
+  "impact": "Organization members are allowed to create public repositories. This can lead to internal code being inadvertently exposed publicly, being accessible to external users.",
+  "mapped_rule": "",
+  "name": "Organization members can create public repositories",
+  "path": "ci-cd-security/data-protection/appsec-cicd-44",
+  "provider": "",
+  "remediation": "Restrict organization members from creating public repositories. To apply the restriction, follow the instructions on the GitHub documentation: https://docs.github.com/en/organizations/managing-organization-settings/restricting-repository-creation-in-your-organization",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_44",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

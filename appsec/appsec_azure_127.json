@@ -1,0 +1,20 @@
+{
+  "category": "Monitoring",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Enable Advanced Threat Detection on your non-Basic tier Azure database for MySQL servers to detect anomalous activities indicating unusual and potentially harmful attempts to access or exploit databases.",
+  "mapped_rule": "",
+  "name": "My SQL server does not enable Threat Detection policy misconfiguration detected in code",
+  "path": "iac-security/monitoring/appsec-azure-127",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_mysql_server Arguments: threat_detection_policy.enabled resource \"azurerm_mysql_server\" \"example\" { ... + threat_detection_policy { + enabled = true } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_127",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Alerting And Notifications",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

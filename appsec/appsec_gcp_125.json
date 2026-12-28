@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule detects whether GCP GitHub Actions OIDC trust policies are insecurely configured, potentially allowing security vulnerabilities. Misconfigured policies can allow unauthorized access or introduce potential exploits via wildcards, abusable claims, or improperly formatted repository claims.",
+  "mapped_rule": "",
+  "name": "GCP GitHub Actions OIDC trust policy is insecurely configured misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-gcp-125",
+  "provider": "GCP",
+  "remediation": "Resource: google_iam_workload_identity_pool_provider Arguments: role To mitigate this issue, make sure your google_iam_workload_identity_pool_provider resource is properly configured without insecure claims. Avoid wildcards (*) or unsafe claim structures. Ensure claims follow safe and restricted formats. Abusable claims include: \"workflow\", \"environment\", \"ref\", \"context\", \"head_ref\", \"base_ref\" Use a specific repository reference. Example: resource \"google_iam_workload_identity_pool_provider\" \"example\" { ... issuer_uri = \"https://token.actions.githubusercontent.com\" attribute_mapping = { \"google.subject\" = \"assertion.sub\" } - attribute_condition = \"assertion.sub == 'repo:*'\" + attribute_condition = \"assertion.sub == 'repo:organization/repository'\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_125",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

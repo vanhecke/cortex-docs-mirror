@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Ensure Azure Cognitive Search service allowed IPS does not give public Access",
+  "mapped_rule": "",
+  "name": "Azure Cognitive Search With Global IP Allowance misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-210",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_search_service Arguments: allowed_ips resource \"azurerm_search_service\" \"example\" { name = \"example-search-service\" # ... other configurations ... + allowed_ips = [ + \"192.168.1.0/24\", # A specific trusted CIDR range. + # ... other allowed IPs ... + ] # ... other configurations ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_210",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

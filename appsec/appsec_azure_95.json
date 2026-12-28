@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "This rule enforces enabling automatic OS image patching on Virtual Machine Scale Sets to always keep Virtual Machines secure by safely applying latest security patches every month.",
+  "mapped_rule": "",
+  "name": "Automatic OS image patching is disabled for Virtual Machine scale sets misconfiguration detected in",
+  "path": "iac-security/compute/appsec-azure-95",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_virtual_machine_scale_set Arguments: automatic_os_upgrade resource \"azurerm_virtual_machine_scale_set\" \"example\" { ... + automatic_os_upgrade = true ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_95",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

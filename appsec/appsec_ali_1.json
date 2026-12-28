@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "This rule identifies Object Storage Service (OSS) buckets which are publicly accessible. Alibaba Cloud OSS allows customers to store and retrieve any type of content from anywhere on the web. Often, customers have legitimate reasons to expose the OSS bucket to the public, for example, to host website content. However, these buckets often contain highly sensitive enterprise data which if left open to the public may result in sensitive data leaks.",
+  "mapped_rule": "",
+  "name": "Alibaba Cloud OSS bucket accessible to public misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-ali-1",
+  "provider": "ALIBABA_CLOUD",
+  "remediation": "Resource: alicloud_oss_bucket Arguments: acl To mitigate this issue, ensure the acl attribute of the alicloud_oss_bucket resource is set to private. Example: resource \"alicloud_oss_bucket\" \"example\" { ... - acl = \"public-read\" + acl = \"private\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_ALI_1",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Storage Buckets",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

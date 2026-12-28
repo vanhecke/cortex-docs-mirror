@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule identifies the OCI Compute Instances that are configured with disabled in-transit data encryption boot or block volumes. It is recommended that Compute Instance boot or block volumes should be configured with in-transit data encryption to minimize risk for sensitive data being leaked.",
+  "mapped_rule": "",
+  "name": "OCI Compute Instance boot volume has in-transit data encryption is disabled misconfiguration detecte",
+  "path": "iac-security/compute/appsec-oci-4",
+  "provider": "ORACLE",
+  "remediation": "Resource: oci_core_instance Arguments: is_pv_encryption_in_transit_enabled resource \"oci_core_instance\" \"pass\" { ... } ipxe_script = var.instance_ipxe_script is_pv_encryption_in_transit_enabled = var.instance_is_pv_encryption_in_transit_enabled launch_options { boot_volume_type = var.instance_launch_options_boot_volume_type firmware = var.instance_launch_options_firmware is_consistent_volume_naming_enabled = var.instance_launch_options_is_consistent_volume_naming_enabled is_pv_encryption_in_transit_enabled = true network_type = var.instance_launch_options_network_type remote_data_volume_type = var.instance_launch_options_remote_data_volume_type } ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_4",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

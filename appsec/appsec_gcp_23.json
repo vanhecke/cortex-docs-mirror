@@ -1,0 +1,20 @@
+{
+  "category": "Kubernetes",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "In GKE, clusters can be set apart based on how they route traffic from one pod to another. A cluster that uses alias IP ranges is called a VPC-native cluster. A cluster that uses Google Cloud Routes is called a routes-based cluster. We recommend you create Kubernetes clusters with alias IP ranges enabled. Alias IP ranges allow Pods to directly access hosted services without using a NAT gateway.",
+  "mapped_rule": "79ac5d52-f01a-4b82-8aab-f2dd674452a3",
+  "name": "GCP Kubernetes Engine Clusters have Alias IP disabled misconfiguration detected in code",
+  "path": "iac-security/networking/appsec-gcp-23",
+  "provider": "GCP",
+  "remediation": "resource \"google_container_cluster\" \"primary\" { name = \"my-gke-cluster\" location = \"us-central1\" remove_default_node_pool = true initial_node_count = 1 ip_allocation_policy { } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_23",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Network Policies",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

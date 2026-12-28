@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Ensure no SQL Databases allow ingress from 0.0.0.0/0 (ANY IP)",
+  "mapped_rule": "",
+  "name": "Azure SQL Servers Firewall rule allow ingress access from 0.0.0.0/0 misconfiguration detected in cod",
+  "path": "iac-security/public-exposure/appsec-azure-11",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_mariadb_firewall_rule azurerm_sql_firewall_rule azurerm_postgresql_firewall_rule azurerm_mysql_firewall_rule Arguments: start_ip_address resource \"azurerm_mysql_firewall_rule\" \"example\" { ... - start_ip_address = \"0.0.0.0\" - end_ip_address = \"255.255.255.255\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_11",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Sensitive Ports",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

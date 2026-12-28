@@ -1,0 +1,20 @@
+{
+  "category": "Logging",
+  "details": {},
+  "framework": "CloudFormation, Terraform",
+  "impact": "This rule ensures that AWS AppSync GraphQL APIs have logging enabled. Enabling logging for AppSync allows you to capture, store, and analyze the API activity, which is crucial for monitoring, troubleshooting, and ensuring the security of your API. This rule checks whether the CloudWatchLogsRoleArn property in the LogConfig configuration is set to a valid value.",
+  "mapped_rule": "",
+  "name": "AWS AppSync's logging is disabled misconfiguration detected in code",
+  "path": "iac-security/logging/appsec-aws-193",
+  "provider": "AWS",
+  "remediation": "To fix this issue, ensure that the CloudWatchLogsRoleArn property in the LogConfig configuration of the AWS::AppSync::GraphQLApi resource is set to a valid IAM role ARN that grants permission to write logs to CloudWatch. Example: Resources: MyAppSyncGraphQLApi: Type: AWS::AppSync::GraphQLApi Properties: Name: example-api AuthenticationType: API_KEY LogConfig: CloudWatchLogsRoleArn: arn:aws:iam::123456789012:role/appsync-logging-role FieldLogLevel: ALL ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_193",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Disabled or missing",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

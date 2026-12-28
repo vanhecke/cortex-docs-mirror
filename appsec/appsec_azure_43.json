@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Azure has the following rules for naming your storage account: Names must be between 3 and 24 characters long Names may contain numbers and lowercase letters only Your storage account name must be unique This rule ensures that you have not provided an invalid name for your Storage Account.",
+  "mapped_rule": "",
+  "name": "Storage Account name does not follow naming rules misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-azure-43",
+  "provider": "AZURE",
+  "remediation": "resource \"azurerm_storage_account\" \"camel_case\" { - name = \"this-Is-Wrong\" + name = \"thisisright\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_43",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Permissions",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

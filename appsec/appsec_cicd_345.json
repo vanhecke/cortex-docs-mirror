@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "A Supply Chain Tool is in Rejected status in the Cortex-Cloud Supply Chain Tools portal, yet, it is still being used in a pipeline",
+  "mapped_rule": "",
+  "name": "A pipeline is using rejected Supply Chain Tool",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-345",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_345",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

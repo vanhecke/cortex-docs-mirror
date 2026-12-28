@@ -1,0 +1,20 @@
+{
+  "category": "Dependency Chains",
+  "details": {},
+  "framework": "",
+  "impact": "Attackers can discover internal package names by scanning public repositories and artifacts. Then they can upload malicious packages with names identical to an organization's internal package names and scopes, hoping that improper package fetching configuration will cause internal clients to fetch the malicious package rather than the legitimate internal package with the same name. This is known as a Dependency Confusion attack.",
+  "mapped_rule": "",
+  "name": "Potential dependency confusion in a Bitbucket repository due to package name or scope available in r",
+  "path": "ci-cd-security/dependency-chains/appsec-cicd-283",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_283",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

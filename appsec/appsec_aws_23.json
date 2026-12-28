@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "This rule ensures that each security group rule has a description to help identify the purpose of the rule. Descriptions improve the manageability and understanding of security group rules.",
+  "mapped_rule": "",
+  "name": "Not every Security Group rule has a description misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-23",
+  "provider": "AWS",
+  "remediation": "To mitigate this issue, ensure that the Description field is added to all security group rules in AWS::EC2::SecurityGroup, AWS::EC2::SecurityGroupIngress, and AWS::EC2::SecurityGroupEgress resources. Example: { \"Resources\": { \"MySecurityGroup\": { \"Type\": \"AWS::EC2::SecurityGroup\", \"Properties\": { \"GroupDescription\": \"My security group\", \"SecurityGroupIngress\": [ { ... + \"Description\": \"Allow HTTP traffic\" } ], \"SecurityGroupEgress\": [ { ... + \"Description\": \"Allow HTTPS traffic\" } ] } } } } --- Resources: MySecurityGroup: Type: AWS::EC2::SecurityGroup Properties: GroupDescription: My security group SecurityGroupIngress: - IpProtocol: tcp ... + Description: Allow HTTP traffic SecurityGroupEgress: - IpProtocol: tcp ... + Description: Allow HTTPS traffic",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_23",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Ingress Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

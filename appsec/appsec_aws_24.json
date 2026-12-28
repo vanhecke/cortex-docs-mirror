@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Security groups are stateful and provide filtering of ingress/egress network traffic to AWS resources. We recommend that security groups do not allow unrestricted ingress access to port 22. Removing unfettered connectivity to remote console services, such as SSH, reduces a server's exposure to risk.",
+  "mapped_rule": "62c42bbc-1764-408f-814c-68d2b392af1f",
+  "name": "AWS Security Group allows all traffic on SSH port (22) misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-24",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::EC2::SecurityGroup Arguments: Properties.SecurityGroupIngress Type: AWS::EC2::SecurityGroup Properties: ... SecurityGroupIngress: - Description: SSH Ingress IpProtocol: tcp FromPort: 22 ToPort: 22 - CidrIp: \"0.0.0.0/0\" + CidrIp: \"10.10.10.0/24\"",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_24",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Sensitive Ports",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

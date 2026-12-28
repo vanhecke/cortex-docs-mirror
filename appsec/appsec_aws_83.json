@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "This rule identifies Elasticsearch domains that are not configured with HTTPS. Amazon Elasticsearch domains allow all traffic to be submitted over HTTPS, ensuring all communications between application and domain are encrypted. It is recommended to enable HTTPS so that all communication between the application and all data access goes across an encrypted communication channel to eliminate man-in-the-middle attacks.",
+  "mapped_rule": "10a1868c-c97b-4fd1-8dd3-dc2ac172f2f1",
+  "name": "AWS Elasticsearch domain is not configured with HTTPS misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-83",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::Elasticsearch::Domain Argument: Properties.DomainEndpointOptions.EnforceHTTPS Resources: Resource0: Type: 'AWS::Elasticsearch::Domain' Properties: ... DomainEndpointOptions: + EnforceHTTPS: True",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_83",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

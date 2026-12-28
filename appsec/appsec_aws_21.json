@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "This rule identifies the S3 buckets which have Object Versioning disabled. S3 Object Versioning is an important capability in protecting your data within a bucket. Once you enable Object Versioning, you cannot remove it; you can suspend Object Versioning at any time on a bucket if you do not wish for it to persist. It is recommended to enable Object Versioning on S3.",
+  "mapped_rule": "8ec3f878-0f5e-4782-b4cd-98018b217be5",
+  "name": "AWS S3 Object Versioning is disabled misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-21",
+  "provider": "AWS",
+  "remediation": "To fix this issue, ensure that the VersioningConfiguration property in the AWS::S3::Bucket resource is configured with Status set to Enabled. Example: Resources: MyS3Bucket: Type: AWS::S3::Bucket Properties: BucketName: example-bucket VersioningConfiguration: Status: Enabled ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_21",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Versioning",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

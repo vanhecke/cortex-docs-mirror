@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "SSH is an encrypted connection protocol that allows secure sign-ins over unsecured connections. SSH is the default connection protocol for Linux VMs hosted in Azure. Using secure shell (SSH) key pairs, it is possible to spin up a Linux virtual machine on Azure that defaults to using SSH keys for authentication, eliminating the need for passwords to sign in. We recommend connecting to a VM using SSH keys. Using basic authentication with SSH connections leaves VMs vulnerable to brute-force attacks or guessing of passwords.",
+  "mapped_rule": "ff4fcb80-03f6-41dd-8bd8-6179fd46b3a4",
+  "name": "Azure Virtual Machine (Linux) does not authenticate using SSH keys misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-1",
+  "provider": "AZURE",
+  "remediation": "Resource: Microsoft.Compute/virtualMachines Arguments: disablePasswordAuthentication ... \"linuxConfiguration\": { + \"disablePasswordAuthentication\": \"true\", \"ssh\": { \"publicKeys\": [ { \"path\": \"string\", \"keyData\": \"string\" } ] ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_1",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "To reduce your attack surface Compute instances should not have public IP addresses. To minimize the instance's exposure to the internet configure instances behind load balancers. We recommend you ensure compute instances are not configured to have external IP addresses.",
+  "mapped_rule": "bfd3c912-521f-4280-ab5c-4a49d67f3df7",
+  "name": "GCP VM instance with the external IP address misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-gcp-40",
+  "provider": "GCP",
+  "remediation": "Resource: google_compute_instance Field: access_config resource \"google_compute_instance\" \"example\" { name = \"test\" machine_type = \"n1-standard-1\" zone = \"us-central1-a\" boot_disk {} - access_config { ... } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_40",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "VPC VCN VNet",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

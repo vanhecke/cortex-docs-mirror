@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "The GitHub workflow which calls a 3rd party action with a CRITICAL severity CVE introduces a \"weakest link\" scenario where the build environment—and by extension, the production code—is exposed to exploitation through the automated workflow.",
+  "mapped_rule": "",
+  "name": "A GitHub workflow is using action with CRITICAL severity CVE",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-344",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_344",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

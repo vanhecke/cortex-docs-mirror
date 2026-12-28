@@ -1,0 +1,20 @@
+{
+  "category": "SCM System Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "GitHub Application is in Pending status in the Cortex-Cloud Supply Chain Tools portal and is not yet formally Approved to use by the AppSec manager",
+  "mapped_rule": "",
+  "name": "GitHub is using an unapproved Application",
+  "path": "ci-cd-security/scm-system-configuration/appsec-cicd-342",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_342",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

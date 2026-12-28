@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "X-Ray tracing in lambda functions allows you to visualize and troubleshoot errors and performance bottlenecks, and investigate requests that resulted in an error.",
+  "mapped_rule": "",
+  "name": "AWS Lambda functions with tracing not enabled misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-aws-50",
+  "provider": "AWS",
+  "remediation": "Add the following block to a Terraform Lambda resource to add X-Ray tracing: tracing_config { mode = \"Active\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_50",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

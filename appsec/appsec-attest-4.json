@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "The cortex-cli attest verify command run in the pipeline detected a tampered or cryptographically invalid signature on an artifact about to be deployed.",
+  "mapped_rule": "",
+  "name": "Image signature verification failed due to invalid signature in pipeline",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-4",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-4",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "Attestation Integrity Violation",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

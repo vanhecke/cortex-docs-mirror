@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Allowing anonymous or public access to a Cloud Storage bucket grants permissions to anyone to access the bucket's content. If you are storing sensitive data in the bucket anonymous and public access may not be desired. We recommend you ensure anonymous and public access to a bucket is not allowed.",
+  "mapped_rule": "",
+  "name": "GCP Storage bucket is anonymously or publicly accessible misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-gcp-28",
+  "provider": "GCP",
+  "remediation": "Resource: google_storage_bucket_iam_member Arguments: member Resource: google_storage_bucket_iam_binding Field: members //Option 1 resource \"google_storage_bucket_iam_member\" \"member\" { bucket = google_storage_bucket.default.name role = \"roles/storage.admin\" - member = \"allUsers\" - member = \"allAuthenticatedUsers\" } //Option 2 resource \"google_storage_bucket_iam_binding\" \"binding\" { bucket = google_storage_bucket.default.name role = \"roles/storage.admin\" members = [ - \"allAuthenticatedUsers\", - \"allUsers\" ] }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_28",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Storage Buckets",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

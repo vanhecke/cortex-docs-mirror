@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "You can configure settings at the workgroup level, enforce control over the workgroup. This only affects you if you run queries in the workgroup; if you do, workgroup settings are used. If a query runs in a workgroups and the workgroup overrides client-side settings, Athena uses the workgroup's settings for encryption. It also overrides any other settings specified for the query in the console, by using API operations, or with drivers.",
+  "mapped_rule": "",
+  "name": "Athena workgroup does not prevent disabling encryption misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-82",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::Athena::WorkGroup Arguments: Properties.WorkGroupConfiguration.EnforceWorkGroupConfiguration Resources: MyAthenaWorkGroup: Type: AWS::Athena::WorkGroup Properties: ... + WorkGroupConfiguration: + EnforceWorkGroupConfiguration: true ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_82",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

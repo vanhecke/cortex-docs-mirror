@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "OpenAPI",
+  "impact": "Security definitions in the security section of a path or root should refer to an authentication scheme identified in the securityDefinitions section.",
+  "mapped_rule": "",
+  "name": "OpenAPI Security requirement not defined in the security definitions misconfiguration detected in co",
+  "path": "iac-security/iam/appsec-openapi-6",
+  "provider": "OTHER",
+  "remediation": "OpenAPI Example: ... security: - petstore_auth: - write:pets - read:pets ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OPENAPI_6",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

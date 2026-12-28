@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "An MCP Server is configured to run directly on the developer's host machine (via npx, node, python, or uvx) without container isolation. If compromised, the server has full access to the user's file system, environment variables, network, and credentials.",
+  "mapped_rule": "",
+  "name": "Non-Containerized MCP Server is detected in an SCM Repository",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-358",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_358",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

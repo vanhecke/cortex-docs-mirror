@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "A VPC is a virtual network in the AWS cloud that is isolated from other virtual networks. When you deploy Redshift in a VPC, you can control the inbound and outbound network traffic to and from your Redshift cluster using security groups and network access control lists (NACLs). This can help to improve the security of your Redshift cluster and protect it from unauthorized access or attacks.",
+  "mapped_rule": "",
+  "name": "Redshift is deployed outside of a VPC misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-154",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::Redshift::Cluster Arguments: Properties.ClusterSubnetGroupName Type: \"AWS::Redshift::Cluster\" Properties: ... + ClusterSubnetGroupName: \"subnet-ebd9cead\"",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_154",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "VPC VCN VNet",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

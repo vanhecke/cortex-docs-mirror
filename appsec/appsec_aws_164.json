@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "By ensuring that your Azure Transfer Server is not public, you can help protect your data from unauthorized access or tampering. Public Azure Transfer Servers are accessible over the internet, which can make them vulnerable to external threats such as hackers or malware. By making it private, you can help ensure that only authorized users can access the data.",
+  "mapped_rule": "",
+  "name": "AWS Transfer Server is publicly exposed misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-164",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::Transfer::Server Arguments: Properties.EndpointType Resources: VPC: Type: AWS::Transfer::Server Properties: ... + EndpointType: \"VPC\" # or \"VPC_ENDPOINT\"",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_164",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

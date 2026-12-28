@@ -1,0 +1,20 @@
+{
+  "category": "Monitoring",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Azure Defender is a cloud workload protection service that utilizes and agent-based deployment to analyze signals from Azure network fabric and the service control plane, to detect threats across all Azure resources. It can also analyze non-Azure resources, utilizing Azure Arc, including those on-premises and in both AWS and GCP (once they've been onboarded). Azure Defender for Storage detects unusual and potentially harmful attempts to access or exploit storage accounts.",
+  "mapped_rule": "c81c7c29-7d43-4e01-b830-8ba088f34a29",
+  "name": "Azure Microsoft Defender for Cloud is set to Off for Storage misconfiguration detected in code",
+  "path": "iac-security/monitoring/appsec-azure-84",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_security_center_subscription_pricing Arguments: resource_type - (Required) The resource type this setting affects. Ensure that StorageAccounts is declared to pass this check. resource \"azurerm_security_center_subscription_pricing\" \"example\" { tier = \"Standard\" resource_type = \"AppServices,ContainerRegistry,KeyVaults,KubernetesService,SqlServers,SqlServerVirtualMachines,StorageAccounts,VirtualMachines,ARM,DNS\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_84",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Alerting And Notifications",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

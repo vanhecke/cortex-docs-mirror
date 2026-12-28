@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Password policies are used to enforce the creation and use of password complexity. Your IAM password policy must prevent reuse of passwords. Each password should be brand new to increase security, especially from a brute force attack.",
+  "mapped_rule": "",
+  "name": "AWS IAM password policy does allow password reuse misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-13",
+  "provider": "AWS",
+  "remediation": "resource \"aws_iam_account_password_policy\" \"strict\" { ... + apassword_reuse_prevention = 24 }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_13",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Authentication Policies",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

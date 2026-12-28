@@ -1,0 +1,20 @@
+{
+  "category": "Licenses",
+  "details": {},
+  "framework": "SCA",
+  "impact": "This policy identifies software packages distributed under non-permissive or restrictive licenses. Non-permissive licenses impose strict conditions on the use, modification, and distribution of software. Please contact the legal team for further investigation.",
+  "mapped_rule": "",
+  "name": "Non permissive license found in code",
+  "path": "license-compliance/appsec-lic-5",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_LIC_5",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

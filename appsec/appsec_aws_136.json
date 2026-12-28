@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Encrypting your ECR repositories helps protect your data from unauthorized access or tampering. That way, you can ensure that only authorized users can access and modify the contents of your repositories. Such action can help protect against external threats such as hackers or malware, as well as internal threats such as accidental or unauthorized access.",
+  "mapped_rule": "",
+  "name": "Unencrypted ECR repositories misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-136",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::ECR::Repository Arguments: Properties.EncryptionConfiguration.EncryptionType Resources: KMSEncryption: Type: AWS::ECR::Repository Properties: ... + EncryptionConfiguration: + EncryptionType: \"KMS\" ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_136",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

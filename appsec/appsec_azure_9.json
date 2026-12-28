@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Ensure that RDP access is restricted from the internet",
+  "mapped_rule": "",
+  "name": "Azure RDP Internet access is not restricted misconfiguration detected in code",
+  "path": "iac-security/networking/appsec-azure-9",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_network_security_rule Arguments: access + protocol + destination_port_range + source_address_prefix resource \"azurerm_network_security_rule\" \"example\" { ... - access = \"Allow\" - protocol = \"TCP\" - destination_port_range = [\"3389\" / <port range including 3389>]] - source_address_prefix = \"*\" / \"0.0.0.0\" / \"<nw>/0\" / \"/0\" / \"internet\" / \"any\" ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_9",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Sensitive Ports",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "ElastiCache for Redis offers optional encryption in transit. In-transit encryption provides an additional layer of data protection when transferring data over standard HTTPS protocol. In-transit encryption can only be enabled on Redis replication groups at time of their creation. ElastiCache for Redis in-transit encryption enables the following features: Encrypted connections: server and client connections are Secure Socket Layer (SSL) encrypted. Encrypted replication: data transfer between primary replicas is encrypted. Server authentication. Client authentication. //",
+  "mapped_rule": "8d5d0339-c7be-4913-a610-3c7195106f60",
+  "name": "AWS ElastiCache Redis cluster with in-transit encryption disabled (Replication group) misconfigurati",
+  "path": "iac-security/public-exposure/appsec-aws-30",
+  "provider": "AWS",
+  "remediation": "Resources: ReplicationGroup: Type: 'AWS::ElastiCache::ReplicationGroup' Properties: ... + TransitEncryptionEnabled: True",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_30",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

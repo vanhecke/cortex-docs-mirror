@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "This rule identifies App Flow connector profile which are encrypted with default KMS keys and not with Keys managed by Customer. It is a best practice to use customer managed KMS Keys to encrypt your App Flow connector profile data. It gives you full control over the encrypted data.",
+  "mapped_rule": "",
+  "name": "AWS App Flow connector profile does not use Customer Managed Keys (CMKs) misconfiguration detected i",
+  "path": "iac-security/storage/appsec-aws-264",
+  "provider": "AWS",
+  "remediation": "resource \"aws_appflow_connector_profile\" \"pass\" { name = \"example_profile\" connector_type = \"Redshift\" connection_mode = \"Public\" kms_arn = aws_kms_key.example.arn connector_profile_config { connector_profile_credentials { redshift { password = aws_redshift_cluster.example.master_password username = aws_redshift_cluster.example.master_username } } connector_profile_properties { redshift { bucket_name = aws_s3_bucket.example.name database_url = \"jdbc:redshift://${aws_redshift_cluster.example.endpoint}/${aws_redshift_cluster.example.database_name}\" role_arn = aws_iam_role.example.arn } } } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_264",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Ensure that Azure Key Vault disables public network access",
+  "mapped_rule": "",
+  "name": "Azure Key Vault Public Network Access Control misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-189",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_key_vault Arguments: public_network_access_enabled network_acls resource \"azurerm_key_vault\" \"example\" { name = \"example-kv\" resource_group_name = azurerm_resource_group.example.name location = azurerm_resource_group.example.location # ... other configurations ... + public_network_access_enabled = false network_acls { #... configurations... + ip_rules = [\"<valid_ip_range>\"] } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_189",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "The best practice for merging new code into a code base is to have at least two reviewers. AWS CodeCommit can enforce this policy.",
+  "mapped_rule": "",
+  "name": "AWS Codecommit branch changes has less than 2 approvals misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-257",
+  "provider": "AWS",
+  "remediation": "resource \"aws_codecommit_approval_rule_template\" \"example\" { ... content = <<EOF { \"Version\": \"2018-11-08\", \"DestinationReferences\": [\"refs/heads/master\"], \"Statements\": [{ \"Type\": \"Approvers\", + \"NumberOfApprovalsNeeded\": 2, \"ApprovalPoolMembers\": [\"arn:aws:sts::123456789012:assumed-role/CodeCommitReview/*\"] }] } EOF ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_257",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Overly Permissive",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

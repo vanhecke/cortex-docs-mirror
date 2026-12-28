@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Using a vulnerable version of Apache Log4j library might enable attackers to exploit a Lookup mechanism that supports making requests using special syntax in a format string which can potentially lead to a risky code execution, data leakage and more. Set your Cloud Armor to prevent executing such mechanism using the rule definition below. Learn more around CVE-2021-44228",
+  "mapped_rule": "67f7e9ec-ff60-4a77-98f0-a102a1352fda",
+  "name": "GCP Cloud Armor policy not configured with cve-canary rule misconfiguration detected in code",
+  "path": "iac-security/monitoring/appsec-gcp-73",
+  "provider": "GCP",
+  "remediation": "Resource: google_compute_security_policy resource \"google_compute_security_policy\" \"example\" { name = \"example\" rule { action = \"deny(403)\" priority = 1 match { expr { expression = \"evaluatePreconfiguredExpr('cve-canary')\" } } } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_73",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Ingress Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

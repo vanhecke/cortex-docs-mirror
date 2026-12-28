@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule identifies the OCI Block Storage Volumes that are not encrypted with a Customer Managed Key (CMK). It is recommended that Block Storage Volumes should be encrypted with a Customer Managed Key (CMK), using Customer Managed Key (CMK), provides an additional level of security on your data by allowing you to manage your own encryption key lifecycle management for the Block Storage Volume.",
+  "mapped_rule": "",
+  "name": "OCI Block Storage Block Volumes are not encrypted with a Customer Managed Key (CMK) misconfiguration",
+  "path": "iac-security/storage/appsec-oci-3",
+  "provider": "ORACLE",
+  "remediation": "Resource: oci_core_volum Arguments: kms_key_id resource \"oci_core_volume\" \"pass\" { ... + kms_key_id = oci_kms_key.test_key.id ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_3",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

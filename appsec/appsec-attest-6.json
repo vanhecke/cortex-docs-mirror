@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "An image in the registry has a signature attached, but cryptographic verification fails — the signature does not match the payload (tamper or corrupt blob).",
+  "mapped_rule": "",
+  "name": "Invalid artifact signature detected in registry",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-6",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-6",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "Attestation Integrity Violation",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

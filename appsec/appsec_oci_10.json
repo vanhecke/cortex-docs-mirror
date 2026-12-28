@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule identifies the OCI Object Storage buckets that are publicly accessible. Monitoring and alerting on publicly accessible buckets will help in identifying changes to the security posture and thus reduces risk for sensitive data being leaked. It is recommended that no bucket be publicly accessible.",
+  "mapped_rule": "",
+  "name": "OCI Object Storage bucket is publicly accessible misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-oci-10",
+  "provider": "ORACLE",
+  "remediation": "Resource: oci_objectstorage_bucket Arguments: access_type resource \"oci_objectstorage_bucket\" \"pass2\" { ... access_type = \"NoPublicAccess\" ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_10",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Permissions",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

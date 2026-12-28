@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Client certificates allow the Web App to require a certificate for incoming requests. Only clients that have a valid certificate will be able to reach the app. The TLS mutual authentication technique in enterprise environments ensures the authenticity of clients to the server. If incoming client certificates are enabled only an authenticated client with valid certificates can access the app.",
+  "mapped_rule": "b2b42ffc-6552-4e5c-a189-7f76e4adb53b",
+  "name": "Azure App Service Web app client certificate is disabled misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-17",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_app_service Arguments: client_cert_enabled resource \"azurerm_app_service\" \"example\" { ... + client_cert_enabled = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_17",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

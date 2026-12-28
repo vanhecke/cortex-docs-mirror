@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Ensure Azure Service Bus is using the latest version of TLS encryption",
+  "mapped_rule": "",
+  "name": "Azure Service Bus Without Latest TLS Encryption misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-205",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_servicebus_namespace Arguments: minimum_tls_version resource \"azurerm_servicebus_namespace\" \"example\" { name = \"example-namespace\" # ... other configurations ... + minimum_tls_version = \"1.2\" # ... other configurations ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_205",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

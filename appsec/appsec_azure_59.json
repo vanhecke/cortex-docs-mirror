@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "As a best practice, do not allow anonymous/public access to blob containers unless you have a very good reason. Instead, you should consider using a shared access signature token for providing controlled and time-limited access to blob containers. 'Public access level' allows you to grant anonymous/public read access to a container and the blobs within Azure blob storage. By doing so, you can grant read-only access to these resources without sharing your account key, and without requiring a shared access signature.",
+  "mapped_rule": "",
+  "name": "Azure storage account does allow public access misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-59",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_storage_account Arguments: allow_blob_public_access resource \"azurerm_storage_account\" \"pike\" { ... + public_network_access_enabled = false ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_59",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Storage Buckets",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

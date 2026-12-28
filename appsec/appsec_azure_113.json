@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "By ensuring that your SQL server is not public, you can help protect your data from unauthorized access or tampering. Public SQL servers are accessible over the internet, which can make them vulnerable to external threats such as hackers or malware. By making it private, you can help ensure that only authorized users can access the data.",
+  "mapped_rule": "",
+  "name": "SQL Server is enabled for public network access misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-113",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_mssql_server Arguments: public_network_access_enabled resource \"azurerm_mssql_server\" \"example\" { ... + public_network_access_enabled = false }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_113",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Database Endpoints",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

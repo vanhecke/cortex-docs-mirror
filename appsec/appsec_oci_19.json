@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "Security list are stateful and provide filtering of ingress/egress network traffic to OCI resources. We recommend that security groups do not allow unrestricted ingress access to port 22. Removing unfettered connectivity to remote console services, such as SSH, reduces a server's exposure to risk.",
+  "mapped_rule": "",
+  "name": "OCI Security List allows all traffic on SSH port (22) misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-oci-19",
+  "provider": "ORACLE",
+  "remediation": "resource \"oci_core_security_list\" \"pass0\" { ... ingress_security_rules { ... source = \"0.0.0.0/0\" tcp_options { max = 25 + min = 25 - min = 22 ... } } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_19",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Sensitive Ports",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Redshift clusters deployed within a VPC can be accessed from: the Internet, EC2 Instances outside the VPC via VPN, bastion hosts that you can launch in your public subnet, and using Amazon Redshift's Publicly Accessible option. To use public connectivity, create your Redshift clusters with the Publicly Accessible option set to Yes, your Redshift clusters within a VPC will be fully accessible outside your VPC. If you do not want your Redshift clusters accessible from the Internet or outside your VPC, disable the Redshift Publicly Accessible option. If your AWS account allows you to create EC2-Classic clusters, the default option for Publicly Accessible is No. Public access to a Redshift cluster can increase the opportunity for malicious activity such as SQL injections or Distributed Denial of Service (DDoS) attacks.",
+  "mapped_rule": "363c26e8-3875-4b4c-a8e2-809f7fc8457f",
+  "name": "AWS Redshift cluster instance with public access setting enabled misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-aws-87",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::Redshift::Cluster Arguments: Properties.PubliclyAccessible Type: \"AWS::Redshift::Cluster\" Properties: ... - PubliclyAccessible: true + PubliclyAccessible: false",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_87",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Database Endpoints",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

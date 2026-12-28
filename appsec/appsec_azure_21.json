@@ -1,0 +1,20 @@
+{
+  "category": "Monitoring",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "The alert notifications setting within an Azure Security Center contact configuration specifies whether email notifications for high severity alerts are sent to the security contact. Enabling this setting ensures that the designated contacts are promptly informed of high severity security alerts, allowing for a quicker response to potential security incidents.",
+  "mapped_rule": "",
+  "name": "Azure Microsoft Defender for Cloud security alert email notification is not set misconfiguration det",
+  "path": "iac-security/monitoring/appsec-azure-21",
+  "provider": "AZURE",
+  "remediation": "Resource: Microsoft.Security/securityContacts Property: properties.alertNotifications { \"type\": \"Microsoft.Security/securityContacts\", \"apiVersion\": \"2020-01-01\", \"name\": \"default\", \"properties\": { \"email\": \"security_contact@example.com\", + \"alertNotifications\": \"On\", \"phone\": \"(555) 555-5555\", \"alertsToAdmins\": \"Off\" // Or \"On\", depending on organizational requirements } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_21",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Alerting And Notifications",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

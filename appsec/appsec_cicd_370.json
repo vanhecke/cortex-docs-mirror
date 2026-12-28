@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "An MCP Server invoked from a CI/CD pipeline references a server that has not yet been reviewed and approved by the AppSec team in the Cortex Cloud Supply Chain Tools portal. The server is in 'Pending' status — its security posture has not been formally evaluated.",
+  "mapped_rule": "",
+  "name": "Unapproved MCP Server in Use in the Pipeline",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-370",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_370",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

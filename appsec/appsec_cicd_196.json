@@ -1,0 +1,20 @@
+{
+  "category": "Supply Chain",
+  "details": {},
+  "framework": "",
+  "impact": "Volatile or development orbs are mutable, as they can be overwritten with new versions. Malicious actors who gain control of the registry will be able to push a malicious orb with an existing version. The orb will be pulled automatically by the pipeline, leading to code execution in the pipeline.",
+  "mapped_rule": "",
+  "name": "Mutable orb used in the pipeline",
+  "path": "ci-cd-security/third-party-services/appsec-cicd-196",
+  "provider": "",
+  "remediation": "It is recommended to use immutable production orbs which follow semver (semantic versioning) [Major].[Minor].[Patch], as they cannot be deleted or edited. For additional information, refer to: https://circleci.com/docs/orb-concepts/#semantic-versioning.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_196",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

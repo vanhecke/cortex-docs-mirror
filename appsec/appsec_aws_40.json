@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "This rule identifies IAM policies attached to user. By default, IAM users, groups, and roles have no access to AWS resources. IAM policies are the means by which privileges are granted to users, groups, or roles. It is recommended that IAM policies be applied directly to groups but not users.",
+  "mapped_rule": "2b7e07ba-56c8-42db-8db4-a4b65f5066c4",
+  "name": "AWS IAM policy attached to users misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-40",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::IAM::Policy Arguments: Properties.Users { \"Resources: ExamplePolicy: Type: 'AWS::IAM::Policy' Properties: ... - Users: - - example_user\", }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_40",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Overly Permissive",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

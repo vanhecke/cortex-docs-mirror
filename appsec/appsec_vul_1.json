@@ -1,0 +1,20 @@
+{
+  "category": "Vulnerabilities",
+  "details": {},
+  "framework": "SCA",
+  "impact": "Docker image scan found vulnerabilities",
+  "mapped_rule": "",
+  "name": "Vulnerability found in code",
+  "path": "vulnerabilities/appsec-vul-1",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_VUL_1",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

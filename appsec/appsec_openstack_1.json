@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule is designed to flag any instances where OpenStack passwords, tokens, or application_credential_secrets are hardcoded directly into the provider. The primary concern here is a matter of security. When sensitive credentials such as passwords or tokens are hardcoded, they can potentially be exposed to unauthorized users. If this occurs, the unauthorized user can have access to sensitive data in the OpenStack environment. Therefore, this rule helps to prevent security breaches by ensuring that credentials are not hardcoded and are instead managed securely.",
+  "mapped_rule": "",
+  "name": "OpenStack hard coded password, token, or application_credential_secret exists in provider misconfigu",
+  "path": "iac-security/iam/appsec-openstack-1",
+  "provider": "OTHER",
+  "remediation": "Resource: TBD Arguments: TBD To fix the issue, remove any hard-coded secrets, tokens, or application_credential_secrets in your OpenStack provider. Instead, use environment variables or supply these credentials through a secure mechanism. The above code is secure because no sensitive data (like a password) is hard-coded into the OpenStack Provider configuration. Instead, the password is referenced as a variable var.password, which would typically be set using an environment variable or secure vault storage, limiting exposure of sensitive data. provider \"openstack\" { user_name = \"admin\" tenant_name = \"admin\" password = var.password // Set your password as a variable auth_url = \"https://my-openstack.org:5000/v3/\" region = \"RegionOne\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OPENSTACK_1",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

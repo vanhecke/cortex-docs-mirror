@@ -1,0 +1,20 @@
+{
+  "category": "Data Protection",
+  "details": {},
+  "framework": "",
+  "impact": "A private repository made public allows anyone to access the source code in the repository and to retrieve hard-coded credentials and potentially sensitive information. An attacker might also perform a Public-PPE (3PE) attack and reach the production environment. For more on 3PE see https://www.paloaltonetworks.com/blog/prisma-cloud/poisoned-pipeline-execution-deep-dive Note that the severity of this risk is reduced on self hosted instances that are not accessible over the internet.",
+  "mapped_rule": "",
+  "name": "BitBucket private repository made public",
+  "path": "ci-cd-security/data-protection/appsec-cicd-245",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_245",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

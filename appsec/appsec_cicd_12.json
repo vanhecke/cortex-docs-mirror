@@ -1,0 +1,20 @@
+{
+  "category": "Data Protection",
+  "details": {},
+  "framework": "",
+  "impact": "The repository sends events to a webhook over an unencrypted layer. An attacker executing a man-in-the-middle attack can steal or modify the data sent to the webhook.",
+  "mapped_rule": "",
+  "name": "Webhooks sent over unencrypted channel detected",
+  "path": "ci-cd-security/data-protection/appsec-cicd-12",
+  "provider": "",
+  "remediation": "Only use webhooks that support encryption in transit protocols.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_12",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

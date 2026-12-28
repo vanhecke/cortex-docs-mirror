@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Enabling audit logs for Amazon DocumentDB (DocDB) can help you to monitor and track activity within your DocDB cluster. Audit logs provide a record of database activity, including details about the activity itself (e.g., which database was accessed, what type of operation was performed), as well as information about the user or application that initiated the activity.",
+  "mapped_rule": "",
+  "name": "DocDB does not have audit logs enabled misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-104",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::DocDB::DBClusterParameterGroup Arguments: Parameters.audit_logs Resources: DocDBParameterGroupEnabled: Type: \"AWS::DocDB::DBClusterParameterGroup\" Properties: ... + Parameters: + audit_logs: \"enabled\" ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_104",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Alerting",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

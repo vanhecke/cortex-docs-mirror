@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "AWS IAM users access AWS resources using different types of credentials, such as passwords or access keys. Credentials Exposure actions return credentials as part of the API response, such as ecr:GetAuthorizationToken, iam:UpdateAccessKey, and others. For more info, visit cloudsplaning documentation https://cloudsplaining.readthedocs.io/en/latest/glossary/credentials-exposure/",
+  "mapped_rule": "",
+  "name": "Credentials exposure actions return credentials in an API response misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-107",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::IAM::Policy / AWS::IAM::ManagedPolicy / AWS::IAM::Group / AWS::IAM::Role / AWS::IAM::User Arguments: Effect + Actions Resources: AdminDeny: Type: 'AWS::IAM::ManagedPolicy' Properties: ... PolicyDocument: ... Statement: - Effect: Allow Action: - 'lambda:CreateFunction' - 'lambda:CreateEventSourceMapping' - 'dynamodb:CreateTable' Resource: '*'",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_107",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Credential Exposure",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

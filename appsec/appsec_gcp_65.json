@@ -1,0 +1,20 @@
+{
+  "category": "Kubernetes",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Cluster Administrators should leverage G Suite Groups and Cloud IAM to assign Kubernetes user roles to a collection of users, instead of to individual emails using only Cloud IAM. On- and off-boarding users is often difficult to automate and prone to error. Using a single source of truth for user permissions via G Suite Groups reduces the number of locations that an individual must be off-boarded from, and prevents users gaining unique permissions sets that increase the cost of audit.",
+  "mapped_rule": "",
+  "name": "Kubernetes RBAC users are not managed with Google Groups for GKE misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-gcp-65",
+  "provider": "GCP",
+  "remediation": "Resource: google_container_cluster Arguments: authenticator_groups_config.security_group resource \"google_container_cluster\" \"example\" { name = var.name location = var.location project = data.google_project.project.name + authenticator_groups_config{ + security_group=\"gke-security-groups@yourdomain.com\" + }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_65",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Access Control",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

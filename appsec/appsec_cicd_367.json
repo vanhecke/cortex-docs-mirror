@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "An MCP Server invoked in a CI/CD pipeline has been archived or explicitly deprecated by its vendor or maintainer. Archived projects receive no security patches, bug fixes, or updates. Every pipeline run continues to pull and execute abandoned software.",
+  "mapped_rule": "",
+  "name": "Archived or Deprecated MCP Server is detected in a Pipeline",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-367",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_367",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

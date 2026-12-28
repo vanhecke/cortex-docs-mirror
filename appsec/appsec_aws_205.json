@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "It is recommended not to give the ability to launch AMIs across multiple accounts, and if it is implemented, make sure it is properly used.",
+  "mapped_rule": "",
+  "name": "AWS AMI launch permissions are not limited misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-205",
+  "provider": "AWS",
+  "remediation": "resource \"aws_ami_launch_permission\" \"remove_equivalent_block\" { - image_id = \"ami-2345678\" - account_id = \"987654321\" - }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_205",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Overly Permissive",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

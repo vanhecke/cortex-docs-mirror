@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "An MCP Server invoked in a CI/CD pipeline runs directly on the pipeline runner (via npx, node, python, or uvx) without container isolation. If compromised, the server has full access to the runner's file system, environment variables (including CI secrets), network, and any credentials available to the pipeline.",
+  "mapped_rule": "",
+  "name": "Non-Containerized MCP Server is detected in a Pipeline",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-365",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_365",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

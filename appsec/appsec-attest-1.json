@@ -1,0 +1,20 @@
+{
+  "category": "Artifact Integrity Validation",
+  "details": {},
+  "framework": "",
+  "impact": "The cortex-cli attest sign command failed during a CI/CD pipeline run (e.g. key unavailable, token rejected, registry push permission denied). The build artifact was NOT signed.",
+  "mapped_rule": "",
+  "name": "Artifact signing operation failure detected in pipeline",
+  "path": "ci-cd-security/artifact-integrity-validation/appsec-attest-1",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC-ATTEST-1",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "Attestation Lifecycle Failure",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

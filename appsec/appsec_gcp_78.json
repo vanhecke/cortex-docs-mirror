@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "Ensure Cloud storage has versioning enabled",
+  "mapped_rule": "",
+  "name": "GCP Cloud storage does not have versioning enabled misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-gcp-78",
+  "provider": "GCP",
+  "remediation": "resource \"google_storage_bucket\" \"pass\" { name = \"foo\" location = \"EU\" versioning = { enabled = true }= }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_GCP_78",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Versioning",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

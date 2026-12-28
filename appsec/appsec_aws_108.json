@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Data Exfiltration actions allow certain read-only IAM actions without resource constraints, such as s3:GetObject, ssm:GetParameter*, or secretsmanager:GetSecretValue. Unrestricted s3:GetObject permissions has a long history of customer data leaks. ssm:GetParameter* and secretsmanager:GetSecretValue are both used to access secrets. rds:CopyDBSnapshot and rds:CreateDBSnapshot can be used to exfiltrate RDS database contents. For more information, visit the cloudsplaining documentation.",
+  "mapped_rule": "",
+  "name": "Data exfiltration allowed without resource constraints misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-108",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::IAM::ManagedPolicy Arguments: Effect + Actions Type: 'AWS::IAM::ManagedPolicy' Properties: ... PolicyDocument: ... Statement: - Effect: Allow Action: - 's3:GetBucketTagging' - - 's3:GetObject' - - 'ssm:GetParameter' - - 'ssm:GetParameters' - - 'ssm:GetParametersByPath' - - 'secretsmanager:GetSecretValue' Resource: '*'",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_108",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Overly Permissive",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "This rule identifies Security list that allow inbound traffic on RDP port (3389) from the public internet. As a best practice, restrict security groups to only allow permitted traffic and limit brute force attacks on your network.",
+  "mapped_rule": "",
+  "name": "OCI security lists allows unrestricted ingress access to port 3389 misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-oci-20",
+  "provider": "ORACLE",
+  "remediation": "resource \"oci_core_security_list\" \"pass0\" { ... ingress_security_rules { ... source = \"0.0.0.0/0\" tcp_options { max = 4000 + min = 3390 - min = 3389 ... } } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_20",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Sensitive Ports",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

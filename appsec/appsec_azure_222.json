@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Azure Web Apps are a fully managed platform for building, deploying, and scaling web apps. They can be configured to allow public access over the internet or restricted access through Virtual Networks and VPNs. This rule checks whether public network access to Azure Web Apps is disabled.",
+  "mapped_rule": "6db58a3a-760a-4cf6-bb3e-b807f6e41bfc",
+  "name": "Azure App Service web apps with public network access misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-222",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_linux_web_app azurerm_windows_web_app Arguments: public_network_access_enabled resource \"azurerm_linux_web_app\" \"example\" { name = \"example-app\" resource_group_name = azurerm_resource_group.example.name location = azurerm_resource_group.example.location # ... other configurations ... + public_network_access_enabled = false } resource \"azurerm_windows_web_app\" \"example\" { name = \"example-app\" resource_group_name = azurerm_resource_group.example.name location = azurerm_resource_group.example.location # ... other configurations ... + public_network_access_enabled = false }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_222",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "APIs",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "A Supply Chain Tool is in Pending status in the Cortex-Cloud Supply Chain Tools portal, yet, it is still being used in a pipeline",
+  "mapped_rule": "",
+  "name": "A pipeline is using an unapproved Supply Chain Tool",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-346",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_346",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

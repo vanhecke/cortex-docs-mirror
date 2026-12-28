@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "Ensure the Azure CDN endpoint is using the latest version of TLS encryption",
+  "mapped_rule": "",
+  "name": "Azure CDN Using Outdated TLS Encryption misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-azure-200",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_cdn_endpoint_custom_domain Arguments: cdn_managed_https or user_managed_https resource \"azurerm_cdn_endpoint_custom_domain\" \"example\" { name = \"example-cdn-custom-domain\" # ... other configurations ... cdn_managed_https { # ... other configurations ... + tls_version = \"TLS12\" # ... other configurations ... } # or user_managed_https { # ... other configurations ... + tls_version = \"TLS12\" # ... other configurations ... } # ... other configurations ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_200",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

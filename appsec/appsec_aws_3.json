@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "Encrypting EBS volumes ensures that replicated copies of your images are secure even if they are accidentally exposed. AWS EBS encryption uses AWS KMS customer master keys (CMK) when creating encrypted volumes and snapshots. Storing EBS volumes in their encrypted state reduces the risk of data exposure or data loss. We recommend you encrypt all data stored in the EBS.",
+  "mapped_rule": "",
+  "name": "AWS EBS volumes are not encrypted misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-3",
+  "provider": "AWS",
+  "remediation": "{ \"Resources: NewVolume: Type: AWS::EC2::Volume Properties: ... + Encrypted: true\", }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_3",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

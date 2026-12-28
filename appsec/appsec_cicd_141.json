@@ -1,0 +1,20 @@
+{
+  "category": "Dependency Chains",
+  "details": {},
+  "framework": "",
+  "impact": "In common package.json configurations, the \"npm install\" command updates and installs package versions. \"npm install\" doesn't check for package integrity, allowing attackers who have gained control of a dependency package to upload a malicious version, which is then downloaded and installed automatically when running \"npm install\".",
+  "mapped_rule": "",
+  "name": "Packages insecurely installed through “npm install” command in Circle CI pipeline",
+  "path": "ci-cd-security/dependency-chains/appsec-cicd-141",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_141",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

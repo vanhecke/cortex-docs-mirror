@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Ensure that 'Public access level' is set to Private for blob containers",
+  "mapped_rule": "",
+  "name": "Azure storage account has a blob container that is publicly accessible misconfiguration detected in",
+  "path": "iac-security/public-exposure/appsec-azure-34",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_storage_container Arguments: container_access_type resource \"azurerm_storage_container\" \"example\" { ... + container_access_type = \"private\" }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_34",
+  "sections": [],
+  "severity": "HIGH",
+  "subcategory": "Storage Buckets",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

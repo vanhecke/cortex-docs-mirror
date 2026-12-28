@@ -1,0 +1,20 @@
+{
+  "category": "Sast",
+  "details": {},
+  "framework": "SAST",
+  "impact": "Code weakness found in code",
+  "mapped_rule": "",
+  "name": "3rd party security weakness found in code",
+  "path": "sast/appsec-sast-1",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_SAST_1",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Vulnerability scanning for container images is a critical security feature that helps to identify software flaws in your container images. It is highly recommended to enable this feature in Azure Container Registry to identify and fix vulnerabilities before they can be exploited. This rule checks whether the Azure Container Registry has vulnerability scanning enabled by requiring a SKU of Standard or Premium.",
+  "mapped_rule": "",
+  "name": "Vulnerability Scanning not enabled for Azure Container Registry misconfiguration detected in code",
+  "path": "iac-security/monitoring/appsec-azure-163",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_container_registry Arguments: sku // Note: Vulnerability scanning is only available for 'Standard' or 'Premium' SKUs. resource \"azurerm_container_registry\" \"example\" { name = \"exampleContainerRegistry\" resource_group_name = azurerm_resource_group.example.name location = azurerm_resource_group.example.location + sku = \"Standard\" admin_enabled = false }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_163",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

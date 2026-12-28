@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "A deprecated Jenkins plugin is used in a Jenkins Instance. When a plugin is deprecated, it is often because the maintainer has stopped updating it. If a new security flaw is discovered in the plugin, there will be no official patch to fix it. Moreover, hackers specifically look for known vulnerabilities in older software versions. A single deprecated plugin can serve as an entry point for an attacker to gain control over your entire CI/CD pipeline.",
+  "mapped_rule": "",
+  "name": "A deprecated Jenkins plugin is used on a Jenkins Instance",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-349",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_349",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

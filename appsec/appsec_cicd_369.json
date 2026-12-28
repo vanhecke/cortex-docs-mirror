@@ -1,0 +1,20 @@
+{
+  "category": "Pipeline Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "An MCP Server invoked from a CI/CD pipeline references a server that has been explicitly marked as 'Rejected' in the Cortex Cloud Supply Chain Tools portal. The AppSec team has formally evaluated and determined this server unsafe or non-compliant for use.",
+  "mapped_rule": "",
+  "name": "Rejected MCP Server in Use in the Pipeline",
+  "path": "ci-cd-security/pipeline-configuration/appsec-cicd-369",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_369",
+  "sections": [],
+  "severity": "CRITICAL",
+  "subcategory": "3rd Party Services",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

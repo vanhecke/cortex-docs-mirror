@@ -1,0 +1,20 @@
+{
+  "category": "Kubernetes",
+  "details": {},
+  "framework": "Helm, Kubernetes, Kustomize",
+  "impact": "Automate service accounts management. When you create a pod, if you do not specify a service account, it is automatically assigned the default service account in the same namespace. You should create your own service account and let the API server manage its security tokens.",
+  "mapped_rule": "",
+  "name": "The admission control plugin ServiceAccount is not set misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-k8s-82",
+  "provider": "OTHER",
+  "remediation": "Kind: Pod { \"apiVersion: v1 kind: Pod metadata: creationTimestamp: null labels: component: kube-apiserver tier: control-plane name: kube-apiserver namespace: kube-system spec: containers: - command: + - kube-apiserver + - --enable-admission-plugins=ServiceAccount image: gcr.io/google_containers/kube-apiserver-amd64:v1.6.0 ...\", }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_K8S_82",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Native Security Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

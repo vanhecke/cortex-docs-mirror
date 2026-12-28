@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule identifies the OCI Virtual Cloud Networks (VCN) that lack ingress rules configured in their security lists. It is recommended that Virtual Cloud Networks (VCN) security lists are configured with ingress rules which provide stateful and stateless firewall capability to control network access to your instances.",
+  "mapped_rule": "",
+  "name": "OCI VCN has no inbound security list misconfiguration detected in code",
+  "path": "iac-security/public-exposure/appsec-oci-16",
+  "provider": "ORACLE",
+  "remediation": "Resource: oci_core_security_list Arguments: vcn_id + ingress_security_rules resource \"oci_core_security_list\" \"pass\" { compartment_id = oci_identity_compartment.tf-compartment.id vcn_id = oci_core_vcn.test_vcn.id + ingress_security_rules { + protocol = \"all\" + source=\"192.168.1.0/24\" + } }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_OCI_16",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Ingress Controls",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

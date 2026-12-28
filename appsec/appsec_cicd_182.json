@@ -1,0 +1,20 @@
+{
+  "category": "Data Protection",
+  "details": {},
+  "framework": "",
+  "impact": "SSL Verification is disabled for a project service hook, which instructs Azure Repos to not verify the identity of the remote server. The lack of verification enables attackers to perform a Man In The Middle attack, and to expose the transmitted data.",
+  "mapped_rule": "",
+  "name": "Project service hook SSL verification is disabled",
+  "path": "ci-cd-security/data-protection/appsec-cicd-182",
+  "provider": "",
+  "remediation": "To enable SSL Verification for a service hook: In Azure Repos, browse to Project Settings. Under Service hooks, select the relevant webhook. Uncheck the Accept untrusted SSL certificates setting.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_182",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

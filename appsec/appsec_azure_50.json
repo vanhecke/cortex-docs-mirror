@@ -1,0 +1,20 @@
+{
+  "category": "Compute",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "Ensure that your Microsoft Azure virtual machines (VMs) do not have extensions installed in order to follow your organization's security and compliance requirements. Azure virtual machine extensions are small cloud applications that provide post-deployment configuration and automation tasks for virtual machines. These extensions run with administrative privileges and could potentially access any configuration file or piece of data on a virtual machine.",
+  "mapped_rule": "",
+  "name": "Virtual Machine extensions are installed misconfiguration detected in code",
+  "path": "iac-security/compute/appsec-azure-50",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_virtual_machine, azurerm_linux_virtual_machine Arguments: allow_extension_operations resource \"azurerm_linux_virtual_machine\" \"example\" { ... ~ allow_extension_operations=false }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_50",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Unsanctioned Resource Or Type",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "category": "IAM",
+  "details": {},
+  "framework": "CloudFormation, Serverless, Terraform, Terraform Plan",
+  "impact": "This rule identifies AWS Private ECR repositories that have overly permissive registry policies. An ECR(Elastic Container Registry) repository is a collection of Docker images available on the AWS cloud. These images might contain sensitive information which should be restricted to unauthorized users.",
+  "mapped_rule": "8ce95833-8811-4ab6-b475-d8c9a59dbca6",
+  "name": "AWS Private ECR repository policy is overly permissive misconfiguration detected in code",
+  "path": "iac-security/iam/appsec-aws-32",
+  "provider": "AWS",
+  "remediation": "Resource: AWS::ECR::Repository Argument: Properties.RepositoryPolicyText.Statement.Principal Resources: MyRepository: Type: AWS::ECR::Repository Properties: ... RepositoryPolicyText: ... Statement: - ... - Principal: \"*\" + Principal: + AWS: + - \"arn:aws:iam::123456789012:user/Bob\" + - ...",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_32",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Permissions",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

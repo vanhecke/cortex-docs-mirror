@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform, Terraform Plan",
+  "impact": "This rule identifies the AWS Kinesis streams which are encrypted with default KMS keys and not with Master Keys managed by Customer. It is a best practice to use customer managed Master Keys to encrypt your Amazon Kinesis streams data. It gives you full control over the encrypted data.",
+  "mapped_rule": "",
+  "name": "AWS Kinesis streams encryption is using default KMS keys instead of Customer's Managed Master Keys m",
+  "path": "iac-security/storage/appsec-aws-185",
+  "provider": "AWS",
+  "remediation": "Resource: aws_kinesis_stream Arguments: kms_key_id resource \"aws_kinesis_stream\" \"pass\" { ... kms_key_id = aws_kms_key.sse_aws_kms_key_id.id }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_185",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

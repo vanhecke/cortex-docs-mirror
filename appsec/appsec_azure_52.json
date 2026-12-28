@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "ARM, Bicep, Terraform, Terraform Plan",
+  "impact": "The Transport Layer Security (TLS) protocol secures transmission of data between servers and web browsers over the internet using standard encryption technology. To follow security best practices and the latest PCI compliance standards, enable the latest version of TLS protocol (i.e. TLS 1.2) for all your MSSQL servers.",
+  "mapped_rule": "72f2c9e3-cbbd-4643-8978-e8319e5087b1",
+  "name": "MSSQL is not using the latest version of TLS encryption misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-azure-52",
+  "provider": "AZURE",
+  "remediation": "Resource: azurerm_mssql_server Arguments: minimum_tls_version resource \"azurerm_mssql_server\" \"examplea\" { ... + minimum_tls_version = \"1.2\" ... }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AZURE_52",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

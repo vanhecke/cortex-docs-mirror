@@ -1,0 +1,20 @@
+{
+  "category": "System Configuration",
+  "details": {},
+  "framework": "",
+  "impact": "Jenkins Core version in use has known vulnerabilities which may be exploited by an adversary with access to the system.",
+  "mapped_rule": "",
+  "name": "Vulnerable Jenkins version in use",
+  "path": "ci-cd-security/system-configurations/appsec-cicd-11",
+  "provider": "",
+  "remediation": "Update the Jenkins Core to the latest available version.",
+  "remediation_heading": "Recommended Solution - Buildtime",
+  "rule_id": "APPSEC_CICD_11",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

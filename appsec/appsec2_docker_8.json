@@ -1,0 +1,20 @@
+{
+  "category": "Public Exposure",
+  "details": {},
+  "framework": "DOCKER",
+  "impact": "Utilizing the --allow-unauthenticated or --force-yes option with the APT package manager (apt-get) in Dockerfiles poses a security concern. These flags allow the installation of packages without verifying their authenticity, effectively bypassing the signature verification process. Without proper signature verification, there's a heightened risk of installing tampered or malicious packages. This can introduce vulnerabilities or malicious software into your Docker images, potentially compromising the container's security and the integrity of applications running within.",
+  "mapped_rule": "",
+  "name": "Dockerfile APT package manager is configured to allow unauthenticated packages misconfiguration dete",
+  "path": "iac-security/compute/appsec2-docker-8",
+  "provider": "OTHER",
+  "remediation": "- RUN apt-get update && apt-get install -y --allow-unauthenticated somepackage + RUN apt-get update && apt-get install -y somepackage",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC2_DOCKER_8",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "Encryption And Protocols",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

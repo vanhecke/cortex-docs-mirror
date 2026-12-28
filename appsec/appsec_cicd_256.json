@@ -1,0 +1,20 @@
+{
+  "category": "Credential Hygiene",
+  "details": {},
+  "framework": "",
+  "impact": "Secrets exposed in build log files can be used by an attacker who has taken over an account with system access to move laterally throughout the organization. Exposed secrets can be caused by not taking the appropriate safeguards to protect credentials or by printing credentials in a manner that bypasses the feature’s ability to detect credentials.",
+  "mapped_rule": "",
+  "name": "Secrets found in logs of a GitLab CI pipeline",
+  "path": "ci-cd-security/credential-hygiene/appsec-cicd-256",
+  "provider": "",
+  "remediation": "",
+  "remediation_heading": "",
+  "rule_id": "APPSEC_CICD_256",
+  "sections": [],
+  "severity": "MEDIUM",
+  "subcategory": "",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}

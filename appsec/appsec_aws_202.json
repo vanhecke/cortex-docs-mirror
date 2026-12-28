@@ -1,0 +1,20 @@
+{
+  "category": "Storage",
+  "details": {},
+  "framework": "Terraform",
+  "impact": "This rule identifies the AWS MemoryDB that are configured with disabled in-transit data encryption. It is recommended that these resources will be configured with in-transit data encryption to minimize risk for sensitive data being leaked.",
+  "mapped_rule": "",
+  "name": "AWS MemoryDB data is not encrypted in transit misconfiguration detected in code",
+  "path": "iac-security/storage/appsec-aws-202",
+  "provider": "AWS",
+  "remediation": "resource \"aws_memorydb_cluster\" \"pass2\" { acl_name = \"open-access\" name = \"my-cluster\" node_type = \"db.t4g.small\" num_shards = 2 security_group_ids = [aws_security_group.example.id] snapshot_retention_limit = 7 subnet_group_name = aws_memorydb_subnet_group.example.id tls_enabled = true }",
+  "remediation_heading": "How to Fix",
+  "rule_id": "APPSEC_AWS_202",
+  "sections": [],
+  "severity": "LOW",
+  "subcategory": "Encryption",
+  "tags": [
+    "cortex-cloud",
+    "appsec"
+  ]
+}
