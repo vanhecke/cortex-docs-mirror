@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-27",
+  "sha": "e828f845f2f055a759ab283d60c014c9476f8e37",
+  "committed_at": "2026-12-27T19:04:05+02:00",
+  "packs": [
+    {
+      "name": "ApiModules",
+      "insertions": 120,
+      "deletions": 7
+    },
+    {
+      "name": "AzureFirewall",
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "name": "AzureStorageFileShare",
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "name": "AzureStorageTable",
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "name": "AzureWAF",
+      "insertions": 6,
+      "deletions": 1
+    },
+    {
+      "name": "Citrix",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 24,
+      "deletions": 7
+    },
+    {
+      "name": "F5Silverline",
+      "insertions": 5,
+      "deletions": 2
+    },
+    {
+      "name": "Halcyon",
+      "insertions": 8,
+      "deletions": 1
+    },
+    {
+      "name": "InternetData",
+      "insertions": 1709,
+      "deletions": 0
+    },
+    {
+      "name": "Koi",
+      "insertions": 17,
+      "deletions": 1
+    },
+    {
+      "name": "ML",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "Okta",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PaloAltoNetworks_Prisma_AIRs",
+      "insertions": 16468,
+      "deletions": 29
+    },
+    {
+      "name": "Phishing",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "RDAP",
+      "insertions": 257,
+      "deletions": 50
+    },
+    {
+      "name": "iZOOlogic",
+      "insertions": 30,
+      "deletions": 1
+    }
+  ],
+  "commits": [
+    {
+      "sha": "08d0c566d18239dddc71269502f36e8965fce8b3",
+      "subject": "Auto Updated Docker PR from 2026-12-13 GitLab Pipeline ID 15781612 [Success] (#46956)"
+    },
+    {
+      "sha": "9167d2b8b71aaccb12a70107e1242f619aa19886",
+      "subject": "[AUD Isolation] ML - from 2026-12-07 (#46903)"
+    },
+    {
+      "sha": "b0e579f1eefaf2ce4a2c839a192db72b04f32721",
+      "subject": "deprecation_notice_azure_packs (#46540)"
+    },
+    {
+      "sha": "6a18d3a76d16bfcca3199403fdb22a0c7a1b88ef",
+      "subject": "explicitly set supportedModules to xsiam in event collectors (#47056)"
+    },
+    {
+      "sha": "24d8adf61419aa5729be10248c2c527b396a9567",
+      "subject": "Epartington prisma airs aigw + playbooks (#46107) (#47069)"
+    },
+    {
+      "sha": "a3cdda3067415d3b4f4f0187daf626fcdbe74786",
+      "subject": "Fix typos in F5Silverline pack README (#47024) (#47079)"
+    },
+    {
+      "sha": "ded03899907c8f6e461a14d3943760952f8a7105",
+      "subject": "InternetData: new community pack (IP enrichment, ASN and domain lookups) (#47070)"
+    },
+    {
+      "sha": "cf4750baa6045f01c7bbd41c7e83abe5a4a1360e",
+      "subject": "XSUP-84298 RDAP: fix empty ARIN IP results and missing raw response (#47081)"
+    },
+    {
+      "sha": "e828f845f2f055a759ab283d60c014c9476f8e37",
+      "subject": "XSUP-81949: treat IPv4 CIDRs with host bits set as CIDRs, not URLs (#46982)"
+    }
+  ]
+}
