@@ -1,0 +1,2839 @@
+{
+  "book": "data-security",
+  "title": "Cortex Data Security Documentation",
+  "section": "data-security-documentation",
+  "page_count": 441,
+  "tree": [
+    {
+      "title": "Get started with Cortex Data Security",
+      "path": "get-started-with-cortex-data-security",
+      "type": "group",
+      "children": [
+        {
+          "title": "What is Cortex Data Security?",
+          "path": "get-started-with-cortex-data-security/readme",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Key features",
+          "path": "get-started-with-cortex-data-security/key-features",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Supported web browsers",
+          "path": "get-started-with-cortex-data-security/supported-web-browsers",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Use the interface",
+          "path": "get-started-with-cortex-data-security/use-the-interface",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Understand Cortex Data Security Licenses",
+          "path": "get-started-with-cortex-data-security/understand-cortex-data-security-licenses",
+          "type": "document",
+          "children": [
+            {
+              "title": "Data retention in Cortex Data Security",
+              "path": "get-started-with-cortex-data-security/understand-cortex-data-security-licenses/data-retention-in-cortex-data-security",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Data storage lifecycle",
+              "path": "get-started-with-cortex-data-security/understand-cortex-data-security-licenses/data-storage-lifecycle",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "License allocation",
+              "path": "get-started-with-cortex-data-security/understand-cortex-data-security-licenses/license-allocation",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "License expiration",
+              "path": "get-started-with-cortex-data-security/understand-cortex-data-security-licenses/license-expiration",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage your Data Security licenses",
+              "path": "get-started-with-cortex-data-security/understand-cortex-data-security-licenses/manage-your-data-security-licenses",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Upgrade your tenant",
+              "path": "get-started-with-cortex-data-security/understand-cortex-data-security-licenses/upgrade-your-tenant",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Security",
+      "path": "data-security",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cortex Data Security terminology",
+          "path": "data-security/cortex-data-security-terminology",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Data Security Posture Management",
+          "path": "data-security/data-security-posture-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Data Detection and Response",
+          "path": "data-security/data-detection-and-response",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "DLP Harmonization",
+          "path": "data-security/dlp-harmonization",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "AI Security Posture Management",
+          "path": "data-security/ai-security-posture-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Data Access Governance",
+          "path": "data-security/data-access-governance",
+          "type": "document",
+          "children": [
+            {
+              "title": "Data Pattern Inventory",
+              "path": "data-security/data-access-governance/data-pattern-inventory",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Supported assets in Cortex Data Security",
+          "path": "data-security/supported-assets-in-cortex-data-security",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Data Classification",
+          "path": "data-security/data-classification",
+          "type": "document",
+          "children": [
+            {
+              "title": "What is Cortex Data Classification?",
+              "path": "data-security/data-classification/what-is-cortex-data-classification",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "How to create and validate a custom data pattern",
+              "path": "data-security/data-classification/how-to-create-and-validate-a-custom-data-pattern",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Custom data patterns: Guardrails and syntax guide",
+                  "path": "data-security/data-classification/how-to-create-and-validate-a-custom-data-pattern/custom-data-patterns-guardrails-and-syntax-guide",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "How to disable and enable data patterns in Data Classification",
+              "path": "data-security/data-classification/how-to-disable-and-enable-data-patterns-in-data-classification",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "How to create and validate a custom data profile",
+              "path": "data-security/data-classification/how-to-create-and-validate-a-custom-data-profile",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "How to disable and enable data profiles in Cortex Data Classification",
+              "path": "data-security/data-classification/how-to-disable-and-enable-data-profiles-in-cortex-data-classification",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "How to report a false positive in Cortex Data Classification",
+              "path": "data-security/data-classification/how-to-report-a-false-positive-in-cortex-data-classification",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "How to use information protection labels",
+              "path": "data-security/data-classification/how-to-use-information-protection-labels-in-cortex-data-security",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Topic classification",
+              "path": "data-security/data-classification/topic-classification",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Agentic AI & Cortex Agentic Assistant",
+      "path": "agentic-ai-and-cortex-agentic-assistant",
+      "type": "group",
+      "children": [
+        {
+          "title": "About Agentic AI & the Cortex Agentic Assistant",
+          "path": "agentic-ai-and-cortex-agentic-assistant/agentic-ai",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Agentic Assistant use cases",
+          "path": "agentic-ai-and-cortex-agentic-assistant/agentic-assistant-use-cases",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Agentic Assistant security",
+          "path": "agentic-ai-and-cortex-agentic-assistant/agentic-assistant-security",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Data security agent",
+          "path": "agentic-ai-and-cortex-agentic-assistant/data-security-agent",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Onboard and configure",
+      "path": "onboard-and-configure",
+      "type": "group",
+      "children": [
+        {
+          "title": "Learn how to onboard and configure Cortex Data Security",
+          "path": "onboard-and-configure/onboard-and-configure",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Plan and prepare",
+          "path": "onboard-and-configure/plan-and-prepare",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Deployment checklist",
+          "path": "onboard-and-configure/deployment-checklist",
+          "type": "document",
+          "children": [
+            {
+              "title": "Activation",
+              "path": "onboard-and-configure/deployment-checklist/activation",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Supported regions",
+                  "path": "onboard-and-configure/deployment-checklist/activation/supported-regions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Enable access to required PANW resources",
+                  "path": "onboard-and-configure/deployment-checklist/activation/enable-access-to-required-panw-resources",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Regional egress resources",
+                      "path": "onboard-and-configure/deployment-checklist/activation/enable-access-to-required-panw-resources/regional-egress-resources",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Engines IP addresses (outbound) - fix tables",
+                      "path": "onboard-and-configure/deployment-checklist/activation/enable-access-to-required-panw-resources/engines-ip-addresses-outbound-fix-tables",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Inbound source resources - fix tables",
+                      "path": "onboard-and-configure/deployment-checklist/activation/enable-access-to-required-panw-resources/inbound-source-resources-fix-tables",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "FedRAMP and the US Federal Government required resources",
+                      "path": "onboard-and-configure/deployment-checklist/activation/enable-access-to-required-panw-resources/fedramp-and-the-us-federal-government-required-resources",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Set up users, groups, and roles",
+              "path": "onboard-and-configure/deployment-checklist/set-up-users-and-roles",
+              "type": "document",
+              "children": [
+                {
+                  "title": "User group management",
+                  "path": "onboard-and-configure/deployment-checklist/set-up-users-and-roles/user-group-management",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Assign user roles and groups",
+                  "path": "onboard-and-configure/deployment-checklist/set-up-users-and-roles/assign-user-roles-and-groups",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Manage API keys",
+              "path": "onboard-and-configure/deployment-checklist/manage-api-keys",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Set up authentication",
+              "path": "onboard-and-configure/deployment-checklist/set-up-authentication",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Authenticate users through the Customer Support Portal",
+                  "path": "onboard-and-configure/deployment-checklist/set-up-authentication/authenticate-users-through-the-customer-support-portal",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Authenticate users using SSO",
+                  "path": "onboard-and-configure/deployment-checklist/set-up-authentication/authenticate-users-using-sso",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Set up Okta as the Identity Provider Using SAML 2.0",
+                  "path": "onboard-and-configure/deployment-checklist/set-up-authentication/set-up-okta-as-the-identity-provider-using-saml-2.0",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Set up Microsoft Entra ID as the Identity Provider Using SAML 2.0",
+                  "path": "onboard-and-configure/deployment-checklist/set-up-authentication/set-up-microsoft-entra-id-as-the-identity-provider-using-saml-2.0",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Cloud service provider (CSP) onboarding",
+          "path": "onboard-and-configure/csp-onboarding",
+          "type": "document",
+          "children": [
+            {
+              "title": "Amazon Web Services cloud onboarding",
+              "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding",
+              "type": "document",
+              "children": [
+                {
+                  "title": "AWS security capabilities and deployment planning",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/aws-security-capabilities-and-deployment-planning",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "AWS resource inventory",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/aws-resource-inventory",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "AWS security model and authentication",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/aws-security-model-and-authentication",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Cortex Data Security and AWS audit log collection architecture",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/cortex-cloud-and-aws-audit-log-collection-architecture",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Onboard Amazon Web Services",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/onboard-amazon-web-services",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Prerequisites for onboarding AWS",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/prerequisites-for-onboarding-aws",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "How to onboard Amazon Web Services",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/how-to-onboard-amazon-web-services",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Deploy the authentication template in AWS",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/deploy-the-authentication-template-in-aws",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Post-deployment: Custom (BYOB) and Control Tower audit log collection",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/post-deployment-custom-byob-audit-log-collection",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Grant cross-account KMS key access for Control Tower BYOB log collection",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/grant-cross-account-kms-key-access-for-control-tower-byob-log-collection",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "AWS post-deployment verification",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/aws-post-deployment-verification",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Amazon Web Services (AWS) provider permissions",
+                  "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Base permissions",
+                      "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/base",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Cortex Data Security Platform Role (CortexPlatformRole)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/base/cortex-data-security-platform-role-cortexplatformrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Onboarding Lambda Execution Role (CortexTemplateCustomLambdaExecutionRole)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/base/onboarding-lambda-execution-role-cortextemplatecustomlambdaexecutionrole",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Discovery Engine permissions",
+                      "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/discovery-engine",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Discovery Policy (Cortex-DISCOVERY-Policy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/discovery-engine/discovery-policy-cortex-discovery-policy",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Log Collection permissions",
+                      "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "CloudTrail Read Role (cortex-logs-ingestion-access)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection/cloudtrail-read-role-cortex-logs-ingestion-access",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "CloudTrail Read Policy (CloudTrailReadAccessPolicy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection/cloudtrail-read-policy-cloudtrailreadaccesspolicy",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Stack Lifecycle Role (EmptyBucketLambdaExecutionRole)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection/stack-lifecycle-role-emptybucketlambdaexecutionrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Bucket Cleanup Policy (EmptyS3BucketPolicy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/log-collection/bucket-cleanup-policy-emptys3bucketpolicy",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Agentless Disk Scanning (ADS) permissions",
+                      "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/agentless-disk-scanning-ads",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "ADS Policy (Cortex-ADS-Policy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/agentless-disk-scanning-ads/ads-policy-cortex-ads-policy",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Registry Scan permissions",
+                      "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/registry-scan",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Cortex Data Security Scanner Role (CortexPlatformScannerRole)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/registry-scan/cortex-data-security-scanner-role-cortexplatformscannerrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Registry Scanning Policy (ECRAccessPolicy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/registry-scan/registry-scanning-policy-ecraccesspolicy",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Serverless Scan permissions",
+                      "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/serverless-scan",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Serverless Scanning Policy (LAMBDAAccessPolicy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/serverless-scan/serverless-scanning-policy-lambdaaccesspolicy",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Data Security Posture Management (DSPM) permissions",
+                      "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/data-security-posture-management-dspm",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "DSPM Policy (Cortex-DSPM-Policy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/data-security-posture-management-dspm/dspm-policy-cortex-dspm-policy",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "DSPM Policy (Cortex-DSPM-Scanner-Policy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/data-security-posture-management-dspm/dspm-policy-cortex-dspm-scanner-policy",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Kubernetes Security permissions",
+                      "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/kubernetes-security",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Kubernetes Security Policy (Cortex-K8s-Security-Policy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/kubernetes-security/kubernetes-security-policy-cortex-k8s-security-policy",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Automations permissions",
+                      "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/automations",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Automation Policy (Cortex-Automation-Policy)",
+                          "path": "onboard-and-configure/csp-onboarding/amazon-web-services-cloud-onboarding/amazon-web-services-aws-provider-permissions/automations/automation-policy-cortex-automation-policy",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Microsoft Azure cloud onboarding",
+              "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Onboard Microsoft Azure",
+                  "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/onboard-microsoft-azure",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Prerequisites for onboarding Azure",
+                  "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/prerequisites-for-onboarding-azure",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "How to onboard Microsoft Azure",
+                  "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/how-to-onboard-microsoft-azure",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Finalize Microsoft Azure onboarding by executing the authentication template",
+                  "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/finalize-microsoft-azure-onboarding-by-executing-the-authentication-template",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Microsoft Azure offboarding overview",
+                  "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-offboarding-overview",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Offboard Terraform-based Azure deployments (all scopes)",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-offboarding-overview/offboard-terraform-based-azure-deployments-all-scopes",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Offboard Azure subscription (ARM)",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-offboarding-overview/offboard-azure-subscription-arm",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Offboard Azure management group or tenant scope (ARM)",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-offboarding-overview/offboard-azure-management-group-or-tenant-scope-arm",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Offboard Azure tenant with Entra ID only",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-offboarding-overview/offboard-azure-tenant-with-entra-id-only",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Microsoft Azure provider permissions",
+                  "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Discovery Engine permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Actions Role (cortex-actions-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine/actions-role-cortex-actions-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reader Role (cortex-reader-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine/reader-role-cortex-reader-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Microsoft Graph Application (GRAPH_API)",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine/microsoft-graph-application-graph-api",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Automatic subscription deployment (Azure Policy) permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Onboarding Managed Identity Role (cortex-mi-role-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base/onboarding-managed-identity-role-cortex-mi-role-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Policy Remediation Role (cortex-policy-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/base/policy-remediation-role-cortex-policy-suffix",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Log Collection permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Azure Event Hubs Data Receiver (Built-in role)",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection/azure-event-hubs-data-receiver-built-in-role",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Storage Blob Data Contributor (Built-in role)",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection/storage-blob-data-contributor-built-in-role",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Agentless Disk Scanning (ADS) permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/agentless-disk-scanning-ads",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "ADS Scanned Assets Role (ADSScannedAssetsRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/agentless-disk-scanning-ads/ads-scanned-assets-role-adsscannedassetsrole-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "ADS Outpost Role (ADSOutpostRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/agentless-disk-scanning-ads/ads-outpost-role-adsoutpostrole-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "ADS Ephemeral Resources Role (ADSEphemeralResourcesRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/agentless-disk-scanning-ads/ads-ephemeral-resources-role-adsephemeralresourcesrole-suffix",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Serverless Scan permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/serverless-scan",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Serverless Scanning Role (serverlessScanningRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/serverless-scan/serverless-scanning-role-serverlessscanningrole-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Private serverless role (PrivateServerlessRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/serverless-scan/private-serverless-role-privateserverlessrole-suffix",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Registry Scan permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/registry-scan",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Registry Scanning Role (registryScanningRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/registry-scan/registry-scanning-role-registryscanningrole-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Private Registry Role (azurePrivateRegistryRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/registry-scan/private-registry-role-azureprivateregistryrole-suffix",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Data Security Posture Management (DSPM) permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "DSPM Resource Group Connector Role (dspmConnectorRGRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm/dspm-resource-group-connector-role-dspmconnectorrgrole-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "DSPM Connector Role (dspmConnectorRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm/dspm-connector-role-dspmconnectorrole-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "DSPM Read Role (dspmRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm/dspm-read-role-dspmrole-suffix",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Key Vault Crypto Service Encryption User (Built-in)",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/data-security-posture-management-dspm/key-vault-crypto-service-encryption-user-built-in",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Kubernetes Security permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/kubernetes-security",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "KSPMAgentlessK8sReader",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/kubernetes-security/kspmagentlessk8sreader",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Secret Security Posture and Correlation permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/secret-security-posture-and-correlation",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Key Vault Asset Discovery Role (assetDiscoveryKeyVaultRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/secret-security-posture-and-correlation/key-vault-asset-discovery-role-assetdiscoverykeyvaultrole-suffix",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Automations permissions",
+                      "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/automations",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Automation Role (automationRole-{suffix})",
+                          "path": "onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/automations/automation-role-automationrole-suffix",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Google Cloud Platform cloud onboarding",
+              "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Onboard Google Cloud Platform",
+                  "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/onboard-google-cloud-platform",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Prerequisites for onboarding GCP",
+                  "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/prerequisites-for-onboarding-gcp",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Required APIs",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/prerequisites-for-onboarding-gcp/required-apis",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "How to onboard Google Cloud Platform",
+                  "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/how-to-onboard-google-cloud-platform",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Deploy the Terraform authentication template in GCP",
+                  "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/deploy-the-terraform-authentication-template-in-gcp",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Connect Google Workspace with your GCP cloud instance",
+                  "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/connect-google-workspace-with-your-gcp-cloud-instance",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Monitor GCP resources inside service perimeters",
+                  "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/monitor-gcp-resources-inside-service-perimeters",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Google Cloud Platform (GCP) provider permissions",
+                  "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Discovery Engine permissions",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "CortexPlatformCloudViewer",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/cortexplatformcloudviewer",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/viewer (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-viewer-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/cloudfunctions.viewer (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-cloudfunctions-viewer-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/container.clusterViewer (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-container-clusterviewer-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/firebaserules.viewer (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-firebaserules-viewer-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/iam.organizationRoleViewer (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-iam-organizationroleviewer-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/resourcemanager.folderViewer (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-resourcemanager-folderviewer-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/storage.objectViewer (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-storage-objectviewer-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Log Collection permissions",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/log-collection",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/log-collection/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/pubsub.publisher (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/log-collection/roles-pubsub-publisher-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/pubsub.subscriber (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/log-collection/roles-pubsub-subscriber-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Agentless Disk Scanning permissions",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/agentless-disk-scanning",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "ADSConnectorRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/agentless-disk-scanning/adsconnectorrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "ADSScannedAssetsRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/agentless-disk-scanning/adsscannedassetsrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "ADSOutpostRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/agentless-disk-scanning/adsoutpostrole",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Serverless Scan permissions",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/serverless-scan",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "OutpostServerlessScannerConnectorRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/serverless-scan/outpostserverlessscannerconnectorrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/serverless-scan/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Registry Scan permissions",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/registry-scan",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "OutpostRegistryScannerConnectorRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/registry-scan/outpostregistryscannerconnectorrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/registry-scan/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "DSPM permissions",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "DSPMConnectorRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/dspmconnectorrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "DSPMOutpostRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/dspmoutpostrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "OutpostDSPMScannerConnectorRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/outpostdspmscannerconnectorrole",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/iam.serviceAccountTokenCreator (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "roles/storage.objectViewer (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-storage-objectviewer-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Kubernetes Security permissions",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/kubernetes-security",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "KubernetesSecurityRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/kubernetes-security/kubernetessecurityrole",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Automations permissions",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/automations",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "AutomationRole",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/automations/automationrole",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Outpost Scanner permissions",
+                      "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/outpost-scanner",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "roles/viewer (Built-in role, managed by GCP)",
+                          "path": "onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/outpost-scanner/roles-viewer-built-in-role-managed-by-gcp",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Oracle Cloud Infrastructure cloud onboarding",
+              "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Onboard Oracle Cloud Infrastructure",
+                  "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/onboard-oracle-cloud-infrastructure",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Prerequisites for onboarding OCI",
+                  "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/prerequisites-for-onboarding-oci",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "How to onboard Oracle Cloud Infrastructure",
+                  "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/how-to-onboard-oracle-cloud-infrastructure",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Deploy the Terraform authentication template in OCI",
+                  "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/deploy-the-terraform-authentication-template-in-oci",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Oracle Cloud Infrastructure (OCI) provider permissions",
+                  "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Discovery engine permissions",
+                      "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/discovery-engine",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "ADS permissions",
+                      "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/ads",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Registry scan permissions",
+                      "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/registry-scan",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Dynamic group permissions",
+                          "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/registry-scan/dynamic-group-permissions",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Inherited base permissions for registry scanning",
+                          "path": "onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/registry-scan/inherited-base-permissions-for-registry-scanning",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Outpost onboarding",
+              "path": "onboard-and-configure/csp-onboarding/outpost-onboarding",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Outpost fundamentals and planning",
+                  "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-fundamentals-and-planning",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Outpost creation workflow",
+                  "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-creation-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Working with standard outposts",
+                  "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-standard-outposts",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Create a standard outpost",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-standard-outposts/create-a-standard-outpost",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Working with custom outposts",
+                  "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Custom outpost concepts",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-concepts",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Outpost networking options",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-concepts/outpost-networking-options",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "What Cortex creates in a custom outpost",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-concepts/what-cortex-creates-in-a-custom-outpost",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Plan your custom outpost",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/plan-your-custom-outpost",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Create a custom outpost",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/create-a-custom-outpost",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Custom networking (BYON)",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Custom networking prerequisites",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/custom-networking-prerequisites",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "(Optional) Validate your network and proxy values",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/validate-your-network-and-proxy-values",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Outbound allow-list reference",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/outbound-allow-list-reference",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Terraform validation reference",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/terraform-validation-reference",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Maintain your network after deployment",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-networking-byon/maintain-your-network-after-deployment",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Bring your own Azure app registration (BYOA)",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Prerequisites for bringing your own app registration",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa/prerequisites-for-bringing-your-own-app-registration",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Create the Azure app registration",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa/create-the-azure-app-registration",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "The shell script for Azure app registration",
+                          "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/bring-your-own-azure-app-registration-byoa/the-shell-script-for-azure-app-registration",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Custom outpost troubleshooting",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-troubleshooting",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "View and manage outposts",
+                  "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/view-and-manage-outposts",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Outpost troubleshooting",
+                  "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-troubleshooting",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Outpost Cloud Service Provider (CSP) permissions",
+                  "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Amazon Web Services (AWS) outpost permissions",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Microsoft Azure outpost permissions",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Google Cloud Platform (GCP) outpost permissions",
+                      "path": "onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Manually connect a cloud instance",
+              "path": "onboard-and-configure/csp-onboarding/manually-connect-a-cloud-instance-fix-tables",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage cloud instances",
+              "path": "onboard-and-configure/csp-onboarding/manage-cloud-instances",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Pending cloud instances",
+              "path": "onboard-and-configure/csp-onboarding/pending-cloud-instances",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Edit your onboarded CSP configuration",
+              "path": "onboard-and-configure/csp-onboarding/edit-your-onboarded-csp-configuration",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Update cloud permissions after Cortex release updates",
+              "path": "onboard-and-configure/csp-onboarding/update-cloud-permissions-after-cortex-release-updates",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Troubleshoot errors on cloud instances",
+              "path": "onboard-and-configure/csp-onboarding/troubleshoot-errors-on-cloud-instances",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Introduction to Terraform for Cloud service provider (CSP) onboarding",
+              "path": "onboard-and-configure/csp-onboarding/introduction-to-terraform-for-cloud-service-provider-csp-onboarding",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "FedRAMP onboarding",
+          "path": "onboard-and-configure/fedramp-onboarding",
+          "type": "document",
+          "children": [
+            {
+              "title": "Cortex Data Security federal compliance",
+              "path": "onboard-and-configure/fedramp-onboarding/cortex-cloud-federal-compliance",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Onboarding & configuration",
+              "path": "onboard-and-configure/fedramp-onboarding/onboarding-and-configuration",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Limitations & supported regions",
+              "path": "onboard-and-configure/fedramp-onboarding/limitations-and-supported-regions",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Post-deployment steps",
+          "path": "onboard-and-configure/post-onboarding",
+          "type": "document",
+          "children": [
+            {
+              "title": "Set up your environment",
+              "path": "onboard-and-configure/post-onboarding/set-up-your-environment",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Configure server settings",
+                  "path": "onboard-and-configure/post-onboarding/set-up-your-environment/configure-server-settings",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Configure security settings",
+                  "path": "onboard-and-configure/post-onboarding/set-up-your-environment/configure-security-settings",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Data and log forwarding",
+                  "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Forward logs and data from Cortex Data Security to external services",
+                      "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Configure external applications for forwarding",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/configure-external-applications-for-forwarding",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Forward notifications to Amazon SQS",
+                              "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/configure-external-applications-for-forwarding/forward-notifications-to-amazon-sqs",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Forward notifications to Amazon S3",
+                              "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/configure-external-applications-for-forwarding/forward-notifications-to-amazon-s3",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Forward notifications to Splunk",
+                              "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/configure-external-applications-for-forwarding/forward-notifications-to-splunk",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Forward notifications to webhook",
+                              "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/configure-external-applications-for-forwarding/forward-notifications-to-webhook",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Integrate a syslog receiver",
+                              "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/configure-external-applications-for-forwarding/integrate-a-syslog-receiver",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Integrate Slack for outbound notifications",
+                              "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/configure-external-applications-for-forwarding/integrate-slack-for-outbound-notifications",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "title": "Configure notification forwarding",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/configure-notification-forwarding",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Set up email notifications for tenant updates",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/set-up-email-notifications-for-tenant-updates",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Monitor administrative activity",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/monitor-administrative-activity",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Data and log notification formats",
+                      "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Management audit log messages",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats/management-audit-log-messages",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Issue notification format",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats/issue-notification-format",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Agent Audit log notification format",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats/agent-audit-log-notification-format",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Management Audit log notification format",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats/management-audit-log-notification-format",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Log format for IOC and BIOC issues",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats/log-format-for-ioc-and-bioc-issues",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Analytics log format",
+                          "path": "onboard-and-configure/post-onboarding/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats/analytics-log-format",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How to configure the scanning settings for supported services",
+              "path": "onboard-and-configure/post-onboarding/how-to-configure-the-scanning-settings-for-supported-services",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "How to review errors in Cortex Data Security",
+              "path": "onboard-and-configure/post-onboarding/how-to-review-errors-in-cortex-data-security",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Cortex MCP Server",
+              "path": "onboard-and-configure/post-onboarding/cortex-mcp-server",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage user roles and access management",
+              "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Manage user roles",
+                  "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-user-roles",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage user access",
+                  "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-user-access",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "User access reference information",
+                      "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-user-access/user-access-reference-information",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Manage user scope",
+                  "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-user-scope",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage access to objects",
+                  "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-access-to-objects",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Manage access to custom dashboards",
+                      "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-custom-dashboards",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Manage access to report templates",
+                      "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-report-templates",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Manage access to playbooks and scripts",
+                      "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-playbooks-and-scripts",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Manage access to saved queries",
+                      "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-saved-queries",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Manage access to datasets",
+                      "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/manage-access-to-objects/manage-access-to-datasets",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Access Context Switching",
+                  "path": "onboard-and-configure/post-onboarding/manage-user-roles-and-access-management/access-context-switching",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI Security",
+      "path": "ai-security",
+      "type": "group",
+      "children": [
+        {
+          "title": "What is Cortex AI Security?",
+          "path": "ai-security/what-is-cortex-ai-security",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Supported services in Cortex AI Security",
+          "path": "ai-security/supported-services-in-cortex-ai-security",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cortex AI Security concepts",
+          "path": "ai-security/cortex-ai-security-concepts",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cortex AI Security use cases",
+          "path": "ai-security/cortex-ai-security-use-cases",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "How to perform advanced AI Security investigations using XQL",
+          "path": "ai-security/how-to-perform-advanced-ai-security-investigations-using-xql",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Data management",
+      "path": "data-management",
+      "type": "group",
+      "children": [
+        {
+          "title": "Broker VM",
+          "path": "data-management/broker-vm",
+          "type": "document",
+          "children": [
+            {
+              "title": "What is the Broker VM?",
+              "path": "data-management/broker-vm/what-is-the-broker-vm",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Set up and configure Broker VM",
+              "path": "data-management/broker-vm/set-up-and-configure-broker-vm",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Broker VM image installations",
+                  "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-image-installations",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Set up Broker VM on Alibaba Cloud",
+                      "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-image-installations/set-up-broker-vm-on-alibaba-cloud",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Set up Broker VM on Amazon Web Services",
+                      "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-image-installations/set-up-broker-vm-on-amazon-web-services",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Set up Broker VM on Google Cloud Platform (GCP)",
+                      "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-image-installations/set-up-broker-vm-on-google-cloud-platform-gcp",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Set up Broker VM on KVM using Ubuntu",
+                      "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-image-installations/set-up-broker-vm-on-kvm-using-ubuntu",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Set up Broker VM on Microsoft Azure",
+                      "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-image-installations/set-up-broker-vm-on-microsoft-azure",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Set up Broker VM on Microsoft Hyper-V",
+                      "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-image-installations/set-up-broker-vm-on-microsoft-hyper-v",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Set up Broker VM on Nutanix Hypervisor",
+                      "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-image-installations/set-up-broker-vm-on-nutanix-hypervisor",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Set up Broker VM on VMware ESXi using vSphere Client",
+                      "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-image-installations/set-up-broker-vm-on-vmware-esxi-using-vsphere-client",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Broker VM data collector applets",
+                  "path": "data-management/broker-vm/set-up-and-configure-broker-vm/broker-vm-data-collector-applets",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Manage Broker VM",
+              "path": "data-management/broker-vm/manage-broker-vm",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Broker VM TUI administration console",
+                  "path": "data-management/broker-vm/manage-broker-vm/broker-vm-tui-administration-console",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Edit Broker VM Configuration",
+                  "path": "data-management/broker-vm/manage-broker-vm/edit-broker-vm-configuration",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Increase Broker VM storage allocated for data caching",
+                  "path": "data-management/broker-vm/manage-broker-vm/increase-broker-vm-storage-allocated-for-data-caching",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Monitor Broker VM using Prometheus",
+                  "path": "data-management/broker-vm/manage-broker-vm/monitor-broker-vm-using-prometheus",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Collect Broker VM Logs",
+                  "path": "data-management/broker-vm/manage-broker-vm/collect-broker-vm-logs",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Upgrade Broker VM",
+                  "path": "data-management/broker-vm/manage-broker-vm/upgrade-broker-vm",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Update Broker VM applets independently",
+                  "path": "data-management/broker-vm/manage-broker-vm/update-broker-vm-applets-independently",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Import Broker VM Configuration",
+                  "path": "data-management/broker-vm/manage-broker-vm/import-broker-vm-configuration",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Open Live Terminal",
+                  "path": "data-management/broker-vm/manage-broker-vm/open-live-terminal",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Add Broker VM to cluster",
+                  "path": "data-management/broker-vm/manage-broker-vm/add-broker-vm-to-cluster",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Switchover Primary Node in Cluster",
+                  "path": "data-management/broker-vm/manage-broker-vm/switchover-primary-node-in-cluster",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Remove from Cluster",
+                  "path": "data-management/broker-vm/manage-broker-vm/remove-from-cluster",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Manage Broker VM data collector applets",
+              "path": "data-management/broker-vm/manage-broker-vm-data-collector-applets",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Broker VM High Availability Cluster",
+              "path": "data-management/broker-vm/broker-vm-high-availability-cluster",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Configure High Availability Cluster",
+                  "path": "data-management/broker-vm/broker-vm-high-availability-cluster/configure-high-availability-cluster",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage Broker VM clusters",
+                  "path": "data-management/broker-vm/broker-vm-high-availability-cluster/manage-broker-vm-clusters",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "View cluster details",
+                      "path": "data-management/broker-vm/broker-vm-high-availability-cluster/manage-broker-vm-clusters/view-cluster-details",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Edit cluster",
+                      "path": "data-management/broker-vm/broker-vm-high-availability-cluster/manage-broker-vm-clusters/edit-cluster",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Add applet to cluster",
+                      "path": "data-management/broker-vm/broker-vm-high-availability-cluster/manage-broker-vm-clusters/add-applet-to-cluster",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Add Broker VM to cluster",
+                      "path": "data-management/broker-vm/broker-vm-high-availability-cluster/manage-broker-vm-clusters/add-broker-vm-to-cluster",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Remove cluster",
+                      "path": "data-management/broker-vm/broker-vm-high-availability-cluster/manage-broker-vm-clusters/remove-cluster",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Broker VM notifications",
+              "path": "data-management/broker-vm/broker-vm-notifications",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Monitor Broker VM activity",
+              "path": "data-management/broker-vm/monitor-broker-vm-activity",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Troubleshoot Broker VM applet errors",
+              "path": "data-management/broker-vm/troubleshoot-broker-vm-applet-errors",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Dataset management",
+          "path": "data-management/dataset-management",
+          "type": "document",
+          "children": [
+            {
+              "title": "What are datasets?",
+              "path": "data-management/dataset-management/what-are-datasets",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Lookup datasets",
+              "path": "data-management/dataset-management/lookup-datasets",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Import a lookup dataset",
+                  "path": "data-management/dataset-management/lookup-datasets/import-a-lookup-dataset",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Download JSON file of lookup dataset",
+                  "path": "data-management/dataset-management/lookup-datasets/download-json-file-of-lookup-dataset",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Set time to live for lookup datasets",
+                  "path": "data-management/dataset-management/lookup-datasets/set-time-to-live-for-lookup-datasets",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Monitor datasets and dataset views activity",
+              "path": "data-management/dataset-management/monitor-datasets-and-dataset-views-activity",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Manage compute units",
+          "path": "data-management/manage-compute-units",
+          "type": "document",
+          "children": [
+            {
+              "title": "Compute units usage",
+              "path": "data-management/manage-compute-units/compute-units-usage",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cortex Data Security Data Sources and Connectors",
+      "path": "cortex-data-security-data-sources-and-connectors",
+      "type": "group",
+      "children": [
+        {
+          "title": "What are Cortex Data Security data sources and connectors?",
+          "path": "cortex-data-security-data-sources-and-connectors/what-are-cortex-data-security-data-sources-and-connectors",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "What is the data source and connector catalog?",
+          "path": "cortex-data-security-data-sources-and-connectors/what-is-the-data-source-and-connector-catalog",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Vendor-specific data sources and connectors",
+          "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors",
+          "type": "document",
+          "children": [
+            {
+              "title": "Amazon",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/amazon",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Amazon Web Services",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/amazon/amazon-web-services",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Anthropic",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/anthropic",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Claude",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/anthropic/claude",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Atlassian",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/atlassian",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Atlassian",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/atlassian/atlassian",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Box",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/box",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Ingest logs and data from Box",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/box/ingest-logs-and-data-from-box",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Databricks",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/databricks",
+              "type": "document",
+              "children": [
+                {
+                  "title": "How to onboard Databricks",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/databricks/how-to-onboard-databricks",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Databricks",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/databricks/databricks",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Dropbox",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/dropbox",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Ingest logs and data from Dropbox",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/dropbox/ingest-logs-and-data-from-dropbox",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Google",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/google",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Google Workspace",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/google/google-workspace",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Ingest logs and data from Google Workspace",
+                      "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/google/google-workspace/ingest-logs-and-data-from-google-workspace",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Google Workspace connector",
+                      "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/google/google-workspace/google-workspace-connector",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Microsoft",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Microsoft Azure",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-azure",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Microsoft Entra ID",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-entra-id",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Microsoft Office 365",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Ingest logs from Microsoft Office 365",
+                      "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Prerequisites for Office 365 log collection",
+                          "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/prerequisites-for-microsoft-office-365-collection",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Configure the Office 365 data collector",
+                          "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/configure-the-microsoft-office-365-collector",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Office 365 collection options",
+                          "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/microsoft-office-365-collection-options",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Office 365 datasets and normalization",
+                          "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/ingest-logs-from-microsoft-office-365/microsoft-office-365-datasets-and-normalization",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Microsoft 365 (new)",
+                      "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365-new",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Create a Microsoft Entra ID",
+                          "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365-new/create-a-microsoft-entra-id",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Microsoft365 (legacy)",
+                      "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft365-legacy",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Migrate to new Microsoft 365 connector",
+                          "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft365-legacy/migrate-to-new-microsoft-365-connector",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Microsoft Security",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-security",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Microsoft Teams",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/microsoft/microsoft-teams",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "MongoDB",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/mongodb",
+              "type": "document",
+              "children": [
+                {
+                  "title": "How to onboard MongoDB Atlas (Posture)",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/mongodb/how-to-onboard-mongodb-atlas",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "MongoDB Atlas",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/mongodb/mongodb-atlas",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Okta",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/okta",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Ingest logs and data from Okta",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/okta/ingest-logs-and-data-from-okta",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "OneLogin",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/onelogin",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Ingest logs and data from OneLogin",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/onelogin/ingest-logs-and-data-from-onelogin",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Oracle",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/oracle",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Oracle Cloud Infrastructure",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/oracle/oracle-cloud-infrastructure",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Ping Identity",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/ping-identity",
+              "type": "document",
+              "children": [
+                {
+                  "title": "PingOne",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/ping-identity/pingone",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Ingest authentication logs and data from PingOne",
+                      "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/ping-identity/pingone/ingest-authentication-logs-and-data-from-pingone",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Salesforce",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/salesforce",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Ingest logs and data from Salesforce",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/salesforce/ingest-logs-and-data-from-salesforce",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Salesforce connector",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/salesforce/ingest-and-run-salesforce-automation-and-remediation",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "ServiceNow",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/servicenow",
+              "type": "document",
+              "children": [
+                {
+                  "title": "ServiceNow",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/servicenow/servicenow",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Slack",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/slack",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Slack Enterprise",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/slack/slack-enterprise",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Snowflake",
+              "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/snowflake",
+              "type": "document",
+              "children": [
+                {
+                  "title": "How to onboard Snowflake",
+                  "path": "cortex-data-security-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/snowflake/how-to-onboard-snowflake",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Connectors",
+          "path": "cortex-data-security-data-sources-and-connectors/connectors",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Standard data sources",
+          "path": "cortex-data-security-data-sources-and-connectors/standard-data-sources",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cloud service provider (CSP) onboarding",
+          "path": "cortex-data-security-data-sources-and-connectors/cloud-service-provider-csp-onboarding",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Generic on-premise data collectors",
+          "path": "cortex-data-security-data-sources-and-connectors/generic-on-premise-data-collectors",
+          "type": "document",
+          "children": [
+            {
+              "title": "Broker VM data collector applets",
+              "path": "cortex-data-security-data-sources-and-connectors/generic-on-premise-data-collectors/broker-vm-data-collector-applets",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Activate DSPM Database",
+                  "path": "cortex-data-security-data-sources-and-connectors/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-dspm-database",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Activate DSPM Fileshare",
+                  "path": "cortex-data-security-data-sources-and-connectors/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-dspm-fileshare",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Activate Transporter",
+                  "path": "cortex-data-security-data-sources-and-connectors/generic-on-premise-data-collectors/broker-vm-data-collector-applets/activate-transporter",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Administration and troubleshooting",
+          "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting",
+          "type": "document",
+          "children": [
+            {
+              "title": "Manage instances",
+              "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/manage-instances",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Add a new data source or instance",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/manage-instances/add-a-new-data-source-or-instance",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "How to configure the scanning settings for supported services",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/manage-instances/how-to-configure-the-scanning-settings-for-supported-services",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage cloud instances",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/manage-instances/manage-cloud-instances",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Pending cloud instances",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/manage-instances/pending-cloud-instances",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Troubleshoot errors on cloud instances",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/manage-instances/troubleshoot-errors-on-cloud-instances",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage Kubernetes Connector instances",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/manage-instances/manage-kubernetes-connector-instances",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Manage custom content for connectors",
+              "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/manage-custom-content-for-connectors",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Integrations",
+              "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/integrations",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Add an integration instance",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/integrations/add-an-integration-instance",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Configure integration permissions",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/integrations/configure-integration-permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Troubleshoot Integrations",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/integrations/troubleshoot-integrations",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Verify collector connectivity",
+              "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/verify-collector-connectivity",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "About health issues",
+              "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/about-health-issues",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Investigate and resolve health issues",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/about-health-issues/investigate-and-resolve-health-issues",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Monitor data ingestion health (BETA)",
+                  "path": "cortex-data-security-data-sources-and-connectors/administration-and-troubleshooting/about-health-issues/monitor-data-ingestion-health",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Inventory & Monitoring",
+      "path": "inventory-and-monitoring",
+      "type": "group",
+      "children": [
+        {
+          "title": "Asset management",
+          "path": "inventory-and-monitoring/asset-management",
+          "type": "document",
+          "children": [
+            {
+              "title": "Data Inventory",
+              "path": "inventory-and-monitoring/asset-management/data-inventory",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Dashboards and reports",
+          "path": "inventory-and-monitoring/dashboards-and-reports",
+          "type": "document",
+          "children": [
+            {
+              "title": "Overview of dashboards and reports",
+              "path": "inventory-and-monitoring/dashboards-and-reports/overview-of-dashboards-and-reports",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Dashboard interface basics",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/overview-of-dashboards-and-reports/dashboard-interface-basics",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Dashboard types",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/overview-of-dashboards-and-reports/dashboard-types",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Report basics",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/overview-of-dashboards-and-reports/report-basics",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Widget Library",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/overview-of-dashboards-and-reports/widget-library",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Data Security dashboards",
+              "path": "inventory-and-monitoring/dashboards-and-reports/data-security-dashboards",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Cortex Data Security Command Center",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/data-security-dashboards/cortex-data-security-command-center",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Cortex DDR Dashboard",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/data-security-dashboards/cortex-ddr-dashboard",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Data Security dashboard",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/data-security-dashboards/data-security-dashboard",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Access and visibility for dashboards and reports",
+              "path": "inventory-and-monitoring/dashboards-and-reports/access-and-visibility-for-dashboards-and-reports",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Visibility settings",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/access-and-visibility-for-dashboards-and-reports/visibility-settings",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Access to widgets",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/access-and-visibility-for-dashboards-and-reports/access-to-widgets",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Sharing icons",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/access-and-visibility-for-dashboards-and-reports/sharing-icons",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Access and sharing cheat sheet",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/access-and-visibility-for-dashboards-and-reports/access-and-sharing-cheat-sheet",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Manage dashboards and reports",
+              "path": "inventory-and-monitoring/dashboards-and-reports/manage-dashboards-and-reports",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Dashboard Manager",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/manage-dashboards-and-reports/dashboard-manager",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reports",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/manage-dashboards-and-reports/reports",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Duplicate dashboards and reports",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/manage-dashboards-and-reports/duplicate-dashboards-and-reports",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Share custom dashboards and report templates",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/manage-dashboards-and-reports/share-custom-dashboards-and-report-templates",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Change ownership to dashboards and report templates",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/manage-dashboards-and-reports/change-ownership-to-dashboards-and-report-templates",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Import and export dashboards and report templates",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/manage-dashboards-and-reports/import-and-export-dashboards-and-report-templates",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Configure the notification rule for a failed report",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/manage-dashboards-and-reports/configure-the-notification-rule-for-a-failed-report",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Deleted content",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/manage-dashboards-and-reports/deleted-content",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Create dashboards",
+              "path": "inventory-and-monitoring/dashboards-and-reports/create-dashboards",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Create a dashboard",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/create-dashboards/create-a-dashboard",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Create reports",
+              "path": "inventory-and-monitoring/dashboards-and-reports/create-reports",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Create a report template from scratch",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/create-reports/create-a-report-template-from-scratch",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Advanced configuration",
+              "path": "inventory-and-monitoring/dashboards-and-reports/advanced-configuration",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Create custom widgets",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/advanced-configuration/create-custom-widgets",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Create widgets using AI",
+                      "path": "inventory-and-monitoring/dashboards-and-reports/advanced-configuration/create-custom-widgets/create-widgets-using-ai",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Create XQL widgets",
+                      "path": "inventory-and-monitoring/dashboards-and-reports/advanced-configuration/create-custom-widgets/create-xql-widgets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Add parameters to a custom XQL widget",
+                      "path": "inventory-and-monitoring/dashboards-and-reports/advanced-configuration/create-custom-widgets/add-parameters-to-a-custom-xql-widget",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Create script-based widgets",
+                      "path": "inventory-and-monitoring/dashboards-and-reports/advanced-configuration/create-custom-widgets/create-script-based-widgets",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Configure global filters",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/advanced-configuration/configure-global-filters",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Configure drilldowns",
+                  "path": "inventory-and-monitoring/dashboards-and-reports/advanced-configuration/configure-drilldowns",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Issue Management",
+      "path": "issue-management",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cases and issues",
+          "path": "issue-management/cases-and-issues",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Investigation and response",
+          "path": "issue-management/investigation-and-response",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Advanced tools",
+      "path": "advanced-tools",
+      "type": "group",
+      "children": [
+        {
+          "title": "Rules and policies",
+          "path": "advanced-tools/rules-and-policies",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XQL query language",
+          "path": "advanced-tools/xql-query-language",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Graph search",
+          "path": "advanced-tools/graph-search",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

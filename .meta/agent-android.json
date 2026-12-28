@@ -1,0 +1,69 @@
+{
+  "book": "agent-android",
+  "title": "Cortex XDR Agent Android Guide",
+  "section": "cortex-xdr-agent-android-guide/9.4",
+  "page_count": 10,
+  "tree": [
+    {
+      "title": "Cortex XDR Agent App for Android",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Release Notes for Cortex XDR App for Android",
+      "path": "release-notes-for-cortex-xdr-app-for-android",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Android Requirements",
+      "path": "android-requirements",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Install the Agent App for Android",
+      "path": "install-the-agent-app-for-android",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Deploy Cortex XDR Agent App for Android Using an MDM",
+      "path": "deploy-cortex-xdr-agent-app-for-android-using-an-mdm",
+      "type": "document",
+      "children": [
+        {
+          "title": "Deploy Cortex XDR Agent App for Android with zero-touch installation",
+          "path": "deploy-cortex-xdr-agent-app-for-android-using-an-mdm/deploy-cortex-xdr-agent-app-for-android-with-zero-touch-installation",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Use the Cortex XDR Agent App for Android",
+      "path": "use-the-cortex-xdr-agent-app-for-android",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Configure and View Settings for the Agent App for Android",
+      "path": "configure-and-view-settings-for-the-agent-app-for-android",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Troubleshooting",
+      "path": "troubleshooting",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Create a Cortex XDR agent tag",
+      "path": "create-a-cortex-xdr-agent-tag",
+      "type": "document",
+      "children": []
+    }
+  ]
+}

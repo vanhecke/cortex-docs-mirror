@@ -1,0 +1,8 @@
+---
+tags:
+  - cortex-xdr
+---
+
+# Broker VM 31.200.3
+
+The Broker VM 31.200.3 release for Ubuntu legacy brokers was released on November 1, 2026 as part of the release of Cortex XDR 6.0 release. This version replaces the previous legacy version released on October 18, 2026. This release contained security patches only.

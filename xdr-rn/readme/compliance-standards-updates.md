@@ -1,0 +1,10 @@
+---
+tags:
+  - cortex-xdr
+---
+
+# Compliance standards updates
+
+Cortex Cloud provides a list of supported compliance standards in the **Standards Catalog** under **Posture Management → Compliance → Catalogs**.
+
+This page lists updates to the supported compliance standards.

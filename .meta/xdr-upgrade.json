@@ -1,0 +1,62 @@
+{
+  "book": "xdr-upgrade",
+  "title": "Upgrade to Cortex XDR 6",
+  "section": "upgrade-to-cortex-xdr-6",
+  "page_count": 9,
+  "tree": [
+    {
+      "title": "What's New in Cortex XDR",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Integrated Cloud Posture capabilities",
+      "path": "integrated-cloud-posture-capabilities",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Improved incident management workflow with cases and issues",
+      "path": "improved-incident-management-workflow-with-cases-and-issues",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Navigation bar and menu enhancements",
+      "path": "navigation-bar-and-menu-enhancements",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "New unified Asset Inventory and cloud data sources",
+      "path": "new-unified-asset-inventory-and-cloud-data-sources",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Built-in automations",
+      "path": "built-in-automations",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Scope-Based Access Control (SBAC) changes and enhancements",
+      "path": "scope-based-access-control-sbac-changes-and-enhancements",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Additional features and enhancements",
+      "path": "additional-features-and-enhancements",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Early upgrade with flexible scheduling",
+      "path": "early-upgrade-with-flexible-scheduling",
+      "type": "document",
+      "children": []
+    }
+  ]
+}

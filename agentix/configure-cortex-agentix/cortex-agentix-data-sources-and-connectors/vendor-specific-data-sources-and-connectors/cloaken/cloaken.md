@@ -1,0 +1,23 @@
+---
+description: Use Cloaken data for Cortex AgentiX.
+tags:
+  - cortex-agentix
+---
+
+# Cloaken
+
+{% hint style="warning" %}
+**Important**
+
+This connector is only available for tenants that onboarded after July 26, 2026. For tenants that onboarded before this date, use Marketplace to access the standalone integration. For more information, see [Marketplace](../../../marketplace).
+{% endhint %}
+
+This connector is available with any active Cortex XSIAM or Cortex AgentiX license.
+
+Use the Cloaken integration to unshorten URLs in AWS behind TOR. Unshorten a URL to run the expanded URL through intelligence sources.
+
+This connector includes the following sub-capabilities (Marketplace integrations link to PAN DEV for more information):
+
+* [Cloaken](https://xsoar.pan.dev/docs/reference/integrations/cloaken): Unshorten URLs onsite using the power of a Tor proxy server to prevent leaking IP addresses to adversaries.
+
+To configure this connector, follow the steps outlined in the configuration wizard.

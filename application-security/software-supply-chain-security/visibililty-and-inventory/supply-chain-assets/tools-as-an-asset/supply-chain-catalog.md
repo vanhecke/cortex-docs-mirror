@@ -1,0 +1,43 @@
+---
+description: Registry of supported supply chain tools and their risk factors.
+tags:
+  - cortex-cloud
+  - appsec
+---
+
+# Supply Chain catalog
+
+The **Supply Chain Catalog (Platform knowledge base)** is Cortex Cloud's centralized registry of Cortex Cloud supported supply-chain tools and their associated risk factors. The catalog is distinct from the inventory displayed on the **Supply Chain Tools** page, which lists tools detected in your environment. Some tools may be displayed in both inventories - for example if you use Semgrep, which is also included in the catalog. The same applies to [MCP servers](mcp-servers): a well-known MCP server is listed in the catalog, and also in Supply Chain Tools once a developer configures it in a repository, pipeline, or IDE.
+
+**Note**: Palo Alto Networks delivers the catalog as content, separate from Cortex Cloud software releases, so new tools, including MCP servers, can be added to the catalog between releases.
+
+## Use case
+
+* Use the catalog to cross-reference against your inventory to identify coverage gaps, assess exposure, and benchmark your security posture before integrating new tools or to replace existing ones that may be at risk
+* For MCP servers, the catalog lets you decide before adoption. Approve or reject a well-known MCP server in the catalog; when discovery later matches the server to that entry, the status already applies, and a server rejected in advance raises a Critical issue from the first scan that finds it
+
+## How to access the Supply Chain Catalog
+
+To access the Supply Chain Catalog, select **Modules** → **Supply Chain Security** → **Global Catalog**.
+
+## Supply Chain Catalog inventory
+
+This inventory includes a list of all supply chain tools in the Catalog. The inventory table properties are identical to the Supply Chain Tools inventory table. For information about these properties, refer to [Supply Chain Tools](supply-chain-tools).
+
+To list MCP servers, filter the **Type** column to **MCP Server**. A **Usage** of **0** means the server has not been discovered in your environment. For details, see [mcp-servers](mcp-servers "mention").
+
+### Expanded Supply Chain catalog information
+
+When you click a tool's entry in the inventory table, a side card opens to display information on the **Overview** tab, including a summary of the tool's key details.
+
+The details provided in these tabs are identical to the details displayed in the expanded Supply Chain Tool Catalog. For information about these properties, refer to [Expanded Supply Chain tool information](supply-chain-tools).
+
+## Actions
+
+### Comments
+
+Select the **Comments** icon in the side-panel to add comments directly to catalog items, enabling collaboration and internal notes between security and development teams regarding component usage, justification, or deprecation status.
+
+### Export tool information
+
+To export catalog information, select the **Download** icon in the main inventory table. The export option is not available in the side panel.

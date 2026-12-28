@@ -1,0 +1,357 @@
+{
+  "book": "kubernetes-security",
+  "title": "Kubernetes Security",
+  "section": "kubernetes-security",
+  "page_count": 55,
+  "tree": [
+    {
+      "title": "Get started with Kubernetes Security",
+      "path": "readme",
+      "type": "document",
+      "children": [
+        {
+          "title": "What's new in Kubernetes Connector?",
+          "path": "readme/whats-new-in-kubernetes-connector",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "KSPM limitations and system components",
+          "path": "readme/kspm-limitations-and-system-components",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Supported Kubernetes distributions",
+          "path": "readme/supported-kubernetes-distributions",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Onboard and configure",
+      "path": "onboard-and-configure",
+      "type": "document",
+      "children": [
+        {
+          "title": "Onboard the Kubernetes Connector",
+          "path": "onboard-and-configure/onboard-the-kubernetes-connector",
+          "type": "document",
+          "children": [
+            {
+              "title": "Set a custom cluster name",
+              "path": "onboard-and-configure/onboard-the-kubernetes-connector/set-a-custom-cluster-name",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Deploy the Kubernetes Connector via GitOps",
+              "path": "onboard-and-configure/onboard-the-kubernetes-connector/deploy-the-kubernetes-connector-via-gitops",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Repository architecture and tenant management",
+                  "path": "onboard-and-configure/onboard-the-kubernetes-connector/deploy-the-kubernetes-connector-via-gitops/repository-architecture-and-tenant-management",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Deploy with Flux CD",
+                  "path": "onboard-and-configure/onboard-the-kubernetes-connector/deploy-the-kubernetes-connector-via-gitops/deploy-with-flux-cd",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Deploy with Argo CD",
+                  "path": "onboard-and-configure/onboard-the-kubernetes-connector/deploy-the-kubernetes-connector-via-gitops/deploy-with-argo_cd",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mirror connector images to a private registry",
+          "path": "onboard-and-configure/mirror-connector-images-to-a-private-registry",
+          "type": "document",
+          "children": [
+            {
+              "title": "Use kcli to mirror connector images",
+              "path": "onboard-and-configure/mirror-connector-images-to-a-private-registry/use-kcli-to-mirror-connector-images",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Use the OpenShift container registry",
+              "path": "onboard-and-configure/mirror-connector-images-to-a-private-registry/openshift-container-registry",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Configure Kubernetes Connector resource limits",
+          "path": "onboard-and-configure/configure-kubernetes-connector-resource-limits",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Schedule Kubernetes Connector workloads on tainted nodes",
+          "path": "onboard-and-configure/schedule-kubernetes-connector-workloads-on-tainted-nodes",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Agentless Kubernetes security",
+          "path": "onboard-and-configure/agentless-kubernetes-security",
+          "type": "document",
+          "children": [
+            {
+              "title": "Agentless coverage for private clusters",
+              "path": "onboard-and-configure/agentless-kubernetes-security/agentless-coverage-for-private-clusters",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cloud workload policies and rules",
+      "path": "cloud-workload-policies-and-rules",
+      "type": "document",
+      "children": [
+        {
+          "title": "Cloud workload policies",
+          "path": "cloud-workload-policies-and-rules/cloud-workload-policies",
+          "type": "document",
+          "children": [
+            {
+              "title": "Manage cloud workload policies",
+              "path": "cloud-workload-policies-and-rules/cloud-workload-policies/manage-cloud-workload-policies",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Misconfiguration policies",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-policies/manage-cloud-workload-policies/misconfiguration-policies",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Malware policies",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-policies/manage-cloud-workload-policies/malware-policies",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Secret policies",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-policies/manage-cloud-workload-policies/secret-policies",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Trusted image policies",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-policies/manage-cloud-workload-policies/trusted-image-policies",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Admission Security policies",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-policies/manage-cloud-workload-policies/admission-security-policies",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Cloud workload policies page",
+              "path": "cloud-workload-policies-and-rules/cloud-workload-policies/cloud-workload-policies-page",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Widgets panel",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-policies/cloud-workload-policies-page/widgets-panel",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Change the layout of the policies table",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-policies/cloud-workload-policies-page/change-the-layout-of-the-policies-table",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Policy details panel",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-policies/cloud-workload-policies-page/policy-details-panel",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Cloud workload preventive action",
+              "path": "cloud-workload-policies-and-rules/cloud-workload-policies/cloud-workload-preventive-action",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Cloud workload rules",
+          "path": "cloud-workload-policies-and-rules/cloud-workload-rules",
+          "type": "document",
+          "children": [
+            {
+              "title": "Default (pre-defined) rules",
+              "path": "cloud-workload-policies-and-rules/cloud-workload-rules/default-pre-defined-rules",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Custom (user-defined) rules",
+              "path": "cloud-workload-policies-and-rules/cloud-workload-rules/custom-user-defined-rules",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Cloud workload rules page",
+              "path": "cloud-workload-policies-and-rules/cloud-workload-rules/cloud-workload-rules-page",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Filter page results",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-rules/cloud-workload-rules-page/filter-page-results",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Change the layout of the rules table",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-rules/cloud-workload-rules-page/change-the-layout-of-the-rules-table",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Rule details panel",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-rules/cloud-workload-rules-page/rule-details-panel",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Manage custom detection rules",
+              "path": "cloud-workload-policies-and-rules/cloud-workload-rules/manage-custom-detection-rules",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Create a new custom detection rule",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-rules/manage-custom-detection-rules/create-a-new-custom-detection-rule",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Use an existing rule to create a new custom detection rule",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-rules/manage-custom-detection-rules/use-an-existing-rule-to-create-a-new-custom-detection-rule",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Edit a custom detection rule",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-rules/manage-custom-detection-rules/edit-a-custom-detection-rule",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Delete a custom detection rule",
+                  "path": "cloud-workload-policies-and-rules/cloud-workload-rules/manage-custom-detection-rules/delete-a-custom-detection-rule",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Explore and investigate",
+      "path": "explore-and-investigate",
+      "type": "document",
+      "children": [
+        {
+          "title": "Inventory",
+          "path": "explore-and-investigate/inventory",
+          "type": "document",
+          "children": [
+            {
+              "title": "Kubernetes clusters",
+              "path": "explore-and-investigate/inventory/kubernetes-clusters",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Kubernetes resources inventory",
+              "path": "explore-and-investigate/inventory/kubernetes-resources-inventory",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Kubernetes pods",
+                  "path": "explore-and-investigate/inventory/kubernetes-resources-inventory/kubernetes-pods",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "KSPM dashboard",
+          "path": "explore-and-investigate/kspm-dashboard",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "KSPM graph",
+          "path": "explore-and-investigate/kspm-graph",
+          "type": "document",
+          "children": [
+            {
+              "title": "Asset detail card",
+              "path": "explore-and-investigate/kspm-graph/asset-detail-card",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Security finding categories",
+              "path": "explore-and-investigate/kspm-graph/security-finding-categories",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Maintain and update",
+      "path": "maintain-and-update",
+      "type": "document",
+      "children": [
+        {
+          "title": "Manage Kubernetes Connector instances",
+          "path": "maintain-and-update/manage-kubernetes-connector-instances",
+          "type": "document",
+          "children": [
+            {
+              "title": "Run an on-demand Kubernetes cluster scan",
+              "path": "maintain-and-update/manage-kubernetes-connector-instances/run-an-on-demand-kubernetes-cluster-scan",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

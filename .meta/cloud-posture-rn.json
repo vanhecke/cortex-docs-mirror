@@ -1,0 +1,521 @@
+{
+  "book": "cloud-posture-rn",
+  "title": "Cortex Cloud Posture Management Release Information",
+  "section": "cloud-posture-management-rn",
+  "page_count": 83,
+  "tree": [
+    {
+      "title": "Cortex Cloud Posture Management Release Information",
+      "path": "readme",
+      "type": "document",
+      "children": [
+        {
+          "title": "Features introduced in 2026",
+          "path": "readme/features-introduced-in-2026-cloud",
+          "type": "document",
+          "children": [
+            {
+              "title": "November 2026",
+              "path": "readme/features-introduced-in-2026-cloud/november-2026",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Release Highlights",
+                  "path": "readme/features-introduced-in-2026-cloud/november-2026/release-highlights",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Feature Enhancements",
+                  "path": "readme/features-introduced-in-2026-cloud/november-2026/feature-enhancements",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Changed Features",
+                  "path": "readme/features-introduced-in-2026-cloud/november-2026/changed-features",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "September 6, 2026",
+              "path": "readme/features-introduced-in-2026-cloud/september-6-2026",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "July 2026",
+              "path": "readme/features-introduced-in-2026-cloud/july-2026",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Release Highlights",
+                  "path": "readme/features-introduced-in-2026-cloud/july-2026/release-highlights",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Feature Enhancements",
+                  "path": "readme/features-introduced-in-2026-cloud/july-2026/feature-enhancements",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Changed Features",
+                  "path": "readme/features-introduced-in-2026-cloud/july-2026/changed-features",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "May 17, 2026",
+              "path": "readme/features-introduced-in-2026-cloud/may-17-2026",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "May 2026",
+              "path": "readme/features-introduced-in-2026-cloud/may-2026",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Release Highlights",
+                  "path": "readme/features-introduced-in-2026-cloud/may-2026/release-highlights",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Feature Enhancements",
+                  "path": "readme/features-introduced-in-2026-cloud/may-2026/feature-enhancements",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Changed Features",
+                  "path": "readme/features-introduced-in-2026-cloud/may-2026/changed-features",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "February 22, 2026",
+              "path": "readme/features-introduced-in-2026-cloud/february-22-2026",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "February 8, 2026",
+              "path": "readme/features-introduced-in-2026-cloud/february-08-2026",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "February 2026",
+              "path": "readme/features-introduced-in-2026-cloud/february-2026",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Release Highlights",
+                  "path": "readme/features-introduced-in-2026-cloud/february-2026/release-highlights",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Feature Enhancements",
+                  "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "AI Security",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/ai-security",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Application Security",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/application-security",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "ASPM",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/aspm",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Broker VM",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/broker-vm",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Cloud ASM",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cloud-asm",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Cloud Workspace Rules (CWP)",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cloud-workspace-rules-cwp",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Compliance",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/compliance",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Cortex Agentic Assistant",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cortex-agentic-assistant",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Cortex Query Language (XQL)",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cortex-query-language-xql",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "CSPM",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cspm",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Data Security",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/data-security",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "External Data Ingestion and Management",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/external-data-ingestion-and-management",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "KSPM",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/kspm",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Licensing",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/licensing",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Playbooks",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/playbooks",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Playbooks and Scripts",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/playbooks-and-scripts",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "RBAC and SBAC permissions",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/rbac-and-sbac-permissions",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Vulnerability Management",
+                      "path": "readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/vulnerability-management",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Changed Features",
+                  "path": "readme/features-introduced-in-2026-cloud/february-2026/changed-features",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Features introduced in 2025",
+          "path": "readme/features-introduced-in-2025-cloud",
+          "type": "document",
+          "children": [
+            {
+              "title": "November 23, 2025",
+              "path": "readme/features-introduced-in-2025-cloud/november-23-2025",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "November 2025",
+              "path": "readme/features-introduced-in-2025-cloud/november-2025",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Release Highlights",
+                  "path": "readme/features-introduced-in-2025-cloud/november-2025/release-highlights",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Feature Enhancements",
+                  "path": "readme/features-introduced-in-2025-cloud/november-2025/feature-enhancements",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Changed Features",
+                  "path": "readme/features-introduced-in-2025-cloud/november-2025/changed-features",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "July 2025",
+              "path": "readme/features-introduced-in-2025-cloud/july-2025",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Release Highlights",
+                  "path": "readme/features-introduced-in-2025-cloud/july-2025/release-highlights",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Feature Enhancements",
+                  "path": "readme/features-introduced-in-2025-cloud/july-2025/feature-enhancements",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "April 2025",
+              "path": "readme/features-introduced-in-2025-cloud/april-2025",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Release Highlights",
+                  "path": "readme/features-introduced-in-2025-cloud/april-2025/release-highlights",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Feature Enhancements",
+                  "path": "readme/features-introduced-in-2025-cloud/april-2025/feature-enhancements",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Known Issues",
+          "path": "readme/known-issues",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Maintenance releases",
+          "path": "readme/maintenance-releases",
+          "type": "document",
+          "children": [
+            {
+              "title": "Broker VM 33.0.60 (Major)",
+              "path": "readme/maintenance-releases/broker-vm-33060-major",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Broker VM 31.200.4",
+              "path": "readme/maintenance-releases/broker-vm-312004",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Broker VM 33.0.57 (Major)",
+              "path": "readme/maintenance-releases/broker-vm-33057-major",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Broker VM 33.0.55 (Major)",
+              "path": "readme/maintenance-releases/broker-vm-33055-major",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Broker VM 31.200.3",
+              "path": "readme/maintenance-releases/broker-vm-312003",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Broker VM 33.0.53 (Major)",
+              "path": "readme/maintenance-releases/broker-vm-33053-major",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Broker VM 31.200.1",
+              "path": "readme/maintenance-releases/broker-vm-312001",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Previous maintenance releases",
+          "path": "readme/previous-maintenance-releases",
+          "type": "document",
+          "children": [
+            {
+              "title": "Broker VM",
+              "path": "readme/previous-maintenance-releases/broker-vm",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Broker VM 32.0.52 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-32052-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 31.100.2",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-311002",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 32.0.51 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-32051-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 31.0.58 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-31058-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 31.0.57 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-31057-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 30.0.63 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-30063-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 30.0.61 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-30061-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 30.0.52 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-30052-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 29.0.77 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-29077-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 29.0.71 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-29071-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 28.0.99 (Major)",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-28099-major",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Broker VM 28.0.96",
+                  "path": "readme/previous-maintenance-releases/broker-vm/broker-vm-28096-major",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Compliance standards updates",
+          "path": "readme/compliance-standards-updates",
+          "type": "document",
+          "children": [
+            {
+              "title": "December 2026",
+              "path": "readme/compliance-standards-updates/december-2026",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "October 2026",
+              "path": "readme/compliance-standards-updates/october-2026",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "July 2026",
+              "path": "readme/compliance-standards-updates/july-2026",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "June 2026",
+              "path": "readme/compliance-standards-updates/june-2026",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "April 2026",
+              "path": "readme/compliance-standards-updates/april-2026",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "February 2026",
+              "path": "readme/compliance-standards-updates/february-2026",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "API Ingestions",
+          "path": "readme/api-ingestion",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

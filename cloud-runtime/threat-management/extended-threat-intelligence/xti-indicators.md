@@ -1,0 +1,109 @@
+---
+description: >-
+  Investigate, manage, and enrich threat indicators, including domains, IP
+  addresses, URLs, and file hashes.
+tags:
+  - cortex-cloud-runtime
+  - cortex-cloud
+---
+
+# XTI indicators
+
+XTI indicators help you identify and investigate suspicious or malicious activity.
+
+## Indicator concepts
+
+XTI indicators are observables, structured representations of stateful properties or measurable events within a cyber environment, such as IP addresses and file hashes. Unlike the threat objects in the Threat Intel Library, indicators are high-volume, and, in some cases, frequently changing items that are used to identify malicious or suspicious activity, or other activity associated with security issues. XTI indicators include indicators of compromise (IOCs) and other non-malicious indicators.
+
+### Indicator types
+
+XTI currently supports the following indicator types:
+
+* Domains
+* File hashes (SHA-256 only)
+* IP addresses (IPv4 only)
+* URLs
+
+### Common indicator data model
+
+XTI indicators share a set of common fields, such as _Verdict_, _Creation Method_, _Tags_, _First Seen_, and _Last Seen_. Additionally, each indicator type includes unique fields; for example, _File Type_ and _File Size_ are specific to file hashes.
+
+### Indicator verdict
+
+XTI assigns an indicator verdict according to the verdict returned by the source with the highest reliability.
+
+Indicators are assigned the following verdicts:
+
+* Unknown
+* Benign
+* Suspicious
+* Malicious
+
+Users can modify the verdict.
+
+When multiple sources with the same reliability score return different verdicts for the indicator, XTI uses the most severe verdict. When the most reliable source returns an Unknown verdict, the verdict from the second most reliable source is used. If a user changes the verdict, the user-created verdict is used.
+
+### Indicator input sources
+
+There are three primary sources for adding indicators to the XTI Indicators dataset:
+
+<table data-header-hidden><thead><tr><th width="294.9140625">Source</th><th>Description</th></tr></thead><tbody><tr><td><strong>Source</strong></td><td><strong>Description</strong></td></tr><tr><td>Unit 42 first-party data ingestion</td><td><p>First-party indicators are powered by high-fidelity Unit 42 data and are sourced from the entire Palo Alto Networks product suite.</p><p>Unit 42 indicators are added through periodic feed ingestion every 24 hours.</p></td></tr><tr><td>Automated extraction</td><td><p>Potential indicators are automatically extracted from Issue objects, enriched with Unit 42 and third-party intelligence, and added to the XTI Indicators dataset.</p><p>Indicators extracted from issues are added in near real-time as issues are processed.</p></td></tr><tr><td>Third party intelligence integration</td><td><p>Third-party indicators are sourced from external marketplace integrations.</p><p>XTI performs aggregation and normalization, seamlessly merging third party intelligence alongside Unit 42 data, extracted indicators, and user-created indicators, applying unified lifecycle controls and aggregation logic.</p></td></tr><tr><td>User creation</td><td>Users can manually create or import indicators, adding them to the XTI Indicators dataset.</td></tr></tbody></table>
+
+## Indicator lifecycle
+
+Indicator lifecycle management defines how indicators evolve, how conflicting data is handled, and how metadata remains accurate over time.
+
+It consists of several core automated and manual processes:
+
+<table data-header-hidden><thead><tr><th width="287.078125">Step</th><th>Details</th></tr></thead><tbody><tr><td><strong>Step</strong></td><td><strong>Details</strong></td></tr><tr><td>Automatic ingestion and enrichment</td><td>Indicators are continuously managed through periodic feed ingestion from Unit 42 and 3rd party feeds. To keep metadata fresh, the system performs periodic background enrichments.</td></tr><tr><td>Normalization, deduplication, and aggregation</td><td><p>Because indicators can come from multiple sources, the system normalizes the data and deduplicates it into a single "golden record" based on the indicator's value and type.</p><p>When different sources provide conflicting data, the system applies aggregation logic to display a union of all fields, prioritizing values from the most reliable sources and the newest updated timestamps.The same logic applies to ingestion and enrichment.</p></td></tr><tr><td>User overrides (verdict and expiration)</td><td><p>A user can manually update the following indicator fields:</p><ul><li>Verdict</li><li>Expiration</li><li>Tags</li></ul><p>If a user manually updates a field, that field is "detached" from future automatic updates to preserve the user's input. The system visually flags this field as "Out of Sync," and users can select "Revert to Automatic Update" if they want to unlock it and resync with the latest upstream threat intelligence.</p><p>If a user manually changed the verdict for an indicator, when a new verdict update is available for that indicator from the upstream threat intel source, a user can review and apply the update.</p></td></tr><tr><td>Creation of indicators by user</td><td>Users can manually add indicators, entering the specific domain, file hash, IP address or URL associated with the indicator and optionally specifying the verdict.</td></tr><tr><td>Indicator expiration</td><td><p>Indicators are automatically marked as “Expired" based on fixed time windows since the last sighting, the last update, or the last extraction. By default, IPs expire in 7 days, domains in 14 days, URLs in 30 days, and file hashes never expire. A user can also manually expire indicators (individually or in bulk). Expired indicators are removed from active threat matching but are kept in the dataset up to a certain period of time to provide historical context for investigations.</p><p>An expired indicator is automatically reactivated—or "unexpired"— in the following scenarios:</p><ul><li>If it is observed again within a threat feed or via enrichment.</li><li>If its verdict is manually updated.</li><li>If its associated tags are edited.</li></ul><p>When any of these conditions are met, the platform immediately resets the indicator's expiration status to <em>Active</em>.</p></td></tr></tbody></table>
+
+### Edit an indicator verdict
+
+You can edit the verdict of an indicator.
+
+1. Go to **Threat Management → Threat Intelligence → Indicators**.
+2. Select a specific indicator to go to its Overview.
+3. Position the cursor over the **Verdict** field until an edit tooltip appears next to it.
+4. Select the edit tooltip next to the Verdict.
+5. Provide the following information:
+   1. **Verdict**: Select a new verdict.
+   2. **Verdict Change Reason**: Select the reason for the verdict change (**False Positive** or **Other**).
+   3. **Additional Comments** (Optional): You can provide additional information.
+6. Select **Apply**.
+
+After the verdict update is complete, position the cursor over the **Verdict** field and you should see “Verdict set by {user name}”.
+
+### Apply a verdict update
+
+If a user manually changed the verdict for an indicator, when a new verdict update is available for that indicator from the upstream threat intel source, a user can review and apply the update.
+
+### Expire indicators
+
+You can expire a single indicator or “bulk-expire” multiple selected indicators.
+
+1. Go to **Threat Management → Threat Intelligence → Indicators**.
+2. Select one or more indicators.
+3. Select the **Expire** button, or right-click an indicator and select **Expire**.
+
+After an indicator has expired, its Expiration Status changes from “Active” to “Expired”.
+
+### Tag indicators
+
+You can apply tags to indicators to provide context for filters, XQL queries, and playbooks.
+
+1. Go to **Threat Management → Threat Intelligence → Indicators**.
+2. Select a specific indicator to go to its Overview.
+3. In the **Tags** section, select the edit tooltip to modify tags.
+4. Add the tags and select **Apply**.
+
+### Add an indicator
+
+To add a user-managed indicator:
+
+1. Go to **Threat Management → Threat Intelligence → Indicators**.
+2. Select **+Add New Indicator**.
+3. **Single indicator** tab is pre-selected. Provide the following information:
+   1. **Type**: Select one of the supported indicator types (Domain, File hash, IP address, URL).
+   2. **Value:** Enter the specific domain, file hash, IP address or URL associated with the indicator. If an indicator with that value already exists, the UI returns an error message.
+   3. **Verdict** (Optional): Select one of the following: Unknown, Benign, Suspicious, Malicious
+4. Select **Add**.

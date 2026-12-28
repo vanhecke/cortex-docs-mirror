@@ -1,0 +1,22 @@
+---
+description: >-
+  Learn how audit logs in Cortex Cloud Posture Management track administrative
+  and investigative activity, retain records, and forward notifications to
+  external services.
+tags:
+  - cortex-cloud-posture
+  - cortex-cloud
+---
+
+# Audit logs
+
+The management audit log records administrative and investigative activity in your tenant: who performed each action, when, the action type and result, and the affected object.
+
+Logged activity includes:
+
+* Configuration and policy changes, including detection rules, exceptions, and playbooks
+* Authentication and API key changes
+* Endpoint administration and response actions, including Live Terminal commands
+* Case management and remediation
+
+Audit logs are retained for **365 days**. You can forward audit notifications to external destinations, such as syslog or email. See [Monitor administrative activity](../../onboard-and-configure/post-deployment-steps/set-up-your-environment/data-and-log-forwarding/forward-logs-and-data-from-cortex-cloud-to-external-services/monitor-administrative-activity).

@@ -1,0 +1,232 @@
+{
+  "book": "agentix-api",
+  "title": "Cortex AgentiX APIs",
+  "section": "agentix-api",
+  "page_count": 35,
+  "tree": [
+    {
+      "title": "Get started with Cortex AgentiX APIs",
+      "path": "get-started-with-cortex-apis",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "What's new in this release",
+      "path": "api-release-notes",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Create a new API key",
+      "path": "create-a-new-api-key",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Get your Cortex AgentiX API key ID",
+      "path": "get-your-cortex-api-key-id",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Get your FQDN",
+      "path": "get-your-fqdn",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Make your first API call",
+      "path": "make-your-first-api-call",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Run XQL query APIs",
+      "path": "run-xql-query-apis",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Understand Cortex AgentiX licenses",
+      "path": "understand-cortex-agentix-licenses",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex Agentix",
+      "path": "cortex-agentix",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cortex AgentiX Platform Overview",
+          "path": "cortex-agentix/cortex-agentix-platform-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "API Keys",
+          "path": "cortex-agentix/api-keys",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Audit Log",
+          "path": "cortex-agentix/audit-log",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Authentication Settings",
+          "path": "cortex-agentix/authentication-settings",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cases",
+          "path": "cortex-agentix/cases",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Correlation Rules",
+          "path": "cortex-agentix/correlation-rules",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Dashboards",
+          "path": "cortex-agentix/dashboards",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Dataset Management",
+          "path": "cortex-agentix/dataset-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Issues",
+          "path": "cortex-agentix/issues",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Lookup Datasets",
+          "path": "cortex-agentix/lookup-datasets",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Playbooks",
+          "path": "cortex-agentix/playbooks",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Query Library",
+          "path": "cortex-agentix/query-library",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Scheduled Queries",
+          "path": "cortex-agentix/scheduled-queries",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Script Execution",
+          "path": "cortex-agentix/script-execution",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Scripts",
+          "path": "cortex-agentix/scripts",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Syslog Servers",
+          "path": "cortex-agentix/syslog-servers",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "System Management",
+          "path": "cortex-agentix/system-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Widgets",
+          "path": "cortex-agentix/widgets",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XQL Query",
+          "path": "cortex-agentix/xql-query",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "cortex-agentix/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Cortex Platform IAM",
+      "path": "cortex-platform-iam",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cortex Platform IAM Overview",
+          "path": "cortex-platform-iam/cortex-platform-iam-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "API Keys",
+          "path": "cortex-platform-iam/api-keys",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Roles",
+          "path": "cortex-platform-iam/roles",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Scopes",
+          "path": "cortex-platform-iam/scopes",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "User",
+          "path": "cortex-platform-iam/user",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "User Groups",
+          "path": "cortex-platform-iam/user-groups",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "cortex-platform-iam/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

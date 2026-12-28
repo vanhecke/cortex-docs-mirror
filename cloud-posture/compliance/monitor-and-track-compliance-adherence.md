@@ -1,0 +1,32 @@
+---
+description: >-
+  Evaluate and track asset compliance against industry standards and
+  organizational policies.
+tags:
+  - cortex-cloud-posture
+  - cortex-cloud
+---
+
+# Monitor and track compliance adherence
+
+Determine asset vulnerabilities and risk by checking whether assets adhere to industry standards or your organization's best practices for compliance.
+
+You can view all compliance-related details in the tenant under **Posture Management → Compliance**.
+
+{% hint style="info" %}
+Users with access defined by SBAC granular scoping can only view compliance assessment profiles, assessment results, and reports when their access is scoped to the corresponding asset group. Furthermore, users can only view data within the Compliance Overview Dashboard for their assigned asset groups. For more information on granular scoping, see [manage-user-scope](../onboard-and-configure/post-deployment-steps/manage-user-roles-and-access-management/manage-user-scope "mention"). When no SBAC restriction is applied, the user’s access is determined solely by their RBAC permissions.
+{% endhint %}
+
+## Cortex compliance flow
+
+Cortex compliance workflow for evaluating your overall compliance posture for various compliance standards.
+
+The following steps describe the flow for evaluating asset compliance.
+
+<figure><img src="https://1107972533-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FHpcayc1yGiwVhvGJ7DK1%2Fuploads%2Fgit-blob-636e6d518041fb6274597fb802cb60680d06c741%2Fcompliance-flow%20(1).png?alt=media" alt=""><figcaption></figcaption></figure>
+
+| Step                                             | See more                                                                                                                                                                      |
+| ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Step 1. Decide which compliance standard to use. | [Choose compliance standards from the compliance catalog](monitor-and-track-compliance-adherence/choose-compliance-standards-from-the-compliance-catalog)                     |
+| Step 2. Create a compliance assessment.          | [Use an assessment profile to run compliance checks on your assets](monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets) |
+| Step 3. Review the results.                      | [View and manage compliance assessments and reports](monitor-and-track-compliance-adherence/view-and-manage-compliance-assessments-and-reports)                               |

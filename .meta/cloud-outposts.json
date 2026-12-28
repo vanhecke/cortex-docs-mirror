@@ -1,0 +1,74 @@
+{
+  "book": "cloud-outposts",
+  "title": "Cortex Cloud Outposts",
+  "section": "cortex-cloud-outposts",
+  "page_count": 11,
+  "tree": [
+    {
+      "title": "Cortex Cloud Outposts",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "About Cortex Cloud outposts",
+      "path": "about-cortex-cloud-outposts",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Outpost scan concepts",
+      "path": "outpost-scan-concepts",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Scanning use cases",
+      "path": "scanning-use-cases",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Outpost planning",
+      "path": "outpost-planning",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Outpost creation",
+      "path": "outpost-creation",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Appendix A: Permissions",
+      "path": "appendix-a-permissions",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Appendix B: Managed resources",
+      "path": "appendix-b-managed-resources",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Amazon Web Services (AWS)",
+      "path": "amazon-web-services-aws",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Microsoft Azure",
+      "path": "microsoft-azure",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Google Cloud Platform (GCP)",
+      "path": "google-cloud-platform-gcp",
+      "type": "document",
+      "children": []
+    }
+  ]
+}

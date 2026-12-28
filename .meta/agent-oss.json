@@ -1,0 +1,74 @@
+{
+  "book": "agent-oss",
+  "title": "Cortex XDR Agent OSS Listings",
+  "section": "cortex-xdr-agent-oss-listings",
+  "page_count": 11,
+  "tree": [
+    {
+      "title": "Cortex XDR OSS Listings",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 9.4 OSS Listing",
+      "path": "cortex-xdr-agent-9.2-oss-listing",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 9.3 OSS Listing",
+      "path": "cortex-xdr-agent-9.2-oss-listing-1",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 9.2 OSS Listing",
+      "path": "cortex-xdr-agent-9.2-oss-listing-1-1",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 9.1 OSS Listing",
+      "path": "cortex-xdr-agent-9.1-oss-listing",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 9.0 OSS Listing",
+      "path": "cortex-xdr-agent-9.0-oss-listing",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 8.9 OSS Listing",
+      "path": "cortex-xdr-agent-8.9-oss-listing",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 8.8 OSS Listing",
+      "path": "cortex-xdr-agent-8.8-oss-listing",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 8.7 OSS Listing",
+      "path": "cortex-xdr-agent-8.7-oss-listing",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 8.3 OSS Listing",
+      "path": "cortex-xdr-agent-8.3-oss-listing",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex XDR Agent 7.9 OSS Listing",
+      "path": "cortex-xdr-agent-7.9-oss-listing",
+      "type": "document",
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+---
+tags:
+  - cortex-cloud
+  - cortex-cloud-posture
+---
+
+# Broker VM
+
+Cortex Cloud includes a Broker VM version with each release, which contains new features and enhancements. There can be a number of additional Broker VM maintenance releases before the next Cortex Cloud release that are compatible with the released version.
+
+## Broker VM Compatibility
+
+The table below lists the most recent Broker VM versions that are compatible with Cortex Cloud starting from the Cortex Cloud 1.2 release.
+
+| Broker VM Version  | Cortex Cloud Version | Release Date      |
+| ------------------ | -------------------- | ----------------- |
+| 33.0.60 (Current)  | 2.3                  | December 6, 2026  |
+| 31.200.4 (Current) | 2.3                  | December 6, 2026  |
+| 33.0.57            | 2.3                  | November 15, 2026 |
+| 33.0.55            | 2.3                  | November 1, 2026  |
+| 31.200.3           | 2.3                  | November 1, 2026  |
+| 33.0.53            | 2.3                  | October 18, 2026  |
+| 31.200.1           | 2.3                  | October 18, 2026  |
+| 32.0.52 (Current)  | 2.2                  | July 26, 2026     |
+| 31.100.2 (Current) | 2.2                  | July 26, 2026     |
+| 32.0.51            | 2.2                  | July 12, 2026     |
+| 31.0.58            | 2.1                  | May 17, 2026      |
+| 31.0.57            | 2.1                  | May 3, 2026       |
+| 30.0.63            | 2.0                  | February 22, 2026 |
+| 30.0.61            | 2.0                  | February 8, 2026  |
+| 30.0.52            | 2.0                  | January 25, 2026  |
+| 29.0.77            | 1.3                  | November 23, 2025 |
+| 29.0.71            | 1.3                  | November 9, 2025  |
+| 28.0.99            | 1.2                  | August 3, 2025    |
+| 28.0.96            | 1.2                  | July 20, 2025     |

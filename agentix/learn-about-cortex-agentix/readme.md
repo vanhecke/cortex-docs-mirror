@@ -1,0 +1,33 @@
+---
+description: >-
+  Start here for a visual overview of the main Cortex AgentiX documentation
+  areas.
+tags:
+  - cortex-agentix
+---
+
+# Navigate the Cortex AgentiX docs
+
+Cortex AgentiX is the industry’s most secure platform to build, deploy, and govern AI agents.
+
+Use this page to navigate the main documentation areas.
+
+### Learn about Cortex AgentiX
+
+<table data-view="cards"><thead><tr><th></th><th data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><i class="fa-play">:play:</i> Get started with Cortex AgentiX<br>Explore Cortex AgentiX and Agentic AI.</td><td><a href="get-started-with-cortex-agentix">get-started-with-cortex-agentix</a></td></tr><tr><td><i class="fa-id-card">:id-card:</i> Cortex AgentiX licenses<br>Understand available licenses and their included capabilities.</td><td><a href="understand-cortex-agentix-licenses">understand-cortex-agentix-licenses</a></td></tr><tr><td><i class="fa-wand-magic-sparkles">:wand-magic-sparkles:</i> Agentic AI<br>Learn the core concepts behind agentic AI.</td><td><a href="agentic-ai-in-cortex-agentix">agentic-ai-in-cortex-agentix</a></td></tr></tbody></table>
+
+### Onboard Cortex AgentiX
+
+<table data-view="cards"><thead><tr><th></th><th data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><i class="fa-rocket">:rocket:</i> How to onboard Cortex AgentiX<br>Follow the end-to-end onboarding process for your organization.</td><td><a href="../onboard-cortex-agentix/onboard-cortex-agentix">onboard-cortex-agentix</a></td></tr><tr><td><i class="fa-clipboard-list">:clipboard-list:</i> Plan and Prepare<br>Review prerequisites and prepare for a successful deployment.</td><td><a href="../onboard-cortex-agentix/plan-and-prepare-your-deployment">plan-and-prepare-your-deployment</a></td></tr><tr><td><i class="fa-list-check">:list-check:</i> Deployment steps<br>Complete the required steps to deploy Cortex AgentiX.</td><td><a href="../onboard-cortex-agentix/deployment-steps">deployment-steps</a></td></tr><tr><td><i class="fa-circle-check">:circle-check:</i> Post-deployment<br>Validate your deployment and complete the next setup tasks.</td><td><a href="../onboard-cortex-agentix/post-deployment-steps">post-deployment-steps</a></td></tr></tbody></table>
+
+### Configure Cortex AgentiX
+
+<table data-view="cards"><thead><tr><th></th><th data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><i class="fa-sliders">:sliders:</i> Learn how to configure Cortex AgentiX<br>Set up the platform to meet your operational needs.</td><td><a href="../configure-cortex-agentix/cortex-agentix-configuration">cortex-agentix-configuration</a></td></tr><tr><td><i class="fa-robot">:robot:</i> Configure the Cortex Agentic Assistant<br>Customize Assistant behavior and its available capabilities.</td><td><a href="../configure-cortex-agentix/configure-the-cortex-agentic-assistant">configure-the-cortex-agentic-assistant</a></td></tr><tr><td><i class="fa-plug">:plug:</i> Use the Cortex MCP server<br>Connect AI clients to Cortex through the MCP server.</td><td><a href="../configure-cortex-agentix/cortex-mcp-server">cortex-mcp-server</a></td></tr><tr><td><i class="fa-code-branch">:code-branch:</i> Manage remote repositories<br>Connect and manage remote repositories for your workflows.</td><td><a href="../configure-cortex-agentix/remote-repository-management">remote-repository-management</a></td></tr><tr><td><i class="fa-users">:users:</i> Manage users and roles<br>Control user access with roles and permissions.</td><td><a href="../configure-cortex-agentix/users-and-roles-management">users-and-roles-management</a></td></tr><tr><td><i class="fa-gears">:gears:</i> Set up and manage engines<br>Configure the engines that power analysis and automation.</td><td><a href="../configure-cortex-agentix/engines">engines</a></td></tr><tr><td><i class="fa-briefcase">:briefcase:</i> Configure cases and issues<br>Define the case and issue settings used by analysts.</td><td><a href="../configure-cortex-agentix/cases-and-issues-configuration">cases-and-issues-configuration</a></td></tr><tr><td><i class="fa-wand-magic-sparkles">:wand-magic-sparkles:</i> Build automations<br>Create automated workflows for repeatable security tasks.</td><td><a href="../configure-cortex-agentix/automations">automations</a></td></tr><tr><td><i class="fa-database">:database:</i> Manage data<br>Configure data sources and manage the data available to Cortex.</td><td><a href="../configure-cortex-agentix/data-management">data-management</a></td></tr><tr><td><i class="fa-chart-line">:chart-line:</i> Create dashboards and reports<br>Build dashboards and reports to monitor security operations.</td><td><a href="../detect-investigate-and-respond-to-threats/monitor-dashboards-and-reports">monitor-dashboards-and-reports</a></td></tr></tbody></table>
+
+### Detect, Investigate, and Respond to Threats
+
+<table data-view="cards"><thead><tr><th></th><th data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><i class="fa-magnifying-glass">:magnifying-glass:</i> Investigate and respond to cases and issues<br>Investigate alerts and coordinate response from cases and issues.</td><td><a href="../detect-investigate-and-respond-to-threats/investigation-and-response">investigation-and-response</a></td></tr><tr><td><i class="fa-comments">:comments:</i> Use Agentic Assistant chat<br>Use natural-language chat to investigate and act on threats.</td><td><a href="../detect-investigate-and-respond-to-threats/agentic-assistant-chat">agentic-assistant-chat</a></td></tr><tr><td><i class="fa-crosshairs">:crosshairs:</i> Manage threat intelligence<br>Manage intelligence sources and use them during investigations.</td><td><a href="../detect-investigate-and-respond-to-threats/threat-intel-management">threat-intel-management</a></td></tr></tbody></table>
+
+### Reference and Developer Docs
+
+<table data-view="cards"><thead><tr><th></th><th data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><i class="fa-code">:code:</i> Write Cortex XQL queries<br>Learn XQL syntax and query data across Cortex.</td><td><a href="../reference-and-developer-docs/cortex-agentix-xql">cortex-agentix-xql</a></td></tr><tr><td><i class="fa-wrench">:wrench:</i> Troubleshoot Cortex AgentiX<br>Resolve common platform issues with targeted troubleshooting guidance.</td><td><a href="../reference-and-developer-docs/troubleshoot">troubleshoot</a></td></tr><tr><td><i class="fa-code">:code:</i> Access API and policy reference<br>Find API details and policy reference documentation.</td><td><a href="../reference-and-developer-docs/reference">reference</a></td></tr></tbody></table>

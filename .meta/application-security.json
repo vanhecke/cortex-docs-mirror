@@ -1,0 +1,3290 @@
+{
+  "book": "application-security",
+  "title": "Cortex Cloud Application Security",
+  "section": "application-security",
+  "page_count": 517,
+  "tree": [
+    {
+      "title": "Application Security",
+      "path": "application-security",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cortex Cloud Application Security",
+          "path": "application-security/readme",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Onboard data sources",
+          "path": "application-security/onboard-data-sources",
+          "type": "document",
+          "children": [
+            {
+              "title": "Onboard version control systems",
+              "path": "application-security/onboard-data-sources/onboard-version-control-systems",
+              "type": "document",
+              "children": [
+                {
+                  "title": "AWS CodeCommit",
+                  "path": "application-security/onboard-data-sources/onboard-version-control-systems/aws-codecommit",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Onboard AWS CodeCommit",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/aws-codecommit/onboard-aws-codecommit",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference A: IAM Service Role permissions",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/aws-codecommit/reference-a-iam-service-role-permissions",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Azure DevOps",
+                  "path": "application-security/onboard-data-sources/onboard-version-control-systems/azure-devops",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Onboard Azure DevOps",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/azure-devops/onboard-azure-devops",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference A: Subscribed events and permission scopes",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/azure-devops/reference-a-subscribed-events-and-permission-scopes",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Instance-scope troubleshooting",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/azure-devops/reference-b-instance-scope-troubleshooting",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference C: Repository-scope troubleshooting",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/azure-devops/reference-c-repository-scope-troubleshooting",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference D: Azure DevOps onboarding system architecture",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/azure-devops/reference-d-azure-devops-onboarding-system-architecture",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Bitbucket Cloud",
+                  "path": "application-security/onboard-data-sources/onboard-version-control-systems/bitbucket-cloud",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: Authorization scopes and subscribed events",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/bitbucket-cloud/authorization-scopes-and-event-architecture",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Bitbucket Data Center",
+                  "path": "application-security/onboard-data-sources/onboard-version-control-systems/bitbucket-data-center",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Onboard Bitbucket Data Center",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/bitbucket-data-center/onboard-bitbucket-data-center",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference C: Bitbucket Data Center events",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/bitbucket-data-center/reference-c-bitbucket-data-center-events",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Rotate Bitbucket Data Center tokens",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/bitbucket-data-center/reference-b-rotate-bitbucket-data-center-tokens",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference A: Create a Bitbucket Data Center PAT",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/bitbucket-data-center/reference-a-create-a-bitbucket-data-center-pat",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "GitHub SaaS",
+                  "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Onboard the shared Cortex GitHub App",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/onboard-a-cortex-github-app",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Onboard a new customer-owned GitHub App",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/onboard-a-new-customer-owned-github-app",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Onboard an existing Customer-Owned GitHub App",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/reuse-an-existing-customer-owned-github-app",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Verify and manage VCS integrations.",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/post-onboarding-management-and-verification",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference A: Shared Cortex GitHub App permissions",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/reference-a-shared-cortex-github-app-permissions",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Customer Owned GitHub App permissions",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/reference-b-customer-owned-github-app-permissions",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference C: Feature permission requirements",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/reference-c-feature-permission-requirements",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference D: Ownership model comparison",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/reference-d-ownership-model-comparison",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference E: Subscribed GitHub events",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/reference-e-subscribed-github-events",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference F: GitHub Advanced Security ingestion",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-cloud/reference-f-github-advanced-security-ingestion",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "GitHub Enterprise (On-Prem)",
+                  "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-enterprise-on-prem",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Onboard GitHub Enterprise (On-Prem)",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-enterprise-on-prem/onboard-github-enterprise-on-prem",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference A: GitHub Enterprise OAuth scopes",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-enterprise-on-prem/reference-a-github-enterprise-oauth-scopes",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Egress proxy IP addresses",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-enterprise-on-prem/reference-b-egress-proxy-ip-addresses",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference C: GitHub Enterprise subscribed events",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-enterprise-on-prem/reference-c-github-enterprise-subscribed-events",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference D: GitHub Advanced Security ingestion",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/github-enterprise-on-prem/reference-d-github-advanced-security-ingestion",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "GitLab SaaS",
+                  "path": "application-security/onboard-data-sources/onboard-version-control-systems/gitlab-saas",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: Subscribed events",
+                      "path": "application-security/onboard-data-sources/onboard-version-control-systems/gitlab-saas/reference-a-subscribed-events",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "GitLab Self Managed (On-Prem)",
+                  "path": "application-security/onboard-data-sources/onboard-version-control-systems/gitlab-self-managed-on-prem",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Onboard CI/CD systems",
+              "path": "application-security/onboard-data-sources/onboard-cicd-systems",
+              "type": "document",
+              "children": [
+                {
+                  "title": "CircleCI for CI/CD pipeline scans",
+                  "path": "application-security/onboard-data-sources/onboard-cicd-systems/circleci-for-cicd-pipeline-scans",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Jenkins for CI/CD pipeline scans",
+                  "path": "application-security/onboard-data-sources/onboard-cicd-systems/jenkins-for-cicd-pipeline-scans",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Integrate CI tools",
+              "path": "application-security/onboard-data-sources/integrate-ci-tools",
+              "type": "document",
+              "children": [
+                {
+                  "title": "AWS CodeBuild",
+                  "path": "application-security/onboard-data-sources/integrate-ci-tools/aws-codebuild",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "AWS CodeBuild code scan workflow template",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/aws-codebuild/aws-codebuild-code-scan-workflow-template",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "CircleCI for code scans",
+                  "path": "application-security/onboard-data-sources/integrate-ci-tools/circleci-for-code-scans",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "CircleCI code scan workflow template",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/circleci-for-code-scans/circleci-code-scan-workflow-template",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Cortex CLI",
+                  "path": "application-security/onboard-data-sources/integrate-ci-tools/connect-cortex-cli",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "GitHub Actions",
+                  "path": "application-security/onboard-data-sources/integrate-ci-tools/github-actions",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "GitHub Actions code scan workflow template",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/github-actions/github-actions-code-scan-workflow-template",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Jenkins for code scans",
+                  "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-for-code-scans",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: Jenkins code scan workflow template without checkout",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-for-code-scans/reference-a-jenkins-code-scan-workflow-template-without-checkout",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Jenkins code scan workflow template with checkout",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-for-code-scans/reference-b-jenkins-code-scan-workflow-template-with-checkout",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Jenkins plugin for CI image scans",
+                  "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Install and configure the Jenkins plugin",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/install-and-configure-the-jenkins-plugin",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Review scan results",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/review-scan-results",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Troubleshooting",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/troubleshooting",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "References",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/references",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Reference A: Build step options",
+                          "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/references/reference-a-build-step-options",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference B: Global configuration options",
+                          "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/references/reference-b-global-configuration-options",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference C: Arguments the plugin sends automatically",
+                          "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/references/reference-c-arguments-the-plugin-sends-automatically",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference E: Gating strategies and verification",
+                          "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/references/reference-e-gating-strategies-and-verification",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference F: How the plugin decides the build result",
+                          "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/references/reference-f-how-the-plugin-decides-the-build-result",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference G: How the plugin protects credentials",
+                          "path": "application-security/onboard-data-sources/integrate-ci-tools/jenkins-plugin-for-ci-image-scans/references/reference-g-how-the-plugin-protects-credentials",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Terraform Cloud (Run Tasks)",
+                  "path": "application-security/onboard-data-sources/integrate-ci-tools/terraform-cloud-run-tasks",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Terraform workflow for Run Tasks enforcement",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/terraform-cloud-run-tasks/terraform-workflow-for-run-tasks-enforcement",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Terraform Enterprise (Run Tasks)",
+                  "path": "application-security/onboard-data-sources/integrate-ci-tools/terraform-enterprise-run-tasks",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Terraform workflow for Run Tasks enforcement",
+                      "path": "application-security/onboard-data-sources/integrate-ci-tools/terraform-enterprise-run-tasks/terraform-workflow-for-run-tasks-enforcement",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "CLI pipeline code snippets",
+              "path": "application-security/onboard-data-sources/cli-pipeline-code-snippets",
+              "type": "document",
+              "children": [
+                {
+                  "title": "AWS CodeBuild",
+                  "path": "application-security/onboard-data-sources/cli-pipeline-code-snippets/aws-codebuild",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Azure Pipelines",
+                  "path": "application-security/onboard-data-sources/cli-pipeline-code-snippets/azure-pipelines",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Bitbucket",
+                  "path": "application-security/onboard-data-sources/cli-pipeline-code-snippets/bitbucket",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "CircleCI",
+                  "path": "application-security/onboard-data-sources/cli-pipeline-code-snippets/circleci",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "GitHub Actions",
+                  "path": "application-security/onboard-data-sources/cli-pipeline-code-snippets/github-actions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "GitLab Runner",
+                  "path": "application-security/onboard-data-sources/cli-pipeline-code-snippets/gitlab-runner",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Jenkins",
+                  "path": "application-security/onboard-data-sources/cli-pipeline-code-snippets/jenkins",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Onboard private package registries",
+              "path": "application-security/onboard-data-sources/onboard-private-package-registries",
+              "type": "document",
+              "children": [
+                {
+                  "title": "JFrog Artifactory",
+                  "path": "application-security/onboard-data-sources/onboard-private-package-registries/jfrog-artifactory",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Onboard JFrog Artifactory",
+                  "path": "application-security/onboard-data-sources/onboard-private-package-registries/onboard-jfrog-artifactory",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Ingest third-party data sources",
+              "path": "application-security/onboard-data-sources/ingest-third-party-data-sources",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Bright Security",
+                  "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/bright-security",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Checkmarx",
+                  "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/checkmarx",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Configure Checkmarx One ingestion",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/checkmarx/tenant-ui-workflow",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference A: Checkmarx troubleshooting",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/checkmarx/troubleshooting",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Checkmarx frequently asked questions",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/checkmarx/frequently-asked-questions",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Semgrep",
+                  "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/semgrep",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Configure Semgrep ingestion",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/semgrep/configure-semgrep-ingestion",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Snyk",
+                  "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/snyk",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Configure Snyk ingestion",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/snyk/configure-snyk-ingestion",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "SonarQube",
+                  "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/sonarqube",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Configure SonarQube ingestion",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/sonarqube/onboard-via-tenant-ui",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Troubleshoot SonarQube integrations",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/sonarqube/troubleshoot",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Veracode",
+                  "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/veracode",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Generic 3rd Party AppSec Collector",
+                  "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Configure the Generic 3rd Party AppSec Collector",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector/tenant-console-workflow",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Upload findings from CI/CD pipelines",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector/upload-findings-from-ci-cd-pipelines",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Troubleshooting",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector/troubleshooting",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "References",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector/references",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Reference A: System requirements",
+                          "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector/references/technical-requirements-and-sarif-specifications",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference B: SARIF format and mapping",
+                          "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector/references/reference-b-sarif-format-and-mapping",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference C: Severity mapping",
+                          "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector/references/reference-c-severity-mapping",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference D: Repository mapping",
+                          "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector/references/reference-d-repository-mapping",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference E: Validation statuses",
+                          "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/generic-3rd-party-appsec-collector/references/reference-e-validation-statuses",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Third-party integrations lifecycle administration and automation",
+                  "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/third-party-integrations-lifecycle-administration-and-automation",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: Programmatic automation",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/third-party-integrations-lifecycle-administration-and-automation/reference-a-programmatic-automation-and-key-rotation",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: GitOps and infrastructure-as-code (IaC)",
+                      "path": "application-security/onboard-data-sources/ingest-third-party-data-sources/third-party-integrations-lifecycle-administration-and-automation/reference-b-gitops-and-infrastructure-as-code-iac",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Transporter over Broker VM",
+              "path": "application-security/onboard-data-sources/transporter-over-broker-vm",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Set up a Transporter applet on Broker VM",
+                  "path": "application-security/onboard-data-sources/transporter-over-broker-vm/set-up-a-transporter-applet-on-broker-vm",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Set up a Transporter on your VCS",
+                  "path": "application-security/onboard-data-sources/transporter-over-broker-vm/set-up-a-transporter-on-your-vcs",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Manage integrations via data source APIs",
+              "path": "application-security/onboard-data-sources/manage-integrations-via-data-source-apis",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Application Security dashboard",
+          "path": "application-security/cortex-cloud-application-security-dashboard",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "AppSec Objectives with Agentix",
+          "path": "application-security/appsec-objectives-with-agentix",
+          "type": "document",
+          "children": [
+            {
+              "title": "Track objectives",
+              "path": "application-security/appsec-objectives-with-agentix/track-objectives",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Vulnerability objectives",
+              "path": "application-security/appsec-objectives-with-agentix/vulnerability-objectives",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "References",
+              "path": "application-security/appsec-objectives-with-agentix/references",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Reference A: Objective scope filters",
+                  "path": "application-security/appsec-objectives-with-agentix/references/reference-a-objective-scope-filters",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: Objective condition filters",
+                  "path": "application-security/appsec-objectives-with-agentix/references/reference-b-objective-condition-filters",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Metric calculations",
+                  "path": "application-security/appsec-objectives-with-agentix/references/reference-c-metric-calculations",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "code-to-cloud",
+      "path": "code-to-cloud",
+      "type": "group",
+      "children": [
+        {
+          "title": "Code-to-Cloud",
+          "path": "code-to-cloud/code-to-cloud",
+          "type": "document",
+          "children": [
+            {
+              "title": "How the C2C engine works",
+              "path": "code-to-cloud/code-to-cloud/how-the-c2c-engine-works",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Identify and investigate gap",
+              "path": "code-to-cloud/code-to-cloud/identify-and-investigate-gap",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Execute remediation workflows",
+              "path": "code-to-cloud/code-to-cloud/execute-remediation-workflows",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "The Coverage dashboard",
+              "path": "code-to-cloud/code-to-cloud/the-coverage-dashboard",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "C2C in Unified Asset Inventory",
+              "path": "code-to-cloud/code-to-cloud/c2c-in-unified-asset-inventory",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Reference A: Lineage filtering matrix",
+                  "path": "code-to-cloud/code-to-cloud/c2c-in-unified-asset-inventory/reference-a-lineage-filtering-matrix",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: Essential filtering rules",
+                  "path": "code-to-cloud/code-to-cloud/c2c-in-unified-asset-inventory/reference-b-essential-filtering-rules",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Technical background",
+                  "path": "code-to-cloud/code-to-cloud/c2c-in-unified-asset-inventory/reference-c-technical-background",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "C2C tab (asset level)",
+              "path": "code-to-cloud/code-to-cloud/c2c-tab-asset-level",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "C2C tab (app level)",
+              "path": "code-to-cloud/code-to-cloud/c2c-tab-app-level",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Agentix for C2C",
+              "path": "code-to-cloud/code-to-cloud/agentix-for-c2c",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Investigate issues with C2C",
+              "path": "code-to-cloud/code-to-cloud/investigate-issues-with-c2c",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "C2C in ASPM Command Center",
+              "path": "code-to-cloud/code-to-cloud/c2c-in-aspm-command-center",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Enforce policies with C2C",
+              "path": "code-to-cloud/code-to-cloud/enforce-policies-with-c2c",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Troubleshooting",
+              "path": "code-to-cloud/code-to-cloud/troubleshooting",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "FAQs",
+              "path": "code-to-cloud/code-to-cloud/faqs",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "References",
+              "path": "code-to-cloud/code-to-cloud/references",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Reference A: Supported integrations and asset stages",
+                  "path": "code-to-cloud/code-to-cloud/references/reference-a-supported-integrations-and-asset-stages",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: Coverage % calculation and configuration toggles",
+                  "path": "code-to-cloud/code-to-cloud/references/reference-b-coverage-calculation-and-configuration-toggles",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Dashboard filters by view",
+                  "path": "code-to-cloud/code-to-cloud/references/reference-c-dashboard-filters-by-view",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference D: Recommended actions by view and stage",
+                  "path": "code-to-cloud/code-to-cloud/references/reference-d-recommended-actions-by-view-and-stage",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference E: Code-to-Cloud Coverage public API",
+                  "path": "code-to-cloud/code-to-cloud/references/reference-e-code-to-cloud-coverage-public-api",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference F: Call-to-action routing by asset type",
+                  "path": "code-to-cloud/code-to-cloud/references/page-reference-f-call-to-action-routing-by-asset-type1",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference G: Unified Asset Inventory fields and deep links",
+                  "path": "code-to-cloud/code-to-cloud/references/reference-g-unified-asset-inventory-fields-and-deep-links",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Application Security Posture Management (ASPM)",
+      "path": "application-security-posture-management-aspm",
+      "type": "group",
+      "children": [
+        {
+          "title": "What is Application Security Posture Management (ASPM)",
+          "path": "application-security-posture-management-aspm/application-security-posture-management-aspm",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Code-to-Cloud",
+          "path": "application-security-posture-management-aspm/code-to-cloud",
+          "type": "document",
+          "children": [
+            {
+              "title": "Core components and mechanisms",
+              "path": "application-security-posture-management-aspm/code-to-cloud/core-components-and-mechanisms",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Supported integrations",
+              "path": "application-security-posture-management-aspm/code-to-cloud/supported-integrations",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Code-to-Cloud context and visibility",
+              "path": "application-security-posture-management-aspm/code-to-cloud/code-to-cloud-context-and-visibility",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Code to Cloud troubleshooting",
+              "path": "application-security-posture-management-aspm/code-to-cloud/code-to-cloud-troubleshooting",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "ASPM Command Center",
+          "path": "application-security-posture-management-aspm/aspm-command-center",
+          "type": "document",
+          "children": [
+            {
+              "title": "Operational workflows",
+              "path": "application-security-posture-management-aspm/aspm-command-center/operational-workflows",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "AppSec initiatives",
+              "path": "application-security-posture-management-aspm/aspm-command-center/appsec-initiatives",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Manage AppSec initiatives",
+                  "path": "application-security-posture-management-aspm/aspm-command-center/appsec-initiatives/manage-appsec-initiatives",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Stop an initiative's risk from returning",
+                  "path": "application-security-posture-management-aspm/aspm-command-center/appsec-initiatives/stop-an-initiatives-risk-from-returning",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Business applications",
+          "path": "application-security-posture-management-aspm/applications",
+          "type": "document",
+          "children": [
+            {
+              "title": "Define business applications by code or cloud criteria",
+              "path": "application-security-posture-management-aspm/applications/defining-business-applications",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Define applications by code criteria",
+                  "path": "application-security-posture-management-aspm/applications/defining-business-applications/define-applications-by-code-criteria",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: Code criteria grouping and unification",
+                      "path": "application-security-posture-management-aspm/applications/defining-business-applications/define-applications-by-code-criteria/reference-a-code-criteria-grouping-and-unification",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Code criteria references and examples",
+                      "path": "application-security-posture-management-aspm/applications/defining-business-applications/define-applications-by-code-criteria/reference-b-code-criteria-references-and-examples",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Define applications by cloud criteria",
+                  "path": "application-security-posture-management-aspm/applications/defining-business-applications/define-applications-by-cloud-criteria",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "View and manage Criteria via the tenant (UI)",
+                  "path": "application-security-posture-management-aspm/applications/defining-business-applications/view-and-manage-criteria-via-the-tenant-ui",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage Criteria via the public API",
+                  "path": "application-security-posture-management-aspm/applications/defining-business-applications/manage-criteria-via-the-public-api",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference: Core concepts",
+                  "path": "application-security-posture-management-aspm/applications/defining-business-applications/reference-core-concepts",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Manually build an application",
+              "path": "application-security-posture-management-aspm/applications/manually-build-an-application",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Reference: Business application fields",
+                  "path": "application-security-posture-management-aspm/applications/manually-build-an-application/reference-business-application-fields",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Import applications from a CSV file",
+              "path": "application-security-posture-management-aspm/applications/import-applications-from-a-csv-file",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Tenant (UI) workflow",
+                  "path": "application-security-posture-management-aspm/applications/import-applications-from-a-csv-file/tenant-ui-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "API workflow",
+                  "path": "application-security-posture-management-aspm/applications/import-applications-from-a-csv-file/api-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "References",
+                  "path": "application-security-posture-management-aspm/applications/import-applications-from-a-csv-file/references",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: CSV column contract",
+                      "path": "application-security-posture-management-aspm/applications/import-applications-from-a-csv-file/references/reference-a-csv-column-contract",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Asset selection values",
+                      "path": "application-security-posture-management-aspm/applications/import-applications-from-a-csv-file/references/reference-b-asset-selection-values",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference C: Errors, warnings, and reporting",
+                      "path": "application-security-posture-management-aspm/applications/import-applications-from-a-csv-file/references/reference-c-errors-warnings-and-reporting",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference D: Limits",
+                      "path": "application-security-posture-management-aspm/applications/import-applications-from-a-csv-file/references/reference-d-limits",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Scope user access to applications (Application SBAC)",
+              "path": "application-security-posture-management-aspm/applications/scope-user-access-to-applications-application-sbac",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "View and manage applications (UI)",
+              "path": "application-security-posture-management-aspm/applications/application-management-and-visibility",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage applications via public APIs",
+              "path": "application-security-posture-management-aspm/applications/manage-applications-via-public-apis",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Business application assets",
+              "path": "application-security-posture-management-aspm/applications/business-application-assets",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Repository as an asset",
+          "path": "application-security-posture-management-aspm/repository-as-an-asset",
+          "type": "document",
+          "children": [
+            {
+              "title": "Manage repository assets through the tenant (UI)",
+              "path": "application-security-posture-management-aspm/repository-as-an-asset/understanding-repository-assets-via-the-ui",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Investigate repository assets",
+                  "path": "application-security-posture-management-aspm/repository-as-an-asset/understanding-repository-assets-via-the-ui/investigate-repository-assets",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference: Repositories asset attributes",
+                  "path": "application-security-posture-management-aspm/repository-as-an-asset/understanding-repository-assets-via-the-ui/reference-repositories-asset-attributes",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Manage repositories via API",
+              "path": "application-security-posture-management-aspm/repository-as-an-asset/manage-repositories-via-api",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Coverage",
+          "path": "application-security-posture-management-aspm/coverage",
+          "type": "document",
+          "children": [
+            {
+              "title": "Coverage in the tenant (UI)",
+              "path": "application-security-posture-management-aspm/coverage/coverage-in-the-user-interface",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Urgency",
+          "path": "application-security-posture-management-aspm/urgency",
+          "type": "document",
+          "children": [
+            {
+              "title": "Review Application Security posture and remediate issues by Urgency",
+              "path": "application-security-posture-management-aspm/urgency/view-urgency-in-the-tenant",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Understand Urgency and Code-to-Cloud traceability",
+              "path": "application-security-posture-management-aspm/urgency/urgency-and-code-to-cloud-traceability",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Understand Urgency metrics",
+              "path": "application-security-posture-management-aspm/urgency/urgency-metrics",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Scan issue types by Urgency level",
+              "path": "application-security-posture-management-aspm/urgency/prioritize-issues-by-urgency-levels",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Backlog baseline",
+          "path": "application-security-posture-management-aspm/backlog-baseline",
+          "type": "document",
+          "children": [
+            {
+              "title": "Backlog use cases",
+              "path": "application-security-posture-management-aspm/backlog-baseline/backlog-use-cases",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Issue/Finding classification by scanner",
+              "path": "application-security-posture-management-aspm/backlog-baseline/issuefinding-classification-by-scanner",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Using Backlog",
+              "path": "application-security-posture-management-aspm/backlog-baseline/using-backlog",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Service Lead Agreements (SLA)",
+          "path": "application-security-posture-management-aspm/service-lead-agreements-sla",
+          "type": "document",
+          "children": [
+            {
+              "title": "Configure and monitor Cortex Cloud Application Security SLAs",
+              "path": "application-security-posture-management-aspm/service-lead-agreements-sla/configure-and-monitor-cortex-cloud-application-security-slas",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Compliance for Cortex Cloud Application Security",
+          "path": "application-security-posture-management-aspm/compliance-for-cortex-cloud-application-security",
+          "type": "document",
+          "children": [
+            {
+              "title": "Monitor and track compliance adherence",
+              "path": "application-security-posture-management-aspm/compliance-for-cortex-cloud-application-security/monitor-and-track-compliance-adherence",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Infrastructure-as-Code (IaC) compliance",
+              "path": "application-security-posture-management-aspm/compliance-for-cortex-cloud-application-security/infrastructure-as-code-iac-compliance",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage IaC compliance",
+              "path": "application-security-posture-management-aspm/compliance-for-cortex-cloud-application-security/manage-iac-compliance",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "CI/CD Compliance",
+              "path": "application-security-posture-management-aspm/compliance-for-cortex-cloud-application-security/cicd-compliance",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Terraform workflow for Compliance assessments",
+              "path": "application-security-posture-management-aspm/compliance-for-cortex-cloud-application-security/terraform-workflow-for-compliance-assessments",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Application Security policies",
+          "path": "application-security-posture-management-aspm/unified-application-security-policies",
+          "type": "document",
+          "children": [
+            {
+              "title": "Tenant (UI) workflow",
+              "path": "application-security-posture-management-aspm/unified-application-security-policies/tenant-ui-workflow",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Create an AppSec policy",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/tenant-ui-workflow/create-a-policy",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "API workflow",
+              "path": "application-security-posture-management-aspm/unified-application-security-policies/api-workflow",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Cortex CLI workflow",
+              "path": "application-security-posture-management-aspm/unified-application-security-policies/cortex-cli-workflow",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "IDE workflow",
+              "path": "application-security-posture-management-aspm/unified-application-security-policies/ide-workflow",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Terraform workflow",
+              "path": "application-security-posture-management-aspm/unified-application-security-policies/terraform-workflow-for-policies",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "AppSec policy exceptions",
+              "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Policy exceptions workflow",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions/policy-exceptions-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage policy exceptions through the API",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions/manage-policy-exceptions-through-the-api",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "AppSec policy exception references",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions/appsec-policy-exception-references",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: Policy exception lifecycle",
+                      "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions/appsec-policy-exception-references/reference-a-policy-exception-lifecycle",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Policy binding",
+                      "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions/appsec-policy-exception-references/reference-b-policy-binding",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference C: How suppression is decided",
+                      "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions/appsec-policy-exception-references/reference-c-how-suppression-is-decided",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference D: Conditions and scope",
+                      "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions/appsec-policy-exception-references/reference-d-conditions-and-scope",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference E: Existing issues",
+                      "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions/appsec-policy-exception-references/reference-e-existing-issues",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Troubleshooting",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/appsec-policy-exceptions/troubleshooting",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "View and manage policy details",
+              "path": "application-security-posture-management-aspm/unified-application-security-policies/view-and-manage-policy-details",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "AppSec policy references",
+              "path": "application-security-posture-management-aspm/unified-application-security-policies/references",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Reference: Core concepts",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/core-concepts",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference A: Finding type details",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/reference-a-finding-type-details",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: Condition filters and logic",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/reference-b-condition-filters-and-logic",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Scope mapping details",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/reference-c-scope-mapping-details",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference D: Trigger and actions mapping",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/reference-d-trigger-and-actions-mapping",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference E: Grace period logic and configuration",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/reference-e-grace-period-logic-and-configuration",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference F: Engine evaluation and Urgency logic",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/reference-f-engine-evaluation-and-urgency-logic",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference G: Finding type to trigger mapping",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/reference-g-finding-type-to-trigger-mapping",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference H: Action availability by trigger",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/reference-h-action-availability-by-trigger",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference I: Audit logging",
+                  "path": "application-security-posture-management-aspm/unified-application-security-policies/references/reference-i-audit-logging",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Application Security rules",
+          "path": "application-security-posture-management-aspm/application-security-rules",
+          "type": "document",
+          "children": [
+            {
+              "title": "Tenant (UI) workflow",
+              "path": "application-security-posture-management-aspm/application-security-rules/tenant-ui-workflow",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Understand and investigate rules",
+                  "path": "application-security-posture-management-aspm/application-security-rules/tenant-ui-workflow/rules-inventory",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Create custom Cortex Cloud Application Security rules",
+                  "path": "application-security-posture-management-aspm/application-security-rules/tenant-ui-workflow/create-custom-cortex-cloud-application-security-rules",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Configure YAML file properties",
+                      "path": "application-security-posture-management-aspm/application-security-rules/tenant-ui-workflow/create-custom-cortex-cloud-application-security-rules/configure-yaml-file-properties",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "API workflows for rules",
+              "path": "application-security-posture-management-aspm/application-security-rules/api-workflows-for-rules",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Terraform workflows for rules",
+              "path": "application-security-posture-management-aspm/application-security-rules/terraform-workflows-for-rules",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage custom rules",
+              "path": "application-security-posture-management-aspm/application-security-rules/manage-custom-rules",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Manage SAST code weakness issues",
+          "path": "application-security-posture-management-aspm/manage-code-weakness-issues",
+          "type": "document",
+          "children": [
+            {
+              "title": "Navigate to SAST code weakness issues",
+              "path": "application-security-posture-management-aspm/manage-code-weakness-issues/navigate-to-sast-code-weakness-issues",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Understand the Code Weaknesses table",
+              "path": "application-security-posture-management-aspm/manage-code-weakness-issues/understand-the-code-weaknesses-table",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Investigate and remediate code weakness issues",
+              "path": "application-security-posture-management-aspm/manage-code-weakness-issues/investigate-and-remediate-code-weakness-issues",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Code weakness findings",
+              "path": "application-security-posture-management-aspm/manage-code-weakness-issues/code-weakness-findings",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Manage the third-party data lifecycle",
+          "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle",
+          "type": "document",
+          "children": [
+            {
+              "title": "Manage dynamic application testing (DAST) issues",
+              "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Create a policy for DAST findings",
+                  "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues/create-a-policy-for-dast-findings",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Understand the DAST issues and findings tables",
+                  "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues/understand-the-dast-issues-and-findings-tables",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Investigate, prioritize, and remediate DAST issues",
+                  "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues/investigate-prioritize-and-remediate-dast-issues",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Troubleshooting",
+                  "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues/troubleshooting",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "References",
+                  "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues/references",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: How Cortex Cloud processes Bright results",
+                      "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues/references/reference-a-how-cortex-cloud-processes-bright-results",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Which Bright results Cortex Cloud ingests",
+                      "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues/references/reference-b-which-bright-results-cortex-cloud-ingests",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference C: Limitations",
+                      "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues/references/reference-c-limitations",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference D: API endpoint inventory built from Bright data",
+                      "path": "application-security-posture-management-aspm/manage-the-third-party-data-lifecycle/manage-dynamic-application-testing-dast-issues/references/reference-d-api-endpoint-inventory-built-from-bright-data",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Software supply chain security",
+      "path": "software-supply-chain-security",
+      "type": "group",
+      "children": [
+        {
+          "title": "Software Supply Chain Security",
+          "path": "software-supply-chain-security/software-supply-chain-security",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Trustchain Center",
+          "path": "software-supply-chain-security/trustchain-center",
+          "type": "document",
+          "children": [
+            {
+              "title": "Understand Trustchain Center dashboard",
+              "path": "software-supply-chain-security/trustchain-center/understand-trustchain-center-dashboard",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Investigate artifacts, prioritize, and remediate",
+              "path": "software-supply-chain-security/trustchain-center/investigate-artifacts-prioritize-and-remediate",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "TrustChain Center references",
+              "path": "software-supply-chain-security/trustchain-center/trustchain-center-references",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Reference A: Dashboard filters",
+                  "path": "software-supply-chain-security/trustchain-center/trustchain-center-references/reference-a-dashboard-filters",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: Trust levels",
+                  "path": "software-supply-chain-security/trustchain-center/trustchain-center-references/reference-b-trust-levels",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Coverage and unmapped findings",
+                  "path": "software-supply-chain-security/trustchain-center/trustchain-center-references/reference-c-coverage-and-unmapped-findings",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference D: Delivery phases",
+                  "path": "software-supply-chain-security/trustchain-center/trustchain-center-references/reference-d-delivery-phases",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Supply Chain Attacks",
+          "path": "software-supply-chain-security/supply-chain-attacks",
+          "type": "document",
+          "children": [
+            {
+              "title": "Tenant (UI) workflow",
+              "path": "software-supply-chain-security/supply-chain-attacks/tenant-ui-workflow",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Create and track a remediation initiative",
+              "path": "software-supply-chain-security/supply-chain-attacks/create-and-track-a-remediation-initiative",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "CLI workflow",
+              "path": "software-supply-chain-security/supply-chain-attacks/cli-workflow",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "References",
+              "path": "software-supply-chain-security/supply-chain-attacks/referenecs",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Reference A: Supply Chain Attacks filters",
+                  "path": "software-supply-chain-security/supply-chain-attacks/referenecs/reference-a-supply-chain-attacks-filters",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: Exposure determination matrix",
+                  "path": "software-supply-chain-security/supply-chain-attacks/referenecs/reference-b-exposure-determination-matrix",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Attack catalog and data freshness",
+                  "path": "software-supply-chain-security/supply-chain-attacks/referenecs/reference-c-attack-catalog-and-data-freshness",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Artifact attestation",
+          "path": "software-supply-chain-security/artifact-attestation",
+          "type": "document",
+          "children": [
+            {
+              "title": "Artifact attestation workflow",
+              "path": "software-supply-chain-security/artifact-attestation/artifact-attestation-workflow",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Step 1: Trust onboarding (initial key setup and registration)",
+                  "path": "software-supply-chain-security/artifact-attestation/artifact-attestation-workflow/step-1-trust-onboarding-initial-key-setup-and-registration",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Step 2: Key maintenance and lifecycle",
+                  "path": "software-supply-chain-security/artifact-attestation/artifact-attestation-workflow/step-2-key-maintenance-and-lifecycle",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Step 3: Build-time signing and verification (CI/CD pipeline execution)",
+                  "path": "software-supply-chain-security/artifact-attestation/artifact-attestation-workflow/step-3-build-time-signing-and-verification-ci-cd-pipeline-execution",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Step 4: Attestation governance and posture auditing (compliance oversight)",
+                  "path": "software-supply-chain-security/artifact-attestation/artifact-attestation-workflow/step-4-attestation-governance-and-posture-auditing-compliance-oversight",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "References",
+              "path": "software-supply-chain-security/artifact-attestation/references",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Reference A: Artifact attestation security model",
+                  "path": "software-supply-chain-security/artifact-attestation/references/reference-a-artifact-attestation-security-model",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: CLI Attestation",
+                  "path": "software-supply-chain-security/artifact-attestation/references/reference-b-cli-attestation",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Monitoring and troubleshooting guide",
+                  "path": "software-supply-chain-security/artifact-attestation/references/reference-c-monitoring-and-troubleshooting-guide",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference D: Capability by channel",
+                  "path": "software-supply-chain-security/artifact-attestation/references/reference-d-capability-by-channel",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference E: Attestation API endpoints",
+                  "path": "software-supply-chain-security/artifact-attestation/references/reference-e-attestation-api-endpoints",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference F: Review attestation detection rules",
+                  "path": "software-supply-chain-security/artifact-attestation/references/reference-f-review-attestation-detection-rules",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Visibililty and inventory",
+          "path": "software-supply-chain-security/visibililty-and-inventory",
+          "type": "document",
+          "children": [
+            {
+              "title": "Supply Chain assets",
+              "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets",
+              "type": "document",
+              "children": [
+                {
+                  "title": "VCS organization assets",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/vcs-organization-assets",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Understand and prioritize VCS organization assets",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/vcs-organization-assets/understand-and-prioritize-vcs-organization-assets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Investigate and manage VCS organization assets",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/vcs-organization-assets/investigate-and-manage-vcs-organization-assets",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "VCS collaborators as assets",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/vcs-collaborators-as-assets",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Contributors as assets",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/contributors-as-assets",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "References",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/contributors-as-assets/references",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Reference A: Key terms",
+                          "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/contributors-as-assets/references/reference-a-key-terms",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference B: Contributor panel fields",
+                          "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/contributors-as-assets/references/reference-b-contributor-panel-fields",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference C: Collaborator asset types",
+                          "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/contributors-as-assets/references/reference-c-collaborator-asset-types",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference D: When attribution fails",
+                          "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/contributors-as-assets/references/reference-d-when-attribution-fails",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Repository as an asset",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/repository-as-an-asset",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Technologies as assets",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/technologies-as-assets",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Troubleshoot repository technology detection",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/technologies-as-assets/troubleshoot-repository-technology-detection",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Software packages as assets",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/software-packages-as-assets",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Understand software package assets",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/software-packages-as-assets/understand-software-package-assets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Investigate software package assets and security issues",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/software-packages-as-assets/investigate-software-package-assets-and-security-issues",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "CI/CD instance as an asset",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/cicd-instance-as-an-asset",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Understand and prioritize CI/CD instance assets",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/cicd-instance-as-an-asset/understand-and-prioritize-ci-cd-instance-assets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Investigate and manage CI/CD instance assets",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/cicd-instance-as-an-asset/investigate-and-manage-ci-cd-instance-assets",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "CI/CD pipeline as an asset",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/cicd-pipeline-as-an-asset",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Understand and prioritize CI/CD pipeline assets",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/cicd-pipeline-as-an-asset/understand-and-prioritize-ci-cd-pipeline-assets",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Investigate and manage CI/CD pipeline assets",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/cicd-pipeline-as-an-asset/investigate-and-manage-ci-cd-pipeline-assets",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Tools as an asset",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/tools-as-an-asset",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Supply Chain tools",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/tools-as-an-asset/supply-chain-tools",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Supply Chain catalog",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/tools-as-an-asset/supply-chain-catalog",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "MCP servers",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/supply-chain-assets/tools-as-an-asset/mcp-servers",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Package Explorer",
+              "path": "software-supply-chain-security/visibililty-and-inventory/package-explorer",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Tenant (UI) workflow",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/package-explorer/tenant-ui-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Agentix package recommendations",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/package-explorer/agentix-package-recommendations",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "API workflow",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/package-explorer/api-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "References",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/package-explorer/references",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: Package table columns",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/package-explorer/references/reference-a-package-table-columns",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Used In table columns",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/package-explorer/references/reference-b-used-in-table-columns",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Artifact Trust Score",
+              "path": "software-supply-chain-security/visibililty-and-inventory/artifact-trust-score",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Tenant (UI) workflow",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/artifact-trust-score/tenant-ui-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "References",
+                  "path": "software-supply-chain-security/visibililty-and-inventory/artifact-trust-score/references",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reference A: Trust Level bands",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/artifact-trust-score/references/reference-a-trust-level-bands",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Supply Chain Security Category values",
+                      "path": "software-supply-chain-security/visibililty-and-inventory/artifact-trust-score/references/reference-b-supply-chain-security-category-values",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Risk and remediation",
+          "path": "software-supply-chain-security/risk-and-remediation",
+          "type": "document",
+          "children": [
+            {
+              "title": "CI/CD Risks",
+              "path": "software-supply-chain-security/risk-and-remediation/cicd-risks",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Understand the CI/CD risks table",
+                  "path": "software-supply-chain-security/risk-and-remediation/cicd-risks/understand-the-ci-cd-risks-table",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Investigate, prioritize, and remediate CI/CD risk issues",
+                  "path": "software-supply-chain-security/risk-and-remediation/cicd-risks/investigate-prioritize-and-remediate-ci-cd-risk-issues",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "View and understand VCS and CI/CD pipeline risk findings",
+                  "path": "software-supply-chain-security/risk-and-remediation/cicd-risks/vcs-and-cicd-pipeline-risk-findings",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Malicious packages",
+              "path": "software-supply-chain-security/risk-and-remediation/malicious-packages",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Tenant (UI) workflow",
+                  "path": "software-supply-chain-security/risk-and-remediation/malicious-packages/tenant-ui-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "API Workflow",
+                  "path": "software-supply-chain-security/risk-and-remediation/malicious-packages/api-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "CLI workflow",
+                  "path": "software-supply-chain-security/risk-and-remediation/malicious-packages/cli-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Pull request workflow",
+                  "path": "software-supply-chain-security/risk-and-remediation/malicious-packages/pull-request-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "IDE workflow",
+                  "path": "software-supply-chain-security/risk-and-remediation/malicious-packages/ide-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference A: Workflows",
+                  "path": "software-supply-chain-security/risk-and-remediation/malicious-packages/reference-a-workflows",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: RBAC permission levels by capability",
+                  "path": "software-supply-chain-security/risk-and-remediation/malicious-packages/reference-b-rbac-permission-levels-by-capability",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Supported ecosystems",
+                  "path": "software-supply-chain-security/risk-and-remediation/malicious-packages/reference-c-supported-ecosystems",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference D: Malicious package finding and issue fields",
+                  "path": "software-supply-chain-security/risk-and-remediation/malicious-packages/reference-d-malicious-package-finding-and-issue-fields",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Software Composition Analysis (SCA )",
+              "path": "software-supply-chain-security/risk-and-remediation/software-composition-analysis-sca-scanners",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Governance and enforcement",
+          "path": "software-supply-chain-security/governance-and-enforcement",
+          "type": "document",
+          "children": [
+            {
+              "title": "CI/CD Rules",
+              "path": "software-supply-chain-security/governance-and-enforcement/cicd-rules",
+              "type": "document",
+              "children": [
+                {
+                  "title": "CI/CD rules roles and permissions",
+                  "path": "software-supply-chain-security/governance-and-enforcement/cicd-rules/cicd-rules-roles-and-permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "CI/CD rules inventory",
+                  "path": "software-supply-chain-security/governance-and-enforcement/cicd-rules/cicd-rules-inventory",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "CI/CD Policies",
+              "path": "software-supply-chain-security/governance-and-enforcement/cicd-policies",
+              "type": "document",
+              "children": [
+                {
+                  "title": "CI/CD policies user roles and permissions",
+                  "path": "software-supply-chain-security/governance-and-enforcement/cicd-policies/cicd-policies-user-roles-and-permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "CI/CD policies inventory",
+                  "path": "software-supply-chain-security/governance-and-enforcement/cicd-policies/cicd-policies-inventory",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Create CI/CD configuration policies",
+                  "path": "software-supply-chain-security/governance-and-enforcement/cicd-policies/create-cicd-configuration-policies",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage CI/CD policies",
+                  "path": "software-supply-chain-security/governance-and-enforcement/cicd-policies/manage-cicd-policies",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference A: CI/CD policy Condition attributes",
+                  "path": "software-supply-chain-security/governance-and-enforcement/cicd-policies/reference-a-ci-cd-policy-condition-attributes",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: Scope Asset Types",
+                  "path": "software-supply-chain-security/governance-and-enforcement/cicd-policies/reference-b-scope-asset-types",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Code Security",
+      "path": "code-security",
+      "type": "group",
+      "children": [
+        {
+          "title": "About Code security",
+          "path": "code-security/about-code-security",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Code Security assets",
+          "path": "code-security/code-security-assets",
+          "type": "document",
+          "children": [
+            {
+              "title": "Software packages as assets",
+              "path": "code-security/code-security-assets/software-packages-as-assets",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Supported Software Composition Analysis (SCA) frameworks and languages",
+                  "path": "code-security/code-security-assets/software-packages-as-assets/supported-software-composition-analysis-sca-frameworks-and-languages",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "SCA support matrix by language",
+                      "path": "code-security/code-security-assets/software-packages-as-assets/supported-software-composition-analysis-sca-frameworks-and-languages/sca-support-matrix-by-language",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Understand software package assets",
+                  "path": "code-security/code-security-assets/software-packages-as-assets/understanding-software-package-assets",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Investigate software package assets and security issues",
+                  "path": "code-security/code-security-assets/software-packages-as-assets/investigate-software-package-assets-and-security-issues",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Infrastructure-as-Code (IaC) resources as assets",
+              "path": "code-security/code-security-assets/infrastructure-as-code-iac-resources-as-assets",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Supported frameworks and languages",
+                  "path": "code-security/code-security-assets/infrastructure-as-code-iac-resources-as-assets/supported-frameworks-and-languages",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Access and filter IaC assets",
+                  "path": "code-security/code-security-assets/infrastructure-as-code-iac-resources-as-assets/access-and-filter-iac-assets",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Investigate IaC assets",
+                  "path": "code-security/code-security-assets/infrastructure-as-code-iac-resources-as-assets/investigate-iac-assets",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Code Security scanners",
+          "path": "code-security/code-security-scanners",
+          "type": "document",
+          "children": [
+            {
+              "title": "Software Composition Analysis (SCA ) scanners",
+              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Supported Software Composition Analysis (SCA) frameworks and languages",
+                  "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/supported-software-composition-analysis-sca-frameworks-and-languages",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "SCA reachability",
+                  "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/sca-reachability",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Reachability workflow",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/sca-reachability/reachability-workflow",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference A: Reachability verdicts",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/sca-reachability/reference-a-reachability-verdicts",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference B: Call-chain evidence",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/sca-reachability/reference-b-call-chain-evidence",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference C: Troubleshooting",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/sca-reachability/reference-c-troubleshooting",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Reference D: Reachability API",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/sca-reachability/reference-d-reachability-api",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Software Composition Analysis (SCA) vulnerability issues",
+                  "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Understand the Vulnerabilities table",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/understand-the-vulnerabilities-table",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Investigate, prioritize and remediate vulnerability issues",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Remediate multiple CVEs with single-fix",
+                          "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Sample workflow: Remediate CVEs in a case with the Application Security agent",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix/sample-workflow-remediate-cves-in-a-case-with-the-application-security-agent",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference A: Remediations table and recommendation contents",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix/reference-a-remediations-table-and-recommendation-contents",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference B: Package manager support",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix/reference-b-package-manager-support",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference C: Two-track upgrade model",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix/reference-c-two-track-upgrade-model",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference D: Severity weighting and net score formula",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix/reference-d-severity-weighting-and-net-score-formula",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference E: Remediation risk tiers and criteria",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix/reference-e-remediation-risk-tiers-and-criteria",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference F: Code-to-Cloud context and Urgency prioritization",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix/reference-f-code-to-cloud-context-and-urgency-prioritization",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference G: Troubleshooting",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix/reference-g-troubleshooting",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference H: Sample prompts",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-and-remediate-cve-vulnerability-issues/remediate-multiple-cves-with-single-fix/reference-h-sample-prompts",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "title": "View and understand CVE findings",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/investigate-cve-vulnerabilities-findings",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "References",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/navigate-to-cve-vulnerability-issues",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Reference A: Prioritization metrics",
+                          "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/navigate-to-cve-vulnerability-issues/reference-a-prioritization-metrics",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference B: Investigation details",
+                          "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/software-composition-analysis-sca-vulnerability-issues/navigate-to-cve-vulnerability-issues/reference-b-investigation-details",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "License miscompliance issues",
+                  "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/license-miscompliance-issues",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Understand the Licenses misconfigurations table",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/license-miscompliance-issues/understand-the-licenses-table",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Investigate, prioritize, and remediate license miscompliance issues",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/license-miscompliance-issues/navigate-to-license-miscompliance-issues",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Understand license micompliance findings",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/license-miscompliance-issues/understand-license-micompliance-findings",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Open-source software license categories",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/license-miscompliance-issues/open-source-software-license-categories",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Package operational risks",
+                  "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/package-operational-risk-scanner",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Understand the package operational risk table",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/package-operational-risk-scanner/understand-the-package-operational-risk-table",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Investigate, prioritize and remediate package operational risk issues",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/package-operational-risk-scanner/investigate-and-remediate-package-operational-risk-issues",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "Understand package operational risk findings",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/package-operational-risk-scanner/understand-package-operational-risk-findings",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Package operational risks findings reference",
+                          "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/package-operational-risk-scanner/understand-package-operational-risk-findings/package-operational-risks-findings-reference",
+                          "type": "document",
+                          "children": [
+                            {
+                              "title": "Reference A: Findings tab columns",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/package-operational-risk-scanner/understand-package-operational-risk-findings/package-operational-risks-findings-reference/reference-a-findings-tab-columns",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference B: Finding side panel fields",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/package-operational-risk-scanner/understand-package-operational-risk-findings/package-operational-risks-findings-reference/reference-b-finding-side-panel-fields",
+                              "type": "document",
+                              "children": []
+                            },
+                            {
+                              "title": "Reference C: Operational risk finding field model",
+                              "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/package-operational-risk-scanner/understand-package-operational-risk-findings/package-operational-risks-findings-reference/reference-c-operational-risk-finding-field-model",
+                              "type": "document",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Reference: How package operational risk issues fit in the Application Security ecosystem",
+                      "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/package-operational-risk-scanner/how-package-operational-risk-issues-fit-in-the-application-security-ecosystem",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "Ingest third-party SCA data",
+                  "path": "code-security/code-security-scanners/software-composition-analysis-sca-scanners/ingest-third-party-sca-data",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Secrets scans",
+              "path": "code-security/code-security-scanners/secrets-scans",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Understand the secrets issues table",
+                  "path": "code-security/code-security-scanners/secrets-scans/understand-the-secrets-issues-table",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Investigate, prioritize, and remediate secrets issues",
+                  "path": "code-security/code-security-scanners/secrets-scans/investigate-and-remediate-secrets-issues",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Secrets findings",
+                  "path": "code-security/code-security-scanners/secrets-scans/secrets-findings",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Secrets findings inventory",
+                      "path": "code-security/code-security-scanners/secrets-scans/secrets-findings/secrets-findings-inventory",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Infrastructure as Code (IaC) misconfiguration scanner",
+              "path": "code-security/code-security-scanners/infrastructure-as-code-iac-misconfiguration-scanner",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Understand the IaC misconfigurations table",
+                  "path": "code-security/code-security-scanners/infrastructure-as-code-iac-misconfiguration-scanner/understand-the-iac-misconfigurations-table",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Investigate, prioritize, and remediate IaC misconfiguration issues",
+                  "path": "code-security/code-security-scanners/infrastructure-as-code-iac-misconfiguration-scanner/investigate-and-remediate-iac-misconfiguration-issues",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "IaC misconfiguration findings",
+                  "path": "code-security/code-security-scanners/infrastructure-as-code-iac-misconfiguration-scanner/iac-misconfiguration-findings",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Supported frameworks and languages",
+                  "path": "code-security/code-security-scanners/infrastructure-as-code-iac-misconfiguration-scanner/supported-frameworks-and-languages",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "IaC Drift Detection scans",
+              "path": "code-security/code-security-scanners/iac-drift-detection-scans",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Understand the IaC drift detection table",
+                  "path": "code-security/code-security-scanners/iac-drift-detection-scans/understand-the-iac-drift-detection-table",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Investigate, prioritize and remediate IaC drift issues",
+                  "path": "code-security/code-security-scanners/iac-drift-detection-scans/investigate-and-remediate-iac-drift-issues",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Investigate IaC drift detection findings",
+                  "path": "code-security/code-security-scanners/iac-drift-detection-scans/investigate-iac-drift-detection-findings",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Malicious packages",
+              "path": "code-security/code-security-scanners/malicious-packages",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Tenant (UI) workflow",
+                  "path": "code-security/code-security-scanners/malicious-packages/tenant-ui-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "API Workflow",
+                  "path": "code-security/code-security-scanners/malicious-packages/api-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "CLI workflow",
+                  "path": "code-security/code-security-scanners/malicious-packages/cli-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Pull request workflow",
+                  "path": "code-security/code-security-scanners/malicious-packages/pull-request-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "IDE workflow",
+                  "path": "code-security/code-security-scanners/malicious-packages/ide-workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference A: Workflows",
+                  "path": "code-security/code-security-scanners/malicious-packages/reference-a-workflows",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: RBAC permission levels by capability",
+                  "path": "code-security/code-security-scanners/malicious-packages/reference-b-rbac-permission-levels-by-capability",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Supported ecosystems",
+                  "path": "code-security/code-security-scanners/malicious-packages/reference-c-supported-ecosystems",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference D: Malicious package finding and issue fields",
+                  "path": "code-security/code-security-scanners/malicious-packages/reference-d-malicious-package-finding-and-issue-fields",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Issue table attributes reference",
+              "path": "code-security/code-security-scanners/issue-table-attributes-reference",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "API workflows for Code Security issues",
+          "path": "code-security/api-workflows-for-code-security-issues",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Manage Application Security scans",
+          "path": "code-security/application-security-scans-management",
+          "type": "document",
+          "children": [
+            {
+              "title": "Manage scans through the tenant (UI)",
+              "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Branch periodic scans",
+                  "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Branch periodic scan workflow",
+                      "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/branch-periodic-scan-workflow",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Configure repository scan coverage",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/branch-periodic-scan-workflow/configure-repository-scan-coverage",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Assess scan coverage and health across the portfolio",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/branch-periodic-scan-workflow/assess-scan-coverage-and-health-across-the-portfolio",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Investigate a scan result, prioritize the issues, and remediate",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/branch-periodic-scan-workflow/investigate-a-scan-result-prioritize-the-issues-and-remediate",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Triage a scan that failed or completed partially",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/branch-periodic-scan-workflow/triage-a-scan-that-failed-or-completed-partially",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Diagnose a scan failure through data source instance health",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/branch-periodic-scan-workflow/diagnose-a-scan-failure-through-data-source-instance-health",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "title": "References",
+                      "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/references",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Reference A: Branch periodic scan concepts",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/references/reference-a-branch-periodic-scan-concepts",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference B: Inventory columns",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/references/reference-b-inventory-columns",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference C: Scan health values",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/references/reference-c-scan-health-values",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference D: Issue category routing",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/references/reference-d-issue-category-routing",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference E: Instance health error types",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/references/reference-e-instance-health-error-types",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference F: Scan configuration settings",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/references/reference-f-scan-configuration-settings",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference G: Scanner to issue category mapping",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/references/reference-g-scanner-to-issue-category-mapping",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference H: Permissions",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/branch-periodic-scans/references/reference-h-permissions",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Pull Request scans",
+                  "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "Pull request scan workflow",
+                      "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/pull-request-scan-workflow",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "References",
+                      "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Reference A: Pull request scan concepts",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references/reference-a-pull-request-scan-concepts",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference B: Inventory columns",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references/reference-b-inventory-columns",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference C: Scan health values",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references/reference-c-scan-health-values",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference D: PR status values",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references/reference-d-pr-status-values",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference E: Issue category routing",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references/reference-e-issue-category-routing",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference F: Pull request scan configuration settings",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references/reference-f-pull-request-scan-configuration-settings",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference G: Scanner to issue category mapping",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references/reference-g-scanner-to-issue-category-mapping",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference H: Pull request comment feedback",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references/reference-h-pull-request-comment-feedback",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference I: Permissions",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/pull-request-scans/references/reference-i-permissions",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "CI Code scans",
+                  "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "CI Code scan workflow",
+                      "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/ci-scan-workflow",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "References",
+                      "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/references",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Reference A: CI scan concepts",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/references/reference-a-ci-scan-concepts",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference B: Inventory columns",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/references/reference-b-inventory-columns",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference C: Scan health values",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/references/reference-c-scan-health-values",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference D: CI status values",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/references/reference-d-ci-status-values",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference E: Issue category routing",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/references/reference-e-issue-category-routing",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference F: CI scan sources",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/references/reference-f-ci-scan-sources",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference G: Scanner to issue category mapping",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/references/reference-g-scanner-to-issue-category-mapping",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference H: Permissions",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-scans/references/reference-h-permissions",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "CI Image scans",
+                  "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-image-scans",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "References",
+                      "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-image-scans/references",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "Reference A: Downstream management — assets and issues",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-image-scans/references/reference-a-downstream-management-assets-and-issues",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference B Configuration and pipeline setup (operational reference)",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-image-scans/references/reference-b-configuration-and-pipeline-setup-operational-reference",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "Reference C: Ecosystem and system limitations reference",
+                          "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/ci-image-scans/references/reference-c-ecosystem-and-system-limitations-reference",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "Scan health",
+                  "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/scan-health",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Scan status reference",
+                  "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/scan-health-and-status-reference",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Manage repository scan configurations",
+                  "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/manage-repository-scan-configurations",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Monitor data source instances health",
+                  "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/monitor-data-source-instances-health",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "How to view an instance health",
+                      "path": "code-security/application-security-scans-management/manage-scans-through-the-tenant-ui/monitor-data-source-instances-health/how-to-view-an-instance-health",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Manage scans through public APIs",
+              "path": "code-security/application-security-scans-management/manage-scans-through-public-apis",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Prerequisites",
+                  "path": "code-security/application-security-scans-management/manage-scans-through-public-apis/prerequisites",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Application Security Cortex CLI",
+          "path": "code-security/application-security-cli",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "IDE",
+          "path": "code-security/ide",
+          "type": "document",
+          "children": [
+            {
+              "title": "Visual Studio (VS) Code and VS Code compatible IDEs",
+              "path": "code-security/ide/visual-studio-vs-code-and-vs-code-compatible-ides",
+              "type": "document",
+              "children": [
+                {
+                  "title": "How to use the Cortex Cloud extension",
+                  "path": "code-security/ide/visual-studio-vs-code-and-vs-code-compatible-ides/how-to-use-the-cortex-cloud-extension-in-vs-code",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "JetBrains",
+              "path": "code-security/ide/jetbrains",
+              "type": "document",
+              "children": [
+                {
+                  "title": "How to use the JetBrains Cortex Cloud extension",
+                  "path": "code-security/ide/jetbrains/how-to-use-the-jetbrains-cortex-cloud-extension",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Cursor",
+              "path": "code-security/ide/cursor",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Real-world usage and demo walkthroughs",
+                  "path": "code-security/ide/cursor/real-world-usage-and-demo-walkthroughs",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference A: Shift-left lifecycle and security architecture",
+                  "path": "code-security/ide/cursor/reference-a-shift-left-lifecycle-and-security-architecture",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference B: Cursor rule template (.cursor/rules/cortex.mdc)",
+                  "path": "code-security/ide/cursor/reference-b-cursor-rule-template-.cursor-rules-cortex.mdc",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference C: Enterprise governance and operational limitations",
+                  "path": "code-security/ide/cursor/reference-c-enterprise-governance-and-operational-limitations",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Reference D: Diagnostic and troubleshooting matrix",
+                  "path": "code-security/ide/cursor/reference-d-diagnostic-and-troubleshooting-matrix",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Visual Studio",
+              "path": "code-security/ide/visual-studio",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Workflow",
+                  "path": "code-security/ide/visual-studio/workflow",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Troubleshooting",
+                  "path": "code-security/ide/visual-studio/troubleshooting",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Developer suppressions",
+          "path": "code-security/developer-suppressions",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Pre-commit hooks",
+          "path": "code-security/pre-commit-hooks",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Pre-receive hooks",
+          "path": "code-security/pre-receive-hooks",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Settings",
+      "path": "settings",
+      "type": "group",
+      "children": [
+        {
+          "title": "About Settings",
+          "path": "settings/about-settings",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Application Security settings",
+          "path": "settings/application-security-settings",
+          "type": "document",
+          "children": [
+            {
+              "title": "Application settings",
+              "path": "settings/application-security-settings/application-settings",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Issues and findings settings",
+              "path": "settings/application-security-settings/issues-and-findings-settings",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Scan settings",
+              "path": "settings/application-security-settings/scan-settings",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Global scan configurations",
+                  "path": "settings/application-security-settings/scan-settings/global-scan-configurations",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "Custom scan configurations",
+                  "path": "settings/application-security-settings/scan-settings/custom-scan-configurations",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Supply Chain Security settings",
+          "path": "settings/supply-chain-security-settings",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Terraform workflows",
+      "path": "terraform-workflows",
+      "type": "group",
+      "children": [
+        {
+          "title": "About Terraform workflows",
+          "path": "terraform-workflows/terraform-workflows",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Authentication and configuration",
+          "path": "terraform-workflows/authentication-and-configuration",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Manage resources",
+          "path": "terraform-workflows/manage-resources",
+          "type": "document",
+          "children": [
+            {
+              "title": "Manage Asset Groups",
+              "path": "terraform-workflows/manage-resources/manage-asset-groups",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage Terraform Run Tasks enforcement",
+              "path": "terraform-workflows/manage-resources/manage-terraform-run-tasks-enforcement",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage policies",
+              "path": "terraform-workflows/manage-resources/manage-policies",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage custom rules",
+              "path": "terraform-workflows/manage-resources/manage-custom-rules",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage compliance assessment profiles",
+              "path": "terraform-workflows/manage-resources/manage-compliance-assessment-profiles",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Leverage Terraform data sources",
+              "path": "terraform-workflows/manage-resources/leverage-terraform-data-sources",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

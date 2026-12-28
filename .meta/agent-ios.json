@@ -1,0 +1,188 @@
+{
+  "book": "agent-ios",
+  "title": "Cortex XDR Agent iOS Guide",
+  "section": "cortex-xdr-agent-ios-guide/9.4",
+  "page_count": 29,
+  "tree": [
+    {
+      "title": "Get Started",
+      "path": "readme",
+      "type": "document",
+      "children": [
+        {
+          "title": "Cortex XDR Agent App for iOS Overview",
+          "path": "readme/cortex-xdr-agent-app-for-ios-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Release Notes for Cortex XDR Agent App for iOS",
+          "path": "readme/release-notes-for-cortex-xdr-agent-app-for-ios",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cortex XDR Agent App for iOS Requirements",
+          "path": "readme/cortex-xdr-agent-app-for-ios-requirements",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Administrator Tasks",
+      "path": "administrator-tasks",
+      "type": "document",
+      "children": [
+        {
+          "title": "Prepare for Installation (Administrator Task)",
+          "path": "administrator-tasks/prepare-for-installation-administrator-task",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Add a Malware Prevention Profile (Administrator Task)",
+          "path": "administrator-tasks/add-a-malware-prevention-profile-administrator-task",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Add an Agent Settings Prevention Profile (Administrator Task)",
+          "path": "administrator-tasks/add-an-agent-settings-prevention-profile-administrator-task",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Configuration for Installation by MDM (Administrator Task)",
+          "path": "administrator-tasks/configuration-for-installation-by-mdm-administrator-task",
+          "type": "document",
+          "children": [
+            {
+              "title": "Configure Network Filtering on Supervised Devices (Administrator Task)",
+              "path": "administrator-tasks/configuration-for-installation-by-mdm-administrator-task/configure-network-filtering-on-supervised-devices-administrator-task",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Configuring iOS Network Filter Profile in Workspace ONE UEM",
+              "path": "administrator-tasks/configuration-for-installation-by-mdm-administrator-task/configuring-ios-network-filter-profile-in-workspace-one-uem",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Configuration for Installation by JAMF (Administrator Task)",
+              "path": "administrator-tasks/configuration-for-installation-by-mdm-administrator-task/configuration-for-installation-by-jamf-administrator-task",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Install the Cortex XDR agent app on iOS using Microsoft Intune",
+          "path": "administrator-tasks/install-the-cortex-xdr-agent-app-on-ios-using-microsoft-intune",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Device User Tasks",
+      "path": "device-user-tasks",
+      "type": "document",
+      "children": [
+        {
+          "title": "Install Cortex XDR Agent iOS App on the iOS Device",
+          "path": "device-user-tasks/install-cortex-xdr-agent-ios-app-on-the-ios-device",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Configure Phone Call Blocking",
+          "path": "device-user-tasks/configure-phone-call-blocking",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Configure Message and Call Reporting",
+          "path": "device-user-tasks/configure-message-and-call-reporting",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Check Links before Clicking or Using Them",
+          "path": "device-user-tasks/check-links-before-clicking-or-using-them",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Scan QR Codes before Opening Links",
+          "path": "device-user-tasks/scan-qr-codes-before-opening-links",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Report Spam Messages",
+          "path": "device-user-tasks/report-spam-messages",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Check Your Device",
+          "path": "device-user-tasks/check-your-device",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "View Security Events",
+          "path": "device-user-tasks/view-security-events",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "View and Modify Use of Security Modules",
+          "path": "device-user-tasks/view-and-modify-use-of-security-modules",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "View Device and App Status and Information",
+          "path": "device-user-tasks/view-device-and-app-status-and-information",
+          "type": "document",
+          "children": [
+            {
+              "title": "View Device Information",
+              "path": "device-user-tasks/view-device-and-app-status-and-information/view-device-information",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "View Connection",
+              "path": "device-user-tasks/view-device-and-app-status-and-information/view-connection",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Using the Cortex XDR iOS Widgets",
+              "path": "device-user-tasks/view-device-and-app-status-and-information/using-the-cortex-xdr-ios-widgets",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Troubleshooting",
+          "path": "device-user-tasks/troubleshooting",
+          "type": "document",
+          "children": [
+            {
+              "title": "Send Logs",
+              "path": "device-user-tasks/troubleshooting/send-logs",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "book": "agentix-rn",
+  "title": "Cortex AgentiX Release Information",
+  "section": "cortex-agentix-rn",
+  "page_count": 20,
+  "tree": [
+    {
+      "title": "Cortex AgentiX Release Information",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Features Introduced in This Release",
+      "path": "features-introduced-in-this-release",
+      "type": "document",
+      "children": [
+        {
+          "title": "November 2026",
+          "path": "features-introduced-in-this-release/november-2026",
+          "type": "document",
+          "children": [
+            {
+              "title": "Release Highlights",
+              "path": "features-introduced-in-this-release/november-2026/release-highlights",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Feature Enhancements",
+              "path": "features-introduced-in-this-release/november-2026/feature-enhancements",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Changed Features",
+              "path": "features-introduced-in-this-release/november-2026/changed-features",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "September 6, 2026",
+          "path": "features-introduced-in-this-release/september-6-2026",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "July 2026",
+          "path": "features-introduced-in-this-release/july-2026",
+          "type": "document",
+          "children": [
+            {
+              "title": "Release Highlights",
+              "path": "features-introduced-in-this-release/july-2026/release-highlights",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Feature Enhancements",
+              "path": "features-introduced-in-this-release/july-2026/feature-enhancements",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Changed Features",
+              "path": "features-introduced-in-this-release/july-2026/changed-features",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "May 2026",
+          "path": "features-introduced-in-this-release/may-2026",
+          "type": "document",
+          "children": [
+            {
+              "title": "Release Highlights",
+              "path": "features-introduced-in-this-release/may-2026/release-highlights",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Feature Enhancements",
+              "path": "features-introduced-in-this-release/may-2026/feature-enhancements",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Changed Features",
+              "path": "features-introduced-in-this-release/may-2026/changed-features",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "February 2026",
+          "path": "features-introduced-in-this-release/february-2026",
+          "type": "document",
+          "children": [
+            {
+              "title": "Release Highlights",
+              "path": "features-introduced-in-this-release/february-2026/release-highlights",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "November 2025",
+          "path": "features-introduced-in-this-release/november-2025",
+          "type": "document",
+          "children": [
+            {
+              "title": "Feature Enhancements",
+              "path": "features-introduced-in-this-release/november-2025/feature-enhancements",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Marketplace content changes",
+              "path": "features-introduced-in-this-release/november-2025/marketplace-content-changes",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

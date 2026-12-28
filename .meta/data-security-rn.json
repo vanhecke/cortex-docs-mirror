@@ -1,0 +1,48 @@
+{
+  "book": "data-security-rn",
+  "title": "Cortex Data Security Release Information",
+  "section": "cortex-data-security",
+  "page_count": 6,
+  "tree": [
+    {
+      "title": "Release Information",
+      "path": "readme",
+      "type": "document",
+      "children": [
+        {
+          "title": "Features introduced in 2026",
+          "path": "readme/features-2026",
+          "type": "document",
+          "children": [
+            {
+              "title": "November 2026",
+              "path": "readme/features-2026/november-2026",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Feature Enhancements",
+                  "path": "readme/features-2026/november-2026/feature-enhancements",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "July 2026",
+              "path": "readme/features-2026/july-2026",
+              "type": "document",
+              "children": [
+                {
+                  "title": "Release Highlights",
+                  "path": "readme/features-2026/july-2026/release-highlights",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

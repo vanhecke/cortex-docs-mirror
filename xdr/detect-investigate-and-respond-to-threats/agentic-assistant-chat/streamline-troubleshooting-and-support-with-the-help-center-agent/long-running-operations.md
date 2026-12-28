@@ -1,0 +1,30 @@
+---
+description: >-
+  Learn how the Cortex XDR Help Center agent uses long-running operations to
+  perform in-depth technical analysis in the background, track real-time
+  progress, and automatically draft support cases.
+tags:
+  - cortex-xdr
+---
+
+# Long-running operations
+
+Long-running operations allow the Help Center agent to perform in-depth diagnostic analysis and gather technical logs to investigate complex issues. Depending on the situation, the agent uses these diagnostics to identify and resolve problems directly within your chat session, or to collect the technical evidence needed for a support case if further escalation is required. The agent manages these extended operations in the background, keeping you updated on progress while letting you focus on other tasks.
+
+***
+
+### Approval for long-running operations and estimated timeframe
+
+When the agent determines that a diagnostic check or log collection task requires extended time, it presents a detailed plan and prompts you for explicit approval before executing the operation.
+
+### Locked state
+
+While the operation is running, the chat session enters a locked state. In this state, the session will not accept new prompts until the active operation finishes, fails, or is stopped.
+
+### Stop control
+
+If you click **Stop**, the agent stops executing the long-running operation. If you stop a long-running operation, no notification is sent to email or the Notification Center. After a long-running operation is stopped, fails, or completes, the chat session is no longer locked and you can interact with the agent.
+
+### Completion notifications
+
+When the agent completes the long-running operation or encounters an error, an automated email notification is sent containing a link back to the specific chat session.
