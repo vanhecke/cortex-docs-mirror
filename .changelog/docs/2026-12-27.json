@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-27",
+  "source": "docs",
+  "sha": "4b1027952098fe5bde31684023272bb7ea1205ce",
+  "headline": "Agent guide moves to 9.4 with three agent types; 13 more books join the mirror",
+  "summary_md": "- The **Cortex XDR Agent Administrator Guide** was re-pointed from the 9.3 to the 9.4 space, rewriting all 36 of its pages.\n- Agent 9.4 introduces three **agent types** — Standard, Cloud Optimized and Targeted — with a new page for Cloud Optimized on Linux.\n- macOS agents 9.4 and later now **require the Accessibility permission**; four install pages say so.\n- 737 pages arrived from 13 books the mirror had not covered before, including the XSIAM API, XDM schema and release-information references.\n- Outside the agent books, only five XSIAM/compatibility pages moved.",
+  "highlights": [
+    {
+      "title": "Cortex XDR agent 9.4 splits the agent into three types",
+      "detail": "A new Agent types table defines Standard (all capabilities), Cloud Optimized (Linux cloud workloads) and Targeted (a modular sensor running only AES or AD-SPM); the type is fixed at package creation, and the minimum version for the latter two is 9.4.",
+      "paths": [
+        "agent/readme"
+      ]
+    },
+    {
+      "title": "New page: Cloud Optimized agent for Linux",
+      "detail": "A low-footprint Linux agent capped at 350MB memory and 1 CPU core that always runs in User Space mode on eBPF, installable as a Standalone, Kubernetes or Helm package, and configured from a separate Cloud Optimized tab in Agent Settings, Malware and Exploit profiles.",
+      "paths": [
+        "agent/cortex-xdr-agent-for-linux/cloud-optimized-agent-for-linux"
+      ]
+    },
+    {
+      "title": "macOS agents 9.4 and later require the Accessibility permission",
+      "detail": "The requirements page, the manual install flow, the JAMF profile and the unified configuration profile all gained the same instruction — grant Accessibility to bundle ID com.paloaltonetworks.cortex.agent, or some agent capabilities do not work.",
+      "paths": [
+        "agent/cortex-xdr-agent-for-macos/cortex-xdr-agent-for-mac-requirements",
+        "agent/cortex-xdr-agent-for-macos/install-the-cortex-xdr-agent-for-mac/install-the-cortex-xdr-agent-manually",
+        "agent/cortex-xdr-agent-for-macos/install-the-cortex-xdr-agent-for-mac/install-the-cortex-xdr-agent-using-jamf"
+      ]
+    },
+    {
+      "title": "CaaS protection adds Azure Container Apps",
+      "detail": "Azure Container Apps, including Container Apps jobs, joins ECS Fargate, ACI and Cloud Run as a supported container service, requiring agent 9.4.0 or later with the Linux CaaS installer; the page was also restructured into per-environment prerequisite blocks.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/caas-workloads"
+      ]
+    },
+    {
+      "title": "Thirteen new books now mirrored",
+      "detail": "Cortex XSIAM APIs (178 pages), XSIAM Data Model Schema (298), Cortex XSIAM Release Information (95), Cortex Commands Guide (39), GCP/Azure/AWS Manual Onboarding (31/19/9), Cortex Gateway (18), Cortex CLI (15), Discovery Catalog (8), MCP Integration Contributor Guide (7), XDR Agent Release Information (5) and Cortex Compliance (1).",
+      "paths": [
+        "README"
+      ]
+    },
+    {
+      "title": "Two Cloud Identity Security XQL examples were broken",
+      "detail": "Queries 4 and 11 read xdm.asset.normalized_fields without the assets. join prefix, and query 9 filtered source_cloud_region on \"Virginia\" rather than us-east-1; the page also now states that results are limited by scope-based access control.",
+      "paths": [
+        "xsiam/cloud-security/cortex-cloud-identity-security/perform-advanced-identity-security-investigations-using-xql"
+      ]
+    }
+  ],
+  "items": {
+    "agent/readme": "Adds the Agent types section comparing Standard, Cloud Optimized and Targeted by platform, capabilities, package type and minimum version.",
+    "agent/cortex-xdr-agent-for-linux/cloud-optimized-agent-for-linux": "New page for the low-footprint Linux agent: resource caps, install, how to verify the type, and which protection modules apply.",
+    "agent/cortex-xdr-agent-for-macos/cortex-xdr-agent-for-mac-requirements": "Adds a warning that agent 9.4 requires the macOS Accessibility permission for bundle ID com.paloaltonetworks.cortex.agent.",
+    "agent/cortex-xdr-agent-for-macos/install-the-cortex-xdr-agent-for-mac/install-the-cortex-xdr-agent-manually": "Inserts a Grant the Accessibility permission step, and notes the agent console is unavailable to end users on Targeted agents.",
+    "agent/cortex-xdr-agent-for-macos/install-the-cortex-xdr-agent-for-mac/install-the-cortex-xdr-agent-using-jamf": "The JAMF Privacy Preferences Policy Control step must now allow the Accessibility service, not just full disk access.",
+    "agent/cortex-xdr-agent-for-macos/install-the-cortex-xdr-agent-for-mac/install-with-a-unified-configuration-profile-for-mdms": "States that the Palo Alto Networks unified profile already grants Accessibility, and warns custom profiles must add it.",
+    "agent/cortex-xdr-agent-for-linux/cortex-xdr-agent-for-linux-requirements": "The requirements table gains a Minimum Specification for Cloud Optimized column and drops a duplicated heading and table.",
+    "agent/cortex-xdr-agent-for-linux": "Notes that 9.4 offers all three agent types and that Cloud Optimized agents get only the User Mode (eBPF) capabilities.",
+    "agent/cortex-xdr-agent-for-linux/install-the-cortex-xdr-agent-for-kubernetes-hosts": "Cloud Optimized on Kubernetes needs agent 9.4 or later; verification now includes checking the Agent Type field in All Endpoints.",
+    "agent/cortex-xdr-agent-for-windows/use-cortex-xdr-agent-for-windows": "Adds a note that end users cannot open the agent console on Targeted agents for Windows.",
+    "agent-releases/cortex-xdr-agent-releases/cortex-xdr-mobile-patch-releases": "Lists iOS agent 9.4.1 (December 27, 2026), iOS agent 9.4 and Android agent 9.4 (both December 6, 2026).",
+    "xsiam/protect-your-endpoints/endpoint-security/endpoint-protection/caas-workloads": "Adds Azure Container Apps support on agent 9.4.0+, and restates the licensing rule: ten container-embedded agents per Runtime Security licence.",
+    "xsiam/cloud-security/cortex-cloud-identity-security/perform-advanced-identity-security-investigations-using-xql": "Fixes the join prefix in two queries and a hardcoded region in a third; adds the required permissions and an SBAC caveat.",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases/establish-case-context/update-case-attributes": "Drops the sentence describing the dialog that offered to assign a case's unassigned issues.",
+    "compatibility/readme/endpoint-operating-systems-supported/windows": "The unsupported-ACS install instructions are now a collapsed section rather than a heading."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
