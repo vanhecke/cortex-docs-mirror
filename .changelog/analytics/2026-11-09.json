@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-09",
+  "source": "analytics",
+  "sha": "9a8411c57a0fc05f6b8b893b616a427f7c341a8f",
+  "headline": "No rule moved the day after the 8 November SSO batch; count holds at 1,344",
+  "summary_md": "- **No detector changed.** The export touched no file under `analytics/` — nothing added, withdrawn or edited.\n- The run marker holds at **1,344 detectors**, the count 8 November left behind after its 1 addition, 1 withdrawal and 9 edits.\n- First quiet day after that batch, so the six suspicious-IP SSO variations and the new Kubernetes host-write rule stand unchanged.\n- The marker advanced **8 → 9 November** with no gap, so this day is quiet rather than pending.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
