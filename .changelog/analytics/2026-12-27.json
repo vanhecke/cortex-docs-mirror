@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-27",
+  "source": "analytics",
+  "sha": "3fc98c9ed1e73f3c4368b0264008bc295b2a170e",
+  "headline": "53 new SaaS detectors for Slack, Salesforce and SaaS sign-in; a new Non-Human Identity Analytics tag on 71 rules",
+  "summary_md": "- **53 new detectors**, almost all SaaS: 12 tagged Slack, 10 Salesforce, and ~20 generic SaaS authentication rules (password spray, impossible travel, abnormal user agent/OS, Tor and tunnel-operator sign-ins).\n- **Salesforce**, **Slack Audit Log** and **OpenAI Audit** appear as required data sources for the first time, across 28, 30 and 18 detectors.\n- A new **Non-Human Identity Analytics** detector tag was applied to 71 existing service-account, machine-account, service-principal and managed-identity rules.\n- 52 existing endpoint detectors gained a **\"by an AI agent\"** variation, and `Multiple alerts of different MITRE tactics were seen` gained three variations, one keying on agentic offensive-framework markers.\n- Five rules renamed and two retitled; one detector withdrawn.",
+  "highlights": [
+    {
+      "title": "53 new detectors, overwhelmingly SaaS",
+      "detail": "11 Slack rules (DLP rule changes, MFA disablement, a private channel going public, Slack Connect invites, app installs), 10 Salesforce rules (Bulk API export, report and list-view exfiltration, mass deletion, privileged permission sets) and roughly 20 provider-agnostic SaaS authentication rules.",
+      "paths": ["analytics/saas-password-spray", "analytics/suspicious-data-export-via-bulk-api-in-salesforce", "analytics/slack-dlp-rule-was-deactivated"]
+    },
+    {
+      "title": "New Non-Human Identity Analytics tag on 71 existing detectors",
+      "detail": "The tag did not exist before this export and now covers the AWS/Azure/GCP service-account, Kubernetes service-account, Azure service-principal, managed-identity, OAuth-app and machine-account detectors as one group.",
+      "paths": ["analytics/remote-usage-of-an-azure-managed-identity-token", "analytics/sso-authentication-by-a-service-account", "analytics/gcp-service-account-key-creation"]
+    },
+    {
+      "title": "Salesforce, Slack Audit Log and OpenAI Audit are new required data sources",
+      "detail": "None of the three appeared anywhere in the analytics reference before this export; OpenAI Audit is listed alongside Okta, Duo, PingOne and the Azure sign-in logs on the generic SaaS authentication rules.",
+      "paths": ["analytics/a-successful-saas-sign-in-from-tor", "analytics/massive-files-download-in-slack"]
+    },
+    {
+      "title": "52 endpoint detectors gained a \"by an AI agent\" variation",
+      "detail": "PowerShell, certutil, LOLBin, AppleScript, credential-dumping and browser-credential-access rules each gained one variation whose name ends \"by an AI agent\", at the same severity as the parent detector.",
+      "paths": ["analytics/suspicious-powershell-command-line", "analytics/mimikatz-command-line-arguments", "analytics/unsigned-dll-side-loading"]
+    },
+    {
+      "title": "Five renames and two retitles break existing links",
+      "detail": "Two email rules and `Possible phishing attack via Microsoft Teams` were re-scoped as \"AI-powered detection of…\" and \"external\"; `Azure virtual machine commands execution` became `Remote command execution on an Azure virtual machine with SYSTEM privileges`.",
+      "paths": ["analytics/ai-powered-detection-of-an-external-email-impersonating-internal-personnel", "analytics/remote-command-execution-on-an-azure-virtual-machine-with-system-privileges", "analytics/possible-external-phishing-attack-via-microsoft-teams"]
+    },
+    {
+      "title": "One detector withdrawn, and four RMM rules regrouped",
+      "detail": "`Uncommon remote monitoring and management tool` was removed, while the four surviving RMM detectors gained a new EDR RMM Analytics tag.",
+      "paths": ["analytics/uncommon-remote-monitoring-and-management-tool", "analytics/uncommon-rmm-process-execution"]
+    }
+  ],
+  "items": {
+    "analytics/potential-adversary-in-the-middle-aitm-phishing": "New: correlates an endpoint browser connection with an IdP authentication from the same IP shortly after, indicating an AiTM reverse proxy. Needs only the XDR Agent.",
+    "analytics/saas-password-spray": "New: password spray against a SaaS application, with the heaviest variation set of any rule added today.",
+    "analytics/ip-rotation-pattern-in-password-spray-on-a-saas-application": "New: password spray where the source IP rotates, separating it from the plain spray and brute-force rules.",
+    "analytics/impossible-traveler-saas-authentication": "New: impossible travel across SaaS sign-ins, alongside a softer `Possible impossible travel pattern` variant.",
+    "analytics/suspicious-data-export-via-bulk-api-in-salesforce": "New: Salesforce Bulk API export, with high-volume and risky-characteristics variations.",
+    "analytics/suspicious-data-exfiltration-via-reports-in-salesforce": "New: exfiltration through Salesforce reports; a sibling rule covers list views.",
+    "analytics/suspicious-data-access-by-application-in-salesforce": "New: application-driven data access in Salesforce, with a variation naming Agentforce specifically.",
+    "analytics/massive-data-deletion-in-salesforce": "New: bulk record deletion in Salesforce, tagged Data Detection & Response.",
+    "analytics/slack-dlp-rule-was-deactivated": "New: a Slack DLP rule turned off, mapped to Defense Impairment (TA0112). A companion rule fires when a DLP rule action is applied.",
+    "analytics/mfa-requirement-in-slack-was-disabled": "New: the Slack workspace MFA requirement being disabled.",
+    "analytics/entra-id-cross-tenant-external-access-setting-modification": "New: changes to Entra ID cross-tenant external access settings.",
+    "analytics/suspicious-platform-credential-registered-in-entra": "New: platform credential registration in Entra, with variations for an unknown authenticator type and a risky source IP.",
+    "analytics/multiple-alerts-of-different-mitre-tactics-were-seen": "Gained three variations, the highest-severity one requiring server causality plus command lines showing agentic offensive-framework markers.",
+    "analytics/ai-powered-detection-of-a-suspicious-theme-and-sentiment-in-an-email": "Retitled from `Suspicious theme and sentiment in email`; required data narrowed from nine identity and mail sources to Microsoft 365 Emails alone.",
+    "analytics/a-tcp-stream-was-created-directly-in-a-shell": "Technique narrowed to Unix Shell (T1059.004), tagged Shell Analytics, and given a security-testing-tool variation at High severity."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
