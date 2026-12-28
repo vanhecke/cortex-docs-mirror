@@ -18,5 +18,19 @@
   ],
   "severity": "Low",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Suspicious PowerShell Command Line by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: PowerShell (T1059.001)"
+      ],
+      "description": "Attackers often leverage PowerShell one-liners, in which PowerShell is executed with suspicious options on the command line.",
+      "attackers_goals": "Gain code execution on the host.",
+      "investigative_actions": "Check whether the command line executed is benign or normal for the host and/or user performing it. For example, the command line may be an administrative script."
+    }
+  ]
 }

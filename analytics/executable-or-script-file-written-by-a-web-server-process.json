@@ -65,6 +65,21 @@
       "description": "An uncommon executable or script file was created, written, or renamed by a web server process.",
       "attackers_goals": "Gain the ability to execute commands on the host and establish persistence.",
       "investigative_actions": "Review web server access logs for suspicious requests or uploads. Inspect the dropped file to determine whether it contains malicious content."
+    },
+    {
+      "name": "Executable or Script file written by a web server process by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "External Remote Services (T1133)",
+        "Server Software Component: Web Shell (T1505.003)"
+      ],
+      "description": "An uncommon executable or script file was created, written, or renamed by a web server process.",
+      "attackers_goals": "Gain the ability to execute commands on the host and establish persistence.",
+      "investigative_actions": "Review web server access logs for suspicious requests or uploads. Inspect the dropped file to determine whether it contains malicious content."
     }
   ]
 }

@@ -1,0 +1,76 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Credential Access (TA0006)",
+    "Resource Development (TA0042)"
+  ],
+  "attack_techniques": [
+    "Brute Force (T1110)",
+    "Brute Force: Password Guessing (T1110.001)",
+    "Compromise Accounts: Cloud Accounts (T1586.003)"
+  ],
+  "attackers_goals": "An attacker is attempting to gain access to an account secured with MFA.",
+  "deduplication_period": "1 Day",
+  "description": "An abnormally high amount of authentication attempts to a SaaS application were seen within a short period of time. This may have resulted from a brute-force attack.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "",
+  "investigative_actions": "Check the legitimacy of this activity and determine whether it is malicious or not. Check if the user usually logs in from this country. Check whether a successful login was made after unsuccessful attempts.",
+  "name": "Brute Force in SaaS Application",
+  "required_data": [
+    "OpenAI Audit",
+    "Salesforce",
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Brute Force in SaaS Application on a Honey User Account",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Credential Access (TA0006)",
+        "Resource Development (TA0042)"
+      ],
+      "attack_techniques": [
+        "Brute Force (T1110)",
+        "Brute Force: Password Guessing (T1110.001)",
+        "Compromise Accounts: Cloud Accounts (T1586.003)"
+      ],
+      "description": "An abnormally high amount of authentication attempts to a SaaS application were seen within a short period of time. This may have resulted from a brute-force attack.",
+      "attackers_goals": "An attacker is attempting to gain access to an account secured with MFA.",
+      "investigative_actions": "Check the legitimacy of this activity and determine whether it is malicious or not. Check if the user usually logs in from this country. Check whether a successful login was made after unsuccessful attempts."
+    },
+    {
+      "name": "Brute Force Threat Detected in SaaS Application",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Credential Access (TA0006)",
+        "Resource Development (TA0042)"
+      ],
+      "attack_techniques": [
+        "Brute Force (T1110)",
+        "Brute Force: Password Guessing (T1110.001)",
+        "Compromise Accounts: Cloud Accounts (T1586.003)"
+      ],
+      "description": "An abnormally high amount of authentication attempts to a SaaS application were seen within a short period of time. This may have resulted from a brute-force attack.",
+      "attackers_goals": "An attacker is attempting to gain access to an account secured with MFA.",
+      "investigative_actions": "Check the legitimacy of this activity and determine whether it is malicious or not. Check if the user usually logs in from this country. Check whether a successful login was made after unsuccessful attempts."
+    },
+    {
+      "name": "Brute Force in SaaS Application with at least one IP tagged as a suspicious IP",
+      "severity": "Low",
+      "attack_tactics": [
+        "Credential Access (TA0006)",
+        "Resource Development (TA0042)"
+      ],
+      "attack_techniques": [
+        "Brute Force (T1110)",
+        "Brute Force: Password Guessing (T1110.001)",
+        "Compromise Accounts: Cloud Accounts (T1586.003)"
+      ],
+      "description": "An abnormally high amount of authentication attempts to a SaaS application were seen within a short period of time. This may have resulted from a brute-force attack.",
+      "attackers_goals": "An attacker is attempting to gain access to an account secured with MFA.",
+      "investigative_actions": "Check the legitimacy of this activity and determine whether it is malicious or not. Check if the user usually logs in from this country. Check whether a successful login was made after unsuccessful attempts."
+    }
+  ]
+}

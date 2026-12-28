@@ -31,6 +31,19 @@
       "description": "An attempt to clear or manipulate shell history files was detected.",
       "attackers_goals": "Attackers may clear or modify shell history files to remove traces of their activities.",
       "investigative_actions": "Investigate the user and process that executed the command. Examine other related activities on the host to understand the context of this action."
+    },
+    {
+      "name": "Uncommon attempt to clear shell history, initiated by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Indicator Removal (T1070)"
+      ],
+      "description": "An attempt to clear or manipulate shell history files was detected.",
+      "attackers_goals": "Attackers may clear or modify shell history files to remove traces of their activities.",
+      "investigative_actions": "Investigate the user and process that executed the command. Examine other related activities on the host to understand the context of this action."
     }
   ]
 }

@@ -10,11 +10,10 @@
   "deduplication_period": "1 Day",
   "description": "A machine account was added to a domain admins group.",
   "detection_modules": "Identity Analytics",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Check the user who added the account to the group and verify its activity.",
   "name": "Machine account was added to a domain admins group",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Medium",

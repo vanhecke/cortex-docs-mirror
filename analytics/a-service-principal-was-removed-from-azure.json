@@ -12,7 +12,7 @@
   "deduplication_period": "5 Days",
   "description": "A service principal was removed from Azure. This indicates a change in access permissions and may indicate malicious activity.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Check the Azure Active Directory audit logs for the details of the removed service principal.* Check the Azure role assignments to identify which resources were impacted by the removal of the service principal.",
   "name": "A Service Principal was removed from Azure",
   "required_data": [

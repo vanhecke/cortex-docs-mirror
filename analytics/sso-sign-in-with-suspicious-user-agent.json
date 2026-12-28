@@ -1,0 +1,64 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)",
+    "Credential Access (TA0006)"
+  ],
+  "attack_techniques": [
+    "Valid Accounts (T1078)",
+    "Valid Accounts: Domain Accounts (T1078.002)",
+    "Forge Web Credentials: SAML Tokens (T1606.002)"
+  ],
+  "attackers_goals": "An adversary may interact with identity infrastructure APIs using automated offensive toolkits, which can aid in conducting rapid tenant enumeration and harvesting credentials while establishing persistent unauthorized access to the environment.",
+  "deduplication_period": "1 Day",
+  "description": "SSO authentication was observed featuring request headers matching signatures associated with known offensive security frameworks. This behavior typically indicates an adversary interacting directly with identity provider APIs rather than standard browser or administrative interfaces.",
+  "detection_modules": "Identity Analytics, Email",
+  "detector_tags": "",
+  "investigative_actions": "Verify whether the authentication aligns with an authorized red-team exercise or scheduled administrative testing. Correlate the affected user account and source IP address to identify concurrent modifications to the identity infrastructure, such as changes to domain federation, multi-factor authentication (MFA) configurations, privileged role assignments, or application consents. Revoke all active session tokens and initiate a credential rotation for the compromised identity if the activity is confirmed to be malicious.",
+  "name": "SSO sign-in with suspicious user agent",
+  "required_data": [
+    "AzureAD",
+    "Azure SignIn Log",
+    "Idira",
+    "Duo",
+    "Okta",
+    "OneLogin",
+    "PingOne"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "SSO sign-in with suspicious user agent with suspicious characteristics",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "Valid Accounts (T1078)",
+        "Valid Accounts: Domain Accounts (T1078.002)",
+        "Forge Web Credentials: SAML Tokens (T1606.002)"
+      ],
+      "description": "SSO authentication was observed featuring request headers matching signatures associated with known offensive security frameworks. This behavior typically indicates an adversary interacting directly with identity provider APIs rather than standard browser or administrative interfaces.",
+      "attackers_goals": "An adversary may interact with identity infrastructure APIs using automated offensive toolkits, which can aid in conducting rapid tenant enumeration and harvesting credentials while establishing persistent unauthorized access to the environment.",
+      "investigative_actions": "Verify whether the authentication aligns with an authorized red-team exercise or scheduled administrative testing. Correlate the affected user account and source IP address to identify concurrent modifications to the identity infrastructure, such as changes to domain federation, multi-factor authentication (MFA) configurations, privileged role assignments, or application consents. Revoke all active session tokens and initiate a credential rotation for the compromised identity if the activity is confirmed to be malicious."
+    },
+    {
+      "name": "SSO sign-in with suspicious user agent with valid credentials",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "Valid Accounts (T1078)",
+        "Valid Accounts: Domain Accounts (T1078.002)",
+        "Forge Web Credentials: SAML Tokens (T1606.002)"
+      ],
+      "description": "SSO authentication was observed featuring request headers matching signatures associated with known offensive security frameworks. This behavior typically indicates an adversary interacting directly with identity provider APIs rather than standard browser or administrative interfaces.",
+      "attackers_goals": "An adversary may interact with identity infrastructure APIs using automated offensive toolkits, which can aid in conducting rapid tenant enumeration and harvesting credentials while establishing persistent unauthorized access to the environment.",
+      "investigative_actions": "Verify whether the authentication aligns with an authorized red-team exercise or scheduled administrative testing. Correlate the affected user account and source IP address to identify concurrent modifications to the identity infrastructure, such as changes to domain federation, multi-factor authentication (MFA) configurations, privileged role assignments, or application consents. Revoke all active session tokens and initiate a credential rotation for the compromised identity if the activity is confirmed to be malicious."
+    }
+  ]
+}

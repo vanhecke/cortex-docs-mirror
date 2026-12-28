@@ -18,5 +18,19 @@
   ],
   "severity": "Medium",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "PowerShell suspicious flags by an AI agent",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: PowerShell (T1059.001)"
+      ],
+      "description": "Abbreviated flags in PowerShell indicate malicious intent.",
+      "attackers_goals": "Run code to perform actions or download other malicious programs.",
+      "investigative_actions": "Check if the initiator process is malicious. Check for other operations by the PowerShell instance."
+    }
+  ]
 }

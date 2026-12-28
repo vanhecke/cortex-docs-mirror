@@ -16,7 +16,6 @@
   "investigative_actions": "Check the user who deleted the accounts and verify the activity.* Look into the recent activity of the deleted accounts and whether they were temporary or dormant.",
   "name": "Multiple user accounts were deleted",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

@@ -21,5 +21,22 @@
   ],
   "severity": "Low",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Uncommon AppleScript designed to capture screen or clipboard data was executed via the command line by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)",
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: AppleScript (T1059.002)",
+        "Screen Capture (T1113)",
+        "Clipboard Data (T1115)"
+      ],
+      "description": "The AppleScript interpreter was executed with a script designed to capture screen content or clipboard data.",
+      "attackers_goals": "Capture screen content or clipboard data to steal visible credentials, session tokens, or sensitive information.",
+      "investigative_actions": "Determine whether the screen capture or clipboard access was initiated by a legitimate application. Check if the captured data was written to a suspicious location or exfiltrated. Verify whether the user was aware of the screen capture activity."
+    }
+  ]
 }

@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Defense Impairment (TA0112)"
+  ],
+  "attack_techniques": [
+    "Disable or Modify Tools (T1685)"
+  ],
+  "attackers_goals": "Adversaries may modify Slack Connect external communication policies to weaken organizational security boundaries, enabling unauthorized external access for data exfiltration, social engineering, or establishing covert communication channels with external entities.",
+  "deduplication_period": "1 Day",
+  "description": "A Slack Connect external communication policy setting was changed to a more permissive state. These settings control how the organization interacts with external entities through Slack Connect, including workflow usage, file sharing, direct message invitations, and channel management permissions.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "Slack",
+  "investigative_actions": "Verify whether the Slack Connect policy change was authorized and performed by a legitimate administrator. Check if other Slack Connect settings were also modified around the same time. Review the user's recent activity in Slack for other suspicious administrative actions. Correlate with sign-in events to verify the identity of the user performing the action.",
+  "name": "Slack external communication policy was changed",
+  "required_data": [
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Slack external communication policy was changed with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Disable or Modify Tools (T1685)"
+      ],
+      "description": "A Slack Connect external communication policy setting was changed to a more permissive state by a suspicious identity. These settings control how the organization interacts with external entities through Slack Connect, including workflow usage, file sharing, direct message invitations, and channel management permissions.",
+      "attackers_goals": "Adversaries may modify Slack Connect external communication policies to weaken organizational security boundaries, enabling unauthorized external access for data exfiltration, social engineering, or establishing covert communication channels with external entities.",
+      "investigative_actions": "Verify whether the Slack Connect policy change was authorized and performed by a legitimate administrator. Check if other Slack Connect settings were also modified around the same time. Review the user's recent activity in Slack for other suspicious administrative actions. Correlate with sign-in events to verify the identity of the user performing the action."
+    }
+  ]
+}

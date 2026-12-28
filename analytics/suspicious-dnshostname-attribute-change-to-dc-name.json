@@ -16,7 +16,6 @@
   "investigative_actions": "Check if the domain controller is patched or vulnerable to the attack. Check if any associated TGTs or service tickets were granted. Follow actions by the account and if it performed a DCSync.",
   "name": "Suspicious dNSHostName attribute change to DC name",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Medium",

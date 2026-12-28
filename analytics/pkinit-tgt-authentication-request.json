@@ -16,7 +16,6 @@
   "investigative_actions": "Verify if Windows Hello for Business (WHfB) is deployed and actively used in the environment, as it may explain the PKINIT activity. Inspect the Key Credentials attribute of the target account for recent modifications. Review associated service tickets or lateral movement activities tied to the target account. Investigate unusual certificate issuance or PKI activities.",
   "name": "PKINIT TGT authentication request",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

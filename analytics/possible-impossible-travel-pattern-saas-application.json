@@ -1,0 +1,57 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)",
+    "Resource Development (TA0042)"
+  ],
+  "attack_techniques": [
+    "Compromise Accounts (T1586)",
+    "Valid Accounts: Cloud Accounts (T1078.004)"
+  ],
+  "attackers_goals": "An attacker who compromises user credentials will leverage those credentials to gain initial access to the corporate network. To obfuscate their true origin, adversaries commonly route traffic through proxies or VPNs across multiple geographic locations.",
+  "deduplication_period": "1 Day",
+  "description": "A user logged in from several countries in a short period, including at least one location that is rare for the user or organization. This suspicious activity may be a sign of credential theft.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "",
+  "investigative_actions": "Review the source IPs and AS organizations. Check if they are associated with known corporate VPNs, cloud hosting providers, or personal VPN services. Examine recent activity associated with the user in the relevant SaaS application, focusing on suspicious actions such as MFA changes or unusual data access.",
+  "name": "Possible Impossible Travel Pattern - SaaS Application",
+  "required_data": [
+    "OpenAI Audit",
+    "Salesforce",
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Rare Country Login - Impossible Traveler (SaaS Application)",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Resource Development (TA0042)"
+      ],
+      "attack_techniques": [
+        "Compromise Accounts (T1586)",
+        "Valid Accounts: Cloud Accounts (T1078.004)"
+      ],
+      "description": "A user logged in from several countries in a short period, including at least one location that is rare for the user or organization. This suspicious activity may be a sign of credential theft.",
+      "attackers_goals": "An attacker who compromises user credentials will leverage those credentials to gain initial access to the corporate network. To obfuscate their true origin, adversaries commonly route traffic through proxies or VPNs across multiple geographic locations.",
+      "investigative_actions": "Review the source IPs and AS organizations. Check if they are associated with known corporate VPNs, cloud hosting providers, or personal VPN services. Examine recent activity associated with the user in the relevant SaaS application, focusing on suspicious actions such as MFA changes or unusual data access."
+    },
+    {
+      "name": "Possible Impossible Travel Pattern - SaaS Application with at least one IP tagged as a suspicious IP",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Resource Development (TA0042)"
+      ],
+      "attack_techniques": [
+        "Compromise Accounts (T1586)",
+        "Valid Accounts: Cloud Accounts (T1078.004)"
+      ],
+      "description": "A user logged in from several countries in a short period, including at least one location that is rare for the user or organization. This suspicious activity may be a sign of credential theft.",
+      "attackers_goals": "An attacker who compromises user credentials will leverage those credentials to gain initial access to the corporate network. To obfuscate their true origin, adversaries commonly route traffic through proxies or VPNs across multiple geographic locations.",
+      "investigative_actions": "Review the source IPs and AS organizations. Check if they are associated with known corporate VPNs, cloud hosting providers, or personal VPN services. Examine recent activity associated with the user in the relevant SaaS application, focusing on suspicious actions such as MFA changes or unusual data access."
+    }
+  ]
+}

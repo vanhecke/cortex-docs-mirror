@@ -16,7 +16,6 @@
   "investigative_actions": "Check the user account created and verify its activity.",
   "name": "Suspicious hidden user created",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Medium",

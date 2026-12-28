@@ -17,7 +17,10 @@
     "Box Audit Log",
     "DropBox",
     "Google Workspace Audit Logs",
-    "Office 365 Audit"
+    "Office 365 Audit",
+    "Okta Audit Log",
+    "Salesforce",
+    "Slack Audit Log"
   ],
   "severity": "High",
   "test_period": "N/A (single event)",

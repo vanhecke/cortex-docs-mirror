@@ -11,7 +11,7 @@
   "deduplication_period": "5 Days",
   "description": "A group in Azure was created or deleted.",
   "detection_modules": "Cloud",
-  "detector_tags": "Microsoft Graph Activity Logs",
+  "detector_tags": "Microsoft Graph Activity Logs, Non-Human Identity Analytics",
   "investigative_actions": "Check group's assigned roles. Check which members were added to the group.",
   "name": "Azure group creation/deletion",
   "required_data": [

@@ -14,7 +14,6 @@
   "investigative_actions": "Check who owns the certificate requester account. Check if the requester DNS name attribute was changed recently. Investigate actions done by the requester and its owner. Check for possible DCSync alerts.",
   "name": "A machine certificate was issued with a mismatch",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Medium",

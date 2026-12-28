@@ -46,6 +46,19 @@
       "investigative_actions": "Check if the CGO (Causality Group Owner) is known for running SQL queries in the organization."
     },
     {
+      "name": "Uncommon SQL like command line executed by an uncommon CGO by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "Unsecured Credentials: Credentials In Files (T1552.001)"
+      ],
+      "description": "Uncommon SQL query in command line of an executed process.",
+      "attackers_goals": "An attacker may use SQL queries to steal information stored at the target databases.",
+      "investigative_actions": "Check if the CGO (Causality Group Owner) is known for running SQL queries in the organization."
+    },
+    {
       "name": "Uncommon SQL like command line executed by an uncommon CGO",
       "severity": "Low",
       "attack_tactics": [

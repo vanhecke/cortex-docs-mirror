@@ -10,11 +10,10 @@
   "deduplication_period": "1 Day",
   "description": "A user was observed creating a machine account for the first time.",
   "detection_modules": "Identity Analytics",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Verify the activity of the user who created the account. Follow actions performed by the new machine account.",
   "name": "Rare machine account creation",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

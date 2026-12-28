@@ -1,0 +1,49 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Collection (TA0009)"
+  ],
+  "attack_techniques": [
+    "Data from Information Repositories (T1213)"
+  ],
+  "attackers_goals": "Adversaries may convert private channels to public to expose sensitive communications or share critical discussions with external organizations.",
+  "deduplication_period": "1 Day",
+  "description": "A private Slack channel was converted to now be public.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "Slack",
+  "investigative_actions": "Verify whether the channel conversion was authorized and performed by a legitimate administrator. Review the channel's content and membership to assess the impact of making it public. Review the actor user's recent activity in Slack for suspicious administrative actions. Correlate with sign-in events to verify the identity of the user performing the action.",
+  "name": "Private Slack channel has became public",
+  "required_data": [
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Private Slack channel has became public on a Slack Connect channel",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Information Repositories (T1213)"
+      ],
+      "description": "A private Slack Connect channel was converted to public. Slack Connect channels are shared with external organizations.",
+      "attackers_goals": "Adversaries may convert private channels to public to expose sensitive communications or share critical discussions with external organizations.",
+      "investigative_actions": "Verify whether the channel conversion was authorized and performed by a legitimate administrator. Review the channel's content and membership to assess the impact of making it public. Review the actor user's recent activity in Slack for suspicious administrative actions. Correlate with sign-in events to verify the identity of the user performing the action."
+    },
+    {
+      "name": "Private Slack channel has became public with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Information Repositories (T1213)"
+      ],
+      "description": "A private Slack channel was converted to now be public.",
+      "attackers_goals": "Adversaries may convert private channels to public to expose sensitive communications or share critical discussions with external organizations.",
+      "investigative_actions": "Verify whether the channel conversion was authorized and performed by a legitimate administrator. Review the channel's content and membership to assess the impact of making it public. Review the actor user's recent activity in Slack for suspicious administrative actions. Correlate with sign-in events to verify the identity of the user performing the action."
+    }
+  ]
+}

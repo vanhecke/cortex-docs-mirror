@@ -1,0 +1,40 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)",
+    "Command and Control (TA0011)"
+  ],
+  "attack_techniques": [
+    "Proxy: Multi-hop Proxy (T1090.003)",
+    "Valid Accounts (T1078)"
+  ],
+  "attackers_goals": "Adversaries may gain initial access by using a compromised account, while using an anonymizing service to obfuscate their origin and bypass IP-based security controls.",
+  "deduplication_period": "1 Day",
+  "description": "SaaS audit activity routed through a rarely used organizational tunnel.",
+  "detection_modules": "Identity Analytics, Email",
+  "detector_tags": "",
+  "investigative_actions": "Contact the user to verify this activity. If the activity is unverified, immediately disable the account, revoke all active sessions, and force a password reset. Block the source IP address at the firewall or in your conditional access policies. Investigate all subsequent actions by the user for signs of compromise, such as new email rules, data access, or persistence attempts. Hunt for other successful or failed sign-ins from the IP address and the tunnel operator across all users.",
+  "name": "SaaS user activity from a suspicious IP",
+  "required_data": [
+    "Office 365 Audit"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Successful SaaS audit activity with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Command and Control (TA0011)"
+      ],
+      "attack_techniques": [
+        "Proxy: Multi-hop Proxy (T1090.003)",
+        "Valid Accounts (T1078)"
+      ],
+      "description": "SaaS audit activity routed through a rarely used organizational tunnel.",
+      "attackers_goals": "Adversaries may gain initial access by using a compromised account, while using an anonymizing service to obfuscate their origin and bypass IP-based security controls.",
+      "investigative_actions": "Contact the user to verify this activity. If the activity is unverified, immediately disable the account, revoke all active sessions, and force a password reset. Block the source IP address at the firewall or in your conditional access policies. Investigate all subsequent actions by the user for signs of compromise, such as new email rules, data access, or persistence attempts. Hunt for other successful or failed sign-ins from the IP address and the tunnel operator across all users."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Privilege Escalation (TA0004)"
+  ],
+  "attack_techniques": [
+    "Domain or Tenant Policy Modification (T1484)"
+  ],
+  "attackers_goals": "An attacker may modify cross-tenant access settings to grant a controlled external tenant persistent B2B collaboration access into the organization, aiding persistence and lateral movement.",
+  "deduplication_period": "1 Day",
+  "description": "A user modified Entra ID cross-tenant external access / B2B collaboration settings. Adding or loosening a partner tenant can establish persistent external access from an attacker-controlled tenant.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "",
+  "investigative_actions": "Verify whether the acting account is authorized to change cross-tenant access settings. Review which partner tenant was added, updated, or removed and whether it is trusted. Examine other activity performed by the account and the originating IP address.",
+  "name": "Entra ID cross-tenant external access setting modification",
+  "required_data": [
+    "AzureAD Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": []
+}

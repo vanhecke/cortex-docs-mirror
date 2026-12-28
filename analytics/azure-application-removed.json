@@ -10,7 +10,7 @@
   "deduplication_period": "5 Days",
   "description": "An Azure application has been deleted.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Check the Azure Portal for any changes in applications. Review the activities performed by the application.",
   "name": "Azure application removed",
   "required_data": [

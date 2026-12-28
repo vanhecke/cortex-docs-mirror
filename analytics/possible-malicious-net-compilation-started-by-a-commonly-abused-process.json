@@ -18,5 +18,19 @@
   ],
   "severity": "Medium",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Possible malicious .NET compilation started by a commonly abused process by an AI agent",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Obfuscated Files or Information: Compile After Delivery (T1027.004)"
+      ],
+      "description": "Attackers may use csc.exe to compile payloads on a compromised machine.",
+      "attackers_goals": "Compile payloads on the host to evade detection.",
+      "investigative_actions": "Investigate the payload being compiled. Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow."
+    }
+  ]
 }

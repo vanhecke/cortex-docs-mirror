@@ -10,7 +10,7 @@
   "deduplication_period": "5 Days",
   "description": "An Azure application has executed a high volume of Microsoft Graph API calls, causing a throttling error.",
   "detection_modules": "Cloud",
-  "detector_tags": "Microsoft Graph Activity Logs",
+  "detector_tags": "Microsoft Graph Activity Logs, Non-Human Identity Analytics",
   "investigative_actions": "Check the application's role designation in the organization. Look for any unusual behavior originated from the suspected application.",
   "name": "An Azure application reached a throttling API rate",
   "required_data": [

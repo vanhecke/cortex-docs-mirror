@@ -13,7 +13,7 @@
   "deduplication_period": "1 Day",
   "description": "An AWS STS token associated with an EC2 instance was used externally, potentially indicating credential exfiltration.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Identify the EC2 instance attached to the role and verify whether the API activity originated from that instance. Review the full session activity of the access key to determine the scope and intent of the operations performed. Check if the source IP and ASN are associated with known infrastructure such as VPNs, CI/CD pipelines, or third-party services. Investigate whether the EC2 instance shows signs of compromise.",
   "name": "Remote usage of EC2 token",
   "required_data": [

@@ -33,6 +33,19 @@
       "investigative_actions": "Determine if the file was created as part of a legitimate application installation, and check other files written by the same process. Identify which program opens this file based on its extension. Check the registry at HKEY_CLASSES_ROOT[extension]\\shell[action]\\command to see the default application or command used to execute the file."
     },
     {
+      "name": "An executable or script was added to the startup folder by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder (T1547.001)"
+      ],
+      "description": "An executable or script was added to the startup folder. This may occur during a legitimate program installation but could also indicate a malicious program persisting on the system.",
+      "attackers_goals": "Maintain persistence on the host through automatic execution at startup.",
+      "investigative_actions": "Determine if the file was created as part of a legitimate application installation, and check other files written by the same process. Identify which program opens this file based on its extension. Check the registry at HKEY_CLASSES_ROOT[extension]\\shell[action]\\command to see the default application or command used to execute the file."
+    },
+    {
       "name": "An executable or script was added to the startup folder",
       "severity": "Low",
       "attack_tactics": [

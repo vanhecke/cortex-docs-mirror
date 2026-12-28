@@ -65,6 +65,21 @@
       "description": "An uncommon file with a web file extension was created, written or renamed by a web server process.",
       "attackers_goals": "Gaining the ability to execute commands on the host, as well as persistence.",
       "investigative_actions": "Investigate the web server access logs for suspicious behavior. Check if the dropped file contains malicious content."
+    },
+    {
+      "name": "Possible webshell file written by a web server process by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "External Remote Services (T1133)",
+        "Server Software Component: Web Shell (T1505.003)"
+      ],
+      "description": "An uncommon file with a web file extension was created, written or renamed by a web server process.",
+      "attackers_goals": "Gaining the ability to execute commands on the host, as well as persistence.",
+      "investigative_actions": "Investigate the web server access logs for suspicious behavior. Check if the dropped file contains malicious content."
     }
   ]
 }

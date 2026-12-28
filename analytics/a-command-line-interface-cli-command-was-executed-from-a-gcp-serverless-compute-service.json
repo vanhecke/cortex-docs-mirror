@@ -13,7 +13,7 @@
   "deduplication_period": "5 Days",
   "description": "A GCP serverless compute service token was used to execute a Command Line Interface (CLI) command.",
   "detection_modules": "Cloud",
-  "detector_tags": "Cloud Serverless Function Credentials Theft Analytics",
+  "detector_tags": "Cloud Serverless Function Credentials Theft Analytics, Non-Human Identity Analytics",
   "investigative_actions": "Verify whether the serverless-attached identity's credentials were intentionally used in CLI. Check what CLI commands were executed using the serverless attached token. Check if the suspected serverless function is compromised.",
   "name": "A Command Line Interface (CLI) command was executed from a GCP serverless compute service",
   "required_data": [

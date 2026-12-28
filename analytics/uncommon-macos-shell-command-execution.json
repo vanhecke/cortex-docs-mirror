@@ -35,6 +35,20 @@
       "investigative_actions": "Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow. Check the executed shell command (and possible child processes) for malicious actions."
     },
     {
+      "name": "Uncommon macOS shell command execution running a curl / wget in an uncommon way, initiated by an AI agent",
+      "severity": "High",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: Unix Shell (T1059.004)",
+        "Command and Scripting Interpreter (T1059)"
+      ],
+      "description": "An unusual process execution of a shell command on macOS. This action may indicate possible exploitation or shell command execution via a backdoor.",
+      "attackers_goals": "An attacker may attempt to execute a malicious shell command on the system.",
+      "investigative_actions": "Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow. Check the executed shell command (and possible child processes) for malicious actions."
+    },
+    {
       "name": "Uncommon macOS shell command execution running a curl / wget in an uncommon way",
       "severity": "High",
       "attack_tactics": [

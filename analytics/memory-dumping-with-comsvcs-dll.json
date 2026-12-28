@@ -19,5 +19,20 @@
   ],
   "severity": "High",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Memory dumping with comsvcs.dll by an AI agent",
+      "severity": "High",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "OS Credential Dumping (T1003)",
+        "OS Credential Dumping: LSASS Memory (T1003.001)"
+      ],
+      "description": "A process memory dump was performed using comsvcs.dll MiniDump. This method is commonly used by attackers to dump Lsass.exe (Local Security Authority Subsystem Service) process memory to a file, so they could later extract credentials from the memory dump.",
+      "attackers_goals": "Attackers may attempt to dump the memory of sensitive processes.",
+      "investigative_actions": "Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow."
+    }
+  ]
 }

@@ -14,7 +14,6 @@
   "investigative_actions": "Check who used the host at the time of the alert, to rule out a benign service or tool requesting weak Kerberos encryption.",
   "name": "A user requested multiple service tickets",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

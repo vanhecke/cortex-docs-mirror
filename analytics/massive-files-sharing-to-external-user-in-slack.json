@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Exfiltration (TA0010)"
+  ],
+  "attack_techniques": [
+    "Exfiltration Over Web Service (T1567)"
+  ],
+  "attackers_goals": "An attacker may share files from a SaaS service to exfiltrate data from the organization.",
+  "deduplication_period": "1 Day",
+  "description": "A user shared a large amount of data in Slack. This behavior may indicate that the data is being exfiltrated.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "Slack",
+  "investigative_actions": "Investigate the source account and verify if it was compromised or performed an authorized activity. Review the files that were shared to determine if they contain sensitive or critical data. Review the recipients of the share to determine if they are authorized to receive the data. Monitor the account for any further suspicious actions.",
+  "name": "Massive files sharing to external user in Slack",
+  "required_data": [
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "3 Hours",
+  "variations": [
+    {
+      "name": "Massive file sharing to external user in Slack with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Exfiltration (TA0010)"
+      ],
+      "attack_techniques": [
+        "Exfiltration Over Web Service (T1567)"
+      ],
+      "description": "A suspicious user shared a large amount of data in Slack. This behavior may indicate that the data is being exfiltrated.",
+      "attackers_goals": "An attacker may share files from a SaaS service to exfiltrate data from the organization.",
+      "investigative_actions": "Investigate the source account and verify if it was compromised or performed an authorized activity. Review the files that were shared to determine if they contain sensitive or critical data. Review the recipients of the share to determine if they are authorized to receive the data. Monitor the account for any further suspicious actions."
+    }
+  ]
+}

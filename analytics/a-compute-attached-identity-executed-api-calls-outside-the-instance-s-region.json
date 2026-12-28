@@ -13,7 +13,7 @@
   "deduplication_period": "5 Days",
   "description": "A compute-attached identity performed actions outside the compute instance region.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Verify whether the compute-attached identity's credentials were intentionally used remotely. Check what API calls were executed using instance's attached role. Check if the suspected instance is compromised.",
   "name": "A compute-attached identity executed API calls outside the instance's region",
   "required_data": [

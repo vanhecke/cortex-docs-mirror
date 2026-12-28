@@ -1,0 +1,49 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Collection (TA0009)"
+  ],
+  "attack_techniques": [
+    "Data from Information Repositories: Customer Relationship Management Software (T1213.004)"
+  ],
+  "attackers_goals": "Adversaries may leverage Customer Relationship Management (CRM) software to mine valuable information.",
+  "deduplication_period": "1 Day",
+  "description": "A user accessed an abnormal amount of data via an application in Salesforce.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "Salesforce",
+  "investigative_actions": "Identify the Application ID and the associated user context under which it is running. Analyze the objects and data accessed by the application. Determine if the volume of data exceeds the application's established baseline or business purpose. Validate the source IP address of the API calls and ensurethe requests originated from a trusted address. Review recent 'OAuth' permission changes or Application consent for suspicious activity.",
+  "name": "Suspicious data access by application in Salesforce",
+  "required_data": [
+    "Salesforce"
+  ],
+  "severity": "Informational",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Suspicious data access by application in Salesforce with risky characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Information Repositories: Customer Relationship Management Software (T1213.004)"
+      ],
+      "description": "A user accessed an abnormal amount of data via an application in Salesforce. The operation was done with risky parameters.",
+      "attackers_goals": "Adversaries may leverage Customer Relationship Management (CRM) software to mine valuable information.",
+      "investigative_actions": "Identify the Application ID and the associated user context under which it is running. Analyze the objects and data accessed by the application. Determine if the volume of data exceeds the application's established baseline or business purpose. Validate the source IP address of the API calls and ensurethe requests originated from a trusted address. Review recent 'OAuth' permission changes or Application consent for suspicious activity."
+    },
+    {
+      "name": "Suspicious data access by application in Salesforce by Agentforce with risky characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Information Repositories: Customer Relationship Management Software (T1213.004)"
+      ],
+      "description": "A user accessed an abnormal amount of data via an application in Salesforce. The operation was done with risky parameters.",
+      "attackers_goals": "Adversaries may leverage Customer Relationship Management (CRM) software to mine valuable information.",
+      "investigative_actions": "Identify the Application ID and the associated user context under which it is running. Analyze the objects and data accessed by the application. Determine if the volume of data exceeds the application's established baseline or business purpose. Validate the source IP address of the API calls and ensurethe requests originated from a trusted address. Review recent 'OAuth' permission changes or Application consent for suspicious activity."
+    }
+  ]
+}

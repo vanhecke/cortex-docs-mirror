@@ -19,5 +19,20 @@
   ],
   "severity": "Medium",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Encoded information using Windows certificate management tool by an AI agent",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Obfuscated Files or Information: Encrypted/Encoded File (T1027.013)",
+        "Deobfuscate/Decode Files or Information (T1140)"
+      ],
+      "description": "Encoding/decoding to/from using certutil.exe could be used to evade detection.",
+      "attackers_goals": "Evade detection by executing processes with obfuscated arguments.",
+      "investigative_actions": "Check encoded/decoded command content and see whether it is benign or malicious."
+    }
+  ]
 }

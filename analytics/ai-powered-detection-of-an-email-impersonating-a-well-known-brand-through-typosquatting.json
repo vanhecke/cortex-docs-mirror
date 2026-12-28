@@ -12,7 +12,7 @@
   "detection_modules": "Email",
   "detector_tags": "",
   "investigative_actions": "Compare the sender domain, display name, URL domains and recipient domains against the impersonated brand's legitimate domains. If the message contains attachments or links, scrutinize them for any suspicious indications. Monitor further actions taken, such as file downloads or access to potentially malicious links.",
-  "name": "Email impersonates a well-known brand through typosquatting",
+  "name": "AI-powered detection of an email impersonating a well-known brand through typosquatting",
   "required_data": [
     "Microsoft 365 Emails"
   ],

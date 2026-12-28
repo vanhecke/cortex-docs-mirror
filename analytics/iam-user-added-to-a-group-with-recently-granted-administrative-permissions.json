@@ -1,0 +1,55 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Privilege Escalation (TA0004)",
+    "Persistence (TA0003)"
+  ],
+  "attack_techniques": [
+    "Account Manipulation: Additional Cloud Roles (T1098.003)",
+    "Valid Accounts: Cloud Accounts (T1078.004)"
+  ],
+  "attackers_goals": "Escalate privileges in cloud environments by granting administrative permissions through IAM group membership.",
+  "deduplication_period": "1 Day",
+  "description": "A cloud identity granted administrative permissions to an IAM group and added an IAM user to the same group within a short time frame.",
+  "detection_modules": "Cloud",
+  "detector_tags": "",
+  "investigative_actions": "Confirm whether granting administrative permissions to the group was intentional. Verify whether the IAM user should be a member of the group. Check for other API calls executed by the identity and by the IAM user added to the group.",
+  "name": "IAM user added to a group with recently granted administrative permissions",
+  "required_data": [
+    "AWS Audit Log"
+  ],
+  "severity": "Low",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Suspicious addition of an IAM user to a group with recently granted administrative permissions",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Privilege Escalation (TA0004)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation: Additional Cloud Roles (T1098.003)",
+        "Valid Accounts: Cloud Accounts (T1078.004)"
+      ],
+      "description": "An identity performing suspicious activity granted administrative permissions to an IAM group and added an IAM user to the same group within a short time frame.",
+      "attackers_goals": "Escalate privileges in cloud environments by granting administrative permissions through IAM group membership.",
+      "investigative_actions": "Confirm whether granting administrative permissions to the group was intentional. Verify whether the IAM user should be a member of the group. Check for other API calls executed by the identity and by the IAM user added to the group."
+    },
+    {
+      "name": "An identity added itself to a group with recently granted administrative permissions",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Privilege Escalation (TA0004)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation: Additional Cloud Roles (T1098.003)",
+        "Valid Accounts: Cloud Accounts (T1078.004)"
+      ],
+      "description": "A cloud identity granted administrative permissions to an IAM group and added an IAM user to the same group within a short time frame.",
+      "attackers_goals": "Escalate privileges in cloud environments by granting administrative permissions through IAM group membership.",
+      "investigative_actions": "Confirm whether granting administrative permissions to the group was intentional. Verify whether the IAM user should be a member of the group. Check for other API calls executed by the identity and by the IAM user added to the group."
+    }
+  ]
+}

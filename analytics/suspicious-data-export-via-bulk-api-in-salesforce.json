@@ -1,0 +1,49 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Collection (TA0009)"
+  ],
+  "attack_techniques": [
+    "Data from Information Repositories: Customer Relationship Management Software (T1213.004)"
+  ],
+  "attackers_goals": "Adversaries may leverage the Salesforce Bulk API to extract large volumes of sensitive data from the CRM.",
+  "deduplication_period": "1 Day",
+  "description": "A user exported data from Salesforce using the Bulk API.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "Salesforce",
+  "investigative_actions": "Identify the user who ran the Bulk API export and verify if this is part of their normal workflow. Analyze the specific SOQL queries that were executed and the data entities they accessed. Review the volume of data exported and check if that data should be accessed by the identity running the export. Validate the source IP address and check for any anomalous login activity.",
+  "name": "Suspicious data export via Bulk API in Salesforce",
+  "required_data": [
+    "Salesforce"
+  ],
+  "severity": "Informational",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Suspicious data export via Bulk API in Salesforce with high volume",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Information Repositories: Customer Relationship Management Software (T1213.004)"
+      ],
+      "description": "A user exported data from Salesforce using the Bulk API. The bulk API fetched a high volume of data.",
+      "attackers_goals": "Adversaries may leverage the Salesforce Bulk API to extract large volumes of sensitive data from the CRM.",
+      "investigative_actions": "Identify the user who ran the Bulk API export and verify if this is part of their normal workflow. Analyze the specific SOQL queries that were executed and the data entities they accessed. Review the volume of data exported and check if that data should be accessed by the identity running the export. Validate the source IP address and check for any anomalous login activity."
+    },
+    {
+      "name": "Suspicious data export via Bulk API in Salesforce with risky characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Information Repositories: Customer Relationship Management Software (T1213.004)"
+      ],
+      "description": "A user exported data from Salesforce using the Bulk API. The operation was done with risky characteristics.",
+      "attackers_goals": "Adversaries may leverage the Salesforce Bulk API to extract large volumes of sensitive data from the CRM.",
+      "investigative_actions": "Identify the user who ran the Bulk API export and verify if this is part of their normal workflow. Analyze the specific SOQL queries that were executed and the data entities they accessed. Review the volume of data exported and check if that data should be accessed by the identity running the export. Validate the source IP address and check for any anomalous login activity."
+    }
+  ]
+}

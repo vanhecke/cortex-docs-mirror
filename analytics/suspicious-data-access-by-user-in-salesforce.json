@@ -1,0 +1,49 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Collection (TA0009)"
+  ],
+  "attack_techniques": [
+    "Data from Cloud Storage (T1530)"
+  ],
+  "attackers_goals": "Attackers aim to exfiltrate sensitive CRM data by exploiting authorized API access.",
+  "deduplication_period": "1 Day",
+  "description": "A user accessed an abnormal amount of data in Salesforce.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "Salesforce",
+  "investigative_actions": "Identify the user who performed the request and validate it is authorized to do it. Check which objects were accessed by the user and verify it is a normal behavior for it. Determine if the volume of data exceeds the user's historical baseline or documented business purpose. Verify the source IP address of the API calls and check if it from a trusted address.",
+  "name": "Suspicious data access by user in Salesforce",
+  "required_data": [
+    "Salesforce"
+  ],
+  "severity": "Informational",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Suspicious data access by user in Salesforce with risky characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Cloud Storage (T1530)"
+      ],
+      "description": "A user accessed an abnormal amount of data in Salesforce. The operation was done with risky characteristics.",
+      "attackers_goals": "Attackers aim to exfiltrate sensitive CRM data by exploiting authorized API access.",
+      "investigative_actions": "Identify the user who performed the request and validate it is authorized to do it. Check which objects were accessed by the user and verify it is a normal behavior for it. Determine if the volume of data exceeds the user's historical baseline or documented business purpose. Verify the source IP address of the API calls and check if it from a trusted address."
+    },
+    {
+      "name": "Suspicious data access by user in Salesforce by Agentforce with risky characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Cloud Storage (T1530)"
+      ],
+      "description": "A user accessed an abnormal amount of data in Salesforce. The operation was done with risky characteristics.",
+      "attackers_goals": "Attackers aim to exfiltrate sensitive CRM data by exploiting authorized API access.",
+      "investigative_actions": "Identify the user who performed the request and validate it is authorized to do it. Check which objects were accessed by the user and verify it is a normal behavior for it. Determine if the volume of data exceeds the user's historical baseline or documented business purpose. Verify the source IP address of the API calls and check if it from a trusted address."
+    }
+  ]
+}

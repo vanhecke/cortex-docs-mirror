@@ -12,7 +12,7 @@
   "deduplication_period": "1 Day",
   "description": "Binaries of two or more different Remote Monitoring and Management (RMM) tool families were written to the same endpoint within a day, at least one of them in an abnormal delivery context. Attackers often deploy several RMM tools so that remote access survives the removal of any one of them.",
   "detection_modules": "",
-  "detector_tags": "",
+  "detector_tags": "EDR RMM Analytics",
   "investigative_actions": "Check if each RMM product is approved in the organization. Investigate the processes that wrote the RMM binaries and how they were launched. Look for remote sessions or network connections made by the RMM tools after they were written.",
   "name": "Multiple Uncommon Remote Monitoring and Management Tool Families Written to Disk",
   "required_data": [

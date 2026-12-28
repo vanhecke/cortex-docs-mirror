@@ -20,5 +20,21 @@
   ],
   "severity": "Medium",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Suspicious certutil command line by an AI agent",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Command and Control (TA0011)",
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "System Binary Proxy Execution (T1218)",
+        "Ingress Tool Transfer (T1105)"
+      ],
+      "description": "An attacker may use certutil to download malware.",
+      "attackers_goals": "An attacker may use certutil to download malware.",
+      "investigative_actions": "Check whether the URL is benign and if this was a desired behavior as part of its normal execution flow. Check whether the downloaded file is malicious."
+    }
+  ]
 }

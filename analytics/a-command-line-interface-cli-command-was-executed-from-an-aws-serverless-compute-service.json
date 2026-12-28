@@ -15,7 +15,7 @@
   "deduplication_period": "5 Days",
   "description": "AWS serverless compute service token was used to execute a Command Line Interface (CLI) command. This may indicate token theft due to the nature of serverless compute.",
   "detection_modules": "Cloud",
-  "detector_tags": "Cloud Serverless Function Credentials Theft Analytics",
+  "detector_tags": "Cloud Serverless Function Credentials Theft Analytics, Non-Human Identity Analytics",
   "investigative_actions": "Verify whether the serverless-attached identity's credentials were intentionally used in CLI. Check what CLI commands were executed using the serverless attached token. Check if the suspected serverless function is compromised.",
   "name": "A Command Line Interface (CLI) command was executed from an AWS serverless compute service",
   "required_data": [

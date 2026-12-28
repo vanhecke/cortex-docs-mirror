@@ -18,5 +18,19 @@
   ],
   "severity": "Low",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Possible network service discovery via command-line tool by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Discovery (TA0007)"
+      ],
+      "attack_techniques": [
+        "Network Service Discovery (T1046)"
+      ],
+      "description": "An attacker may use command-line utilities to discover open ports and services on a remote host.",
+      "attackers_goals": "Unavailable.",
+      "investigative_actions": "Unavailable."
+    }
+  ]
 }

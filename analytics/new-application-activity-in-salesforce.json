@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Persistence (TA0003)"
+  ],
+  "attack_techniques": [
+    "Account Manipulation: Additional Cloud Credentials (T1098.001)"
+  ],
+  "attackers_goals": "Adversaries may register or authorize a new OAuth application to obtain persistent, delegated access to a compromised user's SaaS data without repeatedly using stolen credentials.",
+  "deduplication_period": "1 Day",
+  "description": "An application that hasn't been seen in the past 30 days performed an action in Salesforce.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "Salesforce",
+  "investigative_actions": "Verify whether the application is legitimate and was authorized for a business purpose. Review the permissions granted to the application. Correlate with sign-in events to verify the identity of the user who authorized the application. Check whether the same user recently authorized other rarely-seen applications.",
+  "name": "New application activity in Salesforce",
+  "required_data": [
+    "Salesforce"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "New application activity in Salesforce with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation: Additional Cloud Credentials (T1098.001)"
+      ],
+      "description": "An application that hasn't been seen in the past 30 days performed an action in Salesforce alongside other suspicious characteristics.",
+      "attackers_goals": "Adversaries may register or authorize a new OAuth application to obtain persistent, delegated access to a compromised user's SaaS data without repeatedly using stolen credentials.",
+      "investigative_actions": "Verify whether the application is legitimate and was authorized for a business purpose. Review the permissions granted to the application. Correlate with sign-in events to verify the identity of the user who authorized the application. Check whether the same user recently authorized other rarely-seen applications."
+    }
+  ]
+}

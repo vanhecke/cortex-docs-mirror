@@ -1,0 +1,38 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Stealth (TA0005)"
+  ],
+  "attack_techniques": [
+    "Valid Accounts: Cloud Accounts (T1078.004)"
+  ],
+  "attackers_goals": "An attacker is attempting to evade detection.",
+  "deduplication_period": "1 Hour",
+  "description": "A user connected via a SaaS application on a day and hour that is unusual for this user. This may indicate that the account was compromised.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "",
+  "investigative_actions": "Check the authentication of the user. Check further actions done by the account (e.g. creating files in suspicious locations, creating users, elevating permissions, etc.). Check if the user accessing remote resources or connecting to other services. Check if the user is logging in from an unusual time zone while traveling. Check if the user usually logs in from this country.",
+  "name": "A user logged in at an unusual time via a SaaS application",
+  "required_data": [
+    "OpenAI Audit",
+    "Salesforce",
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "A user logged in at an unusual time via a SaaS application via a suspicious IP",
+      "severity": "Low",
+      "attack_tactics": [
+        "Stealth (TA0005)"
+      ],
+      "attack_techniques": [
+        "Valid Accounts: Cloud Accounts (T1078.004)"
+      ],
+      "description": "A user connected via a SaaS application on a day and hour that is unusual for this user. This may indicate that the account was compromised.",
+      "attackers_goals": "An attacker is attempting to evade detection.",
+      "investigative_actions": "Check the authentication of the user. Check further actions done by the account (e.g. creating files in suspicious locations, creating users, elevating permissions, etc.). Check if the user accessing remote resources or connecting to other services. Check if the user is logging in from an unusual time zone while traveling. Check if the user usually logs in from this country."
+    }
+  ]
+}

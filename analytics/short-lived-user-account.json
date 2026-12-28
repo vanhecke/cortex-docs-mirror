@@ -14,7 +14,6 @@
   "investigative_actions": "Check the user who created the account and verify the activity. Confirm that the account creation was not accidental.",
   "name": "Short-lived user account",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Low",

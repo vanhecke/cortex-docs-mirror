@@ -9,7 +9,7 @@
     "User Execution (T1204)"
   ],
   "attackers_goals": "Attackers can use link redirection to disguise malicious URLs.",
-  "deduplication_period": "1 Day",
+  "deduplication_period": "1 Hour 30 Minutes",
   "description": "An email with a redirected link has been detected.",
   "detection_modules": "Email",
   "detector_tags": "Malicious URLs",

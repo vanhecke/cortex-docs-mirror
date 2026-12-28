@@ -14,12 +14,18 @@
   "investigative_actions": "Check how long the user has been part of the organization. Check if the user is about to leave the company. Verify that the user is not part of a department that performs such activity as part of daily operations.",
   "name": "Possible Insider Threat Activity",
   "required_data": [
+    "Azure Audit Log",
+    "AzureAD",
     "AzureAD Audit Log",
     "Microsoft Graph Logs",
     "Office 365 Audit",
     "Okta",
+    "Okta Audit Log",
+    "Palo Alto Networks Firewall EAL Logs",
+    "Palo Alto Networks Firewall threat Logs",
     "Palo Alto Networks Global Protect",
     "Third-Party VPNs",
+    "Slack Audit Log",
     "XDR Agent",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],

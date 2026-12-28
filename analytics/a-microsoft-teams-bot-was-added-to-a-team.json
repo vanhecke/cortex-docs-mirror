@@ -18,5 +18,19 @@
   ],
   "severity": "Informational",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "A Microsoft Teams bot was added to a team with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Cloud Application Integration (T1671)"
+      ],
+      "description": "A user added a bot to a team in Microsoft Teams.",
+      "attackers_goals": "Attackers may leverage Teams bots to maintain persistent access to compromised Teams accounts.",
+      "investigative_actions": "Confirm that the bot was created by a certified and trusted entity. Evaluate the permissions requested by the bot to determine if they are excessive or unusual. Determine if it is within the user's role to add bots to teams. Follow further actions done by the account."
+    }
+  ]
 }

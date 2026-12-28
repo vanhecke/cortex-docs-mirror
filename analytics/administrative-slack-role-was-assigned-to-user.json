@@ -1,0 +1,55 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Persistence (TA0003)",
+    "Privilege Escalation (TA0004)"
+  ],
+  "attack_techniques": [
+    "Account Manipulation (T1098)",
+    "Account Manipulation: Additional Cloud Roles (T1098.003)"
+  ],
+  "attackers_goals": "Adversaries may assign administrative roles to compromised or attacker-controlled accounts to maintain persistent privileged access to the Slack organization.",
+  "deduplication_period": "1 Day",
+  "description": "An administrative Slack role was assigned to a user in the organization.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "Slack",
+  "investigative_actions": "Verify whether the role assignment was authorized and performed by a legitimate administrator. Review the actor's recent activity in Slack for other suspicious administrative actions. Check if the target user account was recently created or reactivated. Correlate with sign-in events to verify the identity of the user performing the action.",
+  "name": "Administrative Slack role was assigned to user",
+  "required_data": [
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Administrative Slack role was assigned to a non-admin user",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)",
+        "Privilege Escalation (TA0004)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation (T1098)",
+        "Account Manipulation: Additional Cloud Roles (T1098.003)"
+      ],
+      "description": "An administrative Slack role was assigned to a user in the organization.",
+      "attackers_goals": "Adversaries may assign administrative roles to compromised or attacker-controlled accounts to maintain persistent privileged access to the Slack organization.",
+      "investigative_actions": "Verify whether the role assignment was authorized and performed by a legitimate administrator. Review the actor's recent activity in Slack for other suspicious administrative actions. Check if the target user account was recently created or reactivated. Correlate with sign-in events to verify the identity of the user performing the action."
+    },
+    {
+      "name": "Administrative Slack role was assigned to user with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)",
+        "Privilege Escalation (TA0004)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation (T1098)",
+        "Account Manipulation: Additional Cloud Roles (T1098.003)"
+      ],
+      "description": "An administrative Slack role was assigned to a user in the organization.",
+      "attackers_goals": "Adversaries may assign administrative roles to compromised or attacker-controlled accounts to maintain persistent privileged access to the Slack organization.",
+      "investigative_actions": "Verify whether the role assignment was authorized and performed by a legitimate administrator. Review the actor's recent activity in Slack for other suspicious administrative actions. Check if the target user account was recently created or reactivated. Correlate with sign-in events to verify the identity of the user performing the action."
+    }
+  ]
+}

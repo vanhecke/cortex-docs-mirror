@@ -1,0 +1,49 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Execution (TA0002)"
+  ],
+  "attack_techniques": [
+    "User Execution: Malicious Image (T1204.003)"
+  ],
+  "attackers_goals": "Build an attacker-controlled container image for use in privilege escalation, execution, command-and-control, exfiltration, or lateral movement.",
+  "deduplication_period": "1 Day",
+  "description": "A GCP Cloud Build build was created. Attackers can abuse Cloud Build to build attacker-controlled container images used in privilege escalation, execution, C2, exfiltration, or lateral movement.",
+  "detection_modules": "Cloud",
+  "detector_tags": "",
+  "investigative_actions": "Check whether the identity is expected to run Cloud Build builds in this project. Review the build steps and target images, and check if a new or rare Artifact Registry was targeted. Check whether the built image was later used to deploy a Cloud Run service or other workload.",
+  "name": "GCP Cloud Build build creation",
+  "required_data": [
+    "Gcp Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "First GCP Cloud Build build created in this project",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution: Malicious Image (T1204.003)"
+      ],
+      "description": "A GCP Cloud Build build was created in a project that has not had any Cloud Build activity in the last 30 days.",
+      "attackers_goals": "Build an attacker-controlled container image for use in privilege escalation, execution, command-and-control, exfiltration, or lateral movement.",
+      "investigative_actions": "Check whether the identity is expected to run Cloud Build builds in this project. Review the build steps and target images, and check if a new or rare Artifact Registry was targeted. Check whether the built image was later used to deploy a Cloud Run service or other workload."
+    },
+    {
+      "name": "GCP Cloud Build build created by an unusual identity",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution: Malicious Image (T1204.003)"
+      ],
+      "description": "A GCP Cloud Build build was created by an identity that has not created any Cloud Build builds in the last 30 days.",
+      "attackers_goals": "Build an attacker-controlled container image for use in privilege escalation, execution, command-and-control, exfiltration, or lateral movement.",
+      "investigative_actions": "Check whether the identity is expected to run Cloud Build builds in this project. Review the build steps and target images, and check if a new or rare Artifact Registry was targeted. Check whether the built image was later used to deploy a Cloud Run service or other workload."
+    }
+  ]
+}

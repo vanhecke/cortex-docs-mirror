@@ -9,7 +9,7 @@
   "attackers_goals": "An attacker may delete files from a SaaS service to wipe data from the organization.",
   "deduplication_period": "1 Day",
   "description": "A user deleted a large amount of data in Google Drive. This behavior may indicate that the data is being wiped.",
-  "detection_modules": "Identity Threat Module",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
   "detector_tags": "Data Detection & Response, Google Workspace",
   "investigative_actions": "Investigate the source account and verify if it was compromised or performed an authorized activity. Review the files that were deleted to determine if they contain sensitive or critical data. Monitor the account for any further suspicious actions.",
   "name": "Massive files deletion in Google Drive",

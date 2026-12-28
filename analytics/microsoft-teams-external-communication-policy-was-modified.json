@@ -35,6 +35,21 @@
       "description": "Microsoft Teams external communication policy was modified.",
       "attackers_goals": "Attackers may modify the external communication policy to enable data exfiltration or to hide their activities.",
       "investigative_actions": "Determine if it is within the user's role to modify the policy. Verify whether the modification of the policy is both legitimate and necessary. Follow further communication with the external tenant or allowed tenants. Correlate the event with its sign-in event to get additional information on the identity performing the action using the session ID."
+    },
+    {
+      "name": "Microsoft Teams external communication policy was modified with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Exfiltration (TA0010)",
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Disable or Modify Tools (T1685)",
+        "Exfiltration Over Alternative Protocol (T1048)"
+      ],
+      "description": "Microsoft Teams external communication policy was modified.",
+      "attackers_goals": "Attackers may modify the external communication policy to enable data exfiltration or to hide their activities.",
+      "investigative_actions": "Determine if it is within the user's role to modify the policy. Verify whether the modification of the policy is both legitimate and necessary. Follow further communication with the external tenant or allowed tenants. Correlate the event with its sign-in event to get additional information on the identity performing the action using the session ID."
     }
   ]
 }

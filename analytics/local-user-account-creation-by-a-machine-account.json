@@ -10,11 +10,10 @@
   "deduplication_period": "1 Day",
   "description": "A machine account was observed creating a rare local user account.",
   "detection_modules": "Identity Analytics",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Check the machine that created the user account and verify its activity. Check if the machine account is supposed to create user accounts. Investigate whether the same account was created on different hosts as part of an installation process.",
   "name": "Local user account creation by a machine account",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

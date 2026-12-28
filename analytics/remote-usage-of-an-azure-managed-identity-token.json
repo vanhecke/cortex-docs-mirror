@@ -11,7 +11,7 @@
   "deduplication_period": "5 Days",
   "description": "An Azure Managed Identity token, which is attached to a compute service, was used externally of the cloud environment.",
   "detection_modules": "Cloud",
-  "detector_tags": "Cloud Serverless Function Credentials Theft Analytics",
+  "detector_tags": "Cloud Serverless Function Credentials Theft Analytics, Non-Human Identity Analytics",
   "investigative_actions": "Verify whether the Managed Identity should be used remotely. Check what API calls were executed by the Managed Identity. Check if the relevant compute service is compromised.",
   "name": "Remote usage of an Azure Managed Identity token",
   "required_data": [

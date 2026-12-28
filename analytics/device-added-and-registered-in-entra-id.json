@@ -1,0 +1,75 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Persistence (TA0003)"
+  ],
+  "attack_techniques": [
+    "Create Account: Cloud Account (T1136.003)"
+  ],
+  "attackers_goals": "Establish persistence in the tenant by registering an attacker-controlled device.",
+  "deduplication_period": "1 Day",
+  "description": "A device registration observed in Entra ID. The device might be registered by actors to establish persistence or access resources protected by device-based policies.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "",
+  "investigative_actions": "Verify whether the added and registered device is expected. Verify whether the identity should be adding and registering devices in Azure Active Directory.",
+  "name": "Device Added and Registered in Entra ID",
+  "required_data": [
+    "Azure Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Device Matching a Known Phishing Kit Pattern Added and Registered in Entra ID",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Create Account: Cloud Account (T1136.003)"
+      ],
+      "description": "A device matching a registration pattern associated with a phishing-as-a-service kit was added and registered in Entra ID, possibly to persist with a stolen token.",
+      "attackers_goals": "Establish persistence in the tenant by registering an attacker-controlled device.",
+      "investigative_actions": "Verify whether the added and registered device is expected. Verify whether the identity should be adding and registering devices in Azure Active Directory."
+    },
+    {
+      "name": "Device with RoadTools Default Name Added and Registered in Entra ID",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Create Account: Cloud Account (T1136.003)"
+      ],
+      "description": "A device with a name matching a pattern commonly used by attack tools was added and registered in Entra ID. The device display name resembles an auto-generated naming convention that deviates from the standard Windows default.",
+      "attackers_goals": "Establish persistence in the tenant by registering an attacker-controlled device.",
+      "investigative_actions": "Verify whether the added and registered device is expected. Verify whether the identity should be adding and registering devices in Azure Active Directory."
+    },
+    {
+      "name": "Device with New OS Version Added and Registered in Entra ID from a New Datacenter ASN",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Create Account: Cloud Account (T1136.003)"
+      ],
+      "description": "A device was added and registered in Entra ID with an OS version and from an ASN never seen in device registrations in the organization, using a datacenter IP address.",
+      "attackers_goals": "Establish persistence in the tenant by registering an attacker-controlled device.",
+      "investigative_actions": "Verify whether the added and registered device is expected. Verify whether the identity should be adding and registering devices in Azure Active Directory."
+    },
+    {
+      "name": "Device Added and Registered in Entra ID from a New ASN via a Remote Desktop Tunnel IP",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Create Account: Cloud Account (T1136.003)"
+      ],
+      "description": "A device was added and registered in Entra ID from an IP address associated with remote desktop tunneling, using an ASN never seen in device registrations in the organization.",
+      "attackers_goals": "Establish persistence in the tenant by registering an attacker-controlled device.",
+      "investigative_actions": "Verify whether the added and registered device is expected. Verify whether the identity should be adding and registering devices in Azure Active Directory."
+    }
+  ]
+}

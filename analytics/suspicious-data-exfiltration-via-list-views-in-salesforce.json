@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Collection (TA0009)"
+  ],
+  "attack_techniques": [
+    "Data from Information Repositories: Customer Relationship Management Software (T1213.004)"
+  ],
+  "attackers_goals": "Adversaries may leverage the Salesforce ListView API to systematically scrape data from views. By programmatically iterating over multiple list views, an attacker can extract large volumes of customer data, financial records, and other business-critical information.",
+  "deduplication_period": "1 Day",
+  "description": "A user exfiltrated data from Salesforce list views using API.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "Salesforce",
+  "investigative_actions": "Identify the user who accessed the list views via API and verify if this is part of their normal workflow. Analyze the specific list views that were accessed and the data entities they contain. Review the volume of data accessed and check if that data should be accessed by the identity running the API calls. Validate the source IP address and check for any anomalous login activity. Check if the user normally uses the API to access Salesforce data.",
+  "name": "Suspicious data exfiltration via list views in Salesforce",
+  "required_data": [
+    "Salesforce"
+  ],
+  "severity": "Informational",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Suspicious data exfiltration via list views in Salesforce with risky characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Information Repositories: Customer Relationship Management Software (T1213.004)"
+      ],
+      "description": "A user exfiltrated data from Salesforce list views using API. The operation was done with risky characteristics.",
+      "attackers_goals": "Adversaries may leverage the Salesforce ListView API to systematically scrape data from views. By programmatically iterating over multiple list views, an attacker can extract large volumes of customer data, financial records, and other business-critical information.",
+      "investigative_actions": "Identify the user who accessed the list views via API and verify if this is part of their normal workflow. Analyze the specific list views that were accessed and the data entities they contain. Review the volume of data accessed and check if that data should be accessed by the identity running the API calls. Validate the source IP address and check for any anomalous login activity. Check if the user normally uses the API to access Salesforce data."
+    }
+  ]
+}

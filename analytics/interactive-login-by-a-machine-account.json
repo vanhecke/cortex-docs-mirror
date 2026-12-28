@@ -10,7 +10,7 @@
   "deduplication_period": "1 Day",
   "description": "A machine account performed an interactive or remote interactive login.",
   "detection_modules": "Identity Analytics",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "See whether the login was successful. Check whether the account has done any administrative actions it should not usually do. Look for more logins and authentications by the account throughout the network.",
   "name": "Interactive login by a machine account",
   "required_data": [

@@ -11,7 +11,7 @@
   "deduplication_period": "5 Days",
   "description": "A cloud identity had updated its permissions.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Verify which permissions were granted to the identity.",
   "name": "A cloud identity had escalated its permissions",
   "required_data": [

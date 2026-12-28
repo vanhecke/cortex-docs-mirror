@@ -1,0 +1,75 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Collection (TA0009)"
+  ],
+  "attack_techniques": [
+    "Data from Cloud Storage (T1530)"
+  ],
+  "attackers_goals": "An attacker may access many files in a SaaS service to exfiltrate sensitive data.",
+  "deduplication_period": "1 Day",
+  "description": "A user accessed a large amount of files in Microsoft SharePoint or OneDrive. This behavior may indicate that the data is being exfiltrated.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "Data Detection & Response",
+  "investigative_actions": "Check for signs of account compromise, such as abnormal login activity or unusual behavior. Review the files that were accessed to determine if they contain sensitive data. Verify if the user account that accessed the files is authorized to access them. Analyze the file types that were accessed. Monitor the account activity for further suspicious actions.",
+  "name": "Massive files access in Microsoft SharePoint or OneDrive",
+  "required_data": [
+    "Office 365 Audit"
+  ],
+  "severity": "Informational",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Massive files access in Microsoft SharePoint or OneDrive from a common user-agent",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Cloud Storage (T1530)"
+      ],
+      "description": "A user accessed a large amount of files in Microsoft SharePoint or OneDrive. This behavior may indicate that the data is being exfiltrated.",
+      "attackers_goals": "An attacker may access many files in a SaaS service to exfiltrate sensitive data.",
+      "investigative_actions": "Check for signs of account compromise, such as abnormal login activity or unusual behavior. Review the files that were accessed to determine if they contain sensitive data. Verify if the user account that accessed the files is authorized to access them. Analyze the file types that were accessed. Monitor the account activity for further suspicious actions."
+    },
+    {
+      "name": "Suspicious massive files access in Microsoft SharePoint or OneDrive",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Cloud Storage (T1530)"
+      ],
+      "description": "A user accessed a large amount of files in Microsoft SharePoint or OneDrive. This behavior may indicate that the data is being exfiltrated.",
+      "attackers_goals": "An attacker may access many files in a SaaS service to exfiltrate sensitive data.",
+      "investigative_actions": "Check for signs of account compromise, such as abnormal login activity or unusual behavior. Review the files that were accessed to determine if they contain sensitive data. Verify if the user account that accessed the files is authorized to access them. Analyze the file types that were accessed. Monitor the account activity for further suspicious actions."
+    },
+    {
+      "name": "Massive files access with suspicious characteristics in Microsoft SharePoint or OneDrive",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Cloud Storage (T1530)"
+      ],
+      "description": "A user accessed a large amount of files in Microsoft SharePoint or OneDrive. This behavior may indicate that the data is being exfiltrated.",
+      "attackers_goals": "An attacker may access many files in a SaaS service to exfiltrate sensitive data.",
+      "investigative_actions": "Check for signs of account compromise, such as abnormal login activity or unusual behavior. Review the files that were accessed to determine if they contain sensitive data. Verify if the user account that accessed the files is authorized to access them. Analyze the file types that were accessed. Monitor the account activity for further suspicious actions."
+    },
+    {
+      "name": "Abnormal Massive files access in Microsoft SharePoint or OneDrive",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Cloud Storage (T1530)"
+      ],
+      "description": "A user accessed a large amount of files in Microsoft SharePoint or OneDrive. This behavior may indicate that the data is being exfiltrated.",
+      "attackers_goals": "An attacker may access many files in a SaaS service to exfiltrate sensitive data.",
+      "investigative_actions": "Check for signs of account compromise, such as abnormal login activity or unusual behavior. Review the files that were accessed to determine if they contain sensitive data. Verify if the user account that accessed the files is authorized to access them. Analyze the file types that were accessed. Monitor the account activity for further suspicious actions."
+    }
+  ]
+}

@@ -12,7 +12,7 @@
   "deduplication_period": "1 Day",
   "description": "A Google Workspace user authorized a new application with sensitive or restricted scopes.",
   "detection_modules": "Identity Threat Module, SaaS Threat Detection, Email",
-  "detector_tags": "Google Workspace",
+  "detector_tags": "Google Workspace, Non-Human Identity Analytics",
   "investigative_actions": "Review the application's reputation and the scopes it requested. Verify if the user intended to authorize this application. Follow the application's activity and consider revoking the application access.",
   "name": "Suspicious OAuth application was authorized in Google Workspace",
   "required_data": [

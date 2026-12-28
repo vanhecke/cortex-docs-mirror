@@ -18,5 +18,19 @@
   ],
   "severity": "Medium",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Uncommon jsp file write by a Java process by an AI agent",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Server Software Component: Web Shell (T1505.003)"
+      ],
+      "description": "An uncommon jsp file was written by a Java process.",
+      "attackers_goals": "Persistence on the host.",
+      "investigative_actions": "Check if the file was added during regular java process actions. Check if the jsp file contains malicious content."
+    }
+  ]
 }

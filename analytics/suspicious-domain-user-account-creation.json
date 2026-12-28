@@ -14,7 +14,6 @@
   "investigative_actions": "Check the user who created the account and verify its activity.",
   "name": "Suspicious domain user account creation",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

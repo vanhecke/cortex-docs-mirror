@@ -1,0 +1,38 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)"
+  ],
+  "attack_techniques": [
+    "Valid Accounts: Cloud Accounts (T1078.004)"
+  ],
+  "attackers_goals": "Use an account that was possibly compromised in the past to gain access to the network.",
+  "deduplication_period": "1 Day",
+  "description": "A disabled user attempted to authenticate to a SaaS application.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "",
+  "investigative_actions": "Confirm that the activity is benign (e.g. the user returned from a long leave of absence). Check whether you have issues with your Cloud Identity Engine failing to sync data from Active Directory.",
+  "name": "A disabled user attempted to authenticate to a SaaS application",
+  "required_data": [
+    "OpenAI Audit",
+    "Salesforce",
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "A disabled user attempted to authenticate to a SaaS application via a suspicious IP",
+      "severity": "Low",
+      "attack_tactics": [
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Valid Accounts: Cloud Accounts (T1078.004)"
+      ],
+      "description": "A disabled user attempted to authenticate to a SaaS application.",
+      "attackers_goals": "Use an account that was possibly compromised in the past to gain access to the network.",
+      "investigative_actions": "Confirm that the activity is benign (e.g. the user returned from a long leave of absence). Check whether you have issues with your Cloud Identity Engine failing to sync data from Active Directory."
+    }
+  ]
+}

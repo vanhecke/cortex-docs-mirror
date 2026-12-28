@@ -10,7 +10,7 @@
   "deduplication_period": "5 Days",
   "description": "Unusual access was detected to a Microsoft 365 storage service.",
   "detection_modules": "Cloud",
-  "detector_tags": "Microsoft Graph Activity Logs",
+  "detector_tags": "Microsoft Graph Activity Logs, Non-Human Identity Analytics",
   "investigative_actions": "Determine which items were accessed. Identify whether they contained any sensitive information. Check for signs of a compromised identity, such as abnormal login activity or unusual behavior. Verify if the identity is authorized to access these drives. Monitor the identity for any further suspicious actions.",
   "name": "Unusual access to Microsoft 365 storage services",
   "required_data": [

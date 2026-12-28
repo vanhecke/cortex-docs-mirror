@@ -12,7 +12,7 @@
   "detection_modules": "Email",
   "detector_tags": "Employee Impersonation, Spear Phishing",
   "investigative_actions": "Check the email address for any unusual spellings, missing letters, or unknown domains. Examine the sender's IP address and reputation. Verify whether the sender's IP address has appeared in different log sources before, and if it is recognizable. If the message contains attachments or links, scrutinize them for any suspicious indications. Monitor further actions taken, such as file downloads or access to potentially malicious links.",
-  "name": "External email display name impersonation of internal personnel",
+  "name": "AI-powered detection of an external email impersonating internal personnel",
   "required_data": [
     "Microsoft 365 Emails"
   ],
@@ -20,7 +20,7 @@
   "test_period": "N/A (single event)",
   "variations": [
     {
-      "name": "External email display name impersonation of internal personnel, using a public provider",
+      "name": "AI-powered detection of an external email impersonating internal personnel, using a public provider",
       "severity": "Informational",
       "attack_tactics": [
         "Stealth (TA0005)"

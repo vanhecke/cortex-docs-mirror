@@ -18,5 +18,19 @@
   ],
   "severity": "High",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Mimikatz command-line arguments by an AI agent",
+      "severity": "High",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "OS Credential Dumping (T1003)"
+      ],
+      "description": "These command-line arguments are often used by Mimikatz to dump and harvest credentials.",
+      "attackers_goals": "An attacker is attempting to use Mimikatz, a known credential theft tool, to dump and harvest credentials.",
+      "investigative_actions": "Investigate the executed process to verify if it is malicious. Investigate the command line purpose."
+    }
+  ]
 }

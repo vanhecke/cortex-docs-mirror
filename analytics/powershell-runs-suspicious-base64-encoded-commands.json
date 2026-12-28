@@ -44,6 +44,19 @@
       "description": "Running PowerShell with a base64-encoded payload in the command line is often used by attackers to evade detection.",
       "attackers_goals": "Run code to perform actions or download other malicious programs.",
       "investigative_actions": "Check if the initiator process is malicious. Check for other operations by the PowerShell instance."
+    },
+    {
+      "name": "PowerShell runs suspicious base64-encoded commands by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Command and Scripting Interpreter: PowerShell (T1059.001)"
+      ],
+      "description": "Running PowerShell with a base64-encoded payload in the command line is often used by attackers to evade detection.",
+      "attackers_goals": "Run code to perform actions or download other malicious programs.",
+      "investigative_actions": "Check if the initiator process is malicious. Check for other operations by the PowerShell instance."
     }
   ]
 }

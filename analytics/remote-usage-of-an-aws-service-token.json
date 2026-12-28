@@ -15,7 +15,7 @@
   "deduplication_period": "5 Days",
   "description": "An AWS service token was used externally of the cloud environment.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Check what actions were executed using the access-key. Check if the IAM role was assumed by a different identity.",
   "name": "Remote usage of an AWS service token",
   "required_data": [

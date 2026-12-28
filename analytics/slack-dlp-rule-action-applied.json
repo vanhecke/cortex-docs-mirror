@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Exfiltration (TA0010)"
+  ],
+  "attack_techniques": [
+    "Exfiltration Over Web Service (T1567)"
+  ],
+  "attackers_goals": "Adversaries or malicious insiders may attempt to exfiltrate sensitive data through Slack channels, triggering DLP rules designed to detect and prevent unauthorized data sharing.",
+  "deduplication_period": "1 Day",
+  "description": "A Slack DLP rule action was triggered on a user's message.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "Slack",
+  "investigative_actions": "Review the content that triggered the DLP rule to determine if sensitive data was being shared. Check the DLP action type to understand the enforcement action taken (e.g., alert only, block, tombstone). Investigate the channel where the DLP rule was triggered to assess the scope of potential data exposure. Review the user's recent activity in Slack for other DLP violations or suspicious behavior. Correlate with sign-in events to verify the identity of the user who triggered the DLP rule.",
+  "name": "Slack DLP rule action applied",
+  "required_data": [
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Slack DLP rule action applied with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Exfiltration (TA0010)"
+      ],
+      "attack_techniques": [
+        "Exfiltration Over Web Service (T1567)"
+      ],
+      "description": "A Slack DLP rule action was triggered on a user's message.",
+      "attackers_goals": "Adversaries or malicious insiders may attempt to exfiltrate sensitive data through Slack channels, triggering DLP rules designed to detect and prevent unauthorized data sharing.",
+      "investigative_actions": "Review the content that triggered the DLP rule to determine if sensitive data was being shared. Check the DLP action type to understand the enforcement action taken (e.g., alert only, block, tombstone). Investigate the channel where the DLP rule was triggered to assess the scope of potential data exposure. Review the user's recent activity in Slack for other DLP violations or suspicious behavior. Correlate with sign-in events to verify the identity of the user who triggered the DLP rule."
+    }
+  ]
+}

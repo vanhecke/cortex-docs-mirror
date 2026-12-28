@@ -12,11 +12,10 @@
   "deduplication_period": "1 Day",
   "description": "Service principal names were cleared from a machine account.",
   "detection_modules": "Identity Analytics",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Follow actions performed by the user. Look for associated sAMAccountName rename events.",
   "name": "SPNs cleared from a machine account",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Low",

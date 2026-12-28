@@ -1,0 +1,38 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Defense Impairment (TA0112)"
+  ],
+  "attack_techniques": [
+    "Modify Authentication Process (T1556)",
+    "Modify Authentication Process: Multi-Factor Authentication (T1556.006)"
+  ],
+  "attackers_goals": "Adversaries may modify authentication process settings to weaken or disable multi-factor authentication controls, enabling unauthorized access to organizational resources.",
+  "deduplication_period": "1 Day",
+  "description": "MFA requirement was disabled for email and password authentications in Slack, weakening the security posture of the organization.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "Slack",
+  "investigative_actions": "Verify whether the MFA disablement was authorized and performed by a legitimate administrator. Determine if additional authentication policies were modified around the same time. Assess the impact of disabling MFA on the organization's security posture. Review the user's recent activity in Slack for other suspicious administrative actions. Correlate with sign-in events to verify the identity of the user performing the action.",
+  "name": "MFA requirement in Slack was disabled",
+  "required_data": [
+    "Slack Audit Log"
+  ],
+  "severity": "Low",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "MFA requirement in Slack was disabled with suspicious characteristics",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Modify Authentication Process (T1556)",
+        "Modify Authentication Process: Multi-Factor Authentication (T1556.006)"
+      ],
+      "description": "MFA requirement was disabled for email and password authentications in Slack by a suspicious identity, weakening the security posture of the organization.",
+      "attackers_goals": "Adversaries may modify authentication process settings to weaken or disable multi-factor authentication controls, enabling unauthorized access to organizational resources.",
+      "investigative_actions": "Verify whether the MFA disablement was authorized and performed by a legitimate administrator. Determine if additional authentication policies were modified around the same time. Assess the impact of disabling MFA on the organization's security posture. Review the user's recent activity in Slack for other suspicious administrative actions. Correlate with sign-in events to verify the identity of the user performing the action."
+    }
+  ]
+}

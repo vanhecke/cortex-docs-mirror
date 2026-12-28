@@ -10,7 +10,7 @@
   "deduplication_period": "5 Days",
   "description": "An identity delegated permissions to access a certain resource or application.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Check the user access logs for any suspicious activity.* Review the permissions granted and the scope of the permissions.",
   "name": "Azure permission delegation granted",
   "required_data": [

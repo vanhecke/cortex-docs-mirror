@@ -18,5 +18,19 @@
   ],
   "severity": "Medium",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Suspicious disablement of the Windows Firewall using PowerShell commands by an AI agent",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Disable or Modify System Firewall (T1686)"
+      ],
+      "description": "The Windows Firewall has been disabled using PowerShell. Malware may turn it off to exfiltrate data and communicate with C2 servers.",
+      "attackers_goals": "An attacker may turn the firewall off to exfiltrate data and communicate with C2 servers.",
+      "investigative_actions": "Check Windows event logs to see the PowerShell command or script that was executed. Check whether the PowerShell command is benign or normal for the host and/or user performing it. Investigate the endpoint to determine if it's a legitimate process that disabled the firewall."
+    }
+  ]
 }

@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Defense Impairment (TA0112)"
+  ],
+  "attack_techniques": [
+    "Disable or Modify Tools (T1685)"
+  ],
+  "attackers_goals": "Adversaries may disable or modify DLP rules to impair defensive mechanisms, allowing exfiltration of sensitive data without triggering security controls.",
+  "deduplication_period": "1 Day",
+  "description": "A Data Loss Prevention (DLP) rule was deactivated in Slack.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "Slack",
+  "investigative_actions": "Verify whether the DLP rule deactivation was authorized and performed for a business purpose. Review the user's recent activity in Slack for other suspicious administrative actions. Check if other DLP rules were also modified or deactivated around the same time. Investigate whether any sensitive data was shared after the DLP rule was removed. Correlate with sign-in events to verify the identity of the user performing the action.",
+  "name": "Slack DLP rule was deactivated",
+  "required_data": [
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Slack DLP rule was deactivated with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Defense Impairment (TA0112)"
+      ],
+      "attack_techniques": [
+        "Disable or Modify Tools (T1685)"
+      ],
+      "description": "A Data Loss Prevention (DLP) rule was deactivated in Slack.",
+      "attackers_goals": "Adversaries may disable or modify DLP rules to impair defensive mechanisms, allowing exfiltration of sensitive data without triggering security controls.",
+      "investigative_actions": "Verify whether the DLP rule deactivation was authorized and performed for a business purpose. Review the user's recent activity in Slack for other suspicious administrative actions. Check if other DLP rules were also modified or deactivated around the same time. Investigate whether any sensitive data was shared after the DLP rule was removed. Correlate with sign-in events to verify the identity of the user performing the action."
+    }
+  ]
+}

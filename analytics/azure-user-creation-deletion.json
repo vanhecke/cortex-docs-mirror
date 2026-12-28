@@ -11,7 +11,7 @@
   "deduplication_period": "5 Days",
   "description": "A user in Azure was created or deleted.",
   "detection_modules": "Cloud",
-  "detector_tags": "Microsoft Graph Activity Logs",
+  "detector_tags": "Microsoft Graph Activity Logs, Non-Human Identity Analytics",
   "investigative_actions": "Look for any unusual behavior originated from the suspected identity, and check if they're compromised.",
   "name": "Azure user creation/deletion",
   "required_data": [

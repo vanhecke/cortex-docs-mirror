@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Initial Access (TA0001)"
+  ],
+  "attack_techniques": [
+    "Valid Accounts: Cloud Accounts (T1078.004)"
+  ],
+  "attackers_goals": "Adversaries may trigger anomaly events in SaaS applications by performing actions that deviate from the compromised user's established behavior patterns, such as accessing the service from an unusual location, user agent, or IP address.",
+  "deduplication_period": "1 Day",
+  "description": "The application raised an anomaly event for a user. The application has built-in behavioral anomaly detection capabilities that flag unusual user activity or other anomalous patterns.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "Slack",
+  "investigative_actions": "Review the anomaly details to understand what triggered the detection. Correlate with sign-in events to verify the identity of the user. Check for other suspicious activities from the same user around the same time.",
+  "name": "Anomaly event was raised in Slack",
+  "required_data": [
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Anomaly event was raised in Slack with suspicious characteristics",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Initial Access (TA0001)"
+      ],
+      "attack_techniques": [
+        "Valid Accounts: Cloud Accounts (T1078.004)"
+      ],
+      "description": "The application raised an anomaly event for a user. The application has built-in behavioral anomaly detection capabilities that flag unusual user activity or other anomalous patterns.",
+      "attackers_goals": "Adversaries may trigger anomaly events in SaaS applications by performing actions that deviate from the compromised user's established behavior patterns, such as accessing the service from an unusual location, user agent, or IP address.",
+      "investigative_actions": "Review the anomaly details to understand what triggered the detection. Correlate with sign-in events to verify the identity of the user. Check for other suspicious activities from the same user around the same time."
+    }
+  ]
+}

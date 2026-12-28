@@ -16,7 +16,6 @@
   "investigative_actions": "Check the user who added the account to the group and verify its activity.",
   "name": "Member added to a Windows local security group",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

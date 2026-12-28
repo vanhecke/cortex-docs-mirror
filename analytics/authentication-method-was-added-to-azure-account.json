@@ -10,7 +10,7 @@
   "deduplication_period": "5 Days",
   "description": "A new authentication method was added to an Azure AD user.",
   "detection_modules": "Cloud",
-  "detector_tags": "Microsoft Graph Activity Logs",
+  "detector_tags": "Microsoft Graph Activity Logs, Non-Human Identity Analytics",
   "investigative_actions": "Review recent authentication attempts and access logs to detect any unauthorized activities or potential misuse of the newly added authentication method. Look for any unusual behavior originated from the suspected identity, and check if they're compromised.",
   "name": "Authentication method was added to Azure account",
   "required_data": [

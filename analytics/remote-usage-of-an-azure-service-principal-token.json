@@ -11,7 +11,7 @@
   "deduplication_period": "5 Days",
   "description": "An Azure Service Principal token was used externally of the cloud environment.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Verify whether the service principal should be used remotely. Check what API calls were executed by the service principal. Determine whether the service principal is compromised.",
   "name": "Remote usage of an Azure Service Principal token",
   "required_data": [

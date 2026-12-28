@@ -10,7 +10,7 @@
   "deduplication_period": "1 Day",
   "description": "A Kerberos TGT for machine account has been used and does not match the hostname.",
   "detection_modules": "",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Check the source host for possible credential dumping. Check the delegated account credentials and if it has high privileges. Check the ticket destination to verify whether it is a sensitive asset.",
   "name": "Possible compromised machine account",
   "required_data": [

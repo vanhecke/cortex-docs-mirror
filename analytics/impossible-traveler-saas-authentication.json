@@ -1,0 +1,72 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Credential Access (TA0006)",
+    "Resource Development (TA0042)"
+  ],
+  "attack_techniques": [
+    "Compromise Accounts: Cloud Accounts (T1586.003)",
+    "Brute Force: Password Guessing (T1110.001)"
+  ],
+  "attackers_goals": "Gain user-account credentials.",
+  "deduplication_period": "1 Day",
+  "description": "User connected from several remote countries, at least one of which is not commonly used in the organization, within a short period of time. This may indicate the account is compromised.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "",
+  "investigative_actions": "Check if the user routed their traffic via a VPN, or shared their credentials with a remote employee.",
+  "name": "Impossible traveler - SaaS authentication",
+  "required_data": [
+    "OpenAI Audit",
+    "Salesforce",
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "6 Hours",
+  "variations": [
+    {
+      "name": "Impossible traveler - SaaS authentication with at least one IP tagged as a suspicious IP",
+      "severity": "Low",
+      "attack_tactics": [
+        "Credential Access (TA0006)",
+        "Resource Development (TA0042)"
+      ],
+      "attack_techniques": [
+        "Compromise Accounts: Cloud Accounts (T1586.003)",
+        "Brute Force: Password Guessing (T1110.001)"
+      ],
+      "description": "User connected from several remote countries, at least one of which is not commonly used in the organization, within a short period of time. This may indicate the account is compromised.",
+      "attackers_goals": "Gain user-account credentials.",
+      "investigative_actions": "Check if the user routed their traffic via a VPN, or shared their credentials with a remote employee."
+    },
+    {
+      "name": "Possible Impossible traveler in SaaS application",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Credential Access (TA0006)",
+        "Resource Development (TA0042)"
+      ],
+      "attack_techniques": [
+        "Compromise Accounts: Cloud Accounts (T1586.003)",
+        "Brute Force: Password Guessing (T1110.001)"
+      ],
+      "description": "User connected from several remote countries, at least one of which is not commonly used in the organization, within a short period of time. This may indicate the account is compromised.",
+      "attackers_goals": "Gain user-account credentials.",
+      "investigative_actions": "Check if the user routed their traffic via a VPN, or shared their credentials with a remote employee."
+    },
+    {
+      "name": "Native authentication impossible traveler from a VPN or proxy",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Credential Access (TA0006)",
+        "Resource Development (TA0042)"
+      ],
+      "attack_techniques": [
+        "Compromise Accounts: Cloud Accounts (T1586.003)",
+        "Brute Force: Password Guessing (T1110.001)"
+      ],
+      "description": "User connected from several remote countries, at least one of which is not commonly used in the organization, within a short period of time. This may indicate the account is compromised.",
+      "attackers_goals": "Gain user-account credentials.",
+      "investigative_actions": "Check if the user routed their traffic via a VPN, or shared their credentials with a remote employee."
+    }
+  ]
+}

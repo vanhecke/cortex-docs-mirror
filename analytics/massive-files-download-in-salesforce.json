@@ -1,0 +1,36 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Collection (TA0009)"
+  ],
+  "attack_techniques": [
+    "Data from Cloud Storage (T1530)"
+  ],
+  "attackers_goals": "An attacker may download files from a SaaS service to exfiltrate sensitive data.",
+  "deduplication_period": "1 Day",
+  "description": "A user downloaded a large amount of data in Salesforce. This behavior may indicate that the data is being exfiltrated.",
+  "detection_modules": "Identity Threat Module, SaaS Threat Detection",
+  "detector_tags": "Data Detection & Response, Salesforce",
+  "investigative_actions": "Check for signs of account compromise, such as abnormal login activity or unusual behavior. Review the files that were downloaded to determine if they contain sensitive data. Verify if the user account that downloaded the files is authorized to access them. Analyze the file types that were downloaded. Monitor the account for any further suspicious actions.",
+  "name": "Massive files download in Salesforce",
+  "required_data": [
+    "Salesforce"
+  ],
+  "severity": "Informational",
+  "test_period": "1 Hour",
+  "variations": [
+    {
+      "name": "Massive files download in Salesforce with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Collection (TA0009)"
+      ],
+      "attack_techniques": [
+        "Data from Cloud Storage (T1530)"
+      ],
+      "description": "A suspicious user downloaded a large amount of data in Salesforce. This behavior may indicate that the data is being exfiltrated.",
+      "attackers_goals": "An attacker may download files from a SaaS service to exfiltrate sensitive data.",
+      "investigative_actions": "Check for signs of account compromise, such as abnormal login activity or unusual behavior. Review the files that were downloaded to determine if they contain sensitive data. Verify if the user account that downloaded the files is authorized to access them. Analyze the file types that were downloaded. Monitor the account for any further suspicious actions."
+    }
+  ]
+}

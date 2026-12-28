@@ -10,7 +10,7 @@
   "deduplication_period": "5 Days",
   "description": "An Azure application had interacted with an unusual resource using the Microsoft Graph API.",
   "detection_modules": "Cloud",
-  "detector_tags": "Microsoft Graph Activity Logs",
+  "detector_tags": "Microsoft Graph Activity Logs, Non-Human Identity Analytics",
   "investigative_actions": "Verify whether the application is intended to use the resource in question. Investigate any unusual activity originating from the application.",
   "name": "Unusual resource access by Azure application",
   "required_data": [

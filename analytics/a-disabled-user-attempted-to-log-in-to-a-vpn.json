@@ -11,7 +11,7 @@
   "description": "A disabled user attempted to log in suspiciously to a VPN.",
   "detection_modules": "Identity Analytics",
   "detector_tags": "",
-  "investigative_actions": "See whether the service authentication was successful. Confirm that the activity is benign (e.g. a contractor user). Check whether you have issues with your Cloud Identity Engine failing to sync data from Active Directory.",
+  "investigative_actions": "See whether the service authentication was successful. Confirm that the activity is benign (e.g. a contractor user). Check whether you have issues with your Cloud Identity Engine failing to sync data from the identity provider.",
   "name": "A disabled user attempted to log in to a VPN",
   "required_data": [
     "Palo Alto Networks Global Protect",
@@ -31,7 +31,7 @@
       ],
       "description": "A disabled user attempted to log in suspiciously to a VPN.",
       "attackers_goals": "Use an account that was possibly compromised in the past to gain access to the network.",
-      "investigative_actions": "See whether the service authentication was successful. Confirm that the activity is benign (e.g. a contractor user). Check whether you have issues with your Cloud Identity Engine failing to sync data from Active Directory."
+      "investigative_actions": "See whether the service authentication was successful. Confirm that the activity is benign (e.g. a contractor user). Check whether you have issues with your Cloud Identity Engine failing to sync data from the identity provider."
     }
   ]
 }

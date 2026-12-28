@@ -19,5 +19,52 @@
   ],
   "severity": "Low",
   "test_period": "3 Hours",
-  "variations": []
+  "variations": [
+    {
+      "name": "Multiple MITRE tactic alerts and offensive framework markers under a server",
+      "severity": "High",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Exploit Public-Facing Application (T1190)",
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "Multiple alerts of different MITRE tactics were seen on the same host under a web, application or database server causality, and the command lines show markers of an agentic offensive framework.",
+      "attackers_goals": "Execute multiple covert actions to circumvent detection.",
+      "investigative_actions": "Investigate the causality of all the linked alerts. It is visible in the bottom of the causality page. Assess whether it looks like a threat actor executing multiple tactics."
+    },
+    {
+      "name": "Multiple alerts of different MITRE tactics under a server process",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Initial Access (TA0001)",
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "Exploit Public-Facing Application (T1190)",
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "Multiple alerts of different MITRE tactics were seen on the same host under a web, application or database server causality, and at least one alert is on a process other than the normal server compilation and helper processes.",
+      "attackers_goals": "Execute multiple covert actions to circumvent detection.",
+      "investigative_actions": "Investigate the causality of all the linked alerts. It is visible in the bottom of the causality page. Assess whether it looks like a threat actor executing multiple tactics."
+    },
+    {
+      "name": "Multiple uncommon alerts of different MITRE tactics were seen",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Execution (TA0002)"
+      ],
+      "attack_techniques": [
+        "User Execution (T1204)",
+        "Native API (T1106)"
+      ],
+      "description": "Several uncommon alerts of different MITRE tactics were seen on the same host under the same causality, and the causality process is not a common trusted application.",
+      "attackers_goals": "Execute multiple covert actions to circumvent detection.",
+      "investigative_actions": "Investigate the causality of all the linked alerts. It is visible in the bottom of the causality page. Assess whether it looks like a threat actor executing multiple tactics."
+    }
+  ]
 }

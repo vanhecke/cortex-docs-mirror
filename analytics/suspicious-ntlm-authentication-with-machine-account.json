@@ -10,7 +10,7 @@
   "deduplication_period": "1 Day",
   "description": "A suspicious NTLM authentication attempt was made by a machine account.",
   "detection_modules": "Identity Analytics",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Identify the source and target users and hosts involved in the NTLM authentication attempt. Monitor the users associated with the authentication for any further suspicious activities or unauthorized actions. Look for earlier connections to the source which may cause it to initiate the session. Investigate the root cause of the behavior and determine if it can be mitigated or blocked in the future.",
   "name": "Suspicious NTLM authentication with machine account",
   "required_data": [

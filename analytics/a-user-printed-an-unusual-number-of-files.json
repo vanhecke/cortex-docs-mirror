@@ -14,7 +14,6 @@
   "investigative_actions": "Check for any other suspicious activity related to the host and the user involved in the alert.",
   "name": "A user printed an unusual number of files",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

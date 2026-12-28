@@ -10,7 +10,7 @@
   "deduplication_period": "5 Days",
   "description": "A folder was created in OneDrive using Microsoft Graph API.",
   "detection_modules": "Cloud",
-  "detector_tags": "Microsoft Graph Activity Logs",
+  "detector_tags": "Microsoft Graph Activity Logs, Non-Human Identity Analytics",
   "investigative_actions": "Look for any unusual behavior originated from the suspected identity, and check if they're compromised.",
   "name": "OneDrive folder creation",
   "required_data": [

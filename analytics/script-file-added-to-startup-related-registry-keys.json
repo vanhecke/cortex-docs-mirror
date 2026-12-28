@@ -18,5 +18,19 @@
   ],
   "severity": "Medium",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "Script file added to startup-related Registry keys by an AI agent",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Boot or Logon Autostart Execution (T1547)"
+      ],
+      "description": "An attacker may add a script file to the Registry \"Run Keys\" or the \"Winlogon\\Userinit\" key to cause it to be executed as the user logs in.",
+      "attackers_goals": "Gain persistence using the legitimate Windows registry run key mechanism, which executes commands on user login or computer boot.",
+      "investigative_actions": "Verify if the registered script is malicious. Check if the installed software is a malicious binary or script."
+    }
+  ]
 }

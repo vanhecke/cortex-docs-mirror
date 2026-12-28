@@ -11,7 +11,7 @@
   "deduplication_period": "5 Days",
   "description": "A Service Principal was created in Azure. This could indicate a malicious actor attempting to gain access to a resource.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Check the Service Principal to ensure it has the correct access rights.* Review the Azure Activity Log to determine the source of the Service Principal creation.",
   "name": "A Service Principal was created in Azure",
   "required_data": [

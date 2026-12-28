@@ -13,7 +13,7 @@
   "deduplication_period": "5 Days",
   "description": "An AWS identity performed an unusual high number of failed assume role attempts.",
   "detection_modules": "Cloud",
-  "detector_tags": "",
+  "detector_tags": "Non-Human Identity Analytics",
   "investigative_actions": "Check if the attempting identity is aware of this activity and if its recent behavior appears suspicious. Evaluate if the source IP address or user agent associated with these attempts is known or suspicious. Verify if any successful assume role operations occurred from the same identity around the same time. Review any additional activity from the specific roles the identity assumed.",
   "name": "Multiple failed AWS assume role attempts",
   "required_data": [

@@ -67,6 +67,21 @@
       "investigative_actions": "Check if the queried group is a sensitive one (e.g. administrators). Check whether the initiating process has executed additional discovery commands."
     },
     {
+      "name": "Uncommon net group administrators command execution by an AI agent",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Discovery (TA0007)",
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Permission Groups Discovery (T1069)",
+        "Create Account (T1136)"
+      ],
+      "description": "Uncommon net group command execution which may be used for groups and users enumeration and unauthorized user creation.",
+      "attackers_goals": "Attackers may attempt to use the command to find domain-level group permissions settings or modify domain-level memberships.",
+      "investigative_actions": "Check if the queried group is a sensitive one (e.g. administrators). Check whether the initiating process has executed additional discovery commands."
+    },
+    {
       "name": "Uncommon net group administrators command execution",
       "severity": "Medium",
       "attack_tactics": [

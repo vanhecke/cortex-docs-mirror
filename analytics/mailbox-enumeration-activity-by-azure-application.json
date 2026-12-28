@@ -10,7 +10,7 @@
   "deduplication_period": "5 Days",
   "description": "Microsoft Graph API was used to enumerate mailboxes in Azure tenant.",
   "detection_modules": "Cloud",
-  "detector_tags": "Microsoft Graph Activity Logs",
+  "detector_tags": "Microsoft Graph Activity Logs, Non-Human Identity Analytics",
   "investigative_actions": "Determine which mailboxes were enumerated and whether they contained any sensitive information. Investigate the identity following actions.",
   "name": "Mailbox enumeration activity by Azure application",
   "required_data": [

@@ -76,6 +76,19 @@
       "investigative_actions": "Determine whether it is legitimate for the process to access credential data directly. Analyze the process/application that touched the Keychain. Check for any other suspicious actions that were performed by the process. Look for unusual access to resources using credentials stored on said Keychain."
     },
     {
+      "name": "Rare unsigned process accessed a Keychain file, initiated by an AI agent",
+      "severity": "Low",
+      "attack_tactics": [
+        "Credential Access (TA0006)"
+      ],
+      "attack_techniques": [
+        "Credentials from Password Stores: Keychain (T1555.001)"
+      ],
+      "description": "An unusual process accessed a Keychain file. This might indicate a credential-grabbing attempt.",
+      "attackers_goals": "Obtain access to credentials stored in the Keychain file.",
+      "investigative_actions": "Determine whether it is legitimate for the process to access credential data directly. Analyze the process/application that touched the Keychain. Check for any other suspicious actions that were performed by the process. Look for unusual access to resources using credentials stored on said Keychain."
+    },
+    {
       "name": "Rare unsigned process accessed a Keychain file",
       "severity": "Low",
       "attack_tactics": [

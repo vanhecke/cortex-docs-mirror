@@ -19,5 +19,34 @@
   ],
   "severity": "Informational",
   "test_period": "N/A (single event)",
-  "variations": []
+  "variations": [
+    {
+      "name": "IAM inline admin policy was added to group",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Persistence (TA0003)",
+        "Privilege Escalation (TA0004)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation: Additional Cloud Roles (T1098.003)"
+      ],
+      "description": "A cloud identity added an AWS IAM inline admin policy to an IAM group.",
+      "attackers_goals": "Add additional cloud roles or permissions to maintain persistent access or escalate permissions.",
+      "investigative_actions": "Investigate any unusual activity originating from the suspected identity."
+    },
+    {
+      "name": "Suspicious addition of an IAM inline policy to a group",
+      "severity": "Medium",
+      "attack_tactics": [
+        "Persistence (TA0003)",
+        "Privilege Escalation (TA0004)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation: Additional Cloud Roles (T1098.003)"
+      ],
+      "description": "An AWS IAM inline policy was added to an IAM group by an identity performing suspicious activity.",
+      "attackers_goals": "Add additional cloud roles or permissions to maintain persistent access or escalate permissions.",
+      "investigative_actions": "Investigate any unusual activity originating from the suspected identity."
+    }
+  ]
 }

@@ -10,12 +10,12 @@
     "Remote Services: Cloud Services (T1021.007)"
   ],
   "attackers_goals": "Execute arbitrary code inside a VM without needing SSH/RDP or any open inbound network path.",
-  "deduplication_period": "3 Hours",
-  "description": "An Azure virtual machine executed PowerShell commands with System privileges.",
+  "deduplication_period": "1 Day",
+  "description": "An Azure virtual machine executed PowerShell or shell commands with System/root privileges via the Azure control plane.",
   "detection_modules": "Cloud",
   "detector_tags": "",
   "investigative_actions": "Identify the target VM resource and the subscription / resource group it belongs to. Retrieve the script payload sent via Run Command. Verify whether the calling identity is normally entitled to perform VM Run Command on this VM. Check for related anomalies on the same identity.",
-  "name": "Azure virtual machine commands execution",
+  "name": "Remote command execution on an Azure virtual machine with System privileges",
   "required_data": [
     "Azure Audit Log"
   ],
@@ -34,7 +34,7 @@
         "Command and Scripting Interpreter: Cloud API (T1059.009)",
         "Remote Services: Cloud Services (T1021.007)"
       ],
-      "description": "An Azure virtual machine executed PowerShell commands with System privileges.",
+      "description": "An Azure virtual machine executed PowerShell or shell commands with System/root privileges via the Azure control plane.",
       "attackers_goals": "Execute arbitrary code inside a VM without needing SSH/RDP or any open inbound network path.",
       "investigative_actions": "Identify the target VM resource and the subscription / resource group it belongs to. Retrieve the script payload sent via Run Command. Verify whether the calling identity is normally entitled to perform VM Run Command on this VM. Check for related anomalies on the same identity."
     },
@@ -50,7 +50,7 @@
         "Command and Scripting Interpreter: Cloud API (T1059.009)",
         "Remote Services: Cloud Services (T1021.007)"
       ],
-      "description": "An Azure virtual machine executed PowerShell commands with System privileges.",
+      "description": "An Azure virtual machine executed PowerShell or shell commands with System/root privileges via the Azure control plane.",
       "attackers_goals": "Execute arbitrary code inside a VM without needing SSH/RDP or any open inbound network path.",
       "investigative_actions": "Identify the target VM resource and the subscription / resource group it belongs to. Retrieve the script payload sent via Run Command. Verify whether the calling identity is normally entitled to perform VM Run Command on this VM. Check for related anomalies on the same identity."
     }

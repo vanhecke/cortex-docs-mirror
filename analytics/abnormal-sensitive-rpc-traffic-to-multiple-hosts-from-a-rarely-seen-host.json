@@ -19,5 +19,19 @@
   ],
   "severity": "Low",
   "test_period": "5 Hours",
-  "variations": []
+  "variations": [
+    {
+      "name": "Abnormal sensitive RPC traffic to multiple hosts from a rarely seen host on a VPN client subnet",
+      "severity": "Low",
+      "attack_tactics": [
+        "Lateral Movement (TA0008)"
+      ],
+      "attack_techniques": [
+        "Remote Services (T1021)"
+      ],
+      "description": "The endpoint performed unfamiliar RPC activity to multiple hosts using a known sensitive interface.",
+      "attackers_goals": "An adversary may enumerate different protocols to gain information and plan its lateral movement over the network.",
+      "investigative_actions": "Check if the host is a newly deployed server that provides RPC based services to multiple hosts. Verify the legitimacy of the actor process (and its causality) that initiated this RPC traffic."
+    }
+  ]
 }

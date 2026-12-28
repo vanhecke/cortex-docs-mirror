@@ -1,0 +1,49 @@
+{
+  "activation_period": "14 Days",
+  "attack_tactics": [
+    "Persistence (TA0003)"
+  ],
+  "attack_techniques": [
+    "Account Manipulation: Additional Cloud Credentials (T1098.001)"
+  ],
+  "attackers_goals": "Adversaries may install Slack applications to obtain persistent OAuth bot tokens maintaining access to workspace messages and enabling spoofed internal communications.",
+  "deduplication_period": "1 Day",
+  "description": "A Slack application was installed by user.",
+  "detection_modules": "Identity Threat Module",
+  "detector_tags": "Slack",
+  "investigative_actions": "Verify whether the application installation was authorized by the organization. Review the OAuth scopes granted to the application, particularly bot scopes that allow reading messages, sending messages, or accessing files. Investigate the user's recent activity for other suspicious actions.",
+  "name": "Slack application was installed",
+  "required_data": [
+    "Slack Audit Log"
+  ],
+  "severity": "Informational",
+  "test_period": "N/A (single event)",
+  "variations": [
+    {
+      "name": "Slack application was installed with suspicious characteristics",
+      "severity": "Low",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation: Additional Cloud Credentials (T1098.001)"
+      ],
+      "description": "A Slack application was installed by user with suspicious characteristics.",
+      "attackers_goals": "Adversaries may install Slack applications to obtain persistent OAuth bot tokens maintaining access to workspace messages and enabling spoofed internal communications.",
+      "investigative_actions": "Verify whether the application installation was authorized by the organization. Review the OAuth scopes granted to the application, particularly bot scopes that allow reading messages, sending messages, or accessing files. Investigate the user's recent activity for other suspicious actions."
+    },
+    {
+      "name": "A custom Slack application was installed",
+      "severity": "Informational",
+      "attack_tactics": [
+        "Persistence (TA0003)"
+      ],
+      "attack_techniques": [
+        "Account Manipulation: Additional Cloud Credentials (T1098.001)"
+      ],
+      "description": "A Slack application was installed by user.",
+      "attackers_goals": "Adversaries may install Slack applications to obtain persistent OAuth bot tokens maintaining access to workspace messages and enabling spoofed internal communications.",
+      "investigative_actions": "Verify whether the application installation was authorized by the organization. Review the OAuth scopes granted to the application, particularly bot scopes that allow reading messages, sending messages, or accessing files. Investigate the user's recent activity for other suspicious actions."
+    }
+  ]
+}

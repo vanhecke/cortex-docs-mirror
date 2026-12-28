@@ -10,7 +10,7 @@
   "deduplication_period": "1 Day",
   "description": "An uncommon Remote Monitoring and Management (RMM) product was observed running on the endpoint. This RMM tool has not been widely seen across the organization.",
   "detection_modules": "",
-  "detector_tags": "",
+  "detector_tags": "EDR RMM Analytics",
   "investigative_actions": "Check if the RMM product usage is approved in the organization. Ask the owners of the machine if they knowingly used this software. Investigate why the software was being used. Check if it was executed remotely or locally.",
   "name": "Uncommon RMM Process Execution",
   "required_data": [

@@ -14,7 +14,6 @@
   "investigative_actions": "Check the user account deleting the certificate database entries and verify its activity.* Review AD CS logs to identify any unauthorized certificate issuances, modifications, or template changes.* Examine recent activity from the user account, including logon patterns and privilege changes.",
   "name": "Deletion of AD CS certificate database entries",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

@@ -15,7 +15,6 @@
   "investigative_actions": "Verify if migration between domains was involved. Search for suspicious actions by the user, such as forged Kerberos tickets.",
   "name": "User added SID History to an account",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Informational",

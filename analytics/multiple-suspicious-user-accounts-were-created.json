@@ -14,7 +14,6 @@
   "investigative_actions": "Check the user who created the accounts and verify the activity.",
   "name": "Multiple suspicious user accounts were created",
   "required_data": [
-    "Windows Event Collector",
     "XDR Agent with eXtended Threat Hunting (XTH)"
   ],
   "severity": "Low",
