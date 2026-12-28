@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-27",
+  "source": "posture",
+  "sha": "50f8aaf03571bd17c26988ca7b1e78d9d89d8146",
+  "headline": "First posture export: 4,552 rules imported across SSPM, CSPM, ITDR, CIEM, DSPM and AISPM",
+  "summary_md": "- This is the **initial import** of the posture rule reference, not a day of change: all 4,553 files are additions and nothing was modified or withdrawn.\n- 4,552 rules land in three types: **2,815 Finding**, **1,702 Detection** and **35 Graph** (attack-path) rules.\n- SaaS posture dominates — **SSPM 2,754** rules against **CSPM 1,311**, then ITDR 167, CIEM 135, DSPM 103, AISPM 42 and 35 PLATFORM.\n- Severity skews mid-range: 1,567 Medium, 1,323 High, 1,171 Low, 363 Informational and 128 Critical (87 of those Critical rules are CSPM).\n- Per-rule diffs were not read for this snapshot; from here on a day's export will show only the rules that actually moved.",
+  "highlights": [
+    {
+      "title": "Baseline established — treat this day as the starting corpus, not a change",
+      "detail": "Every rule in the reference was added in one commit, so counts here are the size of the corpus rather than a day's churn.",
+      "paths": []
+    },
+    {
+      "title": "42 AISPM rules cover AI agents, models and Bedrock deployments",
+      "detail": "The AI posture module ships rules for agents on sensitive models without prompt-attack protection, publicly writeable knowledge bases, and model artifacts stored in public or publicly writeable storage.",
+      "paths": ["posture/detection-rules-ai-agent-uses-publicly-writeable-knowledge-base", "posture/detection-rules-ai-deployment-missing-prompt-attack-protection"]
+    },
+    {
+      "title": "35 Graph rules trace multi-hop cloud attack paths",
+      "detail": "These are the only rules with rule_type Graph and platform_module PLATFORM, chaining internet exposure, an RCE vulnerability and service-account privilege into account takeover, data exfiltration or data destruction across AWS, Azure and GCP.",
+      "paths": ["posture/graph-rules-exposed-vulnerable-k8s-workload-provides-a-path-to-account-takeover-via-code-exec-on-admin-compute"]
+    },
+    {
+      "title": "523 distinct asset types, led by SaaS tenants rather than cloud resources",
+      "detail": "Microsoft 365 Tenant (438 rules), ServiceNow Instance (258), Zoom Account (241), Microsoft Teams Tenant (215) and Salesforce Organization (138) outrank EC2 Instance (108) and Azure Virtual Machine (93).",
+      "paths": []
+    },
+    {
+      "title": "Only 1,386 of 4,552 rules generate a finding",
+      "detail": "The remaining 3,166 carry generates_finding false, so most of the corpus describes posture state without raising a finding object.",
+      "paths": []
+    },
+    {
+      "title": "Cloud provider coverage reaches beyond the big three",
+      "detail": "AWS (677), Azure (509) and GCP (444) lead, with ON_PREM 167, OCI 95, IBM Cloud 71 and Alibaba Cloud 48 also represented.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "posture/graph-rules-exposed-vulnerable-k8s-workload-provides-a-path-to-account-takeover-via-code-exec-on-admin-compute": "Graph rule chaining an exposed K8s workload with a privileged container to code execution on admin compute.",
+    "posture/graph-rules-publicly-impersonatable-sa-provides-a-path-to-data-exfiltration-from-storage-bucket": "Graph rule for a publicly impersonatable service account reaching a storage bucket.",
+    "posture/graph-rules-internet-exposed-k8s-workload-with-recently-discovered-vulnerability": "Graph rule pairing internet exposure with a recently discovered Kubernetes workload vulnerability.",
+    "posture/detection-rules-ai-agent-uses-a-sensitive-model-and-is-not-enforced-with-prompt-attack-protection": "AISPM rule for agents on a sensitive model with no prompt-attack protection enforced.",
+    "posture/detection-rules-ai-agent-uses-lambda-function-with-administrative-permissions": "AISPM rule flagging an AI agent whose Lambda function holds administrative permissions.",
+    "posture/detection-rules-ai-model-uses-artifacts-that-are-stored-in-a-publicly-writeable-storage-unit": "AISPM rule for model artifacts in publicly writeable storage — a tampering path.",
+    "posture/detection-rules-aws-bedrock-agent-knowledge-base-data-source-is-publicly-readable": "AISPM rule for a publicly readable Bedrock agent knowledge-base data source.",
+    "posture/detection-rules-aws-bedrock-agent-is-not-associated-with-bedrock-guardrails": "Detection rule for a Bedrock agent running without Guardrails attached.",
+    "posture/detection-rules-accounts-with-passwords-stored-using-reversible-encryption": "ITDR rule for Active Directory accounts storing passwords reversibly.",
+    "posture/detection-rules-account-with-constrained-delegation-configured-to-krbtgt": "ITDR rule for constrained delegation pointed at krbtgt.",
+    "posture/detection-rules-admin-identity-without-a-registered-mfa-method": "Identity rule for administrative identities with no MFA method registered.",
+    "posture/detection-rules-a-single-ec2-key-pair-is-attached-to-multiple-instances": "CSPM rule for one EC2 key pair shared across multiple instances.",
+    "posture/finding-rules-180-days-before-the-mdm-profile-expires-computers": "Example of the Finding-rule shape: a Jamf Pro MDM profile renewal setting with a recommended value.",
+    "posture/detection-rules-a-regularly-reviewed-inventory-of-service-accounts-identifies-the-owner-and-approved-business": "SSPM rule spanning Microsoft 365 and Workday tenants for service-account inventory review."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
