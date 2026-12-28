@@ -3,8 +3,8 @@ description: >-
   Refer to the following troubleshooting resources for the Cortex XDR agent for
   Linux.
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # Troubleshooting Resources for Linux

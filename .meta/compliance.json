@@ -1,0 +1,14 @@
+{
+  "book": "compliance",
+  "title": "Cortex Compliance",
+  "section": "compliance",
+  "page_count": 1,
+  "tree": [
+    {
+      "title": "Cortex Compliance",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    }
+  ]
+}

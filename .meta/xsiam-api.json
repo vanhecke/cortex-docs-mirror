@@ -1,0 +1,1287 @@
+{
+  "book": "xsiam-api",
+  "title": "Cortex XSIAM APIs",
+  "section": "xsiam-api",
+  "page_count": 178,
+  "tree": [
+    {
+      "title": "Get started with Cortex XSIAM APIs",
+      "path": "get-started-with-cortex-apis",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "What's new in this release",
+      "path": "api-release-notes",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Create a new API key",
+      "path": "create-a-new-api-key",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Get your Cortex XSIAM API key ID",
+      "path": "get-your-cortex-api-key-id",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Get your FQDN",
+      "path": "get-your-fqdn",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Make your first API call",
+      "path": "make-your-first-api-call",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Understand Cortex XSIAM licenses",
+      "path": "understand-cortex-xsiam-licenses",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex Platform",
+      "path": "cortex-platform",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cortex XSIAM Platform Overview",
+          "path": "cortex-platform/cortex-xsiam-platform-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "API Keys",
+          "path": "cortex-platform/api-keys",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Analytics Rules (ABIOCs)",
+          "path": "cortex-platform/analytics-rules-abiocs",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Asset Groups",
+          "path": "cortex-platform/asset-groups",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Asset Inventory",
+          "path": "cortex-platform/asset-inventory",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Attack Surface Management",
+          "path": "cortex-platform/attack-surface-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Audit Log",
+          "path": "cortex-platform/audit-log",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Authentication Settings",
+          "path": "cortex-platform/authentication-settings",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "BIOCs",
+          "path": "cortex-platform/biocs",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Correlation Rules",
+          "path": "cortex-platform/correlation-rules",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cortex CLI",
+          "path": "cortex-platform/cortex-cli",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Dashboards",
+          "path": "cortex-platform/dashboards",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Dataset Management",
+          "path": "cortex-platform/dataset-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Endpoint Management",
+          "path": "cortex-platform/endpoint-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "IOCs",
+          "path": "cortex-platform/iocs",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Lookup Datasets",
+          "path": "cortex-platform/lookup-datasets",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Playbooks",
+          "path": "cortex-platform/playbooks",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Query Library",
+          "path": "cortex-platform/query-library",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Response Action",
+          "path": "cortex-platform/response-action",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Scheduled Queries",
+          "path": "cortex-platform/scheduled-queries",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Script Execution",
+          "path": "cortex-platform/script-execution",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Scripts",
+          "path": "cortex-platform/scripts",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Syslog Servers",
+          "path": "cortex-platform/syslog-servers",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "System Management",
+          "path": "cortex-platform/system-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Widgets",
+          "path": "cortex-platform/widgets",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XQL Query",
+          "path": "cortex-platform/xql-query",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XQL User Datasets",
+          "path": "cortex-platform/xql-user-datasets",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "cortex-platform/models",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Run XQL query APIs",
+          "path": "cortex-platform/run-xql-query-apis",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Additional References",
+          "path": "cortex-platform/cortex-platform-papi-tables",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Alert Notification Rules",
+      "path": "alert-notification-rules",
+      "type": "group",
+      "children": [
+        {
+          "title": "Alert Notification Rules overview",
+          "path": "alert-notification-rules/alert-notification-rules-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Alert Notification Rules",
+          "path": "alert-notification-rules/alert-notification-rules",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "alert-notification-rules/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "ASPM, CICD and Application Security",
+      "path": "aspm-cicd-and-application-security",
+      "type": "group",
+      "children": [
+        {
+          "title": "ASPM, CI/CD, and Application Security Overview",
+          "path": "aspm-cicd-and-application-security/aspm-cicd-and-application-security-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Additional References",
+          "path": "aspm-cicd-and-application-security/appsec-papi-tables",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Billing",
+          "path": "aspm-cicd-and-application-security/billing",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Applications",
+          "path": "aspm-cicd-and-application-security/applications",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Criteria",
+          "path": "aspm-cicd-and-application-security/criteria",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Data Sources",
+          "path": "aspm-cicd-and-application-security/data-sources",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Policies",
+          "path": "aspm-cicd-and-application-security/policies",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Policy Exceptions",
+          "path": "aspm-cicd-and-application-security/policy-exceptions",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Package Explorer",
+          "path": "aspm-cicd-and-application-security/package-explorer",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Repositories",
+          "path": "aspm-cicd-and-application-security/repositories",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Remediations",
+          "path": "aspm-cicd-and-application-security/remediations",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Rules",
+          "path": "aspm-cicd-and-application-security/rules",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "SBOM Management",
+          "path": "aspm-cicd-and-application-security/sbom-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Scan Management",
+          "path": "aspm-cicd-and-application-security/scan-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Code To Cloud Coverage",
+          "path": "aspm-cicd-and-application-security/code-to-cloud-coverage",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Attestation Public Keys",
+          "path": "aspm-cicd-and-application-security/attestation-public-keys",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Attestation Pipelines",
+          "path": "aspm-cicd-and-application-security/attestation-pipelines",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "aspm-cicd-and-application-security/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Asset Compliance",
+      "path": "asset-compliance",
+      "type": "group",
+      "children": [
+        {
+          "title": "Asset Compliance overview",
+          "path": "asset-compliance/asset-compliance-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Control Findings",
+          "path": "asset-compliance/control-findings",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "asset-compliance/models",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Additional References",
+          "path": "asset-compliance/asset-compliance-papi-tables",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Broker VM (On-Appliance)",
+      "path": "broker-vm-on-appliance",
+      "type": "group",
+      "children": [
+        {
+          "title": "Broker VM (On-Appliance) overview",
+          "path": "broker-vm-on-appliance/broker-vm-appliance-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Auth (bootstrap)",
+          "path": "broker-vm-on-appliance/auth-bootstrap",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Registration",
+          "path": "broker-vm-on-appliance/registration",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Network configuration",
+          "path": "broker-vm-on-appliance/network-configuration",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Local log bundle",
+          "path": "broker-vm-on-appliance/local-log-bundle",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "broker-vm-on-appliance/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Broker VM (Tenant-Side)",
+      "path": "broker-vm-tenant-side",
+      "type": "group",
+      "children": [
+        {
+          "title": "Broker VM (Tenant-Side) overview",
+          "path": "broker-vm-tenant-side/broker-vm-tenant-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Brokers",
+          "path": "broker-vm-tenant-side/brokers",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Actions",
+          "path": "broker-vm-tenant-side/actions",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Install images",
+          "path": "broker-vm-tenant-side/install-images",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Applets",
+          "path": "broker-vm-tenant-side/applets",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Remote log bundle",
+          "path": "broker-vm-tenant-side/remote-log-bundle",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "broker-vm-tenant-side/models",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Additional References",
+          "path": "broker-vm-tenant-side/broker-papi-tables",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Cases APIs",
+      "path": "cases-apis",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cases APIs overview",
+          "path": "cases-apis/cases-apis-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cases",
+          "path": "cases-apis/cases",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "cases-apis/models",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Additional References",
+          "path": "cases-apis/cases-papi-tables",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Cloud Infrastructure Entitlement Management (CIEM)",
+      "path": "cloud-infrastructure-entitlement-management-ciem",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cloud Infrastructure Entitlement Management (CIEM) overview",
+          "path": "cloud-infrastructure-entitlement-management-ciem/cloud-infrastructure-entitlement-management-ciem-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "CIEM",
+          "path": "cloud-infrastructure-entitlement-management-ciem/ciem",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "cloud-infrastructure-entitlement-management-ciem/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Cloud Onboarding",
+      "path": "cloud-onboarding",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cloud Onboarding API overview",
+          "path": "cloud-onboarding/cloud-onboarding-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cloud Instance Management",
+          "path": "cloud-onboarding/cloud-instance-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Manual Onboarding",
+          "path": "cloud-onboarding/manual-onboarding",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cloud Account Management",
+          "path": "cloud-onboarding/cloud-account-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Outpost Management",
+          "path": "cloud-onboarding/outpost-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "General",
+          "path": "cloud-onboarding/general",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "cloud-onboarding/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Cloud Workload Protection",
+      "path": "cloud-workload-protection",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cloud Workload Protection Overview",
+          "path": "cloud-workload-protection/cloud-workload-protection-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Policies",
+          "path": "cloud-workload-protection/policies",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "SBOM",
+          "path": "cloud-workload-protection/sbom",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Registry Onboarding",
+          "path": "cloud-workload-protection/registry-onboarding",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "cloud-workload-protection/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Compliance Controls",
+      "path": "compliance-controls",
+      "type": "group",
+      "children": [
+        {
+          "title": "Compliance Controls Overview",
+          "path": "compliance-controls/compliance-controls-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Assessment Profiles",
+          "path": "compliance-controls/assessment-profiles",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Assessment Results",
+          "path": "compliance-controls/assessment-results",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Categories",
+          "path": "compliance-controls/categories",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Compliance Assets",
+          "path": "compliance-controls/compliance-assets",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Controls",
+          "path": "compliance-controls/controls",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Reports",
+          "path": "compliance-controls/reports",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Results",
+          "path": "compliance-controls/results",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Rules",
+          "path": "compliance-controls/rules",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Standards",
+          "path": "compliance-controls/standards",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "compliance-controls/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Data Security Posture Management",
+      "path": "data-security-posture-management",
+      "type": "group",
+      "children": [
+        {
+          "title": "Data Security Posture Management overview",
+          "path": "data-security-posture-management/data-security-posture-management-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Data Security Posture Management APIs",
+          "path": "data-security-posture-management/data-security-posture-management-apis",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "data-security-posture-management/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Disable Injection and Prevention Rules",
+      "path": "disable-injection-and-prevention-rules",
+      "type": "group",
+      "children": [
+        {
+          "title": "Disable Injection and Prevention Rules overview",
+          "path": "disable-injection-and-prevention-rules/disable-injection-and-prevention-rules-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Disable Injection and Prevention Rules Public API",
+          "path": "disable-injection-and-prevention-rules/disable-injection-and-prevention-rules-public-api",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "disable-injection-and-prevention-rules/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Disable Prevention Rule",
+      "path": "disable-prevention-rule",
+      "type": "group",
+      "children": [
+        {
+          "title": "Disable Prevention Rule overview",
+          "path": "disable-prevention-rule/disable-prevention-rule-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Disable Prevention Rule Public APIs",
+          "path": "disable-prevention-rule/disable-prevention-rule-public-apis",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "disable-prevention-rule/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "External Application Management",
+      "path": "external-application-management",
+      "type": "group",
+      "children": [
+        {
+          "title": "External Application Management overview",
+          "path": "external-application-management/external-application-management-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "External Applications",
+          "path": "external-application-management/external-applications",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "external-application-management/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Forensics",
+      "path": "forensics",
+      "type": "group",
+      "children": [
+        {
+          "title": "Forensics overview",
+          "path": "forensics/forensics-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Forensics",
+          "path": "forensics/forensics",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "forensics/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Identity and Access Management (IAM)",
+      "path": "identity-and-access-management-iam",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cortex Platform IAM Overview",
+          "path": "identity-and-access-management-iam/cortex-platform-iam-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "API Keys",
+          "path": "identity-and-access-management-iam/api-keys",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Objects",
+          "path": "identity-and-access-management-iam/objects",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Roles",
+          "path": "identity-and-access-management-iam/roles",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Scopes",
+          "path": "identity-and-access-management-iam/scopes",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "User",
+          "path": "identity-and-access-management-iam/user",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "User Groups",
+          "path": "identity-and-access-management-iam/user-groups",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "identity-and-access-management-iam/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Integrations",
+      "path": "integrations",
+      "type": "group",
+      "children": [
+        {
+          "title": "Integrations overview",
+          "path": "integrations/integrations-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Integrations",
+          "path": "integrations/integrations",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "integrations/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Issues APIs",
+      "path": "issues-apis",
+      "type": "group",
+      "children": [
+        {
+          "title": "Issues APIs overview",
+          "path": "issues-apis/issues-apis-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Issues",
+          "path": "issues-apis/issues",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "issues-apis/models",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Additional References",
+          "path": "issues-apis/issues-papi-tables",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Logging and Collection Service Management",
+      "path": "logging-and-collection-service-management",
+      "type": "group",
+      "children": [
+        {
+          "title": "Logging and Collection Service Management overview",
+          "path": "logging-and-collection-service-management/logging-and-collection-service-management-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "CLCS Management",
+          "path": "logging-and-collection-service-management/clcs-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "logging-and-collection-service-management/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Managed Services",
+      "path": "managed-services",
+      "type": "group",
+      "children": [
+        {
+          "title": "Managed Services Overview",
+          "path": "managed-services/managed-services-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Assignment",
+          "path": "managed-services/assignment",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Comments",
+          "path": "managed-services/comments",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Reports",
+          "path": "managed-services/reports",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Status",
+          "path": "managed-services/status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "managed-services/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Netscan",
+      "path": "netscan",
+      "type": "group",
+      "children": [
+        {
+          "title": "Netscan overview",
+          "path": "netscan/netscan-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Vulnerability Network Scan Management",
+          "path": "netscan/vulnerability-network-scan-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "netscan/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "path": "policies",
+      "type": "group",
+      "children": [
+        {
+          "title": "Policies overview",
+          "path": "policies/policies-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cloud Security Policies",
+          "path": "policies/cloud-security-policies",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "policies/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Restore Distributions",
+      "path": "restore-distributions",
+      "type": "group",
+      "children": [
+        {
+          "title": "Restore Distributions overview",
+          "path": "restore-distributions/restore-distributions-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Restore Distributions",
+          "path": "restore-distributions/restore-distributions",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "restore-distributions/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Unified Rules",
+      "path": "unified-rules",
+      "type": "group",
+      "children": [
+        {
+          "title": "Unified Rules overview",
+          "path": "unified-rules/unified-rules-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Unified Rules",
+          "path": "unified-rules/unified-rules",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "unified-rules/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Vulnerability Intelligence",
+      "path": "vulnerability-intelligence",
+      "type": "group",
+      "children": [
+        {
+          "title": "Vulnerability Intelligence Overview",
+          "path": "vulnerability-intelligence/vulnerability-intelligence-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Affected Software",
+          "path": "vulnerability-intelligence/affected-software",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Vulnerabilities",
+          "path": "vulnerability-intelligence/vulnerabilities",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "vulnerability-intelligence/models",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Additional References",
+          "path": "vulnerability-intelligence/vulnerability-intelligence-papi-tables",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Vulnerability Management",
+      "path": "vulnerability-management",
+      "type": "group",
+      "children": [
+        {
+          "title": "Vulnerability Management Overview",
+          "path": "vulnerability-management/vulnerability-management-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Vulnerability Management",
+          "path": "vulnerability-management/vulnerability-management",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Vulnerability Findings",
+          "path": "vulnerability-management/vulnerability-findings",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Vulnerability Findings Snapshot",
+          "path": "vulnerability-management/vulnerability-findings-snapshot",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Bring Your Own Scanner",
+          "path": "vulnerability-management/bring-your-own-scanner",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "vulnerability-management/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Forensics",
+      "path": "forensics-1",
+      "type": "group",
+      "children": [
+        {
+          "title": "Forensics",
+          "path": "forensics-1/forensics",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "forensics-1/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Cloud Consumption Dashboard",
+      "path": "cloud-consumption-dashboard",
+      "type": "group",
+      "children": [
+        {
+          "title": "Cloud Consumption Dashboard API overview",
+          "path": "cloud-consumption-dashboard/cloud-consumption-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cloud Consumption Dashboard",
+          "path": "cloud-consumption-dashboard/cloud-consumption-dashboard",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Models",
+          "path": "cloud-consumption-dashboard/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "YARA Rules and Scans",
+      "path": "yara-rules-and-scans",
+      "type": "group",
+      "children": [
+        {
+          "title": "YARA Rules and Scans overview",
+          "path": "yara-rules-and-scans/yara-rules-and-scans-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Additional References",
+          "path": "yara-rules-and-scans/yara-papi-tables",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "YARA Rules",
+          "path": "yara-rules-and-scans/yara-rules",
+          "type": "document",
+          "children": [
+            {
+              "title": "YARA Scans",
+              "path": "yara-rules-and-scans/yara-rules/yara-scans",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Models",
+          "path": "yara-rules-and-scans/models",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

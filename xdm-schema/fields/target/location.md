@@ -1,0 +1,78 @@
+---
+tags:
+  - cortex-xsiam
+---
+
+# xdm.target.location
+
+The target host.
+
+|           |                   |
+| --------- | ----------------- |
+| Datatype  | Compound.Location |
+| Dataclass | Compound          |
+
+## Fields
+
+#### `xdm.target.location.country`
+
+|             |                                                       |
+| ----------- | ----------------------------------------------------- |
+| Description | The country of the target host (auto-enriched field). |
+| Datatype    | String                                                |
+| Dataclass   | Scalar                                                |
+| Examples    | Japan                                                 |
+
+#### `xdm.target.location.city`
+
+|             |                                                    |
+| ----------- | -------------------------------------------------- |
+| Description | The city of the target host (auto-enriched field). |
+| Datatype    | String                                             |
+| Dataclass   | Scalar                                             |
+| Examples    | Tokyo                                              |
+
+#### `xdm.target.location.continent`
+
+|             |                                                         |
+| ----------- | ------------------------------------------------------- |
+| Description | The continent of the target host (auto-enriched field). |
+| Datatype    | String                                                  |
+| Dataclass   | Scalar                                                  |
+| Examples    | Asia                                                    |
+
+#### `xdm.target.location.region`
+
+|             |                                                      |
+| ----------- | ---------------------------------------------------- |
+| Description | The region of the target host (auto-enriched field). |
+| Datatype    | String                                               |
+| Dataclass   | Scalar                                               |
+| Examples    | Tokyo                                                |
+
+#### `xdm.target.location.latitude`
+
+|             |                                                                          |
+| ----------- | ------------------------------------------------------------------------ |
+| Description | Latitude coordinate of the target host's location (auto-enriched field). |
+| Datatype    | Float                                                                    |
+| Dataclass   | Scalar                                                                   |
+| Examples    | 45.505918                                                                |
+
+#### `xdm.target.location.longitude`
+
+|             |                                                                           |
+| ----------- | ------------------------------------------------------------------------- |
+| Description | Longitude coordinate of the target host's location (auto-enriched field). |
+| Datatype    | Float                                                                     |
+| Dataclass   | Scalar                                                                    |
+| Examples    | -73.61483                                                                 |
+
+#### `xdm.target.location.timezone`
+
+|             |                                                                             |
+| ----------- | --------------------------------------------------------------------------- |
+| Description | Timezone in Continent/City format of the target host (auto-enriched field). |
+| Datatype    | String                                                                      |
+| Dataclass   | Scalar                                                                      |
+| Examples    | Asia/Tokyo                                                                  |

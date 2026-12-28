@@ -1,8 +1,8 @@
 {
   "book": "agent",
   "title": "Cortex XDR Agent Administrator Guide",
-  "section": "cortex-xdr-agent/9.3",
-  "page_count": 35,
+  "section": "cortex-xdr-agent/9.4-cortex-xdr-agent-admin-guide",
+  "page_count": 36,
   "tree": [
     {
       "title": "Introduction",
@@ -185,6 +185,12 @@
         {
           "title": "Install the Cortex XDR agent for Linux",
           "path": "cortex-xdr-agent-for-linux/install-the-cortex-xdr-agent-for-linux",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cloud Optimized agent for Linux",
+          "path": "cortex-xdr-agent-for-linux/cloud-optimized-agent-for-linux",
           "type": "document",
           "children": []
         },

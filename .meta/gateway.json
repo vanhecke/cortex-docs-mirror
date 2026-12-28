@@ -1,0 +1,119 @@
+{
+  "book": "gateway",
+  "title": "Cortex Gateway",
+  "section": "gateway-guide",
+  "page_count": 18,
+  "tree": [
+    {
+      "title": "About the Cortex Gateway",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Activate a tenant",
+      "path": "activate-a-tenant",
+      "type": "document",
+      "children": [
+        {
+          "title": "Activate Cortex XDR tenant",
+          "path": "activate-a-tenant/activate-cortex-xdr-tenant",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Activate Cortex XSIAM tenant",
+          "path": "activate-a-tenant/activate-cortex-xsiam-tenant",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Activate Cortex XSOAR tenant",
+          "path": "activate-a-tenant/activate-cortex-xsoar-tenant",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Activate Cortex AgentiX",
+          "path": "activate-a-tenant/activate-cortex-agentix",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Activate a Cortex Sovereign Cloud tenant",
+          "path": "activate-a-tenant/activate-a-cortex-sovereign-cloud-tenant",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Activate Cortex AES",
+          "path": "activate-a-tenant/activate-cortex-aes-tenant",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Users and roles in Cortex",
+      "path": "users-and-roles-in-cortex",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "User management",
+      "path": "user-management",
+      "type": "document",
+      "children": [
+        {
+          "title": "Manage users in Cortex Gateway",
+          "path": "user-management/manage-users-in-cortex-gateway",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "FedRAMP security configuration for top-level admin accounts",
+      "path": "fedramp-security-configuration-for-top-level-admin-accounts",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Roles management",
+      "path": "roles-management",
+      "type": "document",
+      "children": [
+        {
+          "title": "Next steps",
+          "path": "roles-management/next-steps",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Predefined roles in Cortex Gateway",
+          "path": "roles-management/predefined-roles-in-cortex-gateway",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Manage roles in Cortex Gateway",
+          "path": "roles-management/manage-roles-in-cortex-gateway",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "User group management",
+      "path": "user-group-management",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Egress configurations",
+      "path": "egress-configurations",
+      "type": "document",
+      "children": []
+    }
+  ]
+}

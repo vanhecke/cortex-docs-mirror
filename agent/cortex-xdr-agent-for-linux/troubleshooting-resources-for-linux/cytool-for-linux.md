@@ -4,8 +4,8 @@ description: >-
   enables you to query and manage both basic and advanced functions of the
   agent.
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # Cytool for Linux

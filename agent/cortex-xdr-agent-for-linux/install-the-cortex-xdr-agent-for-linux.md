@@ -1,8 +1,8 @@
 ---
 description: Learn how to install the Cortex XDR agent on a Linux endpoint.
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # Install the Cortex XDR agent for Linux
@@ -166,4 +166,4 @@ To install a Cortex XDR agent:
 
 ### Cortex XDR Public key
 
-{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-d9fdae68014dad820727edae1fe6b9c9b7b1d60c%2Fcortex-xdr-agent-public-key.zip?alt=media" %}
+{% file src="https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-d9fdae68014dad820727edae1fe6b9c9b7b1d60c%2Fcortex-xdr-agent-public-key.zip?alt=media" %}

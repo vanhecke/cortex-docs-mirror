@@ -3,13 +3,13 @@ description: >-
   Use the Palo Alto Networks unified configuration profile for MDMs to
   seamlessly install the Cortex XDR agent on macOS endpoints.
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # Install with a unified configuration profile for MDMs
 
-You install the Cortex XDR agent by deploying an installation package on the endpoint. When you install the Cortex XDR agent for macOS, the operating system requires the user to approve system extensions, notifications, content filter configuration, login items, and to grant full disk access permissions.
+You install the Cortex XDR agent by deploying an installation package on the endpoint. When you install the Cortex XDR agent for macOS, the operating system requires the user to approve system extensions, notifications, content filter configuration, and login items, and to grant full disk access and Accessibility permissions.
 
 For a seamless installation that does not require end user interaction, Palo Alto Networks provides a unified configuration profile that you can upload to any third-party deployment software of your choice. This unified configuration profile is compatible with all supported macOS versions and all supported Cortex XDR agent versions. If you prefer to manually create the configuration profile in JAMF, refer to [Install the Cortex XDR Agent Using JAMF](install-the-cortex-xdr-agent-using-jamf).
 
@@ -39,6 +39,10 @@ The following payloads are included in the unified configuration profile:
     Payload type: `com.apple.TCC.configuration-profile-policy`
 
     Required for: macOS 10.15.0 and later
+
+    Grants the Cortex XDR agent the Accessibility permission, and grants Full Disk Access to the Cortex XDR security extension and to pmd.
+
+    <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><p>Cortex XDR agent 9.4 and later requires the Accessibility permission. If you use your own configuration profile instead of this one, make sure it allows <strong>Accessibility</strong> for the Bundle ID <code>com.paloaltonetworks.cortex.agent</code>.</p></div>
 *   **Notifications**
 
     Payload type: `com.apple.notificationsettings`
@@ -103,8 +107,8 @@ This flow details how to deploy the Cortex XDR agent on Mac endpoints using the 
 
 #### Signed configuration profile
 
-{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-c7f370177467e3740224cd3c21c84e9f5ee55f93%2FCortexXDR_UnifiedConfigProfile_V5_SignedPANW.mobileconfig.zip?alt=media" %}
+{% file src="https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-c7f370177467e3740224cd3c21c84e9f5ee55f93%2FCortexXDR_UnifiedConfigProfile_V5_SignedPANW.mobileconfig.zip?alt=media" %}
 
 #### Unsigned configuration profile
 
-{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-1e9b9807d53b8e180c0a969a8c99c3dd7bdc7225%2FCortexXDR_UnifiedConfigProfile_V5_Unsigned.mobileconfig.zip?alt=media" %}
+{% file src="https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-1e9b9807d53b8e180c0a969a8c99c3dd7bdc7225%2FCortexXDR_UnifiedConfigProfile_V5_Unsigned.mobileconfig.zip?alt=media" %}

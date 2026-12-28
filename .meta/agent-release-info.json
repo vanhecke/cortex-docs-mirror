@@ -1,0 +1,39 @@
+{
+  "book": "agent-release-info",
+  "title": "Cortex XDR Agent Release Information",
+  "section": "xdr-agent-release-notes",
+  "page_count": 5,
+  "tree": [
+    {
+      "title": "Cortex XDR Agent 9.4 Release Information",
+      "path": "release-information",
+      "type": "document",
+      "children": [
+        {
+          "title": "Feature Enhancements",
+          "path": "release-information/feature-enhancements",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Changed Features",
+          "path": "release-information/changed-features",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Addressed Issues",
+          "path": "release-information/addressed-issues",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Known Limitations",
+          "path": "release-information/known-issues",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

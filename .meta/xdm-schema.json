@@ -1,0 +1,1855 @@
+{
+  "book": "xdm-schema",
+  "title": "XSIAM Data Model Schema",
+  "section": "xsiam-data-model-schema",
+  "page_count": 298,
+  "tree": [
+    {
+      "title": "XSIAM Data Model Schema",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "XDM Aliases",
+      "path": "aliases",
+      "type": "document",
+      "children": [
+        {
+          "title": "XDM_ALIAS.ipv4",
+          "path": "aliases/ipv4",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.ipv6",
+          "path": "aliases/ipv6",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.ip",
+          "path": "aliases/ip",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.user",
+          "path": "aliases/user",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.identity_type",
+          "path": "aliases/identity-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.file",
+          "path": "aliases/file",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.file_hash",
+          "path": "aliases/file-hash",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.domain",
+          "path": "aliases/domain",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.hostname",
+          "path": "aliases/hostname",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.country",
+          "path": "aliases/country",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.resource",
+          "path": "aliases/resource",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.cloud_project",
+          "path": "aliases/cloud-project",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.cloud_provider",
+          "path": "aliases/cloud-provider",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_ALIAS.cloud_zone",
+          "path": "aliases/cloud-zone",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "XDM Consts",
+      "path": "consts",
+      "type": "document",
+      "children": [
+        {
+          "title": "XDM_CONST.DEPLOYMENT_STATUS",
+          "path": "consts/deployment-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DEPLOYMENT_PROVISIONING_STATUS",
+          "path": "consts/deployment-provisioning-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DEPLOYMENT_LAUNCH_TYPE",
+          "path": "consts/deployment-launch-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.EVENT_TAG",
+          "path": "consts/event-tag",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.OUTCOME",
+          "path": "consts/outcome",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.PRIVILEGE_LEVEL",
+          "path": "consts/privilege-level",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.USER_TYPE",
+          "path": "consts/user-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.FORMAT_TYPE",
+          "path": "consts/format-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KUBERNETES_RESOURCE_CATEGORY",
+          "path": "consts/kubernetes-resource-category",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KUBERNETES_CONNECTOR_STATUS",
+          "path": "consts/kubernetes-connector-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KUBERNETES_PROFILE_CAPABILITY_STATUS",
+          "path": "consts/kubernetes-profile-capability-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KUBERNETES_POD_CONTAINER_TYPE",
+          "path": "consts/kubernetes-pod-container-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KUBERNETES_DISTRIBUTION",
+          "path": "consts/kubernetes-distribution",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KUBERNETES_SETTINGS_AUTO_UPGRADE_POLICY",
+          "path": "consts/kubernetes-settings-auto-upgrade-policy",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.IP_PROTOCOL",
+          "path": "consts/ip-protocol",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.PROVIDER",
+          "path": "consts/provider",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.CLOUD_PROVIDER",
+          "path": "consts/cloud-provider",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DLP_STATUS",
+          "path": "consts/dlp-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DLP_CHANNELS",
+          "path": "consts/dlp-channels",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DEVELOPMENT_CYCLE_STAGE",
+          "path": "consts/development-cycle-stage",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.OS_FAMILY",
+          "path": "consts/os-family",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.AGENT_TYPE",
+          "path": "consts/agent-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.AGENT_FLAVOR",
+          "path": "consts/agent-flavor",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.AGENT_OPERATIONAL_STATUS",
+          "path": "consts/agent-operational-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.SIGNATURE_STATUS",
+          "path": "consts/signature-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.SECRET_VALIDATION",
+          "path": "consts/secret-validation",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.APPSEC_IMPACT",
+          "path": "consts/appsec-impact",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.IMAGE_SPECIFICATION_TYPE",
+          "path": "consts/image-specification-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.HOST_STATE_TYPE",
+          "path": "consts/host-state-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.REGISTRY_VALUE_TYPE",
+          "path": "consts/registry-value-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.IMAGE_VISIBILITY",
+          "path": "consts/image-visibility",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.HTTP_METHOD",
+          "path": "consts/http-method",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.HTTP_RSP_CODE",
+          "path": "consts/http-rsp-code",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DHCP_MESSAGE_TYPE",
+          "path": "consts/dhcp-message-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DCERPC_OPERATION",
+          "path": "consts/dcerpc-operation",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KERBEROS_MSG_TYPE",
+          "path": "consts/kerberos-msg-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KERBEROS_PRINCIPAL_TYPE",
+          "path": "consts/kerberos-principal-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KERBEROS_KDC_OPTION",
+          "path": "consts/kerberos-kdc-option",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KERBEROS_ENCRYPTION_TYPE",
+          "path": "consts/kerberos-encryption-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KERBEROS_PA_TYPE",
+          "path": "consts/kerberos-pa-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.KERBEROS_ERROR_CODE",
+          "path": "consts/kerberos-error-code",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.LDAP_OPERATION",
+          "path": "consts/ldap-operation",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.LDAP_SCOPE",
+          "path": "consts/ldap-scope",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.LDAP_BIND_AUTH_TYPE",
+          "path": "consts/ldap-bind-auth-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.LOGON_TYPE",
+          "path": "consts/logon-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.LOGON_IMPERSONATION_LEVEL",
+          "path": "consts/logon-impersonation-level",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.LOGON_ASSIGNED_RIGHT",
+          "path": "consts/logon-assigned-right",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DB_OPERATION",
+          "path": "consts/db-operation",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.MITRE_TACTIC",
+          "path": "consts/mitre-tactic",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.MITRE_TECHNIQUE",
+          "path": "consts/mitre-technique",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.THREAT_CATEGORY",
+          "path": "consts/threat-category",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.URL_CATEGORY",
+          "path": "consts/url-category",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DNS_RESPONSE_CODE",
+          "path": "consts/dns-response-code",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DNS_RECORD_TYPE",
+          "path": "consts/dns-record-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.OPERATION_TYPE",
+          "path": "consts/operation-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.IDENTITY_TYPE",
+          "path": "consts/identity-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.SCOPE_TYPE",
+          "path": "consts/scope-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.LOG_LEVEL",
+          "path": "consts/log-level",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.BACKUP_ASSET_TYPE",
+          "path": "consts/backup-asset-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.PACKAGE_INSTALLATION_TYPE",
+          "path": "consts/package-installation-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.IDENTITY_PROVIDER",
+          "path": "consts/identity-provider",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.IDENTITY_SECRET_STATUS",
+          "path": "consts/identity-secret-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.IDENTITY_ACCOUNT_ACCESS",
+          "path": "consts/identity-account-access",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.IDENTITY_SECRET_SERVICE_SCOPE",
+          "path": "consts/identity-secret-service-scope",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.IDENTITY_ACCESS_LEVEL",
+          "path": "consts/identity-access-level",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.LICENSE_CATEGORY",
+          "path": "consts/license-category",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.ASSET_GROUP_TYPE",
+          "path": "consts/asset-group-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.OPERATIONAL_RISK",
+          "path": "consts/operational-risk",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.MODEL_ENDPOINT_TYPE",
+          "path": "consts/model-endpoint-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.MODEL_KIND",
+          "path": "consts/model-kind",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.MCP_SERVER_TYPE",
+          "path": "consts/mcp-server-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.MCP_INSTALLATION_METHOD",
+          "path": "consts/mcp-installation-method",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.MCP_CLIENT_TYPE",
+          "path": "consts/mcp-client-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.MODEL_FAMILY",
+          "path": "consts/model-family",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.SCAN_SOURCE",
+          "path": "consts/scan-source",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.ARCH",
+          "path": "consts/arch",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DATABASE_TYPE",
+          "path": "consts/database-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.BACKLOG_STATUS",
+          "path": "consts/backlog-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.FINDING_SOURCE",
+          "path": "consts/finding-source",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.PARTITION_ID_TYPE",
+          "path": "consts/partition-id-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.ALERT_STATUS",
+          "path": "consts/alert-status",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.SECURITY_CONTROL_EFFECTIVENESS",
+          "path": "consts/security-control-effectiveness",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.DOMAIN_MODES",
+          "path": "consts/domain-modes",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.TRUST_DIRECTION",
+          "path": "consts/trust-direction",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.ENCRYPTION_TYPE",
+          "path": "consts/encryption-type",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.TRUST_LEVEL",
+          "path": "consts/trust-level",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XDM_CONST.ARTIFACT_DISCOVERY_STATE",
+          "path": "consts/artifact-discovery-state",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "XDM Fieldsets",
+      "path": "fieldsets",
+      "type": "document",
+      "children": [
+        {
+          "title": "fieldset.xdm_core",
+          "path": "fieldsets/xdm-core",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "fieldset.xdm_cloud",
+          "path": "fieldsets/xdm-cloud",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "fieldset.xdm_endpoint",
+          "path": "fieldsets/xdm-endpoint",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "fieldset.xdm_identity",
+          "path": "fieldsets/xdm-identity",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "fieldset.xdm_network",
+          "path": "fieldsets/xdm-network",
+          "type": "document",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "XDM Fields",
+      "path": "fields",
+      "type": "document",
+      "children": [
+        {
+          "title": "xdm.session_context_id",
+          "path": "fields/session-context-id",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "xdm.event",
+          "path": "fields/event",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "xdm.source",
+          "path": "fields/source",
+          "type": "document",
+          "children": [
+            {
+              "title": "xdm.source.host",
+              "path": "fields/source/host",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.source.agent",
+              "path": "fields/source/agent",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.source.identity",
+              "path": "fields/source/identity",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.source.identity.idp",
+                  "path": "fields/source/identity/idp",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.identity.app_registration",
+                  "path": "fields/source/identity/app-registration",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.source.identity.app_registration.owners",
+                      "path": "fields/source/identity/app-registration/owners",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.source.identity.group",
+                  "path": "fields/source/identity/group",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.identity.policy",
+                  "path": "fields/source/identity/policy",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.source.identity.policy.security_properties",
+                      "path": "fields/source/identity/policy/security-properties",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.source.identity.secret",
+                  "path": "fields/source/identity/secret",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.identity.access_keys",
+                  "path": "fields/source/identity/access-keys",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.identity.access_statistics",
+                  "path": "fields/source/identity/access-statistics",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.identity.key_management",
+                  "path": "fields/source/identity/key-management",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.source.user",
+              "path": "fields/source/user",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.source.user.idp",
+                  "path": "fields/source/user/idp",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.user.app_registration",
+                  "path": "fields/source/user/app-registration",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.source.user.app_registration.owners",
+                      "path": "fields/source/user/app-registration/owners",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.source.user.group",
+                  "path": "fields/source/user/group",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.user.policy",
+                  "path": "fields/source/user/policy",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.source.user.policy.security_properties",
+                      "path": "fields/source/user/policy/security-properties",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.source.user.secret",
+                  "path": "fields/source/user/secret",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.user.access_keys",
+                  "path": "fields/source/user/access-keys",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.user.access_statistics",
+                  "path": "fields/source/user/access-statistics",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.user.key_management",
+                  "path": "fields/source/user/key-management",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.source.location",
+              "path": "fields/source/location",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.source.process",
+              "path": "fields/source/process",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.source.process.executable",
+                  "path": "fields/source/process/executable",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.source.process.executable.permissions",
+                      "path": "fields/source/process/executable/permissions",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.source.process.executable.position",
+                      "path": "fields/source/process/executable/position",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "xdm.source.process.executable.position.start",
+                          "path": "fields/source/process/executable/position/start",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "xdm.source.process.executable.position.end",
+                          "path": "fields/source/process/executable/position/end",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "xdm.source.application",
+              "path": "fields/source/application",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.source.asn",
+              "path": "fields/source/asn",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.source.cloud",
+              "path": "fields/source/cloud",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.source.cloud.function",
+                  "path": "fields/source/cloud/function",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.source.virtualization",
+              "path": "fields/source/virtualization",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.source.virtualization.data_center",
+                  "path": "fields/source/virtualization/data-center",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.virtualization.data_store",
+                  "path": "fields/source/virtualization/data-store",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.virtualization.task",
+                  "path": "fields/source/virtualization/task",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.source.virtualization.vm",
+                  "path": "fields/source/virtualization/vm",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "xdm.intermediate",
+          "path": "fields/intermediate",
+          "type": "document",
+          "children": [
+            {
+              "title": "xdm.intermediate.host",
+              "path": "fields/intermediate/host",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.intermediate.location",
+              "path": "fields/intermediate/location",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.intermediate.agent",
+              "path": "fields/intermediate/agent",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.intermediate.identity",
+              "path": "fields/intermediate/identity",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.intermediate.identity.idp",
+                  "path": "fields/intermediate/identity/idp",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.identity.app_registration",
+                  "path": "fields/intermediate/identity/app-registration",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.intermediate.identity.app_registration.owners",
+                      "path": "fields/intermediate/identity/app-registration/owners",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.intermediate.identity.group",
+                  "path": "fields/intermediate/identity/group",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.identity.policy",
+                  "path": "fields/intermediate/identity/policy",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.intermediate.identity.policy.security_properties",
+                      "path": "fields/intermediate/identity/policy/security-properties",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.intermediate.identity.secret",
+                  "path": "fields/intermediate/identity/secret",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.identity.access_keys",
+                  "path": "fields/intermediate/identity/access-keys",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.identity.access_statistics",
+                  "path": "fields/intermediate/identity/access-statistics",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.identity.key_management",
+                  "path": "fields/intermediate/identity/key-management",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.intermediate.user",
+              "path": "fields/intermediate/user",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.intermediate.user.idp",
+                  "path": "fields/intermediate/user/idp",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.user.app_registration",
+                  "path": "fields/intermediate/user/app-registration",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.intermediate.user.app_registration.owners",
+                      "path": "fields/intermediate/user/app-registration/owners",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.intermediate.user.group",
+                  "path": "fields/intermediate/user/group",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.user.policy",
+                  "path": "fields/intermediate/user/policy",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.intermediate.user.policy.security_properties",
+                      "path": "fields/intermediate/user/policy/security-properties",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.intermediate.user.secret",
+                  "path": "fields/intermediate/user/secret",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.user.access_keys",
+                  "path": "fields/intermediate/user/access-keys",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.user.access_statistics",
+                  "path": "fields/intermediate/user/access-statistics",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.intermediate.user.key_management",
+                  "path": "fields/intermediate/user/key-management",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.intermediate.process",
+              "path": "fields/intermediate/process",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.intermediate.process.executable",
+                  "path": "fields/intermediate/process/executable",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.intermediate.process.executable.permissions",
+                      "path": "fields/intermediate/process/executable/permissions",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.intermediate.process.executable.position",
+                      "path": "fields/intermediate/process/executable/position",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "xdm.intermediate.process.executable.position.start",
+                          "path": "fields/intermediate/process/executable/position/start",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "xdm.intermediate.process.executable.position.end",
+                          "path": "fields/intermediate/process/executable/position/end",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "xdm.intermediate.application",
+              "path": "fields/intermediate/application",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.intermediate.asn",
+              "path": "fields/intermediate/asn",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.intermediate.cloud",
+              "path": "fields/intermediate/cloud",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.intermediate.cloud.function",
+                  "path": "fields/intermediate/cloud/function",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "xdm.target",
+          "path": "fields/target",
+          "type": "document",
+          "children": [
+            {
+              "title": "xdm.target.host",
+              "path": "fields/target/host",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.target.agent",
+              "path": "fields/target/agent",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.target.identity",
+              "path": "fields/target/identity",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.target.identity.idp",
+                  "path": "fields/target/identity/idp",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.identity.app_registration",
+                  "path": "fields/target/identity/app-registration",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.target.identity.app_registration.owners",
+                      "path": "fields/target/identity/app-registration/owners",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.target.identity.group",
+                  "path": "fields/target/identity/group",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.identity.policy",
+                  "path": "fields/target/identity/policy",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.target.identity.policy.security_properties",
+                      "path": "fields/target/identity/policy/security-properties",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.target.identity.secret",
+                  "path": "fields/target/identity/secret",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.identity.access_keys",
+                  "path": "fields/target/identity/access-keys",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.identity.access_statistics",
+                  "path": "fields/target/identity/access-statistics",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.identity.key_management",
+                  "path": "fields/target/identity/key-management",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.target.user",
+              "path": "fields/target/user",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.target.user.idp",
+                  "path": "fields/target/user/idp",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.user.app_registration",
+                  "path": "fields/target/user/app-registration",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.target.user.app_registration.owners",
+                      "path": "fields/target/user/app-registration/owners",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.target.user.group",
+                  "path": "fields/target/user/group",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.user.policy",
+                  "path": "fields/target/user/policy",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.target.user.policy.security_properties",
+                      "path": "fields/target/user/policy/security-properties",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.target.user.secret",
+                  "path": "fields/target/user/secret",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.user.access_keys",
+                  "path": "fields/target/user/access-keys",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.user.access_statistics",
+                  "path": "fields/target/user/access-statistics",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.user.key_management",
+                  "path": "fields/target/user/key-management",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.target.location",
+              "path": "fields/target/location",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.target.process",
+              "path": "fields/target/process",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.target.process.executable",
+                  "path": "fields/target/process/executable",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.target.process.executable.permissions",
+                      "path": "fields/target/process/executable/permissions",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.target.process.executable.position",
+                      "path": "fields/target/process/executable/position",
+                      "type": "document",
+                      "children": [
+                        {
+                          "title": "xdm.target.process.executable.position.start",
+                          "path": "fields/target/process/executable/position/start",
+                          "type": "document",
+                          "children": []
+                        },
+                        {
+                          "title": "xdm.target.process.executable.position.end",
+                          "path": "fields/target/process/executable/position/end",
+                          "type": "document",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "xdm.target.application",
+              "path": "fields/target/application",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.target.asn",
+              "path": "fields/target/asn",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.target.cloud",
+              "path": "fields/target/cloud",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.target.cloud.function",
+                  "path": "fields/target/cloud/function",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.target.module",
+              "path": "fields/target/module",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.target.module.permissions",
+                  "path": "fields/target/module/permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.module.position",
+                  "path": "fields/target/module/position",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.target.module.position.start",
+                      "path": "fields/target/module/position/start",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.target.module.position.end",
+                      "path": "fields/target/module/position/end",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "xdm.target.registry",
+              "path": "fields/target/registry",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.target.registry_before",
+              "path": "fields/target/registry-before",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.target.file",
+              "path": "fields/target/file",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.target.file.permissions",
+                  "path": "fields/target/file/permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.file.position",
+                  "path": "fields/target/file/position",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.target.file.position.start",
+                      "path": "fields/target/file/position/start",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.target.file.position.end",
+                      "path": "fields/target/file/position/end",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "xdm.target.file_before",
+              "path": "fields/target/file-before",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.target.file_before.permissions",
+                  "path": "fields/target/file-before/permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.file_before.position",
+                  "path": "fields/target/file-before/position",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.target.file_before.position.start",
+                      "path": "fields/target/file-before/position/start",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.target.file_before.position.end",
+                      "path": "fields/target/file-before/position/end",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "xdm.target.resource",
+              "path": "fields/target/resource",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.target.resource_before",
+              "path": "fields/target/resource-before",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.target.virtualization",
+              "path": "fields/target/virtualization",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.target.virtualization.data_center",
+                  "path": "fields/target/virtualization/data-center",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.virtualization.data_store",
+                  "path": "fields/target/virtualization/data-store",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.virtualization.task",
+                  "path": "fields/target/virtualization/task",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.target.virtualization.vm",
+                  "path": "fields/target/virtualization/vm",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "xdm.observer",
+          "path": "fields/observer",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "xdm.alert",
+          "path": "fields/alert",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "xdm.network",
+          "path": "fields/network",
+          "type": "document",
+          "children": [
+            {
+              "title": "xdm.network.icmp",
+              "path": "fields/network/icmp",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.network.dhcp",
+              "path": "fields/network/dhcp",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.network.dns",
+              "path": "fields/network/dns",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.network.dns.dns_question",
+                  "path": "fields/network/dns/dns-question",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.network.dns.dns_resource_record",
+                  "path": "fields/network/dns/dns-resource-record",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.network.http",
+              "path": "fields/network/http",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.network.http.request",
+                  "path": "fields/network/http/request",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.network.http.request.headers",
+                      "path": "fields/network/http/request/headers",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.network.http.request.query_params",
+                      "path": "fields/network/http/request/query-params",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.network.http.response",
+                  "path": "fields/network/http/response",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.network.http.response.headers",
+                      "path": "fields/network/http/response/headers",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.network.http.http_header",
+                  "path": "fields/network/http/http-header",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "xdm.network.tls",
+              "path": "fields/network/tls",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.network.tls.client_certificate",
+                  "path": "fields/network/tls/client-certificate",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.network.tls.client_certificate.subject_details",
+                      "path": "fields/network/tls/client-certificate/subject-details",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.network.tls.client_certificate.issuer_details",
+                      "path": "fields/network/tls/client-certificate/issuer-details",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "title": "xdm.network.tls.server_certificate",
+                  "path": "fields/network/tls/server-certificate",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.network.tls.server_certificate.subject_details",
+                      "path": "fields/network/tls/server-certificate/subject-details",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.network.tls.server_certificate.issuer_details",
+                      "path": "fields/network/tls/server-certificate/issuer-details",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "xdm.network.dcerpc",
+              "path": "fields/network/dcerpc",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.network.ldap",
+              "path": "fields/network/ldap",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.network.vpn",
+              "path": "fields/network/vpn",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.network.browser",
+              "path": "fields/network/browser",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.network.browser.tab",
+                  "path": "fields/network/browser/tab",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.network.browser.frame",
+                  "path": "fields/network/browser/frame",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.network.browser.policy",
+                  "path": "fields/network/browser/policy",
+                  "type": "document",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "xdm.auth",
+          "path": "fields/auth",
+          "type": "document",
+          "children": [
+            {
+              "title": "xdm.auth.kerberos_tgt",
+              "path": "fields/auth/kerberos-tgt",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.auth.kerberos_tgs",
+              "path": "fields/auth/kerberos-tgs",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.auth.ntlm",
+              "path": "fields/auth/ntlm",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "xdm.auth.mfa",
+              "path": "fields/auth/mfa",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "xdm.logon",
+          "path": "fields/logon",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "xdm.database",
+          "path": "fields/database",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "xdm.email",
+          "path": "fields/email",
+          "type": "document",
+          "children": [
+            {
+              "title": "xdm.email.attachment",
+              "path": "fields/email/attachment",
+              "type": "document",
+              "children": [
+                {
+                  "title": "xdm.email.attachment.permissions",
+                  "path": "fields/email/attachment/permissions",
+                  "type": "document",
+                  "children": []
+                },
+                {
+                  "title": "xdm.email.attachment.position",
+                  "path": "fields/email/attachment/position",
+                  "type": "document",
+                  "children": [
+                    {
+                      "title": "xdm.email.attachment.position.start",
+                      "path": "fields/email/attachment/position/start",
+                      "type": "document",
+                      "children": []
+                    },
+                    {
+                      "title": "xdm.email.attachment.position.end",
+                      "path": "fields/email/attachment/position/end",
+                      "type": "document",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "XDM System Fields",
+      "path": "system-fields",
+      "type": "document",
+      "children": [
+        {
+          "title": "_insert_time",
+          "path": "system-fields/insert-time",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "_time",
+          "path": "system-fields/time",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "_vendor",
+          "path": "system-fields/vendor",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "_product",
+          "path": "system-fields/product",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "_reception_time",
+          "path": "system-fields/reception-time",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

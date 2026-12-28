@@ -12,6 +12,8 @@ Palo Alto Networks has introduced the following Cortex XDR mobile patch releases
 
 | **Release**     | **Description**                                                                                                                                        | **Release date**   |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------ |
+| iOS agent 9.4.1 | See [Cortex XDR agent 9.4.1 for iOS Admin Guide](https://app.gitbook.com/s/arAwnigzOwSqPp6rLUql/readme/release-notes-for-cortex-xdr-agent-app-for-ios) | December 27, 2026  |
+| iOS agent 9.4   | See [Cortex XDR agent 9.4 for iOS Admin Guide](https://app.gitbook.com/s/arAwnigzOwSqPp6rLUql/readme/release-notes-for-cortex-xdr-agent-app-for-ios)   | December 6, 2026   |
 | iOS agent 9.3   | See [Cortex XDR agent 9.3 for iOS Admin Guide](https://app.gitbook.com/s/SWFPEIBoXldQgCVj3v2G/readme/release-notes-for-cortex-xdr-agent-app-for-ios)   | August 17, 2026    |
 | iOS agent 9.2.1 | See [Cortex XDR agent 9.2.1 for iOS Admin Guide](https://app.gitbook.com/s/F35cjNUN0gfmSMoHZaoZ/readme/release-notes-for-cortex-xdr-agent-app-for-ios) | June 21, 2026      |
 | iOS agent 9.2   | See [Cortex XDR agent 9.2 for iOS Admin Guide](https://app.gitbook.com/s/F35cjNUN0gfmSMoHZaoZ/readme/cortex-xdr-agent-app-for-ios-overview)            | June 1, 2026       |
@@ -45,6 +47,7 @@ Palo Alto Networks has introduced the following Cortex XDR mobile patch releases
 
 | Release             | Description                                                                                                                                                                                                                             | Release date       |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
+| Android agent 9.4   | See [Cortex XDR agent 9.4 for Android Admin Guide](https://app.gitbook.com/s/6tqRoDgWNGh5PhSsBCsE/release-notes-for-cortex-xdr-app-for-android)                                                                                         | December 6, 2026   |
 | Android agent 9.3.2 | See [Cortex XDR agent 9.3 for Android Admin Guide](https://app.gitbook.com/s/nEfCCoGvJviwT2qZg51w/release-notes-for-cortex-xdr-app-for-android)                                                                                         | October 18, 2026   |
 | Android agent 9.3.1 | See [Cortex XDR agent 9.3 for Android Admin Guide](https://app.gitbook.com/s/nEfCCoGvJviwT2qZg51w/release-notes-for-cortex-xdr-app-for-android)                                                                                         | August 24, 2026    |
 | Android agent 9.3   | See [Cortex XDR agent 9.3 for Android Admin Guide](https://app.gitbook.com/s/nEfCCoGvJviwT2qZg51w/release-notes-for-cortex-xdr-app-for-android)                                                                                         | August 17, 2026    |

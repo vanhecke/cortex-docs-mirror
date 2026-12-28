@@ -3,8 +3,8 @@ description: >-
   To manage Traps functions from the command line on Windows endpoints, use
   Cytool.
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # Cytool for Windows

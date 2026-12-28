@@ -3,11 +3,17 @@ description: >-
   Learn how to effectively use the Cortex XDR agent for Mac by the different
   options described in this topic.
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # Use the Cortex XDR Agent for Mac
+
+{% hint style="info" %}
+#### **Note**
+
+The agent console is not available to end users on Targeted agents for macOS.
+{% endhint %}
 
 1.  Open the Cortex XDR Agent application.
 

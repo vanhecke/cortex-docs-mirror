@@ -1,0 +1,99 @@
+{
+  "book": "cortex-cli",
+  "title": "Cortex CLI",
+  "section": "cortex-cli",
+  "page_count": 15,
+  "tree": [
+    {
+      "title": "Cortex CLI",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Connect Cortex CLI",
+      "path": "connect-cortex-cli",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Authenticate credentials",
+      "path": "authenticate-credentials",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex CLI usage",
+      "path": "cortex-cli-usage",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Self-service API keys for CLI scans",
+      "path": "self-service-api-keys-for-cli-scans",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex CLI common command line reference guide",
+      "path": "cortex-cli-common-command-line-reference-guide",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex CLI for API Security",
+      "path": "cortex-cli-for-api-security",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex CLI for Cloud Workload Protection",
+      "path": "cortex-cli-for-cloud-workload-protection",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex CLI for Code Security",
+      "path": "cortex-cli-for-code-security",
+      "type": "document",
+      "children": [
+        {
+          "title": "Cortex CLI usage for Application Security",
+          "path": "cortex-cli-for-code-security/cortex-cli-usage-for-application-security",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cortex CLI Application Security command line reference",
+          "path": "cortex-cli-for-code-security/cortex-cli-application-security-command-line-reference",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cortex CLI pre-commit hooks",
+          "path": "cortex-cli-for-code-security/cortex-cli-pre-commit-hooks",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Pre-commit hook usage",
+          "path": "cortex-cli-for-code-security/pre-commit-hook-usage",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Cortex CLI pre-receive hooks",
+          "path": "cortex-cli-for-code-security/cortex-cli-pre-receive-hooks",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Pre-receive hook usage",
+          "path": "cortex-cli-for-code-security/pre-receive-hook-usage",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "book": "aws-onboarding",
+  "title": "AWS Manual Onboarding Guide",
+  "section": "amazon-web-services-manual-onboarding",
+  "page_count": 9,
+  "tree": [
+    {
+      "title": "AWS Manual Onboarding Guide",
+      "path": "readme",
+      "type": "document",
+      "children": [
+        {
+          "title": "Overview of the Onboarding Process",
+          "path": "readme/overview-of-the-onboarding-process",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Prerequisites",
+          "path": "readme/prerequisites",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Target AWS Resources Overview",
+          "path": "readme/target-aws-resources-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Phase 1: Create AWS cloud instance in Cortex",
+          "path": "readme/phase-1-create-aws-cloud-instance-in-cortex",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Phase 2: Provision the AWS resources",
+          "path": "readme/phase-2-provision-the-aws-resources",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Phase 3: Complete the onboarding wizard in Cortex",
+          "path": "readme/phase-3-complete-the-onboarding-wizard-in-cortex",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Manage configuration changes",
+          "path": "readme/manage-configuration-changes",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Offboarding and resource decommissioning (optional)",
+          "path": "readme/offboarding-and-resource-decommissioning-optional",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

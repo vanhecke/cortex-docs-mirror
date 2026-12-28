@@ -16,7 +16,9 @@ The following Windows operating systems support the Cortex XDR agent.
 Due to a limitation on Windows Servers, Cortex XDR agent will not register with the Microsoft Security Center.
 {% endhint %}
 
-### Install the Cortex XDR agent on unsupported-ACS OS versions
+<details>
+
+<summary>Install the Cortex XDR agent on unsupported-ACS OS versions</summary>
 
 Microsoft Trusted Signing (Azure Code Signing) Directive
 
@@ -33,6 +35,8 @@ The NO\_ACS\_SUPPORT flag cannot be provided as part of an existing Cortex XDR a
 {% endhint %}
 
 If upgrading from a 7.5-CE release line, even without explicitly providing the installer flag, the installer will detect that ACS is unsupported and will treat the installation as if the flag was given.
+
+</details>
 
 ### Windows 7
 

@@ -1,0 +1,243 @@
+{
+  "book": "cortex-commands",
+  "title": "Cortex Commands Guide",
+  "section": "cortex-commands-guide",
+  "page_count": 39,
+  "tree": [
+    {
+      "title": "Cortex commands overview",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Cortex Commands Guide",
+      "path": "cortex-commands-guide",
+      "type": "document",
+      "children": [
+        {
+          "title": "Cortex commands overview",
+          "path": "cortex-commands-guide/cortex-commands-overview",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Action commands",
+          "path": "cortex-commands-guide/action-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Analytics commands",
+          "path": "cortex-commands-guide/analytics-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "API keys commands",
+          "path": "cortex-commands-guide/api-keys-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "AppSec commands",
+          "path": "cortex-commands-guide/appsec-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "AppSec policy commands",
+          "path": "cortex-commands-guide/appsec-policy-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Asset commands",
+          "path": "cortex-commands-guide/asset-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Audit commands",
+          "path": "cortex-commands-guide/audit-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "BIOC commands",
+          "path": "cortex-commands-guide/bioc-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Case commands",
+          "path": "cortex-commands-guide/case-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Correlation rule commands",
+          "path": "cortex-commands-guide/correlation-rule-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Coverage commands",
+          "path": "cortex-commands-guide/coverage-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Dataset commands",
+          "path": "cortex-commands-guide/dataset-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Distribution commands",
+          "path": "cortex-commands-guide/distribution-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Endpoint commands",
+          "path": "cortex-commands-guide/endpoint-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Exceptions commands",
+          "path": "cortex-commands-guide/exceptions-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Exclusions commands",
+          "path": "cortex-commands-guide/exclusions-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "File commands",
+          "path": "cortex-commands-guide/file-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Findings commands",
+          "path": "cortex-commands-guide/findings-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Groups commands",
+          "path": "cortex-commands-guide/groups-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Hash exceptions commands",
+          "path": "cortex-commands-guide/hash-exceptions-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Indicators commands",
+          "path": "cortex-commands-guide/indicators-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Issues commands",
+          "path": "cortex-commands-guide/issues-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Playbooks commands",
+          "path": "cortex-commands-guide/playbooks-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Prevalence commands",
+          "path": "cortex-commands-guide/prevalence-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "RCS commands",
+          "path": "cortex-commands-guide/rcs-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Risk commands",
+          "path": "cortex-commands-guide/risk-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Scanner commands",
+          "path": "cortex-commands-guide/scanner-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Script commands",
+          "path": "cortex-commands-guide/script-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "System commands",
+          "path": "cortex-commands-guide/system-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Timeline commands",
+          "path": "cortex-commands-guide/timeline-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Triage commands",
+          "path": "cortex-commands-guide/triage-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "User commands",
+          "path": "cortex-commands-guide/user-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Vulnerability commands",
+          "path": "cortex-commands-guide/vulnerability-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "War Room commands",
+          "path": "cortex-commands-guide/war-room-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XQL commands",
+          "path": "cortex-commands-guide/xql-commands",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "XQL library commands",
+          "path": "cortex-commands-guide/xql-library-commands",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+---
+tags:
+  - cortex-xsiam
+---
+
+# xdm.source.asn
+
+The source IP address.
+
+|           |              |
+| --------- | ------------ |
+| Datatype  | Compound.Asn |
+| Dataclass | Compound     |
+
+## Fields
+
+#### `xdm.source.asn.as_number`
+
+|             |                                                                                    |
+| ----------- | ---------------------------------------------------------------------------------- |
+| Description | The autonomous system number (ASN) of the source IP address (auto-enriched field). |
+| Datatype    | Number                                                                             |
+| Dataclass   | Scalar                                                                             |
+| Examples    | 54538                                                                              |
+
+#### `xdm.source.asn.as_name`
+
+|             |                                                                            |
+| ----------- | -------------------------------------------------------------------------- |
+| Description | The autonomous system name of the source IP address (auto-enriched field). |
+| Datatype    | String                                                                     |
+| Dataclass   | Scalar                                                                     |
+| Examples    | PALO ALTO NETWORKS                                                         |
+
+#### `xdm.source.asn.isp`
+
+|             |                                                          |
+| ----------- | -------------------------------------------------------- |
+| Description | The autonomous system ISP name of the source IP address. |
+| Datatype    | String                                                   |
+| Dataclass   | Scalar                                                   |
+
+#### `xdm.source.asn.domain`
+
+|             |                                                            |
+| ----------- | ---------------------------------------------------------- |
+| Description | The autonomous system domain name of the source IP address |
+| Datatype    | String                                                     |
+| Dataclass   | Scalar                                                     |
+
+#### `xdm.source.asn.is_proxy`
+
+|             |                                                                                                                           |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Description | Indicates whether or not the the autonomous system of the source IP address is a proxy/VPN address (auto-enriched field). |
+| Datatype    | Boolean                                                                                                                   |
+| Dataclass   | Scalar                                                                                                                    |

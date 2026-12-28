@@ -1,0 +1,125 @@
+{
+  "book": "azure-onboarding",
+  "title": "Azure Manual Onboarding Guide",
+  "section": "microsoft-azure-manual-onboarding",
+  "page_count": 19,
+  "tree": [
+    {
+      "title": "Azure Manual Onboarding Guide",
+      "path": "readme",
+      "type": "document",
+      "children": [
+        {
+          "title": "Azure Manual Onboarding: Subscription Scope",
+          "path": "readme/azure-manual-onboarding-subscription-scope",
+          "type": "document",
+          "children": [
+            {
+              "title": "Prerequisites",
+              "path": "readme/azure-manual-onboarding-subscription-scope/prerequisites",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 1: Create Azure cloud instance in Cortex",
+              "path": "readme/azure-manual-onboarding-subscription-scope/phase-1-create-azure-cloud-instance-in-cortex",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 2: Platform Identity and Base Role",
+              "path": "readme/azure-manual-onboarding-subscription-scope/phase-2-platform-identity-and-base-role",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 3: Create security capability roles",
+              "path": "readme/azure-manual-onboarding-subscription-scope/phase-3-create-security-capability-roles",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 4: Audit Logs",
+              "path": "readme/azure-manual-onboarding-subscription-scope/phase-4-audit-logs",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 5: Complete the Azure onboarding wizard in Cortex",
+              "path": "readme/azure-manual-onboarding-subscription-scope/phase-5-complete-the-azure-onboarding-wizard-in-cortex",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Configuration values reference",
+              "path": "readme/azure-manual-onboarding-subscription-scope/configuration-values-reference",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Offboarding and resource decommissioning (optional)",
+              "path": "readme/azure-manual-onboarding-subscription-scope/offboarding-and-resource-decommissioning-optional",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "Azure Manual Onboarding: Management group or tenant scope",
+          "path": "readme/azure-manual-onboarding-management-group-or-tenant-scope",
+          "type": "document",
+          "children": [
+            {
+              "title": "Prerequisites",
+              "path": "readme/azure-manual-onboarding-management-group-or-tenant-scope/prerequisites",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 1: Create Azure cloud instance in Cortex",
+              "path": "readme/azure-manual-onboarding-management-group-or-tenant-scope/phase-1-create-azure-cloud-instance-in-cortex",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 2: Platform Identity and Base Role",
+              "path": "readme/azure-manual-onboarding-management-group-or-tenant-scope/phase-2-platform-identity-and-base-role",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 3: Create security capability roles",
+              "path": "readme/azure-manual-onboarding-management-group-or-tenant-scope/phase-3-create-security-capability-roles",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 4: Audit Logs",
+              "path": "readme/azure-manual-onboarding-management-group-or-tenant-scope/phase-4-audit-logs",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 5: Complete the Azure onboarding wizard in Cortex",
+              "path": "readme/azure-manual-onboarding-management-group-or-tenant-scope/phase-5-complete-the-azure-onboarding-wizard-in-cortex",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Reference: Summary of resources created",
+              "path": "readme/azure-manual-onboarding-management-group-or-tenant-scope/reference-summary-of-resources-created",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Offboarding and resource decommissioning (optional)",
+              "path": "readme/azure-manual-onboarding-management-group-or-tenant-scope/offboarding-and-resource-decommissioning-optional",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

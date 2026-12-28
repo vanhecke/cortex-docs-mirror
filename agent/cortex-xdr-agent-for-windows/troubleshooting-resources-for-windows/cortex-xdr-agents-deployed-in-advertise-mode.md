@@ -3,8 +3,8 @@ description: >-
   Depending on your Cortex XDR agent release, you can install or upgrade the
   agent in Advertise mode.
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # Cortex XDR Agents Deployed in Advertise Mode

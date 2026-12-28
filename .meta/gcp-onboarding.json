@@ -1,0 +1,198 @@
+{
+  "book": "gcp-onboarding",
+  "title": "GCP Manual Onboarding",
+  "section": "google-cloud-platform-manual-onboarding",
+  "page_count": 31,
+  "tree": [
+    {
+      "title": "GCP Manual Onboarding",
+      "path": "readme",
+      "type": "document",
+      "children": [
+        {
+          "title": "GCP Manual Onboarding Guide - Project Scope",
+          "path": "readme/gcp-manual-onboarding-guide-project-scope",
+          "type": "document",
+          "children": [
+            {
+              "title": "Overview of the Onboarding Process",
+              "path": "readme/gcp-manual-onboarding-guide-project-scope/overview-of-the-onboarding-process",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Prerequisites",
+              "path": "readme/gcp-manual-onboarding-guide-project-scope/prerequisites",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 1: GCP onboarding wizard",
+              "path": "readme/gcp-manual-onboarding-guide-project-scope/phase-1-gcp-onboarding-wizard",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 2: Platform service accounts",
+              "path": "readme/gcp-manual-onboarding-guide-project-scope/phase-2-platform-service-accounts",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 3: Scanner Service Account",
+              "path": "readme/gcp-manual-onboarding-guide-project-scope/phase-3-scanner-service-account",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 4: Audit Logs",
+              "path": "readme/gcp-manual-onboarding-guide-project-scope/phase-4-audit-logs",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 5: Complete the GCP onboarding wizard in Cortex",
+              "path": "readme/gcp-manual-onboarding-guide-project-scope/phase-5-complete-the-gcp-onboarding-wizard-in-cortex",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage configuration changes",
+              "path": "readme/gcp-manual-onboarding-guide-project-scope/manage-configuration-changes",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Configuration values reference",
+              "path": "readme/gcp-manual-onboarding-guide-project-scope/configuration-values-reference",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "GCP Manual Onboarding Guide - Folder Scope",
+          "path": "readme/gcp-manual-onboarding-guide-folder-scope",
+          "type": "document",
+          "children": [
+            {
+              "title": "Overview of the onboarding process",
+              "path": "readme/gcp-manual-onboarding-guide-folder-scope/overview-of-the-onboarding-process",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Prerequisites",
+              "path": "readme/gcp-manual-onboarding-guide-folder-scope/prerequisites",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 1: GCP onboarding wizard",
+              "path": "readme/gcp-manual-onboarding-guide-folder-scope/phase-1-gcp-onboarding-wizard",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 2: Platform service accounts",
+              "path": "readme/gcp-manual-onboarding-guide-folder-scope/phase-2-platform-service-accounts",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 3: Scanner Service Account",
+              "path": "readme/gcp-manual-onboarding-guide-folder-scope/phase-3-scanner-service-account",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 4: Audit Logs",
+              "path": "readme/gcp-manual-onboarding-guide-folder-scope/phase-4-audit-logs",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 5: Complete the GCP onboarding wizard in Cortex",
+              "path": "readme/gcp-manual-onboarding-guide-folder-scope/phase-5-complete-the-gcp-onboarding-wizard-in-cortex",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage configuration changes",
+              "path": "readme/gcp-manual-onboarding-guide-folder-scope/manage-configuration-changes",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Configuration values reference",
+              "path": "readme/gcp-manual-onboarding-guide-folder-scope/configuration-values-reference",
+              "type": "document",
+              "children": []
+            }
+          ]
+        },
+        {
+          "title": "GCP Manual Onboarding Guide - Organization Scope",
+          "path": "readme/gcp-manual-onboarding-guide-organization-scope",
+          "type": "document",
+          "children": [
+            {
+              "title": "Overview of the onboarding process",
+              "path": "readme/gcp-manual-onboarding-guide-organization-scope/overview-of-the-onboarding-process",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Prerequisites",
+              "path": "readme/gcp-manual-onboarding-guide-organization-scope/prerequisites",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 1: GCP onboarding wizard",
+              "path": "readme/gcp-manual-onboarding-guide-organization-scope/phase-1-gcp-onboarding-wizard",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 2: Platform service accounts",
+              "path": "readme/gcp-manual-onboarding-guide-organization-scope/phase-2-platform-service-accounts",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 3: Scanner Service Account",
+              "path": "readme/gcp-manual-onboarding-guide-organization-scope/phase-3-scanner-service-account",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 4: Audit Logs",
+              "path": "readme/gcp-manual-onboarding-guide-organization-scope/phase-4-audit-logs",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Phase 5: Complete the GCP onboarding wizard in Cortex",
+              "path": "readme/gcp-manual-onboarding-guide-organization-scope/phase-5-complete-the-gcp-onboarding-wizard-in-cortex",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Manage configuration changes",
+              "path": "readme/gcp-manual-onboarding-guide-organization-scope/manage-configuration-changes",
+              "type": "document",
+              "children": []
+            },
+            {
+              "title": "Configuration values reference",
+              "path": "readme/gcp-manual-onboarding-guide-organization-scope/configuration-values-reference",
+              "type": "document",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

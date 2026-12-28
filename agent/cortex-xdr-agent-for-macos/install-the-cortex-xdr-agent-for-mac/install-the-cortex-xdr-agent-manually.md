@@ -1,8 +1,8 @@
 ---
 description: Learn how to install the Cortex XDR agent manually on macOS endpoints.
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # Install the Cortex XDR Agent Manually
@@ -45,7 +45,7 @@ To install the Cortex XDR agent manually on a macOS endpoint:
    5. Enter the **User Name** and **Password** of the administrator with access to install software on the endpoint, and then select **Install Software**.
    6.  Wait for the Cortex XDR agent installation to complete.
 
-       ![CortexMacOs\_Install03.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-3b4ae267dee6f33ec6d994be90fb74db2271026b%2F716c0520d7ae88360edc9548cc4bb099ea23022828ef6d30cb41c6d8fd473652.png?alt=media)
+       ![CortexMacOs\_Install03.png](https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-3b4ae267dee6f33ec6d994be90fb74db2271026b%2F716c0520d7ae88360edc9548cc4bb099ea23022828ef6d30cb41c6d8fd473652.png?alt=media)
 
        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><h3>Tip</h3><p>The Cortex XDR agent logs any installation errors to <code>/var/log/install.log</code>. If installation fails for any reason, you can view this log to better understand the cause of the installation failure.</p></div>
 8. Approve Cortex XDR System Extensions.
@@ -55,10 +55,10 @@ To install the Cortex XDR agent manually on a macOS endpoint:
    2. Go to System Settings → Privacy & Security, and select **Details**.
    3.  Select both Cortex XDR System Extensions and select **OK** to allow them. Ignore the message informing that `The system needs to be restarted before it can be used` since this step is not required.
 
-       ![step-8-c.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-3fbe2cf5a070bf264d22127b8d868f7d71725436%2Ff9ee6cebecdc8b16d9cb3a0285286158c1a1b7e34c6807457f86e379214f298b.png?alt=media)
+       ![step-8-c.png](https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-3fbe2cf5a070bf264d22127b8d868f7d71725436%2Ff9ee6cebecdc8b16d9cb3a0285286158c1a1b7e34c6807457f86e379214f298b.png?alt=media)
    4.  Approve Cortex XDR Web Content Filter.
 
-       ![CortexMacOs\_Install07.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-970765acd14a9baaf4ba7547a132bf2ea3944fe7%2Fe9a82a074afec8066798c5dbcde9cc374fda0ae81e6041aa7e13a1fe810e7c19.png?alt=media)
+       ![CortexMacOs\_Install07.png](https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-970765acd14a9baaf4ba7547a132bf2ea3944fe7%2Fe9a82a074afec8066798c5dbcde9cc374fda0ae81e6041aa7e13a1fe810e7c19.png?alt=media)
 
        Select **Allow** to enable the Cortex XDR agent to monitor network events.
 
@@ -67,7 +67,7 @@ To install the Cortex XDR agent manually on a macOS endpoint:
 
     Due to the security settings, you must allow the Cortex XDR agent full disk access on your endpoint to enable full protection. If you do not authorize the agent full disk access on your endpoint, the agent provides only partial protection of files in the **/Applications** directory. The first time the agent detects an attempt to run an executable file located in another protected location on the endpoint as part of the anti-malware flow, macOS will deny the Cortex XDR agent access and prompts the user to grant full disk access.
 
-    ![CortexMacOs\_Install09.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-fa7b198579512ee34ce0c0a247607d584dc788e7%2F0fe6ec7bdae4610a1ebfbdaf77334290166b5b6853ff132f0db008fd0cc33a82.png?alt=media)
+    ![CortexMacOs\_Install09.png](https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-fa7b198579512ee34ce0c0a247607d584dc788e7%2F0fe6ec7bdae4610a1ebfbdaf77334290166b5b6853ff132f0db008fd0cc33a82.png?alt=media)
 
     To grant the Cortex XDR agent full disk access locally on the endpoint:
 
@@ -76,17 +76,25 @@ To install the Cortex XDR agent manually on a macOS endpoint:
     3. Select **pmd**.
     4.  Select **TrapsSecurityExtension**.
 
-        ![P\_S\_Full\_Disk\_Access\_screen.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-0850cfe9e79f92cd4cac04c7c9e2352449112751%2F5e22d3f6df841186497d943c905eae8b5d54cb65b01f084f0072a75723a19d13.png?alt=media)
-10. Approve Cortex XDR agent notifications.
+        ![P\_S\_Full\_Disk\_Access\_screen.png](https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-0850cfe9e79f92cd4cac04c7c9e2352449112751%2F5e22d3f6df841186497d943c905eae8b5d54cb65b01f084f0072a75723a19d13.png?alt=media)
+10. Grant the Accessibility permission.
+
+    Cortex XDR agent 9.4 and later requires the Accessibility permission.
+
+    1. Go to **System Settings** → **Privacy & Security**, and select **Accessibility**.
+    2. Turn on **Cortex XDR Agent**.
+11. Approve Cortex XDR agent notifications.
     1. After you install the Cortex XDR agent on the endpoint, the operating system will prompt a system notification requesting permissions to show Cortex XDR agent notifications.
     2.  Select **Options**, and then select **Allow**.
 
-        ![CortexMacOs\_Install13.png](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-777052097be25f6cade971e7c40e65896dfb9738%2F39bf431068474c439eafe060bedff7620ee2724c61a1c58c1cc75712525c1af9.png?alt=media)
+        ![CortexMacOs\_Install13.png](https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-777052097be25f6cade971e7c40e65896dfb9738%2F39bf431068474c439eafe060bedff7620ee2724c61a1c58c1cc75712525c1af9.png?alt=media)
     3. If the system notification is no longer visible, you can approve permissions in System Settings → **Notifications**. Select Cortex XDR agent and select **Allow Notifications**.
-11. Verify the Cortex XDR agent connection and protection status.
-    1. To open the Cortex XDR agent console, select the agent icon in the menu bar, and select **Open Console**.
+12. Verify the Cortex XDR agent connection and protection status.
+    1.  To open the Cortex XDR agent console, select the agent icon in the menu bar, and select **Open Console**.
+
+        <div data-gb-custom-block data-tag="hint" data-style="info" class="hint hint-info"><p>On agents with the Targeted agent type, end users can't open the agent console. To verify the connection, check the endpoint status in <strong>Inventory</strong> → <strong>Endpoints</strong> → <strong>All Endpoints</strong>.</p></div>
     2.  Select **Check In Now** to initiate a connection with your Cortex XDR tenant. If successful, the **Connection** field updates to display your Cortex XDR tenant, and the **Last Check In** field updates to display the last check in date and time.
 
-        ![Cortex\_MacOS\_Installation\_11.jpg](https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-81005d53ec19c9c8764e6e9e2069cd8ddc472f08%2F69c072ff392a081215d025a17f4af523362d6d3ec15f448403713d77e93d2ed1.jpg?alt=media)
+        ![Cortex\_MacOS\_Installation\_11.jpg](https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-81005d53ec19c9c8764e6e9e2069cd8ddc472f08%2F69c072ff392a081215d025a17f4af523362d6d3ec15f448403713d77e93d2ed1.jpg?alt=media)
 
         <div data-gb-custom-block data-tag="hint" data-style="warning" class="hint hint-warning"><h3>Warning</h3><p>If the Cortex XDR agent does not connect to Cortex XDR, verify your internet connection and check the <a href="../cortex-xdr-agent-for-mac-requirements">Cortex XDR Agent for Mac Requirements</a>. If the agent still does not connect, contact Palo Alto Networks support.</p></div>

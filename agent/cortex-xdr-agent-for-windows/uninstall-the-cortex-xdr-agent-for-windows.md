@@ -1,7 +1,7 @@
 ---
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # Uninstall the Cortex XDR agent for Windows

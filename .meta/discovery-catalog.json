@@ -1,0 +1,57 @@
+{
+  "book": "discovery-catalog",
+  "title": "Discovery Catalog",
+  "section": "discovery-catalog",
+  "page_count": 8,
+  "tree": [
+    {
+      "title": "Discovery Catalog",
+      "path": "readme",
+      "type": "document",
+      "children": [
+        {
+          "title": "Alibaba Cloud Services",
+          "path": "readme/alibaba-cloud",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "AWS Services",
+          "path": "readme/aws",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Azure Services",
+          "path": "readme/azure",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "GCP Services",
+          "path": "readme/gcp",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "IBM Cloud Services",
+          "path": "readme/ibm-cloud",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "OCI Services",
+          "path": "readme/oci",
+          "type": "document",
+          "children": []
+        },
+        {
+          "title": "Event-based Asset Ingestion (EAI)",
+          "path": "readme/eai",
+          "type": "document",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

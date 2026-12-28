@@ -1,7 +1,7 @@
 ---
 tags:
-  - cortex-xdr-agent-9.3
   - cortex-xdr-agent
+  - cortex-xdr-agent-9.4
 ---
 
 # macOS 15 Sequoia system extensions configuration file
@@ -27,8 +27,8 @@ When applying the configuration profile on older OS versions, and then upgrading
 
 #### Signed configuration profile
 
-{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-2176676ef3399a2d68907b68540e14881e66162b%2FCortexXDR_SystemExtensionsSequoia_V1_SignedPANW.mobileconfig.zip?alt=media" %}
+{% file src="https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-2176676ef3399a2d68907b68540e14881e66162b%2FCortexXDR_SystemExtensionsSequoia_V1_SignedPANW.mobileconfig.zip?alt=media" %}
 
 #### Unsigned configuration profile
 
-{% file src="https://517755450-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FuBmMrMEHkk0xAv8axZos%2Fuploads%2Fgit-blob-cda489fd903ae1383d69af0cdad7d3242686da60%2FCortexXDR_SystemExtensionsSequoia_V1_Unsigned.mobileconfig.zip?alt=media" %}
+{% file src="https://1768291249-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FF17StndVKnnS2AnrmZNW%2Fuploads%2Fgit-blob-cda489fd903ae1383d69af0cdad7d3242686da60%2FCortexXDR_SystemExtensionsSequoia_V1_Unsigned.mobileconfig.zip?alt=media" %}

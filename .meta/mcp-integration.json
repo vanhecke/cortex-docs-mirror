@@ -1,0 +1,50 @@
+{
+  "book": "mcp-integration",
+  "title": "MCP Integration Contributor Guide",
+  "section": "mcp-integration-contributor-guide",
+  "page_count": 7,
+  "tree": [
+    {
+      "title": "Get started with MCP integration development",
+      "path": "readme",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Required MCP commands",
+      "path": "required-mcp-commands",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "MCPApiModule",
+      "path": "mcpapimodule",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Python implementation",
+      "path": "python-implementation",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Authentication patterns",
+      "path": "authentication-patterns",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Vendor-specific customizations",
+      "path": "vendor-specific-customizations",
+      "type": "document",
+      "children": []
+    },
+    {
+      "title": "Test your integration",
+      "path": "test-your-integration",
+      "type": "document",
+      "children": []
+    }
+  ]
+}
