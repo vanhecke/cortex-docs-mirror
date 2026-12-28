@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "LASTPASS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the user to view/manage the admins in the application. Recommended Value: At most [ 5 ]",
+  "finding_id": "160001231",
+  "finding_type": "Number of Account Admins is not reviewed",
+  "generates_finding": false,
+  "name": "Number of Admins",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-lastpass-account-2b1861e0-b6c7-407d-96d6-08906ee478be",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin Console' from the bottom left. Click on 'Users' from the top menu. Manage the roles as per suggested value. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-lastpass-account-2b1861e0-b6c7-407d-96d6-08906ee478be",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

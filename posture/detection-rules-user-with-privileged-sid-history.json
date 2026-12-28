@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies user accounts that have privileged SIDs in their sIDHistory attribute. Attackers may inject privileged SIDs into this attribute to grant an account elevated rights without adding it to privileged groups.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "User with privileged SID history",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/user-with-privileged-sid-history",
+  "platform_module": "ITDR",
+  "remediation": "Remove the privileged SIDs from the sIDHistory attribute of the user account. Use PowerShell to clear the sIDHistory: Set-ADUser -Identity -Remove @{sIDHistory=}. Investigate how the privileged SIDs were added, as this may indicate a compromise or unauthorized change.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/user-with-privileged-sid-history",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

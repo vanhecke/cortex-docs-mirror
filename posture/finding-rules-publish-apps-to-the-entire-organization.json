@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users in the organization can publish apps to the entire organization. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160003092",
+  "finding_type": "Publish apps to the entire organization is not restricted",
+  "generates_finding": false,
+  "name": "Publish apps to the entire organization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/publish-apps-to-the-entire-organization",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Publish apps to the entire organization' under App settings Toggle to the suggested recommended value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/publish-apps-to-the-entire-organization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

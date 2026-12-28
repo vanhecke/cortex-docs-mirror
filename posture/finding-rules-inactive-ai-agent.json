@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "GCLOUD_VERTEX_AI_AIPLATFORM_REASONING_ENGINE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "The AI agent has not been invoked in the last 30 days, although AI Platform activity is logged for its project. Inactive AI agents keep their identities, permissions, tools, and data connections, which increases the attack surface available to adversaries without delivering business value. Inactive agents should be reviewed and removed if they are no longer needed.",
+  "finding_id": "110000007",
+  "finding_type": "AI asset invocation found",
+  "generates_finding": false,
+  "name": "Inactive AI Agent",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/inactive-ai-agent",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/inactive-ai-agent",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

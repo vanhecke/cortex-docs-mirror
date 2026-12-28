@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable Single Sign-On (SSO) to allow users to access multiple applications with a single set of login credentials, enhancing convenience and security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003061",
+  "finding_type": "SSO is not enforced",
+  "generates_finding": false,
+  "name": "Enable Single Sing On (SSO) for Atlassian",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-single-sing-on-sso-for-atlassian",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Copy details from your identity provider to your Atlassian organization Go to admin.atlassian.com. Select your organization if you have more than one. Select Security > Identity providers. Select your identity provider Directory. Select Set up SAML single sign-on. Add SAML details. Save SAML configuration.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-single-sing-on-sso-for-atlassian",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

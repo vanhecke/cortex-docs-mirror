@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies duplicate (CNF-conflicted) accounts in Active Directory. When a domain controller detects a replication conflict where two objects share the same name, it renames the duplicate by appending a CNF: marker to the CN. These conflicted objects indicate replication issues or process failures and should be investigated and removed.",
+  "finding_id": "90000020",
+  "finding_type": "Duplicate account",
+  "generates_finding": false,
+  "name": "Duplicate account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/duplicate-account",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/duplicate-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

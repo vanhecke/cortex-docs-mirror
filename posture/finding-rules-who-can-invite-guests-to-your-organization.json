@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ASANA_WORKSPACE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This controls who can invite guests into the organization. Recommended Value: Should be equal to [ Admins only ]",
+  "finding_id": "160000659",
+  "finding_type": "Who can invite guests to your organization is not configured",
+  "generates_finding": false,
+  "name": "Who can invite guests to your organization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-can-invite-guests-to-your-organization",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Asana' application. Click on dropdown near 'profile' icon. Click on 'Admin console'. From Left menu navigate to 'Security'. Click on 'Guest settings'. check for 'Invite permissions'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-can-invite-guests-to-your-organization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

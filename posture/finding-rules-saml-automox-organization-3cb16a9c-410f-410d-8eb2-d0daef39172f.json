@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "SAML single sign-on (SSO) gives all your users a way to control and secure access to the Automox platform. Recommended Value: Should be equal to [ Enable ]",
+  "finding_id": "160002984",
+  "finding_type": "SAML is not enabled",
+  "generates_finding": false,
+  "name": "SAML",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/saml-automox-organization-3cb16a9c-410f-410d-8eb2-d0daef39172f",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Automox' application Click on three dots menu on the top right corner Click on 'Security' Navigate to 'SAML Select recommended option for setting for 'SAML'",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/saml-automox-organization-3cb16a9c-410f-410d-8eb2-d0daef39172f",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

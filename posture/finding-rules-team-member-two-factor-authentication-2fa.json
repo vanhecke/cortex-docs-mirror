@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting Adds a second verification step to protect agent accounts. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002241",
+  "finding_type": "Team member - Two-Factor Authentication (2FA) is not enabled",
+  "generates_finding": false,
+  "name": "Team member - Two-Factor Authentication (2FA)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-member-two-factor-authentication-2fa",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Zendesk instance as an admin. Open Admin Center → Account → Security → Advanced. Scroll to the Authentication section. Find the setting for Two-Factor Authentication. Check the box labeled “Require two-factor authentication for all team members. Click Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-member-two-factor-authentication-2fa",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

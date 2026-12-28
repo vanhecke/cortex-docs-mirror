@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ASANA_WORKSPACE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "These settings control session duration for web and desktop users using standard authentication( SAML timeout setting overrides this setting ). Recommended Value: Should be equal to [ Log out after 14 days ]",
+  "finding_id": "160000656",
+  "finding_type": "Session duration for standard authentication is not configured",
+  "generates_finding": false,
+  "name": "Session duration for standard authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-duration-for-standard-authentication",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Asana' application. Click on dropdown near 'profile' icon. Click on 'Admin console'. From Left menu navigate to 'Security'. Click on 'Session management'. Check for 'Session duration'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-duration-for-standard-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

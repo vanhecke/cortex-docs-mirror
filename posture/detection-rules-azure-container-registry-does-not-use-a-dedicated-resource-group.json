@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "CONTAINER_REGISTRY"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Container Registry (ACR) residing within resource groups containing other resources face accidental deletion risks. This misconfiguration increases the likelihood of data loss and service disruption. Azure Container Registry resources should be deployed in dedicated resource groups. Sharing a resource group with other resources increases the risk of accidental deletion; deleting the shared resource group would remove the ACR and all its container images. An attacker could exploit this by gaining control of a resource within the shared resource group and subsequently deleting the ACR. The impact of this misconfiguration is the potential loss of all container images stored in the affected ACR. Maintaining a dedicated resource group for each ACR isolates it from other resources, preventing accidental deletion and minimizing the impact of potential attacks. This practice improves operational resilience and reduces the risk of significant service disruptions. To mitigate this risk, ensure each Azure Container Registry is deployed in its own dedicated resource group. Regularly review resource group memberships to identify and rectify any ACRs sharing resource groups with other resources. Implement strong access controls to prevent unauthorized deletion of resource groups.",
+  "finding_id": "60000251",
+  "finding_type": "Azure Container Registry does not use a dedicated resource group",
+  "generates_finding": true,
+  "name": "Azure Container Registry does not use a dedicated resource group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-container-registry-does-not-use-a-dedicated-resource-group",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Container Registry - Manual remediation steps: To remediate this alert, move all non-ACR resources to another resource group. To move resources to another resource group follow below URL: https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/move-resource-group-and-subscription",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-container-registry-does-not-use-a-dedicated-resource-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

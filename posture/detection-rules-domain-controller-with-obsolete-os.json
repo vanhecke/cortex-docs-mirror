@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers running operating systems that are no longer supported by Microsoft (e.g. Windows Server 2008, 2012). Domain Controllers running older OS versions pose a critical risk as they manage domain security and no longer receive security patches.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain Controller with obsolete OS",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-with-obsolete-os",
+  "platform_module": "ITDR",
+  "remediation": "Plan and execute an upgrade of the Domain Controller to a supported Windows Server version. If the DC cannot be upgraded immediately, isolate it from the network as much as possible and implement compensating controls. Decommission the DC if it is no longer needed.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-with-obsolete-os",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

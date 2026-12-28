@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Add a watermark when viewing a shared screen. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002411",
+  "finding_type": "Add a watermark when viewing a shared screen is not configured",
+  "generates_finding": false,
+  "name": "Add a watermark when viewing a shared screen",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/add-a-watermark-when-viewing-a-shared-screen",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to the Zoom web portal as an admin. Go to Account Management > Account Settings. Click the Security tab. Find the setting \"Only authenticated users can join meetings\" and ensure it is enabled. Go to the Meeting tab. Under the Schedule Meeting section, find the setting \"Add watermark\" and enable it. This will make the watermark option available when scheduling meetings.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/add-a-watermark-when-viewing-a-shared-screen",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

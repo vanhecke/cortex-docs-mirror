@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Displays a Security Category prompt on these tasks, enabling you to restrict access by security category segment: 1.Create Course Create Program 3.Edit Course 4.Edit Program. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002236",
+  "finding_type": "Security Categories is not enabled",
+  "generates_finding": false,
+  "name": "Enable Security Categories",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-security-categories",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. With the search bar in the top right corner, search for \"Edit Tenant Setup - HCM\". Go to \"Enable Security Categories\" select the suitable option Click on \"OK\" button at the bottom",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-security-categories",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

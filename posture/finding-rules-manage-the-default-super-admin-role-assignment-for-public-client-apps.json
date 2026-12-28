@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Automatically assign the super admin role to all newly created public client apps. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000053",
+  "finding_type": "Manage the default super admin role assignment for public client apps is not configured",
+  "generates_finding": false,
+  "name": "Manage the default super admin role assignment for public client apps",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/manage-the-default-super-admin-role-assignment-for-public-client-apps",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to the Okta Admin Console using your Admin Account. Navigate to Settings > Account. In the public client app, admins manage the default super admin role assignment for public client apps. Do not uncheck Automatically assign the Super Admin role to all newly created public client applications. Click save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/manage-the-default-super-admin-role-assignment-for-public-client-apps",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

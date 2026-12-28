@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies computer accounts that are members of privileged Active Directory groups. Computer accounts rarely need elevated domain privileges, and their presence in these groups may indicate an attacker attempting to blend in or maintain persistence.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Computer account in a privileged group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-account-in-a-privileged-group",
+  "platform_module": "ITDR",
+  "remediation": "Remove the computer account from the privileged group(s). Computer accounts rarely require elevated domain privileges. Review the group membership and remove the computer from any privileged groups such as Domain Admins, Enterprise Admins, or Schema Admins unless there is a documented business justification.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-account-in-a-privileged-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

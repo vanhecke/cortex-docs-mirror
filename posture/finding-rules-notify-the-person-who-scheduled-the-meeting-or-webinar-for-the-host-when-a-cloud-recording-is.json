@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to notify the person who scheduled the meeting or webinar for the host when a cloud recording is available. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002354",
+  "finding_type": "Notify the person who scheduled the meeting or webinar for the host when a cloud recording is available is not configured",
+  "generates_finding": false,
+  "name": "Notify the person who scheduled the meeting or webinar for the host when a cloud recording is available",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notify-the-person-who-scheduled-the-meeting-or-webinar-for-the-host-when-a-cloud-recording-is",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in. You can do this either as a regular user (to change your own settings) or as an admin (to change the setting for all users in your account). Click \"Settings\" in the left-hand navigation menu. Click the \"Meeting\" tab. Scroll down to the \"Email Notification\" section. Find the setting \"When a cloud recording is available\". Ensure this main toggle is ON. Below that, you'll see the option \"Send a copy to the person who scheduled the meeting/webinar for the host\". Check the box next to \"Send a copy to the person who scheduled the meeting/webinar for the host\" to enable notifications for the scheduler.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notify-the-person-who-scheduled-the-meeting-or-webinar-for-the-host-when-a-cloud-recording-is",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

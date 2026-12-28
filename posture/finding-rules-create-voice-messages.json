@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting controls whether users can leave audio messages in chats and channels. Recommended Value: Should be equal to [ ChatsOnly ]",
+  "finding_id": "160001494",
+  "finding_type": "Create voice messages is not configured",
+  "generates_finding": false,
+  "name": "Create voice messages",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/create-voice-messages",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Teams Admin portal (https://admin.teams.microsoft.com). Expand 'Messaging' from left panel. Click on 'Messaging policies'. Click on 'Global (Org-wide default)' policy name. Select suggested option from 'Create voice messages' dropdown menu. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/create-voice-messages",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

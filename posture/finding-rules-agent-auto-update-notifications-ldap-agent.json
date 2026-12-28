@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Superior org admins, read-only admins, mobile admins, and app admins receive automatic agent update email notifications by default. Potentially, dozens of email notifications could be sent daily. To reduce the number of notifications, these admins can unsubscribe from automatic agent update email notifications. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000097",
+  "finding_type": "LDAP Agent is not configured",
+  "generates_finding": false,
+  "name": "Agent auto-update notifications: LDAP Agent",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/agent-auto-update-notifications-ldap-agent",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Okta Admin Console with the admin account. Navigate to Settings > Account. In the \"Admin Email Notifications\" section, click on \"Edit,\" then go to the \"Global Notifications.\" Checkbox Agent Auto-Update Notifications: LDAP Agent. Click \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/agent-auto-update-notifications-ldap-agent",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

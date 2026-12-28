@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_GROUP_POLICY_OBJECT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Group Policy Objects with dangerous permissions granted to non-privileged identities. Compromised GPO permissions can be used to push malicious settings to all affected computers and users.",
+  "finding_id": "90000036",
+  "finding_type": "GPO with insecure permissions",
+  "generates_finding": false,
+  "name": "GPO with insecure permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/gpo-with-insecure-permissions",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/gpo-with-insecure-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

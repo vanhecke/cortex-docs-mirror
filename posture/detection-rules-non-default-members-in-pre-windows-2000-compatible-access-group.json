@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_GROUP"
+  ],
+  "attack_tactics": [
+    "TA0007 (TA0007)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies when the Pre-Windows 2000 Compatible Access group has members other than the default 'Authenticated Users' group. Adding additional members to this group grants them read access to Active Directory objects that may contain sensitive information. This is often done for legacy application compatibility but should be reviewed and minimized.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Non-default members in Pre-Windows 2000 Compatible Access group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-default-members-in-pre-windows-2000-compatible-access-group",
+  "platform_module": "ITDR",
+  "remediation": "Review the members of the Pre-Windows 2000 Compatible Access group and remove any that are not required for legacy application compatibility. The default configuration should only include 'Authenticated Users'. Document any exceptions that are required for business purposes.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-default-members-in-pre-windows-2000-compatible-access-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

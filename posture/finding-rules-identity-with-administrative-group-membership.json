@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies identities that belong to highly privileged administrative groups (e.g. Domain Admins, Enterprise Admins). Compromise of these accounts grants full control over the directory.",
+  "finding_id": "90000015",
+  "finding_type": "Identity with administrative group membership",
+  "generates_finding": false,
+  "name": "Identity with administrative group membership",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-administrative-group-membership",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-administrative-group-membership",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

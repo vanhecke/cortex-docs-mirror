@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ENTRAID_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "Identifies an Entra ID user that has no MFA method registered. Without MFA, the user account is protected only by a password, which can lead to account compromise.",
+  "finding_id": "200000007",
+  "finding_type": "MFA not enrolled",
+  "generates_finding": false,
+  "name": "Entra ID User Has Not Registered Any MFA Method",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/entra-id-user-has-not-registered-any-mfa-method",
+  "platform_module": "SAAS_IDENTITY",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/entra-id-user-has-not-registered-any-mfa-method",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting lets the user view/manage the account admins in the application. Recommended Value: At most [ 5 ]",
+  "finding_id": "160001231",
+  "finding_type": "Number of Account Admins is not reviewed",
+  "generates_finding": false,
+  "name": "Number of Account Admins",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-account-admins-snowflake-account-cc0cb56d-b944-4a64-860b-cc88c49060c6",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. In the left-hand navigation pane, click on Admin > Users. This will display the list of users in your Snowflake account. Navigate and click on 'Users & Roles'. Manage role as per suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-account-admins-snowflake-account-cc0cb56d-b944-4a64-860b-cc88c49060c6",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

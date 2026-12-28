@@ -1,0 +1,27 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "A predefined role assignment was found at a hierarchy level",
+  "finding_id": "40000010",
+  "finding_type": "Predefined Role Assignment Found",
+  "generates_finding": false,
+  "name": "Predefined Role Assignment Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/predefined-role-assignment-found",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/predefined-role-assignment-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

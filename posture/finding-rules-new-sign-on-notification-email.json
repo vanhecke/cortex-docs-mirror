@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "End users receive an email notification if they sign in from a new or unrecognized client. This email contains user sign-on details such as the web browser and operating system used to sign in, in addition to the time and location of authentication. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000037",
+  "finding_type": "New sign-on notification email is not enabled",
+  "generates_finding": false,
+  "name": "New sign-on notification email",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/new-sign-on-notification-email",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Admin Console, click Security > General. Go to 'Security notification emails' section and Click 'Edit'. Select the recommended value from the 'New sign-on notification email' dropdown. Click 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/new-sign-on-notification-email",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

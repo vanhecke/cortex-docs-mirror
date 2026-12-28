@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Requires a special character in the password (!, @, #...). Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002274",
+  "finding_type": "Have at least 1 special character is not required",
+  "generates_finding": false,
+  "name": "Have at least 1 special character",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/have-at-least-1-special-character",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the profile page expand the 'Advanced' section of side navigation panel. Click 'Security' from the expanded section. Check the 'Have at least 1 special character' checkbox. Click the save button at the bottom of the section.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/have-at-least-1-special-character",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

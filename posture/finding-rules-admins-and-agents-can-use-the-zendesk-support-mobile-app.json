@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Permit admins and agents to use the Zendesk Support mobile app for better accessibility and support management. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000435",
+  "finding_type": "Admins and agents can use the Zendesk Support mobile app is not configured",
+  "generates_finding": false,
+  "name": "Admins and agents can use the Zendesk Support mobile app",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/admins-and-agents-can-use-the-zendesk-support-mobile-app",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Allow admins and agents can use the Zendesk Support mobile app In Admin Center, click Account in the sidebar, then select Security > More settings. On the Zendesk Support tab, Check Mobile app. Click Save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/admins-and-agents-can-use-the-zendesk-support-mobile-app",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ARTICULATE_GLOBAL_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows user to view/manage admins in the application. Recommended Value: At most [ 5 ]",
+  "finding_id": "160001231",
+  "finding_type": "Number of Account Admins is not reviewed",
+  "generates_finding": false,
+  "name": "Number of Admins",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-articulate-global-organization-451e222e-9124-4c3e-a3d2-c40e4efdd518",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the application. Navigate to the profile icon from the top right corner. Click on the 'Account' option under the profile icon. Click on the 'Manage Team' option from the left side panel. Select the 'Admins' tab. Manage roles as per suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-articulate-global-organization-451e222e-9124-4c3e-a3d2-c40e4efdd518",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

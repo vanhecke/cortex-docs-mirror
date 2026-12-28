@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AWS_IAM_ROLE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Unvalidated authentication in an AWS Cognito service role with excessive privileges allows unauthorized access to AWS resources. AWS Cognito manages user identities for applications. A Cognito service role defines permissions for services accessing resources; the 'amr' field indicates authentication method. If 'amr' lacks authentication validation, an unauthenticated user with a valid token can assume the role. A role with excessive privileges ('*' wildcard in action and resource) enables lateral movement and widespread unauthorized access. Impact includes data breaches, account compromise, and service disruption. Restricting Cognito service role privileges according to least privilege principles mitigates this risk, preventing unauthorized access and improving security posture. Implement least privilege: Restrict Cognito service roles to only necessary actions and resources. Avoid using '*' wildcards. Regularly review and update permissions to ensure they remain appropriate. For guest access, assign a dedicated role with minimal privileges.",
+  "finding_id": "60000860",
+  "finding_type": "AWS Cognito service role with wide privileges does not validate authentication",
+  "generates_finding": true,
+  "name": "AWS Cognito service role with wide privileges does not validate authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-cognito-service-role-with-wide-privileges-does-not-validate-authentication",
+  "platform_module": "CSPM",
+  "remediation": "To remove the policy which have excessive permission from the guess access role, Log in to the AWS console. Navigate to the IAM service. Click on Roles. Click on the reported IAM role. Under 'Permissions policies' section, remove the policy having excessive permissions and assign a limited permission policy as required for a particular role.",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-cognito-service-role-with-wide-privileges-does-not-validate-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Prevents cross-site scripting attacks. For example, text/html forces html files to be downloaded to the client as attachments rather than viewed inline in the browser. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160001737",
+  "finding_type": "Downloadable Mime Types is not enforced",
+  "generates_finding": false,
+  "name": "Downloadable Mime Types",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/downloadable-mime-types",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to 'System Security' from the home page, then click 'High Security Properties' Provide the suggested value from 'A list of comma separated attachment mime types that do not render inline in the browser.' text field. Click the 'Save' button at the bottom of the section.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/downloadable-mime-types",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

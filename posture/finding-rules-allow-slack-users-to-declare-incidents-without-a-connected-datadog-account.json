@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Anyone in your Slack workspace can run /datadog incident to declare incidents even if they haven’t connected their account; unconnected users are assigned a generic “Slack app user” as incident commander. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000215",
+  "finding_type": "Allow Slack users to declare incidents without a connected Datadog account is not configured",
+  "generates_finding": false,
+  "name": "Allow Slack users to declare incidents without a connected Datadog account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-slack-users-to-declare-incidents-without-a-connected-datadog-account",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to Incidents > Settings. Enable Slack if not enabled. Toggle to enable Allow Slack users to declare incidents without a connected Datadog account. Additionally you can check box Include Slack workspace guests. Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-slack-users-to-declare-incidents-without-a-connected-datadog-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Edit misconfigured Certificate Authority ACL (ESC7) to ensure that only authorized users and groups have the necessary permissions to manage or modify certificate authorities, preventing unauthorized changes or misuse. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000289",
+  "finding_type": "Edit misconfigured Certificate Authority ACL (ESC7) is not restricted",
+  "generates_finding": false,
+  "name": "Edit misconfigured Certificate Authority ACL (ESC7)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-misconfigured-certificate-authority-acl-esc7",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Identify the misconfigured ACL entry (for example - “Manage CA” permission granted to the “authenticated users” built-in group) and remove any unnecessary permissions granting built-in groups “Mange CA” or/and “Manage certificates” permissions.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-misconfigured-certificate-authority-acl-esc7",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

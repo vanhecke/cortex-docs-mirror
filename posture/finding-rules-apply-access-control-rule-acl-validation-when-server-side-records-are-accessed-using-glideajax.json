@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enforce ACL validation for server-side records accessed via GlideAjax APIs in ServiceNow to ensure proper authorization. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000420",
+  "finding_type": "Apply access control rule (ACL) validation when server-side records are accessed using GlideAjax APIs within a client script for ServiceNow is not enforced",
+  "generates_finding": false,
+  "name": "Apply access control rule (ACL) validation when server-side records are accessed using GlideAjax APIs within a client script for ServiceNow",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/apply-access-control-rule-acl-validation-when-server-side-records-are-accessed-using-glideajax",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Set the following property 'glide.script.secure.ajaxgliderecord' as true. For setting ServiceNow properties, see Add system property documentation.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/apply-access-control-rule-acl-validation-when-server-side-records-are-accessed-using-glideajax",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

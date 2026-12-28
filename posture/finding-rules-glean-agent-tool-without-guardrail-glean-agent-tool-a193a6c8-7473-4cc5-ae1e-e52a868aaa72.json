@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "GLEAN_AGENT_TOOL"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified an agent tool that is operating without any guardrail configuration. Guardrails define safety boundaries and behavioral constraints for AI agent tools; without them, tools may produce harmful outputs or be exploited to perform unauthorized actions on behalf of users.",
+  "finding_id": "180000009",
+  "finding_type": "No system instructions configured",
+  "generates_finding": false,
+  "name": "Glean Agent Tool without Guardrail",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/glean-agent-tool-without-guardrail-glean-agent-tool-a193a6c8-7473-4cc5-ae1e-e52a868aaa72",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/glean-agent-tool-without-guardrail-glean-agent-tool-a193a6c8-7473-4cc5-ae1e-e52a868aaa72",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

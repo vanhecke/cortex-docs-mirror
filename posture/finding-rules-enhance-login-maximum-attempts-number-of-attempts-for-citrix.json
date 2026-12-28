@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Limit the number of login attempts allowed before locking the account in Citrix to prevent unauthorized access through repeated attempts. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000354",
+  "finding_type": "Enhance 'login maximum attempts' - Number of attempts for Citrix is not restricted",
+  "generates_finding": false,
+  "name": "Enhance 'login maximum attempts' - Number of attempts for Citrix",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enhance-login-maximum-attempts-number-of-attempts-for-citrix",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In Citrix Share file dashboard- Go to \"Settings>Admin Settings\". Go to \"Security>Login & Security Policy\". In \"Account lock-out configuration\" and set at least five in \"failed log in attempts\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enhance-login-maximum-attempts-number-of-attempts-for-citrix",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

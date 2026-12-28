@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0009 (TA0009)"
+  ],
+  "attack_techniques": [
+    "T1530 (T1530)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [],
+  "description": "Snowflake account is configured with a storage integration that uses an over-privileged cloud identity without bucket-level access restrictions. This misconfiguration may allow unintended or broad access to cloud storage resources, increasing the risk of data exposure or misuse.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Snowflake Account With Over-Privileged Storage Integration Without Storage Restrictions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/snowflake-account-with-over-privileged-storage-integration-without-storage-restrictions",
+  "platform_module": "DSPM",
+  "remediation": "Manual steps: Snowflake Account - Limit the Storage Integration Allowed Locations: Sign in to the Snowflake environment. Navigate to the SQL Worksheet, or any other Snowflake feature that allows to execute commands on the objects in the environment. Change the STORAGE_ALLOWED_LOCATIONS attribute of the Storage Integration. This can be done with the ALTER STORAGE INTEGRATION command. Snowflake Account - Delete the Storage Integration: Sign in to the Snowflake environment. In the left panel, navigate click on Inegrations under Data. Identify the integration {entity}. Click on the three dots icon next to its name, and select Drop.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/snowflake-account-with-over-privileged-storage-integration-without-storage-restrictions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

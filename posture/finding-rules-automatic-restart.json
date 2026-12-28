@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This is selected by default. This means that after an update, the device automatically restarts the operating system. Recommended Value: Should be equal to [ Do not enable automatic restart after updates are installed ]",
+  "finding_id": "160002995",
+  "finding_type": "Automatic Restart is not configured",
+  "generates_finding": false,
+  "name": "Automatic Restart",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-restart",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Automox' application Click on 'Automate' dropdown on top menu Click on 'Policies' Edit or Add policy Navigate to 'Automatic Restart' Select recommended option for setting for 'Automatic Restart'",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-restart",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows team members to add and edit private channels. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001480",
+  "finding_type": "Add and edit private channels is not configured",
+  "generates_finding": false,
+  "name": "Add and edit private channels",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/add-and-edit-private-channels",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Teams Admin portal (https://admin.teams.microsoft.com). Expand 'Teams' from left panel. Click on 'Manage Teams'. Click on team name. Click on settings tab. Click on 'Edit' beside member permissions. Under 'Message permissions' toggle the 'Add and edit private channels' to suggested value. Click on 'Apply' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/add-and-edit-private-channels",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

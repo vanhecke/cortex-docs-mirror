@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JAMF_PRO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Certificate installation step is skipped during enrollment if your environment has an SSL certificate that was obtained from an internal CA or a trusted third-party vendor. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000009",
+  "finding_type": "Skip certificate installation during enrollment is not configured",
+  "generates_finding": false,
+  "name": "Skip certificate installation during enrollment",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/skip-certificate-installation-during-enrollment",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to https://{company domain}.jamfcloud.com/ as admin user. In the left corner click on the settings option. Choose the Global option and go to \"User-Initiated enrollment\" tab. Under 'General' tab go to \"Skip certificate installation during enrollment\". Choose the recommended value for this setting. [Enable]",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/skip-certificate-installation-during-enrollment",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

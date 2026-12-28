@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SYNCPLICITY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows users to view geo-location information about where the download occurred. Recommended Value: Should be equal to [ Allow senders the ability to track geo-location information for file downloads ]",
+  "finding_id": "160002834",
+  "finding_type": "Shared Links Geo-location Privacy Policy is not restricted",
+  "generates_finding": false,
+  "name": "Shared Links Geo-location Privacy Policy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/shared-links-geo-location-privacy-policy",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the top right corner. Click on 'Policies'. Click on the Policy Sets tab. Click on the policy set name from the list. Expand the 'Security' section under Policies. Click on 'File Sharing' to expand. Navigate to the 'Shared Links Geo-location Privacy Policy'. Select the suggested value from the options listed. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/shared-links-geo-location-privacy-policy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

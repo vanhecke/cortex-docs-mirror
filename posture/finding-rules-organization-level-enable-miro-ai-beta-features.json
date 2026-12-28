@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Miro actively evolving AI capabilities. Enable access to beta features to access the latest improvements as soon as they are available. Recommended Value: Should be equal to [ No one can use ]",
+  "finding_id": "160001290",
+  "finding_type": "Enable Miro AI Beta Features is not enabled",
+  "generates_finding": false,
+  "name": "Organization level: Enable Miro AI Beta Features",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-enable-miro-ai-beta-features",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'profile icon' from the top right corner. Click on the 'Admin Console' menu. In the Admin panel, click on 'Organization' from the left-hand menu. Navigate to the 'Feature activation' section under Organization. Navigate to the 'Miro AI' section. Toggle the option for 'Enable Miro AI Beta Features' as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-enable-miro-ai-beta-features",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

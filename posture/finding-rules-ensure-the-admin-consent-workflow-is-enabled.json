@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This workflow should be enabled to ensure users have their apps verified prior to installation. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000279",
+  "finding_type": "Ensure the admin consent workflow is is not enabled",
+  "generates_finding": false,
+  "name": "Ensure the admin consent workflow is enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-the-admin-consent-workflow-is-enabled",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In the Microsoft 365 Admin Center, Select Admin Centers, and Microsoft Entra ID. Select Enterprise applications from the Azure Navigation pane. Under Security select Consent and permissions. Under Manage select Admin consent settings and set Users can request admin consent to apps they are unable to consent to Yes. Under the Reviewers choose the Roles, Groups that you would like to review user generated app consent requests. Select Save at the top of the window.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-the-admin-consent-workflow-is-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SENTRY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enables data scrubbing for all projects. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003048",
+  "finding_type": "Data Scrubber is not required",
+  "generates_finding": false,
+  "name": "Require Data Scrubber",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-data-scrubber",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to settings in the left panel. Select 'Security & Privacy' under the organization. Navigate 'Require Data Scrubber' under DATA SCRUBBING. Toggle 'Allow Join Requests' button to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-data-scrubber",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

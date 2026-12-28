@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting determines what content shared link expiration applies to. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000742",
+  "finding_type": "Invited collaborators expiration settings is not properly configured",
+  "generates_finding": false,
+  "name": "Invited collaborators expiration settings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/invited-collaborators-expiration-settings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Admin Console' at the bottom left corner. Click on 'Enterprise Settings' in the left menu. Click on 'Content & Sharing' under the navigation tab. Navigate to the 'Auto expiration' section. Select the suggested value for 'Invited Collaborators Expiration Settings' checkbox. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/invited-collaborators-expiration-settings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

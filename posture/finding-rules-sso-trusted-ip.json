@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SPLUNK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting is used to set IP addresses to be accepted as trusted logins from, Comma-separated list to use for more than one IP address number. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002072",
+  "finding_type": "SSO Trusted IP is not enforced",
+  "generates_finding": false,
+  "name": "SSO Trusted IP",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sso-trusted-ip",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to 'Settings' on the top right of the dashboard. Click on the 'Server Settings' under the 'System' section. Click on 'General Settings'. Enter the suggested IP Addresses for trusted logins under 'SSO Trusted IP'. Navigate to the bottom of the page and click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sso-trusted-ip",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

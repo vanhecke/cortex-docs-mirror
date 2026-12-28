@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DOCUSIGN_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting specifies a timeout duration in minutes to prevent an account session from remaining active indefinitely. This timeout setting includes web browser and mobile web browser sessions. Recommended Value: At most [ 30 ]",
+  "finding_id": "160002930",
+  "finding_type": "Session Timeout is not configured",
+  "generates_finding": false,
+  "name": "Web App Session Timeout",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/web-app-session-timeout",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' from the top menu. Click on 'Security Settings' from the left side panel. Enter the suggested value in 'Web App Session timeout(minutes)' text box. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/web-app-session-timeout",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

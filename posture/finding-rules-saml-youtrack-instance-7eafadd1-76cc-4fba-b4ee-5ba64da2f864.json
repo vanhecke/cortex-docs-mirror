@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "YOUTRACK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows enforcement of SAML SSO so that all organization members must authenticate via an identity provider (IdP). Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002935",
+  "finding_type": "SAML is not enforced",
+  "generates_finding": false,
+  "name": "SAML",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/saml-youtrack-instance-7eafadd1-76cc-4fba-b4ee-5ba64da2f864",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Administration' icon in the top right corner. Click on 'Access Management'. Click on 'Auth modules'. Select 'SAML' from Auth modules list. Add SAML details and click on the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/saml-youtrack-instance-7eafadd1-76cc-4fba-b4ee-5ba64da2f864",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

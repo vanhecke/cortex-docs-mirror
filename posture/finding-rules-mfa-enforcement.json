@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "REDIS_LABS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enforces MFA for all members of the Organization during login to redis labs cloud. This will add an extra layer of security to the user's account. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002777",
+  "finding_type": "MFA enforcement is not enabled",
+  "generates_finding": false,
+  "name": "MFA enforcement",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mfa-enforcement",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to the 'Account Settings' from the side left panel. Navigate to the 'Security' section. Select the suggested value for the 'MFA enforcement' toggle button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mfa-enforcement",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

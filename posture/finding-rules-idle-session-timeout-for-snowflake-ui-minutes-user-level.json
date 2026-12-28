@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "For Snowsight, the number of minutes in which a session can be idle before a user must authenticate to Snowflake again. Recommended Value: At most [ 15 ]",
+  "finding_id": "160002012",
+  "finding_type": "Idle Session Timeout For Snowflake UI (Minutes) - User Level is not configured",
+  "generates_finding": false,
+  "name": "Idle Session Timeout For Snowflake UI (Minutes) - User Level",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-session-timeout-for-snowflake-ui-minutes-user-level",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. Go to the Worksheet tab. For each policy in 'Custom Session Policy - User Level' alter the policy using ALTER SESSION POLICY query (https://docs.snowflake.com/en/sql-reference/sql/alter-session-policy). Set SESSION_UI_IDLE_TIMEOUT_MINS as per the recommended value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-session-timeout-for-snowflake-ui-minutes-user-level",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

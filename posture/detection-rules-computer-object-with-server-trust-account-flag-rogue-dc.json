@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0003 (TA0003)",
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Detects computer objects with the SERVER_TRUST_ACCOUNT (0x2000) UAC flag and Domain Controllers primary group (516) that lack TRUSTED_FOR_DELEGATION, indicating a rogue DC.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Computer object with Server Trust Account flag (rogue DC)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-object-with-server-trust-account-flag-rogue-dc",
+  "platform_module": "ITDR",
+  "remediation": "Immediately investigate the computer object. Remove the SERVER_TRUST_ACCOUNT flag from userAccountControl and reset the primary group ID to 515 (Domain Computers). Check for signs of compromise including unauthorized DCSync activity. Review who has DS-Install-Replica permissions on the domain.",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-object-with-server-trust-account-flag-rogue-dc",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

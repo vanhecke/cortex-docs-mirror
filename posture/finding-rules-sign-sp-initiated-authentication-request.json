@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Workday signs authentication request messages with the private key (x509 Private Key Pair). You need to provide the public key to your SAML providers. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002185",
+  "finding_type": "Force Password Reset Upon Login is not required",
+  "generates_finding": false,
+  "name": "Sign SP-initiated Authentication Request",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sign-sp-initiated-authentication-request",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right. Click on 'Workbench'. Click on 'Account Administration'. Navigate to the 'Actions' section and click on 'Edit Tenant Setup-Security'. Select a suggested value for the 'Sign SP-initiated Authentication Request' checkbox. Select an option from the list under 'Sign SP-initiated Authentication Request'. Click on the 'OK' button at the bottom.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sign-sp-initiated-authentication-request",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

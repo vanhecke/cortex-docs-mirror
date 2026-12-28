@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DOCUSIGN_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting determines whether recipient authentication is required, configurable by the sender, or disabled for the account. This setting applies to Phone Authentication, SMS Authentication, and Knowledge-Based ID checks. Recommended Value: Should be equal to [ Any recipient must authenticate on every envelope sent from this account ]",
+  "finding_id": "160000884",
+  "finding_type": "Recipient Authentication Settings is not properly configured",
+  "generates_finding": false,
+  "name": "Recipient Authentication Settings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/recipient-authentication-settings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' from the top menu. Click on 'Security Settings' from the left side panel. Select the suggested value for 'Recipient Authentication Settings' under 'Authentication Settings'. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/recipient-authentication-settings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

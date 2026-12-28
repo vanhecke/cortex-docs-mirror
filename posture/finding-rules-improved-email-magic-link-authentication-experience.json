@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Email magic links now allow end users to authenticate in two different contexts. They can authenticate in the same location where they click the magic link; or, if they click the link in a different browser, they can enter a one-time password to proceed. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000045",
+  "finding_type": "Improved email magic link authentication experience is not configured",
+  "generates_finding": false,
+  "name": "Improved email magic link authentication experience",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/improved-email-magic-link-authentication-experience",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions:",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/improved-email-magic-link-authentication-experience",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

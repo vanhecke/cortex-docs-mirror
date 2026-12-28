@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Peer to peer connection while only two people are in a meeting. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002400",
+  "finding_type": "Peer to peer connection while only two people are in a meeting is not configured",
+  "generates_finding": false,
+  "name": "Peer to peer connection while only two people are in a meeting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/peer-to-peer-connection-while-only-two-people-are-in-a-meeting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Meeting\" tab. Under \"In Meeting (Advanced)\", locate the setting \"Peer to Peer connection while only 2 people in a meeting\". Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/peer-to-peer-connection-while-only-two-people-are-in-a-meeting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

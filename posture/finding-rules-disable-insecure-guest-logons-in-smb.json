@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Disable insecure guest logons in SMB to prevent unauthorized access. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000534",
+  "finding_type": "Insecure guest logons' in SMB is not disabled",
+  "generates_finding": false,
+  "name": "Disable 'Insecure guest logons' in SMB",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-insecure-guest-logons-in-smb",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-insecure-guest-logons-in-smb",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

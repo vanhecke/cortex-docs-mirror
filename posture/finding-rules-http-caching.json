@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MULESOFT_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "All calls to the API must include a client ID and client secret for an application that is registered to use the API. This policy will require updates to the RAML/OAS definition in order to function. You can obtain the RAML/OAS snippet. Recommended Value: Should be equal to [ Applied to all Environments ]",
+  "finding_id": "160002753",
+  "finding_type": "HTTP Caching is not required",
+  "generates_finding": false,
+  "name": "HTTP Caching",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/http-caching",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to Anypoint Platform using an account that has the Organization Administrator permission. In the navigation bar or the main Anypoint Platform page, click API Manager. In API Manager, select Automated Policies from the left navigation menu. Click Apply new automated policy. Select the HTTP Caching policy that you want to configure as a provided policy. You can configure any included policies as an automated policy. Click Apply.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/http-caching",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

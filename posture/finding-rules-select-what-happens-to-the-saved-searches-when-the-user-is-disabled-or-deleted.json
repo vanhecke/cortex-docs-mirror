@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BUSINESSMAP_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If this setting is enabled, any user who is disabled or deleted will trigger an action on their saved searches. Recommended Value: Should be equal to [ Remove public links (includes BI links) for all saved searches where the user is an owner, regardless of whether they are shared with someone. For the shared ones, transfer ownership to the first user that the filter is shared with ]",
+  "finding_id": "160002570",
+  "finding_type": "Select what happens to the saved searches when the user is disabled or deleted",
+  "generates_finding": false,
+  "name": "Select what happens to the saved searches when the user is disabled or deleted",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/select-what-happens-to-the-saved-searches-when-the-user-is-disabled-or-deleted",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Gear icon' on top right corner. Navigate and click on 'Security & Audit' section. Navigate to the 'Select what happens to the saved searches when the user is disabled or deleted' section. Toggle or select the 'Select what happens to the saved searches when the user is disabled or deleted' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/select-what-happens-to-the-saved-searches-when-the-user-is-disabled-or-deleted",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

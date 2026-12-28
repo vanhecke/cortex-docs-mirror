@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_GROUP_POLICY_OBJECT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Collects Group Policy Object settings from Active Directory including password policies, Kerberos ticket lifetimes, audit policies, privilege assignments, and LM hash storage configuration. Used as a data source for detection rules that identify insecure GPO configurations.",
+  "finding_id": "90000035",
+  "finding_type": "GPO with insecure policy settings",
+  "generates_finding": false,
+  "name": "GPO with insecure policy settings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/gpo-with-insecure-policy-settings",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/gpo-with-insecure-policy-settings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

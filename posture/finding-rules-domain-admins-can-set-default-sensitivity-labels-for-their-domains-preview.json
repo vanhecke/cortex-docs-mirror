@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Domain admins can set a default sensitivity label for their domains. The label they set will override your organization's default labels in Microsoft Purview, as long as it has a higher priority than the existing default labels set for your tenant. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003072",
+  "finding_type": "Domain admins can set default sensitivity labels for their domains (preview) is not configured",
+  "generates_finding": false,
+  "name": "Domain admins can set default sensitivity labels for their domains (preview)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/domain-admins-can-set-default-sensitivity-labels-for-their-domains-preview",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Domain admins can set default sensitivity labels for their domains ' under Information protection Toggle to the suggested recommended value.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/domain-admins-can-set-default-sensitivity-labels-for-their-domains-preview",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

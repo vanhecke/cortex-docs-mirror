@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensure MailTips are enabled for end users, Improves user experience and security by enabling MailTips. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000319",
+  "finding_type": "MailTips are enabled for end users is not ensured",
+  "generates_finding": false,
+  "name": "Ensure MailTips are enabled for end users",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-mailtips-are-enabled-for-end-users",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To enable MailTips, use the Exchange Online PowerShell Module: Run Microsoft Exchange Online PowerShell Module Connect using Connect-ExchangeOnline Run the following PowerShell command: Set-OrganizationConfig -MailTipsAllTipsEnabled $true -MailTipsExternalRecipientsTipsEnabled $true -MailTipsGroupMetricsEnabled $true -MailTipsLargeAudienceThreshold '25'",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-mailtips-are-enabled-for-end-users",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

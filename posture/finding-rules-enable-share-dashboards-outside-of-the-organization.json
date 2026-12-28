@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SUMOLOGIC_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allows people outside the organization view a dashboard without logging in. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002088",
+  "finding_type": "Share Dashboards Outside of the Organization is not enabled",
+  "generates_finding": false,
+  "name": "Enable Share Dashboards Outside of the Organization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-share-dashboards-outside-of-the-organization",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Administration' from the left panel. Click on 'Security' under 'Administration'. Navigate to the 'Policies' tab. Set the suggested value for 'Enable Share Dashboards Outside of the Organization' checkbox under the 'Share Dashboards Outside of the Organization' section.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-share-dashboards-outside-of-the-organization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

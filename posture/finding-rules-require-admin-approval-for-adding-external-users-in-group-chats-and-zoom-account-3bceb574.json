@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Require admin approval for adding external users in group chats and channels. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002348",
+  "finding_type": "Admin approval for adding external users in group chats and channels is not required",
+  "generates_finding": false,
+  "name": "Require admin approval for adding external users in group chats and channels",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-admin-approval-for-adding-external-users-in-group-chats-and-zoom-account-3bceb574",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Team Chat Management\" then \"External Connections.\" Go to the \"Connections\" tab. Locate the account you want to configure settings for and click the ellipses icon (...), then click \"Edit account settings.\" Enable the setting \"Require admin approval to add users from this account to chats and channels.\"",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-admin-approval-for-adding-external-users-in-group-chats-and-zoom-account-3bceb574",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

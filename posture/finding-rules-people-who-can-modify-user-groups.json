@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting configures permission to modify user groups. Recommended Value: Should be one of these values: [ Workspace Owners and Admins only ], [ Workspace Owners only ]",
+  "finding_id": "160001951",
+  "finding_type": "People who can modify user groups is not configured",
+  "generates_finding": false,
+  "name": "People who can modify user groups",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/people-who-can-modify-user-groups",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Manage Organization' in the top right corner. Click on the 'Workspace ' option from the left panel. Click on any workspace on the workspace listing page. Click on 'Manage' from the top right corner and click on the 'Settings' option from the drop-down. Click on the 'Permissions' tab. Navigate to 'User groups' section and click on the 'Expand' button. Select the suggested value for the 'People who can modify user groups' drop-down. Click on the 'Save' button. Note: Follow steps from 3 to 9 for every workspace under organization.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/people-who-can-modify-user-groups",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

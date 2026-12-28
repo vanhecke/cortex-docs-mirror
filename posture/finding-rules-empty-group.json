@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_GROUP"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory groups that have no members. Empty groups may indicate stale or misconfigured group objects.",
+  "finding_id": "90000045",
+  "finding_type": "Empty group",
+  "generates_finding": false,
+  "name": "Empty group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/empty-group",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/empty-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

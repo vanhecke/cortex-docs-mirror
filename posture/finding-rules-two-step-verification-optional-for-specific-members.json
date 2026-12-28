@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Make enabling two-step verification optional for some members—even when it’s required for the team. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000905",
+  "finding_type": "Malware shared by a team member is not configured",
+  "generates_finding": false,
+  "name": "Two-step verification optional for specific members",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/two-step-verification-optional-for-specific-members",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the dropbox application. Click on 'Admin console' menu from left menu bar. Click on 'Settings' menu from left menu bar. Click on 'Two-step verification' option under 'Authentication' section. Select suggested value for 'Optional for specific members' dropdown. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/two-step-verification-optional-for-specific-members",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

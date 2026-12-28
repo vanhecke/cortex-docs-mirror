@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_CERTIFICATE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Collects certificate attributes from Active Directory including encryption algorithm, key size, signature algorithm, and ownership information. Used as a data source for detection rules that identify certificates with weak or insecure configurations.",
+  "finding_id": "90000044",
+  "finding_type": "Certificate with insecure attributes",
+  "generates_finding": false,
+  "name": "Certificate with insecure attributes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/certificate-with-insecure-attributes",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/certificate-with-insecure-attributes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

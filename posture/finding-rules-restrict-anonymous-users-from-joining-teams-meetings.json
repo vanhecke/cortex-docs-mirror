@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "By restricting anonymous users from joining Microsoft Teams meetings you have full control over meeting access. Anonymous users may not be from your organization and could have joined for malicious purposes such as gaining information about your organization through conversations. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000263",
+  "finding_type": "Anonymous users from joining Teams meetings is not restricted",
+  "generates_finding": false,
+  "name": "Restrict anonymous users from joining Teams meetings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-anonymous-users-from-joining-teams-meetings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Click the link above to reach the Microsoft Secure Score page. Select the Improvement action “Restrict anonymous users from joining Teams meetings”. Click on the tab titled “Implementation” for remediation instructions.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-anonymous-users-from-joining-teams-meetings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

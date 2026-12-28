@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MONGODB_ATLAS_CLUSTER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "The MongoDB Atlas cluster does not have cloud backup enabled, meaning no automated snapshots are taken and the data cannot be restored after accidental deletion or corruption.",
+  "finding_id": "80000036",
+  "finding_type": "MongoDB Atlas cluster without automatic backups",
+  "generates_finding": false,
+  "name": "MongoDB Atlas Cluster Without Automatic Backups",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mongodb-atlas-cluster-without-automatic-backups",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mongodb-atlas-cluster-without-automatic-backups",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

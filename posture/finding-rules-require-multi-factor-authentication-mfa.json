@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MONGODB_ATLAS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enforces MFA for all members of the Organization during login. This will add an extra layer of security to the user's account. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002738",
+  "finding_type": "Two-Factor Authentication is not enabled",
+  "generates_finding": false,
+  "name": "Require Multi-Factor Authentication (MFA)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-multi-factor-authentication-mfa",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select an organization by clicking the dropdown menu in the upper left corner. Click on the 'Organization Settings' option from the bottom of the left side panel. Toggle the 'Require Multi-Factor Authentication' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-multi-factor-authentication-mfa",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

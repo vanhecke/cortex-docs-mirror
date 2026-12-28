@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enforce IP range restrictions on every login request in Salesforce to control access based on approved IP addresses. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000392",
+  "finding_type": "Login IP ranges on every request for Salesforce is not enforced",
+  "generates_finding": false,
+  "name": "Enforce login IP ranges on every request for Salesforce",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-login-ip-ranges-on-every-request-for-salesforce",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, in the Quick Find box, enter Session Settings, then select Session Settings. Select Enforce login IP ranges on every request.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-login-ip-ranges-on-every-request-for-salesforce",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

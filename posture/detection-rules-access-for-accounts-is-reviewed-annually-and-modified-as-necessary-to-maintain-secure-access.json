@@ -1,0 +1,28 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT",
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Access to your SaaS apps, whether through a regular user account or through a service account, must be safeguarded. While you might have good practices in place for authorizing initial access prior to account provisioning, it is equally important to review all accounts annually to ensure that the privileges that are in place are still necessary.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Access for accounts is reviewed annually and modified as necessary to maintain secure access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/access-for-accounts-is-reviewed-annually-and-modified-as-necessary-to-maintain-secure-access",
+  "platform_module": "SSPM",
+  "remediation": "DataDog: Datadog Tenant - Please follow steps below to remediate violation for : Teams Zoom: Zoom Account - Please follow steps below to remediate violation for : Select data center regions to use for hosting their real-time meeting and webinar traffic.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/access-for-accounts-is-reviewed-annually-and-modified-as-necessary-to-maintain-secure-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

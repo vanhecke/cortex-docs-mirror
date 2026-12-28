@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to enable the Meeting Templates setting. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002454",
+  "finding_type": "Meeting Templates is not configured",
+  "generates_finding": false,
+  "name": "Meeting Templates",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/meeting-templates",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings > Meeting tab. Under \"Schedule Meeting,\" find the \"Meeting Templates\" setting. Click \"Manage Templates\". In the \"Enable for Account\" column, check the boxes next to the default templates you want to enable. You can also create custom templates here. Click \"Done\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/meeting-templates",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

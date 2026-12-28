@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BUSINESSMAP_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow only Account Owners, authors of business rules, or users with whom the business rule is shared to edit or delete business rules. If disabled, users with Manage Business Rules admin privilege will be able to edit or delete business rules too. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002562",
+  "finding_type": "Only Account Owners, Authors or Shared with users can edit or delete business rules is not disabled",
+  "generates_finding": false,
+  "name": "Only Account Owners, Authors or Shared with users can edit or delete business rules",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-account-owners-authors-or-shared-with-users-can-edit-or-delete-business-rules",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Gear icon' on top right corner. Navigate and click on 'Security & Audit' section. Navigate to the 'Only Account Owners, Authors or Shared with users can edit or delete business rules' section. Toggle the 'Only Account Owners, Authors or Shared with users can edit or delete business rules' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-account-owners-authors-or-shared-with-users-can-edit-or-delete-business-rules",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

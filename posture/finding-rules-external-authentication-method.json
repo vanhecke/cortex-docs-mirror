@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SPLUNK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The setting is used to support external authentication for the application. Recommended Value: Should not be equal to [ None ]",
+  "finding_id": "160002067",
+  "finding_type": "External Authentication Method is not configured",
+  "generates_finding": false,
+  "name": "External Authentication Method",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/external-authentication-method",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to 'Settings' on the top right of the dashboard. Click on the 'Settings' and select 'Authentication method' under the 'Users and Authentication' section. Under 'External Authentication Method', select the suggested option as per the requirement.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/external-authentication-method",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

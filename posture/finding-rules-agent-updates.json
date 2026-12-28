@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "By default, agent updates install automatically. Use the Automatic agent updates toggle to enabled or disabled this behavior. Recommended Value: Should be equal to [ Enable ]",
+  "finding_id": "160002985",
+  "finding_type": "Agent Updates is not enabled",
+  "generates_finding": false,
+  "name": "Agent Updates",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/agent-updates",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Automox' application Click on three dots menu on the top right corner Click on 'Agent' Navigate to 'Agent Updates' Select recommended option for setting for 'Agent Updates'",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/agent-updates",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

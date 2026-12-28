@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SYNCPLICITY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting is used when a user no longer has access to a shared folder; that folder will be automatically wiped from all connected devices. Recommended Value: Should be equal to [ When a user is removed from a shared Syncplicity folder, permanently delete the folder on all the user’s computers and devices ]",
+  "finding_id": "160002831",
+  "finding_type": "Wipe Shared Folders when Folder Access is Removed is not configured",
+  "generates_finding": false,
+  "name": "Wipe Shared Folders when Folder Access is Removed",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/wipe-shared-folders-when-folder-access-is-removed",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the top right corner. Click on 'Policies'. Click on the 'Policy Sets' tab. Click on the policy set name from the list. Expand the 'Security' section under policies. Click on the 'Remote Wipe' to expand. Navigate to the 'Wipe Shared Folders when Folder Access is Removed'. Select the suggested value from the options listed. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/wipe-shared-folders-when-folder-access-is-removed",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

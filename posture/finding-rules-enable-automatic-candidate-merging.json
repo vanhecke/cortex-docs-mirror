@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Automatically merges duplicate candidates when candidates apply to a job posting on an external career site. You use the Put Candidate web service to upload candidate information. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002220",
+  "finding_type": "Automatic Candidate Merging is not enabled",
+  "generates_finding": false,
+  "name": "Enable Automatic Candidate Merging",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-automatic-candidate-merging",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. With the search bar in the top right corner, search for \"Edit Tenant Setup - Recruiting\". Go to \"Enable Automatic Candidate Merging\" select the suitable option Click on \"OK\" button at the bottom",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-automatic-candidate-merging",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "INFORMATICA_ADDRESS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enables configuring safe listing IPs that would be allowed to access the application. Recommended Value: At least [ 1 ]",
+  "finding_id": "160002664",
+  "finding_type": "Use Trusted IP Ranges is not configured",
+  "generates_finding": false,
+  "name": "Use Trusted IP Ranges",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/use-trusted-ip-ranges",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login into the Application. Click on 'Administrator' on the 'My Services' page. Click on the 'Organization Settings' menu. Navigate to the 'Authentication' section. Select the suggested value for the 'Use Trusted IP Ranges' checkbox. Input the required details in the textbox against 'Allowed Trusted IP Ranges'. Click on the 'Save' button which is in the right upper corner.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/use-trusted-ip-ranges",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

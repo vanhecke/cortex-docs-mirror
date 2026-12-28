@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Prohibit forking of private repositories in GitHub to protect sensitive code and data. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000368",
+  "finding_type": "Private repository forking for Github is not disabled",
+  "generates_finding": false,
+  "name": "Disable private repository forking for Github",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-private-repository-forking-for-github",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In top right corner of GitHub, click your profile photo, then click Your organizations > Next to the organization, click Settings. Go to Access > Member privileges. Disable \"Allow forking of private and internal repositories\" option.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-private-repository-forking-for-github",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

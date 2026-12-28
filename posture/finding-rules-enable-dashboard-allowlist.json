@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SUMOLOGIC_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If enabled, dashboards can be shared to users connecting from IP addresses or CIDRs in this allowlist without logging in. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002086",
+  "finding_type": "Dashboard Allowlist is not enabled",
+  "generates_finding": false,
+  "name": "Enable Dashboard Allowlist",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-dashboard-allowlist",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Administration' from the left panel. Click on 'Security' under 'Administration'. Navigate to the 'Service allowlist' settings tab. Enter the IP Address and CIDR under the 'IP Address or CIDR' text box. Click on 'Add' button. Select the suggested value for the 'Enable Dashboard Allowlist' checkbox.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-dashboard-allowlist",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

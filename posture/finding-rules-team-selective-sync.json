@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When a team member is added to a team folder or team space, all folders shared with them automatically sync to their computer’s hard drive. However, admins can set specific folders not to automatically sync using team selective sync. Recommended Value: Should be equal to [ On ]",
+  "finding_id": "160000919",
+  "finding_type": "Idle session length is not configured",
+  "generates_finding": false,
+  "name": "Team selective sync",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-selective-sync",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the dropbox application. Click on 'Admin console' menu from left menu bar. Click on 'Settings' menu from left menu bar. Click on 'Sync' option under 'Content' section. Select suggested value for 'Team selective sync' switch button. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-selective-sync",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_MERAKI_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "A potential hardware problem exists please contact Meraki support to further assist. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000796",
+  "finding_type": "A camera has a critical hardware failure is not configured",
+  "generates_finding": false,
+  "name": "A camera has a critical hardware failure",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/a-camera-has-a-critical-hardware-failure",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Meraki Dashboard. In the left-hand menu, click Network-wide. Under Network-wide, click Configure, Then select Alerts. Select a specific site on which the value need to be edited. Select suggested value for 'A camera has a critical hardware failure' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/a-camera-has-a-critical-hardware-failure",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

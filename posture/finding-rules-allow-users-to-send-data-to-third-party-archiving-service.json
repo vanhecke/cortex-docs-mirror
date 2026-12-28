@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow users to send data to third-party archiving service. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002344",
+  "finding_type": "Allow users to send data to third-party archiving service is not configured",
+  "generates_finding": false,
+  "name": "Allow users to send data to third-party archiving service",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-to-send-data-to-third-party-archiving-service",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Team Chat\" tab. Under the \"Storage\" section, find \"Send data to third-party archiving service\". Toggle the setting to ON (blue). Select your third-party provider from the dropdown list. Zoom integrates with specific archiving partners like Global Relay and Smarsh. Enter the required configuration settings provided by your chosen archiving service. This usually includes information like an SMTP delivery address, username, and potentially other credentials.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-to-send-data-to-third-party-archiving-service",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

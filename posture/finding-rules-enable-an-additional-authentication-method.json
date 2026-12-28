@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "TABLEAU_SITE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting supports multiple authentication types, which can configure on the Authentication page. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002106",
+  "finding_type": "Additional authentication method is not enabled",
+  "generates_finding": false,
+  "name": "Enable an additional authentication method",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-an-additional-authentication-method",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' gear icon from the left panel. Click on the 'Authentication' tab. Navigate to the 'Authentication types' section. Select the suggested value for 'Enable an additional authentication method' checkbox.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-an-additional-authentication-method",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set controlled folder access to enabled or audit mode to protect files from unauthorized changes. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000500",
+  "finding_type": "Controlled folder access to enabled or audit mode is not set",
+  "generates_finding": false,
+  "name": "Set controlled folder access to enabled or audit mode",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-controlled-folder-access-to-enabled-or-audit-mode",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-controlled-folder-access-to-enabled-or-audit-mode",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

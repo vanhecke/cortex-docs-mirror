@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Choose to allow all team members to create, rename, move, or delete top-level folders in the team space, or restrict it to admins only. Recommended Value: Should be equal to [ Admins only ]",
+  "finding_id": "160000913",
+  "finding_type": "Share links outside your team is not configured",
+  "generates_finding": false,
+  "name": "Top-level folder management",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/top-level-folder-management",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the dropbox application. Click on 'Admin console' menu from left menu bar. Click on 'Settings' menu from left menu bar. Click on 'Top-level content management' option under 'Content' section. Select suggested value for 'Top-level folder management' dropdown. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/top-level-folder-management",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

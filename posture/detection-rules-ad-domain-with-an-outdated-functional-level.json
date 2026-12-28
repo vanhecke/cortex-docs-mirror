@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_DOMAIN"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory domains running at an outdated functional level (Windows Server 2012 R2 or lower). Outdated levels lack critical security enhancements available in newer versions.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "AD domain with an outdated functional level",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/ad-domain-with-an-outdated-functional-level",
+  "platform_module": "ITDR",
+  "remediation": "Raise the domain functional level to the latest supported version (at least Windows Server 2016). Before raising the level, ensure all Domain Controllers in the domain are running the target Windows Server version or higher. Use the Active Directory Domains and Trusts console or PowerShell: Set-ADDomainMode -Identity -DomainMode Windows2016Domain. This operation is irreversible, so plan and test accordingly.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/ad-domain-with-an-outdated-functional-level",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

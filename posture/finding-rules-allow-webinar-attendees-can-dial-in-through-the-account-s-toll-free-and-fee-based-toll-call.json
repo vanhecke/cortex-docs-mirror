@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether webinar attendees can dial in through the account's Toll-free and Fee-based Toll Call phone numbers. This feature is only available with version 5.2.2 or later. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002326",
+  "finding_type": "Allow webinar attendees can dial in through the account's Toll-free and Fee-based Toll Call phone numbers is not configured",
+  "generates_finding": false,
+  "name": "Allow webinar attendees can dial in through the account's Toll-free and Fee-based Toll Call phone numbers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-webinar-attendees-can-dial-in-through-the-account-s-toll-free-and-fee-based-toll-call",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Zoom web portal: Sign in as an administrator with permission to edit account settings. Access Account Settings: Go to \"Account Management\" then \"Account Settings\". Navigate to Audio Conferencing: Select the \"Audio Conferencing\" tab. Toggle Toll-free option: Find the \"Toll-free and Fee-based Toll Call\" toggle and switch it to your desired setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-webinar-attendees-can-dial-in-through-the-account-s-toll-free-and-fee-based-toll-call",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

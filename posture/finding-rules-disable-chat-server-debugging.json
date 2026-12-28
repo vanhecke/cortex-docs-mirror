@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If enabled, publishes debug logs to /sn/convo/debug/ channel. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001865",
+  "finding_type": "Chat Server Debugging is not disabled",
+  "generates_finding": false,
+  "name": "Disable Chat Server Debugging",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-chat-server-debugging",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Use the Navigation Filter (All > Filter) to filter on 'sys_properties.list'. Use the search field to locate the property named 'glide.cs.debug'. If the property is defined, it will appear in the search results. Click the property in the search results to edit its value. Otherwise, click 'New' to define the property. Enter the suggested value shown above. If the property was already defined, click 'Update'. If you are defining the property, click 'Submit'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-chat-server-debugging",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

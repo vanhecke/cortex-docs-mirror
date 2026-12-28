@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users in the organization can use Excel to view and interact with on-premises Power BI semantic models. This also allows connections to XMLA endpoints. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160003093",
+  "finding_type": "Allow XMLA endpoints and Analyze in Excel with on-premises semantic models is not configured",
+  "generates_finding": false,
+  "name": "Allow XMLA endpoints and Analyze in Excel with on-premises semantic models",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-xmla-endpoints-and-analyze-in-excel-with-on-premises-semantic-models",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Allow XMLA endpoints and Analyze in Excel with on-premises semantic models' under Intergration settings Toggle to the suggested recommended value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-xmla-endpoints-and-analyze-in-excel-with-on-premises-semantic-models",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

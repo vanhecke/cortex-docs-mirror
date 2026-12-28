@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This gives members the option to automatically back up photos and videos from their mobile devices. Everyone will get their own Camera Uploads folder that isn’t shared with the rest of the team. Recommended Value: Should be equal to [ Off ]",
+  "finding_id": "160000928",
+  "finding_type": "Allow your team to enable camera uploads? is not configured",
+  "generates_finding": false,
+  "name": "Allow your team to enable camera uploads?",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-your-team-to-enable-camera-uploads",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the dropbox application. Click on 'Admin console' menu from left menu bar. Click on 'Settings' menu from left menu bar. Click on 'Device backups' option under 'Additional settings' section. Select suggested value for 'Allow your team to enable camera uploads?' switch button. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-your-team-to-enable-camera-uploads",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

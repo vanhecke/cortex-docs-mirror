@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Authenticate users with a Google account. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000232",
+  "finding_type": "Authenticate users with a Google account(Enabled by Default) is not configured",
+  "generates_finding": false,
+  "name": "Authenticate users with a Google account(Enabled by Default)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/authenticate-users-with-a-google-account-enabled-by-default",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Login Methods. Go to Google (Enabled by Default ) and select On from the dropdown.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/authenticate-users-with-a-google-account-enabled-by-default",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

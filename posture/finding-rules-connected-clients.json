@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "TABLEAU_SITE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows clients automatically connect to the Tableau Cloud site. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002109",
+  "finding_type": "Connected Clients is not configured",
+  "generates_finding": false,
+  "name": "Connected Clients",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/connected-clients",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' gear icon from the left panel. Click on the 'Authentication' tab. Navigate to the 'Connected Clients' section. Select the suggested value for 'Let clients automatically connect to this Tableau Cloud site' checkbox.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/connected-clients",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

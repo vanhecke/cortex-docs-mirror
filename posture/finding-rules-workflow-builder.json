@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When you disable Workflow Builder, members can't create new workflows. Workflows that are currently running will still be available for members to use and for creators to update. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001958",
+  "finding_type": "Workflow Builder is not disabled",
+  "generates_finding": false,
+  "name": "Workflow Builder",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/workflow-builder",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From your desktop, click your organization name in the sidebar. Hover over Tools & settings, then click Organization settings. Click Settings on the left, then select Organization settings. Click Disable next to Workflow Builder. Click Disable button to finish.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/workflow-builder",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

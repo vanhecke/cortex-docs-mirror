@@ -1,0 +1,27 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Role Assignment with Excessive Scope",
+  "finding_id": "40005534",
+  "finding_type": "Azure role assignment on excessive scope",
+  "generates_finding": false,
+  "name": "Azure Role Assignment with Excessive Scope",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/azure-role-assignment-with-excessive-scope",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/azure-role-assignment-with-excessive-scope",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

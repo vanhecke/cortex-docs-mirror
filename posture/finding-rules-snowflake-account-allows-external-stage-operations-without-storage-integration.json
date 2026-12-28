@@ -1,0 +1,25 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "This Snowflake account does not require storage integrations for external stages, allowing stages that use embedded credentials.",
+  "finding_id": "80000008",
+  "finding_type": "Snowflake account allows external stage operations without storage integration",
+  "generates_finding": false,
+  "name": "Snowflake Account Allows External Stage Operations Without Storage Integration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/snowflake-account-allows-external-stage-operations-without-storage-integration",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/snowflake-account-allows-external-stage-operations-without-storage-integration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

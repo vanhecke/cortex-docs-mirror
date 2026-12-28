@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensure that all existing public groups are officially managed and approved by your organization to maintain control over group memberships, access, and content sharing, reducing the risk of unauthorized information disclosure or misuse. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000283",
+  "finding_type": "Only organizationally managed/approved public groups exist is not ensured",
+  "generates_finding": false,
+  "name": "Ensure that only organizationally managed/approved public groups exist",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-only-organizationally-managed-approved-public-groups-exist",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In the Microsoft 365 Administration portal, go to: Teams & groups -> Active teams & groups. For each group, under Settings, make sure Privacy is set to 'Private'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-only-organizationally-managed-approved-public-groups-exist",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

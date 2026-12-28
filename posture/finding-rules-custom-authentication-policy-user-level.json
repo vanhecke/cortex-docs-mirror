@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Authentication policies provide you with control over how a client or user authenticates. Recommended Value: Should be equal to [ None ]",
+  "finding_id": "160001978",
+  "finding_type": "Custom Authentication Policy - User Level is not configured",
+  "generates_finding": false,
+  "name": "Custom Authentication Policy - User Level",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-authentication-policy-user-level",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. Go to the Worksheet tab. For each policy in 'Custom Authentication Policy - User Level' list, get policy refrence list using POLICY_REFRENCE function (https://docs.snowflake.com/en/sql-reference/functions/policy_references) For each user in the policy refrence list unset the authentication policy using ALTER USER UNSET AUTHENTICATION POLICY query (https://docs.snowflake.com/en/sql-reference/sql/alter-user)",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-authentication-policy-user-level",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

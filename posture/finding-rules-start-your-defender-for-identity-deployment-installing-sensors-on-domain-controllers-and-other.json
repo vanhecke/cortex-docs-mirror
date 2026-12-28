@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Start deploying Defender for Identity by installing Sensors on Domain Controllers and other eligible servers to monitor and protect your on-premises Active Directory environment from advanced threats. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000298",
+  "finding_type": "Start your Defender for Identity deployment, installing Sensors on Domain Controllers and other eligible servers. is not enabled",
+  "generates_finding": false,
+  "name": "Start your Defender for Identity deployment, installing Sensors on Domain Controllers and other eligible servers.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/start-your-defender-for-identity-deployment-installing-sensors-on-domain-controllers-and-other",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to the sensor page in Settings, you can view the already installed sensors in your environment and download the install package to deploy them on your remaining domain controllers. You will be scored as a percentage of your deployment progress.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/start-your-defender-for-identity-deployment-installing-sensors-on-domain-controllers-and-other",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

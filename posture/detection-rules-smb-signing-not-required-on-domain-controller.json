@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers where SMB signing is not enforced. Disabling SMB signing makes the server vulnerable to SMB relay attacks.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "SMB signing not required on Domain Controller",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/smb-signing-not-required-on-domain-controller",
+  "platform_module": "ITDR",
+  "remediation": "Enable SMB signing on the Domain Controller. Configure the 'Microsoft network server: Digitally sign communications (always)' Group Policy setting to 'Enabled'. Also enable 'Microsoft network client: Digitally sign communications (always)' on all domain members.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/smb-signing-not-required-on-domain-controller",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

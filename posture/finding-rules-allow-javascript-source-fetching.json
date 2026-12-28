@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SENTRY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows Sentry to scrape missing JavaScript source context when possible. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003045",
+  "finding_type": "Allow JavaScript Source Fetching is not configured",
+  "generates_finding": false,
+  "name": "Allow JavaScript Source Fetching",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-javascript-source-fetching",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to settings in the left panel. Select 'Security & Privacy' under the organization. Navigate to 'Allow JavaScript Source Fetching' under Security & Privacy. Toggle 'Allow JavaScript Source Fetching' button to the suggested value. Click on Confirm.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-javascript-source-fetching",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

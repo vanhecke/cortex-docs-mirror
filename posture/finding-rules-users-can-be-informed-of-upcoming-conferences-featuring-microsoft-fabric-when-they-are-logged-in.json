@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When this feature is enabled, users who are signed in to Fabric in your org can receive notifications in the Fabric UI about upcoming conferences that feature Microsoft Fabric. This feature has no impact on billing or security. The setting is enabled by default. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003066",
+  "finding_type": "Users can be informed of upcoming conferences featuring Microsoft Fabric when they are logged in to Fabric is not configured",
+  "generates_finding": false,
+  "name": "Users can be informed of upcoming conferences featuring Microsoft Fabric when they are logged in to Fabric",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-can-be-informed-of-upcoming-conferences-featuring-microsoft-fabric-when-they-are-logged-in",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Users can be informed of upcoming conferences featuring Microsoft Fabric when they are logged in to Fabric' under Microsoft Fabric tab. Toggle to the suggested recommended value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-can-be-informed-of-upcoming-conferences-featuring-microsoft-fabric-when-they-are-logged-in",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "asset_types": [
+    "OCI_API_MANAGEMENT_API_GATEWAY",
+    "OCI_BIGDATA_SERVICE_INSTANCE",
+    "OCI_COMPUTE_INSTANCE",
+    "OCI_CONTAINERS_ARTIFACTS_KUBERNETES_CLUSTER",
+    "OCI_DATAFLOW_APPLICATION",
+    "OCI_FUNCTIONS",
+    "OCI_GENAI_AGENT",
+    "OCI_IAM_USER"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [
+    "T1078.004 (T1078.004)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "OCI"
+  ],
+  "description": "Identifies entities which are granted a combination of permissions that when used in conjunction, could allow the modification of resources in order to gain additional permissions. This introduces unnecessary risk to the environment, adding a potential privilege escalation path to be exploited by adversaries.",
+  "finding_id": "40005049",
+  "finding_type": "Privilege escalation through resource modification found",
+  "generates_finding": true,
+  "name": "Privilege Escalation Through Resource Modification",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privilege-escalation-through-resource-modification",
+  "platform_module": "CIEM",
+  "remediation": "OCI: OCI IAM User - Review the detected privilege escalation scenarios OCI Compute Instance - Review the detected privilege escalation scenarios OCI Functions - Review the detected privilege escalation scenarios OCI API Management API Gateway - Review the detected privilege escalation scenarios OCI Dataflow Application - Review the detected privilege escalation scenarios OCI Big Data Service Instance - Review the detected privilege escalation scenarios OCI Generative AI Agent - Review the detected privilege escalation scenarios OCI Containers Artifacts Kubernetes Cluster - Review the detected privilege escalation scenarios",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privilege-escalation-through-resource-modification",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

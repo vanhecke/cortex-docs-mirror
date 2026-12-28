@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Detects the presence of Adobe Flash. Because Flash is deprecated and insecure, admins can warn or block users with Flash installed. Recommended Value: Should be equal to [ Block Flash ]",
+  "finding_id": "160000831",
+  "finding_type": "Plugins Flash is not enabled",
+  "generates_finding": false,
+  "name": "Plugins Flash",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/plugins-flash",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. Navigate to the Plugins section. Under Flash, select Block all versions to prevent users from using any version of the Flash plugin.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/plugins-flash",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

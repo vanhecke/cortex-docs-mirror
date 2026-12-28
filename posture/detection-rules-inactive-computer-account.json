@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies computer accounts that have not authenticated for over 180 days. Inactive computer accounts increase the attack surface and can be exploited by attackers to maintain persistence.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Inactive computer account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/inactive-computer-account",
+  "platform_module": "ITDR",
+  "remediation": "Review the inactive computer account. If the machine is decommissioned, remove the account from Active Directory. If the machine should be active, investigate why it has not authenticated and restore connectivity. Regularly audit and clean up stale computer accounts to reduce the attack surface.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/inactive-computer-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

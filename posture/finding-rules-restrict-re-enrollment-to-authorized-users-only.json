@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JAMF_PRO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Only allow re-enrollment of mobile devices and computers if the user has the applicable privilege (“Mobile Devices” or “Computers”) or their username matches the Username field in User and Location information. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000008",
+  "finding_type": "Re-enrollment to authorized users only is not restricted",
+  "generates_finding": false,
+  "name": "Restrict re-enrollment to authorized users only",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-re-enrollment-to-authorized-users-only",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to https://{company domain}.jamfcloud.com/ as admin user. In the left corner click on the settings option. Choose the Global option and go to \"User-Initiated enrollment\" tab. Under 'General' tab go to \"Restrict re-enrollment to authorized users only\". Choose the recommended value for this setting. [Enable]",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-re-enrollment-to-authorized-users-only",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If true, users can add pronouns to their profile cards and share them during meetings and webinars. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002427",
+  "finding_type": "Users can add pronouns to their profile cards and share them during meetings and webinars is not configured",
+  "generates_finding": false,
+  "name": "Users can add pronouns to their profile cards and share them during meetings and webinars",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-can-add-pronouns-to-their-profile-cards-and-share-them-during-meetings-and-webinars",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us) as an admin (Account Management > Account Settings > General tab). Under \"Profile and Contacts\", toggle \"Allow users to enter and share pronouns\" to ON.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-can-add-pronouns-to-their-profile-cards-and-share-them-during-meetings-and-webinars",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

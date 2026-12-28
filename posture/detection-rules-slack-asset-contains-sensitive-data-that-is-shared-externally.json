@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "SLACK_CHANNEL_WORKSPACE",
+    "SLACK_PERSONAL_WORKSPACE"
+  ],
+  "attack_tactics": [
+    "TA0010 (TA0010)"
+  ],
+  "attack_techniques": [
+    "T1537 (T1537)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "SLACK"
+  ],
+  "description": "This rule detects Slack channels and direct/group conversations that contain sensitive data and are shared with users outside the organization via Slack Connect, guest accounts, or external file links. External sharing of sensitive content increases the risk of unauthorized access, data breaches, and compliance violations. Organizations should restrict Slack Connect and guest access to approved parties and disable public file sharing.",
+  "finding_id": "80000034",
+  "finding_type": "Asset contains a File that is shared with External User",
+  "generates_finding": true,
+  "name": "Slack Asset Contains Sensitive Data that is Shared Externally",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/slack-asset-contains-sensitive-data-that-is-shared-externally",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Channels: Channel details → Settings → stop sharing with external organizations; Members → remove external users and guests. Direct/group messages: remove external participants or disconnect the Slack Connect DM. Files: revoke public file links. Redact or delete the sensitive content and rotate exposed secrets.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/slack-asset-contains-sensitive-data-that-is-shared-externally",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

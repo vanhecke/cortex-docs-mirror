@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This is on by default. End users receive a tray notification when an update is available. Recommended Value: Should be equal to [ Enable ]",
+  "finding_id": "160002998",
+  "finding_type": "Install Notification Settings is not configured",
+  "generates_finding": false,
+  "name": "Install Notification Settings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/install-notification-settings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Automox' application Click on 'Automate' dropdown on top menu Click on 'Policies' Edit or Add policy Select recommended option for setting for 'Install Notification Settings'",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/install-notification-settings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SPLUNK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting restricts the email domains to which alert emails can be sent. 'Note': Leave the field blank for no domain restriction. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002071",
+  "finding_type": "Allowed Domains For Mail Server is not restricted",
+  "generates_finding": false,
+  "name": "Allowed Domains For Mail Server",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allowed-domains-for-mail-server",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to 'Settings' on the top right of the dashboard. Click on the 'Server Settings' under the 'System' section. Click on the 'Email Settings'. Enter domains for the 'Allowed Domain' text box under the 'Email Domain' section. Navigate to the bottom of the page and click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allowed-domains-for-mail-server",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

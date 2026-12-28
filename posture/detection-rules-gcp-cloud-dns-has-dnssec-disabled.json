@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "GOOGLE_CLOUD_DNS_MANAGED_ZONE"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "GCP Cloud DNS instances lacking DNSSEC enablement are vulnerable to DNS hijacking and man-in-the-middle attacks. Cloud DNS, a service offering DNS management, allows users to configure DNSSEC for added security. Disabling DNSSEC leaves DNS records unsigned, making them susceptible to manipulation by malicious actors. Attackers can inject false DNS records, redirecting users to phishing or malware sites, potentially leading to data breaches or credential theft. Without DNSSEC, compromised DNS records can cause significant damage, including brand reputation loss, financial losses from fraudulent transactions, and loss of user trust. Implementing DNSSEC adds a layer of cryptographic validation, ensuring authenticity and integrity of DNS responses, thus mitigating the risk of DNS-based attacks. To mitigate this risk, enable DNSSEC on all GCP Cloud DNS instances. Regularly review and update DNSSEC configurations, ensuring appropriate key management practices are followed. Employ robust monitoring to detect any unauthorized changes or anomalies in DNS records.",
+  "finding_id": "60000125",
+  "finding_type": "GCP Cloud DNS has DNSSEC disabled",
+  "generates_finding": true,
+  "name": "GCP Cloud DNS has DNSSEC disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-cloud-dns-has-dnssec-disabled",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Google Cloud DNS Managed Zone - Manual remediation steps: Login to GCP portal Go to Network services Choose Cloud DNS Click on reported Cloud DNS / Zone name Under 'DNSSEC' column choose 'On' from the drop-down",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-cloud-dns-has-dnssec-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

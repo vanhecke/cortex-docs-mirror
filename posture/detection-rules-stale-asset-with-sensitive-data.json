@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "GOOGLE_CLOUD_STORAGE_BUCKET",
+    "S3_BUCKET"
+  ],
+  "attack_tactics": [
+    "TA0009 (TA0009)"
+  ],
+  "attack_techniques": [
+    "T1005 (T1005)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "AWS",
+    "GCP"
+  ],
+  "description": "This rule detects sensitive data assets that have not been accessed or modified for an extended period. Stale assets are more likely to be forgotten or overlooked in security audits and can become prime targets for unauthorized access or data breaches.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Stale Asset with Sensitive Data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/stale-asset-with-sensitive-data",
+  "platform_module": "DSPM",
+  "remediation": "Manual steps: S3 Bucket - Remove Sensitive Data from the S3 Bucket: Navigate to the Amazon S3 console. Select the bucket {entity}. Review the objects stored in the bucket and identify any sensitive data. Use the Evidence section of this issue in Cortex to get insights on the sensitive data. Delete or redact the sensitive data from the objects. Google Cloud Storage Bucket - Remove Sensitive Data from the Bucket: Navigate to the Google Cloud Storage console. Select the bucket {entity}. Review the objects stored in the bucket and identify any sensitive data. Use the Evidence section of this issue in Cortex to get insights on the sensitive data. Delete or redact the sensitive data from the objects.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/stale-asset-with-sensitive-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

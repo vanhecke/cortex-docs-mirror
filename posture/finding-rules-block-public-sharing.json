@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CLICKUP_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enables and restricts users from publicly sharing list views, board views, docs, and task views. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002592",
+  "finding_type": "Allow admins to manage private Spaces is not configured",
+  "generates_finding": false,
+  "name": "Block public sharing",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-public-sharing",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Profile icon' at the bottom left corner. Click on any workspace. Click on the 'Settings' option. Click on the 'Security & Permissions' option from the left panel. Navigate to the 'Advanced permissions' section. Select the suggested value for the 'Block public sharing' toggle button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-public-sharing",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

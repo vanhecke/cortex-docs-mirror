@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "PIPEDRIVE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to whitelist IPs to access Pipedrive from specific locations. Recommended Value: At least [ 1 ]",
+  "finding_id": "160003040",
+  "finding_type": "Allow access for specific IP addresses is not configured",
+  "generates_finding": false,
+  "name": "Allow access for specific IP addresses",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-access-for-specific-ip-addresses",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the application. Click on the 'Profile icon' in the top right corner. Click on 'Company Settings'. Click on 'Rules' under the security center. Navigate to 'Advanced Rules'. Click on Add 'IP Address' next to 'Allow Access Only For Specific IP Addresses'. Enter 'IP' which needs to be whitelisted based on scenario of the setting. Click on 'Add' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-access-for-specific-ip-addresses",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

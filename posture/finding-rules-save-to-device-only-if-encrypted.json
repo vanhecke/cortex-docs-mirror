@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows a file to be saved to device only if it is encrypted. This applies to Android devices only. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000744",
+  "finding_type": "Save To device only if encrypted is not enabled",
+  "generates_finding": false,
+  "name": "Save To device only if encrypted",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/save-to-device-only-if-encrypted",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Admin Console' at the bottom left corner. Click on 'Enterprise Settings' in the left menu. Click on 'Mobile' under the navigation tab. Navigate to the 'User Permissions for Box Mobile Application' section. Toggle the 'Save To Device Only If Encrypted' to the suggested value. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/save-to-device-only-if-encrypted",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "QUALTRICS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Organization members will be automatically logged out after a specified time of inactivity/idle time. Recommended Value: At most [ 120 ]",
+  "finding_id": "160001683",
+  "finding_type": "Automatic Logout is not configured",
+  "generates_finding": false,
+  "name": "Automatic Logout",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-logout",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Main menu' icon from the top left corner. Click on the 'Admin' option. Click on the 'Security' tab. Enter the suggested value in the textbox against 'Minutes of inactivity until automatic logout'. Click on the 'Save Security Settings' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-logout",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

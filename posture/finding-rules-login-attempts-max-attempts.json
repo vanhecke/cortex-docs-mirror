@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Mximum number of login attempts a user can make within a set time frame. Recommended Value: At most [ 5 ]",
+  "finding_id": "160002981",
+  "finding_type": "Login Attempts - Max Attempts is not configured",
+  "generates_finding": false,
+  "name": "Login Attempts - Max Attempts",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/login-attempts-max-attempts",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Automox' application Click on three dots menu on the top right corner Click on 'Security' Navigate to 'Login Attempts' and click on Update button Select recommended option for setting for 'Login Attempts - Max Attempts'",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/login-attempts-max-attempts",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

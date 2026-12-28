@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether all meetings must be secured with at least one security option. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002460",
+  "finding_type": "Meetings must be secured with at least one security option is not enabled",
+  "generates_finding": false,
+  "name": "Meetings must be secured with at least one security option",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/meetings-must-be-secured-with-at-least-one-security-option",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings > Meeting tab. Under \"Security\", find \"Require that all meetings are secured with at least one security option\". Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/meetings-must-be-secured-with-at-least-one-security-option",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

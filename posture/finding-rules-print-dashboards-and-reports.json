@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users in the organization can print dashboards and reports. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160003081",
+  "finding_type": "Print dashboards and reports is not restricted",
+  "generates_finding": false,
+  "name": "Print dashboards and reports",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/print-dashboards-and-reports",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Print dashboards and reports' under Export and sharing settings Toggle to the suggested recommended value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/print-dashboards-and-reports",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

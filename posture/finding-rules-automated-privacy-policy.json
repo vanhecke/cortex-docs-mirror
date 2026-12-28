@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHOPIFY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Automated privacy settings can help store align with privacy laws and data protection by automatically adjusting to certain changes in store settings. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002817",
+  "finding_type": "Automated Privacy policy is not enabled",
+  "generates_finding": false,
+  "name": "Automated Privacy policy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automated-privacy-policy",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on Settings at bottom left. Click on 'Customer privacy'. Navigate to 'Privacy policy'. Change setting 'Use automated policy' as per recommandation.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automated-privacy-policy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

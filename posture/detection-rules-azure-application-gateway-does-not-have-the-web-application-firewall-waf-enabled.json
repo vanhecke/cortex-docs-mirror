@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_APPLICATION_GATEWAY"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Application Gateways lacking Web Application Firewall (WAF) enablement pose a significant security risk. Untrusted IP addresses can directly access web applications, bypassing crucial security controls. Application Gateways route traffic to backend web applications. Disabling WAF removes a critical layer of protection against common web application attacks such as SQL injection, cross-site scripting (XSS), and cross-site request forgery (CSRF). This misconfiguration exposes applications to exploitation, potentially leading to data breaches, service disruptions, and unauthorized access. The impact of this misconfiguration includes compromised applications, data exfiltration, and reputational damage. Enabling WAF provides a robust defense mechanism, mitigating these risks by filtering malicious traffic before it reaches the applications. A proactive approach is crucial for maintaining the security posture of web applications. To remediate this, explicitly enable WAF on all Azure Application Gateways. Regularly review and update WAF rules to address evolving threats. Implement robust logging and monitoring to detect and respond to suspicious activity.",
+  "finding_id": "60000235",
+  "finding_type": "Azure Application Gateway does not have the Web application firewall (WAF) enabled",
+  "generates_finding": true,
+  "name": "Azure Application Gateway does not have the Web application firewall (WAF) enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-application-gateway-does-not-have-the-web-application-firewall-waf-enabled",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Azure Application Gateway - Manual remediation steps: Log in to the Azure portal Select 'Application gateways', and select the application gateway you need to modify Select 'Web application firewall' under 'Settings' Change the 'Tier' to 'WAF V2' and 'WAF status' to 'Enabled' 'Save' your changes",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-application-gateway-does-not-have-the-web-application-firewall-waf-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

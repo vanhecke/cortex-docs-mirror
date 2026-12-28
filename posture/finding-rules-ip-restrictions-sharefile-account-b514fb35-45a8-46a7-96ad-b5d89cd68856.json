@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHAREFILE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Use IP restrictions to restrict where users can sign in to your Citrix Content Collaboration account. Contact Citrix Support to set IP restrictions. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002801",
+  "finding_type": "IP restrictions is not restricted",
+  "generates_finding": false,
+  "name": "IP restrictions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-restrictions-sharefile-account-b514fb35-45a8-46a7-96ad-b5d89cd68856",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the gear icon of 'Setting' from the left panel. Click on 'Admin Settings'. Click on the 'Security' option from the extended left panel. Click on 'Login & Security Policy'. Navigate to 'IP restrictions'. Configure the setting as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-restrictions-sharefile-account-b514fb35-45a8-46a7-96ad-b5d89cd68856",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

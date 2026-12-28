@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "GOOGLE_ANALYTICS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "No access to cost-related metrics for account. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001198",
+  "finding_type": "No Cost Metrics is not configured",
+  "generates_finding": false,
+  "name": "No Cost Metrics",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/no-cost-metrics",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' from the bottom left. Select the Account from the 'All Accounts' dropdown. Click on 'Account' dropdown from the 'Account settings'. Click on 'Account access management'. Click on the user account. Click on 'No Cost Metrics' checkbox as per the recommended option. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/no-cost-metrics",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

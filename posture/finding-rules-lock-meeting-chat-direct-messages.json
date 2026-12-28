@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Lock setting 'Meeting chat - Direct Message' to prevent subusers from changing. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002316",
+  "finding_type": "Meeting chat direct messages is not restricted",
+  "generates_finding": false,
+  "name": "Lock: Meeting chat direct messages",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-meeting-chat-direct-messages",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the profile page expand the 'Account Management' section of side navigation panel. Click 'Account Settings' from the expanded section. Click the Meeting tab In the In Meeting (basic) section toggle click on the lock button next to 'Meeting chat - Direct messages.'. Click lock on the pop-up that appears.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-meeting-chat-direct-messages",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

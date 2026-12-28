@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_WORKDRIVE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to decide who can create private Team Folders in the team. Recommended Value: Should be equal to [ Team Admins Only ]",
+  "finding_id": "160002956",
+  "finding_type": "Who can create private team folders on your team is not set",
+  "generates_finding": false,
+  "name": "Set who can create private team folders on your team",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-who-can-create-private-team-folders-on-your-team",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right corner. Click on Admin Console. Click on 'Settings' from the left panel. Click on the 'Roles and Permissions' option. Navigate to the 'Set who can create Private Team Folders on your team' section. Select the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-who-can-create-private-team-folders-on-your-team",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

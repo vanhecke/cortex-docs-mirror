@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AWS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Identifies AWS accounts that do not have S3 Block Public Access (BPA) existing at the account level. When these settings are missing, all buckets in that account are at risk of public exposure, data exfiltration, and destruction.",
+  "finding_id": "60001551",
+  "finding_type": "AWS Account S3 Block Public Access settings do not exist",
+  "generates_finding": false,
+  "name": "AWS S3 Block Public Access Does Not Exist For This Account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/aws-s3-block-public-access-does-not-exist-for-this-account",
+  "platform_module": "CSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/aws-s3-block-public-access-does-not-exist-for-this-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

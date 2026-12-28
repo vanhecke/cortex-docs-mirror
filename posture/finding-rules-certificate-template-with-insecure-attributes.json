@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_CERTIFICATE_TEMPLATE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Captures Active Directory Certificate Services (AD CS) certificate template attribute configurations and computes ESC vulnerability flags. This finding identifies templates with insecure attributes such as CT_FLAG_ENROLLEE_SUPPLIES_SUBJECT (ESC1 prerequisite) or CT_FLAG_NO_SECURITY_EXTENSION (ESC9). It serves as the data source for detection rules that identify specific insecure attribute combinations.",
+  "finding_id": "90000024",
+  "finding_type": "Certificate template with insecure attributes",
+  "generates_finding": false,
+  "name": "Certificate template with insecure attributes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/certificate-template-with-insecure-attributes",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/certificate-template-with-insecure-attributes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

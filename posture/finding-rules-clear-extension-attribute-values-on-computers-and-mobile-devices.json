@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JAMF_PRO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Clears all values for extension attributes from computer and mobile device inventory information during re-enrollment. This does not apply to extension attributes populated by scripts or Directory Service Attribute Mapping. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000021",
+  "finding_type": "Clear extension attribute values on computers and mobile devices is not configured",
+  "generates_finding": false,
+  "name": "Clear extension attribute values on computers and mobile devices",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/clear-extension-attribute-values-on-computers-and-mobile-devices",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to https://{company domain}.jamfcloud.com/ as admin user. In the left corner click on the settings option. Choose the Global option and go to \"re-enrollment\" tab. Choose the recommended value for the setting \"Clear extension attribute values on computers and mobile devices\". [Disable]",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/clear-extension-attribute-values-on-computers-and-mobile-devices",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

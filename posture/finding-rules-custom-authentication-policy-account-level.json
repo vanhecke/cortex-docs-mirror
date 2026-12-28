@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Authentication policies provide you with control over how a client or user authenticates. Recommended Value: Should not be equal to [ None ]",
+  "finding_id": "160001977",
+  "finding_type": "Custom Authentication Policy - Account Level is not configured",
+  "generates_finding": false,
+  "name": "Custom Authentication Policy - Account Level",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-authentication-policy-account-level",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. Go to the Worksheet tab. Create custom authentication policy using CREATE AUTHENTICATION POLICY query (https://docs.snowflake.com/en/sql-reference/sql/create-authentication-policy) Set authentication policy at Account Level using ALTER ACCOUNT SET AUTHENTICATION POLICY query (https://docs.snowflake.com/en/sql-reference/sql/alter-account)",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-authentication-policy-account-level",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

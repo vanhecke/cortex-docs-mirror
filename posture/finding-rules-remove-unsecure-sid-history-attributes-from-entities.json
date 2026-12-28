@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Remove unsecure SID history attributes from entities, Enhances security by removing SID history attributes that can be exploited for unauthorized access Resolve unsecure account attributes, Improves security by addressing account attributes that can be exploited. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000308",
+  "finding_type": "Remove unsecure SID history attributes from entities is not enabled",
+  "generates_finding": false,
+  "name": "Remove unsecure SID history attributes from entities",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remove-unsecure-sid-history-attributes-from-entities",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Review this security control list of exposed entities that has unsecure SID history attributes. Take appropriate action on those entities by removing their unsecure settings. To achieve a full score, you must remediate all exposed entities.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remove-unsecure-sid-history-attributes-from-entities",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

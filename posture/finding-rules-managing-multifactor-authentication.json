@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SAP_ARIBA_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Multifactor authentication is a two-step verification process where users are required to authenticate themselves a second time using a time-based verification code. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001699",
+  "finding_type": "Managing Multifactor Authentication is not required",
+  "generates_finding": false,
+  "name": "Managing Multifactor Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/managing-multifactor-authentication",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Manage' icon from the right panel. Click on the 'Core Administration' menu. Navigate to the 'Multi-Factor Authentication' under 'User Manager' in the extended left panel. Manage 'Multi-Factor Authentication' as per suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/managing-multifactor-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

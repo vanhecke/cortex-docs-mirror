@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Block executable files from running unless they meet a prevalence, age, or trusted list criterion to ensure file safety. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000522",
+  "finding_type": "Executable files from running unless they meet a prevalence, age, or trusted list criterion is not blocked",
+  "generates_finding": false,
+  "name": "Block executable files from running unless they meet a prevalence, age, or trusted list criterion",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-executable-files-from-running-unless-they-meet-a-prevalence-age-or-trusted-list-criterion",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-executable-files-from-running-unless-they-meet-a-prevalence-age-or-trusted-list-criterion",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "How many phones and tablets can each member connect to Dropbox through Dropbox mobile apps?. Recommended Value: Should be equal to [ limited ]",
+  "finding_id": "160000908",
+  "finding_type": "Computers is not restricted",
+  "generates_finding": false,
+  "name": "Device approvals - Mobile devices",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/device-approvals-mobile-devices",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the dropbox application. Click on 'Admin console' menu from left menu bar. Click on 'Settings' menu from left menu bar. Click on 'Device approvals' option under 'Devices' section. Select suggested value for 'Mobile devices' dropdown. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/device-approvals-mobile-devices",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

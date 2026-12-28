@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Logs users out after inactivity to prevent unauthorized access. Recommended Value: Should be one of these values: [ 5 minutes ], [ 10 minutes ], [ 15 minutes ], [ 20 minutes ], [ 25 minutes ], [ 30 minutes ], [ 45 minutes ], [ 60 minutes ], [ 90 minutes ], [ 2 hours ], [ 4 hours ], [ 6 hours ], [ 8 hours ], [ 10 hours ], [ 12 hours ], [ 24 hours ], [ 1 week ], [ 2 weeks ]",
+  "finding_id": "160002245",
+  "finding_type": "Session Expiration - End user is not enforced",
+  "generates_finding": false,
+  "name": "Session Expiration - End user",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-expiration-end-user",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Zendesk instance as an admin. Open Admin Center → Account → Security → Advanced. Scroll down to the Authentication section. Set session inactivity timeout to 30-60 minutes for agents. Set end-user timeout between 4-8 hours. Click Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-expiration-end-user",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SUMOLOGIC_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Regularly rotating keys is a security best practice for the following reasons: - Limit the number of encrypted messages available to cryptanalysis for a specific key. - Makes it easy to comply with standardized security practices such as PCI DSS (Payment Card Industry Data Security Standard). To ensure your system is prepared in the event you need to rotate to a stronger algorithm or a key leak. Recommended Value: Should not be equal to [ Never ]",
+  "finding_id": "160002105",
+  "finding_type": "Access key rotation is not enabled",
+  "generates_finding": false,
+  "name": "Access key rotation",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/access-key-rotation",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Administration' from the top panel. Navigate to on 'Account Security Settings'. Click on 'Policies' tab. Select the suggested value from 'Access Keys Expiration' dropdown list.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/access-key-rotation",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

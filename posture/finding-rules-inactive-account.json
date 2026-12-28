@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies accounts that have not authenticated for over 45 days. Inactive accounts increase the attack surface and can be exploited by attackers to maintain persistence.",
+  "finding_id": "90000009",
+  "finding_type": "Inactive account",
+  "generates_finding": false,
+  "name": "Inactive account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/inactive-account",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/inactive-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

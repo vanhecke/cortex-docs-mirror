@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "With this setting on, active user data, including names and email addresses, are displayed in the Capacity Metrics app and reports. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003109",
+  "finding_type": "Show user data in the Fabric Capacity Metrics app and reports is not configured",
+  "generates_finding": false,
+  "name": "Show user data in the Fabric Capacity Metrics app and reports",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/show-user-data-in-the-fabric-capacity-metrics-app-and-reports",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Show user data in the Fabric Capacity Metrics app and reports' under Audit and usage settings Choose the Checkbox according to the suggested recommended value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/show-user-data-in-the-fabric-capacity-metrics-app-and-reports",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Notify user when host licenses are running low. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002352",
+  "finding_type": "Notify user when host licenses are running low is not configured",
+  "generates_finding": false,
+  "name": "Notify user when host licenses are running low",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notify-user-when-host-licenses-are-running-low",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in as an admin with privileges to edit account settings. In the navigation menu, click \"Account Management\" then \"Account Settings\". In the \"Email Notification\" section, find the setting \"When host licenses are running low\". Toggle the setting to enable it. Specify the ratio of licenses that need to be assigned to trigger the email notification.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notify-user-when-host-licenses-are-running-low",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

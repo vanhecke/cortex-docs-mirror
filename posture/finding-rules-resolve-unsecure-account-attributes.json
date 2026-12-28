@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Resolve unsecure account attributes, Improves security by addressing account attributes that can be exploited. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000309",
+  "finding_type": "Resolve unsecure account attributes is not enabled",
+  "generates_finding": false,
+  "name": "Resolve unsecure account attributes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/resolve-unsecure-account-attributes",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Review this security control list of exposed entities that has unsecure account attributes. Take appropriate action on those entities by removing their unsecure settings. To achieve a full score, you must remediate all exposed entities.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/resolve-unsecure-account-attributes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_GROUP_POLICY_OBJECT"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0008 (TA0008)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Detects Group Policy Objects linked to the Domain Controllers OU that grant interactive or remote interactive logon rights to Everyone or Authenticated Users. Standard users should not be able to log on to domain controllers.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "DC permits logon to standard users via GPO",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dc-permits-logon-to-standard-users-via-gpo",
+  "platform_module": "ITDR",
+  "remediation": "Review the GPO logon rights and remove Everyone and Authenticated Users from the 'Allow log on locally' and 'Allow log on through Remote Desktop Services' user rights assignments. Only administrators and authorized service accounts should be able to log on to domain controllers. Use Group Policy Management Console to edit the GPO under Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > User Rights Assignment.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dc-permits-logon-to-standard-users-via-gpo",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

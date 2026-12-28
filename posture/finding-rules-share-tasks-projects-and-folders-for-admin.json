@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WRIKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows sharing tasks, projects, and folders with internal users. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002903",
+  "finding_type": "Share tasks, projects, and folders for Admin is not configured",
+  "generates_finding": false,
+  "name": "Share tasks, projects, and folders for Admin",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/share-tasks-projects-and-folders-for-admin",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon in the top right corner. Click on 'Settings'. Click on the 'User Types' from the left panel. Click on the 'Full licenses' tab. Click on 'Sharing' under Categories. Toggle the 'Share tasks, projects, and folders' to the suggested value under Admin.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/share-tasks-projects-and-folders-for-admin",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

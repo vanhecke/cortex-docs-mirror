@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MONGODB_ATLAS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "The MongoDB Atlas organization does not require multi-factor authentication, allowing members to sign in with a password alone and leaving every project and cluster in the organization exposed to credential theft.",
+  "finding_id": "80000039",
+  "finding_type": "MongoDB Atlas organization does not require MFA",
+  "generates_finding": false,
+  "name": "MongoDB Atlas Organization Without MFA Required",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mongodb-atlas-organization-without-mfa-required",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mongodb-atlas-organization-without-mfa-required",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

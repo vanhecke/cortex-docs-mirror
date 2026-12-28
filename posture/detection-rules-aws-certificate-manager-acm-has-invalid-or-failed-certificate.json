@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "ACM_CERTIFICATE"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "AWS Certificate Manager (ACM) certificates in an 'Invalid' or 'Failed' state pose a significant security risk. These certificates, failing validation within 72 hours or due to issues like incorrect domain requests or missing information, leave applications vulnerable. ACM certificates secure communication channels. An 'Invalid' or 'Failed' certificate renders these channels insecure, allowing attackers to intercept sensitive data during transit. This exposes the application to eavesdropping, man-in-the-middle attacks, and data breaches. Untrusted connections impact confidentiality and integrity. The impact of this misconfiguration can lead to data breaches, loss of sensitive information, and reputational damage. Maintaining valid ACM certificates ensures secure communication and compliance with security best practices. It protects sensitive data and prevents unauthorized access. To mitigate this, regularly monitor ACM certificates for 'Invalid' or 'Failed' status. Promptly investigate and remediate the root cause of failure. Delete invalid certificates and request replacements only for valid domains with complete contact information. Implement automated checks and alerts for certificate status changes.",
+  "finding_id": "60000136",
+  "finding_type": "AWS Certificate Manager (ACM) has invalid or failed certificate",
+  "generates_finding": true,
+  "name": "AWS Certificate Manager (ACM) has invalid or failed certificate",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-certificate-manager-acm-has-invalid-or-failed-certificate",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: ACM Certificate - Manual remediation steps: To delete Certificates: Sign into the AWS console In the console, select the specific region from region drop down on the top right corner, for which the alert is generated Go to Certificate Manager(ACM) service Choose the reported certificate Under 'Actions' drop-down click on 'Delete'",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-certificate-manager-acm-has-invalid-or-failed-certificate",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

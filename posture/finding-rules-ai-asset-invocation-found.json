@@ -1,0 +1,25 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "Invocation activity was found for this AI asset, including the days since its last invocation and its usage over the last 30 days.",
+  "finding_id": "110000007",
+  "finding_type": "AI asset invocation found",
+  "generates_finding": false,
+  "name": "AI Asset Invocation Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-asset-invocation-found",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-asset-invocation-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_DOMAIN"
+  ],
+  "attack_tactics": [
+    "TA0043 (TA0043)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory domains where anonymous access to the NSPI protocol is allowed. This configuration allows attackers to enumerate all users in the forest without authentication.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain allows anonymous access to NSPI",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-allows-anonymous-access-to-nspi",
+  "platform_module": "ITDR",
+  "remediation": "Disable anonymous access to the NSPI interface by setting the 8th character of the dsHeuristics attribute to '0'. Use ADSIEdit or PowerShell to modify the dsHeuristics attribute on the CN=Directory Service,CN=Windows NT,CN=Services,CN=Configuration partition. Verify that no legitimate applications depend on anonymous NSPI access before making the change.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-allows-anonymous-access-to-nspi",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Prevents identity verification by email for users who have registered other verification methods, such as SMS or Salesforce Authenticator. If no other verification methods are configured, users are verified by email. By default, this setting is disabled (false) for existing orgs. For new orgs, this setting is enabled (true) by default. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000144",
+  "finding_type": "Identity verification by email when other methods are registered is not prevented",
+  "generates_finding": false,
+  "name": "Prevent identity verification by email when other methods are registered",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/prevent-identity-verification-by-email-when-other-methods-are-registered",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Data Protection and Privacy' in the quick find box and go to it. Set the suggested value for the 'Make data protection details available in records' check box. Click 'save.'",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/prevent-identity-verification-by-email-when-other-methods-are-registered",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

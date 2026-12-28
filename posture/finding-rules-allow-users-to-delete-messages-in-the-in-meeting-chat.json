@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If the value of this field is set to true, allow users to delete messages in the in-meeting chat. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002414",
+  "finding_type": "Allow users to delete messages in the in-meeting chat is not configured",
+  "generates_finding": false,
+  "name": "Allow users to delete messages in the in-meeting chat",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-to-delete-messages-in-the-in-meeting-chat",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management, then Account Settings. Find the \"Allow users to delete messages in the in-meeting chat\" setting under \"In Meeting (Basic)\". Toggle the setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-to-delete-messages-in-the-in-meeting-chat",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

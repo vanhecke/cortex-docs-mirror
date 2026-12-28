@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_SHAREPOINT_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Sites that are under retention policies or retention holds (for compliance or legal reasons) are included in the lifecycle management policy. This means these sites will be evaluated for inactivity, and-depending on your policy-site owners may receive notifications to certify activity or consider deletion, just like any other site. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001443",
+  "finding_type": "Include sites with retention policies and retention holds is not configured",
+  "generates_finding": false,
+  "name": "Include sites with retention policies and retention holds",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/include-sites-with-retention-policies-and-retention-holds",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Sharepoint Admin portal https://-admin.sharepoint.com/. Click on 'Site lifecycle management' from left menu bar. Click on 'Scope and Edit Scope. Select suggested value for 'Include sites with retention policies and retention holds' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/include-sites-with-retention-policies-and-retention-holds",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

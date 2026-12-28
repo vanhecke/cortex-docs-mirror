@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Requires agents to enforce sign-in for attachments, preventing unauthorized access. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002265",
+  "finding_type": "Secure Downloads is not enabled",
+  "generates_finding": false,
+  "name": "Enable Secure Downloads",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-secure-downloads",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to Zendesk Admin Center. Go to Objects and rules → Tickets → Ticket settings. Scroll to the 'Attachments' section. Enable the checkbox for 'Enable secure downloads'. If messaging is used, also enable 'Enable secure downloads in messaging'. Click Save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-secure-downloads",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

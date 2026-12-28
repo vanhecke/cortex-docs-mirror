@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHOPIFY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Show sign-in links in the header of online store and at checkout. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002815",
+  "finding_type": "Sign-in links is not configured",
+  "generates_finding": false,
+  "name": "Sign-in links",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sign-in-links",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on Settings at bottom left. Click on 'Customer accounts'. Navigate to 'sign-in links'. Change 'Show sign-in links' setting as per recommendation.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sign-in-links",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

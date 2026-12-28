@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_SHAREPOINT_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This feature allows users to get mobile push notifications for changes to their ODB content. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001432",
+  "finding_type": "Mobile Push Notifications - OneDrive for Business is not restricted",
+  "generates_finding": false,
+  "name": "Mobile Push Notifications - OneDrive for Business",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mobile-push-notifications-onedrive-for-business",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Sharepoint Admin portal https://-admin.sharepoint.com/. Click on 'Settings' menu from left menu bar. Click on 'classic settings page'. Select suggested value for 'Mobile Push Notifications - OneDrive for Business'. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mobile-push-notifications-onedrive-for-business",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

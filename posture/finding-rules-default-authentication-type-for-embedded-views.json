@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "TABLEAU_SITE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "These authentication protocols apply when the user accesses the view on Tableau directly. Recommended Value: Should be equal to [ SAML ]",
+  "finding_id": "160002107",
+  "finding_type": "Default Authentication Type for Embedded Views is not configured",
+  "generates_finding": false,
+  "name": "Default Authentication Type for Embedded Views",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/default-authentication-type-for-embedded-views",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' gear icon from the left panel. Click on the 'Authentication' tab. Navigate to the 'Default Authentication Type for Embedded Views' section. Select the suggested value from the options listed.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/default-authentication-type-for-embedded-views",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

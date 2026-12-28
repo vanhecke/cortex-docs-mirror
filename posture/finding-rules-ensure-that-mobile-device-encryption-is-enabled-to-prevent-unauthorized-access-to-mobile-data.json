@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable encryption on mobile devices to protect sensitive data from unauthorized access. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000330",
+  "finding_type": "Mobile device encryption is enabled to prevent unauthorized access to mobile data is not ensured",
+  "generates_finding": false,
+  "name": "Ensure that mobile device encryption is enabled to prevent unauthorized access to mobile data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-mobile-device-encryption-is-enabled-to-prevent-unauthorized-access-to-mobile-data",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To set mobile device management profiles, use the Microsoft Intune admin center: Select Devices, then under Policy select Configuration profiles If there are no policies, select Create Policy. Set a Name for the policy, choose the appropriate Platform and select Device restrictions. In the Password section, ensure that Encryption is set to Require. If the are existing policies, per each policy - Select the policy by clicking on it. Select Edit next to Configuration settings. In the Password section, ensure that Encryption is set to Require. Note: To comply, there should be at least one device configuration for Android with device password encryption.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-mobile-device-encryption-is-enabled-to-prevent-unauthorized-access-to-mobile-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

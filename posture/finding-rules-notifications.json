@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_SHAREPOINT_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Select this setting to allow users of the SharePoint mobile app to receive notifications about SharePoint site activity. Users can turn off the notifications if they don't want to receive them. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001412",
+  "finding_type": "Notifications is not configured",
+  "generates_finding": false,
+  "name": "Notifications",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notifications",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Sharepoint Admin portal https://-admin.sharepoint.com/. Click on 'Settings' menu from left menu bar. Click on 'Notifications. Select suggested value for 'Allow Notifications' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notifications",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

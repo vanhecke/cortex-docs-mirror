@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "File Request enables users to request files and metadata from anyone via a link. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000740",
+  "finding_type": "File Request Link Access is not enabled",
+  "generates_finding": false,
+  "name": "File Request Link Access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/file-request-link-access",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Admin Console' at the bottom left corner. Click on 'Enterprise Settings' in the left menu. Click on 'Content & Sharing' under the navigation tab. Navigate to the 'File request' section. Select the suggested value for 'Require uploaders to log in with a Box account' checkbox. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/file-request-link-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

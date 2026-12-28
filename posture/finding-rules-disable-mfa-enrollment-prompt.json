@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When true, users with a local password who are unenrolled with multifactor authentication (MFA) will not receive a dismissable prompt at login to enroll in MFA. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002042",
+  "finding_type": "Mfa Enrollment Prompt is not disabled",
+  "generates_finding": false,
+  "name": "Disable Mfa Enrollment Prompt",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-mfa-enrollment-prompt",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. Go to the Worksheet tab. Set DISABLE_MFA_ENROLLMENT_PROMPT to recommended value using ALTER ACCOUNT SET query (https://docs.snowflake.com/en/user-guide/admin-account-management#altering-parameters-for-your-account)",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-mfa-enrollment-prompt",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

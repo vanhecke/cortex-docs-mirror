@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "A session policy defines the idle session timeout period in minutes. Administrators can optionally set different timeout values for the Snowflake web interface and other Snowflake clients. Recommended Value: Should be equal to [ None ]",
+  "finding_id": "160002008",
+  "finding_type": "Custom Session Policy - User Level is not configured",
+  "generates_finding": false,
+  "name": "Custom Session Policy - User Level",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-session-policy-user-level",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. Go to the Worksheet tab. For each policy in 'Custom Session Policy - User Level' list, get policy reference list using POLICY_REFERENCES function (https://docs.snowflake.com/en/sql-reference/functions/policy_references). For each user in the policy reference list unset the session policy using ALTER USER UNSET SESSION POLICY query (https://docs.snowflake.com/en/sql-reference/sql/alter-user).",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-session-policy-user-level",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

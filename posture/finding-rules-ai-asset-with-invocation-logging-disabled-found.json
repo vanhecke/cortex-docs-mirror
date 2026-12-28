@@ -1,0 +1,25 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "This AI asset does not have invocation logging enabled, so requests made to it are not recorded for auditing or investigation.",
+  "finding_id": "110000006",
+  "finding_type": "AI asset with invocation logging disabled found",
+  "generates_finding": false,
+  "name": "AI Asset with Invocation Logging Disabled Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-asset-with-invocation-logging-disabled-found",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-asset-with-invocation-logging-disabled-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

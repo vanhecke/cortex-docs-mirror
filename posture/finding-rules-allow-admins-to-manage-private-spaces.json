@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CLICKUP_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows admins to transfer ownership and add and remove people from private Spaces. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002590",
+  "finding_type": "Request Access is not configured",
+  "generates_finding": false,
+  "name": "Allow admins to manage private spaces",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-admins-to-manage-private-spaces",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Profile icon' at the bottom left corner. Click on any workspace. Click on the 'Settings' option. Click on the 'Security & Permissions' option from the left panel. Navigate to the 'Advanced permissions' section. Select the suggested value for the 'Allow admins to manage private Spaces' toggle button. Click the 'Send Email' button on the confirmation popup.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-admins-to-manage-private-spaces",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

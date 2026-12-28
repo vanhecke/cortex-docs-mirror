@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "VMWARE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enforces access to the whitelisted IPs. This will add an extra layer of security to the organization. Recommended Value: At least [ 1 ]",
+  "finding_id": "160002881",
+  "finding_type": "IP Address/Range is not enabled",
+  "generates_finding": false,
+  "name": "IP Address/Range",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-address-range",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'profile name' at the top right corner. Click on 'change organization'. Select the 'organization' from the dropdown. Click on 'Organization' from the left side menu. Click on 'Authentication Policy' under the 'Organization' menu. Click on the 'IP address/range' under the nav tab. Toggle 'IP address/range is deactivated' as per the suggested value. Click on 'Active' under the pop-up.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-address-range",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

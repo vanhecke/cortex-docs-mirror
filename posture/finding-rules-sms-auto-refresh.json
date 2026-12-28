@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "For additional security, SMS passcodes auto refersh will be send automatically \"SMS auto refresh\" setting. Recommended Value: Should be equal to [ Don’t automatically refresh SMS passcodes ]",
+  "finding_id": "160000804",
+  "finding_type": "SMS auto refresh is not enabled",
+  "generates_finding": false,
+  "name": "SMS auto refresh",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sms-auto-refresh",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal. Click on Settings. Click on SMS Passcodes. Go to SMS Auto-Refresh. Select Don't automatically refresh SMS passcodes.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sms-auto-refresh",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

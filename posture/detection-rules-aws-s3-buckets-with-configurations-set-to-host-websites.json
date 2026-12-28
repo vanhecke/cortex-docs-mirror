@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "S3_BUCKET"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Improperly configured AWS S3 buckets hosting websites pose a significant security risk, allowing unauthorized access to sensitive data. These buckets, if misconfigured, can expose data publicly without proper authentication or authorization. The service involves configuring AWS S3 buckets to host websites using the 'website' configuration setting. Failure to restrict website hosting to only authorized buckets increases the risk of data breaches. Attackers could exploit this misconfiguration to gain unauthorized access to sensitive information stored within the bucket. A successful exploit could lead to data exfiltration, reputational damage, and potential financial losses due to regulatory non-compliance. Restricting website hosting to explicitly authorized buckets ensures only intended content is publicly accessible, minimizing the attack surface and strengthening data security. To mitigate this risk, regularly review and update S3 bucket configurations. Enable strong access controls, such as restricting bucket policies and using Identity and Access Management (IAM) to limit access. Disable website hosting for any bucket not explicitly designed to host a website.",
+  "finding_id": "60000105",
+  "finding_type": "AWS S3 buckets with configurations set to host websites",
+  "generates_finding": true,
+  "name": "AWS S3 buckets with configurations set to host websites",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-s3-buckets-with-configurations-set-to-host-websites",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: S3 Bucket - This remediation plan addresses the security issue of AWS S3 buckets configured to host websites. By default, S3 buckets are not configured to host websites. However, if a bucket is configured to host a website, it can be accessed publicly via the internet. This can pose a security risk if the bucket contains sensitive data. This remediation plan will guide you through disabling static website hosting on unauthorized S3 buckets: Log in to the AWS Console: Access the AWS Management Console using your AWS credentials. Navigate to S3: From the AWS Console, select 'S3' under 'Services'. Choose the reported bucket: Locate the S3 bucket identified in the security finding and select it. Go to Properties tab: Click on the 'Properties' tab for the selected bucket. Click on Static website hosting: Within the 'Properties' tab, locate and click on 'Static website hosting'. Click on Disable website hosting: In the 'Static website hosting' section, click on 'Disable website hosting'. Click on Save: After disabling website hosting, click on 'Save' to confirm the changes. Note: Disabling static website hosting on an S3 bucket will prevent it from serving website content. Ensure that you have carefully reviewed and tested the impact of this action before implementing it. CLI code: S3 Bucket - This command disables website hosting for the specified S3 bucket, resolving the security issue by preventing unauthorized access to the website content: aws s3api delete-bucket-website --bucket ${entity} --region ${entity} Terraform code: S3 Bucket - This Terraform code will disable static website hosting on AWS S3 buckets that are currently configured to host websites. This will address the policy violation by ensuring that only authorized S3 buckets are enabled for website hosting: resource \"aws_s3_bucket\" \"disable_website_hosting\" { # This is the name of the S3 bucket. bucket = var.bucket_name # This is the region of the S3 bucket. region = var.bucket_region # This is a configuration block that specifies the website configuration for the bucket. website { # This is the name of the index document for the website. # By setting this to an empty string, we are disabling website hosting. index_document = \"\" } } # This is a variable that will be used to store the name of the S3 bucket. variable \"bucket_name\" { type = string } # This is a variable that will be used to store the region of the S3 bucket. variable \"bucket_region\" { type = string } # This block configures the website configuration for the S3 bucket as well. #resource \"aws_s3_bucket_website_configuration\" \"disable_website_hosting\" { # We set the index document to an empty string to disable website hosting. # bucket = aws_s3_bucket.bucket.id # index_document { # suffix = \"\" # } # }",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-s3-buckets-with-configurations-set-to-host-websites",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

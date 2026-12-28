@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies accounts with SID history entries from a domain different from the account's own domain. These may point to decommissioned or non-existing domains.",
+  "finding_id": "90000048",
+  "finding_type": "Identity with SIDHistory pointing to a non-existing domain",
+  "generates_finding": false,
+  "name": "Identity with SIDHistory pointing to a non-existing domain",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-sidhistory-pointing-to-a-non-existing-domain",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-sidhistory-pointing-to-a-non-existing-domain",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

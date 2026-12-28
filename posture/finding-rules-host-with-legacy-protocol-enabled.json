@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies hosts (such as Domain Controllers) that have legacy protocols enabled, such as SMBv1 or TLS 1.1. These outdated protocols are vulnerable to attacks and should be disabled.",
+  "finding_id": "90000027",
+  "finding_type": "Host with legacy protocol enabled",
+  "generates_finding": false,
+  "name": "Host with legacy protocol enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/host-with-legacy-protocol-enabled",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/host-with-legacy-protocol-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Implement IP restrictions in Zendesk to control access based on approved IP addresses. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000436",
+  "finding_type": "IP restrictions for Zendesk is not enabled",
+  "generates_finding": false,
+  "name": "Enable IP restrictions for Zendesk",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-ip-restrictions-for-zendesk",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To set IP restrictions In Admin Center, click Account in the sidebar, then select Security > Advanced. On the IP Restrictions tab, select Enabled, then enter the Allowed IP Ranges you want to restrict. Click Save. For more information, see Restricting access to Zendesk Support using IP restrictions.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-ip-restrictions-for-zendesk",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

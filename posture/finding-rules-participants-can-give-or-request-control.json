@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Controls whether the user can give control of the shared desktop or window to other meeting participants. This setting isn't supported if either user is in Teams in a browser. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001454",
+  "finding_type": "Participants can give or request control is not configured",
+  "generates_finding": false,
+  "name": "Participants can give or request control",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/participants-can-give-or-request-control",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Teams Admin portal (https://admin.teams.microsoft.com). Expand 'Meetings' from left panel. Click on 'Meeting Policies'. Click on 'Global (Org-wide default)' policy name. Navigate to 'Content Sharing' section. Toggle the 'Participants can give or request control' to suggested value. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/participants-can-give-or-request-control",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

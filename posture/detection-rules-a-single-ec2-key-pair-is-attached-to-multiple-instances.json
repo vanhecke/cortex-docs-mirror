@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "EC2_KEY_PAIR"
+  ],
+  "attack_tactics": [
+    "TA0008 (TA0008)"
+  ],
+  "attack_techniques": [
+    "T1021.004 (T1021.004)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Identifies EC2 key pairs that are attached to multiple instances. Sharing a single key pair across multiple instances increases the blast radius in the event of a key compromise. If the private key is leaked or stolen, an adversary would gain SSH access to all instances using this key pair, enabling lateral movement across the environment. Best practice recommends using unique key pairs per instance to limit the impact of a credential compromise and improve auditability.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "A Single EC2 Key Pair is Attached to Multiple Instances",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/a-single-ec2-key-pair-is-attached-to-multiple-instances",
+  "platform_module": "CIEM",
+  "remediation": "AWS: EC2 Key Pair - Replace the shared key pair with unique key pairs per instance",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/a-single-ec2-key-pair-is-attached-to-multiple-instances",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

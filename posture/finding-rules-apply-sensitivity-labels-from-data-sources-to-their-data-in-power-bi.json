@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Only sensitivity labels from supported data sources will be applied. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160003070",
+  "finding_type": "Apply sensitivity labels from data sources to their data in Power BI is not configured",
+  "generates_finding": false,
+  "name": "Apply sensitivity labels from data sources to their data in Power BI",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/apply-sensitivity-labels-from-data-sources-to-their-data-in-power-bi",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Apply sensitivity labels from data sources to their data in Power BI.' under Information protection Toggle to the suggested recommended value for 'Apply sensitivity labels from data sources to their data in Power BI'",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/apply-sensitivity-labels-from-data-sources-to-their-data-in-power-bi",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

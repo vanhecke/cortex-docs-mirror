@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATABRICKS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configures private access level to the front-end connection (the web application and REST APIs) for your workspace. Note setting is true when all policies are set to the suggested value and false otherwise. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000874",
+  "finding_type": "Private Access Level is not configured",
+  "generates_finding": false,
+  "name": "Private Access Level",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/private-access-level",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Databricks Administration. In the sidebar, click Cloud Resources. Click Network. In the sidebar, click Private access settings. Click Add private access settings.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/private-access-level",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

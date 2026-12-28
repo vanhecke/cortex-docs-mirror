@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATABRICKS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Prevent Designated Services, such as the Databricks Assistant, from processing data with models served outside of the workspace geographical region. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000880",
+  "finding_type": "Data processing within workspace Geography for Designated Services is not enforced",
+  "generates_finding": false,
+  "name": "Enforce data processing within workspace Geography for Designated Services",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-data-processing-within-workspace-geography-for-designated-services",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Databricks Administration. Click on Workspace. Select Workspace. Click on Security and compliance. Enable Enforce data processing within workspace Geography for Designated Services.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-data-processing-within-workspace-geography-for-designated-services",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

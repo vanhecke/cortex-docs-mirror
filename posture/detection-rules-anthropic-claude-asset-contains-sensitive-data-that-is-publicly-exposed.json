@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "CLAUDE_PERSONAL_WORKSPACE",
+    "CLAUDE_PROJECT"
+  ],
+  "attack_tactics": [
+    "TA0010 (TA0010)"
+  ],
+  "attack_techniques": [
+    "T1537 (T1537)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "ANTHROPIC"
+  ],
+  "description": "This rule detects Anthropic Claude projects and personal workspace conversations that contain sensitive data and are publicly exposed via public share links. Public Claude share URLs are accessible to anyone on the internet who has the link, posing a significant risk of unauthorized data exposure.",
+  "finding_id": "80000033",
+  "finding_type": "Asset contains a File that is publicly exposed",
+  "generates_finding": true,
+  "name": "Anthropic Claude Asset Contains Sensitive Data that is Publicly Exposed",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/anthropic-claude-asset-contains-sensitive-data-that-is-publicly-exposed",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to Claude. Open the project/conversation → 'Share' → revoke the public link ('Delete link' / 'Stop sharing'). Confirm the asset is restricted to 'You' or 'Your organization only'. Alternatively, at the org level: Settings → Organization → Sharing & privacy → disable public-link sharing.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/anthropic-claude-asset-contains-sensitive-data-that-is-publicly-exposed",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

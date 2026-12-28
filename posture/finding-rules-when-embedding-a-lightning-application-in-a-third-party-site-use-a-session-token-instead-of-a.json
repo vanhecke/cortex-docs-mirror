@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Browsers are restricting the use of third-party cookies, so we created an org setting as an alternative to requiring that users disable browser settings, such as Safari’s Prevent cross-site tracking setting. The org setting replaces the authentication cookie with a session token when a Lightning app is in a third-party context, such as Lightning Out or the Salesforce integration with Outlook. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000168",
+  "finding_type": "When embedding a Lightning application in a third-party site, use a session token instead of a session cookie. is not enforced",
+  "generates_finding": false,
+  "name": "When embedding a Lightning application in a third-party site, use a session token instead of a session cookie.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/when-embedding-a-lightning-application-in-a-third-party-site-use-a-session-token-instead-of-a",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Session Settings' in the quick find box and go to it. Set the suggested value for the 'When embedding a Lightning application in a third-party site, use a session token instead of a session cookie.' check box. Click 'save' at the bottom of the page.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/when-embedding-a-lightning-application-in-a-third-party-site-use-a-session-token-instead-of-a",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

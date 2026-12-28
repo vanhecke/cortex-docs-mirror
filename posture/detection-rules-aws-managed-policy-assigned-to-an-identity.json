@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "AWS_IAM_GROUP",
+    "AWS_IAM_ROLE",
+    "AWS_IAM_USER"
+  ],
+  "attack_tactics": [
+    "TA0040 (TA0040)"
+  ],
+  "attack_techniques": [
+    "T1078.004 (T1078.004)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Identifies AWS Managed Policy which have excessive permissions assigned to an identity. Excessive policies grant extensive access to the environment and are generally not required. Granting these permissions to an identity unnecessarily increases the blast radius in case of a compromise.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "AWS Managed Policy Assigned to an Identity",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-managed-policy-assigned-to-an-identity",
+  "platform_module": "CIEM",
+  "remediation": "Manual steps: AWS IAM Role, AWS IAM User, AWS IAM Group - Detach the excessive managed policy from the identity: Navigate to the IAM dashboard in the AWS Management Console. In the left navigation pane, select Users, Roles, or User groups and open the affected identity. Open the Permissions tab and locate the AWS managed policy that grants the excessive permissions. Select the policy and click Remove to detach it from the identity. Attach a least-privilege policy that grants only the permissions required for the workload.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-managed-policy-assigned-to-an-identity",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

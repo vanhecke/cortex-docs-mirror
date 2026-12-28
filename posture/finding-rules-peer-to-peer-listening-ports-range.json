@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Peer to peer listening ports range. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002401",
+  "finding_type": "Peer to peer listening ports range is not configured",
+  "generates_finding": false,
+  "name": "Peer to peer listening ports range",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/peer-to-peer-listening-ports-range",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to the Zoom web portal as an admin. Go to Account Management > Account Settings. Click the Meeting tab. Under \"In Meeting (Advanced)\", find \"Peer to Peer connection while only 2 people in a meeting\". Ensure that \"Peer to Peer connection while only 2 people in a meeting\" is enabled. Select the checkbox for \"Listening ports range\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/peer-to-peer-listening-ports-range",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

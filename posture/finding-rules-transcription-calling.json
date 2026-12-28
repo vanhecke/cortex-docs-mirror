@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows you to control whether post-call transcriptions are available for your users. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001513",
+  "finding_type": "Transcription (Calling) is not configured",
+  "generates_finding": false,
+  "name": "Transcription (Calling)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/transcription-calling",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Voice\" tab in the left panel by clicking on it. Click and navigate to \"Calling policies\". Click on \"Global (Org-wide default)\" policy. Toggle the \"Transcription\" to recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/transcription-calling",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

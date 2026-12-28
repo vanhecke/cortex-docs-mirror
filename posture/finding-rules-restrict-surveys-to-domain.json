@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "QUALTRICS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting require participant to use their organization's ID in the survey URL. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001695",
+  "finding_type": "Surveys to Domain is not restricted",
+  "generates_finding": false,
+  "name": "Restrict Surveys to Domain",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-surveys-to-domain",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Main menu' icon from the top left corner. Click on the 'Admin' option. Click on the 'Organization Settings' tab. Click on the 'General' option from the left panel. Navigate to 'General' section. Select a suggested value for the checkbox of 'Restrict surveys to domain'. Click on the 'Apply' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-surveys-to-domain",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

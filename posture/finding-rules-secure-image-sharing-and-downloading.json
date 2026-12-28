@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates whether secure image sharing and downloading is enabled in Salesforce (true) or not (false). Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000182",
+  "finding_type": "Secure image sharing and downloading is not enabled",
+  "generates_finding": false,
+  "name": "Secure image sharing and downloading",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/secure-image-sharing-and-downloading",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, enter Analytics in the Quick Find box, then select Settings. Select Secure Image Sharing and Downloading. Click Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/secure-image-sharing-and-downloading",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Install Defender for Identity Sensor on all Domain Controllers, Improves threat detection and response by installing Defender for Identity Sensor on all Domain Controllers. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000307",
+  "finding_type": "Install Defender for Identity Sensor on all Domain Controllers is not configured",
+  "generates_finding": false,
+  "name": "Install Defender for Identity Sensor on all Domain Controllers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/install-defender-for-identity-sensor-on-all-domain-controllers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to the sensor page in Settings you can view the already installed sensors in your environment and download the install package to deploy them on your remaining domain controllers. You will be scored as a percentage of your deployment progress.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/install-defender-for-identity-sensor-on-all-domain-controllers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

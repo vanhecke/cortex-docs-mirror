@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Disable Microsoft Defender Firewall notifications when programs are blocked for the Domain profile to minimize user interruptions and enhance security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000555",
+  "finding_type": "Microsoft Defender Firewall notifications when programs are blocked for Domain profile is not disabled",
+  "generates_finding": false,
+  "name": "Disable Microsoft Defender Firewall notifications when programs are blocked for Domain profile",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-microsoft-defender-firewall-notifications-when-programs-are-blocked-for-domain-profile",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-microsoft-defender-firewall-notifications-when-programs-are-blocked-for-domain-profile",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

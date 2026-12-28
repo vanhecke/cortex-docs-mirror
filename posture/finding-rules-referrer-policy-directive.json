@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The HTTP referrer policy directive for pages served by Salesforce. The default is origin-when-cross-origin. If referrerPolicy is false, this value has no effect. Recommended Value: Should be one of these values: [ origin-when-cross-origin ], [ no-referrer ], [ no-referrer-when-downgrade ], [ origin ], [ same-origin ], [ strict-origin ], [ strict-origin-when-cross-origin ], [ unsafe-url ]",
+  "finding_id": "160000167",
+  "finding_type": "Referrer Policy Directive is not enforced",
+  "generates_finding": false,
+  "name": "Referrer Policy Directive",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/referrer-policy-directive",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Session Settings' in the quick find box and go to it. Set the suggested value for the 'HTTP Referrer Policy'. Click 'save' at the bottom of the page.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/referrer-policy-directive",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

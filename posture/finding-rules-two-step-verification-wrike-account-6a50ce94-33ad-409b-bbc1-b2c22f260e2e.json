@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WRIKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enforces 2FA for all members of the Organization during login. This will add an extra layer of security to the user's account. Recommended Value: Should be equal to [ Obligatory for all users ]",
+  "finding_id": "160002893",
+  "finding_type": "Two-step verification is not enabled",
+  "generates_finding": false,
+  "name": "Two-step verification",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/two-step-verification-wrike-account-6a50ce94-33ad-409b-bbc1-b2c22f260e2e",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon in the top right corner. Click on 'Settings'. Click on 'Security' from the left panel. Navigate to the 'Two-step verification' section. Select the suggested value from the options listed. Click on the 'Save changes' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/two-step-verification-wrike-account-6a50ce94-33ad-409b-bbc1-b2c22f260e2e",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

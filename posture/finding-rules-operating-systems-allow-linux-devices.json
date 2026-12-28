@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enables or blocks access from Linux desktops and servers. Useful for developers or IT teams. Can enforce SSH authentication with Duo. Recommended Value: Should be a substring of [ linux ]",
+  "finding_id": "160000825",
+  "finding_type": "Operating systems Allow Linux devices is not enforced",
+  "generates_finding": false,
+  "name": "Operating systems Allow Linux devices",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/operating-systems-allow-linux-devices",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. Navigate to the Operating Systems section. Select Allow Linux Devices to permit authentication from all Linux devices.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/operating-systems-allow-linux-devices",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

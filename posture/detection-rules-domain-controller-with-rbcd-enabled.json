@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers that have Resource-Based Constrained Delegation (RBCD) enabled. RBCD allows specifying which accounts can delegate to the resource, but if misconfigured on a Domain Controller, it can lead to full domain compromise.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain Controller with RBCD enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-with-rbcd-enabled",
+  "platform_module": "ITDR",
+  "remediation": "Remove the RBCD configuration from the Domain Controller. Clear the msDS-AllowedToActOnBehalfOfOtherIdentity attribute on the DC computer object. Domain Controllers should not have RBCD enabled as it can be exploited for privilege escalation and full domain compromise.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-with-rbcd-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "QUALTRICS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting disables the accounts which are not active for a period of days. Recommended Value: At most [ 90 ]",
+  "finding_id": "160001694",
+  "finding_type": "Inactive Accounts is not disabled",
+  "generates_finding": false,
+  "name": "Disable Inactive Accounts",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-inactive-accounts",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Main menu' icon from the top left corner. Click on the 'Admin' option. Click on the 'Security' tab. Select the suggested value from drop-down under 'Disable Inactive Accounts'. Click on the 'Save Security Settings' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-inactive-accounts",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "GOOGLE_CLOUD_IAM_SERVICE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "Identifies identities that hold administrative access across multiple cloud providers through trust relationships or workload identity federation, such as GCP service accounts trusted by AWS IAM roles with administrative permissions via accounts.google.com. If the identity is compromised in one cloud environment, an attacker can pivot across cloud boundaries and gain administrative control over resources in the connected cloud provider.",
+  "finding_id": "40005544",
+  "finding_type": "Identity with cross-cloud administrative access found",
+  "generates_finding": false,
+  "name": "Identity With Cross-Cloud Administrative Access Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-cross-cloud-administrative-access-found",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-cross-cloud-administrative-access-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

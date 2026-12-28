@@ -1,0 +1,30 @@
+{
+  "asset_types": [
+    "ANTHROPIC_AGENT",
+    "ATLASSIAN_ROVO_AGENT",
+    "MS_COPILOT_STUDIO_AGENT",
+    "SERVICENOW_AI_STUDIO_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified agents that have shown no activity in last 30 days. Specifically, this indicates agents that have not engaged in any chat interactions within the last month. Dormant agents can become a security liability if compromised, as their inactivity might delay detection of malicious use.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Dormant agent",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dormant-agent-650ce22b-978e-45d2-a212-2d2dee70d604",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Review the agent to determine if it is still needed. If the agent is no longer required, navigate to the agent's management page and delete the agent. If the agent is still needed, investigate why it has been inactive and restore its intended functionality. Establish a periodic review process to identify and decommission dormant agents to reduce the attack surface.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dormant-agent-650ce22b-978e-45d2-a212-2d2dee70d604",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

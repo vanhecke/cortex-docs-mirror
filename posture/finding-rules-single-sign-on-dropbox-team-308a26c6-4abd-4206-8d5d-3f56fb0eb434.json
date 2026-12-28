@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows enforcement of Single Sign-On so that all organization members must authenticate via an identity provider (IdP). Recommended Value: Should be equal to [ Required ]",
+  "finding_id": "160000903",
+  "finding_type": "Sign-in from a high-risk country is not configured",
+  "generates_finding": false,
+  "name": "Single sign-on",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-dropbox-team-308a26c6-4abd-4206-8d5d-3f56fb0eb434",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the dropbox application. Click on 'Admin console' menu from left menu bar. Click on 'Settings' menu from left menu bar. Click on 'Single sign-on' option under 'Authentication' section. Select suggested value for 'Single sign-on' dropdown. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-dropbox-team-308a26c6-4abd-4206-8d5d-3f56fb0eb434",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enforces 2FA for all members of the Organization during login. This will add an extra layer of security to the user's account. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000721",
+  "finding_type": "2-Step Login Verification is not enabled",
+  "generates_finding": false,
+  "name": "2-Step Login Verification",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/2-step-login-verification",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Admin Console' at the bottom left corner. Click on 'Enterprise Settings' in the left menu. Click on 'Security' under the navigation tab. Navigate to the '2-Step Login Verification' section. Click on the 'Edit configuration' button. Manage '2-Step verification for External Collaborators' under the pop-up as per requirement. Click on 'save'button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/2-step-login-verification",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

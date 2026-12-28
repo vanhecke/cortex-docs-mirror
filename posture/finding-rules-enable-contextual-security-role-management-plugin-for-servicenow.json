@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Activate the Contextual Security: Role Management plugin in ServiceNow to manage roles and permissions securely. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000418",
+  "finding_type": "Role Management plugin for ServiceNow is not enabled",
+  "generates_finding": false,
+  "name": "Enable Contextual Security: Role Management plugin for ServiceNow",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-contextual-security-role-management-plugin-for-servicenow",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to System Applications > All Available Applications > All. Find the 'com.glide.role_management' plugin using the filter criteria and search bar. Click Install, and then in the Activate Plugin dialog box, click Activate.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-contextual-security-role-management-plugin-for-servicenow",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

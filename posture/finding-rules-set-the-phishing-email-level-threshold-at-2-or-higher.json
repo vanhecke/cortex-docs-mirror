@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Move messages detected as impersonated users by mailbox intelligence to enhance security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000459",
+  "finding_type": "Phishing email level threshold at 2 or higher is not set",
+  "generates_finding": false,
+  "name": "Set the phishing email level threshold at 2 or higher",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-the-phishing-email-level-threshold-at-2-or-higher",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Ensure that all users have an assigned anti-phishing policy with the ‘Phishing email threshold’ option set to 2 or 3, by either updating your existing policies or creating new ones.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-the-phishing-email-level-threshold-at-2-or-higher",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

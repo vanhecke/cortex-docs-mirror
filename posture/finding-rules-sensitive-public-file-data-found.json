@@ -1,0 +1,25 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "Sensitive data patterns were found in publicly accessible files on this asset.",
+  "finding_id": "80000003",
+  "finding_type": "Public objects containing sensitive data found",
+  "generates_finding": false,
+  "name": "Sensitive Public File Data Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sensitive-public-file-data-found",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sensitive-public-file-data-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

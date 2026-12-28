@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Shows preview thumbnails for all lenses and dashboards. A thumbnail can expose sensitive data to users who do not have access on the underlying dataset rows. If disabled, preview thumbnails do not show for lenses and dashboards based on datasets with security predicates. Indicates whether the thumbnail representations of Analytics lenses and dashboards are viewable (true) or not (false). Available in API version 47.0 and later. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000141",
+  "finding_type": "Shows preview thumbnails for Analytics lenses and dashboards. is not enabled",
+  "generates_finding": false,
+  "name": "Shows preview thumbnails for Analytics lenses and dashboards.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/shows-preview-thumbnails-for-analytics-lenses-and-dashboards",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, enter 'Reports and Dashboards Settings' in the quick find box and go to it. Set the suggested value for the 'Show preview thumbnails for Lightning reports and dashboards' check box. Click 'save'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/shows-preview-thumbnails-for-analytics-lenses-and-dashboards",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

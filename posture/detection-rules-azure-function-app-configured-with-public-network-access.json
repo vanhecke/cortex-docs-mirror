@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_APP_SERVICE"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1648 (T1648)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Function apps configured with public network access allows unauthorized access, enabling attackers to exploit misconfigurations and compromise the application. Function apps should only be accessible through controlled networks. Azure Functions, by default, can be configured with public network access. This setting exposes the function app directly to the internet, increasing the attack surface. Untrusted IPs can directly interact with the function app, leading to potential data breaches, unauthorized code execution, or denial-of-service attacks. The impact of this misconfiguration is significant, ranging from data exfiltration and service disruption to complete application compromise. Restricting access to authorized entities only, via private endpoints, minimizes the risk of exploitation and improves overall security posture. To mitigate this risk, ensure Azure Function apps are configured with private endpoints, limiting access to trusted networks. Regularly review network configurations and disable public access unless explicitly required. Implement robust authentication and authorization mechanisms for further protection.",
+  "finding_id": "60000811",
+  "finding_type": "Azure Function app configured with public network access",
+  "generates_finding": true,
+  "name": "Azure Function app configured with public network access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-function-app-configured-with-public-network-access",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Azure App Service - Manual remediation steps: To restrict App Service access, follow the below URL: https://learn.microsoft.com/en-us/azure/app-service/app-service-ip-restrictions",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-function-app-configured-with-public-network-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

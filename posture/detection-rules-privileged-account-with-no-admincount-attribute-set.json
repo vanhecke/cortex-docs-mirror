@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0003 (TA0003)",
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies privileged accounts that do not have the adminCount attribute set to 1. The adminCount attribute should be automatically set by the Security Descriptor Propagator (SDProp) process for all members of privileged groups. A missing adminCount on a privileged account may indicate that the SDProp process is not functioning correctly or the account's security descriptor is not being protected.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Privileged account with no adminCount attribute set",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privileged-account-with-no-admincount-attribute-set",
+  "platform_module": "ITDR",
+  "remediation": "Investigate why the adminCount attribute is not set on this privileged account. Verify that the SDProp process is running correctly on the PDC emulator. Manually trigger SDProp by modifying the RunProtectAdminGroupsTask attribute on the PDC emulator's rootDSE object. If the issue persists, check for AdminSDHolder configuration problems.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privileged-account-with-no-admincount-attribute-set",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

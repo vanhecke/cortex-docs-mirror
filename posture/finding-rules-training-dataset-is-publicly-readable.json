@@ -1,0 +1,25 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "The training dataset is stored in a publicly accessible storage unit.",
+  "finding_id": "110000009",
+  "finding_type": "Training dataset is publicly readable",
+  "generates_finding": false,
+  "name": "Training Dataset Is Publicly Readable",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/training-dataset-is-publicly-readable",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/training-dataset-is-publicly-readable",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

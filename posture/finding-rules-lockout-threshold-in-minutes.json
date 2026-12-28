@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SPLUNK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The setting is used to set the Lockout threshold in minutes, to specify the number of minutes between the time of the first failed login until the failed login attempt counter resets. Recommended Value: At least [ 30 ]",
+  "finding_id": "160002060",
+  "finding_type": "Lockout Threshold In Minutes is not enforced",
+  "generates_finding": false,
+  "name": "Lockout Threshold In Minutes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lockout-threshold-in-minutes",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to 'Settings' on the top right of the dashboard. Click on 'Settings' and select 'Password Management' under the 'Users and Authentication' section. Under the 'Lockout' section, enter the suggested value for the 'Lockout Threshold In Minutes'. Navigate to the bottom of the page and click on the 'Save' button to update the setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lockout-threshold-in-minutes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

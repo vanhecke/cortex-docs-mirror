@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates which screen users see first when they're prompted to register a verification method for multi-factor authentication (MFA). If true, users see a list of all supported verification methods. If false, users see only the Salesforce Authenticator option. To see a list of all supported verification methods, users must navigate to a new page. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000176",
+  "finding_type": "Show all verification method registration options instead of starting with Salesforce Authenticator is not enforced",
+  "generates_finding": false,
+  "name": "Show all verification method registration options instead of starting with Salesforce Authenticator",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/show-all-verification-method-registration-options-instead-of-starting-with-salesforce-authenticator",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, in the Quick Find box, enter Identity, and select Identity Verification. Select or deselect Show all verification method registration options instead of starting with Salesforce Authenticator. Save your changes.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/show-all-verification-method-registration-options-instead-of-starting-with-salesforce-authenticator",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

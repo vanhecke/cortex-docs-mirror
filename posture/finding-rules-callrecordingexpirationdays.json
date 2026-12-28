@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting controls the expiration of recorded 1:1 calls, measured in days. Recommended Value: Should be equal to [ 60 ]",
+  "finding_id": "160001509",
+  "finding_type": "CallRecordingExpirationDays is not enforced",
+  "generates_finding": false,
+  "name": "CallRecordingExpirationDays",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/callrecordingexpirationdays",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Use 'Connect-MicrosoftTeams' powershell cmdlet to connect to MicrosoftTeams module. Use the following command to update the configuration to recommended value. Run 'Set-CsTeamsCallingPolicy -Identity Global -CallRecordingExpirationDays 60'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/callrecordingexpirationdays",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

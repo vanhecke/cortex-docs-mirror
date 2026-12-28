@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Admin accounts should be kept seperate from the typical userbase. This allows for tracking highly permissive user accounts. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000278",
+  "finding_type": "Administrative accounts are separate and cloud-only is not ensured",
+  "generates_finding": false,
+  "name": "Ensure Administrative accounts are separate and cloud-only",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-administrative-accounts-are-separate-and-cloud-only",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Microsoft 365 admin center Click to expand Users select Active users. Sort by the Licenses column. For each user account in an administrative role verify the following: The account is Cloud only (not synced) The account is assigned a license that is not associated with applications i.e. (Microsoft Entra ID P1, Microsoft Entra ID P2)",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-administrative-accounts-are-separate-and-cloud-only",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

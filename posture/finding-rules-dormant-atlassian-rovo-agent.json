@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ATLASSIAN_ROVO_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified agents that have shown no activity in last 30 days. Specifically, this indicates agents that have not engaged in any chat interactions within the last month. Dormant agents can become a security liability if compromised, as their inactivity might delay detection of malicious use.",
+  "finding_id": "180000003",
+  "finding_type": "Dormant agent activity detected",
+  "generates_finding": false,
+  "name": "Dormant Atlassian Rovo Agent",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/dormant-atlassian-rovo-agent",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/dormant-atlassian-rovo-agent",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

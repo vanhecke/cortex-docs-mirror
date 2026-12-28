@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MS_COPILOT_STUDIO_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "Identifies an agent that currently operates without any configured authentication mechanism. This lack of authentication presents a security risk, leaving the agent and potentially the applications it connects to exposed to unauthorized access and manipulation.",
+  "finding_id": "180000001",
+  "finding_type": "Agent with no authentication detected",
+  "generates_finding": false,
+  "name": "Microsoft Copilot Studio Agent without Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/microsoft-copilot-studio-agent-without-authentication-microsoft-copilot-studio-agent-307f267c",
+  "platform_module": "SSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/microsoft-copilot-studio-agent-without-authentication-microsoft-copilot-studio-agent-307f267c",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

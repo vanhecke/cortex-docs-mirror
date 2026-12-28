@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Avoid adding allowed IP addresses in the connection filter policy to maintain strict security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000452",
+  "finding_type": "Don't add allowed IP addresses in the connection filter policy is not enabled",
+  "generates_finding": false,
+  "name": "Don't add allowed IP addresses in the connection filter policy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/don-t-add-allowed-ip-addresses-in-the-connection-filter-policy",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Open Anti-spam policies page in Microsoft 365 Defender portal Remove all allowed IP addresses from the default connection filter policy",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/don-t-add-allowed-ip-addresses-in-the-connection-filter-policy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

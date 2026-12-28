@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Identify and manage users who are subject to Atlassian mobile app security policies. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000348",
+  "finding_type": "Atlassian mobile app security - Users that are affected by policies is not enabled",
+  "generates_finding": false,
+  "name": "Atlassian mobile app security - Users that are affected by policies",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/atlassian-mobile-app-security-users-that-are-affected-by-policies",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To set this policy: Go to Security and Mobile app policy in the Atlassian admin dashboard. Click on \"Create mobile app policy\" or \"edit\" (in case a policy already exists). Set the policy to apply to \"All users with access to your organization's products",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/atlassian-mobile-app-security-users-that-are-affected-by-policies",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

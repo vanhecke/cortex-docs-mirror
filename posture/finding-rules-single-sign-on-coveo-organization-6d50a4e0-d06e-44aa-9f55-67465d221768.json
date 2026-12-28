@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "COVEO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows enforcement of SSO so that all organization members must authenticate via an identity provider(IDP). Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003061",
+  "finding_type": "SSO is not enforced",
+  "generates_finding": false,
+  "name": "Single Sign-On",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-coveo-organization-6d50a4e0-d06e-44aa-9f55-67465d221768",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select the 'Organization' from the dropdown at the top right corner. Click on 'Organization' from the left menu. Click on 'Settings' under the 'Organization' submenu. Click on the 'Organization' nav tab. Click on the 'Single Sign-On'. Enter the required details. Click on the 'Add' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-coveo-organization-6d50a4e0-d06e-44aa-9f55-67465d221768",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Modify unsecure Kerberos delegations to prevent impersonation, Enhances Kerberos security by preventing unauthorized access via delegation. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000302",
+  "finding_type": "Modify unsecure Kerberos delegations to prevent impersonation is not enabled",
+  "generates_finding": false,
+  "name": "Modify unsecure Kerberos delegations to prevent impersonation",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/modify-unsecure-kerberos-delegations-to-prevent-impersonation",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Review this security control list of exposed entities to discover which of your non-domain controller entities are configured for unsecure Kerberos delegation. Take appropriate action on those at-risk users, such as removing their unconstrained attribute or changing it to a more secure constrained delegation. To achieve a full score, you must remediate all exposed entities.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/modify-unsecure-kerberos-delegations-to-prevent-impersonation",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

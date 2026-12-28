@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_ENTRAID_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Tenant restrictions lets you control whether your users can access external applications from your network or devices using external accounts, including accounts issued to them by external organizations and accounts they've created in unknown tenants. Below, select which external applications to allow or block. These default settings apply to all external Microsoft Entra tenants except those with organization-specific settings. Recommended Value: Should be equal to [ blocked ]",
+  "finding_id": "160001337",
+  "finding_type": "Tenant restriction -> External Applications is not restricted",
+  "generates_finding": false,
+  "name": "Tenant restriction -> External Applications",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/tenant-restriction-external-applications",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Entra Admin Portal (https://entra.microsoft.com/). Navigate to Identity->External Identities ->Cross-tenant access settings from left panel. Navigate to Default settings. Click on \"Edit tenant restrictions defaults\" under \"Tenant restrictions\". Navigate to \"External applications\" tab. Select \"Block access\" under Access status. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/tenant-restriction-external-applications",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

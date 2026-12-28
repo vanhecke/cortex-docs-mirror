@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Unique user IDs provide audit logging, ensuring that you can track down an individual user who performed an action that triggered a security event. To ensure that all users are accountable for their actions and to enable faster incident response, do not allow app access using a shared or generic user ID.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Use of shared or generic user IDs is prohibited to ensure accountability and enable quick incident response",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/use-of-shared-or-generic-user-ids-is-prohibited-to-ensure-accountability-and-enable-quick",
+  "platform_module": "SSPM",
+  "remediation": "Miro: Miro Organization - Please follow steps below to remediate violation for : Organization level: Audit logs retention period in days",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/use-of-shared-or-generic-user-ids-is-prohibited-to-ensure-accountability-and-enable-quick",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

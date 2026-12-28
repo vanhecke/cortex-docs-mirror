@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CONVO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow specific members to send invites to network and groups. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002603",
+  "finding_type": "Invite Permission is not configured",
+  "generates_finding": false,
+  "name": "Invite Permission",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/invite-permission",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Profile' at the top right corner. Click on the 'Settings' option. Click on 'Manage users' from the left panel. Click on the 'General' tab. Navigate to 'Invite Permission' section. Select suggested values for the 'Allow only specific members to send invites to network and groups' checkbox. Manage users under 'Allowed members'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/invite-permission",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

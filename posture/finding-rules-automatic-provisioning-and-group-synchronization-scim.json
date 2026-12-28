@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "TABLEAU_SITE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows a third-party identity provider to manage users on the site. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002108",
+  "finding_type": "Automatic Provisioning and Group Synchronization (SCIM) is not configured",
+  "generates_finding": false,
+  "name": "Automatic Provisioning and Group Synchronization (SCIM)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-provisioning-and-group-synchronization-scim",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' gear icon from the left panel. Click on the 'Authentication' tab. Navigate to the 'Automatic Provisioning and Group Synchronization (SCIM)' section. Select the suggested value for 'Enable SCIM' checkbox.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-provisioning-and-group-synchronization-scim",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Timeout value before the session expires. Recommended Value: Should be equal to [ 15 Minutes ]",
+  "finding_id": "160002930",
+  "finding_type": "Session Timeout is not configured",
+  "generates_finding": false,
+  "name": "Session timeout value",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-timeout-value",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Session Settings' in the quick find box and go to it. In the 'Session Timeout' section select a suggested value from the 'Timeout Value' drop down. Click 'save' at the bottom of the page. Note: To override suggested value, enter one of these valid values: 'FifteenMinutes', 'ThirtyMinutes', 'SixtyMinutes', 'TwoHours', 'FourHours', 'EightHours', 'TwelveHours', 'TwentyFourHours'",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-timeout-value",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BAMBOOHR_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to upload photos, regardless of other permissions. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002524",
+  "finding_type": "Allow employees to upload their own photos, regardless of other permissions is not configured",
+  "generates_finding": false,
+  "name": "Allow employees to upload their own photos, regardless of other permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-employees-to-upload-their-own-photos-regardless-of-other-permissions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' icon from the top right corner. Navigate to the 'Account' section. Click on 'General Settings' in the left panel. Select the suggested value for the 'Allow employees to upload their own photos, regardless of other permissions' checkbox. Click on the 'Save Changes' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-employees-to-upload-their-own-photos-regardless-of-other-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

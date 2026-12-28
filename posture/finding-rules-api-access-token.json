@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ALTERYX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users can optionally use a token for simpler use and enhanced security when accessing the REST APIs. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002482",
+  "finding_type": "API Access Token is not enabled",
+  "generates_finding": false,
+  "name": "API Access Token",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/api-access-token",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select the workspace. Click on the profile icon on the top right corner. Click on the 'Admin console' option. Click on the 'Workspace settings' from the extended left panel. Navigate to 'API'. Navigate to the 'API Access Token' section. Select the suggested value for the 'API Access Token' dropdown.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/api-access-token",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

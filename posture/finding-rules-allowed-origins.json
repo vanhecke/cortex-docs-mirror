@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "YOUTRACK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to enter a line-separated list of origins for which cross-origin requests are allowed. Recommended Value: At least [ 1 ]",
+  "finding_id": "160002937",
+  "finding_type": "Allowed Origins is not configured",
+  "generates_finding": false,
+  "name": "Allowed Origins",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allowed-origins",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Administration' icon in the top right corner. Click on 'Server Settings'. Click on 'Global Settings'. Navigate to the 'Server Configuration' tab. Specify the suggested value for 'Allowed Origins' under the Resource Sharing. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allowed-origins",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Edit vulnerable Certificate Authority setting (ESC6) to address security weaknesses and prevent potential compromise of your certificate infrastructure. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000295",
+  "finding_type": "Edit vulnerable Certificate Authority setting (ESC6) is not enabled",
+  "generates_finding": false,
+  "name": "Edit vulnerable Certificate Authority setting (ESC6)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-vulnerable-certificate-authority-setting-esc6",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To disable “user specifying SAN” setting, execute the following command and then restart the certsvc service: certutil -setreg policy EditFlags -EDITF_ATTRIBUTESUBJECTALTNAME2 net stop certsvc & net start certsvc",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-vulnerable-certificate-authority-setting-esc6",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

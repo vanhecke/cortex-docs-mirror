@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_SHAREPOINT_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Use these settings to control sharing at the organization level in SharePoint and OneDrive. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160001419",
+  "finding_type": "Allow only users in specific security groups to share externally is not configured",
+  "generates_finding": false,
+  "name": "Allow only users in specific security groups to share externally",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-only-users-in-specific-security-groups-to-share-externally",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Sharepoint Admin portal https://-admin.sharepoint.com/. Click on 'sharing' under policies. Select suggested value for 'Allow only users in specific security groups to share externally' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-only-users-in-specific-security-groups-to-share-externally",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

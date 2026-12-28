@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MONGODB_ATLAS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This will block MongoDB Support from accessing Atlas infrastructure for any cluster in this organization without the admin's explicit permission. This setting lets users grant MongoDB Support defined hour(24) bypass at the Atlas cluster level to resolve support issues. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001303",
+  "finding_type": "Support Access is not blocked",
+  "generates_finding": false,
+  "name": "Block Support Access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-support-access",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select an organization by clicking the dropdown menu in the upper left corner. Click on the 'Organization Settings' option from the bottom of the left side panel. Toggle the 'Block MongoDB Support Access to Atlas Infrastructure' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-support-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

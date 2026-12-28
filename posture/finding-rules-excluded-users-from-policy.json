@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_ONE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The default policy will apply to all users in the organization unless they have a higher-priority policy. Recommended Value: Should be equal to [ 0 ]",
+  "finding_id": "160002938",
+  "finding_type": "Excluded Users from Policy is not configured",
+  "generates_finding": false,
+  "name": "Excluded Users from Policy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/excluded-users-from-policy",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the gear icon of the 'Configure Settings' in the upper right corner. Click on 'Security' from the extended left panel. Click on 'Getting started' under the 'Security Policies' tab. Click on 'Default Policy' and the side dashboard will open. Click on '+' icon to add users to be exempt from this policy. Enter the suggested value in the 'Select Users' textbox. Click on the 'Exclude' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/excluded-users-from-policy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

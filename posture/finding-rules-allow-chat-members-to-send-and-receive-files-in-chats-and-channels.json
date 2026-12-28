@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow chat members to send and receive files in chats and channels. When disabled, users can still take and share screenshots. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002329",
+  "finding_type": "Allow chat members to send and receive files in chats and channels is not disabled",
+  "generates_finding": false,
+  "name": "Allow chat members to send and receive files in chats and channels",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-chat-members-to-send-and-receive-files-in-chats-and-channels",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"In Meeting (Basic)\" tab. Find \"File transfer\". Check if the toggle is enabled (blue) or disabled (gray).",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-chat-members-to-send-and-receive-files-in-chats-and-channels",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

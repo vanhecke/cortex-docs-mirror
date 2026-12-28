@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows board and Space owners can assign specific members as Co-owners. Company Admin can allow this feature. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001259",
+  "finding_type": "Collaboration Settings - Enable Co-owner role on boards and Spaces is not configured",
+  "generates_finding": false,
+  "name": "Team Level: Collaboration Settings - Enable Co-owner role on boards and Spaces",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-collaboration-settings-enable-co-owner-role-on-boards-and-spaces",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'profile icon' from the top right corner. Click on the 'Admin Console' menu. Click on the 'Teams' menu from the left panel. Click on the team name and the expand the right sidebar panel. Navigate to the 'Settings' tab section. Toggle the button for 'Enable Co-owner role on boards and Spaces' as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-collaboration-settings-enable-co-owner-role-on-boards-and-spaces",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

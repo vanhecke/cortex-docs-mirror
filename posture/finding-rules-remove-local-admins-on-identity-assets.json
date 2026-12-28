@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Remove local administrator privileges from identity assets, such as servers or workstations, to reduce the risk of lateral movement or privilege escalation in case of a compromise. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000299",
+  "finding_type": "Remove local admins on identity assets is not configured",
+  "generates_finding": false,
+  "name": "Remove local admins on identity assets",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remove-local-admins-on-identity-assets",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Review this list of exposed entities to discover which of your accounts have local admin rights on your identity assets. Take appropriate action on those entities by removing their privileged access rights. To achieve the full score, remediate all exposed entities.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remove-local-admins-on-identity-assets",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

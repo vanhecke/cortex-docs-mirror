@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BUSINESSMAP_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable or disable the creation of Power BI queries from the advanced search filters. When enabled, you have the ability to control who can create Power BI queries. If disabled, all existing Power BI advanced search reports will be revoked, and users will lose the ability to create new ones. Recommended Value: Should be equal to [ Owners ]",
+  "finding_id": "160002557",
+  "finding_type": "Power BI query in advanced search filters is not enabled",
+  "generates_finding": false,
+  "name": "Power BI query in advanced search filters",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/power-bi-query-in-advanced-search-filters",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Gear icon' on top right corner. Navigate and click on 'Security & Audit' section. Navigate to the 'Power BI query in advanced search filters' section. Toggle the 'Power BI query in advanced search filters' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/power-bi-query-in-advanced-search-filters",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

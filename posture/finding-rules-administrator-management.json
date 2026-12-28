@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JUMPCLOUD_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Give your admins the ability to use one set of credentials to access all their applications by enabling SSO with Google. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002703",
+  "finding_type": "Administrator Management is not enabled",
+  "generates_finding": false,
+  "name": "Administrator Management",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/administrator-management",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to JumpCloud Admin Portal with valid Admin credentials. Click on the 'Settings' tab from the left navbar. Navigate to 'Organization Profile' tab. Navigate to the 'Administrator Management' section. Update the 'Disable SSO with Google on Admin Portal' checkbox as the recommended value. Click 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/administrator-management",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AZURE_STORAGE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Blob point-in-time restore (PITR) lets you restore block blob data to an earlier state, providing continuous protection against accidental writes, deletes, corruption, or ransomware. Without PITR enabled, there is no built-in point-in-time recovery path for blob data, so an accidental or malicious change can result in irreversible data loss.",
+  "finding_id": "60001553",
+  "finding_type": "Azure Storage account point-in-time restore (PITR) disabled",
+  "generates_finding": false,
+  "name": "Azure Storage Account Does Not Have Blob Point-in-Time Restore Enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/azure-storage-account-does-not-have-blob-point-in-time-restore-enabled",
+  "platform_module": "CSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/azure-storage-account-does-not-have-blob-point-in-time-restore-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

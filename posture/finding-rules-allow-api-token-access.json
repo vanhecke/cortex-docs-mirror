@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enables API authentication via tokens rather than user passwords, improving security for integrations and automation. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002254",
+  "finding_type": "Allow API Token Access is not enabled",
+  "generates_finding": false,
+  "name": "Allow API Token Access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-api-token-access",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Zendesk instance as an admin. Open Admin Center → Apps and Integrations → APIs → Zendesk API → API Configuration. Locate 'Allow API token access' setting. Enable the checkbox to allow token-based API authentication. Navigate to 'API tokens' and review active tokens. Revoke unused or unknown tokens. Generate unique, identifiable tokens per integration or user. Regularly review token usage and rotate tokens periodically.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-api-token-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

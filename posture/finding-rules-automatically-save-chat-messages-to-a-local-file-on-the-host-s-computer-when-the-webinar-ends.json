@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to automatically save chat messages to a local file on the host's computer when the webinar ends. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002412",
+  "finding_type": "Automatically save chat messages to a local file on the host's computer when the webinar ends is not configured",
+  "generates_finding": false,
+  "name": "Automatically save chat messages to a local file on the host's computer when the webinar ends",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatically-save-chat-messages-to-a-local-file-on-the-host-s-computer-when-the-webinar-ends",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Meeting\" tab. Under \"In Meeting (Basic)\", locate the setting \"Auto saving chats\". Toggle Setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatically-save-chat-messages-to-a-local-file-on-the-host-s-computer-when-the-webinar-ends",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

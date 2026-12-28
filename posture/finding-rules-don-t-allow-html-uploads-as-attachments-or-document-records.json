@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Prevent users from uploading files as attachments to records or as document records when the file types pose a security risk. Salesforce Files are not affected by this setting, even if their file types may pose a security risk. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000146",
+  "finding_type": "Don't allow HTML uploads as attachments or document records is not enabled",
+  "generates_finding": false,
+  "name": "Don't allow HTML uploads as attachments or document records",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/don-t-allow-html-uploads-as-attachments-or-document-records",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'File Upload and Download Security' in the quick find box. Click edit at the top of the table. Set the suggested value for the 'Don't allow HTML uploads as attachments or document records' check box. Click 'save' at the bottom of the table.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/don-t-allow-html-uploads-as-attachments-or-document-records",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

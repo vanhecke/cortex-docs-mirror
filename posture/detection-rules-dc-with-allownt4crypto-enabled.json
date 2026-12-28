@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [
+    "T1558 (T1558)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Detects Domain Controllers with the AllowNT4Crypto registry setting enabled, which allows weak DES and RC4 Kerberos encryption types.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "DC with AllowNT4Crypto enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dc-with-allownt4crypto-enabled",
+  "platform_module": "ITDR",
+  "remediation": "Disable the AllowNT4Crypto setting on the Domain Controller. Set the registry value HKLM\\SYSTEM\\CurrentControlSet\\Services\\Netlogon\\Parameters\\AllowNT4Crypto to 0. Alternatively, use Group Policy: Computer Configuration > Administrative Templates > System > Net Logon > DC: Allow cryptography algorithms compatible with Windows NT 4.0 - set to Disabled. Reference: https://learn.microsoft.com/en-us/services-hub/unified/health/remediation-steps-ad/disable-the-allownt4crypto-setting-on-all-affected-domain-controllers",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dc-with-allownt4crypto-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

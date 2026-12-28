@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Forces HTML escapes for HTML fields in a list view. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001729",
+  "finding_type": "Escape HTML is not enforced",
+  "generates_finding": false,
+  "name": "Escape HTML",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/escape-html",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to 'System Security' from the home page, then click 'High Security Properties' Select the suggested value from the 'Escape HTML for HTML fields in a list view' check box. Click the 'Save' button at the bottom of the section.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/escape-html",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

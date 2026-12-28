@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set the phishing email level threshold at 2 or higher to manage phishing risks. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000458",
+  "finding_type": "Move messages that are detected as impersonated users by mailbox intelligence is not configured",
+  "generates_finding": false,
+  "name": "Move messages that are detected as impersonated users by mailbox intelligence",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/move-messages-that-are-detected-as-impersonated-users-by-mailbox-intelligence",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Ensure that all users have an assigned anti-phishing policy with the ‘Enable mailbox intelligence’ and ‘Enable intelligence for impersonation protection’ options enabled by either updating your existing policies or creating new ones. For those policies, ensure that the ‘If mailbox Intelligence detects an impersonated user’ option set to ‘Quarantine the message’ or ‘Move message to the recipients’ junk email folders’.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/move-messages-that-are-detected-as-impersonated-users-by-mailbox-intelligence",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

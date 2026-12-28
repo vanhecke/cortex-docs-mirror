@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When this setting is turned On, authorized users can update the business hours greeting for an auto attendant. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001611",
+  "finding_type": "Business hours greeting is not configured",
+  "generates_finding": false,
+  "name": "Business hours greeting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/business-hours-greeting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Voice\" tab in the left panel by clicking on it. Click and navigate to \"Voice application policies\". Click on \"Global (Org-wide default)\" policy. Scroll to \"Auto attendants\" section and click to expand. Use the toggle \"Business hours greeting\" to select the recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/business-hours-greeting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

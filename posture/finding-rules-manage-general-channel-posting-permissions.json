@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "You can change who can post messages in the #general channel. This channel will be read-only for anyone without permission to post. Recommended Value: Should be equal to [ Admins Only ]",
+  "finding_id": "160001970",
+  "finding_type": "Manage General channel posting permissions is not configured",
+  "generates_finding": false,
+  "name": "Manage General channel posting permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/manage-general-channel-posting-permissions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From your desktop, open the #general channel. Click the channel name in the conversation header. Select the Settings tab. Next to Posting permissions, click Edit. Select who can post and reply to messages. If you're specifying specific people, you can select up to 100. Click Save Changes.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/manage-general-channel-posting-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

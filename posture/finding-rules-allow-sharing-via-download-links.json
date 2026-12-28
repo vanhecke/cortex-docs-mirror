@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_WORKDRIVE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Team members can create download links for files and folders. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002974",
+  "finding_type": "Allow sharing via download links is not configured",
+  "generates_finding": false,
+  "name": "Allow sharing via download links",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-sharing-via-download-links",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right corner. Click on Admin Console. Click on 'Settings' from the left panel. Click on the 'Sharing' option. Navigate to the 'Allow sharing via download links' section. Enable the 'Allow sharing via download links' toggle button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-sharing-via-download-links",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_AGENTFORCE_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified an agent that does not have audit logging enabled. Audit logging is essential for tracking agent activity, detecting anomalous behavior, and supporting incident response. Without it, there is no record of what actions the agent performed, making it difficult to investigate security incidents or ensure compliance.",
+  "finding_id": "180000013",
+  "finding_type": "Agent audit logging is not enabled",
+  "generates_finding": false,
+  "name": "Salesforce AgentForce Agent Audit Logging Disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/salesforce-agentforce-agent-audit-logging-disabled",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/salesforce-agentforce-agent-audit-logging-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

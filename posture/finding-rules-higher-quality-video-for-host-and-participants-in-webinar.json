@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Activate higher quality video for host and participants in Webinar. Please note: This will use more bandwidth. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002383",
+  "finding_type": "Higher quality video for host and participants in Webinar is not enabled",
+  "generates_finding": false,
+  "name": "Higher quality video for host and participants in Webinar",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/higher-quality-video-for-host-and-participants-in-webinar",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Webinar\" tab. Under \"In Webinar\", locate the setting \"HD Video Quality\". Toggle setting.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/higher-quality-video-for-host-and-participants-in-webinar",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

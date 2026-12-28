@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Send a push notification via Duo Mobile when a device is added, removed, password is changed, or a bypass code is generated to send an in-app notification from the Duo user's phone or tablet whenever they add or remove a Duo authentication device, change their password, or an administrator generates a bypass code. The user must have already activated Duo Mobile for use with Duo Push to receive the notification. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000798",
+  "finding_type": "Push notification is not required",
+  "generates_finding": false,
+  "name": "Push notification",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/push-notification",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal. Click on Settings. Click on Notifications. Click on Push notification. Send a push notification via Duo Mobile when a device is added, removed, password is changed, or a bypass code is generated.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/push-notification",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

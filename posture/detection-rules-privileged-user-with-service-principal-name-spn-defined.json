@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_SERVICE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies privileged accounts that have Service Principal Names (SPNs) defined. These accounts are targets for Kerberoasting attacks, allowing attackers to crack passwords offline.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Privileged user with Service Principal Name (SPN) defined",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privileged-user-with-service-principal-name-spn-defined",
+  "platform_module": "ITDR",
+  "remediation": "Remove unnecessary SPNs from the privileged account. If the SPN is required, ensure the account uses a long, complex password (25+ characters) and enable AES encryption. Consider migrating the service to use a Group Managed Service Account (gMSA) instead.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privileged-user-with-service-principal-name-spn-defined",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

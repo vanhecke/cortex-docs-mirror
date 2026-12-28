@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SPLUNK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting is used to enable SSL or TLS for emails for enhanced security. Recommended Value: Should be equal to [ Enable TLS ]",
+  "finding_id": "160002068",
+  "finding_type": "Email Security For Mail Server is not enabled",
+  "generates_finding": false,
+  "name": "Email Security For Mail Server",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/email-security-for-mail-server",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to 'Settings' on the top right of the dashboard. Click on the 'Server Settings' under the 'System' section. Click on 'Email Settings'. Select the suggested value for 'Email security' under 'Mail Server Settings'. Navigate to the bottom of the page and click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/email-security-for-mail-server",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

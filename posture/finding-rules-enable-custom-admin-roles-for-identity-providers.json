@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Create custom admin roles with granular permissions for managing Identity Providers. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000046",
+  "finding_type": "Custom Admin Roles for Identity Providers is not enabled",
+  "generates_finding": false,
+  "name": "Enable Custom Admin Roles for Identity Providers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-custom-admin-roles-for-identity-providers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Admin Console, click Settings > Features. Select the recommended value for 'Enable Custom Admin Roles for Identity Providers'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-custom-admin-roles-for-identity-providers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Sends real-time push notifications; user-friendly and secure. Always require a Verified Duo Push with 3 digits to reduce accidental or fraudulent approvals. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000843",
+  "finding_type": "Duo Push is not enabled",
+  "generates_finding": false,
+  "name": "Duo Push",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/duo-push",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Navigate to Users > Administrators > Administrator Login Settings. Find Duo Push and ensure it is checked/enabled. Click Save.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/duo-push",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

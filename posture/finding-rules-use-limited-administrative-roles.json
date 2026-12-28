@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Limited administrators are users who have more privileges than standard users but not as many privileges as global admins. Leveraging limited administrator roles to perform required administrative work reduces the number of high value high impact global admin role holders you have. Assigning users roles like Password Administrator or Exchange Online Administrator instead of Global Administrator reduces the likelihood of a global administrative privileged account being breached. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000253",
+  "finding_type": "Use limited administrative roles is not required",
+  "generates_finding": false,
+  "name": "Use limited administrative roles",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/use-limited-administrative-roles",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Click the link above to reach the Microsoft Secure Score page Select the Improvement action “Use limited administrative roles” Click on the tab titled “Implementation” for remediation instructions.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/use-limited-administrative-roles",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

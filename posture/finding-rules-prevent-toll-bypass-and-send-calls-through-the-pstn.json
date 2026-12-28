@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Turn on this setting to send calls through the PSTN and incur charges rather than sending them through the network and bypassing the tolls. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001472",
+  "finding_type": "Toll bypass and send calls through the PSTN is not prevented",
+  "generates_finding": false,
+  "name": "Prevent toll bypass and send calls through the PSTN",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/prevent-toll-bypass-and-send-calls-through-the-pstn",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Teams Admin portal (https://admin.teams.microsoft.com). Expand 'Voice' from left panel. Click on 'Calling policies'. Click on 'Global (Org-wide default)' policy name. Toggle the 'Prevent toll bypass and send calls through the PSTN' to suggested value. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/prevent-toll-bypass-and-send-calls-through-the-pstn",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

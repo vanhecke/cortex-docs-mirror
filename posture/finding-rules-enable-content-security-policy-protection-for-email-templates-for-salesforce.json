@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enforce content security policy on Salesforce email templates to mitigate security risks like XSS attacks. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000387",
+  "finding_type": "Content Security Policy protection for email templates for Salesforce is not enabled",
+  "generates_finding": false,
+  "name": "Enable Content Security Policy protection for email templates for Salesforce",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-content-security-policy-protection-for-email-templates-for-salesforce",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, in the Quick Find box, enter Session Settings, then select Session Settings. Select Enable Stricter Content Security Policy.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-content-security-policy-protection-for-email-templates-for-salesforce",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

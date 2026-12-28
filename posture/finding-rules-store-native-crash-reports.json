@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SENTRY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the storage of native crash reports such as Minidumps for improved processing and download in issue details. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003046",
+  "finding_type": "Store Native Crash Reports is not configured",
+  "generates_finding": false,
+  "name": "Store Native Crash Reports",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/store-native-crash-reports",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to settings in the left panel. Select 'Security & Privacy' under the organization. Navigate to 'Security & Privacy' section. Select the Suggested value from the 'Store Native Crash Reports' dropdown.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/store-native-crash-reports",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

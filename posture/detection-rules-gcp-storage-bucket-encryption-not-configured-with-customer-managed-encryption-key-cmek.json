@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "GOOGLE_CLOUD_STORAGE_BUCKET"
+  ],
+  "attack_tactics": [
+    "TA0040 (TA0040)"
+  ],
+  "attack_techniques": [
+    "T1486 (T1486)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "Unencrypted with CMEK Google Cloud Storage buckets risk unauthorized access to sensitive data in case of platform compromise. Google's default encryption uses Google-managed keys, leaving the keys and therefore the data vulnerable to potential Google compromise. Using customer-managed encryption keys (CMEK) provides stronger security and regulatory compliance. Google Cloud Storage allows configuring bucket encryption with CMEKs for enhanced control and security. Failure to do so leaves data encrypted with Google-managed keys, exposing it to a wider attack surface. A compromised Google key management system could allow unauthorized access to data in all buckets using Google-managed encryption. The impact of this misconfiguration is the potential for unauthorized access to sensitive data stored in the bucket. This violates data privacy regulations and can lead to data breaches, financial loss, and reputational damage. CMEK provides stronger data protection by ensuring that only authorized entities with access to the customer-managed key can decrypt the data. Implement CMEK for all Google Cloud Storage buckets containing sensitive data. Regularly audit bucket configurations to ensure CMEKs are correctly configured and applied. Restrict access to the CMEK using appropriate Identity and Access Management (IAM) roles.",
+  "finding_id": "60000870",
+  "finding_type": "GCP Storage Bucket encryption not configured with Customer-Managed Encryption Key (CMEK)",
+  "generates_finding": true,
+  "name": "GCP Storage Bucket encryption not configured with Customer-Managed Encryption Key (CMEK)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-storage-bucket-encryption-not-configured-with-customer-managed-encryption-key-cmek",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Google Cloud Storage Bucket - Manual remediation steps: To update the GCP storage bucket with customer-managed encryption, follow the below steps: Sign in to the Google Cloud Management Console. Navigate to the Cloud Storage Buckets page. Click on the name of the bucket where you want to enable customer-managed encryption. Under the 'Configuration' tab, under the 'Protection' section, select the 'Edit encryption type' option. A 'Edit encryption' dialogue box will appear. Select the 'Customer-managed encryption key' option. Under the 'Select a customer-managed key' dropdown, select the KMS key to be used for encryption. Click on 'SAVE'. Note: Make sure the storage bucket service account has cloudkms.cryptoKeyEncrypterDecrypter permissions to encrypt or decrypt with the selected key.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-storage-bucket-encryption-not-configured-with-customer-managed-encryption-key-cmek",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

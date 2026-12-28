@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SENTRY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Control how many users have an owner role and balance between providing adequate service while preventing excessive admin permissions. Recommended Value: At most [ 5 ]",
+  "finding_id": "160000869",
+  "finding_type": "Number of Owners is not reviewed",
+  "generates_finding": false,
+  "name": "Number of Owners",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-owners-sentry-organization-06f817f8-0105-4966-80a8-e1dd2ac2e180",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to settings in the left panel. Select 'Members' under the organization. Apply filter for Admin users and check Admin should not more than suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-owners-sentry-organization-06f817f8-0105-4966-80a8-e1dd2ac2e180",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

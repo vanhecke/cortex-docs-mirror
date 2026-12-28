@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to allow a live transcription service to transcribe meetings. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002370",
+  "finding_type": "Whether to allow a live transcription service to transcribe meetings is not configured",
+  "generates_finding": false,
+  "name": "Whether to allow a live transcription service to transcribe meetings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/whether-to-allow-a-live-transcription-service-to-transcribe-meetings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Meeting\" tab. Toggle \"Closed captioning\". Check the box for \"Enable live transcription service to show transcript on the side panel in-meeting\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/whether-to-allow-a-live-transcription-service-to-transcribe-meetings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure session timeouts for web users in Citrix to automatically log them out after a period of inactivity, reducing the risk of unauthorized access. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002930",
+  "finding_type": "Session Timeout is not configured",
+  "generates_finding": false,
+  "name": "Enable session timeout for web users for Citrix",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-session-timeout-for-web-users-for-citrix",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In Citrix Share file dashboard- Go to \"Settings>Admin Settings\". Go to \"Security>Login & Security Policy\". In \"Authentication\" set \"log inactive users out after\" at least 1 hour.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-session-timeout-for-web-users-for-citrix",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Restrict unauthorized storage services in Outlook on the web to ensure only approved providers are used, enhancing data security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000323",
+  "finding_type": "Additional storage providers are restricted in Outlook on the web is not ensured",
+  "generates_finding": false,
+  "name": "Ensure additional storage providers are restricted in Outlook on the web",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-additional-storage-providers-are-restricted-in-outlook-on-the-web",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Restrict additional storage providers are restricted using PowerShell: Connect to Exchange Online using Connect-ExchangeOnline. Run the following PowerShell command:Set-OwaMailboxPolicy-Identity OwaMailboxPolicy-Default-AdditionalStorageProvidersAvailable $false Run the following Powershell command to verify that the value is now False:Get-OwaMailboxPolicy Format-Table Name, AdditionalStorageProvidersAvailable",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-additional-storage-providers-are-restricted-in-outlook-on-the-web",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

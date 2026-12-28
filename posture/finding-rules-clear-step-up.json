@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow admins with the Help Desk role to clear a user's stepped-up authentication. Do not allow admins with the Help Desk role to clear a user's stepped-up authentication. Recommended Value: Should be equal to [ Do not allow admins with the Help Desk role to clear a user's stepped-up authentication ]",
+  "finding_id": "160000801",
+  "finding_type": "Clear step-up is not configured",
+  "generates_finding": false,
+  "name": "Clear step-up",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/clear-step-up",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal. Click on Settings. Click on Admin Role Permissions. Go to Clear Step-Up. Do not allow admins with the Help Desk role to clear a user's stepped-up authentication.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/clear-step-up",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MONGODB_ATLAS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This will allow Atlas features using generative AI to be enabled in all projects. When this setting is turned on, Project Owners may be able to enable or disable individual AI features at the project level. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001308",
+  "finding_type": "Atlas features that use generative AI is not enabled",
+  "generates_finding": false,
+  "name": "Enable Atlas features that use generative AI",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-atlas-features-that-use-generative-ai",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select an organization by clicking the dropdown menu in the upper left corner. Click on the 'Organization Settings' option from the bottom of the left side panel. Toggle the 'Enable Atlas features that use generative AI' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-atlas-features-that-use-generative-ai",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

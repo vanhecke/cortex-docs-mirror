@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_MERAKI_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Sends an alert if a gateway Access point loses its link to the network and comes online as a repeaterFor more information on this behavior, please refer to our documentation regarding Gateway AP Switches to Repeater. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000768",
+  "finding_type": "A gateway becomes a repeater is not configured",
+  "generates_finding": false,
+  "name": "A gateway becomes a repeater",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/a-gateway-becomes-a-repeater",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Meraki Dashboard. In the left-hand menu, click Network-wide. Under Network-wide, click Configure, Then select Alerts. Select a specific site on which the value need to be edited. Select suggested value for 'A gateway becomes a repeater' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/a-gateway-becomes-a-repeater",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

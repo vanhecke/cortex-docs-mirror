@@ -1,0 +1,30 @@
+{
+  "asset_types": [
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies accounts that do not have the 'Account is sensitive and cannot be delegated' flag set (NOT_DELEGATED UAC flag). These accounts can be impersonated through Kerberos delegation attacks, enabling lateral movement and privilege escalation.",
+  "finding_id": "90000018",
+  "finding_type": "Identity can be delegated",
+  "generates_finding": false,
+  "name": "Identity can be delegated",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-can-be-delegated",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-can-be-delegated",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

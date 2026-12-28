@@ -1,0 +1,30 @@
+{
+  "asset_types": [
+    "AZURE_AI_FOUNDRY_DEPLOYMENT",
+    "AZURE_OPEN_AI_DEPLOYMENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "This AI deployment is missing a content filter to protect against indirect prompt attacks. Without this filter, an attacker may embed malicious instructions in external data sources that the model processes, causing it to perform unintended actions or leak sensitive information.",
+  "finding_id": "110000014",
+  "finding_type": "AI deployment missing indirect prompt attack protection",
+  "generates_finding": false,
+  "name": "AI Deployment Missing Indirect Prompt Attack Protection",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-deployment-missing-indirect-prompt-attack-protection",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-deployment-missing-indirect-prompt-attack-protection",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

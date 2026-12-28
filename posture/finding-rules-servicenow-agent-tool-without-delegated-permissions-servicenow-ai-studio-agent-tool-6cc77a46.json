@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_AI_STUDIO_AGENT_TOOL"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've detected an agent tool that is operating without delegated authentication. This configuration means the tool runs as the system user instead of the end user, potentially granting users indirect access to resources they would not normally be authorized to access.",
+  "finding_id": "180000007",
+  "finding_type": "Agent tool without delegated permissions detected",
+  "generates_finding": false,
+  "name": "ServiceNow Agent Tool without Delegated Permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/servicenow-agent-tool-without-delegated-permissions-servicenow-ai-studio-agent-tool-6cc77a46",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/servicenow-agent-tool-without-delegated-permissions-servicenow-ai-studio-agent-tool-6cc77a46",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "PIPEDRIVE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting will restrict access to specific time frames, such as company working hours, days or a timezone. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003041",
+  "finding_type": "Allow access only at specific times is not restricted",
+  "generates_finding": false,
+  "name": "Allow access only at specific times",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-access-only-at-specific-times",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the application. Click on the 'Profile icon' in the top right corner. Click on 'Company Settings'. Click on 'Rules' under the 'Security Center'. Navigate to 'Advanced Rules'. Click on 'Add Time Range' next to 'Allow Access Only at Specific Times'. Enter Access time range based on requirement. Click on 'Add' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-access-only-at-specific-times",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

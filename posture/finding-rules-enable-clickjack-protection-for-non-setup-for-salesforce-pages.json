@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable clickjacking protection for non-setup Salesforce pages to safeguard against UI redressing attacks. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000382",
+  "finding_type": "Clickjack protection for non-Setup for Salesforce pages is not enabled",
+  "generates_finding": false,
+  "name": "Enable clickjack protection for non-Setup for Salesforce pages",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-clickjack-protection-for-non-setup-for-salesforce-pages",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, in the Quick Find box, enter Session Settings, then select Session Settings. Under Clickjack Protection, select Enable clickjack protection for non-Setup pages.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-clickjack-protection-for-non-setup-for-salesforce-pages",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

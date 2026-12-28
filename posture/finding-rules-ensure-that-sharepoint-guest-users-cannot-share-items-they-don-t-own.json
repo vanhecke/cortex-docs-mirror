@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensure that SharePoint guest users cannot share items they don't own to prevent unauthorized sharing and maintain control over shared content. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000631",
+  "finding_type": "SharePoint guest users cannot share items they don't own is not ensured",
+  "generates_finding": false,
+  "name": "Ensure that SharePoint guest users cannot share items they don't own",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-sharepoint-guest-users-cannot-share-items-they-don-t-own",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To set SharePoint sharing settings, use the Microsoft 365 Admin Center: Under Admin centers select SharePoint. Expand Policies then select Sharing. Expand More external sharing settings, uncheck Allow guests to share items they don't own. Click Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-sharepoint-guest-users-cannot-share-items-they-don-t-own",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

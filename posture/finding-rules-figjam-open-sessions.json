@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "FIGMA_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow anyone to edit and interact with a FigJam file for 24 hours. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002642",
+  "finding_type": "FigJam open sessions is not configured",
+  "generates_finding": false,
+  "name": "FigJam open sessions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/figjam-open-sessions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the left sidebar. Select the 'Settings' tab. Navigate to 'External access'. Click on 'Public sharing'. Select 'FigJam open sessions' as per suggested value Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/figjam-open-sessions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

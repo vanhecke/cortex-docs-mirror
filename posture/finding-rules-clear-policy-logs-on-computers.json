@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JAMF_PRO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Clears the logs for policies that ran on the computer and clears computer information from the Policy Logs category on the History tab in inventory information during re-enrollment. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000020",
+  "finding_type": "Clear policy logs on computers is not configured",
+  "generates_finding": false,
+  "name": "Clear policy logs on computers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/clear-policy-logs-on-computers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to https://{company domain}.jamfcloud.com/ as admin user. In the left corner click on the settings option. Choose the Global option and go to \"re-enrollment\" tab. Choose the recommended value for the setting \"Clear policy logs on computers\". [Disable]",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/clear-policy-logs-on-computers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

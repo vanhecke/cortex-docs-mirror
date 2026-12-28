@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Implement an IP allow list for GitHub organization resources to control access based on approved IP addresses. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000365",
+  "finding_type": "IP allow list configuration for org resources for Github is not enforced",
+  "generates_finding": false,
+  "name": "Enforce IP allow list configuration for org resources for Github",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-ip-allow-list-configuration-for-org-resources-for-github",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In top right corner of GitHub, click your profile photo, then click Your organizations > Next to the organization, click Settings. Go to Security > Authentication security. Check \"Enable IP allow list configuration for installed GitHub Apps\" option.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-ip-allow-list-configuration-for-org-resources-for-github",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

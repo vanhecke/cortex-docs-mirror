@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Access tokens allow external apps to access Zendesk APIs. Tokens without expiration and unused ones pose a security risk. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002270",
+  "finding_type": "OAuth Access Tokens - stale and unused is not enabled",
+  "generates_finding": false,
+  "name": "OAuth Access Tokens - stale and unused",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/oauth-access-tokens-stale-and-unused",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to Zendesk Admin Center. Go to Apps and integrations → APIs → OAuth clients. Review all access tokens under the 'Tokens' section. Revoke any unused or stale tokens.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/oauth-access-tokens-stale-and-unused",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

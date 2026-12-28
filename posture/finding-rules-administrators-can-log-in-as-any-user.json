@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Administrators Can Log in as Any User. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000120",
+  "finding_type": "Administrators Can Log in as Any User is not restricted",
+  "generates_finding": false,
+  "name": "Administrators Can Log in as Any User",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/administrators-can-log-in-as-any-user",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Login Access Policies' in the quick find box and go to it. Set the suggested value for the 'Aministrators Can Log in as Any User' check box. Click 'save' at the top of the table.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/administrators-can-log-in-as-any-user",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

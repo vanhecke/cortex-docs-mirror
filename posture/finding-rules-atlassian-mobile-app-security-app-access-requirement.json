@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Define and enforce security requirements for accessing Atlassian mobile apps to ensure secure usage. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000346",
+  "finding_type": "Atlassian mobile app security - App access requirement is not enabled",
+  "generates_finding": false,
+  "name": "Atlassian mobile app security - App access requirement",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/atlassian-mobile-app-security-app-access-requirement",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To set this policy: Go to Security and Mobile app policy in the Atlassian admin dashboard. Click on \"Create mobile app policy\" or \"edit\" (in case a policy already exists). Mark all the three options: Block compromised devices. Require data encryption. Require biometric authentication or a device passcode. Note that all the three options must be checked in order to comply. Note that the 'minimum OS version' is not mandatory for this control, but the recommendation is to set it to the latest.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/atlassian-mobile-app-security-app-access-requirement",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

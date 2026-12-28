@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "A private key signs the JSON Web Token, and a public key validates it on the customer side. This means that apps have access to authentication, either by having none at all, or limiting the number of services with private key access. Recommended Value: Should be equal to [ 0 ]",
+  "finding_id": "160000083",
+  "finding_type": "Key Management is not configured",
+  "generates_finding": false,
+  "name": "Key Management",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/key-management",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In the Admin Console, go to Workflow. Click on \"Key Management\". Click on \"Create New Key\".",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/key-management",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

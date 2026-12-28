@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "VMWARE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the user to view/manage the admins in the application. Recommended Value: At most [ 5 ]",
+  "finding_id": "160001231",
+  "finding_type": "Number of Account Admins is not reviewed",
+  "generates_finding": false,
+  "name": "Number of Admin",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admin-vmware-organization-a5b40324-e4f8-4eba-a35e-492f438f29ec",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'profile name' at the top right corner. Click on 'change organization'. Select the 'organization' from the dropdown. Click on 'Identity & Access management' from the left side menu. Click on 'Active Users' under the 'Identity & Access management' menu. Manage roles as per suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admin-vmware-organization-a5b40324-e4f8-4eba-a35e-492f438f29ec",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

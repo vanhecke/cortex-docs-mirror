@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_WORKDRIVE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "As an extra layer of data security, once items in the Trash are deleted, they will be temporarily moved to Deleted Items in the Admin Console before they get permanently deleted. Recommended Value: Should be equal to [ Never delete Items (Default) ]",
+  "finding_id": "160002979",
+  "finding_type": "Data retention policy for Trash in My Folders and Team Folders is not enabled",
+  "generates_finding": false,
+  "name": "Data retention policy for Trash in My Folders and Team Folders",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/data-retention-policy-for-trash-in-my-folders-and-team-folders",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right corner. Click on Admin Console. Click on 'Settings' from the left panel. Click on the 'Data Retention' option. Select the 'Data retention policy for Trash in My Folders and Team Folders' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/data-retention-policy-for-trash-in-my-folders-and-team-folders",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

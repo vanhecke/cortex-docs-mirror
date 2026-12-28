@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users in the organization who have been granted permission to install template apps which were not published to Microsoft AppSource. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003160",
+  "finding_type": "Install template apps not listed in AppSource is not configured",
+  "generates_finding": false,
+  "name": "Install template apps not listed in AppSource",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/install-template-apps-not-listed-in-appsource",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the Allow 'Install template apps not listed in AppSource' under Template App settings Choose the toogle button according to the suggested recommended value .",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/install-template-apps-not-listed-in-appsource",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

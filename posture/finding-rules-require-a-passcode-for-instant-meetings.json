@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Require a passcode for instant meetings. If you use a PMI for your instant meetings, this option will be disabled. This setting is always enabled for free accounts and Pro accounts with a single host and cannot be modified for these accounts. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002443",
+  "finding_type": "Passcode for instant meetings is not required",
+  "generates_finding": false,
+  "name": "Require a passcode for instant meetings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-passcode-for-instant-meetings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings. Under \"Security\", find \"Require a passcode for instant meetings\". Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-passcode-for-instant-meetings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

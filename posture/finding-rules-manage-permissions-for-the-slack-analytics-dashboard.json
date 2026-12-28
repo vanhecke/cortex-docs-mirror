@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Choose who can view the analytics dashboard, Workspace Owners and Workspace Admins can limit access to owners and admins for the workspaces they manage. Recommended Value: Should be equal to [ Workspace Owners and Admins only ]",
+  "finding_id": "160001973",
+  "finding_type": "Manage permissions for the Slack analytics dashboard is not restricted",
+  "generates_finding": false,
+  "name": "Manage permissions for the Slack analytics dashboard",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/manage-permissions-for-the-slack-analytics-dashboard",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From your desktop, click your workspace name in the top left. Select Tools & settings from the menu, then click Workspace settings. (If you manage more than one workspace, choose one from the drop-down menu.) Select the Permissions tab. Find Workspace Analytics, then click Expand. Open the drop-down menu to select who will be allowed to access analytics. Click Save.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/manage-permissions-for-the-slack-analytics-dashboard",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

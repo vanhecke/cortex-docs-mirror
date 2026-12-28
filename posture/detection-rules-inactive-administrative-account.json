@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies admin accounts that are inactive. Inactive admin accounts may be targeted by attackers for persistence or unauthorized access.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Inactive Administrative Account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/inactive-administrative-account",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/inactive-administrative-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

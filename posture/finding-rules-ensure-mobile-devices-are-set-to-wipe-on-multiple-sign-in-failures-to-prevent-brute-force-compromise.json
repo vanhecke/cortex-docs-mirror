@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure mobile devices to wipe data after multiple failed sign-in attempts to prevent brute force compromise. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000337",
+  "finding_type": "Mobile devices are set to wipe on multiple sign-in failures to prevent brute force compromise is not ensured",
+  "generates_finding": false,
+  "name": "Ensure mobile devices are set to wipe on multiple sign-in failures to prevent brute force compromise",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-mobile-devices-are-set-to-wipe-on-multiple-sign-in-failures-to-prevent-brute-force-compromise",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To ensure mobile devices are set to wipe on multiple sign-in failures , use the Microsoft Intune admin center: Select Devices, then under Policy select Configuration profiles If there are no policies, select Create Policy. Set a Name for the policy, choose the appropriate Platform and select Device restrictions. In the Password section, ensure that Number of sign-in failures before wiping device is set to 10. In case there are existing policies - For each policy, Select by clicking on the name. In the Password section, ensure that Number of sign-in failures before wiping device is set to 10. Note: This option is not available for all types of devices.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-mobile-devices-are-set-to-wipe-on-multiple-sign-in-failures-to-prevent-brute-force-compromise",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

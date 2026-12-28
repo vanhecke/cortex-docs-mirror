@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "File locking is a feature that prevents a file from being edited. This allows teams and collaborators to coordinate who is editing a file and avoid conflicted copies. Recommended Value: Should be equal to [ On ]",
+  "finding_id": "160000946",
+  "finding_type": "File Locking is not restricted",
+  "generates_finding": false,
+  "name": "File Locking",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/file-locking",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin console' from the left panel. Click on settings. Under Products > Dropbox > Go to Content section Click on Lock Editing Click the Toggle button Click on save button",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/file-locking",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

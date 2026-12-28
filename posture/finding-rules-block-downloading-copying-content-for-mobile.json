@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Members are prevented from downloading files or copying data out of the Slack mobile app. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001934",
+  "finding_type": "Downloading & copying content for Mobile is not blocked",
+  "generates_finding": false,
+  "name": "Block Downloading & copying content for Mobile",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-downloading-copying-content-for-mobile",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Manage Organization' in the top right corner. Click on 'Security' from the left panel and click on 'Security settings. Navigate to the 'Device setting' section. Click on 'Edit' button next to 'Downloading & copying content'. Select the suggested value for the 'Block file downloads and message copying on mobile' checkbox. Click the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-downloading-copying-content-for-mobile",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

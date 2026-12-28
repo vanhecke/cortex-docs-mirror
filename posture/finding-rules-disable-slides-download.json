@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enabling this setting Disable Slides Download. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002201",
+  "finding_type": "Slides Download is not disabled",
+  "generates_finding": false,
+  "name": "Disable Slides Download",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-slides-download",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. With the search bar in the top right corner, search for Edit tenant setup - system. Go to \"Disable Slides Download\" select the suitable option Click on \"OK\" button at the bottom",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-slides-download",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Share links to messages and channels in Team Chat. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002340",
+  "finding_type": "Share links to messages and channels in Team Chat is not configured",
+  "generates_finding": false,
+  "name": "Share links to messages and channels in Team Chat",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/share-links-to-messages-and-channels-in-team-chat",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Team Chat\" tab. Look for a setting related to \"Sharing\" or \"Security.\" In older versions of Zoom, there was a setting called \"Share links to messages and channels in Team Chat\" under the \"Security\" section. However, this is often enabled by default and not visible as a toggle anymore.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/share-links-to-messages-and-channels-in-team-chat",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP"
+  ],
+  "description": "Identifies identities that hold configuration permissions on assets containing sensitive data. Configuration access allows modifying security controls, access policies, encryption settings, or other settings governing the sensitive destination. Such access should be limited to the minimum required and regularly reviewed.",
+  "finding_id": "80000045",
+  "finding_type": "Identity has config access to sensitive data",
+  "generates_finding": false,
+  "name": "Identity with Config Access to Sensitive Data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-config-access-to-sensitive-data",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-config-access-to-sensitive-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

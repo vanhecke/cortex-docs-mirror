@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If you disable the \"Report suspicious activity via email\" option, the \"Report Suspicious Activity\" button is removed from the email templates that use it. When you enable the \"Report suspicious activity via email\" option, events reported when users click the \"Report Suspicious Activity\" button appear on the Admin Console. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000095",
+  "finding_type": "User reporting of suspicious activity is not enabled",
+  "generates_finding": false,
+  "name": "User reporting of suspicious activity",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-reporting-of-suspicious-activity",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Okta Admin Console using the Admin Account. Navigate to Settings > Account. In the Admin email notifications section, click on \"Edit\" and then go to Global notifications. Checkbox: User report of suspicious activity. Click \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-reporting-of-suspicious-activity",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

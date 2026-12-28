@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Restricts access to devices that are registered and verified (e.g., via Duo certificates). Ensures only managed or known devices can access resources. Often used in BYOD environments. Enhances device-level trust. Recommended Value: Should be equal to [ Block endpoints that are not trusted ]",
+  "finding_id": "160000817",
+  "finding_type": "Trusted Endpoints is not restricted",
+  "generates_finding": false,
+  "name": "Trusted Endpoints",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/trusted-endpoints",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. (This step applies to both existing and new policies.). Navigate to Trusted Endpoints. Require endpoints to be trusted: Only Trusted Endpoints will be permitted to access browser-based applications. Untrusted devices will be blocked. Optionally, specify IP addresses or ranges under Don't require devices to be trusted from these IP addresses to exempt trusted networks from this requirement. Example: 192.0.2.8, 198.51.100.0-198.51.100.20, 203.0.113.0/24. Enable Allow Cisco Secure Endpoint to block compromised endpoints to automatically block devices identified as compromised by Cisco Secure Endpoint.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/trusted-endpoints",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

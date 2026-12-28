@@ -1,0 +1,30 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT",
+    "MICROSOFT_365_TENANT",
+    "MICROSOFT_TEAMS_TENANT",
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "A role defines the type of system access that is available to the users assigned to the role. Because a role may be assigned to many users, it is important to ensure that the role is only providing access to those areas of the product that are necessary for the role users to perform their job functions. By evaluating your roles regularly you can limit the risk of data leaks or misuse of your systems.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Roles are regularly reviewed to ensure users are granted access to only parts of the system that are necessary",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/roles-are-regularly-reviewed-to-ensure-users-are-granted-access-to-only-parts-of-the-system-that",
+  "platform_module": "SSPM",
+  "remediation": "DataDog: Datadog Tenant - Please follow steps below to remediate violation for : Default Permissions, Please follow steps below to remediate violation for : Rolemapping Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Enable Contextual Security: Role Management plugin for ServiceNow Microsoft Teams Tenant - Please follow steps below to remediate violation for : Chat permissions role ServiceNow: Servicenow Instance - Please follow steps below to remediate violation for : Deny Unauthorized Access to Request Items",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/roles-are-regularly-reviewed-to-ensure-users-are-granted-access-to-only-parts-of-the-system-that",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

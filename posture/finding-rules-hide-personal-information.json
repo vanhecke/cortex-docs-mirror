@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Note, for new organization this value setting will not be visible. Indicates if personal information fields in user records are hidden from external users (true) or not (false). Salesforce recommends that you enable Enhanced Conceal Personal Info instead of Hide Personal Information. To do that this field must be set to false. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000130",
+  "finding_type": "Hide Personal Information is not enforced",
+  "generates_finding": false,
+  "name": "Hide Personal Information",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hide-personal-information",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Sharing Settings' in the quick find box and go to it. Set the switch next to 'Hide Personal Information' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hide-personal-information",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

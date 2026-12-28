@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies privileged users with Kerberos pre-authentication disabled. This exposes the account to offline password-guessing attacks (e.g. AS-REP roasting).",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Privileged user with Kerberos pre-auth disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privileged-user-with-kerberos-pre-auth-disabled",
+  "platform_module": "ITDR",
+  "remediation": "Enable Kerberos pre-authentication for this privileged account. In Active Directory Users and Computers, open the account properties, go to the Account tab, and uncheck 'Do not require Kerberos preauthentication'. After enabling pre-auth, reset the account password as it may have already been compromised.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privileged-user-with-kerberos-pre-auth-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

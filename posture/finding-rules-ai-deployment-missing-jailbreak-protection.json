@@ -1,0 +1,30 @@
+{
+  "asset_types": [
+    "AZURE_AI_FOUNDRY_DEPLOYMENT",
+    "AZURE_OPEN_AI_DEPLOYMENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "This AI deployment is missing a content filter to protect against jailbreak attempts. Without this filter, an attacker may craft prompts designed to override the model's system instructions and safety guidelines, causing it to produce harmful or unauthorized outputs.",
+  "finding_id": "110000015",
+  "finding_type": "AI deployment missing jailbreak protection",
+  "generates_finding": false,
+  "name": "AI Deployment Missing Jailbreak Protection",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-deployment-missing-jailbreak-protection",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-deployment-missing-jailbreak-protection",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

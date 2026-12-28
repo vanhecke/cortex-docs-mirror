@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Requires users to log in again and confirm their identity before the change to their email address is applied. Salesforce asks the user to verify identity using a registered verification method, such as Salesforce Authenticator, SMS text message, or email. Note, If the user's identity verification method is email, the verification code is sent to the user's previously registered email address rather than the new email address. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000122",
+  "finding_type": "Identity verification for email address changes is not required",
+  "generates_finding": false,
+  "name": "Require identity verification for email address changes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-identity-verification-for-email-address-changes",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Session Settings' in the quick find box and go to it. In the 'General' section set the suggested value for the 'Require identity verification for email address changes' check box. Click 'save' at the bottom of the page.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-identity-verification-for-email-address-changes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

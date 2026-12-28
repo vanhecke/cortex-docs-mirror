@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AWS_IAM_ROLE"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [
+    "T1078.004 (T1078.004)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Identifies AWS IAM Roles that can assume (impersonate) another IAM Role which has Administrative permissions. This one-hop role chaining creates a privilege escalation path where compromising the source role grants administrative access through the destination role. Such configurations should be reviewed to ensure they follow the principle of least privilege.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "AWS IAM Role has role chaining permissions to admin",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-iam-role-has-role-chaining-permissions-to-admin",
+  "platform_module": "CIEM",
+  "remediation": "AWS: AWS IAM Role - Remove the source role from the destination role's trust policy",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-iam-role-has-role-chaining-permissions-to-admin",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

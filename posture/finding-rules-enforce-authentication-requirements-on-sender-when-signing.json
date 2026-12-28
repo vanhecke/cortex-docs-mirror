@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DOCUSIGN_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When the sender is also a recipient on an envelope, this setting requires any authentication requirements set on the envelope to be met for the user to view and sign. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000888",
+  "finding_type": "Authentication Requirements on Sender when Signing is not enforced",
+  "generates_finding": false,
+  "name": "Enforce Authentication Requirements on Sender when Signing",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-authentication-requirements-on-sender-when-signing",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' from the top menu. Click on 'Security Settings' from the left side panel. Select the suggested value for the 'Enforce authentication requirements on sender when signing' under 'Authentication Settings'. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-authentication-requirements-on-sender-when-signing",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

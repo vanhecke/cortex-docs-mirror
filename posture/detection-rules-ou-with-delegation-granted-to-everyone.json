@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_ORGANIZATIONAL_UNIT"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Organizational Units where delegation has been granted to Everyone or Authenticated Users. This misconfiguration allows all domain users to modify objects within the OU.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "OU with delegation granted to Everyone",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/ou-with-delegation-granted-to-everyone",
+  "platform_module": "ITDR",
+  "remediation": "Review and remove the delegation granted to Everyone or Authenticated Users on the OU. Use Active Directory Users and Computers to open the Delegation tab on the OU and remove entries for these groups. Replace with a more targeted security group if delegation is needed.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/ou-with-delegation-granted-to-everyone",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

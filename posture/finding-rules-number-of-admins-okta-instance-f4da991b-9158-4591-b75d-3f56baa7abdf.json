@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Number of admins. Recommended Value: At most [ 5 ]",
+  "finding_id": "160001231",
+  "finding_type": "Number of Account Admins is not reviewed",
+  "generates_finding": false,
+  "name": "Number of admins",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-okta-instance-f4da991b-9158-4591-b75d-3f56baa7abdf",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Admin Console, click Security > Administrators. Click on the 'Admins' tab. Click on the 'Edit' dropdown to edit assignments.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-okta-instance-f4da991b-9158-4591-b75d-3f56baa7abdf",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

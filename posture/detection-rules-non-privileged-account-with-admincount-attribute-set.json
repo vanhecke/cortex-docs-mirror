@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies accounts that have the adminCount attribute set to 1 but are not currently members of any privileged Active Directory group. This typically indicates the account was previously in a privileged group and the adminCount attribute was not cleared after removal. Orphaned adminCount attributes prevent security descriptor inheritance and may indicate improper privilege lifecycle management.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Non-privileged account with adminCount attribute set",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-privileged-account-with-admincount-attribute-set",
+  "platform_module": "ITDR",
+  "remediation": "Clear the adminCount attribute on the account by setting it to 0 or removing it. Then reset the security descriptor inheritance on the account by enabling 'Include inheritable permissions from this object's parent' in the account's Advanced Security Settings. Verify the account was intentionally removed from the privileged group.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-privileged-account-with-admincount-attribute-set",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

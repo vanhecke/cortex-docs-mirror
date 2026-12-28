@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates who is allowed to start sharing screen when someone else in the meeting is sharing their screen. The value can be one of the following:. Recommended Value: Should be equal to [ host ]",
+  "finding_id": "160002420",
+  "finding_type": "Who is allowed to start sharing screen when someone else in the meeting is sharing their screen is not configured",
+  "generates_finding": false,
+  "name": "Who is allowed to start sharing screen when someone else in the meeting is sharing their screen",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-is-allowed-to-start-sharing-screen-when-someone-else-in-the-meeting-is-sharing-their-screen",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Admins: Account Management > Account Settings > Meeting tab. Users: Settings > Meeting tab. Find \"Screen sharing\" under \"In Meeting (Basic)\". The dropdown menu labeled \"Who can start sharing when someone else is sharing?\" controls this behavior.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-is-allowed-to-start-sharing-screen-when-someone-else-in-the-meeting-is-sharing-their-screen",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

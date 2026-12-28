@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_CERTIFICATE_TEMPLATE"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [
+    "T1649 (T1649)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies AD CS certificate templates that have dangerous write permissions granted to low-privileged groups such as Everyone, Authenticated Users, Domain Users, or Domain Computers. These permissions can allow attackers to modify certificate templates to enable privilege escalation (e.g., ESC4 attack), potentially allowing them to request certificates for any user including domain administrators.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Certificate template writable by low-privileged groups",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/certificate-template-writable-by-low-privileged-groups",
+  "platform_module": "ITDR",
+  "remediation": "Review and restrict the permissions on the certificate template. Remove Write, GenericAll, WriteDacl, WriteOwner, and WriteProperty permissions from low-privileged groups such as 'Authenticated Users', 'Domain Users', 'Domain Computers', and 'Everyone'. Use the Certificate Templates MMC snap-in (certtmpl.msc) or PowerShell to audit and modify the template's security descriptor. Only grant write permissions to dedicated PKI administrators.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/certificate-template-writable-by-low-privileged-groups",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Protect customer VisualForce pages with standard headers from clickjacking attacks. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000383",
+  "finding_type": "Clickjack protection for customer VisualForce pages with standard headers is not enabled",
+  "generates_finding": false,
+  "name": "Enable clickjack protection for customer VisualForce pages with standard headers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-clickjack-protection-for-customer-visualforce-pages-microsoft-365-tenant-5bedb578",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, in the Quick Find box, enter Session Settings, then select Session Settings. Select Enable clickjack protection for customer Visualforce pages with standard headers.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-clickjack-protection-for-customer-visualforce-pages-microsoft-365-tenant-5bedb578",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

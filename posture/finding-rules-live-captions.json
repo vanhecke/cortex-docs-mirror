@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting is a per-user policy and applies during a meeting. This setting controls whether the Turn on live captions option is available for the user to turn on and turn off live captions in meetings that the user attends. Recommended Value: Should be equal to [ DisabledUserOverride ]",
+  "finding_id": "160001564",
+  "finding_type": "Live captions is not configured",
+  "generates_finding": false,
+  "name": "Live captions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/live-captions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Meetings\" tab in the left panel by clicking on it. Click and navigate to \"Meeting policies\". Click on \"Global (Org-wide default)\" policy. Scroll to \"Recording & transcription\" section and click to expand. From the dropdwon \"Live captions\" select the recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/live-captions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

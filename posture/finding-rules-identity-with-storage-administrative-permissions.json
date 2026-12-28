@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "GOOGLE_CLOUD_IAM_SERVICE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "The identity holds administrative-level permissions over cloud storage, including the ability to modify stored objects and change storage configuration. Such broad control over storage makes the identity a high-value target: if compromised, an attacker could tamper with, exfiltrate, or destroy data at rest. Storage administrative permissions should be limited to identities that strictly require them.",
+  "finding_id": "40005540",
+  "finding_type": "Identity with storage administrative permissions found",
+  "generates_finding": false,
+  "name": "Identity with Storage Administrative Permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-storage-administrative-permissions",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-storage-administrative-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

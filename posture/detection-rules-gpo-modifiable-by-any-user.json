@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_GROUP_POLICY_OBJECT"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0008 (TA0008)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Group Policy Objects where Everyone or Authenticated Users have modify permissions. This allows any domain user to push malicious settings via the GPO.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "GPO modifiable by any user",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gpo-modifiable-by-any-user",
+  "platform_module": "ITDR",
+  "remediation": "Remove modify permissions from Everyone and Authenticated Users on the GPO. Only authorized administrators should have write access to Group Policy Objects. Use Group Policy Management Console to review and fix the delegation settings.",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gpo-modifiable-by-any-user",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

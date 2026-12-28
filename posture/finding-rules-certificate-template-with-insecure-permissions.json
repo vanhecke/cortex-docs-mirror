@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_CERTIFICATE_TEMPLATE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory Certificate Services (AD CS) certificate templates that have dangerous permissions (such as GenericAll, WriteDacl, WriteOwner, GenericWrite, or WriteProperty) granted to non-privileged identities. These permissions can allow attackers to modify certificate templates to enable privilege escalation (e.g., ESC4 attack).",
+  "finding_id": "90000025",
+  "finding_type": "Certificate template with insecure permissions",
+  "generates_finding": false,
+  "name": "Certificate template with insecure permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/certificate-template-with-insecure-permissions",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/certificate-template-with-insecure-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

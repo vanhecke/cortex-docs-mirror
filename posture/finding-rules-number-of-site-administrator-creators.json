@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "TABLEAU_SITE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the user to view/manage the administrator creator in the application. Recommended Value: At most [ 5 ]",
+  "finding_id": "160002113",
+  "finding_type": "Number of Site Administrator Creators is not reviewed",
+  "generates_finding": false,
+  "name": "Number of Site Administrator Creators",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-site-administrator-creators",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Users' icon from the left panel. Click on the 'Actions' button against the display name. Click on 'Site Role'. Manage user roles as per suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-site-administrator-creators",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

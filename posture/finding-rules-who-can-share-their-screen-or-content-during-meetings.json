@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates who can share their screen or content during meetings. The value can be one of the following:. Recommended Value: Should be equal to [ all ]",
+  "finding_id": "160002419",
+  "finding_type": "Who can share their screen or content during meetings is not configured",
+  "generates_finding": false,
+  "name": "Who can share their screen or content during meetings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-can-share-their-screen-or-content-during-meetings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Admins: Account Management > Account Settings > Meeting tab. Users: Settings > Meeting tab. Find \"Screen sharing\" under \"In Meeting (Basic)\". Use the \"Who can share?\" dropdown to choose between \"Host Only\" or \"All Participants\". Use the \"Who can start sharing when someone else is sharing?\" dropdown to choose between \"Host Only\" or \"All Participants\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-can-share-their-screen-or-content-during-meetings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

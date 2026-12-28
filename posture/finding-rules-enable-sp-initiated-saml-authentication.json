@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Use the SP Initiated field in the SAML Identity Providers grid to configure IdPs for SP-initiated SAML authentication. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002184",
+  "finding_type": "Lockout Minutes is not enforced",
+  "generates_finding": false,
+  "name": "Enable SP Initiated SAML Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-sp-initiated-saml-authentication",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right. Click on 'Workbench'. Click on 'Account Administration'. Navigate to the 'Actions' section and click on 'Edit Tenant Setup-Security'. Select a suggested value for the 'Enable SP Initiated SAML Authentication' checkbox. Select an option from the list under 'Enable SP Initiated SAML Authentication'. Click on the 'OK' button at the bottom.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-sp-initiated-saml-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

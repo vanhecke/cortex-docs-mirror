@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_OUTLOOK_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Using a custom domain with Microsoft 365 can help build credibility and recognition for the brand. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001408",
+  "finding_type": "Verified Domains is not configured",
+  "generates_finding": false,
+  "name": "Verified Domains",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/verified-domains",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Microsoft 365 admin center using this url - https://admin.microsoft.com/. Navigate to settings page from left panel. Click on 'Domains', Click on the 'Add a domain'. Manage Domain as per Suggested value. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/verified-domains",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

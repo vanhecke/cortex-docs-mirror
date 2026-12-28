@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BAMBOOHR_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows employees to upload files into the Employee Uploads folder. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002525",
+  "finding_type": "Allow employees to upload files to their Employee Uploads folder is not configured",
+  "generates_finding": false,
+  "name": "Allow employees to upload files to their Employee Uploads folder",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-employees-to-upload-files-to-their-employee-uploads-folder",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' icon from the top right corner. Navigate to the 'Account' section. Click on 'General Settings' in the left panel. Select the suggested value for the 'Allow employees to upload files to their Employee Uploads folder' checkbox. Click on the 'Save Changes' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-employees-to-upload-files-to-their-employee-uploads-folder",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

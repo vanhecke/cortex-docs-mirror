@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Company Admins can restrict user app management to allow only certain apps to be added by their teams. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001277",
+  "finding_type": "Allow only apps from the list is not restricted",
+  "generates_finding": false,
+  "name": "Organization level: Allow only apps from the list",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-allow-only-apps-from-the-list",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'profile icon' from the top right corner. Click on the 'Admin Console' menu. In the Admin panel, click on 'Apps and integrations' from the left-hand menu. Navigate to the 'Apps' section under Apps and integrations. Navigate to the 'Manage apps' section. Toggle the 'Allow only apps from the list below' option as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-allow-only-apps-from-the-list",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

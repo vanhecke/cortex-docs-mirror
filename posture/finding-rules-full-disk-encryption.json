@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensures devices use disk encryption (like BitLocker or FileVault). Prevents data theft if the device is lost or stolen. Recommended Value: Should be equal to [ Block authentication from Android devices without full-disk encryption ]",
+  "finding_id": "160000839",
+  "finding_type": "Full-disk encryption is disabled",
+  "generates_finding": false,
+  "name": "Full-disk encryption",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/full-disk-encryption",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. Navigate to the Full-Disk Encryption section. Select Block authentication from Android devices without full-disk encryption Click Save to apply the setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/full-disk-encryption",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

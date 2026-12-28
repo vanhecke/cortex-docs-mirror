@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Controls whether users with this policy can use voice isolation in Teams calls and meetings. To learn more, see Manage voice isolation for your users' Microsoft Teams calls and meetings. Recommended Value: Should be equal to [ Disabled ]",
+  "finding_id": "160001582",
+  "finding_type": "VoiceIsolation is not configured",
+  "generates_finding": false,
+  "name": "VoiceIsolation",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/voiceisolation",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Use 'Connect-MicrosoftTeams' powershell cmdlet to connect to MicrosoftTeams module. Use the following command to update the configuration to recommended value. Run 'Set-CsTeamsMeetingPolicy -Identity Global -VoiceIsolation Disabled'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/voiceisolation",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

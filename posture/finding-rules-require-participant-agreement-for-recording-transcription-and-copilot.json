@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When this is on, participants must agree to be recorded and transcribed, and to have their audio and video processed. Participants' audio, video, and content sharing are turned off until they agree to be included in the recording and transcript. Recommended Value: Should be equal to [ Enabled ]",
+  "finding_id": "160001579",
+  "finding_type": "Participant agreement for recording, transcription, and Copilot is not required",
+  "generates_finding": false,
+  "name": "Require participant agreement for recording, transcription, and Copilot",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-participant-agreement-for-recording-transcription-and-copilot",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Meetings\" tab in the left panel by clicking on it. Click and navigate to \"Meeting policies\". Click on \"Global (Org-wide default)\" policy. Scroll to \"Recording join & transcription\" section and click to expand. Toggle the switch \"Require participant agreement for recording, transcription, and Copilot\" to select the recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-participant-agreement-for-recording-transcription-and-copilot",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

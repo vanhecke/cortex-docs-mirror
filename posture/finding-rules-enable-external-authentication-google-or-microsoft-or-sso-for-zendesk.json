@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable external authentication (e.g., Google, Microsoft, SSO) for Zendesk to streamline and secure user login processes. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000439",
+  "finding_type": "External authentication is not enabled",
+  "generates_finding": false,
+  "name": "Enable external Authentication (google or microsoft or SSO) for Zendesk",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-external-authentication-google-or-microsoft-or-sso-for-zendesk",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To enable Zendesk authentication Open Admin Center, click Account in the sidebar, then select Security > Team member authentication. Make sure External authentication is selected. follow the authentication steps. Click Save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-external-authentication-google-or-microsoft-or-sso-for-zendesk",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

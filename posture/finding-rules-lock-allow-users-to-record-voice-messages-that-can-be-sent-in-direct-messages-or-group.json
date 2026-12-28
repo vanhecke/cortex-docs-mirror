@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow users to record voice messages that can be sent in direct messages or group conversations. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002468",
+  "finding_type": "Allow users to record voice messages that can be sent in direct messages or group conversations. is not configured",
+  "generates_finding": false,
+  "name": "Lock: Allow users to record voice messages that can be sent in direct messages or group conversations.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-allow-users-to-record-voice-messages-that-can-be-sent-in-direct-messages-or-group",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us) as an admin (Account Management > Account Settings > Team Chat tab). Find the \"Voice Message\" setting. Toggle the setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-allow-users-to-record-voice-messages-that-can-be-sent-in-direct-messages-or-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

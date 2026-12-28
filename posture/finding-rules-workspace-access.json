@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Workspace access provides control over how members find and join the organization's workspace and give the right level of access while joining or viewing the workspace. Recommended Value: Should be equal to [ Invite Only ]",
+  "finding_id": "160001944",
+  "finding_type": "Workspace Access is not configured",
+  "generates_finding": false,
+  "name": "Workspace Access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/workspace-access",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Manage Organization' in the top right corner. Click on the 'Workspace' option from the left panel. Click on any workspace on the workspace listing page. Click on 'Manage' from the top right corner and click on the 'Settings' option from the drop-down. Click on expand button next to 'Workspace access'. Select the suggested value for 'Choose how people can find and join the workspace'. Click on the 'Save' button. Note: Follow steps from 3 to 8 for every workspace under organization.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/workspace-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

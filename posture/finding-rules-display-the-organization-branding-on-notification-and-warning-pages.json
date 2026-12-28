@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_OUTLOOK_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This option shows your organization's branding on warning pages. Branding helps users identify legitimate warnings, because default Microsoft warning pages are often used by attackers. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001407",
+  "finding_type": "Display the organization branding on notification and warning pages is not configured",
+  "generates_finding": false,
+  "name": "Display the organization branding on notification and warning pages",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/display-the-organization-branding-on-notification-and-warning-pages",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to 'Microsoft Defender'. From the left panel, under 'Email & collaboration', select 'Policies & rules'. On the 'Policies & rules' page , select 'Threat policies'. On the 'Threat policies' page, under 'Policies' section select 'Safe Links' option. Click on the policy name from the list of policies. On the policy panel, scroll till the end of the 'Protection settings' section and click on 'Edit protection settings'. On the 'URL & click protection settings' panel, under the 'Click protection settings' section, under the 'Track user clicks' section, select suggested value for 'Display the organization branding on notification and warning pages'. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/display-the-organization-branding-on-notification-and-warning-pages",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

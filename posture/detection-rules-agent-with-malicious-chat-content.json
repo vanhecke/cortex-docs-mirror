@@ -1,0 +1,28 @@
+{
+  "asset_types": [
+    "ANTHROPIC_AGENT",
+    "SERVICENOW_AI_STUDIO_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've detected malicious prompt injection attempts within agent chat interactions. Attackers may embed adversarial instructions in user messages or external content ingested by the agent, attempting to override the agent's intended behavior, extract sensitive information, or manipulate the agent into performing unauthorized actions. This indicates active exploitation attempts targeting the agent's runtime conversation context.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Agent with Malicious Chat Content",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-with-malicious-chat-content",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-with-malicious-chat-content",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

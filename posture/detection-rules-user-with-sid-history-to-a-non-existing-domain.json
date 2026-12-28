@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies users with SID history entries pointing to non-existing or decommissioned domains. These can be abused for unauthorized access to resources that trust the old domain.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "User with SID history to a non-existing domain",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/user-with-sid-history-to-a-non-existing-domain",
+  "platform_module": "ITDR",
+  "remediation": "Review and remove SID history entries that point to non-existing domains. Use PowerShell to clear the sIDHistory attribute: Set-ADUser -Identity -Remove @{sIDHistory=}",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/user-with-sid-history-to-a-non-existing-domain",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

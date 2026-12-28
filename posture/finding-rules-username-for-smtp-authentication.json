@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SPLUNK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting is used to enter Username to use when authenticating with the SMTP server. If empty authentication restricted. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002069",
+  "finding_type": "Username For SMTP Authentication is not restricted",
+  "generates_finding": false,
+  "name": "Username For SMTP Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/username-for-smtp-authentication",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to 'Settings' on the top right of the dashboard. Click on 'Server Settings' under the 'System' section. Click on the 'Email Settings'. Enter the suggested Username to be used for SMTP authentication under 'Mail Server Settings'. Navigate to the bottom of the page and click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/username-for-smtp-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

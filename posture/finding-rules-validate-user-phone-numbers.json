@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enforces E.164 standard for phone numbers. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002260",
+  "finding_type": "Validate User Phone Numbers is not enforced",
+  "generates_finding": false,
+  "name": "Validate User Phone Numbers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/validate-user-phone-numbers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in as admin. Go to Admin Center → People → Configuration → Settings. Enable validation. Save changes.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/validate-user-phone-numbers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

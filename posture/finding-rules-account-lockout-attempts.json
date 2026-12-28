@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "QUALTRICS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "An account would be locked after defined consecutive failed login attempts made by the user. Recommended Value: At most [ 10 ]",
+  "finding_id": "160001691",
+  "finding_type": "Account Lockout Attempts is not enforced",
+  "generates_finding": false,
+  "name": "Account Lockout Attempts",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/account-lockout-attempts",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Main menu' icon from the top left corner. Click on the 'Admin' option. Click on the 'Security' tab. Select the suggested value from drop-down under 'Account Lockout' section. Click on the 'Save Security Settings' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/account-lockout-attempts",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

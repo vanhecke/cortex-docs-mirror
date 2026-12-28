@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to manage guests permissions on the team. Recommended Value: Should be equal to [ Don't allow ]",
+  "finding_id": "160001248",
+  "finding_type": "Allow Guests for team is not configured",
+  "generates_finding": false,
+  "name": "Team Level: Allow Guests for team",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-allow-guests-for-team",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on your 'Profile icon' in the top-right corner. Select 'Profile' option from the dropdown menu. Click on 'Teams' from the left menu and select the Team. Click on the team name and the expand the right sidebar panel. Click on the 'Settings' tab. Toggle the 'Allow guests' option as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-allow-guests-for-team",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

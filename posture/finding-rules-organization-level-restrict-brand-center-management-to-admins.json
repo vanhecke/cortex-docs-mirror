@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Only Admins can set up and edit brand center assets for everyone in the organization. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001282",
+  "finding_type": "Restrict Brand center management to admins is not configured",
+  "generates_finding": false,
+  "name": "Organization level: Restrict Brand center management to admins",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-restrict-brand-center-management-to-admins",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'profile icon' from the top right corner. Click on the 'Admin Console' menu. In the Admin panel, click on 'Organization' from the left-hand menu. Navigate to the 'Brand center' section under Organization. Scroll down to the 'Permissions' section. Toggle the 'Restrict Brand center management to admins' option as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-restrict-brand-center-management-to-admins",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

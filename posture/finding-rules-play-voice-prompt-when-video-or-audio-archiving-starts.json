@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Play voice prompt when video or audio archiving starts. Recommended Value: Should be equal to [ none ]",
+  "finding_id": "160002433",
+  "finding_type": "Play voice prompt when video or audio archiving starts is not configured",
+  "generates_finding": false,
+  "name": "Play voice prompt when video or audio archiving starts",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/play-voice-prompt-when-video-or-audio-archiving-starts",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Admins: Account Management > Account Settings > Recording tab. Users: Settings > Recording tab. Find \"Recording notifications - Zoom clients\". Under \"Play voice prompt for\", choose whether you want \"All participants\", \"Guest only\", or \"No one\" to hear the audio recording notification.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/play-voice-prompt-when-video-or-audio-archiving-starts",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

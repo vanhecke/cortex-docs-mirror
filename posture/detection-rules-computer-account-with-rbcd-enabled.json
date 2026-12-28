@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0008 (TA0008)"
+  ],
+  "attack_techniques": [
+    "T1558 (T1558)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies computer accounts configured for Resource-Based Constrained Delegation (RBCD). Compromised accounts with RBCD can be used to impersonate any user to access services on the configured computer.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Computer account with RBCD enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-account-with-rbcd-enabled",
+  "platform_module": "ITDR",
+  "remediation": "Review the RBCD configuration on this computer account. If delegation is not required, clear the msDS-AllowedToActOnBehalfOfOtherIdentity attribute. If delegation is necessary, verify that only authorized principals are listed and that the configuration follows the principle of least privilege.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-account-with-rbcd-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

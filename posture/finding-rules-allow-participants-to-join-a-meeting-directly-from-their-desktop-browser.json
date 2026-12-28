@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to allow participants to join a meeting directly from their desktop browser. Note that the meeting experience from the desktop browser is limited. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002384",
+  "finding_type": "Allow participants to join a meeting directly from their desktop browser is not restricted",
+  "generates_finding": false,
+  "name": "Allow participants to join a meeting directly from their desktop browser",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-participants-to-join-a-meeting-directly-from-their-desktop-browser",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Meeting\" tab. Under \"In Meeting (Advanced)\", locate the setting \"Show a 'Join from your browser' link\". Toggle",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-participants-to-join-a-meeting-directly-from-their-desktop-browser",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_GROUP"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies when the Schema Admins group has members. The Schema Admins group grants the ability to modify the Active Directory schema, which cannot be undone and could require a full domain rebuild. Best practice is to keep this group empty and only add members temporarily when schema changes are required.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Schema Admins group is not empty",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/schema-admins-group-is-not-empty",
+  "platform_module": "ITDR",
+  "remediation": "Remove all members from the Schema Admins group. Only add accounts to this group temporarily when a schema modification is required, and remove them immediately after the change is complete. Ensure that any schema changes are documented and approved through your change management process.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/schema-admins-group-is-not-empty",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

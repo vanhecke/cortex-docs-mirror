@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable Microsoft Defender Antivirus scanning of downloaded files and attachments to protect against threats from downloaded content. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000622",
+  "finding_type": "Microsoft Defender Antivirus scanning of downloaded files and attachments is not enabled",
+  "generates_finding": false,
+  "name": "Enable Microsoft Defender Antivirus scanning of downloaded files and attachments",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-microsoft-defender-antivirus-scanning-of-downloaded-files-and-attachments",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-microsoft-defender-antivirus-scanning-of-downloaded-files-and-attachments",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

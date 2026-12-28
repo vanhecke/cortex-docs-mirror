@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Instant Restore enables account recovery of \"Duo-Protected\" accounts (accounts used to approve logins for Duo-protected applications and services) and \"Duo Admin\" administrator login accounts when a Duo Mobile user gets a new iOS or Android device. Recommended Value: Should be equal to [ Do not allow Instant Restore for Duo Mobile on Android and iOS ]",
+  "finding_id": "160000812",
+  "finding_type": "Instant Restore is not enabled",
+  "generates_finding": false,
+  "name": "Instant Restore",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/instant-restore",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on the Settings tab in the navigation menu. Select Duo Mobile App from the settings options. Navigate to the Instant Restore section. Select Do not allow Instant Restore for Duo Mobile on Android and iOS.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/instant-restore",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

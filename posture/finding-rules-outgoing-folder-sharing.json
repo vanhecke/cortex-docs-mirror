@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SYNCPLICITY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This policy setting allows to restriction of outgoing folder shares to a defined list of email domains to which outgoing sharing should be permitted to allow collaboration with trusted companies. Recommended Value: Should be equal to [ Specific Domains ]",
+  "finding_id": "160002836",
+  "finding_type": "Outgoing Folder Sharing is not restricted",
+  "generates_finding": false,
+  "name": "Outgoing Folder Sharing",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/outgoing-folder-sharing",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the top right corner. Click on 'Policies'. Click on the 'Policy Sets' tab. Click on the policy set name from the list. Expand the 'Security' section under policies. Click on 'Folder Sharing' to expand. Navigate to the 'Outgoing Folder Sharing'. Select the suggested value from the tab. Enter the valid domain in the text box. Select the 'Sync drive only' option for 'sharing restriction'. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/outgoing-folder-sharing",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

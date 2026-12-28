@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AZURE_STORAGE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Blob versioning automatically retains previous versions of a blob whenever it is overwritten or deleted, allowing the prior state to be restored on demand. Without versioning, every overwrite or delete is destructive and irreversible: an accidental change, a misconfigured deployment, or a ransomware event can permanently destroy data with no built-in path to recovery. As a security and data-protection best practice, enable blob versioning on all Azure Storage Accounts that hold mutable or business-critical blob data.",
+  "finding_id": "60001544",
+  "finding_type": "Azure Storage account is configured without blob versioning enabled",
+  "generates_finding": false,
+  "name": "Azure Storage Account Does Not Have Blob Versioning Enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/azure-storage-account-does-not-have-blob-versioning-enabled",
+  "platform_module": "CSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/azure-storage-account-does-not-have-blob-versioning-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

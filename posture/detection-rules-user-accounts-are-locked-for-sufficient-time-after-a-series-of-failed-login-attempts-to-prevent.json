@@ -1,0 +1,39 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION",
+    "CELONIS_INSTANCE",
+    "JUMPCLOUD_ORGANIZATION",
+    "MICROSOFT_365_TENANT",
+    "MICROSOFT_OUTLOOK_TENANT",
+    "QUALTRICS_ORGANIZATION",
+    "SALESFORCE_ORGANIZATION",
+    "SHAREFILE_ACCOUNT",
+    "SNOWFLAKE_ACCOUNT",
+    "SPLUNK_INSTANCE",
+    "SUMOLOGIC_INSTANCE",
+    "WORKDAY_TENANT",
+    "YOUTRACK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Attackers wanting to gain access to your systems through legitimate user accounts commonly use automated attacks such as brute force (dictionary attacks), credential stuffing (using credentials from a breached site), or password spraying (use of weak passwords across many accounts). To prevent these types of attacks, make sure you configure your apps to lock user accounts that have reached the maximum number of failed attempts. As a best practice, lock accounts for a minimum of 90 minutes.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "User accounts are locked for sufficient time after a series of failed login attempts to prevent brute force attacks",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/user-accounts-are-locked-for-sufficient-time-after-a-series-of-failed-login-attempts-to-prevent",
+  "platform_module": "SSPM",
+  "remediation": "Automox: Automox Organization - Please follow steps below to remediate violation for : Login Attempts - Within Minutes Celonis: Celonis Instance - Please follow steps below to remediate violation for : User Locking Policy JumpCloud: Jumpcloud Organization - Please follow steps below to remediate violation for : Lockout - Enable Lockout Time, Please follow steps below to remediate violation for : Lockout - Lockout Time (in minutes), Please follow steps below to remediate violation for : Lockout - Enable Reset Lockout Counter, Please follow steps below to remediate violation for : Lockout - Enable Reset Lockout Counter count (in mins) Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Set a honeytoken account, Please follow steps below to remediate violation for : Ensure that mobile devices require complex passwords (Simple Passwords = Blocked), Please follow steps below to remediate violation for : Ensure that mobile device password reuse is prohibited Microsoft Outlook Tenant - Please follow steps below to remediate violation for : Require sign-in after the device has been inactive for (minutes) Qualtrics: Qualtrics Organization - Please follow steps below to remediate violation for : Account Lockout Attempts, Please follow steps below to remediate violation for : Account Lockout Timeframe, Please follow steps below to remediate violation for : Account Lockout Duration Salesforce: Salesforce Organization - Please follow steps below to remediate violation for : Lockout effective period ShareFile: Sharefile Account - Please follow steps below to remediate violation for : Account locked out Duration Snowflake: Snowflake Account - Please follow steps below to remediate violation for : User Account Lockout Time (Minutes) - Account Level, Please follow steps below to remediate violation for : User Account Lockout Time (Minutes) - User Level Splunk: Splunk Instance - Please follow steps below to remediate violation for : Lockout, Please follow steps below to remediate violation for : Lockout Threshold In Minutes, Please follow steps below to remediate violation for : Lockout Duration In Minutes Sumologic: Sumologic Instance - Please follow steps below to remediate violation for : Users locked out after failed login attempts, Please follow steps below to remediate violation for : Users lockout duration after multiple failures, Please follow steps below to remediate violation for : Users locked out after multiple failed attempts within time frame Workday: Workday Tenant - Please follow steps below to remediate violation for : Disable Sensitive Data Enumeration Feature Youtrack: Youtrack Instance - Please follow steps below to remediate violation for : Trusted logins",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/user-accounts-are-locked-for-sufficient-time-after-a-series-of-failed-login-attempts-to-prevent",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

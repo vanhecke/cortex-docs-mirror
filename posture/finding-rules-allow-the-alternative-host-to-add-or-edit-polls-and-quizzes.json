@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to allow the alternative host to add or edit polls and quizzes. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002396",
+  "finding_type": "Allow the alternative host to add or edit polls and quizzes is not configured",
+  "generates_finding": false,
+  "name": "Allow the alternative host to add or edit polls and quizzes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-the-alternative-host-to-add-or-edit-polls-and-quizzes",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Meeting\" tab. Under \"In Meeting (Basic)\", locate the setting \"Meeting Polls/Quizzes\". Toggle the \"Meeting Polls/Quizzes\" setting. Below the main \"Meeting Polls/Quizzes\" toggle, you'll see the option \"Allow alternative host to add or edit polls and quizzes\". Check the box next to \"Allow alternative host to add or edit polls and quizzes\". This is the key setting that allows alternative hosts to manage polls.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-the-alternative-host-to-add-or-edit-polls-and-quizzes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

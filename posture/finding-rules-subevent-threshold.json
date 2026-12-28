@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If the number of subevents is below this threshold, Workday initiates automatic error collection and displays the process history of the event. Recommended Value: At least [ 1000 ]",
+  "finding_id": "160002208",
+  "finding_type": "Subevent Threshold is not configured",
+  "generates_finding": false,
+  "name": "Subevent Threshold",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/subevent-threshold",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. From the search bar in the top right corner, search for Edit Tenant Setup - Business Processes. Go to \"Subevent Threshold\" and select the suggested value. Click the \"OK\" button at the bottom.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/subevent-threshold",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

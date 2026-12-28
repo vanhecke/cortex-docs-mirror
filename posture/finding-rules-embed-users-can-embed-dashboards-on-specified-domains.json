@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users can embed dashboards on specified domains. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000245",
+  "finding_type": "Embed – Users can embed dashboards on specified domains is not configured",
+  "generates_finding": false,
+  "name": "Embed – Users can embed dashboards on specified domains",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/embed-users-can-embed-dashboards-on-specified-domains",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Organization settings. Click on Public Sharing. In the Settings Tab > Shared Dashboards > Enable. You will see a dropdown, toggle Embed to enable.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/embed-users-can-embed-dashboards-on-specified-domains",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Require a passcode for meetings which have already been scheduled. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002444",
+  "finding_type": "Passcode for meetings which have already been scheduled is not required",
+  "generates_finding": false,
+  "name": "Require a passcode for meetings which have already been scheduled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-passcode-for-meetings-which-have-already-been-scheduled",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings. Under \"Security\", enable \"Require a passcode for scheduling new meetings\". Critically, check the box that says \"Apply this setting to existing meetings\". This applies the passcode requirement retroactively.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-passcode-for-meetings-which-have-already-been-scheduled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

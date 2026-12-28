@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "KUSTOMER_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows users to configure how long users stay authenticated within Kustomer before being required to log in again. This setting will work outside of how SSO may be configured. Recommended Value: Should be equal to [ 24 Hours ]",
+  "finding_id": "160002722",
+  "finding_type": "Kustomer Session Lifetime is not restricted",
+  "generates_finding": false,
+  "name": "Kustomer Session Lifetime",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/kustomer-session-lifetime",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' icon from the left panel. Navigate to 'Authentication' under 'SECURITY' in the extended left panel. Select the suggested numeric value and hour unit for 'Kustomer Session Lifetime' dropdown. Click on the 'Save Changes' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/kustomer-session-lifetime",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

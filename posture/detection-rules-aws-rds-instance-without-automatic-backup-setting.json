@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "RDS_DATABASE_INSTANCE"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "AWS RDS instances lacking automatic backups are susceptible to data loss and potential service disruption. This misconfiguration leaves databases vulnerable to accidental deletion, corruption, or ransomware attacks, hindering business continuity and recovery efforts. The AWS RDS service offers automatic backup functionality, enabling scheduled snapshots of database instances. Disabling this setting eliminates a crucial layer of data protection. Without automated backups, recovery relies on manual processes, which are time-consuming, error-prone, and potentially incomplete, increasing the risk of data loss and prolonged downtime following an incident. The impact of this misconfiguration can range from minor data loss to complete service unavailability, depending on the criticality of the affected database. Regular automated backups are essential for disaster recovery and business continuity. They provide a reliable mechanism for restoring databases to a consistent state, minimizing downtime and data loss in the event of failures or attacks. To mitigate this risk, enable automatic backups for all RDS instances, configuring a suitable backup retention period. Regularly review and test the backup and restore process to ensure its efficacy and identify any potential issues. Additionally, consider implementing a robust disaster recovery plan that incorporates these automated backups as a key recovery component.",
+  "finding_id": "60000163",
+  "finding_type": "AWS RDS instance without Automatic Backup setting",
+  "generates_finding": true,
+  "name": "AWS RDS instance without Automatic Backup setting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-rds-instance-without-automatic-backup-setting",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: RDS Database Instance - Manual remediation steps: Sign into the AWS console In the console, select the specific region from region drop down on the top right corner, for which the alert is generated Navigate to 'Aurora abd RDS' console. In the navigation pane, choose 'Databases', and then choose the DB instance is reported. Choose 'Modify'. Expand to 'Additional configuration', and In 'Backup' section, For 'Backup retention period', choose a positive nonzero value. Choose 'Start Time' and 'Duration' in 'Backup window' which is the daily time range (in UTC) during which automated backups created Click on 'Continue' Under 'Schedule modifications', select 'When to apply modifications' and click on 'Modify DB Instance' to save your changes.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-rds-instance-without-automatic-backup-setting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

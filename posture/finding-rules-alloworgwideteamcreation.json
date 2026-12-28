@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Determines whether a user is allowed to create an org-wide team. Set this value to True to allow or False to prohibit. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001516",
+  "finding_type": "AllowOrgWideTeamCreation is not configured",
+  "generates_finding": false,
+  "name": "AllowOrgWideTeamCreation",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/alloworgwideteamcreation",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Use 'Connect-MicrosoftTeams' powershell cmdlet to connect to MicrosoftTeams module. Use the following command to update the configuration to recommended value. Run 'Set-CsTeamsChannelsPolicy -Identity Global -AllowOrgWideTeamCreation $false'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/alloworgwideteamcreation",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_ENTRAID_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting will allow users to select the maximum number of Azure AD joined or Azure AD registered devices that a user can have in Azure AD. Recommended Value: Should be equal to [ 5 ]",
+  "finding_id": "160001316",
+  "finding_type": "Maximum number of devices per user is not configured",
+  "generates_finding": false,
+  "name": "Maximum number of devices per user",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/maximum-number-of-devices-per-user",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Microsoft Entra ID' under 'Azure Services'. Click on 'Devices' from left menu. Click on 'Device settings' from left menu. Select the suggested value for 'Maximum number of devices per user' from dropdown. Click on save button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/maximum-number-of-devices-per-user",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

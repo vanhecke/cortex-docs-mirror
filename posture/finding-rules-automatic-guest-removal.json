@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ASANA_WORKSPACE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting can automatically remove guests from your organization who haven't been active on Asana. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000660",
+  "finding_type": "Automatic guest removal is not configured",
+  "generates_finding": false,
+  "name": "Automatic guest removal",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-guest-removal",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Asana' application. Click on dropdown near 'profile' icon. Click on 'Admin console'. From Left menu navigate to 'Security'. Click on 'Guest settings'. Check for 'Automatic guest removal'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-guest-removal",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

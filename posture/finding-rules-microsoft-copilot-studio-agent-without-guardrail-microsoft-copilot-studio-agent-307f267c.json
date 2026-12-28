@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MS_COPILOT_STUDIO_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "Identifies an agent that is operating without any guardrail configuration. Guardrails define safety boundaries and behavioral constraints for AI agents; without them, agents may produce harmful, biased, or policy-violating outputs, and are more susceptible to prompt injection and misuse.",
+  "finding_id": "180000009",
+  "finding_type": "No system instructions configured",
+  "generates_finding": false,
+  "name": "Microsoft Copilot Studio Agent without Guardrail",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/microsoft-copilot-studio-agent-without-guardrail-microsoft-copilot-studio-agent-307f267c",
+  "platform_module": "SSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/microsoft-copilot-studio-agent-without-guardrail-microsoft-copilot-studio-agent-307f267c",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WRIKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows external user sharing tasks, projects, and folders. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002911",
+  "finding_type": "External user can share tasks, projects, and folders is not configured",
+  "generates_finding": false,
+  "name": "External user can share tasks, projects, and folders",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/external-user-can-share-tasks-projects-and-folders",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon in the top right corner. Click on 'Settings'. Click on the 'User Types' from the left panel. Click on the 'Full licenses' tab. Click on 'Sharing' under Categories. Toggle the 'Share tasks, projects, and folders' to the suggested value under External User.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/external-user-can-share-tasks-projects-and-folders",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

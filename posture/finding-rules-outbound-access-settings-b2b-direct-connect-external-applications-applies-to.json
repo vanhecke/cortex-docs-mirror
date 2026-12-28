@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_ENTRAID_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "settings apply to all external Microsoft Entra tenants except those with organization-specific settings. Below, specify whether your users and groups can be invited for B2B collaboration and the external applications they can access. Recommended Value: Should be equal to [ AllApplications ]",
+  "finding_id": "160001333",
+  "finding_type": "Outbound access settings - B2B Direct Connect - External Applications - Applies to is not restricted",
+  "generates_finding": false,
+  "name": "Outbound access settings - B2B Direct Connect - External Applications - Applies to",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/outbound-access-settings-b2b-direct-connect-external-applications-applies-to",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Entra Admin Portal (https://entra.microsoft.com/). Navigate to Identity->External Identities ->Cross-tenant access settings from left panel. Navigate to Default settings. Click on \"Edit outbound defaults\" under Outbound access settings. Navigate to B2B direct connect -> External applications. Select \"All external applications\" under Applies to. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/outbound-access-settings-b2b-direct-connect-external-applications-applies-to",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Automatically archives the incident-specific Slack channel following resolution to reduce noise. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000216",
+  "finding_type": "Auto archive Slack channel after incident is resolved is not configured",
+  "generates_finding": false,
+  "name": "Auto archive Slack channel after incident is resolved",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/auto-archive-slack-channel-after-incident-is-resolved",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to Incidents > Settings. Enable Slack if not enabled. Toggle to enable. Save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/auto-archive-slack-channel-after-incident-is-resolved",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

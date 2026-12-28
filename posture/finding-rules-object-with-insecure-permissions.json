@@ -1,0 +1,36 @@
+{
+  "asset_types": [
+    "AD_CERTIFICATE_TEMPLATE",
+    "AD_CONTAINER",
+    "AD_GROUP",
+    "AD_GROUP_POLICY_OBJECT",
+    "AD_MACHINE_ACCOUNT",
+    "AD_ORGANIZATIONAL_UNIT",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory objects that have dangerous permissions granted to non-privileged identities. Captures and aggregates risky ACEs on sensitive objects such as Domain Controllers, privileged users, certificate templates, GPOs, and organizational units.",
+  "finding_id": "90000028",
+  "finding_type": "Object with insecure permissions",
+  "generates_finding": false,
+  "name": "Object with insecure permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/object-with-insecure-permissions",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/object-with-insecure-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

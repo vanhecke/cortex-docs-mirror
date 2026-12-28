@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JUMPCLOUD_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Failed password or failed MFA attempts (or a combination of both) until lockout config. Can check/uncheck this field. This control will be enabled/disabled based on the selection. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002691",
+  "finding_type": "Lockout - Enable Max Login Attempts is not enforced",
+  "generates_finding": false,
+  "name": "Lockout - Enable Max Login Attempts",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lockout-enable-max-login-attempts",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to JumpCloud Admin Portal with valid Admin credentials. Click on the 'Settings' tab from the left navbar. Navigate to 'Security' tab. Navigate to the 'Lockout' section. Update the 'failed password or failed MFA attempts (or a combination of both) until lockout' checkbox as the recommended value. Click 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lockout-enable-max-login-attempts",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

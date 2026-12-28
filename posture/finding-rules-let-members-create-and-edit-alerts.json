@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SENTRY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows members to create, edit, and delete alert rules by granting the alerts:write scope. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160003056",
+  "finding_type": "Let Members Create and Edit Alerts is not configured",
+  "generates_finding": false,
+  "name": "Let Members Create and Edit Alerts",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/let-members-create-and-edit-alerts",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to settings in the left panel. Select 'General settings' under the organization. Navigate 'Let Members Create and Edit Alerts' under membership. Toggle 'Let Members Create and Edit Alerts' button to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/let-members-create-and-edit-alerts",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

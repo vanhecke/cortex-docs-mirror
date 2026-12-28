@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "RINGCENTRAL_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "To maintain user's privacy, app screen will blur its content when switching apps. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002790",
+  "finding_type": "Blur screen when switching apps is not configured",
+  "generates_finding": false,
+  "name": "Blur screen when switching apps",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/blur-screen-when-switching-apps",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'More' in the menu bar. Click on 'Security and Compliance'. Click 'Mobile App Security' under 'Security and Compliance'. Select the suggested value for the 'Blur screen when switching apps' checkbox. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/blur-screen-when-switching-apps",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

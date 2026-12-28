@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Manage email notifications. You can select to receive email notifications for Devices Failed to Patch. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002992",
+  "finding_type": "Devices Failed to Patch is not configured",
+  "generates_finding": false,
+  "name": "Notifications: Devices Failed to Patch",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notifications-devices-failed-to-patch",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Automox' application Click on three dots menu on the top right corner Click on Username to goto profile seetings Navigate to 'Notifications' Select recommended option for setting for 'Notifications: Devices Failed to Patch'",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notifications-devices-failed-to-patch",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

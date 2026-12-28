@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Determines how new, unregistered users are treated during authentication. Admins can choose to allow, deny, or enroll users on first login. Helps manage onboarding securely. Useful for avoiding unauthorized access. Recommended Value: Should be equal to [ Require enrollment ]",
+  "finding_id": "160000814",
+  "finding_type": "New User policy is not enabled",
+  "generates_finding": false,
+  "name": "New User policy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/new-user-policy",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. (This step applies to both existing and new policies.). Navigate to the New User Policy. Select Require Enrollment to enforce device or user enrollment before granting access.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/new-user-policy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

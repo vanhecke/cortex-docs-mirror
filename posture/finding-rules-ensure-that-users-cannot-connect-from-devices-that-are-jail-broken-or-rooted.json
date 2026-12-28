@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Block connections from jailbroken or rooted devices to maintain the integrity and security of the network. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000326",
+  "finding_type": "Users cannot connect from devices that are jail broken or rooted is not ensured",
+  "generates_finding": false,
+  "name": "Ensure that users cannot connect from devices that are jail broken or rooted",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-users-cannot-connect-from-devices-that-are-jail-broken-or-rooted",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To ensure that users cannot connect from devices that are jail broken or rooted, use the Microsoft Intune admin center: Select Devices, then under Policy select Compliance Policies. If there are no policies, select Create Policy. Set a Name for the policy, choose the appropriate Platform. Under Settings and Device Health ensure that Jailbroken devices (for iOS devices) or Rooted devices (for Android devices) are set to Block. In case there are existing policies - Under Settings and Device Health ensure that Jailbroken devices (for iOS devices) or Rooted devices (for Android devices) are set to Block. To comply, all relevant mobile policies should be set this way.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-users-cannot-connect-from-devices-that-are-jail-broken-or-rooted",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

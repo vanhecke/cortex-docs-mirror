@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_SECURITY_CENTER_SETTINGS"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Virtual Machines lacking integration with Microsoft Defender for Cloud's Microsoft Defender for Endpoint (WDATP) exposes them to increased risk. Microsoft Defender for Cloud's WDATP integration enhances threat detection and response capabilities for Virtual Machines. Disabling this integration prevents Microsoft Defender for Cloud from receiving crucial endpoint security data, hindering its ability to identify and respond to malware, ransomware, and other threats. Attackers could exploit this lack of visibility to compromise Virtual Machines undetected. Without WDATP integration, Microsoft Defender for Cloud's security posture assessment is incomplete, leading to a weakened overall security posture and reduced ability to proactively mitigate risks. Enabling this integration provides comprehensive security monitoring and automated responses, significantly improving threat detection and reducing the impact of successful attacks. Enable WDATP integration within Microsoft Defender for Cloud for all Azure Virtual Machines. Regularly review and update the Microsoft Defender for Cloud configuration to ensure this integration remains active and effective.",
+  "finding_id": "60000529",
+  "finding_type": "Azure Microsoft Defender for Cloud WDATP integration Disabled",
+  "generates_finding": true,
+  "name": "Azure Microsoft Defender for Cloud WDATP integration Disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-microsoft-defender-for-cloud-wdatp-integration-disabled",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Azure Security Center Settings - Manual remediation steps: Log in to the Azure portal Go to 'Microsoft Defender for Cloud' Select 'Environment Settings' under 'Management' Click on the subscription name Select the 'Defender plans' Click on 'Settings & monitoring' at the top Go to 'Endpoint protection' and toggle it to 'On' Click on 'Continue' and select 'Save'",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-microsoft-defender-for-cloud-wdatp-integration-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JUMPCLOUD_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This is the child configuration of the above configuration maxLoginAttempts. Can check/uncheck this field. This control will be enabled/disabled based on the selection and the selection of the parent configuration. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002695",
+  "finding_type": "Lockout - Enable Reset Lockout Counter is not enforced",
+  "generates_finding": false,
+  "name": "Lockout - Enable Reset Lockout Counter",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lockout-enable-reset-lockout-counter",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to JumpCloud Admin Portal with valid Admin credentials. Click on the 'Settings' tab from the left navbar. Navigate to 'Security' tab. Navigate to 'Lockout' section. Update the 'minutes until failed password attempts counter is automatically reset' checkbox as the recommended value. Click 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lockout-enable-reset-lockout-counter",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

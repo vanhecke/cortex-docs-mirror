@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Affects how long users of your organization can stay logged in. Changing session duration will not impact current sessions. Recommended Value: At most [ 900 ]",
+  "finding_id": "160000249",
+  "finding_type": "Max Session Duration is not configured",
+  "generates_finding": false,
+  "name": "Max Session Duration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/max-session-duration",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Organization settings. Go to General > Preferences. Go to Max Session Duration > Edit. Set value in hours . Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/max-session-duration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

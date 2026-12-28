@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Lock setting 'Allow users to add contacts' to prevent sub-users from changing. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002322",
+  "finding_type": "Allow users to add contacts is not restricted",
+  "generates_finding": false,
+  "name": "Lock: Allow users to add contacts",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-allow-users-to-add-contacts",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the profile page expand the 'Account Management' section of side navigation panel. Click 'Account Settings' from the expanded section. Click the General tab In the profile and contacts section click on the lock button next to 'Allow users to add contacts.' Click lock on the pop-up that appears.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-allow-users-to-add-contacts",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

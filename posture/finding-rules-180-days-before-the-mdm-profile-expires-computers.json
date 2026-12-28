@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JAMF_PRO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Refers to the lead time that Jamf Pro uses to trigger a reinstallation or renewal of the MDM profile before it expires on managed macOS devices. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000005",
+  "finding_type": "180 days before the MDM profile expires [ Computers] is not enforced",
+  "generates_finding": false,
+  "name": "180 days before the MDM profile expires [ Computers]",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/180-days-before-the-mdm-profile-expires-computers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to https://{company domain}.jamfcloud.com/ as admin user. In the left corner click on the settings option. Choose the Global option and go to \"MDM Profile settings\" tab. Under 'MDM Profile Renewal for computers' go to \"180 days before the MDM profile expires\". Choose the recommended value for this setting. [Enable]",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/180-days-before-the-mdm-profile-expires-computers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

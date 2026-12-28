@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enforce encryption for RPC certificate enrollment interface (ESC8) to protect sensitive information during certificate enrollment processes. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000294",
+  "finding_type": "Encryption for RPC certificate enrollment interface (ESC8) is not enforced",
+  "generates_finding": false,
+  "name": "Enforce encryption for RPC certificate enrollment interface (ESC8)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-encryption-for-rpc-certificate-enrollment-interface-esc8",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To require packet encryption for RPC enrollment, execute the following command and then restart the certsvc service: certutil -setreg CA InterfaceFlags +IF_ENFORCEENCRYPTICERTREQUEST net stop certsvc & net start certsvc",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-encryption-for-rpc-certificate-enrollment-interface-esc8",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

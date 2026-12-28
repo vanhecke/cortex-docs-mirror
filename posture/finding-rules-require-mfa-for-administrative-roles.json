@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Requiring multi-factor authentication (MFA) for all administrative roles makes it harder for attackers to access accounts. Administrative roles have higher permissions than typical users. If any of those accounts are compromised critical devices and data are open to attack. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000268",
+  "finding_type": "MFA for administrative roles is not required",
+  "generates_finding": false,
+  "name": "Require MFA for administrative roles",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-mfa-for-administrative-roles",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Click the link above to reach the Microsoft Secure Score page. Select the Improvement action “Require MFA for administrative roles”. Click on the tab titled “Implementation” for remediation instructions.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-mfa-for-administrative-roles",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

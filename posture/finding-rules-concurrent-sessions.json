@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_ONE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users will be allowed only the chosen number of active sessions at a time. Recommended Value: At most [ 2 ]",
+  "finding_id": "160002952",
+  "finding_type": "Concurrent Sessions is not configured",
+  "generates_finding": false,
+  "name": "Concurrent Sessions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/concurrent-sessions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the gear icon of the 'Configure Settings' in the upper right corner. Click on 'Security' from the extended left panel. Click on 'Getting started' under the 'Security Policies' tab. Click on 'Default Policy' & the side dashboard will open. Click on the 'Advanced Settings' tab. Navigate to the 'Concurrent Sessions' section. Select the suggested value for the 'Concurrent Sessions' dropdown.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/concurrent-sessions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

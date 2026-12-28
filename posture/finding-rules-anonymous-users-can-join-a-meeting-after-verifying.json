@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If you select 'By email code', anonymous users can join a Teams meeting, but they must verify their email with a code first. To completely prevent anonymous users from joining meetings, this setting and the 'anonymous users can join a meeting' setting must both be turned off. Recommended Value: Should be equal to [ OneTimePasscode ]",
+  "finding_id": "160001555",
+  "finding_type": "Anonymous users can join a meeting after verifying is not required",
+  "generates_finding": false,
+  "name": "Anonymous users can join a meeting after verifying",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anonymous-users-can-join-a-meeting-after-verifying",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Meetings\" tab in the left panel by clicking on it. Click and navigate to \"Meeting policies\". Click on \"Global (Org-wide default)\" policy. Scroll to \"Meeting join & lobby\" section and click to expand. Use the dropdown \"Anonymous users can join a meeting after verifying\" to select the recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anonymous-users-can-join-a-meeting-after-verifying",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

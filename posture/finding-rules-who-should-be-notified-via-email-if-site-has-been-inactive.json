@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_SHAREPOINT_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Recipients will be able to certify the site to keep it active. Recommended Value: Should be equal to [ SiteOwners,SiteAdmins ]",
+  "finding_id": "160001446",
+  "finding_type": "Who should be notified via email if site has been inactive? is not configured",
+  "generates_finding": false,
+  "name": "Who should be notified via email if site has been inactive?",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-should-be-notified-via-email-if-site-has-been-inactive",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Sharepoint Admin portal https://-admin.sharepoint.com/. Click on 'Site lifecycle management' from left menu bar. Click on 'Edit Configuration. Select suggested value for 'Who should be notified via email if site has been inactive?' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-should-be-notified-via-email-if-site-has-been-inactive",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

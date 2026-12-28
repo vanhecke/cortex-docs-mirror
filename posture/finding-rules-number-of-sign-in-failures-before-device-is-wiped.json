@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_OUTLOOK_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting specifies the number of attempts a user can make to enter the correct password for the mobile device. You can enter any number from 4 through 16. Recommended Value: At most [ 10 ]",
+  "finding_id": "160001389",
+  "finding_type": "Number of sign in failures before device is wiped is not reviewed",
+  "generates_finding": false,
+  "name": "Number of sign in failures before device is wiped",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-sign-in-failures-before-device-is-wiped",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to 'Exchange admin center'. From the left panel, under 'Mobile', select 'Mobile device mailbox policy'. Click on the policy name from the list of policies. On the 'Edit mobile device mailbox policy' panel, under the 'Security' select suggested value for 'Number of sign in failures before device is wiped'. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-sign-in-failures-before-device-is-wiped",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

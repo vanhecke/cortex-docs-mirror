@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "FIGMA_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "choose how members access files, projects, and teams from outside of organization. Recommended Value: Should be equal to [ Enable(default) ]",
+  "finding_id": "160002635",
+  "finding_type": "Access to external content is not configured",
+  "generates_finding": false,
+  "name": "Access to external content",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/access-to-external-content",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the left sidebar. Select the 'Settings' tab. Navigate to 'External access'. Click on 'Access to external content'. Select setting as per suggested value and click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/access-to-external-content",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

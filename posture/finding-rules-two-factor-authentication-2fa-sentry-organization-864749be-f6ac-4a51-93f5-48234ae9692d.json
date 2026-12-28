@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SENTRY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enforces 2FA for all members of the Organization during login. This will add an extra layer of security to the user's account. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002738",
+  "finding_type": "Two-Factor Authentication is not enabled",
+  "generates_finding": false,
+  "name": "Two-factor Authentication (2FA)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/two-factor-authentication-2fa-sentry-organization-864749be-f6ac-4a51-93f5-48234ae9692d",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to settings in the left panel. Select 'Security & Privacy' under the organization. Navigate to 'Require two-Factor Authentication' under Security & Privacy. Toggle 'Require two-factor Authentication (2FA)' button to the suggested value. Click on Confirm.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/two-factor-authentication-2fa-sentry-organization-864749be-f6ac-4a51-93f5-48234ae9692d",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

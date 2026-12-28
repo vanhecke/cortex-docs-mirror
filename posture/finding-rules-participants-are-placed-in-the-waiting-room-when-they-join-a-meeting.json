@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether participants are placed in the Waiting Room when they join a meeting. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002465",
+  "finding_type": "Participants are placed in the Waiting Room when they join a meeting is not configured",
+  "generates_finding": false,
+  "name": "Participants are placed in the Waiting Room when they join a meeting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/participants-are-placed-in-the-waiting-room-when-they-join-a-meeting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings > Meeting tab. Under \"Security\", find \"Waiting Room\". Toggle the \"Waiting Room\" setting to ON (blue) to enable the Waiting Room feature.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/participants-are-placed-in-the-waiting-room-when-they-join-a-meeting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

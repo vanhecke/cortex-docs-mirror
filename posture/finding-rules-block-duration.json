@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_OUTLOOK_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Tells for how long Domain, email address, or file is prohibited from being used or accessed. By default, block entries for these items expire after 30 days. Blocks for IP addresses and spoofed senders typically never expire. Recommended Value: At least [ 12 ]",
+  "finding_id": "160001379",
+  "finding_type": "Duration is not blocked",
+  "generates_finding": false,
+  "name": "Block duration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-duration",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to 'Exchange admin center'. Navigate to 'Settings' page from left panel. Click on 'Mail flow' setting name. On the 'Mail flow settings' panel, select suggested value for 'Block duration' under 'Reply-all Storm Protection' section. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-duration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WEBEX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting will limit access to only join group spaces owned by the organization. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002136",
+  "finding_type": "Group Spaces is not restricted",
+  "generates_finding": false,
+  "name": "Group Spaces",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/group-spaces",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to the 'Management' section from the left panel. Click on the 'Organization Settings'. Navigate to the 'External Communication' section. Select the option except 'Allow all external messaging' for 'External messaging'. Toggle the 'Limit access to only join group spaces owned by your organization' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/group-spaces",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

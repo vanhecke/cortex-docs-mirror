@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If enabled, all SSO sign in attempts and outbound links will go through the specified browser for members using unmanaged devices. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001935",
+  "finding_type": "Mandatory Mobile Browser is not enabled",
+  "generates_finding": false,
+  "name": "Mandatory Mobile Browser",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mandatory-mobile-browser",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Manage Organization' in the top right corner. Click on 'Security' from the left panel and click on 'Security settings'. Navigate to the 'Device setting' section. Navigate to the 'Mandatory Mobile Browser' section. Click on the 'Enable' button. Select the suggested value from the dropdown of 'Mandatory Mobile Browser'. Click on the 'Enable' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mandatory-mobile-browser",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

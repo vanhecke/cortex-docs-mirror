@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Heartbeat frequency in seconds for CLIENT_SESSION_KEEP_ALIVE. Recommended Value: Should be equal to [ 900 ]",
+  "finding_id": "160002021",
+  "finding_type": "Client Session Keep Alive Heartbeat Frequency (Seconds) is not configured",
+  "generates_finding": false,
+  "name": "Client Session Keep Alive Heartbeat Frequency (Seconds)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/client-session-keep-alive-heartbeat-frequency-seconds",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. Go to the Worksheet tab. Set CLIENT_SESSION_KEEP_ALIVE_HEARTBEAT_FREQUENCY to recommended value using ALTER ACCOUNT SET query (https://docs.snowflake.com/en/user-guide/admin-account-management#altering-parameters-for-your-account)",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/client-session-keep-alive-heartbeat-frequency-seconds",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

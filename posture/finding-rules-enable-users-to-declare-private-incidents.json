@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Making an incident private limits incident access to only its responders, and creates a private Slack channel. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000205",
+  "finding_type": "Users to declare private incidents is not enabled",
+  "generates_finding": false,
+  "name": "Enable users to declare private incidents",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-users-to-declare-private-incidents",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to Incidents > Settings. Go to General Incidents > Information. Toggle Private Incidents to enable or disable.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-users-to-declare-private-incidents",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

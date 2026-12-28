@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When the property is set to true, any active 'read' ACLs on archive tables will be honored. If no active 'read' ACLs exist or the property is set to false, the original table's (table from which data was archived) ACLs will apply to the archive table. Note: only read ACLs are supported on archive tables. Other operations on archive tables are governed internally via an Access Handler. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001903",
+  "finding_type": "Archive Table ACLs are Checked is not ensured",
+  "generates_finding": false,
+  "name": "Ensure Archive Table ACLs are Checked",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-archive-table-acls-are-checked",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Use the Navigation Filter (All > Filter) to filter on 'sys_properties.list'. Use the search field to locate the property named 'glide.security.enable_archive_table_acls'. If the property is defined, it will appear in the search results. Click the property in the search results to edit its value. Otherwise, click 'New' to define the property. Enter the suggested value shown above. If the property was already defined, click 'Update'. If you are defining the property, click 'Submit'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-archive-table-acls-are-checked",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

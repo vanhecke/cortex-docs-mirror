@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Notify the alternative host who is set or removed. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002473",
+  "finding_type": "Notify the alternative host who is set or removed is not configured",
+  "generates_finding": false,
+  "name": "Lock: Notify the alternative host who is set or removed",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-notify-the-alternative-host-who-is-set-or-removed",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings > Meeting tab. Under \"Email Notification\", find \"When an alternative host is added or removed from a meeting\". Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-notify-the-alternative-host-who-is-set-or-removed",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

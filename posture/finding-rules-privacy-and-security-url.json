@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The URL for your organization's legal site. Displayed in meeting invites. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160001551",
+  "finding_type": "Privacy and security URL is not configured",
+  "generates_finding": false,
+  "name": "Privacy and security URL",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/privacy-and-security-url",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Meetings\" tab in the left panel by clicking on it. Click and navigate to \"Meeting settings\". Scroll down to \"Email invitation\" section and expand by clicking on it. Input the \"Privacy and security URL\" in the textbox. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/privacy-and-security-url",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

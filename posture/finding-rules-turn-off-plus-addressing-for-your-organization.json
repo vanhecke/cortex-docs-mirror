@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_OUTLOOK_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Plus addressing allows users to use unique, receive-only emails that are extensions of their actual email address. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001371",
+  "finding_type": "Turn off plus addressing for your organization is not restricted",
+  "generates_finding": false,
+  "name": "Turn off plus addressing for your organization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/turn-off-plus-addressing-for-your-organization",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to 'Exchange admin center'. Navigate to 'Settings' page from left panel. Click on 'Mail flow' setting name. On the 'Mail flow settings' panel, select suggested value for 'Turn off plus addressing for your organization' under 'General' section. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/turn-off-plus-addressing-for-your-organization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

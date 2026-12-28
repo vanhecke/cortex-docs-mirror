@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SUMOLOGIC_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Grant permission for approved Sumo Logic support agents to access your account. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002098",
+  "finding_type": "Support Account Access is not enabled",
+  "generates_finding": false,
+  "name": "Enable Support Account Access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-support-account-access",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to the 'Administration' option from the left panel. Navigate to on 'Account Security Settings'. Click on 'Policies' tab. Navigate to Sumo Logic Auditing (1st option). Set the suggested value for 'Enable Support Account Access' checkbox.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-support-account-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure session timeouts for Docusign users to automatically log them out after a period of inactivity, enhancing security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002930",
+  "finding_type": "Session Timeout is not configured",
+  "generates_finding": false,
+  "name": "Enable session timeout for web users for Docusign",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-session-timeout-for-web-users-for-docusign",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In DocuSign dashboard - Go to Account > Security setting in the side panel. Set \"Web App Session Timeout (minutes)\" up to 120 minutes. Set \"Mobile App Session Timeout (minutes)\" up to 120 minutes. Suppress In Session Certificate Enforcement\" option must be set to false.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-session-timeout-for-web-users-for-docusign",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

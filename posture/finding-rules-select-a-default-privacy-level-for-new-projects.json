@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ASANA_WORKSPACE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Access to a project in Asana is contextual and there are a variety of situations which determine access. If someone has access to a project, they have access to all tasks and messages within it. Recommended Value: Should be equal to [ Private to members ]",
+  "finding_id": "160000663",
+  "finding_type": "Select a default privacy level for new projects is not configured",
+  "generates_finding": false,
+  "name": "Select a default privacy level for new projects",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/select-a-default-privacy-level-for-new-projects",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Asana' application. Click on dropdown near 'profile' icon. Click on 'Admin console'. From Left menu navigate to 'Security'. Click on 'Project settings'. Check for Project privacy and access settings.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/select-a-default-privacy-level-for-new-projects",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

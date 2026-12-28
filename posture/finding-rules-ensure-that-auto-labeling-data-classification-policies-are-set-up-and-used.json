@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set up and use auto-labeling data classification policies to manage and protect sensitive data. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000474",
+  "finding_type": "Auto-labeling data classification policies are set up and used is not ensured",
+  "generates_finding": false,
+  "name": "Ensure that Auto-labeling data classification policies are set up and used",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-auto-labeling-data-classification-policies-are-set-up-and-used",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Open Microsoft Purview compliance portal Under Solutions, click Information protection Click on Auto-Labeling tab Ensure that an Auto-Labeling policy exists and is published accordingly Make sure Auto-Labeling policies are published on all of your licensed users and group",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-auto-labeling-data-classification-policies-are-set-up-and-used",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

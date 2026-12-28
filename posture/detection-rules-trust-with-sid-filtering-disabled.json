@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AD_TRUST"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory domain trusts that do not have SID filtering properly configured. For forest trusts, this means SID History is enabled (TREAT_AS_EXTERNAL flag). For domain trusts, this means the quarantine flag is not set. Without SID filtering, an attacker who compromises a trusted domain can use SID History injection to escalate privileges across the trust boundary and potentially take control of the trusting domain.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Trust with SID filtering disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/trust-with-sid-filtering-disabled",
+  "platform_module": "ITDR",
+  "remediation": "For domain trusts, enable SID filtering quarantine: netdom trust <trusting_domain> /domain:<trusted_domain> /Quarantine:Yes. For forest trusts, disable SID History: netdom trust <trusting_domain> /domain:<trusted_domain> /EnableSIDHistory:No. Do not apply /Quarantine on a forest trust as it will break transitivity. Complete any in-progress migrations before enabling SID filtering, as it will block accounts using SID History from accessing resources across the trust.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/trust-with-sid-filtering-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

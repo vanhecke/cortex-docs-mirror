@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "YOUTRACK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the creation of accounts for users who register themselves in YouTrack. If this option is disabled, only users with existing YouTrack accounts can log in. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002928",
+  "finding_type": "Registration is not restricted",
+  "generates_finding": false,
+  "name": "Registration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/registration",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Administration' icon in the top right corner. Click on 'Access Management'. Click on 'Auth modules'. Select and click on the 'Hub' link from Auth modules list. Toggle 'Registration' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/registration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

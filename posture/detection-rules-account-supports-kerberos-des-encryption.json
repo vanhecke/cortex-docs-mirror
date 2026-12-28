@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies accounts with weak DES Kerberos encryption enabled. DES is cryptographically weak and enables attackers to crack Kerberos traffic far more easily.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Account supports Kerberos DES encryption",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/account-supports-kerberos-des-encryption",
+  "platform_module": "ITDR",
+  "remediation": "Disable DES encryption for this account. In Active Directory Users and Computers, open the account properties and uncheck 'Use Kerberos DES encryption types for this account'. Alternatively, update the msDS-SupportedEncryptionTypes attribute to remove DES cipher suites and ensure AES is enabled.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/account-supports-kerberos-des-encryption",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

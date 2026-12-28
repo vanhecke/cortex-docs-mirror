@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AZURE_AI_FOUNDRY_RAI_POLICIES"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "This Azure AI Foundry content filter policy does not have indirect prompt attack blocking enabled. Without this protection, an attacker may embed malicious instructions in external data sources that the model processes, causing it to perform unintended actions or leak sensitive information.",
+  "finding_id": "110000021",
+  "finding_type": "Content filter indirect attack blocking is disabled",
+  "generates_finding": false,
+  "name": "Content Filter Indirect Attack Blocking Is Disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/content-filter-indirect-attack-blocking-is-disabled",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/content-filter-indirect-attack-blocking-is-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

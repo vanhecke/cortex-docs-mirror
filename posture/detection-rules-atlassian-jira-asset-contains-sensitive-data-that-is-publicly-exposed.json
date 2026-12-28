@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "ATLASSIAN_JIRA_PROJECT"
+  ],
+  "attack_tactics": [
+    "TA0010 (TA0010)"
+  ],
+  "attack_techniques": [
+    "T1537 (T1537)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "ATLASSIAN"
+  ],
+  "description": "This rule detects Atlassian Jira projects that contain sensitive data and are publicly accessible. Anonymous project access allows anyone on the internet to read the content, increasing the risk of unauthorized access, data breaches, and compliance violations. Organizations should keep Jira projects private and remove anonymous access from the project.",
+  "finding_id": "80000033",
+  "finding_type": "Asset contains a File that is publicly exposed",
+  "generates_finding": true,
+  "name": "Atlassian Jira Asset Contains Sensitive Data that is Publicly Exposed",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/atlassian-jira-asset-contains-sensitive-data-that-is-publicly-exposed",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to Jira as a project admin. Project settings → View Space Settings → Permissions → Actions → Edit Permissions, set the access level to 'Private' and remove anonymous / public access. Verify the project is unreachable from a signed-out browser session.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/atlassian-jira-asset-contains-sensitive-data-that-is-publicly-exposed",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

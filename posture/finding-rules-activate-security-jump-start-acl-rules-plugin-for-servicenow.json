@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable the security jump start plugin in ServiceNow to quickly set up and enforce ACL rules. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000426",
+  "finding_type": "Security jump start (ACL rules) plugin for ServiceNow is not activated",
+  "generates_finding": false,
+  "name": "Activate security jump start (ACL rules) plugin for ServiceNow",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/activate-security-jump-start-acl-rules-plugin-for-servicenow",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: If this plugin is not activated on your instance, contact ServiceNow Support. Activating the plugin at this point might modify security access to tables already in use in a production environment. If an administrator is interested in the new ACL rules the plugin provides, you can manually create one or more of them in an existing instance if needed. This list of ACLs may be used as a guideline in that case.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/activate-security-jump-start-acl-rules-plugin-for-servicenow",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

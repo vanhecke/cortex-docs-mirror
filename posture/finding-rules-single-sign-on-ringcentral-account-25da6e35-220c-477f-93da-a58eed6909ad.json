@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "RINGCENTRAL_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows enforcement of SSO so that all organization members must authenticate via an IDP. Recommended Value: Should be equal to [ Enforce SSO login only ]",
+  "finding_id": "160003061",
+  "finding_type": "SSO is not enforced",
+  "generates_finding": false,
+  "name": "Single Sign-on",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-ringcentral-account-25da6e35-220c-477f-93da-a58eed6909ad",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'More' in the menu bar. Click on 'Security and Compliance'. Click 'Single Sign-on' under 'Security and Compliance'. Enable the 'Enable SSO Service' checkbox. Select the suggested value for 'Manage Your Login' from dropdown. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-ringcentral-account-25da6e35-220c-477f-93da-a58eed6909ad",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

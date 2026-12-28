@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "CLAUDE_PERSONAL_WORKSPACE",
+    "CLAUDE_PROJECT"
+  ],
+  "attack_tactics": [
+    "TA0010 (TA0010)"
+  ],
+  "attack_techniques": [
+    "T1537 (T1537)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "ANTHROPIC"
+  ],
+  "description": "This rule detects Anthropic Claude projects and personal workspace conversations containing sensitive data that are accessible to users outside the organization, either via external member invitations or shared links distributed externally.",
+  "finding_id": "80000034",
+  "finding_type": "Asset contains a File that is shared with External User",
+  "generates_finding": true,
+  "name": "Anthropic Claude Asset Contains Sensitive Data that is Shared Externally",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/anthropic-claude-asset-contains-sensitive-data-that-is-shared-externally",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to Claude. For projects: 'Share' → remove external-domain members and delete external share links. For personal-workspace conversations: 'Share' → 'Delete link'. Alternatively, at the org level: Settings → Organization → remove external members; Sharing & privacy → restrict to org-only and disable external invitations.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/anthropic-claude-asset-contains-sensitive-data-that-is-shared-externally",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

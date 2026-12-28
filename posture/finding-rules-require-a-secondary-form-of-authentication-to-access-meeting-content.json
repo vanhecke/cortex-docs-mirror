@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Skype for Business users require a secondary form of authentication to access meeting content. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001488",
+  "finding_type": "Secondary form of authentication to access meeting content is not required",
+  "generates_finding": false,
+  "name": "Require a secondary form of authentication to access meeting content",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-secondary-form-of-authentication-to-access-meeting-content",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Teams Admin portal (https://admin.teams.microsoft.com). Expand 'Teams' from left panel. Click on 'Team settings'. Select suggested option from 'Require a secondary form of authentication to access meeting content' dropdown menu. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-secondary-form-of-authentication-to-access-meeting-content",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

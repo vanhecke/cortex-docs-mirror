@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Include specific guidelines for members to follow when using Slack Connect. When member's join a channel, they'll see these guidelines for working with people outside your organization. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001972",
+  "finding_type": "Provide guidelines for members of your organization is not configured",
+  "generates_finding": false,
+  "name": "Slack Connect: Provide guidelines for members of your organization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/slack-connect-provide-guidelines-for-members-of-your-organization",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From your desktop, click your workspace name in the sidebar. Select Tools & settings from the menu, then click Organization settings. Click Slack Connect in the left sidebar, then select Settings. Next to 'Guidelines for using Slack Connect', click Edit. Select Link to add a link to your guidelines, or select Text to input them into a text field. Click Enable Guidelines.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/slack-connect-provide-guidelines-for-members-of-your-organization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

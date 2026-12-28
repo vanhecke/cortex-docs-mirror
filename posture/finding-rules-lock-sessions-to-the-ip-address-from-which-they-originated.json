@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates whether user sessions are locked to the IP address from which the user logged in (true) or not (false). Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000147",
+  "finding_type": "Lock sessions to the IP address from which they originated is not configured",
+  "generates_finding": false,
+  "name": "Lock sessions to the IP address from which they originated",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-sessions-to-the-ip-address-from-which-they-originated",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Session Settings' in the quick find box and go to it. In the 'Session Settings' section set the suggested value for the 'Lock sessions to the IP address from which they originated' check box. Click 'save' at the bottom of the table.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-sessions-to-the-ip-address-from-which-they-originated",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

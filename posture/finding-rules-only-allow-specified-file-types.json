@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Only allow specified file types. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002331",
+  "finding_type": "Only allow specified file types is not configured",
+  "generates_finding": false,
+  "name": "Only allow specified file types",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-allow-specified-file-types",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Team Chat\" tab. Under \"Sharing\", ensure \"Users can share files in chats and channels\" is enabled. Below that, find \"Only allow specified file types\". Check the box next to \"Only allow specified file types\". Enter the allowed file extensions (e.g., .pdf, .docx, .xlsx) separated by commas.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-allow-specified-file-types",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

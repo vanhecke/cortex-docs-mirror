@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Participants need to authenticate before to joining the meetings using the web client. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002285",
+  "finding_type": "Only authenticated users can join meetings from web client is not configured",
+  "generates_finding": false,
+  "name": "Only authenticated users can join meetings from web client",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-authenticated-users-can-join-meetings-from-web-client",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the profile page expand the 'Account Management' section of side navigation panel. Click 'Account Settings' from the expanded section. Click the Meeting tab In the security section toggle the switch for 'Only authenticated users can join meetings from Web client' to on. Click enable on the pop-up that appears.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-authenticated-users-can-join-meetings-from-web-client",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

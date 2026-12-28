@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Implement management of failed login attempts in ServiceNow to prevent brute force attacks. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000423",
+  "finding_type": "Managing failed login attempts for ServiceNow is not enabled",
+  "generates_finding": false,
+  "name": "Enable managing failed login attempts for ServiceNow",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-managing-failed-login-attempts-for-servicenow",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to System Policy > Script Actions. Search for the name *SNC User. To enable management of failed login attempts, change the Active state of either the SNC User Lockout Check with Auto Unlock or SNC User Lockout Check scripts actions from false to true. To reset the failed login counter after a successful login, you can activate the SNC User Clear script action.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-managing-failed-login-attempts-for-servicenow",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

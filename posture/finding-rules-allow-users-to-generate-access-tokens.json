@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ALTERYX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Individual workspace users can generate their access tokens, which enable access to REST APIs when Allow Users To Generate Access Tokens is enabled. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002483",
+  "finding_type": "Allow users to generate access tokens is not enabled",
+  "generates_finding": false,
+  "name": "Allow users to generate access tokens",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-to-generate-access-tokens",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select the workspace. Click on the profile icon on the top right corner. Click on the 'Admin console' option. Click on the 'Workspace settings' from the extended left panel. Navigate to 'API'. Navigate to the 'Allow users to generate access tokens' section. Select the suggested value for the 'Allow users to generate access tokens' dropdown.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-to-generate-access-tokens",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "Excessive Scope GCP Role Binding",
+  "finding_id": "40005535",
+  "finding_type": "Excessive scope GCP role binding",
+  "generates_finding": false,
+  "name": "Excessive Scope GCP Role Binding",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/excessive-scope-gcp-role-binding",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/excessive-scope-gcp-role-binding",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

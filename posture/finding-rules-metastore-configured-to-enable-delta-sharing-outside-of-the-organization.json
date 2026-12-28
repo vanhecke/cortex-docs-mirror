@@ -1,0 +1,25 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "This Databricks metastore is configured to enable Delta Sharing outside the organization.",
+  "finding_id": "80000030",
+  "finding_type": "Metastore allows Delta Sharing with parties outside your organization",
+  "generates_finding": false,
+  "name": "Metastore Configured to Enable Delta Sharing Outside of the Organization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/metastore-configured-to-enable-delta-sharing-outside-of-the-organization",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/metastore-configured-to-enable-delta-sharing-outside-of-the-organization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

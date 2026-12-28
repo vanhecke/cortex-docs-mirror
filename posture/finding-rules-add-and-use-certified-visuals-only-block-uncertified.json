@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Using this setting, users in the organization with permission to add and use visuals can only add and use certified visuals. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003162",
+  "finding_type": "Add and use certified visuals only (block uncertified) is not configured",
+  "generates_finding": false,
+  "name": "Add and use certified visuals only (block uncertified)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/add-and-use-certified-visuals-only-block-uncertified",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the gear icon of 'Setting'. Click on the 'Admin portal' option. Click on 'Tenant setting' from the left extended panel. Navigate to the 'Power BI visuals' section. Expand the 'Add and use certified visuals only (block uncertified)' section. Toggle the 'Add and use certified visuals only (block uncertified)' to suggested value. Click on the 'Apply' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/add-and-use-certified-visuals-only-block-uncertified",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

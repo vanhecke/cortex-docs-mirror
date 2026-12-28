@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "S3_BUCKET"
+  ],
+  "attack_tactics": [
+    "TA0040 (TA0040)"
+  ],
+  "attack_techniques": [
+    "T1486 (T1486)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Overly permissive key policies on AWS S3 buckets encrypted with Customer Managed Keys (CMKs) allow unauthorized access to sensitive data, leading to data breaches and compliance violations. AWS S3 utilizes Customer Managed Keys (CMKs) for encryption, stored and managed within AWS Key Management Service (KMS). A misconfigured KMS key policy granting excessive permissions to untrusted principals, exposes the encryption key. Attackers exploiting this misconfiguration can decrypt and access sensitive data stored in the S3 bucket. The impact of this misconfiguration includes data breaches, financial losses, reputational damage, and regulatory penalties for non-compliance. Restricting permissions to only necessary principals minimizes the potential impact of a compromised key. Following the principle of least privilege ensures only authorized entities can access the encryption key. Mitigate this risk by implementing least privilege access controls on the KMS key policy. Grant required permissions only to trusted entities and services requiring access. Regularly review and audit the KMS key policy to identify and remove unnecessary permissions. Use a strong, unique CMK for each S3 bucket, and avoid using wildcard characters in the KMS key policy.",
+  "finding_id": "60000832",
+  "finding_type": "AWS S3 bucket encrypted using Customer Managed Key (CMK) with overly permissive policy",
+  "generates_finding": true,
+  "name": "AWS S3 bucket encrypted using Customer Managed Key (CMK) with overly permissive policy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-s3-bucket-encrypted-using-customer-managed-key-cmk-with-overly-permissive-policy",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: S3 Bucket - This issue identifies an Amazon S3 bucket that uses a Customer Managed Key (CMK) for encryption with an overly permissive key policy. This can lead to unauthorized access to sensitive data stored in the bucket and potential compliance violations. The key policy grants excessive permissions, allowing any entity to perform actions on the KMS key, including decryption of data stored in the S3 bucket: To mitigate this risk, you need to restrict the permissions granted by the KMS key policy. This can be achieved by replacing the 'Everyone' grantee (i.e. '*') with a specific AWS account ID or an AWS account ARN, or by adding a Condition clause to the existing policy statement. This ensures that only authorized entities can access and manage the KMS key. Log in to the AWS Console and navigate to the 'S3' service. Click on the S3 bucket reported in the alert. Click on the 'Properties' tab. Under the 'Default encryption' section, click on the KMS key link in 'Encryption key ARN'. Click on the 'Key policy' tab on the navigated KMS key window. Click on 'Edit'. Replace the 'Everyone' grantee (i.e. '') from the Principal element value with an AWS account ID or an AWS account ARN.** OR Add a Condition clause to the existing policy statement so that the KMS key is restricted. Click on 'Save Changes'. Note: Carefully review and test the changes to the KMS key policy before implementing them in a production environment. Modifying the key policy can impact the functionality of applications and services that rely on the KMS key. Ensure that the new policy grants the necessary permissions for authorized entities while restricting access for unauthorized entities. CLI code: S3 Bucket - This command updates the KMS key policy to restrict access to the specified account ID and user. It replaces the overly permissive policy with a more restrictive one, allowing only the specified account and user to access the KMS key. This helps to mitigate the risk of unauthorized access to the KMS key and the sensitive data it protects: aws kms put-key-policy --key-id <keyId> --policy '{\"Version\": \"2012-10-17\", \"Statement\": [{\"Sid\": \"AllowSpecificAccountAccess\", \"Effect\": \"Allow\", \"Principal\": {\"AWS\": \"<accountId>\"}, \"Action\": \"kms:*\", \"Resource\": \"*\"}, {\"Sid\": \"DenyEveryoneElse\", \"Effect\": \"Deny\", \"Principal\": \"*\", \"Action\": \"kms:*\", \"Resource\": \"*\", \"Condition\": {\"StringNotLike\": {\"aws:PrincipalArn\": \"arn:aws:iam::<accountId>:user/<user-name>\"}}}]}' --region ${entity} Terraform code: S3 Bucket - This Terraform code will modify the KMS key policy for the S3 bucket identified by the policy violation. It will restrict access to the key by removing the wildcard \"*\" principal and replacing it with a specific AWS account ID. This change will enforce the principle of least privilege and improve the security posture of the S3 bucket: resource \"aws_kms_key_policy\" \"kms_key_policy\" { key_id = \"arn:aws:kms:us-east-1:123456789012:key/1234abcd-12ab-34cd-56ef-1234567890ab\" # Replace with the ARN of the KMS key. policy = jsonencode({ \"Version\": \"2012-10-17\", \"Id\": \"key-default-1\", \"Statement\": [ { \"Sid\": \"Enable IAM User Permissions\", \"Effect\": \"Allow\", \"Principal\": { \"AWS\": \"arn:aws:iam::${entity}:root\" }, \"Action\": \"kms:*\", \"Resource\": \"*\" }, { \"Sid\": \"Allow administration of the key\", \"Effect\": \"Allow\", \"Principal\": { \"AWS\": \"arn:aws:iam::${entity}:user/admin\" # Replace with the ARN of the user who should have admin access to the KMS key. }, \"Action\": [ \"kms:ReplicateKey\", \"kms:Create*\", \"kms:Describe*\", \"kms:Enable*\", \"kms:List*\", \"kms:Put*\", \"kms:Update*\", \"kms:Revoke*\", \"kms:Disable*\", \"kms:Get*\", \"kms:Delete*\", \"kms:ScheduleKeyDeletion\", \"kms:CancelKeyDeletion\" ], \"Resource\": \"*\" }, { \"Sid\": \"Allow use of the key\", \"Effect\": \"Allow\", \"Principal\": { \"AWS\": \"arn:aws:iam::${entity}:user/user\" # Replace with the ARN of the user who should have access to use the KMS key. }, \"Action\": [ \"kms:DescribeKey\", \"kms:Encrypt\", \"kms:Decrypt\", \"kms:ReEncrypt*\", \"kms:GenerateDataKey\", \"kms:GenerateDataKeyWithoutPlaintext\" ], \"Resource\": \"*\" } ] }) }",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-s3-bucket-encrypted-using-customer-managed-key-cmk-with-overly-permissive-policy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

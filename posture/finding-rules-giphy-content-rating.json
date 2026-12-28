@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting controls the amount of adult content allowed with Giphys in chat. Recommended Value: Should be equal to [ Strict ]",
+  "finding_id": "160001495",
+  "finding_type": "Giphy content rating is not configured",
+  "generates_finding": false,
+  "name": "Giphy content rating",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/giphy-content-rating",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Teams Admin portal (https://admin.teams.microsoft.com). Click on the 'Admin' option from the 'Candy box' icon on the left. Navigate to 'Admin centers' and click on 'Teams'. Expand 'Messagings' from left panel. Click on 'Messaging policies'. Click on 'Global (Org-wide default)' policy name. Select suggested option from 'Giphy content rating' dropdown menu. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/giphy-content-rating",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

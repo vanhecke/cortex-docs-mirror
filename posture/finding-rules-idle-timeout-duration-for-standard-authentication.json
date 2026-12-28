@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ASANA_WORKSPACE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ask users to login in again after being idle for a specific duration. Recommended Value: Should be equal to [ 1 Days ]",
+  "finding_id": "160000657",
+  "finding_type": "Idle timeout duration for standard authentication is not configured",
+  "generates_finding": false,
+  "name": "Idle timeout duration for standard authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-timeout-duration-for-standard-authentication",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Asana' application. Click on dropdown near 'profile' icon. Click on 'Admin console'. From Left menu navigate to 'Security'. Click on 'Idle management'. Check for 'Idle duration'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-timeout-duration-for-standard-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

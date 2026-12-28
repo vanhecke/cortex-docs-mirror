@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enables double-checking of security on inbound transactions during form submission, adding an extra layer of table validation before a form renders in the browser. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001789",
+  "finding_type": "Double Check Inbound Transactions is not enabled",
+  "generates_finding": false,
+  "name": "Double Check Inbound Transactions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/double-check-inbound-transactions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to 'System Security' from the home page, then click 'High Security Properties' Select the suggested value from the 'Double check security on inbound transactions during form submission (rights are always checked on form generation)' check box. Click the 'Save' button at the bottom of the section.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/double-check-inbound-transactions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

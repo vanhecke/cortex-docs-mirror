@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure session timeouts for users in Zendesk to log them out after inactivity, enhancing security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002930",
+  "finding_type": "Session Timeout is not configured",
+  "generates_finding": false,
+  "name": "Enable session timeout for users for Zendesk",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-session-timeout-for-users-for-zendesk",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To set an inactivity time-out period In Admin Center, click Account in the sidebar, then select Security > Advanced. On the Authentication tab, select a session expiration period for team members and end users under Session expiration. Maximum valid value is 2 hours for both. Click Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-session-timeout-for-users-for-zendesk",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "GEMINI_ENTERPRISE_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "Identifies an agent that does not have an agent platform guard enabled. Platform guards provide a critical layer of protection by inspecting and filtering prompts and responses for harmful content, prompt injection attacks, and sensitive data leakage. Without it, the agent is exposed to adversarial inputs and uncontrolled data disclosure.",
+  "finding_id": "180000012",
+  "finding_type": "Agent platform guard is not enabled",
+  "generates_finding": false,
+  "name": "Gemini Enterprise Agent without Platform Guard",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/gemini-enterprise-agent-without-platform-guard-gemini-enterprise-agent-307f267c",
+  "platform_module": "SSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/gemini-enterprise-agent-without-platform-guard-gemini-enterprise-agent-307f267c",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

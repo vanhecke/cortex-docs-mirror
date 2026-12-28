@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ANTHROPIC_AGENT_TOOL"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified an agent tool that is auto-approving all MCP server tools. A blanket default policy grants every tool the server exposes, including tools added later; without individual approval, a third party may introduce a tool that the agent executes without review.",
+  "finding_id": "180000016",
+  "finding_type": "Agent is configured to auto-approve all tools from an MCP server",
+  "generates_finding": false,
+  "name": "Anthropic Agent Tool with All MCP Tools Auto-Approved",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anthropic-agent-tool-with-all-mcp-tools-auto-approved",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anthropic-agent-tool-with-all-mcp-tools-auto-approved",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

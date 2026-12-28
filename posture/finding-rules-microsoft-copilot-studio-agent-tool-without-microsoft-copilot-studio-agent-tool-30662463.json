@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MS_COPILOT_STUDIO_AGENT_TOOL"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've detected an agent tool that is operating without delegated authentication. This configuration means the tool uses maker credentials instead of end-user credentials, potentially granting users indirect access to resources they would not normally be authorized to access.",
+  "finding_id": "180000007",
+  "finding_type": "Agent tool without delegated permissions detected",
+  "generates_finding": false,
+  "name": "Microsoft Copilot Studio Agent Tool without Delegated Permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/microsoft-copilot-studio-agent-tool-without-microsoft-copilot-studio-agent-tool-30662463",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/microsoft-copilot-studio-agent-tool-without-microsoft-copilot-studio-agent-tool-30662463",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

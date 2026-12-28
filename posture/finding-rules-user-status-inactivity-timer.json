@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "GOTOMEETING_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The user's status will change to inactive after a selected number of days without signing into their account. Recommended Value: Should be equal to [ 30 days ]",
+  "finding_id": "160002650",
+  "finding_type": "User Status Inactivity Timer is not configured",
+  "generates_finding": false,
+  "name": "User Status Inactivity Timer",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-status-inactivity-timer",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to the 'Admin Center'. Click on the 'Go to Admin Center'. Click on 'Admin Setting' from the left panel. Navigate to 'Company Setup'. Click on 'EDIT' in front of 'USER STATUS INACTIVITY TIMER'. Select the suggested value for the 'Users will show as inactive after the period of' dropdown.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-status-inactivity-timer",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

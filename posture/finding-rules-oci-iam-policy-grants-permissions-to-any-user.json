@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "OCI_IAM_POLICY"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "OCI"
+  ],
+  "description": "An OCI IAM policy contains one or more statements whose subject is 'any-user'",
+  "finding_id": "40005529",
+  "finding_type": "OCI policy grants permissions to any-user",
+  "generates_finding": false,
+  "name": "OCI IAM Policy Grants Permissions to Any User",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/oci-iam-policy-grants-permissions-to-any-user",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/oci-iam-policy-grants-permissions-to-any-user",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

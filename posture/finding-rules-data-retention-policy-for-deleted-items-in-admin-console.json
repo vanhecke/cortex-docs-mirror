@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_WORKDRIVE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Once files and folders are deleted from Deleted Items, they cannot be recovered. Recommended Value: Should be equal to [ Permanently delete after 90 Days (Default) ]",
+  "finding_id": "160002980",
+  "finding_type": "Data retention policy for Deleted Items in Admin Console. is not configured",
+  "generates_finding": false,
+  "name": "Data retention policy for Deleted Items in Admin Console.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/data-retention-policy-for-deleted-items-in-admin-console",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right corner. Click on Admin Console. Click on 'Settings' from the left panel. Click on the 'Data Retention' option. Select the 'Data retention policy for Deleted Items in Admin Console' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/data-retention-policy-for-deleted-items-in-admin-console",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

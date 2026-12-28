@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "CHATGPT_AGENT_TOOL"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1078.004 (T1078.004)"
+  ],
+  "category": "POSTURE",
+  "cloud_providers": [],
+  "description": "Identifies an agent tool that uses legacy authentication (HTTP Basic Auth) for its custom action tools. Legacy authentication methods lack modern security controls such as token expiration, scoped permissions, and multi-factor authentication, making the agent vulnerable to credential theft and unauthorized access.",
+  "finding_id": "180000004",
+  "finding_type": "",
+  "generates_finding": true,
+  "name": "Agent Tool with Legacy Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-tool-with-legacy-authentication-chatgpt-agent-tool-307f267c-3a53-4ddd-8ca2-000000000001",
+  "platform_module": "SSPM",
+  "remediation": "Manual steps: ChatGPT Agent Tool - Upgrade to OAuth 2.0 authentication on agent actions: Navigate to the ChatGPT Enterprise admin console. Select the Custom GPT agent that contains the tool {entity}. Click on the action configuration for tool {entity}. In the Authentication section, change the authentication type from HTTP Basic to OAuth 2.0. Configure the OAuth 2.0 client credentials, authorization URL, and token URL as required by the external service. Click Save to apply the changes and publish the updated GPT.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-tool-with-legacy-authentication-chatgpt-agent-tool-307f267c-3a53-4ddd-8ca2-000000000001",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

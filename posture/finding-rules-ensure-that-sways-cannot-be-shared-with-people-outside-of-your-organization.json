@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensure that Sways cannot be shared with people outside of your organization to restrict the sharing of Sway presentations, keeping proprietary information within the organization. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000634",
+  "finding_type": "Sways cannot be shared with people outside of your organization is not ensured",
+  "generates_finding": false,
+  "name": "Ensure that Sways cannot be shared with people outside of your organization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-sways-cannot-be-shared-with-people-outside-of-your-organization",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To ensure Sways cannot be viewed outside of your organization: Navigate to Microsoft 365 admin center https://admin.microsoft.com. Click to expand Settings then select Org settings. Under Services select Sway and block Let people in your organization share their sways with people outside your organization. Click Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-sways-cannot-be-shared-with-people-outside-of-your-organization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

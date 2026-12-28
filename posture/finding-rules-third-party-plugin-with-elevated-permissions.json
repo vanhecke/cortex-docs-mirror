@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "ATLASSIAN_3RD_PARTY_PLUGIN",
+    "GOOGLE_WORKSPACE_3RD_PARTY_PLUGIN",
+    "MICROSOFT_365_3RD_PARTY_PLUGIN",
+    "MICROSOFT_SHAREPOINT_3RD_PARTY_PLUGIN",
+    "MICROSOFT_TEAMS_3RD_PARTY_PLUGIN",
+    "SALESFORCE_3RD_PARTY_PLUGIN",
+    "SERVICENOW_3RD_PARTY_PLUGIN",
+    "SLACK_3RD_PARTY_PLUGIN",
+    "ZOOM_3RD_PARTY_PLUGIN"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Detect a plugin with elevated permissions on your SaaS instance.",
+  "finding_id": "160005000",
+  "finding_type": "Third-party plugin with elevated permissions detected",
+  "generates_finding": false,
+  "name": "Third-party plugin with elevated permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/third-party-plugin-with-elevated-permissions",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/third-party-plugin-with-elevated-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

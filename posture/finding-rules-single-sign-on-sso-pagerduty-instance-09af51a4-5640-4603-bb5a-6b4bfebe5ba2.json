@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "PAGERDUTY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to select the login authentication method. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003061",
+  "finding_type": "SSO is not enforced",
+  "generates_finding": false,
+  "name": "Single Sign-On (SSO)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-sso-pagerduty-instance-09af51a4-5640-4603-bb5a-6b4bfebe5ba2",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Profile' icon at the top right corner. Click on the 'Account Settings' option. Click on the 'Single Sign On' tab. Select the suggested value for the 'Login authentication' methods. Click on the 'Save Changes' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-sso-pagerduty-instance-09af51a4-5640-4603-bb5a-6b4bfebe5ba2",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

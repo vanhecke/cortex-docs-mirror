@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "QUALTRICS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting determines the number of users that can be active in one account at once. If this number is exceeded, the newest user trying to log in will not be allowed into the account. Recommended Value: Should be equal to [ 1 ]",
+  "finding_id": "160001684",
+  "finding_type": "Maximum Concurrent User is not configured",
+  "generates_finding": false,
+  "name": "Maximum Concurrent User",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/maximum-concurrent-user",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Main menu' icon from the top left corner. Click on the 'Admin' option. Click on the 'Security' tab. Enter the suggested value in the textbox against 'Maximum Concurrent Sessions Per User'. Click on the 'Save Security Settings' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/maximum-concurrent-user",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

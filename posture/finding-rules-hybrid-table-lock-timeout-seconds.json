@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Number of seconds to wait while trying to acquire locks, before timing out and,aborting the statement. A value of 0 turns off lock waiting i.e. the statement. must acquire the lock immediately or abort. Recommended Value: Should be equal to [ 900 ]",
+  "finding_id": "160002030",
+  "finding_type": "Hybrid Table Lock Timeout (Seconds) is not configured",
+  "generates_finding": false,
+  "name": "Hybrid Table Lock Timeout (Seconds)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hybrid-table-lock-timeout-seconds",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. Go to the Worksheet tab. Set HYBRID_TABLE_LOCK_TIMEOUT to recommended value using ALTER ACCOUNT SET query (https://docs.snowflake.com/en/user-guide/admin-account-management#altering-parameters-for-your-account)",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hybrid-table-lock-timeout-seconds",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Restrict email notifications in GitHub to verified or approved domains only, enhancing email security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000364",
+  "finding_type": "Enabled 'email notification delivery for this enterprise is restricted to verified or approved domains' for Github is not enabled",
+  "generates_finding": false,
+  "name": "Enabled 'email notification delivery for this enterprise is restricted to verified or approved domains' for Github",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enabled-email-notification-delivery-for-this-enterprise-is-restricted-to-verified-or-approved",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In top right corner of GitHub, click your profile photo, then click Your organizations > Next to the organization, click Settings. Go to Security > Verified & approved domains. Add a new domain and verify it. Check \"Restrict email notifications to only approved or verified domains.\" option.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enabled-email-notification-delivery-for-this-enterprise-is-restricted-to-verified-or-approved",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

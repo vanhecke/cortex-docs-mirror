@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting can be used to choose whether to allow members to share files externally by creating public URLs. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001952",
+  "finding_type": "Public File Sharing is not configured",
+  "generates_finding": false,
+  "name": "Public File Sharing",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/public-file-sharing",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Manage Organization' in the top right corner. Click on 'Settings' from the left panel and click on 'Organization settings'. Navigate to the 'Public File Sharing' section. Toggle the 'Public File Sharing' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/public-file-sharing",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "LAMBDA_FUNCTION"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1190 (T1190)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "AWS Lambda functions with overly permissive CORS configurations expose sensitive data and functionality to unauthorized access. Improperly configured CORS settings, specifically using wildcard characters in 'allowOrigins', enable any origin to invoke the function. Lambda functions act as crucial components in serverless architectures. Misconfiguration of CORS settings allows malicious actors to send unauthorized requests, potentially leading to data breaches, denial-of-service attacks, or exploitation of the function's logic via cross-site scripting. This undermines the security of your application and its associated data. The impact of this misconfiguration is significant, potentially resulting in unauthorized data access, application logic manipulation, and service disruption. Restricting CORS configuration to specific origins and HTTP methods ensures that only legitimate clients can interact with the Lambda function, mitigating these risks. To remediate, configure Lambda function CORS settings to explicitly list allowed origins ('allowOrigins') and HTTP methods ('allowMethods'). Avoid using wildcard characters. Regularly review and update these settings as your application's access needs change. Employ least privilege principles in configuring your Lambda function's access control.",
+  "finding_id": "60000812",
+  "finding_type": "AWS Lambda function URL having overly permissive cross-origin resource sharing permissions",
+  "generates_finding": true,
+  "name": "AWS Lambda function URL having overly permissive cross-origin resource sharing permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-lambda-function-url-having-overly-permissive-cross-origin-resource-sharing-permissions",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Lambda Function - This issue identifies AWS Lambda functions with overly permissive CORS settings, allowing any origin to access the function. This can expose the function to unwarranted requests and potential cross-site scripting attacks. It's crucial to restrict access to authorized domains and HTTP methods to ensure a secure setup: Identify Affected Lambda Functions: Use the AWS Lambda console or the AWS CLI to list your Lambda functions. Review the CORS configuration for each function. Configure CORS Permissions: Restrict Allowed Origins: Specify the exact domains (e.g., 'https://www.example.com') that are allowed to interact with your Lambda function. Avoid using wildcards ('*'). Define Allowed Methods: List the HTTP methods (e.g., 'GET', 'POST', 'PUT', 'DELETE') that are permitted for the function. Avoid using wildcards ('*'). Update Lambda Function Configuration: Modify the CORS configuration of the affected Lambda functions using the AWS Lambda console or the AWS CLI. Refer to the AWS documentation for detailed instructions on configuring CORS permissions: https://docs.aws.amazon.com/lambda/latest/dg/API_Cors.html Note: Carefully review and test the updated CORS configuration before deploying it to production. Incorrectly configured CORS settings can lead to unexpected behavior and security vulnerabilities. CLI code: Lambda Function - This command updates the CORS configuration of the Lambda function URL, restricting access to specific origins, methods, and headers. Replace placeholders with the desired values: aws lambda update-function-url-config --function-name ${entity} --cors \"AllowCredentials=false,AllowHeaders=<allowHeaders>,AllowMethods=<allowMethods>,AllowOrigins=<allowOrigins>,ExposeHeaders=<exposeHeaders>,MaxAge=<maxAgeSeconds>\" --region ${entity} Terraform code: Lambda Function - This Terraform code will modify existing Lambda functions to restrict their CORS permissions. This will help to mitigate the risk of cross-site scripting attacks and ensure that only authorized domains and methods can interact with the function: resource \"aws_lambda_function_url\" \"test_live\" { # existing configurations function_name = aws_lambda_function.function_name qualifier = \"my_alias\" authorization_type = \"AWS_IAM\" # modify the CORS configuration to restrict allowed origins and methods cors { # allow credentials allow_credentials = true # restrict allowed origins to a specific domain allow_origins = [\"https://www.example.com\"] # restrict allowed methods to GET and POST allow_methods = [\"GET\", \"POST\"] # allow specific headers allow_headers = [\"date\", \"keep-alive\"] # expose specific headers expose_headers = [\"keep-alive\", \"date\"] # set the max age for preflight requests max_age = 86400 } }",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-lambda-function-url-having-overly-permissive-cross-origin-resource-sharing-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Number of Objects with Default External Access Set to Public. Recommended Value: Should be equal to [ 0 ]",
+  "finding_id": "160000102",
+  "finding_type": "Number of Objects with Default External Access Set to Public is not reviewed",
+  "generates_finding": false,
+  "name": "Number of Objects with Default External Access Set to Public",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-objects-with-default-external-access-set-to-public",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Sharing Settings' in the quick find box and go to it. Select edit from top of page and change any objects with their default external access set to public to private. Click 'save' from the top of bottom of the table.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-objects-with-default-external-access-set-to-public",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

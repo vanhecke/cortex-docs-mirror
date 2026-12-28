@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JAMF_PRO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Jamf Pro users will be prompted to type COMMIT in the criteria summary before saving. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000002",
+  "finding_type": "Jamf Pro users to acknowledge edits is not required",
+  "generates_finding": false,
+  "name": "Require Jamf Pro users to acknowledge edits",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-jamf-pro-users-to-acknowledge-edits",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to https://{company domain}.jamfcloud.com/ as admin user. In the left corner click on the settings option. Choose the Impact alert notifications and go to \"Scopeable objects\". Find a checkbox which says \"Require Jamf Pro users to acknowledge edits\". Choose the recommended value for this setting. [Enable]",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-jamf-pro-users-to-acknowledge-edits",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

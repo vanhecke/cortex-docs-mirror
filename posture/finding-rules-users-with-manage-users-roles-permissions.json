@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SUMOLOGIC_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "There should not more than 15 users with \"manage users and roles\" capabilities. Recommended Value: At most [ 15 ]",
+  "finding_id": "160002102",
+  "finding_type": "Users With Manage Users & Roles Permissions is not configured",
+  "generates_finding": false,
+  "name": "Users With Manage Users & Roles Permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-with-manage-users-roles-permissions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Administration' option from the top panel. Navigate to 'Users and Roles' section. Click on 'Users' tab. Check number of Users with 'user and Admin Roles' as per suggested value.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-with-manage-users-roles-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

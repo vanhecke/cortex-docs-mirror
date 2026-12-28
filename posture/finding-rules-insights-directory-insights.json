@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JUMPCLOUD_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Directory Insights provides centralized data on user and directory activity so you can audit, report on, and investigate events across users, devices, and resources in JumpCloud. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002704",
+  "finding_type": "Directory Insights is not configured",
+  "generates_finding": false,
+  "name": "Insights: Directory Insights",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/insights-directory-insights",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to JumpCloud Admin Portal with valid Admin credentials. Click on the 'Settings' tab from the left navbar. Navigate to 'Features' tab. Navigate to the 'Insights' section. Update the 'Directory Insights On' as the recommended value. Click 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/insights-directory-insights",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

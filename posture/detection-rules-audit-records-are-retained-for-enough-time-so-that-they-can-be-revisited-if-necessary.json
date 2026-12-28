@@ -1,0 +1,30 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE",
+    "DATADOG_TENANT",
+    "JAMF_PRO_INSTANCE",
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Because some security incidents occur over a long time span it is important that you retain audit records for a minimum of 90 days.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Audit records are retained for enough time so that they can be revisited if necessary",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/audit-records-are-retained-for-enough-time-so-that-they-can-be-revisited-if-necessary",
+  "platform_module": "SSPM",
+  "remediation": "Cisco Duo: Cisco Duo Instance - Please follow steps below to remediate violation for : Log retention DataDog: Datadog Tenant - Please follow steps below to remediate violation for : Change Retention Period Jamf Pro: JamfPro Instance - Please follow steps below to remediate violation for : Clear policy logs on computers Snowflake: Snowflake Account - Please follow steps below to remediate violation for : Data Retention Time In Days, Please follow steps below to remediate violation for : Minimum Data Retention Time In Days",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/audit-records-are-retained-for-enough-time-so-that-they-can-be-revisited-if-necessary",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

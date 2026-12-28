@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow users from specific regions to join your meetings; or block users from specific regions from joining your meetings. Users' region/country is determined by their IP address. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002286",
+  "finding_type": "Approve or block entry to users from specific regions/countries is not configured",
+  "generates_finding": false,
+  "name": "Approve or block entry to users from specific regions/countries",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/approve-or-block-entry-to-users-from-specific-regions-countries",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the profile page expand the 'Account Management' section of side navigation panel. Click 'Account Settings' from the expanded section. Click the Meeting tab In the security section toggle the switch for 'Approve or block entry for users from specific countries/regions' to off. Click enable on the pop-up that appears.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/approve-or-block-entry-to-users-from-specific-regions-countries",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

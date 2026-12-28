@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow users to verify their identity via SMS for added security in Salesforce. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000391",
+  "finding_type": "Let users verify their identity by text (SMS) for Salesforce is not enabled",
+  "generates_finding": false,
+  "name": "Let users verify their identity by text (SMS) for Salesforce",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/let-users-verify-their-identity-by-text-sms-for-salesforce",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, in the Quick Find box, enter Identity, and then click Identity Verification. Select Let users verify their identity by text (SMS).",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/let-users-verify-their-identity-by-text-sms-for-salesforce",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "For enhanced security, organization managers can enforce Multi-factor Authentication (MFA) for all users in the organization that log in with an email and password. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002738",
+  "finding_type": "Two-Factor Authentication is not enabled",
+  "generates_finding": false,
+  "name": "Require Multi-Factor Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-multi-factor-authentication",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Login Methods. Set the Require Multi-Factor Authentication setting to On or Off, according to your organization’s preference or policy requirements. Confirm your selection.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-multi-factor-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

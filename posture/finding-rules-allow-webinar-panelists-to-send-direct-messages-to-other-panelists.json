@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to allow webinar panelists to send direct messages to other panelists. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002413",
+  "finding_type": "Allow webinar panelists to send direct messages to other panelists is not configured",
+  "generates_finding": false,
+  "name": "Allow webinar panelists to send direct messages to other panelists",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-webinar-panelists-to-send-direct-messages-to-other-panelists",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management, then Account Settings. Locate the \"Chat\" setting under \"In Webinar\". Make sure \"Chat\" is turned ON. In the \"Panelists can chat with\" dropdown, select \"Hosts and all panelists\".",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-webinar-panelists-to-send-direct-messages-to-other-panelists",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

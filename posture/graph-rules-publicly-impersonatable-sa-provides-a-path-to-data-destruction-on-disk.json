@@ -1,0 +1,29 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP"
+  ],
+  "description": "A service account that can be impersonated by everyone provides a path to data destruction on a disk volume.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Publicly impersonatable SA provides a path to data destruction on disk",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-graph-based-rules/graph-rules-by-name/publicly-impersonatable-sa-provides-a-path-to-data-destruction-on-disk",
+  "platform_module": "PLATFORM",
+  "remediation": "Restrict who can impersonate the service account. Tighten the permissions on the disk volume and apply least-privilege.",
+  "rule_type": "Graph",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-graph-based-rules/graph-rules-by-name/publicly-impersonatable-sa-provides-a-path-to-data-destruction-on-disk",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

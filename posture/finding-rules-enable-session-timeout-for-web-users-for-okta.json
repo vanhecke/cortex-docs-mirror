@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure session timeouts for Okta web users to log them out after inactivity, reducing the risk of unauthorized access. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002930",
+  "finding_type": "Session Timeout is not configured",
+  "generates_finding": false,
+  "name": "Enable session timeout for web users for Okta",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-session-timeout-for-web-users-for-okta",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In Okta's dashboard - Go to Security > Authentication panel. Go to \"Sign On\" If there isn't a policy - select \"Add New Okta Sing-on Policy\". If a policy exists - select \"Add rule In the window, go to \"Session management\" and set the properties as following - Maximum Okta session lifetime to 30 days or below. Expire session after user has been idle on Okta for 120 minutes or below. Persist session cookies across browser sessions to Disable.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-session-timeout-for-web-users-for-okta",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

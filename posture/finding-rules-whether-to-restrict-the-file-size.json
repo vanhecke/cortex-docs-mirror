@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to restrict the file size uploaded to chat. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002332",
+  "finding_type": "Whether to restrict the file size is not configured",
+  "generates_finding": false,
+  "name": "Whether to restrict the file size",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/whether-to-restrict-the-file-size",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Team Chat\" tab. Under \"Sharing\", ensure \"Users can share files in chats and channels\" is enabled. Below that, find \"Maximum file size\". Check the box next to \"Maximum file size\". Enter the desired maximum file size in MB (up to 1 GB).",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/whether-to-restrict-the-file-size",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

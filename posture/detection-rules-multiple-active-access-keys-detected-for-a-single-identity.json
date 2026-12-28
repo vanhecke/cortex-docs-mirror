@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "AWS_IAM_USER",
+    "GOOGLE_CLOUD_IAM_SERVICE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [
+    "T1078.004 (T1078.004)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS",
+    "GCP"
+  ],
+  "description": "Identifies identities that have multiple active access keys. Having multiple active access keys for a single identity increases the attack surface and the risk of credential compromise. Each additional key represents another credential that could be leaked, stolen, or misused. Best practice recommends maintaining only one active access key per identity at a time, rotating keys regularly, and promptly deactivating unused keys to minimize exposure.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Multiple Active Access Keys Detected for a Single Identity",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/multiple-active-access-keys-detected-for-a-single-identity",
+  "platform_module": "CIEM",
+  "remediation": "AWS: AWS IAM User - Remove excess access keys and keep only one active GCP: Google Cloud IAM Service Account - Remove excess service account keys and keep only one active",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/multiple-active-access-keys-detected-for-a-single-identity",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

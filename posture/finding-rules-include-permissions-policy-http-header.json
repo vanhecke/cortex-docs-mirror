@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Control whether browser features can be accessed from the pages that Salesforce serves for this org. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000199",
+  "finding_type": "Include Permissions-Policy HTTP header is not enforced",
+  "generates_finding": false,
+  "name": "Include Permissions-Policy HTTP header",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/include-permissions-policy-http-header",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, in the Quick Find box, enter Session Settings, and then select Session Settings. In the Browser Feature Permissions section, select Include Permissions-Policy HTTP header. click Save.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/include-permissions-policy-http-header",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

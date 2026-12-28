@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "FIGMA_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Automatically log out accounts in organization if they're inactive for a certain time period. Recommended Value: At most [ 24 ]",
+  "finding_id": "160002646",
+  "finding_type": "Idle Session Timeout is not set",
+  "generates_finding": false,
+  "name": "Idle session timeout (In Hours)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-session-timeout-in-hours",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the left sidebar. Select the 'Settings' tab. Navigate to 'Login and provisioning' Click on 'Idle session timeout'. Select setting as per suggested value. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-session-timeout-in-hours",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

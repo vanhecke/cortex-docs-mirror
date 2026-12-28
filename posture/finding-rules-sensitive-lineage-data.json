@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "TABLEAU_SITE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting configures when to show lineage information that includes sensitive data. This setting affects users’ ability to perform complete impact analysis. Recommended Value: Should be equal to [ Show Partial lineage ]",
+  "finding_id": "160002112",
+  "finding_type": "Sensitive Lineage Data is not configured",
+  "generates_finding": false,
+  "name": "Sensitive Lineage Data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sensitive-lineage-data",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' gear icon from the left panel. Click on the 'General' tab. Navigate to the 'Sensitive Lineage Data' section. Select the suggested value from the options listed. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sensitive-lineage-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

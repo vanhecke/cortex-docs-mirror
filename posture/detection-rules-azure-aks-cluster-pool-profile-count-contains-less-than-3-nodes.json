@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_KUBERNETES_CLUSTER"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Kubernetes Service (AKS) clusters with fewer than three nodes in a node pool profile present a significant availability risk. A smaller node pool reduces resilience, increasing the likelihood of downtime during upgrades or node failures. This misconfiguration leaves the cluster vulnerable to service disruptions. AKS node pools manage the worker nodes that execute application workloads. Maintaining at least three nodes ensures high availability; if one node fails, the remaining two continue to operate. Fewer nodes increase the impact of a single node failure, potentially leading to application unavailability and impacting business operations. An attacker exploiting a node's vulnerability could cripple the entire cluster if only two nodes exist. The impact of this misconfiguration is service interruption and potential data loss. High availability is crucial for many applications; a cluster with fewer than three nodes significantly increases the risk of downtime during planned maintenance or unexpected failures. Maintaining sufficient nodes provides redundancy, enabling planned upgrades and mitigating the impact of unforeseen events. To mitigate this risk, ensure all AKS cluster node pools have a minimum of three nodes. Regularly review and adjust node pool sizes based on application requirements and anticipated workloads. Implement automated scaling to dynamically adjust the number of nodes to handle fluctuating demands while maintaining the minimum node count.",
+  "finding_id": "60000284",
+  "finding_type": "Azure AKS cluster pool profile count contains less than 3 nodes",
+  "generates_finding": true,
+  "name": "Azure AKS cluster pool profile count contains less than 3 nodes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-aks-cluster-pool-profile-count-contains-less-than-3-nodes",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Azure Kubernetes Cluster - Manual remediation steps: To scale AKS cluster node pool nodes count, follow below URL: https://learn.microsoft.com/en-gb/azure/aks/scale-cluster?tabs=azure-cli",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-aks-cluster-pool-profile-count-contains-less-than-3-nodes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JAMF_PRO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Clears computer and mobile device information from the User and Location category on the Inventory tab in inventory information during re-enrollment. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000018",
+  "finding_type": "Clear user and location information on mobile devices and computers is not configured",
+  "generates_finding": false,
+  "name": "Clear user and location information on mobile devices and computers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/clear-user-and-location-information-on-mobile-devices-and-computers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to https://{company domain}.jamfcloud.com/ as admin user. In the left corner click on the settings option. Choose the Global option and go to \"re-enrollment\" tab. Choose the recommended value for the setting \"Clear user and location history information on mobile devices and computers\". [Disable]",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/clear-user-and-location-information-on-mobile-devices-and-computers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

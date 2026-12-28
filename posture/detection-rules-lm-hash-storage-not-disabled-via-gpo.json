@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AD_GROUP_POLICY_OBJECT"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [
+    "T1003 (T1003)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies GPOs where LM hash storage is not disabled. LM hashes are trivially crackable and can be broken in seconds, allowing attackers to recover plaintext passwords from the AD database.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "LM hash storage not disabled via GPO",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/lm-hash-storage-not-disabled-via-gpo",
+  "platform_module": "ITDR",
+  "remediation": "Enable the 'Network security: Do not store LAN Manager hash value on next password change' setting in the GPO. Navigate to Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > Security Options and set the policy to Enabled. After enabling, all users should change their passwords to ensure LM hashes are no longer stored.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/lm-hash-storage-not-disabled-via-gpo",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

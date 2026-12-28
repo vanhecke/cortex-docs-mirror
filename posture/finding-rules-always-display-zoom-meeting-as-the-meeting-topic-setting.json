@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to enable the Always display Zoom Meeting as the meeting topic setting. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002447",
+  "finding_type": "Always display Zoom Meeting as the meeting topic setting is not properly configured",
+  "generates_finding": false,
+  "name": "Always display Zoom Meeting as the meeting topic setting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/always-display-zoom-meeting-as-the-meeting-topic-setting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings. Under \"Schedule Meeting,\" find \"Always display 'Zoom Meeting' as the meeting topic\". Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/always-display-zoom-meeting-as-the-meeting-topic-setting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

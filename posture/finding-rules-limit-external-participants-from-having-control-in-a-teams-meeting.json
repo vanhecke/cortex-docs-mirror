@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "External participants are users that are outside your organization. Limiting their permission to share content adds new users and more protects your organization’s information from data leaks, inappropriate content being shared or malicious actors joining the meeting. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000266",
+  "finding_type": "Limit external participants from having control in a Teams meeting is not enabled",
+  "generates_finding": false,
+  "name": "Limit external participants from having control in a Teams meeting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/limit-external-participants-from-having-control-in-a-teams-meeting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Click the link above to reach the Microsoft Secure Score page. Select the Improvement action “Limit external participants from having control in a Teams meeting”. Click on the tab titled “Implementation” for remediation instructions.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/limit-external-participants-from-having-control-in-a-teams-meeting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "For selected workspaces, workspace names or icons will always appear next to channel names in the Home sidebar and channel headers. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001961",
+  "finding_type": "Always indicate a channel’s workspace is not configured",
+  "generates_finding": false,
+  "name": "Always indicate a channel’s workspace",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/always-indicate-a-channel-s-workspace",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From your desktop, click your organization name in the sidebar. Hover over Tools & settings, then click Organization settings. Click Settings on the left, then select Organization settings. Click Edit next to Always indicate a channel’s workspace. Click Save button to finish.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/always-indicate-a-channel-s-workspace",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This option enables tenants to increase the maximum file size from 2Gb to 4Gb for SCORM files and 20Gb for video files. Select to increase the size limit of media files users can upload. Workday Media scans files for viruses only if the file size is 2Gb or smaller. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002206",
+  "finding_type": "Increase Maximum Upload Size is not restricted",
+  "generates_finding": false,
+  "name": "Increase Maximum Upload Size",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/increase-maximum-upload-size",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. With the search bar in the top right corner, search for Edit tenant setup - system. Go to \"Increase Maximum Upload Size\". Select the suggested value. Click on \"OK\" button at the bottom.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/increase-maximum-upload-size",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

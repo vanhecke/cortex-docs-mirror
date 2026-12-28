@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BUSINESSMAP_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "if enabled, the email address will be changed immediately, without confirmation by the user. The user would only receive an email informing them that the change of their email address has been performed. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002563",
+  "finding_type": "Do not send email confirmation upon email address change is not enabled",
+  "generates_finding": false,
+  "name": "Do not send email confirmation upon email address change",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/do-not-send-email-confirmation-upon-email-address-change",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Gear icon' on top right corner. Navigate and click on 'Security & Audit' section. Navigate to the 'Do not send email confirmation upon email address change' section. Toggle the 'Do not send email confirmation upon email address change' to the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/do-not-send-email-confirmation-upon-email-address-change",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

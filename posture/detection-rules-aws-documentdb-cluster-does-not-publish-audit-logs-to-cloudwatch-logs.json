@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AMAZON_DOCUMENT_DB_DATABASE_CLUSTER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Amazon DocumentDB clusters lacking CloudWatch Logs integration for audit logs present a significant security risk. This misconfiguration prevents centralized monitoring and analysis of database activities, hindering threat detection and incident response. DocumentDB's audit logging feature allows tracking of database operations, crucial for security auditing and compliance. However, without publishing these logs to CloudWatch Logs, organizations lose the benefit of centralized log management and analysis. Attackers could exploit this lack of monitoring to remain undetected, potentially leading to data breaches or unauthorized access. The impact of this misconfiguration is a blind spot in security monitoring, making it difficult to detect malicious activities within the DocumentDB cluster. Centralized logging in CloudWatch Logs facilitates efficient security analysis, alerting, and incident response, minimizing the impact of potential breaches. Publishing audit logs to CloudWatch enables comprehensive security monitoring and enhances threat detection capabilities. To mitigate this risk, ensure all Amazon DocumentDB clusters are configured to enable audit logging and publish these logs to CloudWatch Logs. Regularly review the CloudWatch Logs for suspicious activities. Implement automated alerts based on specific events within the audit logs to promptly identify and respond to security incidents.",
+  "finding_id": "60000895",
+  "finding_type": "AWS DocumentDB cluster does not publish audit logs to CloudWatch Logs",
+  "generates_finding": true,
+  "name": "AWS DocumentDB cluster does not publish audit logs to CloudWatch Logs",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-documentdb-cluster-does-not-publish-audit-logs-to-cloudwatch-logs",
+  "platform_module": "CSPM",
+  "remediation": "To create a custom parameter group if the cluster has only the default parameter group use the following steps: Sign in to the AWS Management Console and open the Amazon DocumentDB console. In the navigation pane, choose 'Parameter groups'. Choose 'Create'. The 'Create cluster parameter group' window appears. In the 'New cluster parameter group name', enter the name of the new DB cluster parameter group. In the 'Family' list, select a 'DB parameter group family'. In the Description box, enter a description for the new DB cluster parameter group. Click 'Create'. To modify the custom DB cluster parameter group to enable query logging, follow the below steps: Sign in to the AWS Management Console and open the Amazon DocumentDB console. In the navigation pane, choose 'Parameter groups'. In the list, choose the above-created parameter group or the reported resource custom parameter group that you want to modify. Click on the 'audit_logs' parameter and click 'Edit'. Change the value of the 'audit_logs' parameter to any value (ddl,dml_read,dml_write, all) other than 'disabled' or 'none' you want to modify according to your requirements. Choose 'Apply immediately' to apply the changes immediately or 'Apply during the next scheduled maintenance window' according to your requirements. Choose 'Modify cluster parameter' to modify the values. To modify an AWS DocumentDB cluster to use the custom parameter group, follow the below steps: Sign in to the AWS Management Console and open the Amazon DocumentDB console. In the navigation pane, choose 'Databases', and then choose the 'DB instance' that you want to modify. Choose the reported cluster that you want to associate your parameter group with. Choose 'Actions', and then choose 'Modify' to modify your cluster. Scroll down to 'Cluster options', select the above-created cluster parameter group from the DB parameter group dropdown. Choose 'Continue' and check the summary of modifications. Choose 'Apply immediately' to apply the changes immediately or 'Apply during the next scheduled maintenance window' according to your requirements. On the confirmation page, review your changes. If they are correct, choose 'Modify cluster' to save your changes. When the value of the audit_logs cluster parameter is enabled, ddl, dml_read, or dml_write, you must also enable Amazon DocumentDB to export logs to Amazon CloudWatch. If you omit either of these steps, audit logs will not be sent to CloudWatch. To modify an Amazon DocumentDB cluster for enabling export logs to cloudwatch, follow the below steps: Sign in to the AWS Management Console and open the Amazon DocumentDB console. In the navigation pane, choose 'Databases', and then choose the 'DB instance' that you want to modify. Choose the reported cluster that you want to associate your parameter group with. Choose 'Actions', and then choose 'Modify' to modify your cluster. Scroll down to the Log exports section, and choose 'Enable' for the 'Audit logs'. Choose 'Continue'. Choose 'Apply immediately' to apply the changes immediately or 'Apply during the next scheduled maintenance window' according to your requirements. Choose 'Modify cluster'.",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-documentdb-cluster-does-not-publish-audit-logs-to-cloudwatch-logs",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_TRUST"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Captures Active Directory domain trust configuration attributes and computes insecure configuration flags. This finding identifies trusts with dangerous attributes (TGT delegation, PIM trust), legacy NT4 compatible trusts, disabled SID filtering, and inactive trusts. It serves as the data source for detection rules that identify specific trust misconfiguration patterns.",
+  "finding_id": "90000041",
+  "finding_type": "Trust with insecure configuration",
+  "generates_finding": false,
+  "name": "Trust with insecure configuration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/trust-with-insecure-configuration",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/trust-with-insecure-configuration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Postmortem templates are dynamic, reusable templates used to create a Datadog Notebook that is automatically populated with incident information after an incident has been resolved. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160000218",
+  "finding_type": "New Postmortem Template is not configured",
+  "generates_finding": false,
+  "name": "New Postmortem Template",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/new-postmortem-template",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Click the + New Postmortem Template button. Give the template a name. Write the template's content (available template variables are listed to the right of the textbox). (Optional) Set the template as the default Click Save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/new-postmortem-template",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

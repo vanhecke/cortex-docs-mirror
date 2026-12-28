@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_GROUP"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory groups with no members. Empty groups should be reviewed and removed to reduce attack surface.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Empty group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/empty-group",
+  "platform_module": "ITDR",
+  "remediation": "Review the empty group and determine if it is still needed. If the group is no longer required, delete it from Active Directory. If it should have members, add the appropriate users or groups.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/empty-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

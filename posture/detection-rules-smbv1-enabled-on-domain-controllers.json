@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0008 (TA0008)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers where the legacy SMBv1 protocol is enabled. SMBv1 is highly vulnerable and should be disabled across the environment.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "SMBv1 enabled on Domain Controllers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/smbv1-enabled-on-domain-controllers",
+  "platform_module": "ITDR",
+  "remediation": "Disable SMBv1 on the Domain Controller. SMBv1 is a legacy protocol with known vulnerabilities such as EternalBlue. Use the PowerShell command 'Disable-WindowsOptionalFeature -Online -FeatureName SMB1Protocol' or configure it via Group Policy. Verify that no critical applications depend on SMBv1 before disabling, and ensure SMBv2/v3 is enabled as a replacement.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/smbv1-enabled-on-domain-controllers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

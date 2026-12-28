@@ -1,0 +1,27 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "This resource has a resource-based policy which allows Access by a third-party vendor",
+  "finding_id": "40000033",
+  "finding_type": "Resource-Based Policy which Allows Third Party Access Found",
+  "generates_finding": false,
+  "name": "Resource-Based Policy which Allows Third Party Access Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/resource-based-policy-which-allows-third-party-access-found",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/resource-based-policy-which-allows-third-party-access-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensure DLP policies are enabled, Protects sensitive data by ensuring Data Loss Prevention policies are active. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000316",
+  "finding_type": "Ensure DLP policies are is not enabled",
+  "generates_finding": false,
+  "name": "Ensure DLP policies are enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-dlp-policies-are-enabled",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Ensure that at least one Microsoft 365 DLP policy exists in the Microsoft 365 Compliance portal Learn more Learn about data loss prevention Microsoft Docs Create, test, and tune a DLP policy - Microsoft 365 Compliance Microsoft Docs",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-dlp-policies-are-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

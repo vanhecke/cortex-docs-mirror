@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enables Workday to automatically reassign My Tasks items awaiting action after you correct the supervisory organization on the Hire business process. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002228",
+  "finding_type": "Automatically Reassign My Tasks Items is not enabled",
+  "generates_finding": false,
+  "name": "Automatically Reassign My Tasks Items",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatically-reassign-my-tasks-items",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. With the search bar in the top right corner, search for \"Edit Tenant Setup - HCM\". Go to \"Automatically Reassign My Tasks Items\" select the suitable option Click on \"OK\" button at the bottom",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatically-reassign-my-tasks-items",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

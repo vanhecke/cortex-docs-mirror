@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_OUTLOOK_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Feature that helps prevent the chaotic spread of emails when a user accidentally uses the 'Reply All' button on an email sent to a large distribution list. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001376",
+  "finding_type": "Reply-all storm protection is not enabled",
+  "generates_finding": false,
+  "name": "Enable reply-all storm protection",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-reply-all-storm-protection",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to 'Exchange admin center'. Navigate to 'Settings' page from left panel. Click on 'Mail flow' setting name. On the 'Mail flow settings' panel, select suggested value for 'Enable reply-all storm protection' under 'Reply-all Storm Protection' section. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-reply-all-storm-protection",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

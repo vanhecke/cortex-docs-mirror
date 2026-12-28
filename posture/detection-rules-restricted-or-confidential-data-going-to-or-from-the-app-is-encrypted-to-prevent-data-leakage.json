@@ -1,0 +1,37 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE",
+    "MICROSOFT_365_TENANT",
+    "MICROSOFT_OUTLOOK_TENANT",
+    "MICROSOFT_TEAMS_TENANT",
+    "RINGCENTRAL_ACCOUNT",
+    "SERVICENOW_INSTANCE",
+    "SHAREFILE_ACCOUNT",
+    "SLACK_ORGANIZATION",
+    "SNOWFLAKE_ACCOUNT",
+    "SPLUNK_INSTANCE",
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Use strong cryptographic algorithms to encrypt all confidential or restricted data in transit to or from the app to prevent data leakage.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Restricted or confidential data going to or from the app is encrypted to prevent data leakage",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/restricted-or-confidential-data-going-to-or-from-the-app-is-encrypted-to-prevent-data-leakage",
+  "platform_module": "SSPM",
+  "remediation": "Cisco Duo: Cisco Duo Instance - Please follow steps below to remediate violation for : Full-disk encryption Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Enforce encryption for RPC certificate enrollment interface (ESC8), Please follow steps below to remediate violation for : Stop weak cipher usage, Please follow steps below to remediate violation for : Ensure that mobile device encryption is enabled to prevent unauthorized access to mobile data, Please follow steps below to remediate violation for : Enforce end to end encryption in all Zoom meetings for Zoom, Please follow steps below to remediate violation for : Encrypt all BitLocker-supported drives, Please follow steps below to remediate violation for : Resume BitLocker protection on all drives, Please follow steps below to remediate violation for : Enable 'Domain member: Digitally encrypt or sign secure channel data (always)', Please follow steps below to remediate violation for : Enable Set 'Domain member: Digitally encrypt secure channel data (when possible)', Please follow steps below to remediate violation for : Enable FileVault Disk Encryption in macOS, Please follow steps below to remediate violation for : Secure Home Folders in macOS Microsoft Outlook Tenant - Please follow steps below to remediate violation for : Turn on use of legacy TLS clients Microsoft Teams Tenant - Please follow steps below to remediate violation for : End-to-end call encryption, Please follow steps below to remediate violation for : End-to-end meeting encryption Ringcentral: Ringcentral Account - Please follow steps below to remediate violation for : Use end-to-end encryption by default for new meetings ServiceNow: Servicenow Instance - Please follow steps below to remediate violation for : Disabling SSLv2/SSLv3 ShareFile: Sharefile Account - Please follow steps below to remediate violation for : Encrypted Email, Please follow steps below to remediate violation for : FTPS Access Slack: Slack Organization - Please follow steps below to remediate violation for : Enforce TLS for Invited Members Snowflake: Snowflake Account - Please follow steps below to remediate violation for : Client Encryption Key Size (Bits), Please follow steps below to remediate violation for : Enable Internal Stages Privatelink Splunk: Splunk Instance - Please follow steps below to remediate violation for : SSL For Splunk Web Zoom: Zoom Account - Please follow steps below to remediate violation for : End-to-end (E2EE) encryption for meetings, Please follow steps below to remediate violation for : Lock: End-to-end (E2EE) encryption for meetings",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/restricted-or-confidential-data-going-to-or-from-the-app-is-encrypted-to-prevent-data-leakage",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

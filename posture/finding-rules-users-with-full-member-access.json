@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MURAL_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the user to view/manage the Full member license permission in the workspace. Recommended Value: At most [ 5 ]",
+  "finding_id": "160002757",
+  "finding_type": "Users with Full Member Access is not configured",
+  "generates_finding": false,
+  "name": "Users with Full Member Access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-with-full-member-access",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application Click on 'Profile Icon' from the top right corner Click on the 'Manage company' menu Click on 'Members' Check 'Number of Admins' as per suggested value",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-with-full-member-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to hide webinar description for the webinars which have already been scheduled. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002453",
+  "finding_type": "Hide webinar description for the webinars which have already been scheduled is not configured",
+  "generates_finding": false,
+  "name": "Hide webinar description for the webinars which have already been scheduled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hide-webinar-description-for-the-webinars-which-have-already-been-scheduled",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings > Webinar tab. Under \"Schedule Webinar,\" find the setting \"Hide webinar description\". Toggle \"Hide webinar description\"",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hide-webinar-description-for-the-webinars-which-have-already-been-scheduled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

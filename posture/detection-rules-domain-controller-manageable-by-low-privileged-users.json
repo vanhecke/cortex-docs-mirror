@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers with dangerous permissions granted to non-privileged identities. Only legitimate administrative accounts should be able to manage Domain Controllers.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain Controller manageable by low-privileged users",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-manageable-by-low-privileged-users",
+  "platform_module": "ITDR",
+  "remediation": "Remove the dangerous permissions from non-privileged identities on the Domain Controller object. Use Active Directory Users and Computers or PowerShell to review and remove the risky ACEs. Only Domain Admins and Enterprise Admins should have management access to Domain Controllers.",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-manageable-by-low-privileged-users",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

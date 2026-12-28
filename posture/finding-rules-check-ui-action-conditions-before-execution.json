@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Checks conditions on UI actions before execution, adding an extra layer of validation on table UI actions before a form renders in the browser. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001730",
+  "finding_type": "Check UI Action Conditions Before Execution is not configured",
+  "generates_finding": false,
+  "name": "Check UI Action Conditions Before Execution",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/check-ui-action-conditions-before-execution",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to 'System Security' from the home page, then click 'High Security Properties' Select the suggested value from the 'Check conditions on UI actions before execution, normally the conditions are only checked during form rendering' check box. Click the 'Save' button at the bottom of the section.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/check-ui-action-conditions-before-execution",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

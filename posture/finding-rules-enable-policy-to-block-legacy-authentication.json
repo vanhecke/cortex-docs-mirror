@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Today most compromising sign-in attempts come from legacy authentication. Older office clients such as Office 2010 don’t support modern authentication and use legacy protocols such as IMAP SMTP and POP3. Legacy authentication does not support multi-factor authentication (MFA). Even if an MFA policy is configured in your environment, bad actors can bypass these enforcements through legacy protocols. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000256",
+  "finding_type": "Policy to block legacy authentication is not enabled",
+  "generates_finding": false,
+  "name": "Enable policy to block legacy authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-policy-to-block-legacy-authentication",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Click the link above to reach the Microsoft Secure Score page. Select the Improvement action “Enable policy to block legacy authentication”. Click on the tab titled “Implementation” for remediation instructions.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-policy-to-block-legacy-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

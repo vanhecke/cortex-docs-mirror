@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_AGENTFORCE_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified an agent that is operating without any guardrail configuration. Guardrails define safety boundaries and behavioral constraints for AI agents; without them, agents may produce harmful, biased, or policy-violating outputs, and are more susceptible to prompt injection and misuse.",
+  "finding_id": "180000009",
+  "finding_type": "No system instructions configured",
+  "generates_finding": false,
+  "name": "Salesforce Agentforce Agent without Guardrail",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/salesforce-agentforce-agent-without-guardrail-salesforce-agentforce-agent-d2f5c8b3",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/salesforce-agentforce-agent-without-guardrail-salesforce-agentforce-agent-d2f5c8b3",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

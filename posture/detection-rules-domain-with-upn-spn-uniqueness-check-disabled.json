@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_DOMAIN"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory domains where UPN and SPN uniqueness checks are disabled. This vulnerability allows attackers to create duplicate identifiers, potentially leading to identity spoofing or service hijacking.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain with UPN/SPN uniqueness check disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-with-upn-spn-uniqueness-check-disabled",
+  "platform_module": "ITDR",
+  "remediation": "Enable UPN/SPN uniqueness enforcement by setting the 21st character of the dsHeuristics attribute to '0'. Use ADSIEdit or PowerShell to modify the dsHeuristics attribute on the CN=Directory Service,CN=Windows NT,CN=Services,CN=Configuration partition. This ensures that duplicate UPNs and SPNs cannot be created in the forest.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-with-upn-spn-uniqueness-check-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

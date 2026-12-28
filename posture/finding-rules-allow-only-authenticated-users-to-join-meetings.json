@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "RINGCENTRAL_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows only authenticated users to join meetings so that the data and information are secured. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002783",
+  "finding_type": "Allow only authenticated users to join meetings is not enabled",
+  "generates_finding": false,
+  "name": "Allow only authenticated users to join meetings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-only-authenticated-users-to-join-meetings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Meetings' in the menu bar. Click on 'Meeting Settings'. Navigate to the 'Security' section. Toggle the 'Allow only authenticated users to join meetings' to the suggested value. Select the required option from dropdown.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-only-authenticated-users-to-join-meetings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

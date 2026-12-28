@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_WORKDRIVE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows setting the default expiration period when creating external share links and download links. Recommended Value: Should be equal to [ 7 days ]",
+  "finding_id": "160002966",
+  "finding_type": "Default expiration period for external shared links is not set",
+  "generates_finding": false,
+  "name": "Set a default expiration period for external shared links",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-a-default-expiration-period-for-external-shared-links",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right corner. Click on Admin Console. Click on 'Settings' from the left panel. Click on the 'Sharing' option. Navigate to the 'Set a default expiration period for external share links' section. Enable the toggle button for 'Set a default expiration period for external share links'. Select the suggested value for the 'Set expiration after' dropdown list.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-a-default-expiration-period-for-external-shared-links",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

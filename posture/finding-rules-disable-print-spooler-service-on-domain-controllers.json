@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Disable Print spooler service on domain controllers, Enhances security by disabling the Print spooler service, a common attack vector, on domain controllers. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000305",
+  "finding_type": "Print spooler service on domain controllers is not disabled",
+  "generates_finding": false,
+  "name": "Disable Print spooler service on domain controllers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-print-spooler-service-on-domain-controllers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Review this security control list of exposed entities to discover which of your domain controllers has the Print spooler service enabled. Take appropriate action on the at-risk domain controllers and actively remove the Print spooler service either manually, through group policy or other types of remote commands. Make sure to investigate your Print spooler settings, configurations and dependencies before disabling this service and preventing active printing workflows. To achieve a full score, you must remediate all exposed entities.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-print-spooler-service-on-domain-controllers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

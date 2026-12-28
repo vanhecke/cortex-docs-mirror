@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Controls if external users can submit support tickets or only authenticated users. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002255",
+  "finding_type": "Anybody Can Submit Tickets is not configured",
+  "generates_finding": false,
+  "name": "Anybody Can Submit Tickets",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anybody-can-submit-tickets",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in as admin. Open Admin Center → People → Configuration → Settings. Locate 'Anybody can submit tickets'. Disable to restrict submission to authenticated users. Save changes.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anybody-can-submit-tickets",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

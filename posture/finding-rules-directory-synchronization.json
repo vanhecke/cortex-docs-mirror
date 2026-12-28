@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WEBEX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting automatically adds new users from the organization directory when synchronized. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002140",
+  "finding_type": "Directory Synchronization is not configured",
+  "generates_finding": false,
+  "name": "Directory Synchronization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/directory-synchronization",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to the 'Management' section from the left panel. Click on the 'Organization Settings'. Navigate to the 'Directory Synchronization' section. Select the suggested value for 'Directory Synchronization.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/directory-synchronization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

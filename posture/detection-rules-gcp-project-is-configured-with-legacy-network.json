@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "GOOGLE_VPC_NETWORK"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "Legacy network configurations in GCP projects pose a significant security risk. Using legacy networks limits scalability and increases the attack surface due to a single point of failure and inability to implement subnetworks for improved network segmentation. Legacy networks in GCP lack the granular control offered by modern VPC networks. A single gateway IP and shared IPv4 prefix increase the risk of network exhaustion and denial-of-service attacks. Untrusted IPs accessing the single gateway could compromise the entire network. This lack of segmentation also hinders effective defense against lateral movement by attackers. Exploiting this misconfiguration could lead to complete network disruption or compromise of all resources within the legacy network. The single point of failure presented by the legacy network's single gateway significantly increases the impact of an attack, leading to extensive downtime and data breaches. Implementing modern VPC networks with subnets is crucial for enhanced security and resilience. To remediate, migrate all projects from legacy networks to Virtual Private Cloud (VPC) networks. Create multiple subnetworks within the VPC network, applying appropriate firewall rules to segment traffic and control access. Regularly review network configurations and ensure all network resources are appropriately secured and segmented. Implement monitoring to detect unusual network activity.",
+  "finding_id": "60000166",
+  "finding_type": "GCP project is configured with legacy network",
+  "generates_finding": true,
+  "name": "GCP project is configured with legacy network",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-project-is-configured-with-legacy-network",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Google VPC Network - Manual remediation steps: For each Google Cloud Platform project, Follow the documentation and delete the reported network which is in the legacy mode: https://cloud.google.com/vpc/docs/using-legacy",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-project-is-configured-with-legacy-network",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "asset_types": [
+    "AWS_IAM_USER",
+    "AZURE_ACTIVE_DIRECTORY_USER",
+    "GOOGLE_DOMAIN_USERS",
+    "OCI_IAM_USER"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1078.004 (T1078.004)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP",
+    "OCI"
+  ],
+  "description": "Identifies users which are granted administrative permissions and have not used them in the past 90 days or more. Sensitive accounts such as those with administrative permissions are considered high value to attackers and tend to be targeted. As such, the number of such accounts should be reduced to the bare minimum, based on usage requirements.",
+  "finding_id": "40005052",
+  "finding_type": "Users with unused administrative permissions found",
+  "generates_finding": true,
+  "name": "Users with Unused Administrative Permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/users-with-unused-administrative-permissions",
+  "platform_module": "CIEM",
+  "remediation": "GCP: Google Domain Users - Remove unused Administrative permissions from the user AWS: AWS IAM User - Remove unused Administrative permissions from the user AZURE: Azure Active Directory User - Remove unused Administrative permissions from the user OCI: OCI IAM User - Remove unused Administrative permissions from the user",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/users-with-unused-administrative-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

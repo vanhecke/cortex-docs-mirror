@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers where LDAPS channel binding is not enforced. This leaves the server vulnerable to LDAP relay attacks.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain Controller doesn't require LDAPS channel binding",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-doesn-t-require-ldaps-channel-binding",
+  "platform_module": "ITDR",
+  "remediation": "Enable LDAPS channel binding on the Domain Controller by setting the 'LdapEnforceChannelBinding' registry value to 2 (Always) under HKLM\\SYSTEM\\CurrentControlSet\\Services\\NTDS\\Parameters. Ensure all clients support channel binding tokens before enforcing. Test in audit mode (value 1) first to identify incompatible clients.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-doesn-t-require-ldaps-channel-binding",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

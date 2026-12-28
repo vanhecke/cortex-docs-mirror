@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Tme frame in minutes. If the user exceeds the allowed number of login attempts during this time frame, the account is locked. Recommended Value: At most [ 90 ]",
+  "finding_id": "160002982",
+  "finding_type": "Login Attempts - Within Minutes is not configured",
+  "generates_finding": false,
+  "name": "Login Attempts - Within Minutes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/login-attempts-within-minutes",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Automox' application Click on three dots menu on the top right corner Click on 'Security' Navigate to 'Login Attempts' and click on Update button Select recommended option for setting for 'Login Attempts - Within Minutes'",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/login-attempts-within-minutes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

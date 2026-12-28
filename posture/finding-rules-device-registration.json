@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Requires devices to be registered before accessing protected apps. Helps administrators track and control endpoint access. Often used alongside Trusted Endpoints. Enhances device management. Recommended Value: Should be equal to [ Block devices presenting currently registered device identifiers ]",
+  "finding_id": "160000818",
+  "finding_type": "Device registration is not enabled",
+  "generates_finding": false,
+  "name": "Device registration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/device-registration",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. Navigate to Duo Desktop & device health. Navigate to Device Registration section. Enable Require devices to be registered using Duo Desktop, and then enable Block devices presenting already registered device identifiers.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/device-registration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

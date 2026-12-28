@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "GOOGLE_ANALYTICS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The Google Analytics Data Retention controls give you the ability to set the amount of time before user-level data stored by Google Analytics is automatically deleted from Analytics servers. Recommended Value: Should be equal to [ 14 months ]",
+  "finding_id": "160001200",
+  "finding_type": "User data retention is not configured",
+  "generates_finding": false,
+  "name": "User data retention",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-data-retention",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' from the bottom left. Select the Account from the 'All Accounts' dropdown. Select the property from the 'Property' dropdown. Click on 'Data collection and modification' from the 'Property settings'. Click on 'Data retention'. Select 'User data retention' dropdown as per the recommended option. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-data-retention",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_DOMAIN"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies domains with only one domain controller. Single points of failure increase risk of downtime or compromise.",
+  "finding_id": "90000037",
+  "finding_type": "Domain with a single domain controller",
+  "generates_finding": false,
+  "name": "Domain with a single domain controller",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/domain-with-a-single-domain-controller",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/domain-with-a-single-domain-controller",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

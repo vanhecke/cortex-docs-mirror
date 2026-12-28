@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Start meetings with the participant video on. Participants can change this setting during the meeting. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002441",
+  "finding_type": "Start meetings with the participant video on is not configured",
+  "generates_finding": false,
+  "name": "Start meetings with the participant video on",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/start-meetings-with-the-participant-video-on",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management, then Account Settings. Under \"Schedule Meeting\", find \"Participants video\". Toggle \"Participants video\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/start-meetings-with-the-participant-video-on",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

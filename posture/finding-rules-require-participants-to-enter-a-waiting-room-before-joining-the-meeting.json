@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "RINGCENTRAL_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting only allows participants to enter a waiting room before joining the meeting. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002784",
+  "finding_type": "Participants to enter a waiting room before joining the meeting is not required",
+  "generates_finding": false,
+  "name": "Require participants to enter a waiting room before joining the meeting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-participants-to-enter-a-waiting-room-before-joining-the-meeting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Meetings' in the menu bar. Click on 'Meeting Settings'. Navigate to the 'Security' section. Toggle the 'Require participants to enter a waiting room before joining the meeting' to the suggested value. Select the required option from dropdown.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-participants-to-enter-a-waiting-room-before-joining-the-meeting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DOCUSIGN_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting adjusts the number of times recipients have to authenticate. This setting applies to Phone Authentication, SMS Authentication, Knowledge-Based ID, and Access Code checks. Recommended Value: Should be equal to [ Every time a recipient accesses an envelope ]",
+  "finding_id": "160000885",
+  "finding_type": "Recipient authentication is not enforced",
+  "generates_finding": false,
+  "name": "Recipient Authentication Triggers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/recipient-authentication-triggers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Settings' from the top menu. Click on 'Security Settings' from the left side panel. Select the suggested value for 'Recipient Authentication Triggers' under 'Authentication Settings'. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/recipient-authentication-triggers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

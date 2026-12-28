@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If set to true, account owners and admins on paid accounts can select data center regions to use for hosting their real-time meeting and webinar traffic. These regions can be provided in the data_center_regions field. If set to false, the regions cannot be customized and the default regions will be used. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002375",
+  "finding_type": "Select data center regions to use for hosting their real-time meeting and webinar traffic. is not configured",
+  "generates_finding": false,
+  "name": "Select data center regions to use for hosting their real-time meeting and webinar traffic.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/select-data-center-regions-to-use-for-hosting-their-real-time-meeting-and-webinar-traffic",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to the Zoom web portal (zoom.us) as an admin with privileges to edit account settings. Go to Account Management > Account Settings. Click the General tab. Under the \"Data & Storage\" section, find the setting \"Customize data centers for meeting/webinar/whiteboard/note/docs data\". Toggle the Setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/select-data-center-regions-to-use-for-hosting-their-real-time-meeting-and-webinar-traffic",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

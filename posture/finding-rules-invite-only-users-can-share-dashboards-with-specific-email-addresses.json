@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users can share dashboards with specific email addresses. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000243",
+  "finding_type": "Invite-only Users can share dashboards with specific email addresses is not configured",
+  "generates_finding": false,
+  "name": "Invite-only Users can share dashboards with specific email addresses",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/invite-only-users-can-share-dashboards-with-specific-email-addresses",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Organization settings. Click on Public Sharing. In the Settings Tab > Shared Dashboards > Enable. You will see a dropdown, toggle Invite-Only to enable.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/invite-only-users-can-share-dashboards-with-specific-email-addresses",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

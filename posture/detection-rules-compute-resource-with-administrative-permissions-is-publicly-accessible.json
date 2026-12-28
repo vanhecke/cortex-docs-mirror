@@ -1,0 +1,41 @@
+{
+  "asset_types": [
+    "AZURE_APP_SERVICE",
+    "AZURE_VIRTUAL_MACHINE",
+    "EC2_INSTANCE",
+    "GOOGLE_CLOUD_FUNCTION",
+    "GOOGLE_CLOUD_RUN_SERVICE",
+    "GOOGLE_COMPUTE_ENGINE_VM_INSTANCE",
+    "LAMBDA_FUNCTION"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1190 (T1190)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP"
+  ],
+  "description": "Identifies compute resources which are granted administrative permissions and publicly accessible. This could allow an initial access vector to potential adversaries with administrative access to the environment, enhancing the blast radius.",
+  "finding_id": "40005501",
+  "finding_type": "Compute resource with administrative permissions is publicly accessible found",
+  "generates_finding": true,
+  "name": "Compute Resource with Administrative Permissions is Publicly Accessible",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/compute-resource-with-administrative-permissions-is-publicly-accessible",
+  "platform_module": "CIEM",
+  "remediation": "GCP: Google Compute Engine VM Instance - Modify associated service account permissions, Detach service account from compute resource Google Cloud Function - Change the Service Account associated with the Cloud Function, Modify associated service account permissions Google Cloud Run Service - Modify associated service account permissions, Modify the Service Account associated with the Cloud Run service AWS: EC2 Instance - Modify associated IAM role permissions, Detach IAM role from the EC2 instance Lambda Function - Modify IAM role associated with Lambda Function, Change the Lambda function execution role AZURE: Azure Virtual Machine - Detach associated User Assigned Identities from the virtual machine, Disable System Assigned Managed Identities for the virtual machine Azure App Service - Disable System Assigned Managed Identities for the application, Detach associated User Assigned Identities from the app service",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/compute-resource-with-administrative-permissions-is-publicly-accessible",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

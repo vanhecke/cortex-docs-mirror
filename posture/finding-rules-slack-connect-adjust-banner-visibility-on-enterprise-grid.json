@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Org Owners and Org Admins can adjust the banner to be more visible to help their members distinguish between internal conversations and conversations with external people. Recommended Value: Should be equal to [ High ]",
+  "finding_id": "160001971",
+  "finding_type": "Adjust banner visibility on Enterprise Grid is not configured",
+  "generates_finding": false,
+  "name": "Slack Connect: Adjust banner visibility on Enterprise Grid",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/slack-connect-adjust-banner-visibility-on-enterprise-grid",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Click your organization name in the sidebar. Hover over Tools & settings, then click Organization settings. Click Slack Connect in the sidebar, then select Settings. Next to \"Visibility of external organizations in conversations\", select Edit. Choose a visibility option, then click Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/slack-connect-adjust-banner-visibility-on-enterprise-grid",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

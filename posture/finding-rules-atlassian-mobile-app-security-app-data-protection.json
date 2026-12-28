@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Implement data protection measures within Atlassian mobile apps to safeguard sensitive information. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000347",
+  "finding_type": "Atlassian mobile app security - App data protection is not enabled",
+  "generates_finding": false,
+  "name": "Atlassian mobile app security - App data protection",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/atlassian-mobile-app-security-app-data-protection",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To set this policy: Go to Security and Mobile app policy in the Atlassian admin dashboard. Click on \"Create mobile app policy\" or \"edit\" (in case a policy already exists). Mark all the three options: Disable sharing, saving or backing up content from the mobile app. Disable screenshots and screen recording of the mobile app. Disable cutting or copying content from the mobile app. Note that all the three options must be checked in order to comply.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/atlassian-mobile-app-security-app-data-protection",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

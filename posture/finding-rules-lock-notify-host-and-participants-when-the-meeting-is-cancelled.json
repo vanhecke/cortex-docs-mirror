@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Notify host and participants when the meeting is cancelled. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002474",
+  "finding_type": "Notify host and participants when the meeting is cancelled is not configured",
+  "generates_finding": false,
+  "name": "Lock: Notify host and participants when the meeting is cancelled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-notify-host-and-participants-when-the-meeting-is-cancelled",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings > Meeting tab. Under \"Email Notification,\" find \"When a meeting is cancelled.\" Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-notify-host-and-participants-when-the-meeting-is-cancelled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

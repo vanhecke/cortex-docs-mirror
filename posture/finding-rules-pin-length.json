@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When On, if organizers can't join their meeting using the Teams app, the PIN they use to start their meeting is five numbers long. Recommended Value: Should be equal to [ 6 ]",
+  "finding_id": "160001501",
+  "finding_type": "PIN length is not configured",
+  "generates_finding": false,
+  "name": "PIN length",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/pin-length",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Meetings\" tab in the left panel by clicking on it. Click and navigate to \"Conference bridges\". Click on \"Bridge settings\". Use the dropdown \"PIN length\" to select the recommended value. Click on \"Apply\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/pin-length",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

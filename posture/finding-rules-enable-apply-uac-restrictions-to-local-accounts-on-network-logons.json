@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable 'Apply UAC restrictions to local accounts on network logons' to increase security by applying User Account Control (UAC) restrictions to local accounts during network logins. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000577",
+  "finding_type": "Apply UAC restrictions to local accounts on network logons is not enabled",
+  "generates_finding": false,
+  "name": "Enable 'Apply UAC restrictions to local accounts on network logons'",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-apply-uac-restrictions-to-local-accounts-on-network-logons",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-apply-uac-restrictions-to-local-accounts-on-network-logons",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

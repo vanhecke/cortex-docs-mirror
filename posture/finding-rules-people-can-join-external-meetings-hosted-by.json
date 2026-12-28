@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting controls which types of external Microsoft Teams meetings users in your org can join. Recommended Value: Should be equal to [ Disabled ]",
+  "finding_id": "160001574",
+  "finding_type": "People can join external meetings hosted by is not configured",
+  "generates_finding": false,
+  "name": "People can join external meetings hosted by",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/people-can-join-external-meetings-hosted-by",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Meetings\" tab in the left panel by clicking on it. Click and navigate to \"Meeting policies\". Click on \"Global (Org-wide default)\" policy. Scroll to \"Meeting join & lobby\" section and click to expand. Use the dropdown \"People can join external meetings hosted by\" to select the recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/people-can-join-external-meetings-hosted-by",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

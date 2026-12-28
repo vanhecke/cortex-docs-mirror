@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure Microsoft Defender SmartScreen in Microsoft Edge to block or warn for site and download checking, enhancing browsing security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000502",
+  "finding_type": "Microsoft Defender SmartScreen Microsoft Edge site and download checking to block or warn is not set",
+  "generates_finding": false,
+  "name": "Set Microsoft Defender SmartScreen Microsoft Edge site and download checking to block or warn",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-microsoft-defender-smartscreen-microsoft-edge-site-and-download-checking-to-block-or-warn",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-microsoft-defender-smartscreen-microsoft-edge-site-and-download-checking-to-block-or-warn",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

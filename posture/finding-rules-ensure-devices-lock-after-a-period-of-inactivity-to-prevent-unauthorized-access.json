@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure devices to lock automatically after a period of inactivity, preventing unauthorized access. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000331",
+  "finding_type": "Devices lock after a period of inactivity to prevent unauthorized access is not ensured",
+  "generates_finding": false,
+  "name": "Ensure devices lock after a period of inactivity to prevent unauthorized access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-devices-lock-after-a-period-of-inactivity-to-prevent-unauthorized-access",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To set mobile device management profiles, use the Microsoft Intune admin center: Select Devices, then under Policy select Configuration profiles If there are no policies, select Create Profile. Set a Name for the policy, choose the appropriate Platform and select Device restrictions. In the Password section, ensure that - For iOS/Mac devices - Maximum minutes after screen lock before password is required is set to Immediately. For all other types of devices Maximum minutes of inactivity until screen lock is set to 5 In case there are existing policies - Per each policy, in the Password section, ensure that - For iOS/Mac devices - Maximum minutes after screen lock before password is required is set to Immediately. For all other types of devices Maximum minutes of inactivity until screen lock is set to 5",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-devices-lock-after-a-period-of-inactivity-to-prevent-unauthorized-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

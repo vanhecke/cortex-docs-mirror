@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_OUTLOOK_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting specifies the length of time that the mobile phone can be inactive before the password is required to reactivate it. Recommended Value: At most [ 30 ]",
+  "finding_id": "160001390",
+  "finding_type": "Sign-in after the device has been inactive for (minutes) is not required",
+  "generates_finding": false,
+  "name": "Require sign-in after the device has been inactive for (minutes)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-sign-in-after-the-device-has-been-inactive-for-minutes",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to 'Exchange admin center'. From the left panel, under 'Mobile', select 'Mobile device mailbox policy'. Click on the policy name from the list of policies. On the 'Edit mobile device mailbox policy' panel, under the 'Security' select suggested value for 'Require sign-in after the device has been inactive for (minutes)'. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-sign-in-after-the-device-has-been-inactive-for-minutes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Edit misconfigured enrollment agent certificate template (ESC3) to ensure proper configuration and prevent unauthorized delegation of certificate enrollment rights. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000292",
+  "finding_type": "Edit misconfigured enrollment agent certificate template (ESC3) is not restricted",
+  "generates_finding": false,
+  "name": "Edit misconfigured enrollment agent certificate template (ESC3)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-misconfigured-enrollment-agent-certificate-template-esc3",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Identify the vulnerable certificate template. Perform at least one of the following possible remediations: Remove enrollment agent EKU. Remove overly permissive enrollment permissions, which allows any user to enroll certificate based on that certificate template. Enable “CA certificate manager approval” requirement.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-misconfigured-enrollment-agent-certificate-template-esc3",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

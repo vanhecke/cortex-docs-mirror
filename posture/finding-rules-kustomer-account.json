@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "KUSTOMER_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This option forces users to log in using a Kustomer account. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002723",
+  "finding_type": "Kustomer Account is not enforced",
+  "generates_finding": false,
+  "name": "Kustomer Account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/kustomer-account",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' icon from the left panel. Navigate to 'Authentication' under 'SECURITY' in the extended left panel. Toggle the suggested value for 'Kustomer'. Click on the 'Save Changes' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/kustomer-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

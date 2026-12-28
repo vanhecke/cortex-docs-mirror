@@ -1,0 +1,40 @@
+{
+  "asset_types": [
+    "ANTHROPIC_AGENT",
+    "ATLASSIAN_ROVO_AGENT",
+    "BOX_AGENT",
+    "CHATGPT_AGENT",
+    "GEMINI_ENTERPRISE_AGENT",
+    "GLEAN_AGENT",
+    "MICROSOFT_AGENT365_AGENT",
+    "MS_COPILOT_STUDIO_AGENT",
+    "SALESFORCE_AGENTFORCE_AGENT",
+    "SERVICENOW_AI_STUDIO_AGENT"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "POSTURE",
+  "cloud_providers": [],
+  "description": "Identifies agents that are operating without any guardrail configuration. Guardrails are platform-specific safety mechanisms — such as system instructions, topic restrictions, content filters, or role definitions — that constrain agent behavior. Without guardrails, agents may produce harmful, biased, or policy-violating outputs and are more susceptible to prompt injection and misuse.",
+  "finding_id": "180000009",
+  "finding_type": "",
+  "generates_finding": true,
+  "name": "Agent without Guardrail",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-without-guardrail-307f267c-3a53-4ddd-8ca2-000000000005",
+  "platform_module": "SSPM",
+  "remediation": "Manual steps: Atlassian Rovo Agent - Configure guardrail instructions for the agent: Navigate to the Atlassian Rovo agents page. Select the agent {entity}. Open the agent's configuration and locate the Instructions or Description field. Add explicit behavioral boundaries, topic restrictions, and safety instructions to define the agent's guardrail. Save and publish the updated agent configuration. ServiceNow AI Studio Agent - Configure guardrail instructions for the agent: Navigate to the ServiceNow AI Studio page. Select the agent {entity}. Open the agent's configuration and locate the Role or System Prompt field. Add explicit behavioral boundaries, topic restrictions, and safety instructions to define the agent's guardrail. Save and publish the updated agent configuration. ChatGPT Agent - Configure guardrail instructions for the agent: Navigate to the ChatGPT GPTs / agents page. Select the agent {entity} and click Edit. In the Instructions field, add explicit behavioral boundaries, topic restrictions, and safety rules to define the agent's guardrail. Optionally enable Content Moderation settings if available for the agent. Save and publish the updated agent configuration. Box Agent - Configure guardrail instructions for the agent: Navigate to the Box AI Studio page. Select the agent {entity}. Open the agent's configuration and locate the System Prompt or Instructions field. Add explicit behavioral boundaries, topic restrictions, and safety instructions to define the agent's guardrail. Save and publish the updated agent configuration. Microsoft Copilot Studio Agent - Configure guardrail instructions for the agent: Navigate to the Microsoft Copilot Studio page. Select the agent {entity}. Open the agent's Settings and locate the Instructions field under the Generative AI section. Add explicit behavioral boundaries, topic restrictions, and safety instructions to define the agent's guardrail. Click Save to apply the changes. Gemini Enterprise Agent - Configure guardrail instructions for the agent: Navigate to the Gemini Enterprise agents page. Select the agent {entity}. Open the agent's configuration and locate the System Instructions or Persona field. Add explicit behavioral boundaries, topic restrictions, and safety instructions to define the agent's guardrail. Save and publish the updated agent configuration. Microsoft Agent365 Agent - Configure guardrail instructions for the agent: Navigate to the Microsoft Agent 365 admin page. Select the agent {entity}. Open the agent's configuration and locate the Instructions or Description field. Add explicit behavioral boundaries, topic restrictions, and safety instructions to define the agent's guardrail. Save and publish the updated agent configuration. Anthropic Agent - Configure guardrail instructions for the agent: Navigate to the Anthropic Console agents page. Select the agent {entity}. Open the agent's configuration and locate the System Prompt field. Add explicit behavioral boundaries, topic restrictions, and safety instructions to define the agent's guardrail. Save and publish the updated agent configuration. Salesforce Agentforce Agent - Configure guardrail instructions for the agent: In Salesforce Setup, navigate to Einstein > Einstein Generative AI > Agentforce Studio > Agentforce Agents. Select the agent {entity}, click Open in Builder, and click Deactivate. Return to the Agentforce Agents list, reopen {entity}, click Edit, and locate the Description field. Add the description of your agent in detail. Save the changes and Activate the agent to publish the updated configuration. Glean Agent - Configure guardrail instructions for the agent: Navigate to the Glean admin console and open the Agents section. Select the agent {entity}. Open the agent's configuration and locate the Instructions or Description field. Add explicit behavioral boundaries, topic restrictions, and safety instructions to define the agent's guardrail. Save and publish the updated agent configuration.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-without-guardrail-307f267c-3a53-4ddd-8ca2-000000000005",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "the Notify sender when mass email completes option generates an automatic status email for each mass email sent. The subject line of the status email will include the name entered in the Mass Email Name field when the mass email was sent. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000181",
+  "finding_type": "Notify sender when mass email completes is not configured",
+  "generates_finding": false,
+  "name": "Notify sender when mass email completes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notify-sender-when-mass-email-completes",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: If you want to receive mass email status message, Go to Setup > Email Administration > Deliverability. Under mass email section, Enable Notify sender when mass email completes.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/notify-sender-when-mass-email-completes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

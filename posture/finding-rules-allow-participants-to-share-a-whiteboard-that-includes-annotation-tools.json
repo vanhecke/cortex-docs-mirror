@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow participants to share a whiteboard that includes annotation tools. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002418",
+  "finding_type": "Allow participants to share a whiteboard that includes annotation tools. is not configured",
+  "generates_finding": false,
+  "name": "Allow participants to share a whiteboard that includes annotation tools.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-participants-to-share-a-whiteboard-that-includes-annotation-tools",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management, then Account Settings. Under \"In Meeting (Basic)\", find the \"Whiteboard\" setting (it might be labeled \"Whiteboard (Classic)\" in some cases). Toggle the \"Whiteboard\" setting",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-participants-to-share-a-whiteboard-that-includes-annotation-tools",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

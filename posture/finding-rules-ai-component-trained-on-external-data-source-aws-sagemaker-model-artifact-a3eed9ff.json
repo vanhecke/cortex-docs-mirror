@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AMAZON_SAGEMAKER_MODEL_ARTIFACT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "This SageMaker model artifact was produced by a training job that used data stored outside the organization. Training on external data introduces supply chain risk due to limited visibility into how that data is controlled. External data may contain inaccuracies, malicious payloads, or poisoned samples, compromising the integrity and trustworthiness of the model's outputs.",
+  "finding_id": "110000013",
+  "finding_type": "AI component trained on external data source",
+  "generates_finding": false,
+  "name": "AI Component Trained on External Data Source",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-component-trained-on-external-data-source-aws-sagemaker-model-artifact-a3eed9ff",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-component-trained-on-external-data-source-aws-sagemaker-model-artifact-a3eed9ff",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

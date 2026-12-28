@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies privileged user accounts that are not members of the Protected Users group. The Protected Users group provides additional protections against credential theft, including preventing NTLM authentication, Kerberos delegation, and caching of plaintext credentials. Privileged accounts not in this group are more vulnerable to credential-based attacks.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Privileged user not in Protected Users group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privileged-user-not-in-protected-users-group",
+  "platform_module": "ITDR",
+  "remediation": "Add the privileged user account to the Protected Users group in Active Directory. Before adding, verify that the account does not rely on NTLM authentication, Kerberos delegation, or DES/RC4 encryption, as these are blocked for Protected Users group members. Test in a non-production environment first.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/privileged-user-not-in-protected-users-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

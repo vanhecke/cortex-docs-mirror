@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "FIGMA_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "plugins have access to information about members and files, organization admins can restrict access to them by requiring approval before they can be used. Recommended Value: Should be equal to [ Only admin-approved plugins ]",
+  "finding_id": "160002647",
+  "finding_type": "Plugin Approval is not required",
+  "generates_finding": false,
+  "name": "Plugin Approval",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/plugin-approval",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the left sidebar. Select the 'Settings' tab. Navigate to 'Resources' Click on 'Plugin Approval'. Change setting as per suggested value",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/plugin-approval",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "EBS_VOLUME",
+    "RDS_DATABASE_CLUSTER",
+    "RDS_DATABASE_INSTANCE",
+    "REDSHIFT_CLUSTER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "This data asset has not been backed up within the last 90 days.",
+  "finding_id": "80000028",
+  "finding_type": "Data asset with stale backup",
+  "generates_finding": false,
+  "name": "Data Asset with Stale Backup Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/data-asset-with-stale-backup-found",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/data-asset-with-stale-backup-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

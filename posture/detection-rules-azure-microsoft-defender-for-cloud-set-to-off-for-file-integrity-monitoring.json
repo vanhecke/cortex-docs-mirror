@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AZURE_SECURITY_CENTER_SETTINGS"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Microsoft Defender for Cloud's File Integrity Monitoring (FIM) being disabled presents a significant security risk. It allows attackers to stealthily modify critical system files without detection, potentially leading to data breaches or system compromise. File Integrity Monitoring, a feature within Azure Microsoft Defender for Cloud, continuously tracks changes to crucial system files on Virtual Machines. Disabling this setting prevents the system from detecting unauthorized alterations. This misconfiguration leaves the system vulnerable to attacks leveraging file manipulation, including malware installation or data exfiltration, as modifications go unnoticed. The impact of this misconfiguration is the inability to detect and respond to malicious file changes. This significantly increases the likelihood of successful attacks, potentially resulting in data loss, system downtime, and regulatory non-compliance. Enabling FIM provides early warning of suspicious activity, facilitating prompt remediation and minimizing the impact of successful attacks. To mitigate this risk, ensure File Integrity Monitoring is enabled for all relevant Virtual Machines within Azure Microsoft Defender for Cloud. Regularly review and update the FIM settings to maintain comprehensive protection against unauthorized file modifications.",
+  "finding_id": "60001473",
+  "finding_type": "Azure Microsoft Defender for Cloud set to Off for File Integrity Monitoring",
+  "generates_finding": true,
+  "name": "Azure Microsoft Defender for Cloud set to Off for File Integrity Monitoring",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-microsoft-defender-for-cloud-set-to-off-for-file-integrity-monitoring",
+  "platform_module": "CSPM",
+  "remediation": "Log in to the Azure portal Navigate to 'Microsoft Defender for Cloud' Under 'Management', select 'Environment Settings' Click on the subscription name Select the 'Defender plans' Click on 'Settings & monitoring' at the top In the table, find 'File Integrity Monitoring' and select 'On' under Plan Click 'Continue' in the top left Click 'Save'",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-microsoft-defender-for-cloud-set-to-off-for-file-integrity-monitoring",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

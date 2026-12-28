@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_CERTIFICATE"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [
+    "T1649 (T1649)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies certificates stored in Active Directory with a key size smaller than 2048 bits or using the deprecated DSA encryption algorithm. Weak certificates can be exploited by attackers to impersonate users or systems that rely on certificate authentication.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Weak certificate encryption",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/weak-certificate-encryption",
+  "platform_module": "ITDR",
+  "remediation": "Replace the certificate with one using a strong encryption algorithm (RSA or ECDSA) and a key size of at least 2048 bits for RSA or 256 bits for ECDSA. If the certificate uses DSA, reissue it with RSA or ECDSA. Remove the weak certificate from Active Directory after reissuing.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/weak-certificate-encryption",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

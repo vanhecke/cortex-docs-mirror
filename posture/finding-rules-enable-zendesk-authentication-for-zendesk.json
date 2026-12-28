@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable Zendesk authentication to manage access and security within the Zendesk platform. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000440",
+  "finding_type": "Zendesk authentication for Zendesk is not enabled",
+  "generates_finding": false,
+  "name": "Enable Zendesk authentication for Zendesk",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-zendesk-authentication-for-zendesk",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To enable Zendesk authentication Open Admin Center, click Account in the sidebar, then select Security > Team member authentication. Make sure Zendesk Authentication is selected. Set the password security level High. Click Save.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-zendesk-authentication-for-zendesk",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

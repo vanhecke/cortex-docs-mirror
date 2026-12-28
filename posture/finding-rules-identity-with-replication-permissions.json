@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AD_GENERIC_PRINCIPAL",
+    "AD_GROUP",
+    "AD_MACHINE_ACCOUNT",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies identities with DS-Replication-Get-Changes or DS-Replication-Get-Changes-All permissions on the domain, enabling DCSync attacks.",
+  "finding_id": "90000050",
+  "finding_type": "Identity with replication permissions",
+  "generates_finding": false,
+  "name": "Identity with replication permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-replication-permissions",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-replication-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

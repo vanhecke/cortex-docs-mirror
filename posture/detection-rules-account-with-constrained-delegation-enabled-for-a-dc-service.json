@@ -1,0 +1,36 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [
+    "T1187 (T1187)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies accounts that have constrained delegation configured to services running on Domain Controllers. Constrained delegation to DC services allows the account to authenticate to those services as any user not protected against delegation, which can lead to privilege escalation and full domain compromise.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Account with constrained delegation enabled for a DC service",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/account-with-constrained-delegation-enabled-for-a-dc-service",
+  "platform_module": "ITDR",
+  "remediation": "Remove the DC service SPNs from the account's msDS-AllowedToDelegateTo attribute. In Active Directory Users and Computers, open the account properties, go to the Delegation tab, and remove any entries referencing Domain Controller services. Constrained delegation to DC services should not be allowed as it can be exploited for privilege escalation and full domain compromise.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/account-with-constrained-delegation-enabled-for-a-dc-service",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

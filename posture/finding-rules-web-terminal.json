@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATABRICKS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Web terminal provides a convenient and highly interactive way to run shell commands in a command-line interface (CLI), including Databricks CLI commands, to take actions on Databricks objects programmatically. It's especially useful for advanced use cases, such as batch operations on multiple files, which existing user interfaces (UIs) might No fully support. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000878",
+  "finding_type": "Web Terminal is not configured",
+  "generates_finding": false,
+  "name": "Web Terminal",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/web-terminal",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Databricks Administration. In the sidebar, click on Settings. Click the Compute tab. Click the Web terminal toggle and off.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/web-terminal",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

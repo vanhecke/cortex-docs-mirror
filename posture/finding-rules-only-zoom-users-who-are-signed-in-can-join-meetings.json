@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Only Zoom users who are signed in can join meetings. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002437",
+  "finding_type": "Only Zoom users who are signed in can join meetings is not configured",
+  "generates_finding": false,
+  "name": "Only Zoom users who are signed in can join meetings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-zoom-users-who-are-signed-in-can-join-meetings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management, then Account Settings. Under \"Security\", find \"Only authenticated users can join meetings\". Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-zoom-users-who-are-signed-in-can-join-meetings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

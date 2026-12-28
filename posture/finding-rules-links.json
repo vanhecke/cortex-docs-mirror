@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Add links to provide quick access to key resources wherever this Team is shown. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160000230",
+  "finding_type": "Links is not configured",
+  "generates_finding": false,
+  "name": "Links",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/links",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: On the team directory page, go to Teams. Select your team. Click on Add Link.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/links",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

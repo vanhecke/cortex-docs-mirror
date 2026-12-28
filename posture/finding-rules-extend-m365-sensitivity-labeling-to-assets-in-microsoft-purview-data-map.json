@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Extend M365 sensitivity labeling to assets in Microsoft Purview data map to manage and protect sensitive information. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000477",
+  "finding_type": "Extend M365 sensitivity labeling to assets in Microsoft Purview data map is not enabled",
+  "generates_finding": false,
+  "name": "Extend M365 sensitivity labeling to assets in Microsoft Purview data map",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/extend-m365-sensitivity-labeling-to-assets-in-microsoft-purview-data-map",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In the Microsoft Purview compliance portal, navigate to the Information Protection page. If you've recently provisioned your subscription for Information Protection, it may take a few hours for the Information Protection page to display. In the Microsoft Purview data map area, turn on Extend labeling to assets and then select Yes in the confirmation dialog that appears.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/extend-m365-sensitivity-labeling-to-assets-in-microsoft-purview-data-map",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

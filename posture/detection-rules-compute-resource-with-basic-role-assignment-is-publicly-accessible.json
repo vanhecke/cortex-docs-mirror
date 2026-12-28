@@ -1,0 +1,38 @@
+{
+  "asset_types": [
+    "AZURE_APP_SERVICE",
+    "AZURE_VIRTUAL_MACHINE",
+    "GOOGLE_CLOUD_FUNCTION",
+    "GOOGLE_CLOUD_RUN_SERVICE",
+    "GOOGLE_COMPUTE_ENGINE_VM_INSTANCE"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1190 (T1190)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AZURE",
+    "GCP"
+  ],
+  "description": "Identifies compute resources which are assigned a basic role and publicly accessible. This could allow an initial access vector to potential adversaries with substantial impact due to the broad permissions generally granted by basic roles.",
+  "finding_id": "40005514",
+  "finding_type": "Compute resource with basic role assignment is publicly accessible found",
+  "generates_finding": true,
+  "name": "Compute Resource with Basic Role Assignment is Publicly Accessible",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/compute-resource-with-basic-role-assignment-is-publicly-accessible",
+  "platform_module": "CIEM",
+  "remediation": "GCP: Google Compute Engine VM Instance - Modify associated service account permissions, Detach service account from compute resource, Remove the public access rules from the VM Google Cloud Function - Change the Service Account associated with the Cloud Function, Modify associated service account permissions Google Cloud Run Service - Modify associated service account permissions, Modify the Service Account associated with the Cloud Run service AZURE: Azure Virtual Machine - Detach associated User Assigned Identities from the virtual machine, Disable System Assigned Managed Identities for the virtual machine Azure App Service - Disable System Assigned Managed Identities for the application, Detach associated User Assigned Identities from the app service",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/compute-resource-with-basic-role-assignment-is-publicly-accessible",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

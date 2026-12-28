@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JUMPCLOUD_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Amount of time after which idle User Portal sessions expire. Minimum: 1 minute and Maximum: 90 days. Recommended Value: At most [ 30 ]",
+  "finding_id": "160002702",
+  "finding_type": "User Portal Session Duration In Minutes is not configured",
+  "generates_finding": false,
+  "name": "User Portal Session Duration In Minutes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-portal-session-duration-in-minutes",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to JumpCloud Admin Portal with valid Admin credentials. Click on the 'Settings' tab from the left navbar. Navigate to 'Organization Profile' tab. Navigate to the 'User Portal Settings' section. Navigate to the 'User Portal Session Duration' section. Update the 'Days' number input as the recommended value. Click 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-portal-session-duration-in-minutes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "FIGMA_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Setting help to set link expiry for public link sharing. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002640",
+  "finding_type": "Design file links to expire is not required",
+  "generates_finding": false,
+  "name": "Require design file links to expire",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-design-file-links-to-expire",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the left sidebar. Select the 'Settings' tab. Navigate to 'External access'. Click on 'Public sharing'. Enable Public link sharing Select setting ''Require design file links to expire' as per suggested value Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-design-file-links-to-expire",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

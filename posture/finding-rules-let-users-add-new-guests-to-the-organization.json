@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_OUTLOOK_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When this setting is selected, all users can add people outside the organization as guests, so they appear on the Guest users page. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001409",
+  "finding_type": "Let users add new guests to the organization is not configured",
+  "generates_finding": false,
+  "name": "Let users add new guests to the organization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/let-users-add-new-guests-to-the-organization",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Microsoft 365 admin center using this url - https://admin.microsoft.com/. Navigate to settings page from left panel. Click on 'org settings', Click on the 'Sharing' under the Security & privacy nav tab. Select suggested value 'Let users add new guests to the organization' Checkbox. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/let-users-add-new-guests-to-the-organization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

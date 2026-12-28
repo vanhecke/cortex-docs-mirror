@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure client-callable script includes as private in ServiceNow to restrict access and enhance security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000419",
+  "finding_type": "Client-callable script includes to private for ServiceNow is not set",
+  "generates_finding": false,
+  "name": "Set client-callable script includes to private for ServiceNow",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-client-callable-script-includes-to-private-for-servicenow",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Set the following property 'glide.script.ccsi.ispublic' as false. For setting ServiceNow properties, see Add system property documentation.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-client-callable-script-includes-to-private-for-servicenow",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

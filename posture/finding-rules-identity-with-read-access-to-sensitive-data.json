@@ -1,0 +1,29 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP"
+  ],
+  "description": "Identifies identities that hold read permissions on assets containing sensitive data. Read access allows identities to retrieve, collect, or exfiltrate sensitive information. Such access should be limited to the minimum required and regularly reviewed.",
+  "finding_id": "80000044",
+  "finding_type": "Identity has read access to sensitive data",
+  "generates_finding": false,
+  "name": "Identity with Read Access to Sensitive Data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-read-access-to-sensitive-data",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-read-access-to-sensitive-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

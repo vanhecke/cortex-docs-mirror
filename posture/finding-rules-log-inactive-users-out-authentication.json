@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHAREFILE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Inactive users can be signed out of the account after a chosen duration of inactivity. Recommended Value: Should be one of these values: [ 15 minutes ], [ 30 minutes ]",
+  "finding_id": "160002802",
+  "finding_type": "Log inactive users out authentication is not configured",
+  "generates_finding": false,
+  "name": "Log inactive users out authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/log-inactive-users-out-authentication",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the gear icon of 'Setting' from the left panel. Click on 'Admin Settings'. Click on the 'Security' option from the extended left panel. Click on 'Login & Security Policy'. Navigate to 'Authentication'. Select the suggested value from the 'Log inactive users out after' dropdown. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/log-inactive-users-out-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

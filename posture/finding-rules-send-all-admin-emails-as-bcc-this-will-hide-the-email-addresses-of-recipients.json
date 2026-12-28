@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Send all admin emails to be sent as BCC; this will hide the email addresses of recipients. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000086",
+  "finding_type": "Send all admin emails as BCC. This will hide the email addresses of recipients. is not configured",
+  "generates_finding": false,
+  "name": "Send all admin emails as BCC. This will hide the email addresses of recipients.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/send-all-admin-emails-as-bcc-this-will-hide-the-email-addresses-of-recipients",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Okta Admin Console using the Admin Account. Navigate to Settings > Account. In the Admin email notifications section, click on \"Edit\" and go to the Global notifications. Checkbox: Send all admin emails as BCC. This will hide the email addresses of the recipients. Click save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/send-all-admin-emails-as-bcc-this-will-hide-the-email-addresses-of-recipients",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

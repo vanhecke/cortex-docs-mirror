@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "ALIBABA_CLOUD_DISK"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "ALIBABA_CLOUD"
+  ],
+  "description": "Data disks on Alibaba Cloud configured with the 'release disk with instance' feature risk irreversible data loss due to accidental or malicious deletion. This misconfiguration allows for unintentional data removal, impacting business operations and potentially violating data regulations. The 'release disk with instance' feature on Alibaba Cloud data disks allows the disk to be deleted automatically when the associated instance is terminated. Disabling this feature prevents accidental data loss during instance decommissioning or attacks targeting instance termination. An attacker could exploit this setting to delete critical data, leading to significant service disruption and data breaches. The impact of this misconfiguration is irreversible data loss, potentially resulting in financial losses, reputational damage, and legal consequences. Maintaining data integrity is crucial for business continuity and compliance. Therefore, disabling the feature ensures that data disks remain intact even after instance termination, mitigating the risk of accidental or malicious data deletion. To remediate this misconfiguration, disable the 'release disk with instance' feature for all data disks. Regularly review and audit data disk configurations to ensure this setting remains disabled. Implement robust access controls and monitoring to detect and prevent unauthorized instance termination attempts.",
+  "finding_id": "60000329",
+  "finding_type": "Alibaba Cloud data disk is configured with release disk with instance feature",
+  "generates_finding": true,
+  "name": "Alibaba Cloud data disk is configured with release disk with instance feature",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/alibaba-cloud-data-disk-is-configured-with-release-disk-with-instance-feature",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Alibaba ECS Disk - Manual remediation steps: Log in to Alibaba Cloud Portal Go to Elastic Compute Service In the left-side navigation pane, click on 'Block Storage' which is under 'Storage & Snapshots' Select the reported data disk Select 'More Operations' and click on 'Edit Attributes' On 'Modify Disk Attributes' popup window, Uncheck 'Release Disk with Source Instance' checkbox Click on 'Confirm'",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/alibaba-cloud-data-disk-is-configured-with-release-disk-with-instance-feature",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "SAML-based single sign-on (SSO) gives members access to Slack through an identity provider (IDP) of the organization's choice. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001954",
+  "finding_type": "SAML Authentication is not configured",
+  "generates_finding": false,
+  "name": "SAML Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/saml-authentication-slack-organization-275224ee-227b-4817-a77a-23965bf1a5a5",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Manage Organization' in the top right corner. Click on 'Security' from the left panel and click on the 'SSO settings' option. Click on 'Add SSO' button at the top right corner. Enter all the mandatory details required for SAML authentication. Click on the 'Test Configuration' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/saml-authentication-slack-organization-275224ee-227b-4817-a77a-23965bf1a5a5",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

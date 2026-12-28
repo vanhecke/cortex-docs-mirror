@@ -1,0 +1,30 @@
+{
+  "asset_types": [
+    "GOOGLE_CLOUD_FUNCTION",
+    "GOOGLE_CLOUD_RUN_SERVICE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "This serverless function has an IAM policy and network configurations which allow Write Access by Everyone",
+  "finding_id": "40000052",
+  "finding_type": "Publicly writable GCP serverless function found",
+  "generates_finding": false,
+  "name": "Publicly writable GCP serverless function found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/publicly-writable-gcp-serverless-function-found",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/publicly-writable-gcp-serverless-function-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

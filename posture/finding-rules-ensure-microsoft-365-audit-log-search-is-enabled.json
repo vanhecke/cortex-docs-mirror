@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable Microsoft 365 audit log search to track and review user activities. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000478",
+  "finding_type": "Ensure Microsoft 365 audit log search is is not enabled",
+  "generates_finding": false,
+  "name": "Ensure Microsoft 365 audit log search is Enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-microsoft-365-audit-log-search-is-enabled",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To enable Microsoft 365 audit log search, use the Microsoft 365 Admin Center: Log in as an administrator Navigate to the Microsoft Purview compliance portal by going to https://compliance.office.com Under Solutions, select Audit. Click Start recording user and admin activity next to the information warning at the top. Click Yes on the dialog box to confirm. To enable Microsoft 365 audit log search via Exchange Online PowerShell: Connect to Exchange Online using Connect-ExchangeOnline Run the following PowerShell command: Set-AdminAuditLogConfig -UnifiedAuditLogIngestionEnabled $true",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-microsoft-365-audit-log-search-is-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

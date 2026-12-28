@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "ALIBABA_CLOUD_ECS_INSTANCE"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "ALIBABA_CLOUD"
+  ],
+  "description": "Disabling release protection on Alibaba Cloud Elastic Compute Service (ECS) instances allows accidental or malicious deletion of instances, leading to data loss and service disruption. The ECS instance release protection setting controls whether an instance can be manually deleted. Disabling this protection removes a crucial safeguard against accidental deletion or malicious attacks targeting instance removal. An attacker could delete critical instances, resulting in significant downtime and data loss. Compromised instances can lead to data breaches, service outages, and financial losses. Enabling release protection ensures that instances are not accidentally deleted, preventing potential service disruptions and data loss. This is a critical security measure for maintaining business continuity and protecting sensitive information. Implement release protection on all Pay-As-You-Go ECS instances. Regularly review instance configurations to ensure release protection remains enabled. Consider automating this process to prevent manual misconfiguration. Employ robust access controls to limit who can modify instance settings.",
+  "finding_id": "60000323",
+  "finding_type": "Alibaba Cloud ECS instance release protection is disabled",
+  "generates_finding": true,
+  "name": "Alibaba Cloud ECS instance release protection is disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/alibaba-cloud-ecs-instance-release-protection-is-disabled",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Alibaba ECS Instance - Manual remediation steps: Login to Alibaba Cloud Portal Go to Elastic Compute Service In the left-side navigation pane, click 'Instances' Select the reported ECS instance Go to 'All Actions' tab, click on 'Enable Release Protection' under 'Instance Attributes' Click on 'OK'",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/alibaba-cloud-ecs-instance-release-protection-is-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

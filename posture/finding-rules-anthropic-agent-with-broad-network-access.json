@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ANTHROPIC_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified an agent that is operating with broad outbound network access. Its execution environment applies no network restriction or allows top-level-domain wildcard hosts; without scoped hosts, a compromised or prompt-injected agent may reach arbitrary external endpoints and exfiltrate data.",
+  "finding_id": "180000015",
+  "finding_type": "Agent operating with broad-scope network access",
+  "generates_finding": false,
+  "name": "Anthropic Agent with Broad Network Access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anthropic-agent-with-broad-network-access",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anthropic-agent-with-broad-network-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

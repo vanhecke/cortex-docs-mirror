@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SAP_ARIBA_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "SAP Ariba can scan files uploaded using both the user interface and the SAP Ariba integration toolkit. Recommended Value: Should be equal to [ Yes ]",
+  "finding_id": "160001700",
+  "finding_type": "Anti-Virus Scanning is not configured",
+  "generates_finding": false,
+  "name": "Anti-Virus Scanning",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anti-virus-scanning",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into application using username and password. Click on Manage and then click on Core Administration option. Click Intelligent Configuration Manager Manage Configurations. Click on Continue to go to the Intelligent Configuration Manager workspace. Click on Buying and Invoicing tab. Click on Privacy Management tab. Select 'SAP-controlled Parameters' from type dropdown. Check the parameter status for 'Perform virus scan when upload file'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/anti-virus-scanning",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

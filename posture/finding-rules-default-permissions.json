@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users with the User Access Manage permission can always add members, remove members, and override this setting for any team. Users with the Teams Manage permission can always edit team details and override this setting for any team. Recommended Value: Should be equal to [ user_access_manage ]",
+  "finding_id": "160000233",
+  "finding_type": "Default Permissions is not configured",
+  "generates_finding": false,
+  "name": "Default Permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/default-permissions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: On the team directory page, click Teams Settings. Select one of the options under Default Permissions. Click save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/default-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

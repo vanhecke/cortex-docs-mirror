@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The maximum length of a voicemail. This length must be between 30 and 600 seconds. Recommended Value: Should be equal to [ 300 ]",
+  "finding_id": "160001503",
+  "finding_type": "Maximum voicemail recording length (seconds) is not required",
+  "generates_finding": false,
+  "name": "Maximum voicemail recording length (seconds)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/maximum-voicemail-recording-length-seconds",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Voice\" tab in the left panel by clicking on it. Click and navigate to \"Voicemail policies\". Click on \"Global (Org-wide default)\" policy. Use the slider \"Maximum voicemail recording length (seconds)\" to select the recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/maximum-voicemail-recording-length-seconds",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

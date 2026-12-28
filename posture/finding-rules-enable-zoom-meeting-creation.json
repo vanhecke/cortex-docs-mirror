@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enables toggles to create a Zoom meeting when an incident meets defined criteria and automatically bookmarks it in the channel. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000217",
+  "finding_type": "Zoom meeting creation is not enabled",
+  "generates_finding": false,
+  "name": "Enable Zoom meeting creation",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-zoom-meeting-creation",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to Incidents > Settings. Enable Zoom meeting creation if not enabled. Toggle to enable. Save.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-zoom-meeting-creation",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

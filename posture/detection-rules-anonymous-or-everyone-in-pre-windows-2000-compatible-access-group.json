@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_GROUP"
+  ],
+  "attack_tactics": [
+    "TA0007 (TA0007)",
+    "TA0043 (TA0043)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies when the Anonymous Logon or Everyone groups are members of the Pre-Windows 2000 Compatible Access group. This configuration allows anonymous access to Active Directory contents on domain controllers, enabling unauthenticated enumeration of users, groups, and other directory objects. This is a legacy compatibility mechanism that should be disabled in modern environments.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Anonymous or Everyone in Pre-Windows 2000 Compatible Access group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/anonymous-or-everyone-in-pre-windows-2000-compatible-access-group",
+  "platform_module": "ITDR",
+  "remediation": "Remove the Anonymous Logon and Everyone groups from the Pre-Windows 2000 Compatible Access group. Ensure that the Authenticated Users group remains as a member if needed for backward compatibility. After making changes, reboot each domain controller for the changes to take effect.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/anonymous-or-everyone-in-pre-windows-2000-compatible-access-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

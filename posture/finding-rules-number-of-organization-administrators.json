@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MULESOFT_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Total Numbetr of Organization's Administrators for this Organization. Recommended Value: At most [ 5 ]",
+  "finding_id": "160002756",
+  "finding_type": "Number Of Organization Administrators is not reviewed",
+  "generates_finding": false,
+  "name": "Number Of Organization Administrators",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-organization-administrators",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to Anypoint Platform using an account that has the Organization Administrator permission. In the navigation bar or the main Anypoint Platform page, click Access Management. In the Access Management navigation menu, click Users. Click the more actions menu (…​) in the user’s row, and select Manage User. Click on Permissions under Users section. Click on Add Permissions button. Inside Access Management, Checked Organization Administrator option. Click Next and Select Business Group Click on Add Permissions",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-organization-administrators",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE",
+    "DATADOG_TENANT",
+    "JAMF_PRO_INSTANCE",
+    "JUMPCLOUD_ORGANIZATION",
+    "MICROSOFT_365_TENANT",
+    "OKTA_INSTANCE",
+    "SALESFORCE_ORGANIZATION",
+    "SERVICENOW_INSTANCE",
+    "SLACK_ORGANIZATION",
+    "SNOWFLAKE_ACCOUNT",
+    "SUMOLOGIC_INSTANCE",
+    "WORKDAY_TENANT",
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Log all critical app and user activity, ensuring that all app users have unique logins for a better audit trail. Set alert thresholds so that your security teams can isolate and remediate security events quickly.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "All critical user and app activity is logged and alert thresholds are set for quick incident response",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/all-critical-user-and-app-activity-is-logged-and-alert-thresholds-are-set-for-quick-incident",
+  "platform_module": "SSPM",
+  "remediation": "Cisco Duo: Cisco Duo Instance - Please follow steps below to remediate violation for : Multi-factor Authentication Notification email DataDog: Datadog Tenant - Please follow steps below to remediate violation for : Audit Trail is enabled Jamf Pro: JamfPro Instance - Please follow steps below to remediate violation for : Log Computer Usage information at startup, Please follow steps below to remediate violation for : Create login events, Please follow steps below to remediate violation for : Log Computer Usage information at login JumpCloud: Jumpcloud Organization - Please follow steps below to remediate violation for : Insights: Directory Insights, Please follow steps below to remediate violation for : Insights: System Insights, Please follow steps below to remediate violation for : Insights: System Insights: MacOS, Please follow steps below to remediate violation for : Insights: System Insights: Windows, Please follow steps below to remediate violation for : Insights: System Insights: Linux Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Ensure mailbox auditing for all users is Enabled, Please follow steps below to remediate violation for : Create a custom activity policy to get alerts about suspicious usage patterns, Please follow steps below to remediate violation for : Deploy a log collector to discover shadow IT activity, Please follow steps below to remediate violation for : Create an OAuth app policy to notify you about new OAuth applications, Please follow steps below to remediate violation for : Send a notification on password change for admins, agents, and end users for Zendesk, Please follow steps below to remediate violation for : Ensure Microsoft 365 audit log search is Enabled Okta: Okta Instance - Please follow steps below to remediate violation for : Warning notification Salesforce: Salesforce Organization - Please follow steps below to remediate violation for : Maximum number of hours an app can be in progress ServiceNow: Servicenow Instance - Please follow steps below to remediate violation for : Log Session Audit Events, Please follow steps below to remediate violation for : Disable Logger for Low Privilege Users in Script Sandbox, Please follow steps below to remediate violation for : Enable Protected Tables Plugin, Please follow steps below to remediate violation for : Enable MID Audit Log Slack: Slack Organization - Please follow steps below to remediate violation for : Flagged content Snowflake: Snowflake Account - Please follow steps below to remediate violation for : Enable Unhandled Exceptions Reporting, Please follow steps below to remediate violation for : Enable UnRedacted Query Syntax Error, Please follow steps below to remediate violation for : Error On NonDeterministic Merge Sumologic: Sumologic Instance - Please follow steps below to remediate violation for : Enable Search Audit Record Workday: Workday Tenant - Please follow steps below to remediate violation for : User Activity Logging, Please follow steps below to remediate violation for : Enable Prism Dataset View History Zoom: Zoom Account - Please follow steps below to remediate violation for : Notify user when host licenses are running low",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/all-critical-user-and-app-activity-is-logged-and-alert-thresholds-are-set-for-quick-incident",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

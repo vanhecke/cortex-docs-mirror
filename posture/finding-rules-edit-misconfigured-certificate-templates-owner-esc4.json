@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Edit misconfigured certificate templates owner (ESC4) to ensure correct ownership and prevent unauthorized modification of certificate templates. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000293",
+  "finding_type": "Edit misconfigured certificate templates owner (ESC4) is not restricted",
+  "generates_finding": false,
+  "name": "Edit misconfigured certificate templates owner (ESC4)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-misconfigured-certificate-templates-owner-esc4",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Edit misconfigured certificate templates owner (ESC4)",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-misconfigured-certificate-templates-owner-esc4",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

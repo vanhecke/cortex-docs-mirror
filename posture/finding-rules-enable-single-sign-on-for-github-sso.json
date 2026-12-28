@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable Single Sign-On (SSO) for GitHub to streamline user access with a single set of credentials. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003061",
+  "finding_type": "SSO is not enforced",
+  "generates_finding": false,
+  "name": "Enable single sign on for Github (SSO)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-single-sign-on-for-github-sso",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: On GitHub Enterprise organization page- Go to Settings > Organization security Select Enable SAML authentication Fill the fields with the values found in the Admin Portal",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-single-sign-on-for-github-sso",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

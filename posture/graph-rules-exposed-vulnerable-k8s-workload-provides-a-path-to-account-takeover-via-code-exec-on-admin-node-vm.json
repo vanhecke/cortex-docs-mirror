@@ -1,0 +1,29 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP"
+  ],
+  "description": "An internet-exposed Kubernetes workload, with an exploitable RCE vulnerability and a privileged container, provides a path to account takeover by breaking out to its node VM, which has an attached service account with administrative permissions.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Exposed vulnerable K8s workload provides a path to account takeover via code exec on admin node VM",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-graph-based-rules/graph-rules-by-name/exposed-vulnerable-k8s-workload-provides-a-path-to-account-takeover-via-code-exec-on-admin-node-vm",
+  "platform_module": "PLATFORM",
+  "remediation": "Patch the RCE vulnerability on the workload and remove privileged container settings. If possible, restrict internet access. Reduce the permissions of the service account attached to the node VM.",
+  "rule_type": "Graph",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-graph-based-rules/graph-rules-by-name/exposed-vulnerable-k8s-workload-provides-a-path-to-account-takeover-via-code-exec-on-admin-node-vm",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

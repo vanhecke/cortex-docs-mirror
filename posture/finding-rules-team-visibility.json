@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "LOKALISE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The setting allows newly registered users to join existing teams on the application. Recommended Value: Should be equal to [ Invite only ]",
+  "finding_id": "160002733",
+  "finding_type": "Team visibility is not configured",
+  "generates_finding": false,
+  "name": "Team visibility",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-visibility",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'profile icon' at the bottom left panel. Select the team. Click on 'Team settings' option. Click on 'Advanced Security' from the extended left panel. Navigate to 'Team Visibility' section. Click on 'Verify your email and domain'. Enter the mandatory details in the textbox of the dialogue box as per the suggested value. Click on the 'send verification link' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-visibility",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

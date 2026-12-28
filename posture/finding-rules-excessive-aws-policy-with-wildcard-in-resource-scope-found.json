@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AWS_IAM_GROUP",
+    "AWS_IAM_POLICY",
+    "AWS_IAM_ROLE",
+    "AWS_IAM_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "A wildcard was identified in a resource scope within this policy, allowing actions on a wide range of resources",
+  "finding_id": "40000039",
+  "finding_type": "Excessive AWS policy with wildcard in resource scope found",
+  "generates_finding": false,
+  "name": "Excessive AWS policy with wildcard in resource scope found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/excessive-aws-policy-with-wildcard-in-resource-scope-found",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/excessive-aws-policy-with-wildcard-in-resource-scope-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

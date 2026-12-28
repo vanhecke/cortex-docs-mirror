@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to allow users who join a meeting from their mobile device to share content from their Box account. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002424",
+  "finding_type": "Allow users who join a meeting from their mobile device to share content from their Box account. is not configured",
+  "generates_finding": false,
+  "name": "Allow users who join a meeting from their mobile device to share content from their Box account.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-who-join-a-meeting-from-their-mobile-device-to-share-content-from-their-box-account",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Join a Zoom meeting on a mobile device (Android or iOS). Tap \"Share Content\" in the meeting controls. Select \"Box\" from the list of sharing options. If it's the first time using Box with Zoom, the user will be prompted to authorize Zoom to access their Box account. The user can then browse their Box files and select a document to share.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-who-join-a-meeting-from-their-mobile-device-to-share-content-from-their-box-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

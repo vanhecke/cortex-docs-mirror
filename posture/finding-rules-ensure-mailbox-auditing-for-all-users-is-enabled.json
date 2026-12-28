@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensure mailbox auditing for all users is Enabled, Improves security by enabling mailbox auditing to track user activity. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000318",
+  "finding_type": "Ensure mailbox auditing for all users is is not enabled",
+  "generates_finding": false,
+  "name": "Ensure mailbox auditing for all users is Enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-mailbox-auditing-for-all-users-is-enabled",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To enable mailbox auditing for all users: Connect to Exchange Online using Connect-ExchangeOnline. Run the following PowerShell command:Set-OrganizationConfig -AuditDisabled $false For each unconfigured MailBox of type Resource Mailboxes, Public Folder Mailboxes or DiscoverySearch Mailbox run:Get-Mailbox -Filter \"Name -eq 'MailBox name'\" Set-Mailbox -AuditEnabled $true",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-mailbox-auditing-for-all-users-is-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

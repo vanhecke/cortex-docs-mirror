@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "RINGCENTRAL_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When typing texts, user will not be able to use third-party keyboard (for iOS only) by disabling this setting. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002791",
+  "finding_type": "Allow typing with a third-party keyboard is not configured",
+  "generates_finding": false,
+  "name": "Allow typing with a third-party keyboard",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-typing-with-a-third-party-keyboard",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'More' in the menu bar. Click on 'Security and Compliance'. Click 'Mobile App Security' under 'Security and Compliance'. Select the suggested value for the 'Allow typing with a third-party keyboard' checkbox. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-typing-with-a-third-party-keyboard",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

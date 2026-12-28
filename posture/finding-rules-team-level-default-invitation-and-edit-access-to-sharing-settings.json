@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Select a default setting for who can invite users to a board and edit the board's sharing settings. This setting can be changed for each board by its owner. Recommended Value: Should be equal to [ Board Owners and Co-owners ]",
+  "finding_id": "160001257",
+  "finding_type": "Default invitation and edit access to sharing settings is not configured",
+  "generates_finding": false,
+  "name": "Team Level: Default invitation and edit access to sharing settings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-default-invitation-and-edit-access-to-sharing-settings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'profile icon' from the top right corner. Click on the 'Admin Console' menu. Click on the 'Teams' menu from the left panel. Click on the team name and the expand the right sidebar panel. Navigate to the 'Settings' tab section. Click on the 'Settings' tab and scroll down to the 'Default invitation and edit access to sharing settings' section. Select the option as per the suggested value for the 'Default invitation and edit access to sharing settings'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-default-invitation-and-edit-access-to-sharing-settings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

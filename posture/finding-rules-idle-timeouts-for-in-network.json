@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WEBEX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to specify how long a Webex App for web user's session can stay idle before they're signed out. This applies to in network and off network Webex App for web users. Recommended Value: Should be equal to [ 30 Minutes ]",
+  "finding_id": "160002131",
+  "finding_type": "Idle Timeouts for In network is not configured",
+  "generates_finding": false,
+  "name": "Idle Timeouts for In network",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-timeouts-for-in-network",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to the 'Management' section from the left panel. Click on the 'Organization Settings'. Navigate to the 'Idle Timeouts' section. Enable the toggle button of 'Webex Web client idle Timeout'. Select the suggested value for the 'In network' drop-down.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-timeouts-for-in-network",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set period for inactivity on the web (minutes). Recommended Value: Should be one of these values: [ 30 ], [ 20 ], [ 15 ], [ 10 ]",
+  "finding_id": "160002288",
+  "finding_type": "Users need to sign in again after a period of inactivity web is not configured",
+  "generates_finding": false,
+  "name": "Users need to sign in again after a period of inactivity web",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-need-to-sign-in-again-after-a-period-of-inactivity-web",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the profile page expand the 'Advanced' section of side navigation panel. Click 'Security' from the expanded section. In the security section check the box for 'Set period for inactivity on the web (minutes)'. Set the value of the drop down next to the setting to 30 or less.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-need-to-sign-in-again-after-a-period-of-inactivity-web",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

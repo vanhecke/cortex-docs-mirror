@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CONVO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enforces access by allowing listed IPs to the office network or VPN. Users who try to log in to the organization network from outside this IP range will be denied login. Recommended Value: At least [ 1 ]",
+  "finding_id": "160002600",
+  "finding_type": "IP Range Restrictions is not enforced",
+  "generates_finding": false,
+  "name": "IP Range Restrictions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-range-restrictions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Profile' at the top right corner. Click on the 'Settings' option. Click on 'Security' from the left panel. Click on the 'IP Range Restrictions' tab. Enter the suggested value in 'IP Range Restrictions' textbox. Click on the 'Define range' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-range-restrictions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

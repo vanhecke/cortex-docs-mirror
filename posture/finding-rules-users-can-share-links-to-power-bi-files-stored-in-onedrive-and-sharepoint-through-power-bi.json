@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users who have saved Power BI files (.pbix) to OneDrive and SharePoint can share links to those files using Power BI Desktop. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160003102",
+  "finding_type": "Users can share links to Power BI files stored in OneDrive and SharePoint through Power BI Desktop (preview) is not restricted",
+  "generates_finding": false,
+  "name": "Users can share links to Power BI files stored in OneDrive and SharePoint through Power BI Desktop (preview)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-can-share-links-to-power-bi-files-stored-in-onedrive-and-sharepoint-through-power-bi",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Users can share links to Power BI files stored in OneDrive and SharePoint through Power BI Desktop' under Intergration settings Toggle to the suggested recommended value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-can-share-links-to-power-bi-files-stored-in-onedrive-and-sharepoint-through-power-bi",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

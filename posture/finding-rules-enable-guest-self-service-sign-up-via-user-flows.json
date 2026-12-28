@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_ENTRAID_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Yes means that you can enable self-service sign up for guests via user flows associated with applications in your directory. No means that applications cannot be enabled for self-service sign up by guests and require them to be invited to your directory. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001323",
+  "finding_type": "Guest self-service sign up via user flows is not enabled",
+  "generates_finding": false,
+  "name": "Enable guest self-service sign up via user flows",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-guest-self-service-sign-up-via-user-flows",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Entra Admin Portal (https://entra.microsoft.com/). Navigate to Identity->Users->User Settings from left panel. Navigate to External users. Navigate to Guest invite settings. Click on \"No\" under \"Enable guest self-service sign up via user flows\". Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-guest-self-service-sign-up-via-user-flows",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

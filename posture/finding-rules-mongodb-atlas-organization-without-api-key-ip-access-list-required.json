@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MONGODB_ATLAS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "The MongoDB Atlas organization does not require an IP access list for API keys, so a leaked programmatic API key can be used from any network location to manage the organization's projects and clusters.",
+  "finding_id": "80000040",
+  "finding_type": "MongoDB Atlas organization does not require API key IP access list",
+  "generates_finding": false,
+  "name": "MongoDB Atlas Organization Without API Key IP Access List Required",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mongodb-atlas-organization-without-api-key-ip-access-list-required",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mongodb-atlas-organization-without-api-key-ip-access-list-required",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [
+    "TA0003 (TA0003)",
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1207 (T1207)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers with an unexpected UserAccountControl value. A RW DC should have UAC 532480 (SERVER_TRUST_ACCOUNT TRUSTED_FOR_DELEGATION) and a RODC should have UAC 83890176. An inconsistent value may indicate a misconfiguration or compromise.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain Controller with unexpected UserAccountControl",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-with-unexpected-useraccountcontrol",
+  "platform_module": "ITDR",
+  "remediation": "Investigate the Domain Controller with the unexpected UserAccountControl value. Verify the UAC attribute matches the expected value: 532480 (0x82000) for Read/Write DCs or 83890176 (0x5001000) for Read-Only DCs. If the value is incorrect, check if the DC was properly promoted and review the AD replication status. An unexpected UAC may indicate a rogue domain controller.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-with-unexpected-useraccountcontrol",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

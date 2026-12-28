@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_GROUP"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies when the Domain Admins group has an excessive number of members (more than 5). Having too many domain administrators increases the attack surface and violates the principle of least privilege. Each Domain Admin account is a high-value target for credential theft and lateral movement attacks.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Excessive number of Domain Admins",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/excessive-number-of-domain-admins",
+  "platform_module": "ITDR",
+  "remediation": "Review the Domain Admins group membership and remove any accounts that do not require full domain administrative privileges. Follow the principle of least privilege by: 1) Using delegated administration with fine-grained permissions instead of Domain Admin access. 2) Creating separate admin accounts for domain administration (not used for daily work). 3) Implementing a Privileged Access Management (PAM) solution for just-in-time access. 4) Regularly auditing Domain Admins membership as part of your access review process.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/excessive-number-of-domain-admins",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

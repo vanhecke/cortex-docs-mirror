@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Start at severity Zero. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160000203",
+  "finding_type": "Start at Sev-0 is not configured",
+  "generates_finding": false,
+  "name": "Start at Sev-0",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/start-at-sev-0",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to Service Management. Select Incidents. Go to General Incident Settings. Check box Start at Sev-0. Any change would popup a save button/first time if you check it autosaves.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/start-at-sev-0",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_DOMAIN"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory domains that have insecure configurations, such as allowing anonymous access, outdated functional levels, allowing unprivileged users to create computer or service accounts, or missing LAPS deployment.",
+  "finding_id": "90000034",
+  "finding_type": "Domain with insecure service configuration",
+  "generates_finding": false,
+  "name": "Domain with insecure service configuration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/domain-with-insecure-service-configuration",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/domain-with-insecure-service-configuration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_AGENTFORCE_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified an agent that does not have data masking enabled. Data masking prevents sensitive information such as PII, credentials, or confidential data from being exposed in agent responses or logs. Without data masking, the agent may inadvertently leak sensitive data to unauthorized users or external systems.",
+  "finding_id": "180000014",
+  "finding_type": "Agent data masking is not enabled",
+  "generates_finding": false,
+  "name": "Salesforce AgentForce Agent without Data Masking",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/salesforce-agentforce-agent-without-data-masking",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/salesforce-agentforce-agent-without-data-masking",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

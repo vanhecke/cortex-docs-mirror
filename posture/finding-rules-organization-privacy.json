@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "FEATUREOS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting is accessible only to those users who are present in the team and all customers section. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002629",
+  "finding_type": "Organization Privacy is not configured",
+  "generates_finding": false,
+  "name": "Organization Privacy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-privacy",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Dashboard' gear icon on the top right corner. Click on the 'Organization Settings' under 'ORGANIZATION' section from the left panel. Navigate to the 'Basic' tab. Under the Privacy section, toggle the 'Organization Privacy' to the suggested value. Click on 'Make Private' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-privacy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

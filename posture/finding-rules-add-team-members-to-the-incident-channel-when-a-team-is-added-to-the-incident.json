@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This feature is an integration with the Datadog teams product and automatically adds members based on the emails in Datadog teams. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000212",
+  "finding_type": "Add team members to the incident channel when a team is added to the incident is not configured",
+  "generates_finding": false,
+  "name": "Add team members to the incident channel when a team is added to the incident",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/add-team-members-to-the-incident-channel-when-a-team-is-added-to-the-incident",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to Incidents > Settings. Go to General Incidents > Integrations. Under Slack toggle Add team members to the incident channel when a team is added to the incident to enable.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/add-team-members-to-the-incident-channel-when-a-team-is-added-to-the-incident",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

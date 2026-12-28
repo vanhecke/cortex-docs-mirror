@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AZURE_APP_SERVICE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure App Service web apps running outdated Python versions present a significant security risk. Outdated versions lack critical security patches, increasing the susceptibility to known exploits and vulnerabilities. Azure App Services' Python version is configurable within the application settings. Failing to update to the latest version leaves applications vulnerable to attacks leveraging known vulnerabilities in older Python versions. Attackers could exploit these vulnerabilities for unauthorized access, data breaches, or complete application compromise. The impact of this misconfiguration could range from application malfunction to complete compromise. Using outdated Python versions exposes the web app to known exploits, potentially leading to data breaches, service disruptions, and significant financial losses. Maintaining up-to-date software is crucial for mitigating these risks. To remediate, regularly check for and update the Python version used by your Azure App Service web apps. Leverage automated patching mechanisms whenever possible to streamline the update process and ensure applications consistently utilize the latest, most secure Python version.",
+  "finding_id": "60000299",
+  "finding_type": "Azure App Service Web app doesn't use latest Python version",
+  "generates_finding": true,
+  "name": "Azure App Service Web app doesn't use latest Python version",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-app-service-web-app-doesn-t-use-latest-python-version",
+  "platform_module": "CSPM",
+  "remediation": "Log in to the Azure Portal Navigate to 'App Services' dashboard Select the reported web app service Under 'Settings' section, Click on 'Configuration' Click on 'General settings' tab, Ensure that Stack is set to Python and Minor version is set to latest version. Click on 'Save'",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-app-service-web-app-doesn-t-use-latest-python-version",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SYNCPLICITY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Concurrent use of a device from multiple locations can indicate that an account is being accessed by another user and therefore compromised. Define what measures Syncplicity should take when concurrent use of a device from multiple locations is detected. Recommended Value: Should be equal to [ Detective Response ]",
+  "finding_id": "160002856",
+  "finding_type": "Concurrent Use from Multiple IP Addresses is not configured",
+  "generates_finding": false,
+  "name": "Concurrent Use from Multiple IP Addresses",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/concurrent-use-from-multiple-ip-addresses",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the top right corner. Click on 'Settings'. Click on 'Concurrent Use from Multiple IP Addresses' under the 'Account Configuration' section. Select the suggested value for 'Concurrent Use from Multiple IP Addresses'. Select 'The user and administrators' for 'Do not disable the user account Send email notification to'. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/concurrent-use-from-multiple-ip-addresses",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

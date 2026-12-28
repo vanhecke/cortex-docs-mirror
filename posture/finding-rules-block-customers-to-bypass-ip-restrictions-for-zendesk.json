@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Disallow customers from bypassing IP restrictions in Zendesk to enforce network security policies. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000433",
+  "finding_type": "Customers to bypass IP restrictions for Zendesk is not blocked",
+  "generates_finding": false,
+  "name": "Block customers to bypass IP restrictions for Zendesk",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-customers-to-bypass-ip-restrictions-for-zendesk",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To Block customers to bypass IP restrictions In Admin Center, click Account in the sidebar, then select Security > Advanced. In IP Restrictions tab, verify Allowed IP Ranges is Enabled. Verify Allow customers to bypass IP restrictions is not checked. Click Save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-customers-to-bypass-ip-restrictions-for-zendesk",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "asset_types": [
+    "GLEAN_AGENT_MCP",
+    "MICROSOFT_COPILOT_STUDIO_AGENT_MCP"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified MCP servers that currently operate without any configured authentication mechanism. This lack of authentication presents a critical vulnerability, leaving the MCP server and any data or actions it exposes vulnerable to unauthorized access, tool invocation, and data exfiltration by unauthenticated callers.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "MCP Server without Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/mcp-server-without-authentication-e9a7243c-d2a6-45a5-bb45-97d21d8e3e9f",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Identify the affected MCP server and the platform it is integrated with. Enable an authentication mechanism (e.g. OAuth 2.0, API key, or bearer token) on the MCP server so it no longer accepts unauthenticated requests. Update the connection or connector that consumes this MCP server so it provides the required credentials. Save and publish the updated configuration, then verify the integration can still reach the MCP server over the authenticated connection.",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/mcp-server-without-authentication-e9a7243c-d2a6-45a5-bb45-97d21d8e3e9f",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

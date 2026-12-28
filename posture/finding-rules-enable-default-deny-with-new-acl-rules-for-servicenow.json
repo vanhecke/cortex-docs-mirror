@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set the default action to deny for new ACL rules in ServiceNow to enforce strict access control. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000422",
+  "finding_type": "Default deny with new ACL rules for ServiceNow is not enabled",
+  "generates_finding": false,
+  "name": "Enable default deny with new ACL rules for ServiceNow",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-default-deny-with-new-acl-rules-for-servicenow",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Set the following property 'glide.sm.default_mode' as true. For setting ServiceNow properties, see Add system property documentation.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-default-deny-with-new-acl-rules-for-servicenow",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

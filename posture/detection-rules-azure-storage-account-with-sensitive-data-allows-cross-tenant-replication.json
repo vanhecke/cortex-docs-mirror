@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_STORAGE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0010 (TA0010)"
+  ],
+  "attack_techniques": [
+    "T1537 (T1537)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "This rule detects encryption keys that are used to protect sensitive data assets but do not have rotation enabled. Regularly rotating encryption keys helps prevent long-term exposure and limits the impact in the event of key compromise. Stale keys are a common target in ransomware attacks, as attackers may exploit long-lived credentials to maintain persistent access or to encrypt data with a compromised key. Organizations should enforce automatic key rotation policies to enhance the security of encrypted data.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Azure Storage Account with Sensitive Data Allows Cross-Tenant Replication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-storage-account-with-sensitive-data-allows-cross-tenant-replication",
+  "platform_module": "DSPM",
+  "remediation": "Manual steps: Azure Storage Account - Disable object replication across Microsoft Entra tenants: Navigate to the Storage accounts page in the Azure portal. Select the Storage account {entity}. On the left panel, expand Data management and choose Object replication. On the Advanced settings tab, uncheck \"Allow cross-tenant replication\" and click OK.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-storage-account-with-sensitive-data-allows-cross-tenant-replication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

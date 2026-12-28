@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Establish an app discovery policy to identify and monitor new and popular cloud applications within the organization. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000339",
+  "finding_type": "Create an app discovery policy to identify new and trending cloud apps in your org is not configured",
+  "generates_finding": false,
+  "name": "Create an app discovery policy to identify new and trending cloud apps in your org",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/create-an-app-discovery-policy-to-identify-new-and-trending-cloud-apps-in-your-org",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In the Defender for Cloud Apps portal, go to the App discovery policy page. Select the policy severity. Select filters according to your business requirements, then select the reports this policy will apply to. (Optional) Configure alerts settings such as email and text messages notifications. (Optional) Configure governance actions to tag apps.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/create-an-app-discovery-policy-to-identify-new-and-trending-cloud-apps-in-your-org",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "GOOGLE_CLOUD_STORAGE_BUCKET",
+    "S3_BUCKET"
+  ],
+  "attack_tactics": [
+    "TA0009 (TA0009)"
+  ],
+  "attack_techniques": [
+    "T1133 (T1133)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "AWS",
+    "GCP"
+  ],
+  "description": "This rule detects large sensitive assets that do not have a defined retention policy. Retention policies are critical for managing the lifecycle of sensitive data, reducing data risk over time, and ensuring compliance with data governance requirements.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Large Sensitive Asset Without Retention Policy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/large-sensitive-asset-without-retention-policy",
+  "platform_module": "DSPM",
+  "remediation": "Manual steps: S3 Bucket - Remove Sensitive Data from the S3 Bucket: Navigate to the Amazon S3 console. Select the bucket {entity}. Review the objects stored in the bucket and identify any sensitive data. Use the Evidence section of this issue in Cortex to get insights on the sensitive data. Delete or redact the sensitive data from the objects. S3 Bucket - Create lifecycle policy on S3 bucket to enforce data deletion: Navigate to the S3 console in AWS. Select the bucket {entity} containing large sensitive data. Go to the Management tab and scroll to Lifecycle rules. Click Create lifecycle rule. Provide a rule name and select the scope. Under Lifecycle rule actions, check Expire current versions of objects and set a retention period (e.g., 30 days). Click Create rule to enforce automatic deletion after the specified time. Google Cloud Storage Bucket - Remove Sensitive Data from the Bucket: Navigate to the Google Cloud Storage console. Select the bucket {entity}. Review the objects stored in the bucket and identify any sensitive data. Use the Evidence section of this issue in Cortex to get insights on the sensitive data. Delete or redact the sensitive data from the objects. Google Cloud Storage Bucket - Set retention policy on GCP Cloud Storage bucket: Navigate to the Cloud Storage console in Google Cloud. Select the bucket {entity} that contains large sensitive data. Go to the Retention & Protection tab. Click Edit and enable Retention policy. Set the desired retention period (e.g., 30 days) to ensure data is deleted after that period. Click Save to apply the policy.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/large-sensitive-asset-without-retention-policy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

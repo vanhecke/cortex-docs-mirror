@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Controls the security settings for images. If enabled (set to true), images are visible only to authenticated and authorized users. If disabled (set to false), images are visible to anyone with a URL to the attachment. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001749",
+  "finding_type": "Unauthenticated Access to Attachments is not restricted",
+  "generates_finding": false,
+  "name": "Restrict Unauthenticated Access to Attachments",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-unauthenticated-access-to-attachments",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Use the Navigation Filter (All > Filter) to filter on 'sys_properties.list'. Use the search field to locate the property named 'glide.image_provider.security_enabled'. If the property is defined, it will appear in the search results. Click the property in the search results to edit its value. Otherwise, click 'New' to define the property. Enter the suggested value shown above. If the property was already defined, click 'Update'. If you are defining the property, click 'Submit'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-unauthenticated-access-to-attachments",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

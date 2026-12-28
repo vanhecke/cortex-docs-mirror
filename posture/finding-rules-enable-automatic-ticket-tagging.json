@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Auto-tags based on content; can surface sensitive info automatically. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002268",
+  "finding_type": "Automatic Ticket Tagging is not enabled",
+  "generates_finding": false,
+  "name": "Enable Automatic Ticket Tagging",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-automatic-ticket-tagging",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to Zendesk Admin Center. Go to Objects and rules → Tickets → Ticket settings. Scroll to the 'Tags' section. Locate the setting 'Enable automatic ticket tagging'. Optionally disable this setting to avoid unintentional exposure of sensitive content. Click Save.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-automatic-ticket-tagging",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

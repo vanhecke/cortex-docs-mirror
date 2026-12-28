@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_APP_SERVICE"
+  ],
+  "attack_tactics": [
+    "TA0009 (TA0009)"
+  ],
+  "attack_techniques": [
+    "T1530 (T1530)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Function Apps not utilizing HTTP 2.0 present a security risk by potentially hindering performance and increasing vulnerability to attacks. Azure Function Apps rely on HTTP for communication. Using HTTP 1.1 instead of HTTP 2.0 leaves the application susceptible to performance bottlenecks due to head-of-line blocking and inefficient data transfer. Attackers could exploit these inefficiencies to launch denial-of-service attacks or other exploits targeting slow response times. The impact of this misconfiguration is reduced performance and increased susceptibility to attacks. HTTP 2.0 offers improvements in speed and efficiency, mitigating these risks. Implementing HTTP 2.0 enhances the application's resilience and reduces the attack surface. To remediate this, ensure all Azure Function Apps are configured to use HTTP 2.0. Update the application's configuration settings accordingly. Regularly review and update the configuration of all Function Apps to maintain optimal security and performance.",
+  "finding_id": "60000535",
+  "finding_type": "Azure Function App doesn't use HTTP 2.0",
+  "generates_finding": true,
+  "name": "Azure Function App doesn't use HTTP 2.0",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-function-app-doesn-t-use-http-2-0",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Azure App Service - Manual remediation steps: Log in to the Azure portal Navigate to Function App Click on the reported Function App Under Setting section, Click on 'Configuration' Under 'General Settings' tab, In 'Platform settings', Set 'HTTP version' to '2.0' Click on 'Save' If Function App Hosted in Linux using Consumption (Serverless) Plan follow below steps Azure CLI Command - \"az functionapp config set --http20-enable true --name MyFunctionApp --resource-group MyResourceGroup\"",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-function-app-doesn-t-use-http-2-0",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable and properly configure Microsoft Defender for Cloud Apps to monitor and protect cloud applications. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000338",
+  "finding_type": "Microsoft Defender for Cloud Apps is enabled and configured is not ensured",
+  "generates_finding": false,
+  "name": "Ensure Microsoft Defender for Cloud Apps is enabled and configured",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-microsoft-defender-for-cloud-apps-is-enabled-and-configured",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Enable Defender for Cloud Apps by the following instructions: https://learn.microsoft.com/en-us/defender-cloud-apps/get-started",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-microsoft-defender-for-cloud-apps-is-enabled-and-configured",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

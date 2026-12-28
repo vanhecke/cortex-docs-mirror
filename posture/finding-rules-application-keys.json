@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The Application Keys tab in Personal Settings allows you to manage your application keys. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160000226",
+  "finding_type": "Application keys is not configured",
+  "generates_finding": false,
+  "name": "Application keys",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/application-keys",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to APM. Select sensitive-data-scanner. Click on Organization settings and change it to Personal settings. Under the Security section click on Application Keys. On the Right lick on New Key and enter the Name of the Key. Click on Create Key. You can Edit the scope by clicking on the Key and click Edit next to scope. Checkbox the Scopes and click save.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/application-keys",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHOPIFY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Detect Shopify apps installed on the store that do not present an icon/branding. Missing branding is a proxy for unvetted or custom apps that need ownership and scope review. Recommended Value: Should be equal to [ All the apps have icon. ]",
+  "finding_id": "160002823",
+  "finding_type": "Apps without an Icon is not configured",
+  "generates_finding": false,
+  "name": "Apps without an Icon",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/apps-without-an-icon",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on Settings at bottom left. Click on 'Apps & sales channels'. Check App icon for all installed apps",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/apps-without-an-icon",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

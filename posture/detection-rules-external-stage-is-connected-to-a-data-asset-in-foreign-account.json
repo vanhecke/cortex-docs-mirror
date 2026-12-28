@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_STAGE"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1133 (T1133)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [],
+  "description": "Snowflake external stage is configured to use a storage asset located in a foreign account, increasing the risk of data exposure to unauthorized third parties.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "External Stage Is Connected to a Data Asset in Foreign Account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/external-stage-is-connected-to-a-data-asset-in-foreign-account",
+  "platform_module": "DSPM",
+  "remediation": "Manual steps: Snowflake Stage - Delete the External Stage: Sign in to the Snowflake environment. Navigate to the SQL Worksheet, or any other Snowflake feature that allows to execute commands on the objects in the environment. Delete the stage with the following command: DROP STAGE {entity}.{entity}.{entity};. If needed, create a new stage with the CREATE STAGE.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/external-stage-is-connected-to-a-data-asset-in-foreign-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

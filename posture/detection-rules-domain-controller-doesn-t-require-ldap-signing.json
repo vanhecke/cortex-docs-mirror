@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers where LDAP signing is not required. Without LDAP signing, network traffic is susceptible to manipulation and relay attacks.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain Controller doesn't require LDAP signing",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-doesn-t-require-ldap-signing",
+  "platform_module": "ITDR",
+  "remediation": "Enable LDAP signing on the Domain Controller by configuring the 'Domain controller: LDAP server signing requirements' Group Policy setting to 'Require signing'. This can be found under Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > Security Options. After applying the policy, restart the Domain Controller to enforce the change.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-doesn-t-require-ldap-signing",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

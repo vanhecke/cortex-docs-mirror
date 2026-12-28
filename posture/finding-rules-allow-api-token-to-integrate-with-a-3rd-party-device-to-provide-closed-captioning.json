@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to allow the use of an API token to integrate with a 3rd-party device to provide closed captioning. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002394",
+  "finding_type": "Allow API token to integrate with a 3rd-party device to provide closed captioning is not configured",
+  "generates_finding": false,
+  "name": "Allow API token to integrate with a 3rd-party device to provide closed captioning",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-api-token-to-integrate-with-a-3rd-party-device-to-provide-closed-captioning",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Meeting\" tab. Under \"In Meeting (Advanced)\", find the setting \"Closed captioning\". Ensure \"Closed captioning\" is toggled ON (blue). This is a prerequisite. Check the box next to \"Allow use of caption API Token to integrate with 3rd-party Closed Captioning services\". This is the key setting that enables the API integration.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-api-token-to-integrate-with-a-3rd-party-device-to-provide-closed-captioning",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Workday-delivered multifactor authentication for OpenID Connect on authentication policies, select the Enable Native Multi-Factor Authentication check box. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002190",
+  "finding_type": "Native Multi-Factor Authentication is not enabled",
+  "generates_finding": false,
+  "name": "Enable Native Multi-Factor Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-native-multi-factor-authentication",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right. Click on 'Workbench'. Click on 'Account Administration'. Navigate to the 'Actions' section and click on 'Edit Tenant Setup-Security'. Select a suggested value for the 'Enable Native Multi-Factor Authentication' checkbox. Select an option from the list under 'Enable Native Multi-Factor Authentication'. Click on the 'OK' button at the bottom.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-native-multi-factor-authentication",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

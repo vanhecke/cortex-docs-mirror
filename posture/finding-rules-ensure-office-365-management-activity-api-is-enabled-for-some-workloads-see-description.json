@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensure the Office 365 Management Activity API is enabled for relevant workloads to enhance monitoring. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000476",
+  "finding_type": "Office 365 Management Activity API is Enabled for some workloads (see description) is not ensured",
+  "generates_finding": false,
+  "name": "Ensure Office 365 Management Activity API is Enabled for some workloads (see description)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-office-365-management-activity-api-is-enabled-for-some-workloads-see-description",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Follow the steps in the Office 365 management, click on Learn more",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-office-365-management-activity-api-is-enabled-for-some-workloads-see-description",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

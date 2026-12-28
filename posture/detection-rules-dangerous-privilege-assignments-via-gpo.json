@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_GROUP_POLICY_OBJECT"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies GPOs that assign dangerous Windows privileges such as SeDebugPrivilege, SeBackupPrivilege, SeTcbPrivilege, and SeImpersonatePrivilege. These privileges enable privilege escalation attacks and should only be assigned to administrators.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Dangerous privilege assignments via GPO",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dangerous-privilege-assignments-via-gpo",
+  "platform_module": "ITDR",
+  "remediation": "Review the dangerous privilege assignments in the GPO and remove any non-admin users or groups. Navigate to Computer Configuration > Policies > Windows Settings > Security Settings > Local Policies > User Rights Assignment. Ensure that SeDebugPrivilege, SeBackupPrivilege, SeRestorePrivilege, SeTakeOwnershipPrivilege, SeAssignPrimaryTokenPrivilege, SeTcbPrivilege, SeImpersonatePrivilege, and SeLoadDriverPrivilege are only assigned to Administrators.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dangerous-privilege-assignments-via-gpo",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

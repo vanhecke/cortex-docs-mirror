@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHOPIFY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Data sharing opt-out allows customers in specific regions to opt out of data sharing with Shopify and its analytics/marketing systems. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002819",
+  "finding_type": "Data sharing opt-out is not configured",
+  "generates_finding": false,
+  "name": "Data sharing opt-out",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/data-sharing-opt-out",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on Settings at bottom left. Click on 'Customer privacy'. Navigate to 'Privacy policy'>> Data sharing opt-out page Change setting 'Use automated Setting' as per recommandation.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/data-sharing-opt-out",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

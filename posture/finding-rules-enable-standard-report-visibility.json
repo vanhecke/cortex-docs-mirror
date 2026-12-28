@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates whether users can view reports based on standard report types that may expose data of users to whom they don't have access (true) or not (false). Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000151",
+  "finding_type": "Standard Report Visibility is not enabled",
+  "generates_finding": false,
+  "name": "Enable Standard Report Visibility",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-standard-report-visibility",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Sharing Settings' in the quick find box and go to it. Click edit at the top of the page. In the 'Other Settings' section set the suggested value for the 'Standard Report Visibility' check box. Click 'save' at the bottom of the table.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-standard-report-visibility",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

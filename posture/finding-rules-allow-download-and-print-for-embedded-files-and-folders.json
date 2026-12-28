@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_WORKDRIVE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows anyone on the internet to download and print embedded files and folders from websites and blogs. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002960",
+  "finding_type": "Allow download and print for embedded files and folders is not configured",
+  "generates_finding": false,
+  "name": "Allow download and print for embedded files and folders",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-download-and-print-for-embedded-files-and-folders",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right corner. Click on Admin Console. Click on 'Settings' from the left panel. Click on the 'Sharing' option. Navigate to the 'Allow sharing via permalink settings and embed codes' section. Enable the 'Allow sharing via permalink settings and embed codes' toggle button. Select the suggested value for 'Allow download and print for embedded files and folders'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-download-and-print-for-embedded-files-and-folders",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

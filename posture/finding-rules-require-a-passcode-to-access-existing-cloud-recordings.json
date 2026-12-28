@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Require a passcode to access existing cloud recordings. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002436",
+  "finding_type": "Passcode to access existing cloud recordings is not required",
+  "generates_finding": false,
+  "name": "Require a passcode to access existing cloud recordings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-passcode-to-access-existing-cloud-recordings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us) as an admin (Account Management > Account Settings > Recording tab). Find \"Require passcode to access shared cloud recordings\". This setting controls whether a passcode is required by default for cloud recordings. Check the box next to \"Require passcode to access shared cloud recordings\". Crucially, also check the box next to \"Apply this setting to existing cloud recordings\". This is the step that applies the passcode requirement to recordings that have already been created.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-passcode-to-access-existing-cloud-recordings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

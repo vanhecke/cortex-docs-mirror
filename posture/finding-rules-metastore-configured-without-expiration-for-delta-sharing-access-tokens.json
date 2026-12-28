@@ -1,0 +1,25 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "This Databricks metastore is configured to enable Delta Sharing access tokens without expiration.",
+  "finding_id": "80000031",
+  "finding_type": "Metastore allows Delta Sharing recipient token lifetime without expiration",
+  "generates_finding": false,
+  "name": "Metastore Configured Without Expiration for Delta Sharing Access Tokens",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/metastore-configured-without-expiration-for-delta-sharing-access-tokens",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/metastore-configured-without-expiration-for-delta-sharing-access-tokens",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

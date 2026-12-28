@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_ACTIVE_DIRECTORY_AUTHORIZATION_POLICY"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Unrestricted creation of Microsoft Entra Security Groups allows non-administrators to manage access controls within the Azure environment. This misconfiguration exposes the organization to unauthorized access and privilege escalation. Azure's Microsoft Entra ID allows for managing security groups, controlling access to resources. If all users can create security groups, attackers with compromised accounts could establish new groups with elevated permissions, granting access to sensitive resources or modifying existing permissions. This enables lateral movement and data exfiltration. The impact of this misconfiguration is significant, potentially leading to data breaches, unauthorized access to sensitive resources, and compromised applications. Restricting group creation to administrators ensures only authorized personnel can manage access controls, minimizing the risk of unauthorized access. To mitigate this, implement role-based access control (RBAC) to limit 'Microsoft Entra Security Group creation' permissions to designated administrators only. Regularly review and audit assigned roles and permissions, ensuring only necessary access is granted. Monitor for any unusual security group creation activity from untrusted IP addresses.",
+  "finding_id": "60000987",
+  "finding_type": "Azure user not restricted to create Microsoft Entra Security Group",
+  "generates_finding": true,
+  "name": "Azure user not restricted to create Microsoft Entra Security Group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-user-not-restricted-to-create-microsoft-entra-security-group",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Azure Active Directory Authorization Policy - Manual remediation steps: Log in to Azure Portal and search for 'Microsoft Entra ID' Select 'Microsoft Entra ID' Under 'Manage' select 'Groups' Under 'Settings' select 'General' Under 'Security Groups' section, set 'Users can create security groups in Azure portals, API or PowerShell' to No Select 'Save'",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-user-not-restricted-to-create-microsoft-entra-security-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

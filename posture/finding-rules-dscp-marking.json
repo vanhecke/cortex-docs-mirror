@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "DSCP can improve network performance and reliability by streamlining data transmission. It can also help reduce congestion and determine which packets to drop before a queue fills up. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002479",
+  "finding_type": "DSCP marking is not configured",
+  "generates_finding": false,
+  "name": "DSCP marking",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/dscp-marking",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to the Zoom web portal as an admin. Go to Account Management > Account Settings. Click the Meeting tab. Under \"In Meeting (Advanced)\", find \"DSCP marking\". Toggle the setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/dscp-marking",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

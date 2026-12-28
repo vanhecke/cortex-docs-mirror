@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BUSINESSMAP_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the user to view/manage the Workspace Managers in the application. Recommended Value: At most [ 10 ]",
+  "finding_id": "160002551",
+  "finding_type": "Number of Workspace Managers is not reviewed",
+  "generates_finding": false,
+  "name": "Number of Workspace Managers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-workspace-managers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Gear icon' on top right corner. Navigate to the 'User Management' section and click on 'Workspace managers'. Toggle button to suggested value against the username.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-workspace-managers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

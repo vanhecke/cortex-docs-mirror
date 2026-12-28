@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies hosts with insecure registry settings related to certificate-based authentication, including UPN certificate mapping, weak certificate binding enforcement, and AllowNT4Crypto.",
+  "finding_id": "90000040",
+  "finding_type": "Host with insecure registry setting",
+  "generates_finding": false,
+  "name": "Host with insecure registry setting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/host-with-insecure-registry-setting",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/host-with-insecure-registry-setting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

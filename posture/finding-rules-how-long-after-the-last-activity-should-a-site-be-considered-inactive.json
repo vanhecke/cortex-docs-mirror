@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_SHAREPOINT_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Includes activity on the site, files, and any connected resources like Microsoft Teams, Viva Engage, or Exchange. Recommended Value: Should be equal to [ 30 ]",
+  "finding_id": "160001445",
+  "finding_type": "Inactive-site retention policy is not configured",
+  "generates_finding": false,
+  "name": "How long after the last activity should a site be considered inactive?",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/how-long-after-the-last-activity-should-a-site-be-considered-inactive",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Sharepoint Admin portal https://-admin.sharepoint.com/. Click on 'Site lifecycle management' from left menu bar. Click on 'Edit Configuration. Select suggested value for 'How long after the last activity should a site be considered inactive?' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/how-long-after-the-last-activity-should-a-site-be-considered-inactive",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

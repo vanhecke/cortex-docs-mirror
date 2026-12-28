@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Informs administrators about the disconnection and reconnection events between Okta and the LDAP agent. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000093",
+  "finding_type": "LDAP Agent experiencing intermittent disconnections",
+  "generates_finding": false,
+  "name": "Disconnects and reconnects: LDAP Agent",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disconnects-and-reconnects-ldap-agent",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to the Okta Admin Console using the Admin Account. Navigate to Settings > Account. In the Admin email notifications section, click on \"Edit\", then go to Global notifications. Checkbox Disconnects and reconnects to the LDAP Agent. Click save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disconnects-and-reconnects-ldap-agent",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

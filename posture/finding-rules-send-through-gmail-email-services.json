@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates whether users can use Gmail to send emails (true) or not (false). Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000178",
+  "finding_type": "Access to Send Email (Gmail Email Services) > Access level is not configured",
+  "generates_finding": false,
+  "name": "Send through Gmail Email Services.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/send-through-gmail-email-services",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to Setup > Administration > Email > Send through External Email Services. Disable 'Send through Gmail'",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/send-through-gmail-email-services",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

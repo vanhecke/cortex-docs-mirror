@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Sets the number of digits required in a Duo Push verification code. Helps protect against accidental or unauthorized push approvals. Recommended Value: Should be equal to [ 6 ]",
+  "finding_id": "160000835",
+  "finding_type": "Verified Duo Push Code Length is not enabled",
+  "generates_finding": false,
+  "name": "Verified Duo Push Code Length",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/verified-duo-push-code-length",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. Navigate to Risk-Based Factor Selection. Specify the Verified Duo Push Code Length — the number of digits users must enter to verify Duo Push notifications. The default and recommended length is 6 digits. Save all changes to apply the risk-based settings.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/verified-duo-push-code-length",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

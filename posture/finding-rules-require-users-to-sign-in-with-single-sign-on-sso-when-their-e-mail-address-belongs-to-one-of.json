@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to require users to sign in with single sign-on (SSO) if their e-mail address belongs to one of the domains. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003061",
+  "finding_type": "SSO is not enforced",
+  "generates_finding": false,
+  "name": "Require users to sign in with single sign-on (SSO) when their e-mail address belongs to one of the domains",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-users-to-sign-in-with-single-sign-on-sso-when-their-e-mail-address-belongs-to-one-of",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to the Advanced Tab. Open SSO Profile. Ensure Required users to Sign in Via SSO.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-users-to-sign-in-with-single-sign-on-sso-when-their-e-mail-address-belongs-to-one-of",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_ENTRAID_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enables users to select the users who can register their devices as Microsoft Entra joined devices. Recommended Value: Should be equal to [ Selected ]",
+  "finding_id": "160001315",
+  "finding_type": "Users may join devices to Microsoft Entra is not configured",
+  "generates_finding": false,
+  "name": "Users may join devices to Microsoft Entra",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-may-join-devices-to-microsoft-entra",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Microsoft Entra ID' under 'Azure Services'. Click on 'Devices' from left menu. Click on 'Device settings' from left menu. Toggle the 'Users may join devices to Microsoft Entra' to suggested value. Click on save button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-may-join-devices-to-microsoft-entra",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

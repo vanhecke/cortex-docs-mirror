@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Rejects or suspends emails failing SPF, DKIM, or DMARC alignment checks. Prevents spoofed or suspicious messages from reaching your system. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002263",
+  "finding_type": "Authenticate Emails with SPF, DKIM, and DMARC is not restricted",
+  "generates_finding": false,
+  "name": "Authenticate Emails with SPF, DKIM, and DMARC",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/authenticate-emails-with-spf-dkim-and-dmarc",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to Zendesk Admin Center. Navigate to Channels → Email. Scroll to 'Authenticate emails with SPF, DKIM, and DMARC'. Select 'Enhanced' mode to enforce alignment. Click Save and review suspended tickets regularly.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/authenticate-emails-with-spf-dkim-and-dmarc",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

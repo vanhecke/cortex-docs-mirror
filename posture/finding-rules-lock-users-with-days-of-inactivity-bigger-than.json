@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CELONIS_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to define the number of days of inactivity after which the user should be locked out of the system. Recommended Value: Should be in range of [ 1 ] to [ 30 ]",
+  "finding_id": "160003004",
+  "finding_type": "Lock users with days of inactivity bigger than is not configured",
+  "generates_finding": false,
+  "name": "Lock users with days of inactivity bigger than",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-users-with-days-of-inactivity-bigger-than",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to and click on 'Admin & Settings' from the left panel. Click on the 'User Locking Policy' from the extended left panel. Enable the toggle button of 'Enable user locking policy'. Select the suggested value from the 'Lock users with days of inactivity bigger than' in the drop-down. Click the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-users-with-days-of-inactivity-bigger-than",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

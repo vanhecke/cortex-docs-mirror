@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies domain controllers that support weak Kerberos encryption types (RC4 or DES). These encryption types are cryptographically weak and susceptible to various attacks including man-in-the-middle and deciphering attacks.",
+  "finding_id": "90000031",
+  "finding_type": "Host with insecure authentication settings",
+  "generates_finding": false,
+  "name": "Host with insecure authentication settings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/host-with-insecure-authentication-settings-ad-machine-account-c09639d7",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/host-with-insecure-authentication-settings-ad-machine-account-c09639d7",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

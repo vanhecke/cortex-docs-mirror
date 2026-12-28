@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_OUTLOOK_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting keeps a watch on SharePoint, OneDrive, and Microsoft Teams, and if identifies a file as malicious, the file is locked using direct integration with the file stores. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001380",
+  "finding_type": "Defender for Office 365 for SharePoint, OneDrive, and Microsoft Teams is not turned on",
+  "generates_finding": false,
+  "name": "Turn on Defender for Office 365 for SharePoint, OneDrive, and Microsoft Teams",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/turn-on-defender-for-office-365-for-sharepoint-onedrive-and-microsoft-teams",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to 'Microsoft Defender'. From the left panel, under 'Email & collaboration', select 'Policies & rules'. On the 'Policies & rules' page , select 'Threat policies'. On the 'Threat policies' page, under 'Policies' section select 'Safe Attachments' option. On the 'Safe attachments' page, select 'Global settings'/gear icon from the command bar. On the 'Global settings' panel, select suggested value for 'Turn on Defender for Office 365 for SharePoint, OneDrive, and Microsoft Teams'. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/turn-on-defender-for-office-365-for-sharepoint-onedrive-and-microsoft-teams",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

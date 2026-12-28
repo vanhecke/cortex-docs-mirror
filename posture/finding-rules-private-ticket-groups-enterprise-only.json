@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Limits access to sensitive tickets based on group membership. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002246",
+  "finding_type": "Private Ticket Groups (Enterprise only) is not restricted",
+  "generates_finding": false,
+  "name": "Private Ticket Groups (Enterprise only)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/private-ticket-groups-enterprise-only",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Zendesk instance as an admin. Open Admin Center → People → Team → Groups. Create a new group or edit an existing one to restrict access. Assign only authorized agents to groups handling sensitive tickets. Configure ticket routing rules to ensure private data stays within these groups. Review group assignments periodically.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/private-ticket-groups-enterprise-only",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MULESOFT_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "To ensure that critical business functions can continue even after a threat has impacted your assets, infrastructure, and/or resources you must assess the type of damage a successful attack could pose and identify recovery workflows to ensure that critical business functions can continue.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Threat impact assessments have been conducted and recovery plans are in place to ensure business continuity",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/threat-impact-assessments-have-been-conducted-and-recovery-plans-are-in-place-to-ensure-business",
+  "platform_module": "SSPM",
+  "remediation": "MuleSoft: Mulesoft Organization - Please follow steps below to remediate violation for : Authorization policy for Internal connected apps",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/threat-impact-assessments-have-been-conducted-and-recovery-plans-are-in-place-to-ensure-business",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

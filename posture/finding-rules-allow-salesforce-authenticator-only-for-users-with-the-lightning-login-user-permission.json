@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If enabled (true), only users with the Lightning Login User permission can log in with Salesforce Authenticator instead of a password. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000170",
+  "finding_type": "Allow Salesforce Authenticator only for users with the Lightning Login User permission is not restricted",
+  "generates_finding": false,
+  "name": "Allow Salesforce Authenticator only for users with the Lightning Login User permission",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-salesforce-authenticator-only-for-users-with-the-lightning-login-user-permission",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Session Settings' in the quick find box and go to it. Set the suggested value for the 'Allow only for users with the Lightning Login User permission' check box. Click 'save' at the bottom of the page.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-salesforce-authenticator-only-for-users-with-the-lightning-login-user-permission",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

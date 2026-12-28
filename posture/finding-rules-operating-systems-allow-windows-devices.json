@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Controls access from Windows PCs and laptops. Can enforce Duo at Windows login. Essential for most enterprise environments. Recommended Value: Should be equal to [ Never ]",
+  "finding_id": "160000827",
+  "finding_type": "Operating systems Allow Windows devices is not enforced",
+  "generates_finding": false,
+  "name": "Operating systems Allow Windows devices",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/operating-systems-allow-windows-devices",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. Navigate to the Operating Systems section. Select Allow Windows Devices to permit authentication from Windows devices. Enable Encourage users to update immediately when their Windows version becomes out of date or reaches end of life. Enable Block versions immediately to block access from unsupported or outdated Windows versions.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/operating-systems-allow-windows-devices",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

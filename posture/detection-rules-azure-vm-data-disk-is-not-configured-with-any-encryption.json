@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AZURE_DISK"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Virtual Machines with unencrypted data disks are susceptible to data breaches if compromised. This misconfiguration exposes sensitive data stored on these disks to unauthorized access. Azure managed disks offer Server-Side Encryption (SSE) with platform-managed keys by default. Disabling or not utilizing this default encryption leaves data disks vulnerable. Attackers gaining access to the Virtual Machine could directly access and exfiltrate sensitive information stored on unencrypted data disks, leading to data loss, regulatory violations, and reputational damage. The impact of this misconfiguration is significant data exposure and potential breaches. Default encryption, or using customer-managed keys, provides robust data protection at rest. Implementing these measures ensures data confidentiality even if the Virtual Machine is compromised, significantly reducing the risk of data loss or theft. To mitigate this, ensure all Azure Virtual Machine data disks leverage default SSE with platform-managed keys or are explicitly encrypted with customer-managed keys. Regularly audit disk encryption settings to identify and remediate any unencrypted disks.",
+  "finding_id": "60000725",
+  "finding_type": "Azure VM data disk is not configured with any encryption",
+  "generates_finding": true,
+  "name": "Azure VM data disk is not configured with any encryption",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-vm-data-disk-is-not-configured-with-any-encryption",
+  "platform_module": "CSPM",
+  "remediation": "Log in to the Azure Portal Navigate to 'Disks' Select the reported OS disk you want to modify Select 'Encryption' under 'Settings' Select 'Encryption Type' according to your encryption requirement. Click on 'Save'",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-vm-data-disk-is-not-configured-with-any-encryption",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

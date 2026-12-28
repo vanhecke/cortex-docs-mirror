@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Restrict members with admin permissions from deleting or transferring repositories in GitHub to prevent accidental or unauthorized changes. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000370",
+  "finding_type": "Members with admin permissions for repositories can delete or transfer repositories' for Github is not disabled",
+  "generates_finding": false,
+  "name": "Disable 'members with admin permissions for repositories can delete or transfer repositories' for Github",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-members-with-admin-permissions-for-repositories-can-delete-or-transfer-repositories",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In top right corner of GitHub, click your profile photo, then click Your organizations > Next to the organization, click Settings. Go to Access > Member privileges. Disable \"Allow members to delete or transfer repositories for this organization\" option in the \"Admin repository permissions\" section.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-members-with-admin-permissions-for-repositories-can-delete-or-transfer-repositories",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

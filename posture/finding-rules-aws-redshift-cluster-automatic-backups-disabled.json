@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "REDSHIFT_CLUSTER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Automated snapshots provide continuous backup protection for AWS Redshift clusters, enabling point-in-time recovery of cluster data. When the automated snapshot retention period is set to 0, automated backups are disabled. Disabling automated snapshots is only possible on legacy dc2 and ds2 node types. Without automated backups, the cluster data cannot be recovered in the event of accidental deletion, corruption, or a ransomware attack.",
+  "finding_id": "60001554",
+  "finding_type": "Data asset without automatic backups",
+  "generates_finding": false,
+  "name": "AWS Redshift Cluster Automatic Backups Disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/aws-redshift-cluster-automatic-backups-disabled",
+  "platform_module": "CSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/aws-redshift-cluster-automatic-backups-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

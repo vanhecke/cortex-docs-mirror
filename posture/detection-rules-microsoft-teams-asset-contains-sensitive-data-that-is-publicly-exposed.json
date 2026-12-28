@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_PERSONAL_WORKSPACE",
+    "MICROSOFT_TEAMS_WORKSPACE"
+  ],
+  "attack_tactics": [
+    "TA0010 (TA0010)"
+  ],
+  "attack_techniques": [
+    "T1537 (T1537)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "MICROSOFT_OFFICE_365"
+  ],
+  "description": "This rule detects Microsoft Teams workspaces (channels/personal chats) where files containing sensitive data are publicly accessible via 'Anyone with the link' on the backing SharePoint/OneDrive storage. Organizations should enforce strict sharing policies to prevent public exposure of sensitive content.",
+  "finding_id": "80000033",
+  "finding_type": "Asset contains a File that is publicly exposed",
+  "generates_finding": true,
+  "name": "Microsoft Teams Asset Contains Sensitive Data that is Publicly Exposed",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/microsoft-teams-asset-contains-sensitive-data-that-is-publicly-exposed",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Locate the file in the Teams channel Files tab (channel files live in SharePoint) or in OneDrive → 'Microsoft Teams Chat Files' (chat files). Open 'Manage access' on the file and delete any 'Anyone with the link' entries. Restrict remaining links to 'Specific people' or 'People in '. Alternatively, restrict tenant-wide via SharePoint admin center → Policies → Sharing and Teams admin center → Users → Guest/External access.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/microsoft-teams-asset-contains-sensitive-data-that-is-publicly-exposed",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

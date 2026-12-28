@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "AWS_IAM_USER",
+    "AZURE_ACTIVE_DIRECTORY_USER",
+    "GOOGLE_DOMAIN_USERS",
+    "OCI_IAM_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP",
+    "OCI"
+  ],
+  "description": "Identifies cloud users that do not have Multi-Factor Authentication (MFA) enabled. Without MFA, identities are significantly more vulnerable to credential stuffing, phishing, and brute-force attacks, increasing the risk of unauthorized access and account takeover.",
+  "finding_id": "40000007",
+  "finding_type": "Identity without MFA found",
+  "generates_finding": false,
+  "name": "Identity without MFA Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-without-mfa-found",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-without-mfa-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows configuring who can invite the members to the board and projects. Also, the user can configure who can be invited. Recommended Value: Should be equal to [ Company admins and team admins ]",
+  "finding_id": "160001247",
+  "finding_type": "Invitation is not configured",
+  "generates_finding": false,
+  "name": "Team Level: Invitation",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-invitation",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on your 'Profile icon' in the top-right corner. Select 'Profile' option from the dropdown menu. Click on 'Teams' from the left menu and select the Team. Click on the team name and the expand the right sidebar panel. Click on the 'Settings' tab. Toggle the 'Invitation' option as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-invitation",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

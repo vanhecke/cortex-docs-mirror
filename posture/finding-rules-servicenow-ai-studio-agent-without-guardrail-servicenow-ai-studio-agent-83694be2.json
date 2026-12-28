@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_AI_STUDIO_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified an agent that is operating without any guardrail configuration. Guardrails define safety boundaries and behavioral constraints for AI agents; without them, agents may produce harmful, biased, or policy-violating outputs, and are more susceptible to prompt injection and misuse.",
+  "finding_id": "180000009",
+  "finding_type": "No system instructions configured",
+  "generates_finding": false,
+  "name": "ServiceNow AI Studio Agent without Guardrail",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/servicenow-ai-studio-agent-without-guardrail-servicenow-ai-studio-agent-83694be2",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/servicenow-ai-studio-agent-without-guardrail-servicenow-ai-studio-agent-83694be2",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

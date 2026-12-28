@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allows ticket creation from any variation of the Zendesk support email. Increases risk of spam and impersonation. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002262",
+  "finding_type": "Accept Wildcard Emails is not configured",
+  "generates_finding": false,
+  "name": "Accept Wildcard Emails",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/accept-wildcard-emails",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to Zendesk Admin Center. Go to Channels → Email. Scroll to 'Accept wildcard emails'. Uncheck the box to disable. Click Save.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/accept-wildcard-emails",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

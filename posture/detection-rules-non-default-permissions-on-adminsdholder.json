@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_CONTAINER"
+  ],
+  "attack_tactics": [
+    "TA0003 (TA0003)",
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies non-default permissions on the AdminSDHolder object. AdminSDHolder controls the ACL template applied to all privileged accounts. Modifying its permissions can grant persistent backdoor access.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Non-default permissions on AdminSDHolder",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-default-permissions-on-adminsdholder",
+  "platform_module": "ITDR",
+  "remediation": "Remove non-default permissions from the AdminSDHolder object. Only SYSTEM, Domain Admins, and Enterprise Admins should have permissions on AdminSDHolder. Use ADSI Edit or PowerShell to review and remove unauthorized ACEs.",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-default-permissions-on-adminsdholder",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

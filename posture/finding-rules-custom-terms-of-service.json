@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set custom terms of service that members and guests will have to accept before using Slack. If you already have a URL for your custom terms of service, you can enter that instead. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001957",
+  "finding_type": "Custom Terms of Service is not configured",
+  "generates_finding": false,
+  "name": "Custom Terms of Service",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-terms-of-service",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From your desktop, click your organization name in the sidebar. Hover over Tools & settings, then click Organization settings. Click Settings on the left, then select Organization settings. Click Enable next to Custom terms of service. Enter your Terms of service. Note that there is a limit of 16,000 characters. Choose whether guests will use the same TOS as members or create one specifically for them. Click Next. Decide whether existing members and guests will be required to accept your custom terms the next time they sign in to Slack. Click Enable custom terms of service to finish.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-terms-of-service",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

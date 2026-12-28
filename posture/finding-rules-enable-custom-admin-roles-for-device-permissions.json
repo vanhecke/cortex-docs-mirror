@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Create custom admin roles with granular permissions for managing devices. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000043",
+  "finding_type": "Custom admin roles for device permissions is not enabled",
+  "generates_finding": false,
+  "name": "Enable custom admin roles for device permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-custom-admin-roles-for-device-permissions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Admin Console, click Settings > Features. Select the recommended value for 'Enable custom admin roles for device permissions'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-custom-admin-roles-for-device-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

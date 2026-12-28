@@ -1,0 +1,37 @@
+{
+  "asset_types": [
+    "AWS_THIRD_PARTY_VENDOR_ACCOUNT",
+    "AZURE_THIRD_PARTY_VENDOR_ACCOUNT",
+    "GCP_THIRD_PARTY_VENDOR_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0009 (TA0009)"
+  ],
+  "attack_techniques": [
+    "T1530 (T1530)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP"
+  ],
+  "description": "Identifies third-party vendor identities that have read permissions on assets containing sensitive data. Compromise of a third-party vendor identity could allow an attacker to access, collect, or exfiltrate sensitive information. Read access should be limited to the minimum actions and resource scope required for the workload.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Third-Party Vendor with Read Access to Sensitive Data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/third-party-vendor-with-read-access-to-sensitive-data",
+  "platform_module": "DSPM",
+  "remediation": "Manual steps: AWS Third Party Vendor Account - Review and restrict the third-party vendor's access permissions: Sign in to the AWS Management Console and open IAM. Locate the IAM roles or cross-account trusts in your account that grant access to the third-party vendor {entity}. Review every attached and inline policy that grants access to sensitive data assets. Confirm which access permissions and destination resources are required by the vendor integration. Remove unnecessary permissions and narrow each policy's resource scope to the minimum required resources. Save the policy changes, verify the vendor integration still functions, and confirm that the vendor retains only the required access to sensitive data assets. Azure Third Party Vendor Account - Review and restrict the third-party vendor's access permissions: Sign in to the Azure Portal and open Microsoft Entra ID. Locate the enterprise application or service principal associated with the third-party vendor {entity}. Open Access control (IAM) on the relevant sensitive data assets and review role assignments for the vendor's identity. Confirm which access permissions and resource scopes are required by the vendor integration. Remove unnecessary role assignments or replace broad roles with a least-privileged built-in or custom role. Save the changes, verify the vendor integration still functions, and confirm that the vendor retains only the required access to sensitive data assets. GCP Third Party Vendor Account - Review and restrict the third-party vendor's access permissions: Sign in to the Google Cloud Console and open IAM & Admin > IAM. Locate the service account or external identity associated with the third-party vendor {entity}. Review roles granted to that identity on sensitive data assets and their parent resources. Confirm which access permissions and resource scopes are required by the vendor integration. Remove unnecessary role bindings or replace broad roles with a least-privileged predefined or custom role. Save the changes, verify the vendor integration still functions, and confirm that the vendor retains only the required access to sensitive data assets.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/third-party-vendor-with-read-access-to-sensitive-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

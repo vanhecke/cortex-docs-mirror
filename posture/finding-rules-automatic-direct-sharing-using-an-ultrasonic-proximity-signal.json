@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Automatic direct sharing using an ultrasonic proximity signal. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002457",
+  "finding_type": "Automatic direct sharing using an ultrasonic proximity signal is not configured",
+  "generates_finding": false,
+  "name": "Automatic direct sharing using an ultrasonic proximity signal",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-direct-sharing-using-an-ultrasonic-proximity-signal",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to the Zoom web portal as an admin. Go to Room Management > Zoom Rooms. Choose the location (account, location, floor, or room) you want to configure. Click Edit for the specific room or Account Settings for the account. Go to the Meeting tab. Find the setting \"Automatic direct sharing using ultrasonic proximity signal\". Toggle it",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatic-direct-sharing-using-an-ultrasonic-proximity-signal",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

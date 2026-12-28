@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows service principals to create workspaces, connections, and deployment pipelines. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003113",
+  "finding_type": "Service principals can create workspaces, connections, and deployment pipelines is not configured",
+  "generates_finding": false,
+  "name": "Service principals can create workspaces, connections, and deployment pipelines",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/service-principals-can-create-workspaces-connections-and-deployment-pipelines",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Service principals can create workspaces, connections, and deployment pipelines' under Developer settings Choose the toogle button according to the suggested recommended value .",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/service-principals-can-create-workspaces-connections-and-deployment-pipelines",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

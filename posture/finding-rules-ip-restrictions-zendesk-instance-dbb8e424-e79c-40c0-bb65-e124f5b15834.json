@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Restricts agent access to specific trusted IP addresses. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002248",
+  "finding_type": "IP Restrictions is not configured",
+  "generates_finding": false,
+  "name": "IP Restrictions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-restrictions-zendesk-instance-dbb8e424-e79c-40c0-bb65-e124f5b15834",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Zendesk instance as an admin. Open Admin Center → Account → Security → Advanced → IP Restrictions. Enable IP restriction by checking 'Only allow listed IP addresses'. Add trusted office and VPN IP ranges to the whitelist. Save the configuration and test access from allowed networks.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-restrictions-zendesk-instance-dbb8e424-e79c-40c0-bb65-e124f5b15834",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When using end-user email features, respect the email privacy settings stored in the Individual object. This setting has no effect on the Email Opt Out setting in contacts, leads, and person accounts. To enforce email privacy settings, also turn on Data Protection and Privacy. Privacy settings are enforced regardless of record visibility. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000137",
+  "finding_type": "Email privacy settings is not enforced",
+  "generates_finding": false,
+  "name": "Enforce email privacy settings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-email-privacy-settings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Deliverability' in the quick find box. Set the suggested value for the 'Enforce email privacy settings' check box. Click 'save' at the top of the page.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-email-privacy-settings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AMAZON_MQ_BROKER"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1190 (T1190)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Publicly accessible Amazon MQ brokers expose sensitive data and increase the risk of unauthorized access. Malicious actors can exploit this misconfiguration to gain control of the message broker, potentially leading to data breaches and service disruptions. Amazon MQ brokers should reside within a Virtual Private Cloud (VPC) for secure communication. Exposing them publicly bypasses network security controls, enabling attackers to intercept messages or inject malicious ones without authentication. This exposes sensitive data transmitted through the broker to unauthorized access. A publicly accessible Amazon MQ broker compromises data confidentiality and integrity. Maintaining private connectivity through a VPC ensures that only authorized systems within your network can communicate with the broker, significantly reducing the attack surface and protecting sensitive data. To mitigate this risk, restrict Amazon MQ broker access to your VPC. Configure security groups to allow inbound traffic only from trusted IP addresses or other VPC resources. Regularly review and update security group configurations to maintain strong security posture.",
+  "finding_id": "60000418",
+  "finding_type": "AWS MQ is publicly accessible",
+  "generates_finding": true,
+  "name": "AWS MQ is publicly accessible",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-mq-is-publicly-accessible",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Amazon MQ Broker - This remediation plan addresses the issue of a publicly accessible AWS MQ broker, which poses a security risk by exposing sensitive data to unauthorized access. The plan involves creating a new, private MQ broker and migrating applications to use the new broker's endpoints: Create a New Private MQ Broker: Navigate to the Amazon MQ service in the AWS console. Select the publicly accessible broker from the list of brokers. From 'Details' section, copy all the configuration information. Within 'Users' section, locate and copy the ActiveMQ Web Console access credentials. Click on 'Brokers' from left panel, click on 'Create broker'. Configure the new broker using the details copied from the existing broker (refer to steps above). Provide a unique name for the new broker. Expand to 'Additional settings' section, select the 'Access type' to 'Private access' under the 'Network settings' section. Provide the other configurations copied from the existing broker and click 'Next'. Click on 'Create broker'. Migrate Applications: Once the new private broker is created, update your applications to use the new broker's endpoints. Delete the Publicly Accessible Broker: Select the publicly accessible broker from the list of brokers. Click on 'Delete'. Confirm the deletion by entering the broker name and clicking on 'Delete'. Note: Carefully review and test the steps before implementing them to avoid disrupting your applications. Ensure that the new private broker is properly configured and accessible to your applications before deleting the publicly accessible broker. CLI code: Amazon MQ Broker - This command creates non the publicly accessible Amazon MQ broker: aws mq create-broker --broker-name <new_broker_name> --engine-type ActiveMQ --engine-version <engine_version> --host-instance-type <host_instance_type> --no-publicly-accessible --users Username=<username>,Password=<password> --configuration Id=<configuration_id>,Revision=<configuration_revision> --deployment-mode <deployment-mode> --region ${entity} Amazon MQ Broker - This command deletes the publicly accessible Amazon MQ broker identified by the resource ID. This will resolve the security issue by removing the public access point to the broker: aws mq delete-broker --broker-id ${entity} --region ${entity} Terraform code: Amazon MQ Broker - This Terraform code snippet modifies the existing 'aws_mq_broker' resource to set the 'publicly_accessible' attribute to 'false'. This will ensure that the MQ broker is no longer accessible from the public internet, addressing the security vulnerability identified by the policy: # Modify existing MQ broker to be private resource \"aws_mq_broker\" \"example\" { # ... existing configuration ... publicly_accessible = false }",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-mq-is-publicly-accessible",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

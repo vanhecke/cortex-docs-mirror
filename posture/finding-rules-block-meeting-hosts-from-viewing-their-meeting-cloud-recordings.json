@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If set to true, meeting hosts cannot view their meeting cloud recordings. Only the admins who have recording management privilege can access them. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002435",
+  "finding_type": "Meeting hosts from viewing their meeting cloud recordings is not blocked",
+  "generates_finding": false,
+  "name": "Block meeting hosts from viewing their meeting cloud recordings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-meeting-hosts-from-viewing-their-meeting-cloud-recordings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us) as an admin (Account Management > Account Settings > Recording tab). Under \"Cloud recording downloads,\" choose \"Only authenticated users can view cloud recordings\" (or similar wording). Enable \"Require authentication to view cloud recordings\". Optionally, add password protection, disable downloads, or restrict by email domain in the same section.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-meeting-hosts-from-viewing-their-meeting-cloud-recordings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

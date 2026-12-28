@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set LAN Manager authentication level to 'Send NTLMv2 response only. Refuse LM & NTLM' to enforce stronger authentication protocols, preventing weaker authentication methods. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000603",
+  "finding_type": "LAN Manager authentication level to 'Send NTLMv2 response only. Refuse LM & NTLM is not set",
+  "generates_finding": false,
+  "name": "Set LAN Manager authentication level to 'Send NTLMv2 response only. Refuse LM & NTLM'",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-lan-manager-authentication-level-to-send-ntlmv2-response-only-refuse-lm-ntlm",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-lan-manager-authentication-level-to-send-ntlmv2-response-only-refuse-lm-ntlm",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

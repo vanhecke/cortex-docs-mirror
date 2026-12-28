@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Activate the SNC Access Control plugin to control access to your instances by ServiceNow Support personnel. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001746",
+  "finding_type": "SNC Access Control Plugin is not enabled",
+  "generates_finding": false,
+  "name": "SNC Access Control Plugin",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/snc-access-control-plugin",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Use the Navigation Filter (All > Filter) to filter on 'sys_plugins.list'. Use search field to locate the plugin with id 'com.snc.snc_access_control'. If the plugin is installed, it will appear in the search results. Check the activation status of the plugin. If the plugin is activated the property 'Active' will be 'true', otherwise it will be 'false. If the plugin is not installed it wont appear in search result, follow these steps to install the plugin : https://docs.servicenow.com/bundle/washingtondc-platform-security/page/administer/security/task/t_ActivateSNCAccessControl.html.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/snc-access-control-plugin",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

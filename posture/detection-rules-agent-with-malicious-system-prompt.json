@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "ANTHROPIC_AGENT",
+    "ATLASSIAN_ROVO_AGENT",
+    "BOX_AGENT",
+    "CHATGPT_AGENT",
+    "GEMINI_ENTERPRISE_AGENT",
+    "GLEAN_AGENT",
+    "MICROSOFT_AGENT365_AGENT",
+    "MS_COPILOT_STUDIO_AGENT",
+    "SERVICENOW_AI_STUDIO_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified agents whose system prompts contain potentially malicious instructions. System prompts define the agent's core behavior and boundaries; injecting malicious directives at this level can cause the agent to exfiltrate data, bypass safety controls, or perform unauthorized actions on behalf of users. This represents a high-severity risk as the compromise is embedded in the agent's foundational configuration.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Agent with Malicious System Prompt",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-with-malicious-system-prompt",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to the agent's management page. Select the agent. Review the system prompt for any malicious or unauthorized instructions. Remove or replace any malicious content in the system prompt. Save and publish the updated agent configuration.",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-with-malicious-system-prompt",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

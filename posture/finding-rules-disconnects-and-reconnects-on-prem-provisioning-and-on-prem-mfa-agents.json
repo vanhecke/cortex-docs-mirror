@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The notifications for on-prem provisioning and MFA agents in Okta include alerts for agent disconnections, provisioning failures, retry attempts, and reconnections, which are logged in the system log and can be configured to notify administrators of issues. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000090",
+  "finding_type": "On-prem provisioning and on-prem MFA agents experiencing intermittent disconnections",
+  "generates_finding": false,
+  "name": "Disconnects and reconnects: On-prem provisioning and on-prem MFA agents",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disconnects-and-reconnects-on-prem-provisioning-and-on-prem-mfa-agents",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Okta Admin Console with the Admin account. Navigate to Settings > Account. In the Admin email notifications section, click on \"Edit\" and then go to the Global notifications. Checkbox Disconnects and Reconnects: On-Prem Provisioning and On-Prem MFA Agents. Click \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disconnects-and-reconnects-on-prem-provisioning-and-on-prem-mfa-agents",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

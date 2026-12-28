@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_ACTIVE_DIRECTORY_USER"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1078.004 (T1078.004)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Identifies Azure guest users that have write permissions on one or more assets containing sensitive data. External B2B identities are not governed by the organization's full identity lifecycle and may increase the risk of sensitive data modification or destruction if compromised. Write access should be limited to the minimum actions and destination assets required.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Guest User with Write Access to Sensitive Data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/guest-user-with-write-access-to-sensitive-data",
+  "platform_module": "DSPM",
+  "remediation": "Manual steps: Azure Active Directory User - Review and restrict the identity's access across sensitive data assets: Sign in to the Azure portal and locate the source identity {entity}. Review its role assignments across sensitive data assets. Revoke assignments that are not required, and replace remaining access with least-privilege roles scoped to necessary actions and destinations. Validate that {entity} can access only the required sensitive data assets.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/guest-user-with-write-access-to-sensitive-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

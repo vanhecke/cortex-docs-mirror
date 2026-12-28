@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure the settings on this page to improve your organization’s email deliverability. Some settings apply to emails sent through Salesforce and emails sent through external accounts that you can connect to Salesforce. Other settings apply to emails sent through Salesforce or email relay. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000183",
+  "finding_type": "Bounce Management (Emails from Salesforce or Email Relay Only) is not enforced",
+  "generates_finding": false,
+  "name": "Bounce Management (Emails from Salesforce or Email Relay Only)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/bounce-management-emails-from-salesforce-or-email-relay-only",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To enable Bounce Management: System administrator needs to navigate to Setup > Deliverability. Check the \"Activate bounce management\" checkbox",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/bounce-management-emails-from-salesforce-or-email-relay-only",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

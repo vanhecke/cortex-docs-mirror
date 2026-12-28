@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates whether site users in the same site can see each other regardless of the organization-wide defaults (true) or not (false). This setting does not apply to guest users. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000149",
+  "finding_type": "Community User Visibility is not enabled",
+  "generates_finding": false,
+  "name": "Enable Community User Visibility",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-community-user-visibility",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Sharing Settings' in the quick find box and go to it. Click edit at the top of the page. In the 'User Visibility Settings' section set the suggested value for the 'Site User Visibility' check box. Click 'save' at the bottom of the table.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-community-user-visibility",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

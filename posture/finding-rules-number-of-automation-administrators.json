@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "NINTEX_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the user to view/manage the automation administrators in the application. Recommended Value: At most [ 5 ]",
+  "finding_id": "160002759",
+  "finding_type": "Number of Automation Administrators is not reviewed",
+  "generates_finding": false,
+  "name": "Number of Automation Administrators",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-automation-administrators",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' tab at the top right corner. Click on 'User Management' from the left panel. Navigate to the 'Users' section. Manage role as per suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-automation-administrators",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

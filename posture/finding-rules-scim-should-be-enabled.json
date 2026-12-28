@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "A SCIM security integration allows the automated management of user identities and groups (i.e. roles) by creating an interface between Snowflake and a third-party Identity Provider (IdP). Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001976",
+  "finding_type": "SCIM Should Be is not enabled",
+  "generates_finding": false,
+  "name": "SCIM Should Be Enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/scim-should-be-enabled",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. If SCIM security integration exist, enable it using ALTER SECURITY INTEGRATION query (https://docs.snowflake.com/en/sql-reference/sql/alter-security-integration-scim). Else create and enable SCIM security integration using CREATE SECURITY INTEGRATION query (https://docs.snowflake.com/en/sql-reference/sql/create-security-integration-scim).",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/scim-should-be-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

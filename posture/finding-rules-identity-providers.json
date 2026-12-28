@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "PING_IDENTITY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Using an external identity provider allows linked users to authenticate using the credentials provided by the external identity provider. An external identity provider includes mapping PingOne user attributes to attributes from the identity provider. Recommended Value: At least [ 1 ]",
+  "finding_id": "160000636",
+  "finding_type": "Identity Providers is not configured",
+  "generates_finding": false,
+  "name": "Identity Providers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-providers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'PingIdentity' from the left navigate panel. Select Environments. Click on the 'Connections' icon from the left side panel. Navigate to the 'Identity Providers' section. Click on the 'External IDPs' from the left panel. Click on the 'Add Provider' button. Select the identity providers from the listed options. Add the required details and save the changes.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-providers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

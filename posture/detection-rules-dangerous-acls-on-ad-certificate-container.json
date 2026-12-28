@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_CONTAINER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [
+    "T1649 (T1649)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies non-default permissions on AD Certificate Services PKI containers (NTAuthCertificates, Public Key Services, Certification Authorities). Unauthorized access can be abused to manipulate the PKI trust chain.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Dangerous ACLs on AD certificate container",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dangerous-acls-on-ad-certificate-container",
+  "platform_module": "ITDR",
+  "remediation": "Remove non-default permissions from the certificate container. Only Enterprise Admins and Cert Publishers should have permissions on PKI containers. Review ACEs using ADSI Edit on CN=Public Key Services,CN=Services,CN=Configuration.",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dangerous-acls-on-ad-certificate-container",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

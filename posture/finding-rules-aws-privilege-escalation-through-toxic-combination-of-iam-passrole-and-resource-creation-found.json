@@ -1,0 +1,27 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "This entity had permissions to perform a combination of actions resulting in privilege escalation through the use of iam:PassRole and the creation of a resource",
+  "finding_id": "40000043",
+  "finding_type": "AWS Privilege Escalation Through Toxic Combination of iam:PassRole and Resource Creation found",
+  "generates_finding": false,
+  "name": "AWS Privilege Escalation Through Toxic Combination of iam:PassRole and Resource Creation found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/aws-privilege-escalation-through-toxic-combination-of-iam-passrole-and-resource-creation-found",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/aws-privilege-escalation-through-toxic-combination-of-iam-passrole-and-resource-creation-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

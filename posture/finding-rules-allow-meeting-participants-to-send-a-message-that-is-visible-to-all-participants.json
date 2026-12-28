@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow meeting participants to send a message that is visible to all participants. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002367",
+  "finding_type": "Allow meeting participants to send a message that is visible to all participants is not configured",
+  "generates_finding": false,
+  "name": "Allow meeting participants to send a message that is visible to all participants",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-meeting-participants-to-send-a-message-that-is-visible-to-all-participants",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Meeting\" tab. Under \"In Meeting (Basic)\", locate the setting \"Meeting chat\". Toggle the \"Meeting chat\" setting.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-meeting-participants-to-send-a-message-that-is-visible-to-all-participants",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

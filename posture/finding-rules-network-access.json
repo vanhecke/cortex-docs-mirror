@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATABRICKS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configures network access mode. If you choose Full access, outbound internet access remains unrestricted. If you choose restricted access - Outbound access is limited to specified destinations. If any are not restricted access and enforced the setting will fail. Recommended Value: Should be equal to [ RESTRICTED_ACCESS (ENFORCED) ]",
+  "finding_id": "160000875",
+  "finding_type": "Network access is not enforced",
+  "generates_finding": false,
+  "name": "Network access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/network-access",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Databricks Administration. In the sidebar, click Cloud Resources. Click Network. Create new network policy. Choose a network access mode for all policies.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/network-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

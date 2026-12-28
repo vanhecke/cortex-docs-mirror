@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DOCHUB_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows users to log in with google. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002621",
+  "finding_type": "Login with Google is not restricted",
+  "generates_finding": false,
+  "name": "Login with Google",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/login-with-google",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select your organization under 'ORGANIZATIONS' section from left panel. Click on 'Settings' from the left panel. Click on 'Security' from the left menu. Navigate to the 'Providers' for the Authentication setting. Select the suggested value against 'Google'. Click the 'Save Changes' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/login-with-google",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies computer accounts configured for unconstrained Kerberos delegation. Accounts with unconstrained delegation can be more easily targeted for Kerberos-based attacks as they can impersonate any account.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Computer account with unconstrained delegation",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-account-with-unconstrained-delegation",
+  "platform_module": "ITDR",
+  "remediation": "Reconfigure the computer account to use constrained delegation or resource-based constrained delegation instead of unconstrained delegation. In Active Directory Users and Computers, open the computer properties, go to the Delegation tab, and select 'Trust this computer for delegation to specified services only'.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-account-with-unconstrained-delegation",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AZURE_STORAGE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Storage accounts without Secure Transfer enabled are vulnerable to data breaches. Disabling this feature allows access via insecure HTTP, exposing sensitive data during transit to interception and unauthorized modification. The service setting \"Secure Transfer Required\" in Azure Storage Accounts enforces secure connections (HTTPS) for all data transfers. Disabling it exposes data to man-in-the-middle attacks and eavesdropping, compromising data confidentiality and integrity. Attackers can intercept data transmitted over HTTP, leading to data theft or manipulation. The impact of this misconfiguration is significant data exposure, potentially leading to data breaches, regulatory non-compliance, and reputational damage. Enforcing HTTPS protects data in transit, ensuring only authorized users can access storage accounts securely. This best practice minimizes the attack surface and strengthens the overall security posture. Mitigate this risk by enabling \"Secure Transfer Required\" for all Azure Storage Accounts. Regularly audit storage account configurations to ensure compliance. Consider implementing network segmentation and intrusion detection systems for added protection.",
+  "finding_id": "60000081",
+  "finding_type": "Azure Storage Account without Secure transfer enabled",
+  "generates_finding": true,
+  "name": "Azure Storage Account without Secure transfer enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-storage-account-without-secure-transfer-enabled",
+  "platform_module": "CSPM",
+  "remediation": "To enable secure transfer feature on your storage account, follow below URL: https://learn.microsoft.com/en-gb/azure/storage/common/storage-require-secure-transfer#require-secure-transfer-for-an-existing-storage-account",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-storage-account-without-secure-transfer-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

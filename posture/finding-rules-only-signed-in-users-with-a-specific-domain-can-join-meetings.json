@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Only signed in users with a specific domain can join meetings. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002438",
+  "finding_type": "Only signed in users with a specific domain can join meetings is not configured",
+  "generates_finding": false,
+  "name": "Only signed in users with a specific domain can join meetings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-signed-in-users-with-a-specific-domain-can-join-meetings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us) as an admin (Account Management > Account Settings > Meeting tab). Under \"Security\", find \"Only authenticated users can join meetings\" and enable it. Next to the now enabled setting, you'll see an \"Edit\" button. Click it. Choose the option that allows specifying domains (it might be called \"Zoom users with specified domains\" or similar). Enter the allowed domain(s) (e.g., yourcompany.com). You can enter multiple domains separated by commas.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-signed-in-users-with-a-specific-domain-can-join-meetings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

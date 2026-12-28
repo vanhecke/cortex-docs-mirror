@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_ENTRAID_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure whether your Conditional Access policies will accept claims from other Microsoft Entra tenants when external users access your resources. The default settings apply to all external Microsoft Entra tenants except those with organization-specific settings. Select this checkbox to allow your Conditional Access policies to trust MFA claims from external organizations. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001344",
+  "finding_type": "Inbound access settings - Trust settings - Trust multifactor authentication from Microsoft Entra tenants is not properly configured",
+  "generates_finding": false,
+  "name": "Inbound access settings - Trust settings - Trust multifactor authentication from Microsoft Entra tenants",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/inbound-access-settings-trust-settings-trust-multifactor-authentication-from-microsoft-entra",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Entra Admin Portal (https://entra.microsoft.com/). Navigate to Identity->External Identities ->Cross-tenant access settings from left panel. Navigate to Default settings. Click on \"Edit inbound defaults\" under Inbound access settings. Navigate to B2B direct connect -> Trust settings. Uncheck \"Trust multifactor authentication from Microsoft Entra tenants\". Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/inbound-access-settings-trust-settings-trust-multifactor-authentication-from-microsoft-entra",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

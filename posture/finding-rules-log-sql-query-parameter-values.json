@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "In Snowflake, CLIENT_ENABLE_LOG_INFO_STATEMENT_PARAMETERS is a session parameter that controls whether the SQL statement parameters are logged in the query history for a session. Specifically, when this parameter is set to TRUE, Snowflake will log the actual values of the parameters used in SQL queries. This can be useful for debugging or auditing purposes, but it can also pose a security risk if sensitive data is being passed as parameters, since those values will be visible in the query history. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002014",
+  "finding_type": "Log SQL Query Parameter Values is not enabled",
+  "generates_finding": false,
+  "name": "Log SQL Query Parameter Values",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/log-sql-query-parameter-values",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to your Snowflake account via the Web UI. Go to the Worksheet tab. Set CLIENT_ENABLE_LOG_INFO_STATEMENT_PARAMETERS to recommended value using ALTER ACCOUNT SET query (https://docs.snowflake.com/en/user-guide/admin-account-management#altering-parameters-for-your-account)",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/log-sql-query-parameter-values",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

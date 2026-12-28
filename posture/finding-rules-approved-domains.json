@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WRIKE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows adding domains, which can be automatically granted a license based on SCIM user provisioning. Recommended Value: At least [ 1 ]",
+  "finding_id": "160002891",
+  "finding_type": "Approved Domains is not configured",
+  "generates_finding": false,
+  "name": "Approved Domains",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/approved-domains",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon in the top right corner. Click on 'Settings'. Click on 'Security' from the left panel. Navigate to the 'Approved Domains' section. Click on the 'Add domain' hyperlink. Enter the suggested domain into the text field. Follow the steps as suggested in the pop-up window with instructions on approving domains. Click on the 'Save Changes' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/approved-domains",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

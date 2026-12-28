@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enforce basic authorization for JSONv2 requests in ServiceNow to ensure secure API interactions. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000409",
+  "finding_type": "Enforcing JSONv2 requests with basic authorization for ServiceNow is not enabled",
+  "generates_finding": false,
+  "name": "Enable enforcing JSONv2 requests with basic authorization for ServiceNow",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-enforcing-jsonv2-requests-with-basic-authorization-for-servicenow",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Set the following property 'glide.basicauth.required.jsonv2' as true. For setting ServiceNow properties, see Add system property documentation.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-enforcing-jsonv2-requests-with-basic-authorization-for-servicenow",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

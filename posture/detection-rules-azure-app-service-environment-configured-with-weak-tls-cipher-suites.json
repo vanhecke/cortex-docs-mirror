@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AZURE_APP_SERVICE_ENVIRONMENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure App Service Environments configured with weak TLS cipher suites expose sensitive data to attackers. Using outdated or weak cipher suites allows eavesdropping and decryption of communications, leading to data breaches and compliance violations. App Service Environments provide isolated hosting for web applications and APIs. A misconfiguration involving weak TLS cipher suites weakens the security of these environments, potentially enabling unauthorized access. Attackers can exploit these weaknesses to intercept and decrypt data transmitted between clients and the App Service Environment. The impact of this misconfiguration includes data breaches, unauthorized access to sensitive information, and potential regulatory non-compliance. Strong cipher suites provide robust encryption, protecting data in transit and preventing unauthorized access. Employing strong cipher suites is crucial for maintaining the confidentiality and integrity of data within the App Service Environment. To mitigate this risk, configure Azure App Service Environments to use strong TLS cipher suites such as TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 and TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256. Regularly review and update cipher suite configurations to ensure they align with current security best practices and industry standards.",
+  "finding_id": "60000887",
+  "finding_type": "Azure App Service Environment configured with weak TLS cipher suites",
+  "generates_finding": true,
+  "name": "Azure App Service Environment configured with weak TLS cipher suites",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-app-service-environment-configured-with-weak-tls-cipher-suites",
+  "platform_module": "CSPM",
+  "remediation": "Refer to the documentation: https://learn.microsoft.com/en-us/azure/app-service/environment/app-service-app-service-environment-custom-settings",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-app-service-environment-configured-with-weak-tls-cipher-suites",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

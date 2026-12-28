@@ -1,0 +1,36 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE",
+    "DATADOG_TENANT",
+    "FIGMA_ORGANIZATION",
+    "MICROSOFT_365_TENANT",
+    "MICROSOFT_ENTRAID_TENANT",
+    "OKTA_INSTANCE",
+    "SALESFORCE_ORGANIZATION",
+    "SERVICENOW_INSTANCE",
+    "SNOWFLAKE_ACCOUNT",
+    "ZOHO_ONE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "While many of your apps or app functions could potentially expose sensitive or private data, other operations within your apps may carry less risk. For this reason, a blanket policy on the level of authentication required to access your SaaS apps may not provide a balance between security and accessibility. Define a policy that governs how and when users are prompted to verify their identity commensurate with the associated risk.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Authentication requirements are enforced such that the level of authentication aligns with the possible risks",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/authentication-requirements-are-enforced-such-that-the-level-of-authentication-aligns-with-the",
+  "platform_module": "SSPM",
+  "remediation": "Cisco Duo: Cisco Duo Instance - Please follow steps below to remediate violation for : Verified Duo Push Code Length DataDog: Datadog Tenant - Please follow steps below to remediate violation for : Require Multi-Factor Authentication Figma: Figma Organization - Please follow steps below to remediate violation for : Authentication Method Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Turn on Sign-in Risk Policy, Please follow steps below to remediate violation for : Atlassian mobile app security - Users that are affected by policies, Please follow steps below to remediate violation for : Apply access control rule (ACL) validation when server-side records are accessed using GlideAjax APIs within a client script for ServiceNow Microsoft Entraid Tenant - Please follow steps below to remediate violation for : Inbound access settings - Trust settings - Trust multifactor authentication from Microsoft Entra tenants, Please follow steps below to remediate violation for : Inbound access settings - Trust settings - Trust compliant devices, Please follow steps below to remediate violation for : Inbound access settings - Trust settings - Trust Microsoft Entra hybrid joined devices Okta: Okta Instance - Please follow steps below to remediate violation for : Authentication Method Chain, Please follow steps below to remediate violation for : IDP MyAccount API 2FA If Possible Salesforce: Salesforce Organization - Please follow steps below to remediate violation for : Let users verify their identity by text (SMS), Please follow steps below to remediate violation for : Prevent identity verification by email when other methods are registered ServiceNow: Servicenow Instance - Please follow steps below to remediate violation for : Check Impersonation on ACL Evaluation in HR App, Please follow steps below to remediate violation for : Restrict Access to Custom Journal Entries, Please follow steps below to remediate violation for : Require Authorization for XML Output Requests, Please follow steps below to remediate violation for : Require Authorization for SCHEMA Requests, Please follow steps below to remediate violation for : Require Authorization for Data Broker Rest API, Please follow steps below to remediate violation for : Disable Legacy AngularJS Behavior, Please follow steps below to remediate violation for : Disallow Target Cloning, Please follow steps below to remediate violation for : Enforce Scoped ACL Access for Information Request Playbooks, Please follow steps below to remediate violation for : Enforce Scope Security for Public Sector Digital Services, Please follow steps below to remediate violation for : Enforce Application Scope Restrictions Snowflake: Snowflake Account - Please follow steps below to remediate violation for : Allow Client MFA Caching Zoho One: Zoho One Organization - Please follow steps below to remediate violation for : MFA lifetime, Please follow steps below to remediate violation for : Allow backup recovery codes",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/authentication-requirements-are-enforced-such-that-the-level-of-authentication-aligns-with-the",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

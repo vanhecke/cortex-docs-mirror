@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Disable 'LinkedIn account connections' to prevent users from connecting their personal LinkedIn accounts to your organization's systems or applications, thereby reducing the risk of data leakage or unauthorized access through social engineering. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000282",
+  "finding_type": "Ensure 'LinkedIn account connections' is disabled",
+  "generates_finding": false,
+  "name": "Ensure 'LinkedIn account connections' is disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-linkedin-account-connections-is-disabled",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To disable LinkedIn account connections: Navigate to Microsoft Entra ID admin center https://entra.microsoft.com/ Click to expand Microsoft Entra ID > Users select User settings. Under LinkedIn account connections select No. Click Save at the top of the page.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-linkedin-account-connections-is-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

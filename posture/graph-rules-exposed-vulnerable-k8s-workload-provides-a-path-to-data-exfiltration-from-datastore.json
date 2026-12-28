@@ -1,0 +1,29 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP"
+  ],
+  "description": "An internet-exposed Kubernetes workload, with an exploitable RCE vulnerability and a privileged container, provides a path to break out to its node VM and exfiltrate data from a datastore using the node VM's service account.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Exposed vulnerable K8s workload provides a path to data exfiltration from datastore",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-graph-based-rules/graph-rules-by-name/exposed-vulnerable-k8s-workload-provides-a-path-to-data-exfiltration-from-datastore",
+  "platform_module": "PLATFORM",
+  "remediation": "Patch the RCE vulnerability on the workload and remove privileged container settings. If possible, restrict internet access. Apply least-privilege to the node VM's service account and tighten the permissions on the datastore.",
+  "rule_type": "Graph",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-graph-based-rules/graph-rules-by-name/exposed-vulnerable-k8s-workload-provides-a-path-to-data-exfiltration-from-datastore",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

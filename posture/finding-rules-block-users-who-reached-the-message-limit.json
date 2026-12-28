@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Block users who have reached the message limit to prevent email abuse. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000472",
+  "finding_type": "Users who reached the message limit is not blocked",
+  "generates_finding": false,
+  "name": "Block users who reached the message limit",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-users-who-reached-the-message-limit",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Ensure that all users have an assigned outbound anti-spam policy with the ‘Over limit action’ option set to recommended values which is “Restrict the user from sending mail”, by either updating your existing policies or creating new ones.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-users-who-reached-the-message-limit",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Manage remote site settings in Salesforce to control and secure external web service interactions. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000379",
+  "finding_type": "Remote Site for Salesforce is not enabled",
+  "generates_finding": false,
+  "name": "Remote Site for Salesforce",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remote-site-for-salesforce",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To create a Remote Site Setting, you can: Go to Setup Enter Remote Site Settings in the Quick Find box Select Remote Site Settings Click New Remote Site Enter the Remote Site Name and Remote Site URL Optionally, enter a description Select the Active checkbox Click Save & New",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remote-site-for-salesforce",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers where the Print Spooler service is active. This service is not required for Domain Controller functionality and poses a security risk.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain Controller with the print spooler service running",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-with-the-print-spooler-service-running",
+  "platform_module": "ITDR",
+  "remediation": "Disable the Print Spooler service on the Domain Controller. Run 'Stop-Service Spooler' and 'Set-Service Spooler -StartupType Disabled' in PowerShell. Domain Controllers rarely need print services, and the Print Spooler has been exploited in attacks such as PrintNightmare.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-controller-with-the-print-spooler-service-running",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

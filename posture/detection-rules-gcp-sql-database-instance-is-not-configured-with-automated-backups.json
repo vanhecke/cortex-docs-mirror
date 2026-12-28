@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "GOOGLE_CLOUD_SQL_DB_INSTANCE"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "GCP SQL database instances lacking automated backups risk data loss and potential service disruption. These instances are vulnerable to accidental deletion, ransomware attacks, or other unforeseen events that could compromise critical data. GCP SQL database instances rely on automated backups for data protection and recovery. Disabling or neglecting to configure automated backups introduces significant security risks. Without regular backups, data recovery after an incident becomes significantly more difficult or impossible, leading to business disruption and potential financial losses. The impact of this misconfiguration includes complete data loss and extended downtime. Automated backups provide a crucial recovery mechanism, minimizing data loss and recovery time following a security incident or accidental data deletion. Regular backups are essential for business continuity and data protection. To mitigate this misconfiguration, enable automated backups on all GCP SQL database instances. Configure backup schedules appropriate to the data's criticality and recovery requirements.",
+  "finding_id": "60000434",
+  "finding_type": "GCP SQL database instance is not configured with automated backups",
+  "generates_finding": true,
+  "name": "GCP SQL database instance is not configured with automated backups",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-sql-database-instance-is-not-configured-with-automated-backups",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Google Cloud SQL DB Instance - Manual remediation steps: Login to GCP Console Navigate to 'SQL' Click on the reported SQL instance From the left menu go to 'Backups' Go to section 'Settings', click on 'EDIT' From the pop-up window 'Edit backups settings' click on 'Automated backups' Provide a time window from the available dropdown Click on 'Save'",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-sql-database-instance-is-not-configured-with-automated-backups",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

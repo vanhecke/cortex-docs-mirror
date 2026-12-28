@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Edit overly permissive Certificate Templates with privileged EKU (Any purpose EKU or No EKU) (ESC2) to prevent the misuse of certificates for unintended purposes, such as code signing or authentication. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000291",
+  "finding_type": "Edit overly permissive Certificate Template with privileged EKU (Any purpose EKU or No EKU) (ESC2)",
+  "generates_finding": false,
+  "name": "Edit overly permissive Certificate Template with privileged EKU (Any purpose EKU or No EKU) (ESC2)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-overly-permissive-certificate-template-with-privileged-eku-any-purpose-eku-or-no-eku-esc2",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Identify the vulnerable certificate template. Perform at least one of the following possible remediations: Remove EKU’s enabling arbitrary usage (e.g. Any purpose). Remove overly permissive enrollment permissions, which allows any user to enroll certificate based on that certificate template. Enable “CA certificate manager approval” requirement.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-overly-permissive-certificate-template-with-privileged-eku-any-purpose-eku-or-no-eku-esc2",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "OCI_IAM_POLICY"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "OCI"
+  ],
+  "description": "OCI Policy is Excessive",
+  "finding_id": "40005527",
+  "finding_type": "OCI identity with excessive policy found",
+  "generates_finding": false,
+  "name": "OCI Policy is Excessive",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/oci-policy-is-excessive",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/oci-policy-is-excessive",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

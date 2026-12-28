@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to enable the Always show Zoom Webinar as the webinar topic setting. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002450",
+  "finding_type": "Always show Zoom Webinar as the webinar topic setting is not properly configured",
+  "generates_finding": false,
+  "name": "Always show Zoom Webinar as the webinar topic setting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/always-show-zoom-webinar-as-the-webinar-topic-setting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings. Under \"Schedule Webinar,\" find \"Always display 'Zoom Webinar' as the webinar topic.\" Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/always-show-zoom-webinar-as-the-webinar-topic-setting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

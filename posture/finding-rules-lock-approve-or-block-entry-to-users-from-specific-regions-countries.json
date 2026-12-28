@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Lock setting 'Approve or block entry to users from specific regions/countries' to prevent subusers from changing. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002315",
+  "finding_type": "Approve or block entry to users from specific regions/countries is not restricted",
+  "generates_finding": false,
+  "name": "Lock: Approve or block entry to users from specific regions/countries",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-approve-or-block-entry-to-users-from-specific-regions-countries",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the profile page expand the 'Account Management' section of side navigation panel. Click 'Account Settings' from the expanded section. Click the Meeting tab In the security section click on the lock button next to 'Approve or block entry for users from specific countries/regions.' Click lock on the pop-up that appears.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-approve-or-block-entry-to-users-from-specific-regions-countries",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allows admins to control how long a team member can stayed logged in without interacting with dropbox.com (for example, 48 hours of inactivity).Web session control helps safeguard access to organization data by allowing admins to control how long team members can be logged into dropbox.com. Recommended Value: Should be one of these values: [ 10 minutes ], [ 30 minutes ]",
+  "finding_id": "160000932",
+  "finding_type": "Idle web session length is not configured",
+  "generates_finding": false,
+  "name": "Idle web session length",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-web-session-length",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the dropbox application. Click on 'Admin console' menu from left menu bar. Click on 'Settings' menu from left menu bar. Click on 'Web session control' option under 'Additional settings' section. Select suggested value for 'Idle session length' dropdown. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/idle-web-session-length",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "BAMBOOHR_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the user to view/manage the admins in the application. Recommended Value: At most [ 5 ]",
+  "finding_id": "160002526",
+  "finding_type": "Full Admin is not configured",
+  "generates_finding": false,
+  "name": "Full Admin",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/full-admin",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' icon from the top right corner. Navigate to the 'Account' section. Click on 'Access Levels' in the left panel. Click on the 'Full Admin' tab. Manage the role as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/full-admin",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

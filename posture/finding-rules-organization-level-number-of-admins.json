@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the user to view/manage the admins in the application. Recommended Value: At most [ 5 ]",
+  "finding_id": "160001251",
+  "finding_type": "Number of admins is not configured",
+  "generates_finding": false,
+  "name": "Organization Level: Number of admins",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-number-of-admins",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select the Team from the left panel. Click on profile icon from top right corner. Navigate to 'Users' section from left panel. Click on 'All Users' option from left panel and select 'Active Users' tab. Manage users from the the list having 'Company Admin' role.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-number-of-admins",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

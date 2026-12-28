@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CHATGPT_AGENT_TOOL"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "Identifies a ChatGPT Enterprise agent that uses legacy authentication (HTTP Basic Auth) for its custom action tools. Legacy authentication methods lack modern security controls such as token expiration, scoped permissions, and multi-factor authentication, making the agent vulnerable to credential theft and unauthorized access.",
+  "finding_id": "180000004",
+  "finding_type": "Agent Tool uses legacy authentication",
+  "generates_finding": false,
+  "name": "ChatGPT Enterprise Agent with Legacy Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/chatgpt-enterprise-agent-with-legacy-authentication-chatgpt-agent-tool-307f267c",
+  "platform_module": "SSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/chatgpt-enterprise-agent-with-legacy-authentication-chatgpt-agent-tool-307f267c",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

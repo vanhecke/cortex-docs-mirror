@@ -1,0 +1,38 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE",
+    "CISCO_MERAKI_ORGANIZATION",
+    "DATABRICKS_ACCOUNT",
+    "DATADOG_TENANT",
+    "DROPBOX_TEAM",
+    "JAMF_PRO_INSTANCE",
+    "MICROSOFT_365_TENANT",
+    "MICROSOFT_TEAMS_TENANT",
+    "NINTEX_TENANT",
+    "POWER_BI_TENANT",
+    "WORKDAY_TENANT",
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "All critical apps have logging and monitoring in place to ensure that your InfoSec and SOC teams are alerted whenever anomalous activity or events are detected.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "All critical apps are monitored and configured to trigger alerts when an outage or security incident occurs",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/all-critical-apps-are-monitored-and-configured-to-trigger-alerts-when-an-outage-or-security",
+  "platform_module": "SSPM",
+  "remediation": "Cisco Duo: Cisco Duo Instance - Please follow steps below to remediate violation for : Email, Please follow steps below to remediate violation for : Push notification, Please follow steps below to remediate violation for : Usage analytics Cisco Meraki: Cisco Meraki Organization - Please follow steps below to remediate violation for : Clients fail to connect to the wireless network Databricks: Databricks Account - Please follow steps below to remediate violation for : Enhanced security monitoring DataDog: Datadog Tenant - Please follow steps below to remediate violation for : Notification from monitor alerts, Please follow steps below to remediate violation for : Notifications from security signal assignments, Please follow steps below to remediate violation for : Notifications from Case Management, Please follow steps below to remediate violation for : Events API Emails Dropbox: Dropbox Team - Please follow steps below to remediate violation for : Sensitive content in team folders shared externally, Please follow steps below to remediate violation for : Mass data move, Please follow steps below to remediate violation for : Mass deletion, Please follow steps below to remediate violation for : Sign-in from a high-risk country, Please follow steps below to remediate violation for : Too many sign-in attempts Jamf Pro: JamfPro Instance - Please follow steps below to remediate violation for : Engage Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Ensure Office 365 Management Activity API is Enabled for some workloads (see description) Microsoft Teams Tenant - Please follow steps below to remediate violation for : Notification mode, Please follow steps below to remediate violation for : Record an event, Please follow steps below to remediate violation for : Chat, Please follow steps below to remediate violation for : Send urgent messages using priority notifications Nintex: Nintex Tenant - Please follow steps below to remediate violation for : Instance Alerts Power Bi: Power Bi Tenant - Please follow steps below to remediate violation for : Workspace admins can turn on monitoring for their workspaces (preview), Please follow steps below to remediate violation for : Microsoft can store query text to aid in support investigations Workday: Workday Tenant - Please follow steps below to remediate violation for : Switch on Data Entry Check everywhere, Please follow steps below to remediate violation for : hcm - Switch on Data Entry Check everywhere Zoom: Zoom Account - Please follow steps below to remediate violation for : Notify the host when a cloud recording is available, Please follow steps below to remediate violation for : Notify any alternative hosts when a cloud recording is available, Please follow steps below to remediate violation for : Notify the person who scheduled the meeting or webinar for the host when a cloud recording is available",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/all-critical-apps-are-monitored-and-configured-to-trigger-alerts-when-an-outage-or-security",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

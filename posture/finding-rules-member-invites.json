@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows members to invite people to the team. Recommended Value: Should be equal to [ Off ]",
+  "finding_id": "160000942",
+  "finding_type": "Member Invites is not configured",
+  "generates_finding": false,
+  "name": "Member Invites",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/member-invites",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin console' from the left panel. Click on the 'Settings' option from the left panel. Navigate to the 'Members' section. Click on 'Membership'. Toggle the 'Members can invite people to the team' to the suggested value. Click on the 'Save' button at the bottom.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/member-invites",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AMAZON_MSK_CLUSTER"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685.002 (T1685.002)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Amazon Managed Streaming for Kafka (MSK) clusters lacking enhanced monitoring are susceptible to performance degradation and operational issues. This misconfiguration hinders proactive identification of bottlenecks and potential problems within the cluster. MSK's enhanced monitoring, specifically the 'PER_TOPIC_PER_BROKER' level, provides detailed insights into individual topics and brokers. Without this, identifying performance issues, resource utilization problems, or security breaches becomes significantly more difficult, potentially leading to service disruptions and data loss. Attackers could exploit performance limitations or undetected issues to gain unauthorized access or disrupt operations. The impact of this misconfiguration includes delayed problem detection, leading to extended periods of suboptimal performance or complete outages. Resource exhaustion, unnoticed security incidents, and difficulty troubleshooting are likely outcomes. Implementing 'PER_TOPIC_PER_BROKER' monitoring allows for early detection and resolution of issues, optimizing resource allocation, and ensuring the overall health and security of the MSK cluster. To mitigate this risk, ensure all MSK clusters are configured with at least 'PER_TOPIC_PER_BROKER' monitoring. Regularly review cluster monitoring data to identify and address performance anomalies promptly.",
+  "finding_id": "60000959",
+  "finding_type": "AWS MSK clusters not configured with enhanced monitoring",
+  "generates_finding": true,
+  "name": "AWS MSK clusters not configured with enhanced monitoring",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-msk-clusters-not-configured-with-enhanced-monitoring",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Amazon MSK Cluster - Manual remediation steps: To configure MSK clusters with enhanced monitoring: Sign in to the AWS console. Navigate to the Amazon MSK console. In the navigation pane, choose 'Clusters'. Then, select the reported cluster. For 'Action', select 'Edit monitoring'. Select either 'Enhanced partition-level monitoring' or 'Enhanced topic-level monitoring' option. Choose 'Save changes'.",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-msk-clusters-not-configured-with-enhanced-monitoring",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

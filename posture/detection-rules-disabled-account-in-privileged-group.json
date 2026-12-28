@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0003 (TA0003)",
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies disabled accounts that remain members of privileged groups. When an account is disabled, it should be removed from privileged groups to prevent accidental reactivation and simplify user management.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Disabled account in privileged group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/disabled-account-in-privileged-group",
+  "platform_module": "ITDR",
+  "remediation": "Remove the disabled account from all privileged groups. In Active Directory Users and Computers, open the account properties, go to the 'Member Of' tab, and remove the account from privileged groups such as Domain Admins, Enterprise Admins, etc. If the account is no longer needed, schedule it for deletion after a monitoring period.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/disabled-account-in-privileged-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

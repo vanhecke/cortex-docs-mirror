@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies accounts configured for constrained delegation (msDS-AllowedToDelegateTo). Constrained delegation allows an account to impersonate users to specific services. This finding checks for the protocol transition flag (TRUSTED_TO_AUTH_FOR_DELEGATION), and identifies ghost SPNs (delegation targets whose hosts no longer exist in the environment). This finding serves as the base for detecting specific constrained delegation misconfigurations such as delegation to krbtgt, delegation to DC services, ghost SPN delegation, and protocol transition.",
+  "finding_id": "90000029",
+  "finding_type": "Identity with constrained delegation enabled",
+  "generates_finding": false,
+  "name": "Identity with constrained delegation enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-constrained-delegation-enabled",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/identity-with-constrained-delegation-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

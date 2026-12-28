@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Meeting passcode will be encrypted and included in the invite link to allow participants to join with just one click without having to enter the passcode. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002281",
+  "finding_type": "Embed passcode in invite link for one-click join is not encrypted",
+  "generates_finding": false,
+  "name": "Embed passcode in invite link for one-click join",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/embed-passcode-in-invite-link-for-one-click-join",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the profile page expand the 'Account Management' section of side navigation panel. Click 'Account Settings' from the expanded section. Click the Meeting tab In the security section toggle the switch for 'Embed passcode in invite link for one-click join' to on. Click enable on the pop-up that appears.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/embed-passcode-in-invite-link-for-one-click-join",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

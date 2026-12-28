@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AWS_BEDROCK_CUSTOM_MODEL"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "This Bedrock custom model was trained on data stored outside the organization. Training on external data introduces supply chain risk due to limited visibility into how that data is controlled. External data may contain inaccuracies, malicious payloads, or poisoned samples, compromising the integrity and trustworthiness of the model's outputs.",
+  "finding_id": "110000013",
+  "finding_type": "AI component trained on external data source",
+  "generates_finding": false,
+  "name": "AI Component Trained on External Data Source",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-component-trained-on-external-data-source-aws-bedrock-custom-model-5f1b6a6f",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ai-component-trained-on-external-data-source-aws-bedrock-custom-model-5f1b6a6f",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

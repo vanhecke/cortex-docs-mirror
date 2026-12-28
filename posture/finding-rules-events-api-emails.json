@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If your application does not have an existing Datadog integration, and you don’t want to create a custom Agent check, you can send events with email. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160000237",
+  "finding_type": "Events API Emails is not configured",
+  "generates_finding": false,
+  "name": "Events API Emails",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/events-api-emails",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Organization settings, then click the Event API emails. Click the New email. Select Plain text or Json and automatic emails generated.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/events-api-emails",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

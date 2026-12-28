@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Notifies administrators of any disruptions or reconnections between Okta and their active Directory (AD) agent. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000092",
+  "finding_type": "AD Agent experiencing intermittent disconnections",
+  "generates_finding": false,
+  "name": "Disconnects and reconnects: AD Agent",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disconnects-and-reconnects-ad-agent",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Okta Admin Console with your Admin Account. Navigate to Settings > Account. In the Admin email notifications section, click on \"Edit\", then go to the Global notifications. Checkbox disconnects and reconnects: AD agent. Click \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disconnects-and-reconnects-ad-agent",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

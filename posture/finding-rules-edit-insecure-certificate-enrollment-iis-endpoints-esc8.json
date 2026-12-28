@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Edit insecure certificate enrollment IIS endpoints (ESC8) to prevent unauthorized certificate enrollment and potential compromise of your certificate infrastructure. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000288",
+  "finding_type": "Edit insecure certificate enrollment IIS endpoints (ESC8) is not enabled",
+  "generates_finding": false,
+  "name": "Edit insecure certificate enrollment IIS endpoints (ESC8)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-insecure-certificate-enrollment-iis-endpoints-esc8",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: For each endpoint, follow these steps: Determine whether the endpoint is necessary and in regular use. If it is not used, it is advisable to disable it. Deactivate NTLM and Negotiate authentication providers for the IIS endpoint. If NTLM cannot be disabled, enable \"Require SSL\" and \"Require Extended Protection\" for the IIS endpoint. For more information, please refer to the security advisory in the \"Learn More\" section.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/edit-insecure-certificate-enrollment-iis-endpoints-esc8",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

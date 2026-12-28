@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates whether users must have read access to a record to see the record's name in lookup and system fields (true) or not (false). Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000150",
+  "finding_type": "Permission to view record names in lookup fields. is not required",
+  "generates_finding": false,
+  "name": "Require permission to view record names in lookup fields.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-permission-to-view-record-names-in-lookup-fields",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Sharing Settings' in the quick find box and go to it. Click edit at the top of the page. In the 'Other Settings' section set the suggested value for the 'Require permission to view record names in lookup fields' check box. Click 'save' at the bottom of the table.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-permission-to-view-record-names-in-lookup-fields",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

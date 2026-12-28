@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DOCHUB_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The setting allows single sign-on access for users with a domain email address. Recommended Value: At least [ 1 ]",
+  "finding_id": "160002624",
+  "finding_type": "Domain Settings is not properly configured",
+  "generates_finding": false,
+  "name": "Domain Settings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/domain-settings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select your organization under 'ORGANIZATIONS' section from left panel. Click on 'Settings' from the left panel. Click on 'Security' from the left menu. Navigate to the 'Domain Settings'. Click on the 'Add Domain' button. Enter the domain details.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/domain-settings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MONGODB_ATLAS_CLUSTER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "The MongoDB Atlas cluster is not configured with a customer-managed encryption key, so the data at rest is protected only by the provider-managed default key and the organization cannot independently control or revoke access to it.",
+  "finding_id": "80000038",
+  "finding_type": "MongoDB Atlas cluster without customer-managed encryption at rest",
+  "generates_finding": false,
+  "name": "MongoDB Atlas Cluster Without Customer-Managed Encryption at Rest",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mongodb-atlas-cluster-without-customer-managed-encryption-at-rest",
+  "platform_module": "DSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mongodb-atlas-cluster-without-customer-managed-encryption-at-rest",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

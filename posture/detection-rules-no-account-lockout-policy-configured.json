@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AD_DOMAIN"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [
+    "T1110 (T1110)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory domains where no account lockout policy is configured (lockout threshold is 0 or not set). Without an account lockout policy, brute-force password attacks are completely unrestricted.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "No account lockout policy configured",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/no-account-lockout-policy-configured",
+  "platform_module": "ITDR",
+  "remediation": "Configure an account lockout policy for the domain. This can be set via Group Policy: Computer Configuration > Policies > Windows Settings > Security Settings > Account Policies > Account Lockout Policy. Set the 'Account lockout threshold' to a reasonable value (e.g., 5-10 failed attempts). Also configure 'Account lockout duration' (e.g., 30 minutes) and 'Reset account lockout counter after' (e.g., 30 minutes). Alternatively, use PowerShell: Set-ADDefaultDomainPasswordPolicy -LockoutThreshold 10 -LockoutDuration 00:30:00 -LockoutObservationWindow 00:30:00. Ensure the change is applied to the Default Domain Policy GPO.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/no-account-lockout-policy-configured",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

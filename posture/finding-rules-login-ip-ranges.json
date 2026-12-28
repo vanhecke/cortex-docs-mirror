@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_MERAKI_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting specifies IP ranges from which administrators can access the dashboard and dashboard API. Recommended Value: At least [ 1 ]",
+  "finding_id": "160000756",
+  "finding_type": "Login IP ranges is not restricted",
+  "generates_finding": false,
+  "name": "Login IP ranges",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/login-ip-ranges",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Choose an organization. Hover on 'Organization' from the left side panel. Click on 'Settings' under 'CONFIGURE'. Navigate to the 'Security' section. Select the 'Limit Dashboard and Dashboard API access to these IP ranges' checkbox. Enter suggested values in the 'Enter one range of IP addresses per line' textbox. Click on the 'Save' button from the pop-up window at the bottom right corner.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/login-ip-ranges",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

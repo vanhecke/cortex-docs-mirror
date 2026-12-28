@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Client tokens are used to send events and logs from your user’s web and mobile applications. Deleting a client token that is linked to a RUM Application will cause your RUM Application to stop reporting. Recommended Value: Less than [ 5 ]",
+  "finding_id": "160000236",
+  "finding_type": "Client Token management is not configured",
+  "generates_finding": false,
+  "name": "Client Token",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/client-token",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Organization settings, then click the API keys or Client Tokens tab. Click the New Key or New Client Token button, depending on which you’re creating. Enter a name for your key or token. Click Create API key or Create Client Token.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/client-token",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHOPIFY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Detect unpublished embedded apps installed on Shopify. These apps may not have undergone Shopify's public review process, increasing the risk of unverified code execution, unmaintained integrations, and potential data exposure. Recommended Value: Should be equal to [ No unpublished apps found. ]",
+  "finding_id": "160002825",
+  "finding_type": "Published Embedded Apps is not configured",
+  "generates_finding": false,
+  "name": "Published Embedded Apps",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/published-embedded-apps",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on Settings at bottom left. Manage Unpublished Embedded Apps as per recommandation.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/published-embedded-apps",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

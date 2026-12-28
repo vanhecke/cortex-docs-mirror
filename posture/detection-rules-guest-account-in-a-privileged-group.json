@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [
+    "T1078 (T1078)",
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies the built-in Guest account (RID 501) as a member of a privileged Active Directory group. Guest membership in high-privilege groups is a security risk that allows anonymous or low-privilege users to gain elevated domain access.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Guest account in a privileged group",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/guest-account-in-a-privileged-group",
+  "platform_module": "ITDR",
+  "remediation": "Remove the Guest account from all privileged groups immediately. The built-in Guest account should never be a member of groups such as Domain Admins, Enterprise Admins, or Schema Admins. Investigate how the Guest account was added to these groups, as it may indicate a compromise.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/guest-account-in-a-privileged-group",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

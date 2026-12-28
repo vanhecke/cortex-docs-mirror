@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AD_GROUP_POLICY_OBJECT"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685.001 (T1685.001)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies GPOs where audit policies are not configured for critical security events. Without proper auditing of account logon, logon events, account management, DS access, and policy changes, attacks against Active Directory go completely undetected.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Audit policy not configured for critical events via GPO",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/audit-policy-not-configured-for-critical-events-via-gpo",
+  "platform_module": "ITDR",
+  "remediation": "Enable audit policies for all critical security event categories in the GPO. Navigate to Computer Configuration > Policies > Windows Settings > Security Settings > Advanced Audit Policy Configuration and enable both Success and Failure for: Account Logon, Logon/Logoff, Account Management, DS Access, and Policy Change.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/audit-policy-not-configured-for-critical-events-via-gpo",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

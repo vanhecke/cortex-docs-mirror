@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Prevent users from requesting certificates that are valid for arbitrary users based on the certificate template (ESC1). This helps prevent privilege escalation and unauthorized access. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000287",
+  "finding_type": "Users to request a certificate valid for arbitrary users based on the certificate template (ESC1) is not prevented",
+  "generates_finding": false,
+  "name": "Prevent users to request a certificate valid for arbitrary users based on the certificate template (ESC1)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/prevent-users-to-request-a-certificate-valid-for-arbitrary-users-based-on-the-certificate",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Identify the vulnerable certificate template. Perform at least one of the following possible remediations: Disable the “Supply in the request” configuration. Remove EKU’s enabling user authentication (e.g Client Authentication). Remove overly permissive enrollment permissions, which allows any user to enroll certificate based on that certificate template. Enable “CA certificate manager approval” requirement.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/prevent-users-to-request-a-certificate-valid-for-arbitrary-users-based-on-the-certificate",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

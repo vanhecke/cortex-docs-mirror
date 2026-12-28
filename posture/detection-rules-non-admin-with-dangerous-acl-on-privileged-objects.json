@@ -1,0 +1,37 @@
+{
+  "asset_types": [
+    "AD_GENERIC_PRINCIPAL",
+    "AD_GROUP",
+    "AD_SERVICE_ACCOUNT",
+    "AD_USER"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies non-admin identities with dangerous ACLs (GenericAll, WriteDacl, WriteOwner, GenericWrite) on privileged Active Directory objects.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Non-admin with dangerous ACL on privileged objects",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-admin-with-dangerous-acl-on-privileged-objects",
+  "platform_module": "ITDR",
+  "remediation": "Remove the dangerous permissions from the non-admin identity. Review and remove ACEs that grant GenericAll, WriteDacl, WriteOwner, or GenericWrite to non-admin users or groups.",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-admin-with-dangerous-acl-on-privileged-objects",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

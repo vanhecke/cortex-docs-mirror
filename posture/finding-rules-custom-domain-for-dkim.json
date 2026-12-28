@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Adds CNAME records to your DNS for domain-based DKIM signing. Strengthens brand identity and email trust. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002264",
+  "finding_type": "Custom Domain for DKIM is not configured",
+  "generates_finding": false,
+  "name": "Custom Domain for DKIM",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-domain-for-dkim",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to Zendesk Admin Center. Go to Channels → Email. Scroll to 'Custom domain for DKIM'. Add CNAME records for zendesk1 and zendesk2 in your DNS. Return to this setting and click 'Verify'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-domain-for-dkim",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

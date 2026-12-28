@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable the user impersonation unusual characters safety tip to alert users of potential impersonation risks. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000473",
+  "finding_type": "User impersonation unusual characters safety tip is not enabled",
+  "generates_finding": false,
+  "name": "Enable the user impersonation unusual characters safety tip",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-the-user-impersonation-unusual-characters-safety-tip",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Ensure that all users have an assigned anti-phishing policy with the ‘Enable users to protect’ and ‘Show user impersonation unusual characters safety tip’ options enabled, by either updating your existing policies or creating new ones.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-the-user-impersonation-unusual-characters-safety-tip",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

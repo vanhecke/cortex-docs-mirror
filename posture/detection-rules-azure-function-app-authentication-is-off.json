@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AZURE_APP_SERVICE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Function Apps with authentication disabled are susceptible to unauthorized access. This allows any actor to execute functions without proper authorization, potentially leading to data breaches or service disruptions. Azure Function Apps offer authentication settings to control access. Disabling authentication removes this crucial security layer, exposing the application to unauthenticated requests. Untrusted IPs can directly invoke functions, potentially executing malicious code or accessing sensitive data without any restrictions. The impact of this misconfiguration is significant. Compromised functions can lead to data exfiltration, unauthorized resource manipulation, or even complete application takeover. Implementing strong authentication mechanisms is crucial for securing Azure Function Apps and mitigating these risks. It prevents unauthorized access and ensures only legitimate users can interact with the application. To remediate, enable authentication on all Azure Function Apps. Utilize appropriate authentication methods like Active Directory, Azure Active Directory, or other identity providers. Regularly review and update authentication settings to maintain a robust security posture.",
+  "finding_id": "60000539",
+  "finding_type": "Azure Function App authentication is off",
+  "generates_finding": true,
+  "name": "Azure Function App authentication is off",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-function-app-authentication-is-off",
+  "platform_module": "CSPM",
+  "remediation": "Log in to the Azure portal Navigate to Function App Click on the reported Function App Under Settings section, Click on 'Authentication' Click on 'Add identity provider' Select an identity provider from the dropdown and choose other parameters as per your requirement Click on 'Add'",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-function-app-authentication-is-off",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

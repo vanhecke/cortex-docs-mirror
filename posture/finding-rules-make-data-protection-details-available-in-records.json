@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The Individual object stores details about data protection and privacy preferences. That way, you can respect your customers' wishes for how you handle their personal data. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000143",
+  "finding_type": "Make data protection details available in records is not enabled",
+  "generates_finding": false,
+  "name": "Make data protection details available in records",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/make-data-protection-details-available-in-records",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Data Protection and Privacy' in the quick find box and go to it. Click edit. Set the suggested value for the 'Make data protection details available in records' check box. Click 'save'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/make-data-protection-details-available-in-records",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

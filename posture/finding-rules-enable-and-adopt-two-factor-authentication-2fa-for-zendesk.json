@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enable and enforce two-factor authentication (2FA) for Zendesk to increase account security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000437",
+  "finding_type": "And adopt two-factor authentication (2FA) for Zendesk is not enabled",
+  "generates_finding": false,
+  "name": "Enable and adopt two-factor authentication (2FA) for Zendesk",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-and-adopt-two-factor-authentication-2fa-for-zendesk",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To require two-factor authentication In Admin Center, click Account in the sidebar, then select Security > Advanced. On the Authentication tab, select Require two-factor authentication. Click Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-and-adopt-two-factor-authentication-2fa-for-zendesk",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

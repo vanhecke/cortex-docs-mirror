@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows the users to sign back in after a period of inactivity. Recommended Value: Should be one of these values: [ 60 minutes ], [ 1 hours ]",
+  "finding_id": "160001292",
+  "finding_type": "Idle session timeout - Inactivity period is not configured",
+  "generates_finding": false,
+  "name": "Organization level: Idle session timeout - Inactivity period",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-idle-session-timeout-inactivity-period",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on your 'Profile icon' in the top-right corner. Select 'Admin console' from the dropdown menu. In the Admin console, click on 'Security' in the left-hand menu. Navigate to the 'Authentication' section under Security settings. Scroll down to the 'Idle session timeout' section. Toggle to enable the 'Automatically sign out inactive users' option Set the Inactivity period to 1 hour or 60 minutes.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/organization-level-idle-session-timeout-inactivity-period",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CELONIS_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting removes the user after the automatic team removal of locked users, making team governance easier. Recommended Value: Should be in range of [ 1 ] to [ 30 ]",
+  "finding_id": "160003006",
+  "finding_type": "Remove locked users is not configured",
+  "generates_finding": false,
+  "name": "Remove locked users",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remove-locked-users",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to and click on 'Admin & Settings' from the left panel. Click on the 'User Locking Policy' from the extended left panel. Enable the toggle button of 'Enable user locking policy'. Enable the toggle button of 'Remove locked users'. Select the suggested value from 'Remove users if the number of days after locking is more than' in the drop-down. Click the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remove-locked-users",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

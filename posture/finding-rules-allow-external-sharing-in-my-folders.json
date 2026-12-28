@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_WORKDRIVE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows users to share files and folders externally from My Folders. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002959",
+  "finding_type": "Allow external sharing in My Folders is not restricted",
+  "generates_finding": false,
+  "name": "Allow external sharing in My Folders",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-external-sharing-in-my-folders",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right corner. Click on Admin Console. Click on 'Settings' from the left panel. Click on the 'Sharing' option. Navigate to the 'Allow files and folders to be shared outside this team' section. Enable the 'Allow files and folders to be shared outside this team' toggle button. Navigate to the 'Allow external sharing in My Folders' section. Select the suggested value for 'Allow external sharing in My Folders'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-external-sharing-in-my-folders",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

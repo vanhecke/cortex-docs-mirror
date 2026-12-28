@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensure that SPF records are published for all Exchange Domains, Enhances email security and prevents spoofing by publishing SPF records. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000322",
+  "finding_type": "SPF records are published for all Exchange Domains is not ensured",
+  "generates_finding": false,
+  "name": "Ensure that SPF records are published for all Exchange Domains",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-spf-records-are-published-for-all-exchange-domains",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: follow the instructions on Set up SPF to help prevent spoofing - Office 365 Microsoft Learn",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-that-spf-records-are-published-for-all-exchange-domains",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

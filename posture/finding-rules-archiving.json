@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Store events in archive. Select from Amazon S3, Google Cloud Storage, or Azure Storage. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000248",
+  "finding_type": "Archiving is not configured",
+  "generates_finding": false,
+  "name": "Archiving",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/archiving",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Organization settings. Under Compliance Click on Audit Trail Settings. Click on New Archive next to Archiving. Select Archive Type and Configure your Bucket settings. Click Confirm.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/archiving",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

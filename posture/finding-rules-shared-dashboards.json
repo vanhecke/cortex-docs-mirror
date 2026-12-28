@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow users to share dashboards with viewers outside your Datadog organization. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000241",
+  "finding_type": "Shared Dashboards is not configured",
+  "generates_finding": false,
+  "name": "Shared Dashboards",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/shared-dashboards",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Organization settings. Click on Public Sharing. In the Setting Tab. Click on Shared Dashboard > Enable.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/shared-dashboards",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

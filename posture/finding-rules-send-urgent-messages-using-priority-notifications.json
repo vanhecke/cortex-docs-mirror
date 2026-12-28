@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If you turn on this setting, users can send messages using priority notifications. Priority notifications notify users every 2 minutes for 20 minutes or until messages that are marked as urgent are picked up and read by the recipient. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001600",
+  "finding_type": "Send urgent messages using priority notifications is not configured",
+  "generates_finding": false,
+  "name": "Send urgent messages using priority notifications",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/send-urgent-messages-using-priority-notifications",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Messaging\" tab in the left panel by clicking on it. Click and navigate to \"Messaging policies\". Click on \"Global (Org-wide default)\" policy. Toggle the switch \"Send urgent messages using priority notifications\" to select the recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/send-urgent-messages-using-priority-notifications",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

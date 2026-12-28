@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [
+    "T1558 (T1558)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies the AZUREADSSOACC computer account configured for Resource-Based Constrained Delegation (RBCD). An account with RBCD on the AZUREADSSOACC account could generate a Ticket Granting Service (TGS) request to the Azure tenant on behalf of the AZUREADSSOACC account as any user and impersonate that user.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Entra ID SSO computer account with RBCD enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/entra-id-sso-computer-account-with-rbcd-enabled",
+  "platform_module": "ITDR",
+  "remediation": "Remove the RBCD configuration from the AZUREADSSOACC computer account immediately. Clear the msDS-AllowedToActOnBehalfOfOtherIdentity attribute on the AZUREADSSOACC account. Investigate how this configuration was set, as it may indicate a compromise. RBCD on the Entra ID SSO account allows an attacker to impersonate any user to the Azure tenant.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/entra-id-sso-computer-account-with-rbcd-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

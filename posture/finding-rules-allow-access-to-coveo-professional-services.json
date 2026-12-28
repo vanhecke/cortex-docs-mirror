@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "COVEO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This settings will determine whether you authorize the Coveo Professional Services personnel to access and modify your organization on your behalf. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002607",
+  "finding_type": "Allow access to Coveo Professional Services is not configured",
+  "generates_finding": false,
+  "name": "Allow access to Coveo Professional Services",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-access-to-coveo-professional-services",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select the 'Organization' from the dropdown at the top right corner. Click on 'Organization' from the left menu. Click on 'Settings' under the organization submenu. Click on the 'Details' nav tab. Select suggested value for 'Allow access to Coveo Professional Services' checkbox.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-access-to-coveo-professional-services",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

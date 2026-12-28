@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SPLUNK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting can restrict access to unsupported hotlinked imports, which are dependencies in XML custom JavaScript Extensions that directly refer to Splunk product code. Recommended Value: Should be equal to [ Unsupported Hotlinked Imports restricted ]",
+  "finding_id": "160002066",
+  "finding_type": "Unsupported Hotlinked Imports is not restricted",
+  "generates_finding": false,
+  "name": "Unsupported Hotlinked Imports",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/unsupported-hotlinked-imports",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to 'Settings' on the top right of the dashboard. Click on the 'Server Settings' under the 'System' section. Click on 'Internal Library Settings'. Select the restriction option for the 'Unsupported Hotlinked Imports' button to restrict unsupported hotlinked imports as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/unsupported-hotlinked-imports",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

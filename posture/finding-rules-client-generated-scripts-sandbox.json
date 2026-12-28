@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SERVICENOW_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enables script sandboxing. Only those business rules and script includes marked as client callable are available, while certain back-end API calls are not. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001765",
+  "finding_type": "Client Generated Scripts Sandbox is not enabled",
+  "generates_finding": false,
+  "name": "Client Generated Scripts Sandbox",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/client-generated-scripts-sandbox",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to 'System Security' from the home page, then click 'High Security Properties' Select the suggested value from the 'Run client generated scripts (AJAXEvaluate and query conditions) inside of a reduced rights 'sandbox'. Click the 'Save' button at the bottom of the section.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/client-generated-scripts-sandbox",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

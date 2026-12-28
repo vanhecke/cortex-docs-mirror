@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SYNCPLICITY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The Custom Domain field requires administrators to specify a unique name for their URL. This URL will be used by your users to log into Syncplicity. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002857",
+  "finding_type": "Custom Domain is not required",
+  "generates_finding": false,
+  "name": "Custom Domain",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-domain",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the top right corner. Click on 'Settings'. Click on 'Custom domain and single sign-on' from the Manage Settings Account configuration. Enter the domain. Click on the 'Save changes' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-domain",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

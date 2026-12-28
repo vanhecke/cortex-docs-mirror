@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows team members to mention channels in messages. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001625",
+  "finding_type": "Mention channels in messages is not configured",
+  "generates_finding": false,
+  "name": "Mention channels in messages",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mention-channels-in-messages",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Teams\" tab in the left panel by clicking on it. Click and navigate to \"Manage teams\". Click on the team from the list to change its configuration. Click on \"Edit\" button beside \"Mentions\". Toggle the switch \"Mention channels in messages\" to select the recommended value. Click on \"Apply\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mention-channels-in-messages",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

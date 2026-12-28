@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_MERAKI_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Sends an alert if the security appliance establishes or loses its connection to the cellular network. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000793",
+  "finding_type": "A cellular gateway goes offline for minutes is not enabled",
+  "generates_finding": false,
+  "name": "A cellular gateway goes offline for minutes",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/a-cellular-gateway-goes-offline-for-minutes",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Meraki Dashboard. In the left-hand menu, click Network-wide. Under Network-wide, click Configure, Then select Alerts. Select a specific site on which the value need to be edited. Select suggested value for '\"A cellular gateway goes offline for minutes\"' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/a-cellular-gateway-goes-offline-for-minutes",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

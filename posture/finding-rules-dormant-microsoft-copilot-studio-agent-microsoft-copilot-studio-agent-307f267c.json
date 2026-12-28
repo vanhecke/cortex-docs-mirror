@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MS_COPILOT_STUDIO_AGENT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [],
+  "description": "Identifies agents that have shown no activity in the last 30 days. Specifically, this indicates agents that have not engaged in any chat interactions in that period. Dormant agents can become a security liability if compromised, as their inactivity might delay detection of malicious use.",
+  "finding_id": "180000003",
+  "finding_type": "Dormant agent activity detected",
+  "generates_finding": false,
+  "name": "Dormant Microsoft Copilot Studio Agent",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/dormant-microsoft-copilot-studio-agent-microsoft-copilot-studio-agent-307f267c",
+  "platform_module": "SSPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/dormant-microsoft-copilot-studio-agent-microsoft-copilot-studio-agent-307f267c",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

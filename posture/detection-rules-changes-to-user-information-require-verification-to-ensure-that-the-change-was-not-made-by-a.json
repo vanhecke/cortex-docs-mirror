@@ -1,0 +1,36 @@
+{
+  "asset_types": [
+    "BUSINESSMAP_INSTANCE",
+    "DROPBOX_TEAM",
+    "JAMF_PRO_INSTANCE",
+    "MICROSOFT_365_TENANT",
+    "MICROSOFT_TEAMS_TENANT",
+    "SALESFORCE_ORGANIZATION",
+    "SERVICENOW_INSTANCE",
+    "SLACK_ORGANIZATION",
+    "WORKDAY_TENANT",
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "To ensure that requests to change user information—email addresses, phone numbers, passwords—are legitimate, configure your apps to require verification before making the update. This prevents unauthorized users from gaining access to the user's account and to any sensitive or private data the user has access to.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Changes to user information require verification to ensure that the change was not made by a malicious actor",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/changes-to-user-information-require-verification-to-ensure-that-the-change-was-not-made-by-a",
+  "platform_module": "SSPM",
+  "remediation": "Businessmap: Businessmap Instance - Please follow steps below to remediate violation for : Do not send email confirmation upon email address change Dropbox: Dropbox Team - Please follow steps below to remediate violation for : File Locking Jamf Pro: JamfPro Instance - Please follow steps below to remediate violation for : Require Jamf Pro users to acknowledge edits Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Ensure the admin consent workflow is enabled, Please follow steps below to remediate violation for : Let users verify their identity by text (SMS) for Salesforce, Please follow steps below to remediate violation for : Require identity verification for change of email address for Salesforce, Please follow steps below to remediate violation for : Enable 'Hide Option to Enable or Disable Updates' Microsoft Teams Tenant - Please follow steps below to remediate violation for : Override the caller ID policy, Please follow steps below to remediate violation for : After hours greeting, Please follow steps below to remediate violation for : Business hours greeting, Please follow steps below to remediate violation for : Holiday greeting, Please follow steps below to remediate violation for : Shared voicemail greeting for call overflow, Please follow steps below to remediate violation for : Shared voicemail greeting for call timeout, Please follow steps below to remediate violation for : Shared voicemail greeting for no agents, Please follow steps below to remediate violation for : Welcome greeting Salesforce: Salesforce Organization - Please follow steps below to remediate violation for : Require identity verification for email address changes, Please follow steps below to remediate violation for : Require identity verification during multi-factor authentication (MFA) registration, Please follow steps below to remediate violation for : Require email confirmations for email address changes, Please follow steps below to remediate violation for : Identity Confirmation On Email Change ServiceNow: Servicenow Instance - Please follow steps below to remediate violation for : Minimize External User Registration Link Expiration Duration Slack: Slack Organization - Please follow steps below to remediate violation for : Allow users to change their display name Workday: Workday Tenant - Please follow steps below to remediate violation for : Enable Automatic Candidate Merging, Please follow steps below to remediate violation for : Automatically Reassign My Tasks Items Zendesk: Zendesk Instance - Please follow steps below to remediate violation for : Email Notifications on Password Change, Please follow steps below to remediate violation for : Ask Users to Register",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/changes-to-user-information-require-verification-to-ensure-that-the-change-was-not-made-by-a",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_MERAKI_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "These users should only get motion alerts and no other Meraki alerts. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000795",
+  "finding_type": "Custom recipients for motion alerts is not configured",
+  "generates_finding": false,
+  "name": "Custom recipients for motion alerts",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-recipients-for-motion-alerts",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Meraki Dashboard. In the left-hand menu, click Network-wide. Under Network-wide, click Configure, Then select Alerts. Select a specific site on which the value need to be edited. Select suggested value for 'Custom recipients for motion alerts' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/custom-recipients-for-motion-alerts",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

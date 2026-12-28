@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Dashboard Reports allow users with the \"Dashboard Reports Write\" permission to schedule and send PDF reports to designated email or Slack recipients. This can be useful for sharing insights with people who may not have a Datadog account. For added control, use the Domain Allowlist to restrict which email domains are allowed to receive to dashboard reports. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000240",
+  "finding_type": "Dashboard Reports is not restricted",
+  "generates_finding": false,
+  "name": "Dashboard Reports",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/dashboard-reports",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to Organization settings. Click on Public Sharing. In the Settings Tab > Dashboard Reports > Enable. You will receive a prompt click enable.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/dashboard-reports",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

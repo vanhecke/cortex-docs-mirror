@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If enabled (true), users can use a physical U2F-compatible security key for multi-factor authentication (MFA) and identity verification. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000177",
+  "finding_type": "U2F or WebAuthn Security Keys for Identity Verification is not enabled",
+  "generates_finding": false,
+  "name": "Enable U2F or WebAuthn Security Keys for Identity Verification",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-u2f-or-webauthn-security-keys-for-identity-verification",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Identity Verification' in the quick find box and go to it. Select Let users verify their identity with a physical security key (U2F or WebAuthn). From the Setup page search 'Identity Verification' in the quick find box and go to it.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-u2f-or-webauthn-security-keys-for-identity-verification",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

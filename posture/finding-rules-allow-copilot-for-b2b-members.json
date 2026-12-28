@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows external members from other organizations who have Copilot licenses to use Copilot when they join meetings hosted by your organization. Recommended Value: Should be equal to [ Disabled ]",
+  "finding_id": "160001608",
+  "finding_type": "Allow Copilot for B2B members is not configured",
+  "generates_finding": false,
+  "name": "Allow Copilot for B2B members",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-copilot-for-b2b-members",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Users\" tab in the left panel by clicking on it. Click on \"B2B member access\". Toggle the \"Allow Copilot for B2B members\" switch to recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-copilot-for-b2b-members",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

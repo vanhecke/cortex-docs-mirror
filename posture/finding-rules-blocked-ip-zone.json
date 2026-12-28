@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Create an IP zone that defines network perimeters around a set of IP addresses; an IP zone is comprised of both gateway and proxy IP addresses. Recommended Value: Should be equal to [ ACTIVE ]",
+  "finding_id": "160000048",
+  "finding_type": "Blocked Ip Zone is not configured",
+  "generates_finding": false,
+  "name": "Blocked Ip Zone",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/blocked-ip-zone",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In the Admin Console, go to Security Networks. Select the \"IP Zone\" option from the Add Zone dialog. In the \"Zone Name\" field, enter a name for the IP zone. Optional. Select Block access from IPs matching conditions listed in this zone to prevent matching IPs from accessing Okta; this also includes IP addresses found in the zone and IP chains. Enter the Gateway IP addresses and Trusted Proxy IP addresses. Separate IP addresses and ranges with a new line or a comma. You can add single IP addresses, IP ranges, or use CIDR notation. Click, save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/blocked-ip-zone",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

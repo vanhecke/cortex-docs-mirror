@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to generate a passcode when scheduling webinars. Participants must use the generated passcode to join the scheduled webinar. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002466",
+  "finding_type": "Generate a passcode when scheduling webinars is not required",
+  "generates_finding": false,
+  "name": "Generate a passcode when scheduling webinars",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/generate-a-passcode-when-scheduling-webinars",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings > Webinar tab. Under \"Security\", find \"Require a passcode for scheduling new webinars\". Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/generate-a-passcode-when-scheduling-webinars",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

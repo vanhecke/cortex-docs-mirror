@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Disable the option to continue running background apps when Google Chrome is closed to enhance security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000486",
+  "finding_type": "Continue running background apps when Google Chrome is closed is not disabled",
+  "generates_finding": false,
+  "name": "Disable 'Continue running background apps when Google Chrome is closed'",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-continue-running-background-apps-when-google-chrome-is-closed",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security Go to Vulnerability management > Recommendations Read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-continue-running-background-apps-when-google-chrome-is-closed",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Implement an anti-CSRF token in ServiceNow to protect against cross-site request forgery attacks. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000428",
+  "finding_type": "Anti-CSRF token for ServiceNow is not enabled",
+  "generates_finding": false,
+  "name": "Enable anti-CSRF token for ServiceNow",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-anti-csrf-token-for-servicenow",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Set the following property 'glide.security.use_csrf_token' as true. For setting ServiceNow properties, see Add system property documentation.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-anti-csrf-token-for-servicenow",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

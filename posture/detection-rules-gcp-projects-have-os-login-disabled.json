@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "GOOGLE_CLOUD_PROJECT_INFO"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685.002 (T1685.002)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "GCP projects with OS Login disabled pose a significant security risk, allowing unauthorized access to virtual machines. OS Login, a Google Cloud service, provides secure access to virtual machines using SSH keys tied to IAM users. Disabling it removes this crucial link between identity and access, hindering centralized key management and incident response. Attackers could exploit this by gaining access to an SSH key without triggering IAM-based alerts. The impact of this misconfiguration includes compromised virtual machines, data breaches, and lateral movement within the GCP environment. Maintaining OS Login ensures that SSH key access is centrally managed and revoking an IAM user's access immediately disables all associated SSH keys, mitigating risks from compromised credentials. To remediate this, enable OS Login on all GCP projects. Regularly review and update IAM permissions to ensure only authorized users have access to 'compute.instances.get' and 'compute.instances.ssh'. Implement strong password policies and multi-factor authentication for IAM users.",
+  "finding_id": "60000154",
+  "finding_type": "GCP Projects have OS Login disabled",
+  "generates_finding": true,
+  "name": "GCP Projects have OS Login disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-projects-have-os-login-disabled",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Google Cloud Project Info - Manual remediation steps: Login to GCP Portal Navigate to service 'Computer Engine' (Left Panel) For setting project-level OS login configuration, go to the 'Metadata' section under 'Settings'(from Left Panel) Click on the 'Edit' button If the metadata for 'enable-oslogin' is not set, click on '+Add item' and add metadata entry key as 'enable-oslogin' and the value as 'TRUE'/'true' Click on 'Save' to apply the changes You need to validate if any overriding instance-level metadata is set, Go to the tab 'VM instances', under section 'Virtual machines', For every instance, click on 'Edit' Under Custom metadata, remove any entry with key 'enable-oslogin' and the value 'FALSE'/'false' At the bottom of the 'VM instance details' page, click 'Save' to apply your changes to the instance.",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-projects-have-os-login-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

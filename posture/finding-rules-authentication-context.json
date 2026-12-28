@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_ENTRAID_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Authentication context is used to secure application data and actions in apps like SharePoint and Microsoft Cloud App Security. The list of recommended configurations provides an overview of all the actions that are required. After configuring these settings, apply authentication contexts to cloud apps, SharePoint sites, and other resources. Recommended Value: At least [ 1 ]",
+  "finding_id": "160001312",
+  "finding_type": "Authentication context is not enabled",
+  "generates_finding": false,
+  "name": "Authentication context",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/authentication-context",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Microsoft Entra ID' under 'Azure Services'. Click on 'Enterprise applications' from left menu. Click on 'Conditional Access' from left menu. Click on 'Authentication context' from left menu. Click on 'Authentication context' tab. Manage 'Authentication context' as per suggested value.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/authentication-context",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

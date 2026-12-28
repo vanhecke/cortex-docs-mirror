@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AD_DOMAIN"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [
+    "T1098 (T1098)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies non-privileged identities with write permissions on the domain NC head, enabling them to set the Server Trust Account flag and create rogue domain controllers.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Non-privileged users can set Server Trust Account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-privileged-users-can-set-server-trust-account",
+  "platform_module": "ITDR",
+  "remediation": "Remove write permissions from non-privileged identities on the domain NC head. Only Domain Admins and Enterprise Admins should have write access to the domain root object. Review ACEs on the domain DN using ADSI Edit or PowerShell.",
+  "rule_type": "Detection",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/non-privileged-users-can-set-server-trust-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

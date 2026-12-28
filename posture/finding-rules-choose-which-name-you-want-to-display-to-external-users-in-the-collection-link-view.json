@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOHO_WORKDRIVE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to set who can create and manage collections. Recommended Value: Should be equal to [ Collection creator's name ]",
+  "finding_id": "160002967",
+  "finding_type": "Choose which name you want to display to external users in the collection link view is not configured",
+  "generates_finding": false,
+  "name": "Choose which name you want to display to external users in the collection link view",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/choose-which-name-you-want-to-display-to-external-users-in-the-collection-link-view",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon from the top right corner. Click on Admin Console. Click on 'Settings' from the left panel. Click on the 'Sharing' option. Navigate to the 'Enable collections' section. Enable the toggle button for 'Enable collections'. Select the suggested value for 'Choose which name you want to display to external users in the collection link view'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/choose-which-name-you-want-to-display-to-external-users-in-the-collection-link-view",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

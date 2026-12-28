@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SPLUNK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting can restrict access to jQuery Libraries older than version 3.5 to avoid vulnerability. Recommended Value: Should be equal to [ jQuery Libraries older than 3.5 restricted ]",
+  "finding_id": "160002065",
+  "finding_type": "Jquery Libraries Older Than 3.5 is not restricted",
+  "generates_finding": false,
+  "name": "Jquery Libraries Older Than 3.5",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/jquery-libraries-older-than-3-5",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to 'Settings' on the top right of the dashboard. Click on the 'Server Settings' under the 'System' section. Click on the 'Internal Library Settings'. Select the restriction option for 'JQuery Libraries Older Than 3.5' as suggested.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/jquery-libraries-older-than-3-5",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

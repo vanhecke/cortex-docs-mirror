@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_POLICY_ASSIGNMENT"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685.002 (T1685.002)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure Virtual Machines with disabled Microsoft Defender for Cloud system updates monitoring are vulnerable to security threats. This misconfiguration leaves systems exposed to known vulnerabilities and exploits, hindering the timely application of critical security patches. Microsoft Defender for Cloud's system updates monitoring actively scans for and recommends updates to address security flaws in both Windows and Linux Virtual Machines. Disabling this feature prevents the detection and application of crucial security patches, potentially leading to successful exploitation of known vulnerabilities by attackers. Compromised systems could be used for data breaches, lateral movement within the cloud environment, or launching further attacks. The impact of this misconfiguration includes increased exposure to malware, ransomware, and other cyber threats. Failure to apply security updates can lead to significant data loss, financial losses, reputational damage, and regulatory non-compliance. Maintaining enabled system updates monitoring is critical for reducing the attack surface and improving the overall security posture. Implement a remediation strategy to enable Microsoft Defender for Cloud system updates monitoring on all Azure Virtual Machines. Regularly review and update the security settings for each Virtual Machine to ensure ongoing protection. Consider integrating this monitoring with automated patch management systems for streamlined updates and improved security.",
+  "finding_id": "60000087",
+  "finding_type": "Azure Microsoft Defender for Cloud system updates monitoring is set to disabled",
+  "generates_finding": true,
+  "name": "Azure Microsoft Defender for Cloud system updates monitoring is set to disabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-microsoft-defender-for-cloud-system-updates-monitoring-is-set-to-disabled",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Azure Policy Assignment - Manual remediation steps: Log in to the Azure portal Go to 'Microsoft Defender for Cloud' Select 'Environment Settings' Choose the reported subscription Click on the 'Security policy' under 'Policy settings' section Click on 'SecurityCenterBuiltIn' Select 'Parameters' tab Set the 'System updates should be installed on your machines' to 'AuditIfNotExists' If no other changes required then Click on 'Review + save'",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-microsoft-defender-for-cloud-system-updates-monitoring-is-set-to-disabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

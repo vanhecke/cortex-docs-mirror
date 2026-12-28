@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When this setting is turned On, authorized users can update the shared voicemail greeting for no agents for a call queue. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001615",
+  "finding_type": "Shared voicemail greeting for no agents is not configured",
+  "generates_finding": false,
+  "name": "Shared voicemail greeting for no agents",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/shared-voicemail-greeting-for-no-agents",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Voice\" tab in the left panel by clicking on it. Click and navigate to \"Voice application policies\". Click on \"Global (Org-wide default)\" policy. Scroll to \"Call queues\" section and click to expand. Use the toggle \"Shared voicemail greeting for no agents\" to select the recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/shared-voicemail-greeting-for-no-agents",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

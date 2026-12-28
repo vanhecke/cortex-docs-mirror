@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "COUCHBASE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This Setting help to control how long a user can be idle before they're prompted to sign in again when they access Couchbase Capella on the web. Recommended Value: Should be one of these values: [ 5 minutes ], [ 15 minutes ], [ 30 minutes ]",
+  "finding_id": "160000870",
+  "finding_type": "Session Expiration is not enforced",
+  "generates_finding": false,
+  "name": "Session Expiration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-expiration",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the profile icon in the upper right corner. Click on 'Organizations'. Click on the 'Organization name'. Click on the 'Settings' tab. Click on 'Session Expiration' in the left side panel under the 'Security' section. Set 'Time to expire' as per the suggested value. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-expiration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

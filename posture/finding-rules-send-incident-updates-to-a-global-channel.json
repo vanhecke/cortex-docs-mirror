@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Announces new incidents, and updates to title, status, and severity. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000214",
+  "finding_type": "Send incident updates to a global channel is not configured",
+  "generates_finding": false,
+  "name": "Send incident updates to a global channel",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/send-incident-updates-to-a-global-channel",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to Incidents > Settings. Go to General Incidents > Integrations. Toggle Send incident updates to a global channel and enter the workspace and channel. Save.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/send-incident-updates-to-a-global-channel",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "ANTHROPIC_AGENT_TOOL",
+    "ATLASSIAN_ROVO_AGENT_TOOL",
+    "BOX_AGENT_TOOL",
+    "GLEAN_AGENT_TOOL",
+    "SALESFORCE_AGENTFORCE_AGENT_TOOL",
+    "SERVICENOW_AI_STUDIO_AGENT_TOOL"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified agent tools that are operating without any guardrail configuration. Guardrails are platform-specific safety mechanisms — such as system instructions, topic restrictions, content filters, or role definitions — that constrain tool behavior. Without guardrails, tools may produce harmful outputs or be exploited to perform unauthorized actions on behalf of users.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Agent Tool without Guardrail",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-tool-without-guardrail-953d69d9-91ce-42d1-b201-de5f49190238",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Navigate to the agent tool's management page. Select the agent that owns the affected tool. Locate the platform-specific field used to define tool behavior (e.g., Instructions, System Prompt, Role, or Description). Add explicit behavioral boundaries, scope restrictions, and safety instructions to define the tool's guardrail. Save and publish the updated tool configuration.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/agent-tool-without-guardrail-953d69d9-91ce-42d1-b201-de5f49190238",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

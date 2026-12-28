@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "JAMF_PRO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow specified users to request APP Store apps directly from self service (IPad apps only) [SMTP and static user groups should be configured]. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000024",
+  "finding_type": "App request in self service for IOS is not enabled",
+  "generates_finding": false,
+  "name": "Enable app request in self service for IOS",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-app-request-in-self-service-for-ios",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to https://{company domain}.jamfcloud.com/ as admin user. In the left corner click on the settings option. Choose the Self service option and go to \"App Request Form\" tab. Choose the recommended value for the setting \"Enable App Request in Self Service for IOS\". [Disable]",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-app-request-in-self-service-for-ios",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Specify when users are required to re-authenticate in order to edit their user settings. Recommended Value: At most [ 10 ]",
+  "finding_id": "160000085",
+  "finding_type": "Reauthentication Settings is not properly configured",
+  "generates_finding": false,
+  "name": "Reauthentication Settings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/reauthentication-settings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In the Admin Console, go to \"Customizations\" > \"Others\". In Others, set a reauthentication timeout.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/reauthentication-settings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

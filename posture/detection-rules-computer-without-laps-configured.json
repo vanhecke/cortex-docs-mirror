@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0008 (TA0008)",
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies computers that do not have the Local Administrator Password Solution (LAPS) configured. Without LAPS, local administrator passwords may be static or reused across machines, creating a significant risk for lateral movement.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Computer without LAPS configured",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-without-laps-configured",
+  "platform_module": "ITDR",
+  "remediation": "Deploy the Local Administrator Password Solution (LAPS) to this computer. For Windows LAPS (built-in to Windows 10/11 and Server 2019+), configure via Group Policy: Computer Configuration > Administrative Templates > System > LAPS. For legacy LAPS, install the LAPS MSI and configure the GPO extension.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/computer-without-laps-configured",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

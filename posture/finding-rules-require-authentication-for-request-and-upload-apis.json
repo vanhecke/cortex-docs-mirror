@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZENDESK_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensures only authenticated users submit tickets via APIs and forms. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002256",
+  "finding_type": "Authentication for Request and Upload APIs is not required",
+  "generates_finding": false,
+  "name": "Require Authentication for Request and Upload APIs",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-authentication-for-request-and-upload-apis",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in as admin. Go to Admin Center → People → Configuration → Settings. Enable 'Require authentication for request/uploads APIs'. Save changes.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-authentication-for-request-and-upload-apis",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

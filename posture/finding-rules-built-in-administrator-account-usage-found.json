@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_USER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies if the built-in Administrator account (SID-500) has been used recently. The built-in Administrator account should be reserved for emergency use only. Regular use of this account increases the risk of credential exposure, as its password is often shared with the Directory Services Restore Mode (DSRM) password.",
+  "finding_id": "90000017",
+  "finding_type": "Built-in Administrator account usage found",
+  "generates_finding": false,
+  "name": "Built-in Administrator account usage found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/built-in-administrator-account-usage-found",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/built-in-administrator-account-usage-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

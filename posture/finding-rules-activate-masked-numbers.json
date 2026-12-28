@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "RINGCENTRAL_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The Masked Numbers set certain hide information for a subset of users to meet country-specific compliance requirements. For example, the last four digits of any external number will be masked when calls are made to or from a company-owned French number. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002792",
+  "finding_type": "Masked Numbers is not activated",
+  "generates_finding": false,
+  "name": "Activate Masked Numbers",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/activate-masked-numbers",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'More' in the menu bar. Click on 'Security and Compliance'. Click on 'Masked Numbers' under 'Security and Compliance'. Select the suggested value for the 'Activate Masked Numbers' checkbox. Click on the 'Accept & Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/activate-masked-numbers",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

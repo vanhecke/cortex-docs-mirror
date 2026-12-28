@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Show the Zoom desktop application when sharing screens. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002360",
+  "finding_type": "Show the Zoom desktop application when sharing screens is not configured",
+  "generates_finding": false,
+  "name": "Show the Zoom desktop application when sharing screens",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/show-the-zoom-desktop-application-when-sharing-screens",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Sign in to the Zoom web portal (zoom.us) as an admin (if you want to enable it for all users) or as a regular user (to enable it for yourself). Go to Settings. Click the Meeting tab. Under \"In Meeting (Basic)\", find the setting \"Show Zoom windows during screen share\". Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/show-the-zoom-desktop-application-when-sharing-screens",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

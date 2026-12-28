@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Organization can maintain list of guest users who are excluded from SSO guest sign up method. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160001955",
+  "finding_type": "SSO guest exclusions is not enforced",
+  "generates_finding": false,
+  "name": "SSO guest exclusions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sso-guest-exclusions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Manage Organization' in the top right corner. Click on 'Security' from the left panel and click on the 'SSO settings' option. Navigate to 'Allow sign in with email and password' and go to 'Allow users to sign in with email and password and bypass SSO' Click on the 'Enable' button. Select the suggested value for the 'SSO guest exclusions' checkbox. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/sso-guest-exclusions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

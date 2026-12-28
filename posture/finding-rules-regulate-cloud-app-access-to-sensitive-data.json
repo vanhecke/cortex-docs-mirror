@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Regulate cloud app access to sensitive data, Enhances security by controlling access to sensitive data from cloud apps. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000314",
+  "finding_type": "Regulate cloud app access to sensitive data is not enabled",
+  "generates_finding": false,
+  "name": "Regulate cloud app access to sensitive data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/regulate-cloud-app-access-to-sensitive-data",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In app governance, open the predefined policy \"Access to sensitive data\" and activate it. You can edit the predefined policy to specify an action and add exceptions.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/regulate-cloud-app-access-to-sensitive-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

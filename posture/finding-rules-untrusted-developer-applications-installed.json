@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHOPIFY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Detect Shopify apps installed from untrusted or unverified developers. Untrusted apps may contain insecure code, unclear data handling, or excessive scopes, increasing data exposure and supply-chain risk. Recommended Value: Should be equal to [ There are no apps installed from untrusted developers ]",
+  "finding_id": "160002826",
+  "finding_type": "Untrusted Developer Applications Installed is not enabled",
+  "generates_finding": false,
+  "name": "Untrusted Developer Applications Installed",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/untrusted-developer-applications-installed",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on Settings at bottom left. Click on 'Apps & sales channels'. Manage Untrusted Developer Applications Installed as per recommandation.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/untrusted-developer-applications-installed",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

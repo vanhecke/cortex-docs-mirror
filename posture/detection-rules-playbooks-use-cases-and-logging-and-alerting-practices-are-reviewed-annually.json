@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Review your incident response use cases and playbooks annually to make sure that new app configuration settings are accounted for, and ensure that the alerting and logging criteria is still well defined.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Playbooks, use cases, and logging and alerting practices are reviewed annually",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/playbooks-use-cases-and-logging-and-alerting-practices-are-reviewed-annually",
+  "platform_module": "SSPM",
+  "remediation": "Zoom: Zoom Account - Please follow steps below to remediate violation for : Non-verbal feedback",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/playbooks-use-cases-and-logging-and-alerting-practices-are-reviewed-annually",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

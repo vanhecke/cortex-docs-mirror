@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether the host can enable Focus Mode when scheduling a meeting. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002357",
+  "finding_type": "Hosts can enable Focus Mode when scheduling a meeting is not configured",
+  "generates_finding": false,
+  "name": "Hosts can enable Focus Mode when scheduling a meeting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hosts-can-enable-focus-mode-when-scheduling-a-meeting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Meeting\" tab. Under \"In Meeting (Advanced)\", find the \"Focus Mode\" setting. Toggle \"Focus Mode\" to ON (blue). This enables the feature in general. Check the box next to \"Allow host to enable focus mode when scheduling\". This is the key setting that lets hosts schedule meetings with Focus Mode starting automatically.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hosts-can-enable-focus-mode-when-scheduling-a-meeting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

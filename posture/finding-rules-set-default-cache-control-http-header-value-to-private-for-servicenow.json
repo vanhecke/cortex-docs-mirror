@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure the default cache-control HTTP header to private in ServiceNow to prevent caching of sensitive information. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000416",
+  "finding_type": "Default cache-control HTTP header value to private for ServiceNow is not set",
+  "generates_finding": false,
+  "name": "Set default cache-control HTTP header value to private for ServiceNow",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-default-cache-control-http-header-value-to-private-for-servicenow",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Set the following property 'glide.http.cache_control' as private. For setting ServiceNow properties, see Add system property documentation.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-default-cache-control-http-header-value-to-private-for-servicenow",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

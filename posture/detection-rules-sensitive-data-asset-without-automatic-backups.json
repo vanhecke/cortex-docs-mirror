@@ -1,0 +1,39 @@
+{
+  "asset_types": [
+    "AMAZON_DYNAMODB_TABLE",
+    "AZURE_STORAGE_ACCOUNT",
+    "GOOGLE_CLOUD_SQL_DB_INSTANCE",
+    "RDS_DATABASE_INSTANCE",
+    "REDSHIFT_CLUSTER"
+  ],
+  "attack_tactics": [
+    "TA0040 (TA0040)"
+  ],
+  "attack_techniques": [
+    "T1485 (T1485)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP"
+  ],
+  "description": "This rule detects assets contains sensitive information that are not configured with automatic backups. Automatic backup plans ensure that the data within the asset is recoverable in the event of a disaster or a malicious attack. In addition, many compliance standards require automatic backups for all assets containing sensitive or business data.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Sensitive Data Asset Without Automatic Backups",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/sensitive-data-asset-without-automatic-backups",
+  "platform_module": "DSPM",
+  "remediation": "Manual steps: Google Cloud SQL DB Instance - Enable Automatic Backups for the Cloud SQL Instance: Navigate to the GCP Cloud SQL dashboard. Select the {entity} SQL instance. Select Backups in the left panel. Click Edit and tick the box next to Automated daily backups. Adjust the settings as needed, and click Save. Google Cloud SQL DB Instance - Remove Sensitive Data from the Cloud SQL Instance: Navigate to the GCP Cloud SQL dashboard. Select the SQL instance {entity}. Connect to the instance by clicking Cloud SQL Studio in the left panel, and enter the credentials. Review the objects stored in the instance and identify any sensitive data. Use the Evidence section of this issue in Cortex to get insights on the sensitive data. Delete or redact the sensitive data from the databases. RDS Database Instance - Remove Sensitive Data from the RDS Instance: Connect to the database {entity}. To get or change the necessary information for connectivity navigate to the Aurora and RDS dashboard in AWS, and view the instance's details. Review the objects stored in the database and identify any sensitive data. Use the Evidence section of this issue in Cortex to get insights on the sensitive data. Delete the sensitive data from the instance. RDS Database Instance - Enable Automatic Backups for the RDS Instance: Navigate to the Amazon Aurora and RDS console. Select Databases from the left navigation pane. Choose the {entity} RDS instance. Click on Modify. Make sure that Enable automated backups is enabled, and proceed with Continue. Azure Storage Account - Enable Blob Point-in-Time Restore for the Storage Account: Navigate to the Azure Storage accounts dashboard. Select the {entity} Storage account. Under Data management, select Data protection. Enable Turn on point-in-time restore for containers. This also requires versioning, soft delete for blobs, and blob change feed to be enabled. Set the maximum restore point (retention) as needed, and click Save. Amazon DynamoDB Table - Enable Automatic Backups for the DynamoDB Table: Navigate to the Amazon DynamoDB dashboard. Select Tables from the left navigation pane. Choose the {entity} DynamoDB Table. Navigate to the Backups tab and click Edit. Under the Point-in-time recovery (PITR) section, click Edit. Make sure that Turn on point-in-time is enabled and adjust the settings as needed. Proceed with click Save changes. Amazon DynamoDB Table - Remove Sensitive Data From the DynamoDB Table: Navigate to the Amazon DynamoDB dashboard. Select Tables from the left navigation pane. Choose the {entity} DynamoDB Table. In the left panel, click on Explore items. Review the objects stored in the database and identify any sensitive data. Use the Evidence section of this issue in Cortex to get insights on the sensitive data. Delete the sensitive data from the table. Redshift Cluster - Enable Automatic Backups for the Redshift Cluster: Navigate to the Amazon Redshift console. On the left panel, choose Provisioned clusters dashboard and then Clusters. Select the {entity} cluster. Choose Actions and then Modify. Under Backup, set the Automated snapshot retention period to at least 1 day. Choose Modify cluster to apply the changes. Redshift Cluster - Remove Sensitive Data from the Redshift Cluster: Connect to the {entity} cluster using the Redshift query editor v2 or a SQL client. Review the tables stored in the cluster and identify any sensitive data. Use the Evidence section of this issue in Cortex Cloud to get insights on the sensitive data. Delete the sensitive data from the cluster.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/sensitive-data-asset-without-automatic-backups",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "File handling options indicate what happens when users attempt to download specific file types either the file is download or executed in browser, the hyprid option allows both in different cases. Recommended Value: Should be equal to [ 0 ]",
+  "finding_id": "160000104",
+  "finding_type": "Number of security risk file types with Hybrid behavior is not reviewed",
+  "generates_finding": false,
+  "name": "Number of security risk file types with Hybrid behavior",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-security-risk-file-types-with-hybrid-behavior",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'File Upload and Download Security' in the quick find box. Click edit at the top of the table. For any file type with an 'i' next to it, make sure it is set to download. Click 'save' at the bottom of the table.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-security-risk-file-types-with-hybrid-behavior",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

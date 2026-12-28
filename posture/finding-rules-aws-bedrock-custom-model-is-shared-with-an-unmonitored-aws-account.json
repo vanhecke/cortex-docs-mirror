@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AWS_BEDROCK_CUSTOM_MODEL"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "An AWS Bedrock custom model is shared through AWS Resource Access Manager (RAM) with an AWS account that is not onboarded to Cortex Cloud. Because the recipient account is outside the monitored environment, there is no visibility into who can invoke the model there, which can expose the training data, intellectual property, and business logic encoded in the model weights. Custom models should only be shared with trusted, monitored accounts on a need-to-use basis.",
+  "finding_id": "110000011",
+  "finding_type": "AWS Bedrock Custom Model is shared with an unmonitored AWS account",
+  "generates_finding": false,
+  "name": "AWS Bedrock Custom Model Is Shared with an Unmonitored AWS Account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/aws-bedrock-custom-model-is-shared-with-an-unmonitored-aws-account",
+  "platform_module": "AISPM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/aws-bedrock-custom-model-is-shared-with-an-unmonitored-aws-account",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

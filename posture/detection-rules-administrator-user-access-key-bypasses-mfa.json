@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "AWS_IAM_ACCESS_KEY",
+    "AWS_IAM_SERVICE_SPECIFIC_CREDENTIAL"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)"
+  ],
+  "attack_techniques": [
+    "T1078.004 (T1078.004)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "Identifies administrator users with MFA enabled who have active access keys. Access keys provide programmatic access that completely bypasses Multi-Factor Authentication, allowing anyone with the key to authenticate as the user without an additional verification step. Since the user has administrative permissions, a compromised access key could grant an adversary full administrative control over the environment, rendering the MFA protection ineffective.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Administrator User Access Key Bypasses MFA",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/administrator-user-access-key-bypasses-mfa",
+  "platform_module": "CIEM",
+  "remediation": "AWS: AWS IAM Access Key - Deactivate and delete the access key AWS IAM Service Specific Credential - Deactivate and delete the service-specific credential",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/administrator-user-access-key-bypasses-mfa",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

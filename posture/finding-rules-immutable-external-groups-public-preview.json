@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATABRICKS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Prevents UI-based edits to SCIM-provisioned external groups to preserve IdP-managed access control. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000881",
+  "finding_type": "Immutable External Groups (Public Preview) is not restricted",
+  "generates_finding": false,
+  "name": "Immutable External Groups (Public Preview)",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/immutable-external-groups-public-preview",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Databricks Administration. Open Admin Console. Navigate to Previews in the sidebar. Enable Immutable External Groups.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/immutable-external-groups-public-preview",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

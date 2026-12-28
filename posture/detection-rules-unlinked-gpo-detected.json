@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_GROUP_POLICY_OBJECT"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies GPOs not linked to any site, domain, or organizational unit. Unlinked GPOs create unnecessary clutter and can cause unintended consequences if accidentally linked.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Unlinked GPO detected",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/unlinked-gpo-detected",
+  "platform_module": "ITDR",
+  "remediation": "Review the unlinked GPO and determine if it is still needed. If it is no longer required, delete it to reduce clutter. If it serves as a template or backup, rename it clearly and document its purpose.",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/unlinked-gpo-detected",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

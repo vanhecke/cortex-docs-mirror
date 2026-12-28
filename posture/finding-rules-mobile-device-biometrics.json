@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enables Face ID, Touch ID, or fingerprint unlock as part of MFA. Enhances convenience and security for mobile access. Recommended Value: Should be equal to [ Require additional biometric verification ]",
+  "finding_id": "160000840",
+  "finding_type": "Mobile device biometrics is not enabled",
+  "generates_finding": false,
+  "name": "Mobile device biometrics",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mobile-device-biometrics",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. Navigate to the Mobile Device Biometrics section. Select Require additional biometric verification (recommended for security). Optionally, select Don't allow device passcode as a fallback when biometric verification fails to enforce stricter security. Click Save to apply the settings.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mobile-device-biometrics",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

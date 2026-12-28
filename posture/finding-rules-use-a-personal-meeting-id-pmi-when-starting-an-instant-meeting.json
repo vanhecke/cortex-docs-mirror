@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Use a Personal Meeting ID (PMI) when starting an instant meeting. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002445",
+  "finding_type": "Use a Personal Meeting ID (PMI) when starting an instant meeting is not configured",
+  "generates_finding": false,
+  "name": "Use a Personal Meeting ID (PMI) when starting an instant meeting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/use-a-personal-meeting-id-pmi-when-starting-an-instant-meeting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings. Under \"Schedule Meeting\", find \"Use Personal Meeting ID (PMI) when starting an instant meeting\". Toggle this setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/use-a-personal-meeting-id-pmi-when-starting-an-instant-meeting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_ENTRAID_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting will configure whether group owners are allowed to consent for applications to access user's organization's data for the groups they own. Recommended Value: Should be equal to [ Do not allow group owner consent ]",
+  "finding_id": "160001314",
+  "finding_type": "Group owner consent for apps accessing data is not configured",
+  "generates_finding": false,
+  "name": "Group owner consent for apps accessing data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/group-owner-consent-for-apps-accessing-data",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Microsoft Entra ID' under 'Azure Services'. Click on 'Enterprise applications' from left menu. Click on 'Consent and permissions' under 'security' section from left menu. Select the suggested value for 'Group owner consent for apps accessing data'. Click on save button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/group-owner-consent-for-apps-accessing-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The scan interval indicates how often Automox re-inventories a device for hardware, software, system information, and available patches. Recommended Value: Should be equal to [ 24 Hour ]",
+  "finding_id": "160002999",
+  "finding_type": "Scan Interval is not configured",
+  "generates_finding": false,
+  "name": "Scan Interval",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/scan-interval",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Automox' application Click on 'Manage' dropdown on top menu Click on 'Groups' Edit group Select recommended option for setting for 'Scan Interval'",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/scan-interval",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

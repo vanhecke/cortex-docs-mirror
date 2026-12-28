@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "OKTA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When this feature is enabled, your org is protected against attackers who attempt to identify user accounts and authenticator enrollments. Every new device login will show the password and email if email authentication is allowed in the org. If the user does not exist or cannot log in, they will receive an authenticator verification error. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000034",
+  "finding_type": "User Enumeration Prevention is not enabled",
+  "generates_finding": false,
+  "name": "User Enumeration Prevention",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-enumeration-prevention",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In the Admin Console, go to Security > General. In the 'User Enumeration Prevention section', Click 'Edit'. Select the recommended value from the 'User Enumeration prevention' drop-down list. Click 'Save'.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/user-enumeration-prevention",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

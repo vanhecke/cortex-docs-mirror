@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Session duration is limits how long organization members can stay signed in to Slack on their desktop before they are required to sign in again. Recommended Value: Should be equal to [ 12 Hours ]",
+  "finding_id": "160001931",
+  "finding_type": "Session Duration is not required",
+  "generates_finding": false,
+  "name": "Session Duration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-duration",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Manage Organization' in the top right corner. Click on 'Security' from the left panel and click on 'Security settings'. Navigate to the 'Sign in Settings' section. Click on 'Edit' button next 'Session Duration'. Select the checkbox for 'Sign users out on desktop'. Select the suggested value from options displayed for 'Session Duration'. Select the 'Hours' option from units drop-down. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-duration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

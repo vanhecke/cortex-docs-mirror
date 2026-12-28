@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CELONIS_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting blocks IP addresses other than the ones added to the list. Recommended Value: At least [ 1 ]",
+  "finding_id": "160003001",
+  "finding_type": "IP based Access Restriction is not blocked",
+  "generates_finding": false,
+  "name": "IP based Access Restriction",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-based-access-restriction",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to and click on 'Admin & Settings' from the left panel. Click on the gear icon of 'Settings' from the extended left panel. Navigate to the 'IP-based Access Restrictions' section. Enter the IP address or range in the 'Active configuration' textbox. Click the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ip-based-access-restriction",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

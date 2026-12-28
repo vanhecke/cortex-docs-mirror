@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "POWER_BI_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Users can collaborate with people outside the organization by sharing Fabric items with them and granting them permission to access those items. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003075",
+  "finding_type": "Users can invite guest users to collaborate through item sharing and permissions is not configured",
+  "generates_finding": false,
+  "name": "Users can invite guest users to collaborate through item sharing and permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-can-invite-guest-users-to-collaborate-through-item-sharing-and-permissions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the 'Users can invite guest users to collaborate through item sharing and permissions' under Export and sharing settings Toggle to the suggested recommended value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/users-can-invite-guest-users-to-collaborate-through-item-sharing-and-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

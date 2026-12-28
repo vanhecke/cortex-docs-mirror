@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set session timeouts for Dropbox web users to log them out after inactivity, reducing unauthorized access risks. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000362",
+  "finding_type": "Web session timeout for web users for Dropbox is not enabled",
+  "generates_finding": false,
+  "name": "Enable web session timeout for web users for Dropbox",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-web-session-timeout-for-web-users-for-dropbox",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: How to require session policies for Dropbox users Sign in to dropbox.com with your admin credentials. Click Admin Console. Click Settings. Under Additional Settings, click Web session control. Set the setting next to Fixed session length to 1 week or less. It is also suggested, but not mandatory for compliance, to set the setting next to Idle session length to 30 minutes or less. Click Save changes.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-web-session-timeout-for-web-users-for-dropbox",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

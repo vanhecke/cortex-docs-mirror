@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Datadog Teams allow groups of users to organize their team assets within Datadog and automatically filter their Datadog-wide experience to prioritize these assets. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160000229",
+  "finding_type": "Teams is not configured",
+  "generates_finding": false,
+  "name": "Teams",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/teams",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: On the team directory page, click New Team at the upper right. Choose a Team Name. The Handle populates based on your team name. Use the dropdown menu to select team members and team managers. Provide an optional Description. Click Create.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/teams",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

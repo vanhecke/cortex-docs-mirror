@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Dial-in users aren’t authenticated through the Teams app. Increase the security of your meetings by preventing these unknown users from bypassing the lobby and immediately joining the meeting. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000261",
+  "finding_type": "Dial-in users from bypassing a meeting lobby is not restricted",
+  "generates_finding": false,
+  "name": "Restrict dial-in users from bypassing a meeting lobby",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-dial-in-users-from-bypassing-a-meeting-lobby",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Click the link above to reach the Microsoft Secure Score page. Select the Improvement action “Restrict dial-in users from bypassing a meeting lobby”. Click on the tab titled “Implementation” for remediation instructions.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-dial-in-users-from-bypassing-a-meeting-lobby",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SUMOLOGIC_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "The number of interactive, UI based, sessions an individual user can have open and active per Sumo Logic account. Recommended Value: Should be equal to [ 1 ]",
+  "finding_id": "160002090",
+  "finding_type": "Per User Concurrent Sessions Limit is not enabled",
+  "generates_finding": false,
+  "name": "Enable Per User Concurrent Sessions Limit",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-per-user-concurrent-sessions-limit",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Administration' from the left panel. Click on 'Security' under 'Administration'. Navigate to the 'Policies' tab. Set the suggested value for 'Enable Per User Concurrent Sessions Limit' checkbox under the 'Per User Concurrent Sessions Limit' section.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-per-user-concurrent-sessions-limit",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

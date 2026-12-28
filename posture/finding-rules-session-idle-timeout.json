@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "INFORMATICA_ADDRESS_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting limits the amount of time an account can be idle. After the specified time, users will be forcefully logged out. Recommended Value: At most [ 30 ]",
+  "finding_id": "160002930",
+  "finding_type": "Session Timeout is not configured",
+  "generates_finding": false,
+  "name": "Session Idle Timeout",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-idle-timeout",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Administrator' on the 'My Services' page. Click on 'Organization' in the left side menu. Navigate to the 'Authentication' section. Select the suggested value from the dropdown against 'Session Idle Timeout'. Click on the 'Save' button which is in the right upper corner.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/session-idle-timeout",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

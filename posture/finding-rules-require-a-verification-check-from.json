@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Check that everyone joining from outside the company is a real person. This will prevent unwanted guests. Recommended Value: Should be equal to [ AnonymousUsersAndUntrustedOrganizations ]",
+  "finding_id": "160001578",
+  "finding_type": "Verification check from is not required",
+  "generates_finding": false,
+  "name": "Require a verification check from",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-verification-check-from",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to teams admin portal (https://admin.teams.microsoft.com/). Expand the \"Meetings\" tab in the left panel by clicking on it. Click and navigate to \"Meeting policies\". Click on \"Global (Org-wide default)\" policy. Scroll to \"Meeting join & lobby\" section and click to expand. Use the dropdown \"Require a verification check from\" to select the recommended value. Click on \"Save\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-verification-check-from",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

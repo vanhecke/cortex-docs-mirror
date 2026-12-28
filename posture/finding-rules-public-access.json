@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATABRICKS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Public access field, which configures public access to the front-end connection (the web application and REST APIs) for your workspace. If set to False (the default), the front-end connection can be accessed only using PrivateLink connectivity and No from the public internet. When public access is disabled, the IP access lists are No supported on the workspace. If set to True, the front-end connection can be accessed either from PrivateLink connectivity or from the public internet. Any IP access lists only limit connections from the public internet but No traffic through the PrivateLink connection. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000873",
+  "finding_type": "Public access is not restricted",
+  "generates_finding": false,
+  "name": "Public access",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/public-access",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Databricks Administration. In the sidebar, click Cloud Resources. Select Workspace. Click Network. In the sidebar, click Private access settings. Click Add private access settings.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/public-access",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ASANA_WORKSPACE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Controls who can accept or deny member invites for a given team. Recommended Value: Should be equal to [ Only team admins ]",
+  "finding_id": "160000651",
+  "finding_type": "Who can approve requests to join this team? is not configured",
+  "generates_finding": false,
+  "name": "Who can approve requests to join this team?",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-can-approve-requests-to-join-this-team",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Asana' application. Click on dropdown near 'profile' icon. Click on 'Admin console'. From Left menu navigate to 'Team'. Click on 'Created Team'. On Team Setting Page Navigate to 'Advanced'. Select recommended option for setting 'Who can approve requests to join this team?'.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/who-can-approve-requests-to-join-this-team",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

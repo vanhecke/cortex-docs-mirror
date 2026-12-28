@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "NINTEX_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting is used to add and verify domains of the respective organization. Recommended Value: At least [ 1 ]",
+  "finding_id": "160002761",
+  "finding_type": "Verify domain is not configured",
+  "generates_finding": false,
+  "name": "Verify domain",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/verify-domain",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' tab at the top right corner. Click on 'Domain management' from the left panel. Navigate to the 'Domain management' section. Select the suggested value for the 'Domains'. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/verify-domain",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

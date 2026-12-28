@@ -1,0 +1,27 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "This resource has a resource-based policy which allows access by a different account within the same organization",
+  "finding_id": "40000034",
+  "finding_type": "Resource-Based Policy which Allows Access by Different Account Within The Same Organization Found",
+  "generates_finding": false,
+  "name": "Resource-Based Policy which Allows Access by Different Account Within The Same Organization Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/resource-based-policy-which-allows-access-by-different-account-within-the-same-organization-found",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/resource-based-policy-which-allows-access-by-different-account-within-the-same-organization-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

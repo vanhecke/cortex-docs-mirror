@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Select to enable terminated employees to view events on the Archive tab of their inbox. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002207",
+  "finding_type": "My Tasks Archive for Terminated Employees is not enabled",
+  "generates_finding": false,
+  "name": "Enable My Tasks Archive for Terminated Employees",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-my-tasks-archive-for-terminated-employees",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. With the search bar in the top right corner, search for Edit Tenant Setup - Business Processes. Go to \"Enable My Tasks Archive for Terminated Employees\" select the suitable option Click on \"OK\" button at the bottom",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-my-tasks-archive-for-terminated-employees",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "GLEAN_AGENT_MCP"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified an MCP server that operates without any authentication mechanism configured. Without authentication, the MCP server and any tools or data it exposes are vulnerable to unauthorized invocation, tool abuse, and data exfiltration by unauthenticated callers. Configuring a modern authentication mechanism (OAuth 2.0, API key, or bearer token) establishes the baseline access control required for safe MCP server operation.",
+  "finding_id": "180000011",
+  "finding_type": "MCP server with no authentication detected",
+  "generates_finding": false,
+  "name": "Glean Agent MCP Server without Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/glean-agent-mcp-server-without-authentication-glean-agent-mcp-eab141c3",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/glean-agent-mcp-server-without-authentication-glean-agent-mcp-eab141c3",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

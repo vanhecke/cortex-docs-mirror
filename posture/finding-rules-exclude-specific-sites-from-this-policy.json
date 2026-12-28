@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_SHAREPOINT_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When configuring a Site Lifecycle Management policy in SharePoint Advanced Management, you have the option to exclude up to 100 specific sites by URL from the policy scope. This ensures that these sites will not be monitored or affected by the inactivity policy, regardless of their activity status. Recommended Value: Should not be equal to [ ]",
+  "finding_id": "160001444",
+  "finding_type": "Exclude specific sites from this policy is not configured",
+  "generates_finding": false,
+  "name": "Exclude specific sites from this policy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/exclude-specific-sites-from-this-policy",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the Microsoft Sharepoint Admin portal https://-admin.sharepoint.com/. Click on 'Site lifecycle management' from left menu bar. Click on 'Scope and Edit Scope. Select suggested value for 'Exclude specific sites from this policy' checkbox. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/exclude-specific-sites-from-this-policy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHOPIFY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Permissions control what types of information from your store an app can access or modify for the functions it performs. Recommended Value: Should be equal to [ No apps with the 'read customer data' scope. ]",
+  "finding_id": "160002820",
+  "finding_type": "Application that can read customer data is not restricted",
+  "generates_finding": false,
+  "name": "Application that can read customer data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/application-that-can-read-customer-data",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on Settings at bottom left. Click on 'Apps & sales channels'. Click on 'Develop apps' Click on Created app and navigate to configuration Check Customer read Scope for app as per recommandation",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/application-that-can-read-customer-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

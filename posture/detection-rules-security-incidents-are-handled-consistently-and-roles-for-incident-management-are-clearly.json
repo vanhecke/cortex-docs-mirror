@@ -1,0 +1,28 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT",
+    "MICROSOFT_TEAMS_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When security incidents do occur, it is important to conduct a retrospective to ensure that the incident was handled according to the defined playbooks and that the roles and responsibilities of the incident response team were clearly defined and carried out.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Security incidents are handled consistently, and roles for incident management are clearly defined and reviewed",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/security-incidents-are-handled-consistently-and-roles-for-incident-management-are-clearly",
+  "platform_module": "SSPM",
+  "remediation": "DataDog: Datadog Tenant - Please follow steps below to remediate violation for : Security Contacts Microsoft 365: Microsoft Teams Tenant - Please follow steps below to remediate violation for : Report inappropriate content, Please follow steps below to remediate violation for : Report a security concern",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/security-incidents-are-handled-consistently-and-roles-for-incident-management-are-clearly",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

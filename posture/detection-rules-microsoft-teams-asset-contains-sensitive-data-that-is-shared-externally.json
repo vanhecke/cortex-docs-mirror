@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "MICROSOFT_TEAMS_PERSONAL_WORKSPACE",
+    "MICROSOFT_TEAMS_WORKSPACE"
+  ],
+  "attack_tactics": [
+    "TA0010 (TA0010)"
+  ],
+  "attack_techniques": [
+    "T1537 (T1537)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "MICROSOFT_OFFICE_365"
+  ],
+  "description": "This rule detects Microsoft Teams workspaces where files containing sensitive data are shared with external (guest) users. Organizations should restrict guest access and external sharing on the backing SharePoint/OneDrive storage.",
+  "finding_id": "80000034",
+  "finding_type": "Asset contains a File that is shared with External User",
+  "generates_finding": true,
+  "name": "Microsoft Teams Asset Contains Sensitive Data that is Shared Externally",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/microsoft-teams-asset-contains-sensitive-data-that-is-shared-externally",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: For channel files: open the team → 'Manage team' → 'Members' → remove guest members; then 'Files' tab → 'Manage access' → remove external entries. For chat files: OneDrive → 'Microsoft Teams Chat Files' → 'Manage access' → remove guests and external links. Alternatively, restrict tenant-wide via Teams admin center (Guest/External access) and SharePoint admin center (Policies → Sharing).",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/microsoft-teams-asset-contains-sensitive-data-that-is-shared-externally",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

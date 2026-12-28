@@ -1,0 +1,29 @@
+{
+  "asset_types": [],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "",
+  "cloud_providers": [
+    "AWS",
+    "AZURE",
+    "GCP"
+  ],
+  "description": "A service account that can be impersonated by a third-party vendor provides a path to data destruction in a storage bucket.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Third-Party SA provides a path to data destruction in storage bucket",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-graph-based-rules/graph-rules-by-name/third-party-sa-provides-a-path-to-data-destruction-in-storage-bucket",
+  "platform_module": "PLATFORM",
+  "remediation": "Restrict the vendor's ability to impersonate the service account. Tighten the permissions on the storage bucket and apply least-privilege.",
+  "rule_type": "Graph",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-graph-based-rules/graph-rules-by-name/third-party-sa-provides-a-path-to-data-destruction-in-storage-bucket",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

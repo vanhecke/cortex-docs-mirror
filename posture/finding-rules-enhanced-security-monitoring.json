@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATABRICKS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Provides security monitoring capabilities to the workspace. If the compliance security profile is enabled, this setting is permanently enforced. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000872",
+  "finding_type": "Enhanced security monitoring is not enabled",
+  "generates_finding": false,
+  "name": "Enhanced security monitoring",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enhanced-security-monitoring",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Databricks Administration. Click on Workspace. Select Workspace. Click on Security and compliance. Click on Enhanced security monitoring. Click on Enable.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enhanced-security-monitoring",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

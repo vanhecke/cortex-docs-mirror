@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Indicates whether sharing rule calculations are suspended (true) or not (false). Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000155",
+  "finding_type": "Defer Sharing Rules is not configured",
+  "generates_finding": false,
+  "name": "Defer Sharing Rules",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/defer-sharing-rules",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the Setup page search 'Sharing Settings' in the quick find box and go to it. In the 'Deferred Sharing Calculations' section, set the suggested value for the 'Defer Sharing Rule Calculations' check box. Click 'save' at the bottom of the page.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/defer-sharing-rules",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

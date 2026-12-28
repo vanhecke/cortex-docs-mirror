@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_ORGANIZATIONAL_UNIT"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Organizational Units with dangerous permissions granted to non-privileged identities. Risky OU permissions can be abused to modify GPO links, move objects, or take control of OU contents.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "OU with risky permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/ou-with-risky-permissions",
+  "platform_module": "ITDR",
+  "remediation": "Review and remove dangerous permissions on the Organizational Unit. Only authorized administrators should have write or modify access to OUs.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/ou-with-risky-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

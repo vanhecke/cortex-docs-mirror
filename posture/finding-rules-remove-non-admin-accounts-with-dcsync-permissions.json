@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Remove non-admin accounts with DCSync permissions, Improves security by removing DCSync permissions from non-admin accounts. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000303",
+  "finding_type": "Remove non-admin accounts with DCSync permissions is not enabled",
+  "generates_finding": false,
+  "name": "Remove non-admin accounts with DCSync permissions",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remove-non-admin-accounts-with-dcsync-permissions",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Review this list of exposed entities to discover which of your accounts have DCSync permissions and are also non-domain admins. Take appropriate action on those entities by removing their privileged access rights. To achieve the full score, remediate all exposed entities.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/remove-non-admin-accounts-with-dcsync-permissions",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

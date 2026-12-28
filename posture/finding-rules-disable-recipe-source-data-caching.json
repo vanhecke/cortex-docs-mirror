@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SALESFORCE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When you first run a recipe, Data Prep now caches the input data, storing a copy of the source data in cached files. To save time during subsequent recipe runs, Data Prep uses the cached data instead of extracting the same data again. To use input caching, the recipe must extract data from all fields in the source. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000190",
+  "finding_type": "Recipe source data caching is not disabled",
+  "generates_finding": false,
+  "name": "Disable recipe source data caching",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-recipe-source-data-caching",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Input caching is enabled by default. To disable input caching, from Setup, in the Quick Find box, enter Analytics, click Settings, and then select Disable Recipe Input Dataset Caching. You can disable this option to have more consistent recipe runtimes.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-recipe-source-data-caching",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

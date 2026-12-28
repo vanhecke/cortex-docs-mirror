@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "If true, displays the Zoom Help badge on the bottom-right of the page. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002426",
+  "finding_type": "Display the Zoom Help badge on the bottom-right of the page is not configured",
+  "generates_finding": false,
+  "name": "Display the Zoom Help badge on the bottom-right of the page",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/display-the-zoom-help-badge-on-the-bottom-right-of-the-page",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Go to Account Management then Account Settings. Click the General tab. Under the \"Other\" section, find the setting \"Show Zoom Help badge\". Toggle the setting.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/display-the-zoom-help-badge-on-the-bottom-right-of-the-page",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

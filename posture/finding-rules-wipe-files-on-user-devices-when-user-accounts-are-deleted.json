@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SYNCPLICITY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows enforcement of the action of deleting all files and folders when a user account is deleted. Recommended Value: Should be equal to [ When a user account is deleted, perform a remote wipe on all devices connected to the user account ]",
+  "finding_id": "160002829",
+  "finding_type": "Wipe Files on User Devices when User Accounts are Deleted is not enforced",
+  "generates_finding": false,
+  "name": "Wipe Files on User Devices when User Accounts are Deleted",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/wipe-files-on-user-devices-when-user-accounts-are-deleted",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the top right corner. Click on 'Policies'. Click on the 'Policy Sets' tab. Click on the policy set name from the list. Expand the 'Security' section under policies. Click on the 'Remote Wipe' to expand. Navigate to the 'Wipe Files on User Devices when User Accounts are Deleted'. Select the suggested value from the options listed. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/wipe-files-on-user-devices-when-user-accounts-are-deleted",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

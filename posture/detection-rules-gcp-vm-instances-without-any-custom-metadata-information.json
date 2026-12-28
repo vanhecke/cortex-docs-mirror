@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "GOOGLE_COMPUTE_ENGINE_VM_INSTANCE"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1685 (T1685)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "GCP"
+  ],
+  "description": "GCP VM instances lacking custom metadata pose a significant security risk. These instances become difficult to identify and manage, hindering security monitoring and incident response. The absence of custom metadata impacts operational efficiency and security posture. Without identifying metadata, tracking instances across projects, environments, or deployments is challenging. This misconfiguration increases the difficulty of identifying compromised instances or those exhibiting suspicious behavior. Attackers can exploit this lack of visibility to maintain persistence or perform lateral movement undetected. This lack of metadata increases the time required for incident response and remediation. It also makes it difficult to implement effective access controls and resource management. The inability to quickly identify and categorize instances hampers security analysis, potentially leading to prolonged breaches and increased damage. To mitigate this risk, ensure all GCP VM instances have custom metadata tags. Regularly review and update metadata to maintain accuracy and relevance.",
+  "finding_id": "60000069",
+  "finding_type": "GCP VM Instances without any Custom metadata information",
+  "generates_finding": true,
+  "name": "GCP VM Instances without any Custom metadata information",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-vm-instances-without-any-custom-metadata-information",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Google Compute Engine VM Instance - Manual remediation steps: Login to GCP Console and from Compute, select Compute Engine. Select the identified VM instance to see the details. In the details page, click on Edit and navigate to Custom metadata section. Add the appropriate Key:Value information and save.",
+  "rule_type": "Detection",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/gcp-vm-instances-without-any-custom-metadata-information",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

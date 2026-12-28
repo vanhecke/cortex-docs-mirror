@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "SNOWFLAKE_STAGE"
+  ],
+  "attack_tactics": [
+    "TA0001 (TA0001)"
+  ],
+  "attack_techniques": [
+    "T1133 (T1133)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [],
+  "description": "Snowflake external stage is configured to use a publicly accessible storage asset, which may expose sensitive data to unauthorized access and data leakage risks.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "External Snowflake Stage is Connected to a Publicly Accessible Storage Asset",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/external-snowflake-stage-is-connected-to-a-publicly-accessible-storage-asset",
+  "platform_module": "DSPM",
+  "remediation": "Manual steps: Snowflake Stage - Delete the External Stage: Sign in to the Snowflake environment. Navigate to the SQL Worksheet, or any other Snowflake feature that allows to execute commands on the objects in the environment. Delete the stage with the following command: DROP STAGE {entity}.{entity}.{entity};. If needed, create a new stage with the CREATE STAGE.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/external-snowflake-stage-is-connected-to-a-publicly-accessible-storage-asset",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

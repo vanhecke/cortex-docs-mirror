@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This lets members delete content from the company account permanently. This setting doesn’t apply to Dash, Transfer, signature request, video project, multimedia review, screen capture, or tracked links. Recommended Value: Should be equal to [ Off ]",
+  "finding_id": "160000922",
+  "finding_type": "Members can invite people to the team is not configured",
+  "generates_finding": false,
+  "name": "Allow or prevent members from deleting files permanently",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-or-prevent-members-from-deleting-files-permanently",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the dropbox application. Click on 'Admin console' menu from left menu bar. Click on 'Settings' menu from left menu bar. Click on 'Deletion' option under 'Content' section. Select suggested value for 'Permanent delete' switch button. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-or-prevent-members-from-deleting-files-permanently",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

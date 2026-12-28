@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATADOG_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Mirrors Slack channel messages into the Datadog incident timeline so all Slack discussions are captured in the Incident page. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000211",
+  "finding_type": "Automatically push incident timeline messages to the Slack channel. is not configured",
+  "generates_finding": false,
+  "name": "Automatically push incident timeline messages to the Slack channel.",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatically-push-incident-timeline-messages-to-the-slack-channel",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to Incidents > Settings. Enable Slack if not enabled. Toggle to enable. Save.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/automatically-push-incident-timeline-messages-to-the-slack-channel",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

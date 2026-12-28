@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHOPIFY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "It falls under high-risk scope because it touches sensitive cardholder and transaction information. allow only business-critical apps to retain payment data access. Recommended Value: Should be equal to [ No apps with the 'read payment data' scope. ]",
+  "finding_id": "160002822",
+  "finding_type": "Apps with Access to Payment Data is not configured",
+  "generates_finding": false,
+  "name": "Apps with Access to Payment Data",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/apps-with-access-to-payment-data",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on Settings at bottom left. Click on 'Apps & sales channels'. Click on 'Develop apps' Click on Created app and navigate to configuration Check Payment Scope for app as per recommandation",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/apps-with-access-to-payment-data",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

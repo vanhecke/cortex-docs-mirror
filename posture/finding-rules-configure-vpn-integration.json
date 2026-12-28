@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Configure VPN integration, Improves security by integrating VPN with the O365 application for secure remote access. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000311",
+  "finding_type": "VPN integration is not configured",
+  "generates_finding": false,
+  "name": "Configure VPN integration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/configure-vpn-integration",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to the Settings page. Configure the VPN radius accounting to enable VPN based detections.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/configure-vpn-integration",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

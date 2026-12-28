@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ASANA_WORKSPACE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Super admins can turn off file attachments to meet specific security and compliance requirements, and control the apps you can attach files from. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160000664",
+  "finding_type": "Allow attachments from Asana's apps, API, and other features is not enabled",
+  "generates_finding": false,
+  "name": "Allow attachments from Asana's apps, API, and other features",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-attachments-from-asana-s-apps-api-and-other-features",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Asana' application. Click on dropdown near 'profile' icon. Click on 'Admin console'. From Left menu navigate to 'Security. Click on 'File attachment options'. Check for 'Allow attachments from Asana's apps' setting.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-attachments-from-asana-s-apps-api-and-other-features",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHAREFILE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "All clients who have download access to a particular folder have a Send button that allows them to send any files in the folder to a third-party recipient. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002813",
+  "finding_type": "Client Shares is not configured",
+  "generates_finding": false,
+  "name": "Client Shares",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/client-shares",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the gear icon of 'Setting' from the left panel. Click on 'Admin Settings'. Click on the 'Advanced Preferences' option from the extended left panel. Click on 'Permissions'. Navigate to 'Client Shares'. Select the suggested value for 'Allow clients to share files'. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/client-shares",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

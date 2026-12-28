@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow host to enable Show join info on registration confirmation page. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002428",
+  "finding_type": "Allow host to enable Show join info on registration confirmation page is not configured",
+  "generates_finding": false,
+  "name": "Allow host to enable Show join info on registration confirmation page",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-host-to-enable-show-join-info-on-registration-confirmation-page",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management, then Account Settings. Under \"In Meeting (Advanced)\", find the setting \"Show join info on registration confirmation page\". Toggle the setting.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-host-to-enable-show-join-info-on-registration-confirmation-page",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

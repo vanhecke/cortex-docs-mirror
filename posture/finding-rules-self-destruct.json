@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHAREFILE_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "When self-destruct is triggered on a device, users with mobile push notifications enabled might receive a piece of information referencing a Poison Pill activation. Recommended Value: Should be one of these values: [ 60 days ], [ 90 days ]",
+  "finding_id": "160002805",
+  "finding_type": "Self Destruct is not enabled",
+  "generates_finding": false,
+  "name": "Self Destruct",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/self-destruct",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the gear icon of 'Setting' from the left panel. Click on 'Admin Settings'. Click on the 'Security' option from the extended left panel. Click on 'Configure Device Security'. Navigate to 'Custom'. Select the suggested value from the 'Accounts are automatically removed' dropdown. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/self-destruct",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

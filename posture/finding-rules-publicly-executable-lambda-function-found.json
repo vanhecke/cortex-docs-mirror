@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "LAMBDA_FUNCTION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "AWS"
+  ],
+  "description": "This Lambda function has a resource-based policy and network configurations which allow Invocation by Everyone",
+  "finding_id": "40000048",
+  "finding_type": "Publicly Executable Lambda Function Found",
+  "generates_finding": false,
+  "name": "Publicly Executable Lambda Function Found",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/publicly-executable-lambda-function-found",
+  "platform_module": "CIEM",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/publicly-executable-lambda-function-found",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

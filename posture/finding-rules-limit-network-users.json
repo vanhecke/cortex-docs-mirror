@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CONVO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting enforces restrictions on the number of users in this network. Recommended Value: Greater than [ 1 ]",
+  "finding_id": "160002602",
+  "finding_type": "Limit Network Users is not enforced",
+  "generates_finding": false,
+  "name": "Limit Network Users",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/limit-network-users",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Profile' at the top right corner. Click on the 'Settings' option. Click on 'Manage users' from the left panel. Click on the 'General' tab. Enter the suggested value in 'LIMIT NETWORK USERS' textbox. Click on the 'Apply network cap' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/limit-network-users",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

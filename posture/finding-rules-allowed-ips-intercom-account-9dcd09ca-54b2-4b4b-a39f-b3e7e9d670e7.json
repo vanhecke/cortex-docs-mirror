@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "INTERCOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enter a comma separated list of IPs and/or IP ranges. Recommended Value: At least [ 1 ]",
+  "finding_id": "160003029",
+  "finding_type": "Allowed IPs is not configured",
+  "generates_finding": false,
+  "name": "Allowed IPs",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allowed-ips-intercom-account-9dcd09ca-54b2-4b4b-a39f-b3e7e9d670e7",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Settings' at the bottom left corner. Click on the 'Workspace' dropdown from the extended left panel. Click on 'Security'. Navigate to 'workspace' tab. Navigate to the 'Workspace access restrictions' section. Toggle on 'Enable IP allowlist'. Change 'Allowed IP's' as per the suggested value. Note: This allows entry only when 'Enable IP allowlist' is set to true.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allowed-ips-intercom-account-9dcd09ca-54b2-4b4b-a39f-b3e7e9d670e7",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

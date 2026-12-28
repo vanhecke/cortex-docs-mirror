@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Maintain detailed use cases and incident response playbooks so that your security teams can respond quickly and correctly to incidents. To simplify troubleshooting and minimize false alerts, define granular alerting criteria and ensure that you are collecting the appropriate log details from the right sources.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Playbooks are in place to help teams respond correctly for each specific use case and alert type",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/playbooks-are-in-place-to-help-teams-respond-correctly-for-each-specific-use-case-and-alert-type",
+  "platform_module": "SSPM",
+  "remediation": "Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Fix Microsoft Defender for Endpoint impaired communications",
+  "rule_type": "Detection",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/playbooks-are-in-place-to-help-teams-respond-correctly-for-each-specific-use-case-and-alert-type",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

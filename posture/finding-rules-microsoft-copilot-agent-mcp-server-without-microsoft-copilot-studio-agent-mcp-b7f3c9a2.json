@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_COPILOT_STUDIO_AGENT_MCP"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "We've identified a Microsoft Copilot MCP server that currently operates without any configured authentication mechanism. This lack of authentication presents a critical vulnerability, leaving the MCP server and any data or actions it exposes vulnerable to unauthorized access, tool invocation, and data exfiltration by unauthenticated callers.",
+  "finding_id": "180000011",
+  "finding_type": "MCP server with no authentication detected",
+  "generates_finding": false,
+  "name": "Microsoft Copilot Agent MCP Server without Authentication",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/microsoft-copilot-agent-mcp-server-without-microsoft-copilot-studio-agent-mcp-b7f3c9a2",
+  "platform_module": "SSPM",
+  "remediation": "NA",
+  "rule_type": "Finding",
+  "severity": "Critical",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/microsoft-copilot-agent-mcp-server-without-microsoft-copilot-studio-agent-mcp-b7f3c9a2",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "asset_types": [
+    "SERVER"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [
+    "T1649 (T1649)"
+  ],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Domain Controllers with UPN certificate mapping enabled. This allows authentication based solely on the UPN in a certificate, making the DC vulnerable to ESC14 attacks.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "DC with UPN certificate mapping enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dc-with-upn-certificate-mapping-enabled",
+  "platform_module": "ITDR",
+  "remediation": "Disable UPN certificate mapping on the Domain Controller by removing bit 0x04 from the CertificateMappingMethods registry key at HKLM\\SYSTEM\\CurrentControlSet\\Services\\Kdc. Set the value to exclude UPN-only mapping to prevent ESC14 attacks.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/dc-with-upn-certificate-mapping-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

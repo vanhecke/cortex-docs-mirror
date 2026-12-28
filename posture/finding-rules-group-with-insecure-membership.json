@@ -1,0 +1,29 @@
+{
+  "asset_types": [
+    "AD_GROUP"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory groups that have members which may represent a security misconfiguration. Targets specific built-in groups by well-known SID: Domain Admins, Operator groups (Account Operators, Server Operators, Backup Operators, Print Operators), Schema Admins, and Pre-Windows 2000 Compatible Access. These groups should either be empty or have strictly controlled membership.",
+  "finding_id": "90000043",
+  "finding_type": "Group with insecure membership",
+  "generates_finding": false,
+  "name": "Group with insecure membership",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/group-with-insecure-membership",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/group-with-insecure-membership",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

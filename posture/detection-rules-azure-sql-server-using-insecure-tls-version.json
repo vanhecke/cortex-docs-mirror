@@ -1,0 +1,33 @@
+{
+  "asset_types": [
+    "AZURE_SQL_SERVER"
+  ],
+  "attack_tactics": [
+    "TA0112 (TA0112)"
+  ],
+  "attack_techniques": [
+    "T1600 (T1600)"
+  ],
+  "category": "CONFIGURATION",
+  "cloud_providers": [
+    "AZURE"
+  ],
+  "description": "Azure SQL servers employing insecure TLS versions are susceptible to eavesdropping and data breaches. Using outdated TLS protocols leaves the connection vulnerable to man-in-the-middle attacks, allowing attackers to intercept sensitive data transmitted between the database server and client applications. Azure SQL Server's TLS settings control the encryption level of connections. A misconfiguration involving insecure TLS versions exposes the database to various attacks. Attackers can decrypt data in transit, leading to data exfiltration, unauthorized access, and potential compliance violations. The impact of this misconfiguration includes data breaches, loss of sensitive information, and reputational damage. Implementing strong encryption through modern TLS versions ensures data confidentiality and integrity. It protects against unauthorized access and strengthens the overall security posture. To mitigate this risk, enforce the use of TLS 1.2 or higher for all Azure SQL servers. Regularly update and monitor the TLS settings.",
+  "finding_id": "60000617",
+  "finding_type": "Azure SQL server using insecure TLS version",
+  "generates_finding": true,
+  "name": "Azure SQL server using insecure TLS version",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-sql-server-using-insecure-tls-version",
+  "platform_module": "CSPM",
+  "remediation": "Manual steps: Azure SQL Server - Manual remediation steps: Log in to the Azure Portal Select 'SQL servers' Click on the reported SQL server instance you wanted to modify Navigate to Security -> Networking -> Connectivity Under 'Encryption in transit' section, Set 'Minimum TLS Version' to 'TLS 1.2' or higher. Click on 'Save'",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/azure-sql-server-using-insecure-tls-version",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

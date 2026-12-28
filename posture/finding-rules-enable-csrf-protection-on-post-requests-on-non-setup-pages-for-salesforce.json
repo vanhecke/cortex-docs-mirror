@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Implement CSRF protection on POST requests for non-setup Salesforce pages to safeguard against unauthorized actions. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000389",
+  "finding_type": "CSRF protection on POST requests on non-setup pages for Salesforce is not enabled",
+  "generates_finding": false,
+  "name": "Enable CSRF protection on POST requests on non-setup pages for Salesforce",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-csrf-protection-on-post-requests-on-non-setup-pages-for-salesforce",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From Setup, in the Quick Find box, enter Session Settings, then select Session Settings. Select Enable CSRF protection on POST requests on non-setup pages.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-csrf-protection-on-post-requests-on-non-setup-pages-for-salesforce",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

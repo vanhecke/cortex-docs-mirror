@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Require a passcode for Personal Meetings if attendees can join before host. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002439",
+  "finding_type": "Passcode for Personal Meetings if attendees can join before host is not required",
+  "generates_finding": false,
+  "name": "Require a passcode for Personal Meetings if attendees can join before host",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-passcode-for-personal-meetings-if-attendees-can-join-before-host",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management, then Account Settings. Find the \"Personal Meeting ID\" section. Check the box next to \"Require a passcode\". This will enforce a passcode for your Personal Meeting Room (PMI). If the \"Enable Join Before Host\" option is enabled (also within the Personal Meeting ID section), a passcode will always be required, even if you didn't explicitly check the \"Require a passcode\" box. This is because allowing participants to join before the host inherently creates a security gap that a passcode addresses.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/require-a-passcode-for-personal-meetings-if-attendees-can-join-before-host",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

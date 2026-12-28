@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AHA_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows enforcement of SSO so that all organization members must authenticate via an identity provider(IDP). Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160003061",
+  "finding_type": "SSO is not enforced",
+  "generates_finding": false,
+  "name": "Single sign-on",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-aha-instance-d3e4261a-e61c-40e8-b63e-b9f2ad6723ca",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Gear icon' in the top right corner. Click on the 'Account' Setting under the gear icon. Navigate to the 'Account' section. Click on 'Security and Single sign-on' from the left panel. Navigate to 'Single sign-on'. Click on the suggested value of the 'SAML 2.0 configuration Configuration' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-aha-instance-d3e4261a-e61c-40e8-b63e-b9f2ad6723ca",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

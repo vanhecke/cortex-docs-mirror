@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "PAGERDUTY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows to restrict users to only use domains that are in the allow list when users change (or create) their login. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001629",
+  "finding_type": "Email Domain Restriction for Login Email Address is not configured",
+  "generates_finding": false,
+  "name": "Email Domain Restriction for Login Email Address",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/email-domain-restriction-for-login-email-address",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Profile' icon at the top right corner. Click on the 'Account Settings' option. Click on the 'Account Settings' tab. Navigate to the 'Email Domain Restriction' section. Select suggested values for the 'Login Email Address' checkbox. Enter the valid email domain in 'Email Domain Allow List' text field. Click on the 'Update Email Domain Settings' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/email-domain-restriction-for-login-email-address",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

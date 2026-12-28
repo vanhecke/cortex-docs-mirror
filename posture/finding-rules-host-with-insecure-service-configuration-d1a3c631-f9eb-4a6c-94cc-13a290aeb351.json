@@ -1,0 +1,30 @@
+{
+  "asset_types": [
+    "AD_MACHINE_ACCOUNT",
+    "SERVER"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "(uncategorized)",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies hosts (such as Domain Controllers) that have an insecure service configuration, such as running the Print Spooler service, lacking enforcement of LDAP, LDAPS, or SMB signing requirements, or having an unexpected UserAccountControl value.",
+  "finding_id": "90000026",
+  "finding_type": "Host with insecure service configuration",
+  "generates_finding": false,
+  "name": "Host with insecure service configuration",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/host-with-insecure-service-configuration-d1a3c631-f9eb-4a6c-94cc-13a290aeb351",
+  "platform_module": "ITDR",
+  "remediation": "",
+  "rule_type": "Finding",
+  "severity": "Informational",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/host-with-insecure-service-configuration-d1a3c631-f9eb-4a6c-94cc-13a290aeb351",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

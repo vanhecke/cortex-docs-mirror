@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set 'Minimum PIN length for startup' to 6 or more characters to ensure a strong PIN for system startup, enhancing security. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000592",
+  "finding_type": "Minimum PIN length for startup' to '6 or more characters is not set",
+  "generates_finding": false,
+  "name": "Set 'Minimum PIN length for startup' to '6 or more characters'",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-minimum-pin-length-for-startup-to-6-or-more-characters",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-minimum-pin-length-for-startup-to-6-or-more-characters",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_SERVICE_ACCOUNT"
+  ],
+  "attack_tactics": [
+    "TA0006 (TA0006)",
+    "TA0004 (TA0004)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies KRBTGT accounts configured for Resource-Based Constrained Delegation (RBCD). Compromised KRBTGT accounts with RBCD can be used to forge tickets and impersonate any user.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "krbtgt account with RBCD enabled",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/krbtgt-account-with-rbcd-enabled",
+  "platform_module": "ITDR",
+  "remediation": "Remove the RBCD configuration from the KRBTGT account immediately. Clear the msDS-AllowedToActOnBehalfOfOtherIdentity attribute on the KRBTGT account. Investigate how this configuration was set, as it may indicate a compromise.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/krbtgt-account-with-rbcd-enabled",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

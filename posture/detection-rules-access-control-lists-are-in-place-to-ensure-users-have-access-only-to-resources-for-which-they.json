@@ -1,0 +1,40 @@
+{
+  "asset_types": [
+    "ASANA_WORKSPACE",
+    "BUSINESSMAP_INSTANCE",
+    "COVEO_ORGANIZATION",
+    "DOCUSIGN_ORGANIZATION",
+    "MICROSOFT_365_TENANT",
+    "MICROSOFT_ENTRAID_TENANT",
+    "MICROSOFT_TEAMS_TENANT",
+    "POWER_BI_TENANT",
+    "SALESFORCE_ORGANIZATION",
+    "SERVICENOW_INSTANCE",
+    "SLACK_ORGANIZATION",
+    "SNOWFLAKE_ACCOUNT",
+    "WEBEX_ORGANIZATION",
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Access control lists (ACLs) provide rules that an app can use to determine if an individual user is allowed to access a specific app resource or function. Make sure you have ACLs in place for all apps to ensure that your users are restricted to only those resources and functions that they need in order to fulfill their job duties.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Access control lists are in place to ensure users have access only to resources for which they have an authorized use",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/access-control-lists-are-in-place-to-ensure-users-have-access-only-to-resources-for-which-they",
+  "platform_module": "SSPM",
+  "remediation": "Asana: Asana Workspace - Please follow steps below to remediate violation for : Who can edit the team privacy level and delete the team? Businessmap: Businessmap Instance - Please follow steps below to remediate violation for : Power BI query in advanced search filters Coveo: Coveo Organization - Please follow steps below to remediate violation for : Allow access to Coveo Professional Services DocuSign: Docusign Organization - Please follow steps below to remediate violation for : Enforce Authentication Requirements on Sender when Signing, Please follow steps below to remediate violation for : Hide Access code in the routing order Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Edit misconfigured Certificate Authority ACL (ESC7), Please follow steps below to remediate violation for : Enable default deny with new ACL rules for ServiceNow, Please follow steps below to remediate violation for : Activate security jump start (ACL rules) plugin for ServiceNow, Please follow steps below to remediate violation for : Set folder access-based enumeration for shares Microsoft Entraid Tenant - Please follow steps below to remediate violation for : Users may join devices to Microsoft Entra, Please follow steps below to remediate violation for : Maximum number of devices per user, Please follow steps below to remediate violation for : Identity - Guest user access restrictions Microsoft Teams Tenant - Please follow steps below to remediate violation for : Who can bypass the lobby, Please follow steps below to remediate violation for : Mode for IP audio, Please follow steps below to remediate violation for : Mode for IP video, Please follow steps below to remediate violation for : Cloud recording for calling, Please follow steps below to remediate violation for : SIP devices can be used for calls, Please follow steps below to remediate violation for : Transcription, Please follow steps below to remediate violation for : Who can attend webinars, Please follow steps below to remediate violation for : Video messages, Please follow steps below to remediate violation for : Create voice messages, Please follow steps below to remediate violation for : Giphy content rating, Please follow steps below to remediate violation for : Who can admit from the lobby, Please follow steps below to remediate violation for : Remove users from group chats, Please follow steps below to remediate violation for : Allow Copilot for B2B members Power Bi: Power Bi Tenant - Please follow steps below to remediate violation for : Block republish and disable package refresh Salesforce: Salesforce Organization - Please follow steps below to remediate violation for : Allow recipes to use direct data ServiceNow: Servicenow Instance - Please follow steps below to remediate violation for : Check UI Action Conditions Before Execution, Please follow steps below to remediate violation for : Default Deny, Please follow steps below to remediate violation for : Enabling AJAXGlideRecord ACL Checking, Please follow steps below to remediate violation for : Security Jump Start (ACL Rules), Please follow steps below to remediate violation for : Contextual Security, Please follow steps below to remediate violation for : Use of Secure Insert Multiple Operation within Import Set API, Please follow steps below to remediate violation for : Restrict JSONP Requests to Trusted URLs, Please follow steps below to remediate violation for : Honor Admin Override ACLs, Please follow steps below to remediate violation for : Ensure Dashboards Creation/Deletion Requires Access Check, Please follow steps below to remediate violation for : Ensure Archive Table ACLs are Checked, Please follow steps below to remediate violation for : Enforce Read ACLs on Report Views, Please follow steps below to remediate violation for : Enforce GroupBy ACLs, Please follow steps below to remediate violation for : Enforce Field Level ACLs in GlideRecordSandbox, Please follow steps below to remediate violation for : Enable Scoped Admin Application ACLs, Please follow steps below to remediate violation for : Enable Report View ACLs Slack: Slack Organization - Please follow steps below to remediate violation for : Only allow Memebers to DM verified Organizations Snowflake: Snowflake Account - Please follow steps below to remediate violation for : Prevent Unload To Inline Url, Please follow steps below to remediate violation for : Prevent Unload to Internal Stages Webex: Webex Organization - Please follow steps below to remediate violation for : Group Spaces Zoom: Zoom Account - Please follow steps below to remediate violation for : Lock: Allow users to add contacts, Please follow steps below to remediate violation for : Lock: Allow users to chat with others, Please follow steps below to remediate violation for : Allow users to delete messages in the in-meeting chat, Please follow steps below to remediate violation for : Lock: Allow users to delete messages in the in-meeting chat, Please follow steps below to remediate violation for : Cloud recordings are only accessible to account members, Please follow steps below to remediate violation for : Allow participants to join the meeting before the host arrives, Please follow steps below to remediate violation for : Start meetings with the participant video on, Please follow steps below to remediate violation for : Allow host to disable participant video when scheduling a meeting, Please follow steps below to remediate violation for : Participants are placed in the Waiting Room when they join a meeting, Please follow steps below to remediate violation for : Lock: Allow users to record voice messages that can be sent in direct messages or group conversations., Please follow steps below to remediate violation for : Lock: Allow participants who belong to your account to see that a guest is participating in the meeting or webinar",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/access-control-lists-are-in-place-to-ensure-users-have-access-only-to-resources-for-which-they",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

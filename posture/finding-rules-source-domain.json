@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "VMWARE_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting determines which domains are allowed to access the organization. This will add an extra layer of security to the organization. Recommended Value: At least [ 1 ]",
+  "finding_id": "160002882",
+  "finding_type": "Source Domain is not enabled",
+  "generates_finding": false,
+  "name": "Source Domain",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/source-domain",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'profile name' at the top right corner. Click on 'change organization'. Select the 'organization' from the dropdown. Click on 'Organization' from the left side menu. Click on 'Authentication Policy' under the 'Organization' menu. Click on the 'Source Domain' under the nav tab. Toggle 'Source domain(s) are locked' as per suggested value. Enter a valid domain name. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/source-domain",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

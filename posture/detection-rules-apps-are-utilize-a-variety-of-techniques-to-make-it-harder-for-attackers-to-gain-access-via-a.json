@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE",
+    "INTERCOM_ACCOUNT",
+    "JUMPCLOUD_ORGANIZATION",
+    "KUSTOMER_INSTANCE",
+    "MICROSOFT_365_TENANT",
+    "MONGODB_ATLAS_ORGANIZATION",
+    "SALESFORCE_ORGANIZATION",
+    "SERVICENOW_INSTANCE",
+    "WORKDAY_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Because attackers can move through your system virtually undetected if they gain access through a legitimate user account, they have a variety of attack vectors to compromise user logins. To harden login use a variety of techniques—password complexity, maximum number of failed login attempts, account lockout duration, password reuse rules—to mitigate automated authentication attacks.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Apps are utilize a variety of techniques to make it harder for attackers to gain access via a legitimate user account",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/apps-are-utilize-a-variety-of-techniques-to-make-it-harder-for-attackers-to-gain-access-via-a",
+  "platform_module": "SSPM",
+  "remediation": "Cisco Duo: Cisco Duo Instance - Please follow steps below to remediate violation for : SMS expiration, Please follow steps below to remediate violation for : SMS auto refresh, Please follow steps below to remediate violation for : Operating systems Allow Android devices, Please follow steps below to remediate violation for : Operating systems Allow Blackberry devices, Please follow steps below to remediate violation for : Operating systems Allow Chrome OS devices, Please follow steps below to remediate violation for : Operating systems Allow iOS devices, Please follow steps below to remediate violation for : Operating systems Allow Linux devices, Please follow steps below to remediate violation for : Operating systems Allow macOS devices, Please follow steps below to remediate violation for : Operating systems Allow Windows devices, Please follow steps below to remediate violation for : Operating systems Allow Windows Phone devices, Please follow steps below to remediate violation for : Operating systems Allow Other OS devices Intercom: Intercom Account - Please follow steps below to remediate violation for : Email and password, Please follow steps below to remediate violation for : Require teammates to set up two-factor authentication (2FA), Please follow steps below to remediate violation for : Google sign in JumpCloud: Jumpcloud Organization - Please follow steps below to remediate violation for : Lockout - Enable Max Login Attempts, Please follow steps below to remediate violation for : Lockout - Max Login Attempts count until lockout, Please follow steps below to remediate violation for : Password Configurations - RADIUS Server: Password Expiration, Please follow steps below to remediate violation for : Password Configurations - Google Workspace: Password Expiration, Please follow steps below to remediate violation for : Password Configurations - M365/Entra ID: Password Expiration, Please follow steps below to remediate violation for : Password Configurations - LDAP: Password Expiration, Please follow steps below to remediate violation for : Password Configurations - RADIUS Server: Account Lockout, Please follow steps below to remediate violation for : Password Configurations - Google Workspace: Account Lockout, Please follow steps below to remediate violation for : Password Configurations - M365/Entra ID: Account Lockout, Please follow steps below to remediate violation for : Password Configurations - LDAP: Account Lockout Kustomer: Kustomer Instance - Please follow steps below to remediate violation for : Kustomer Account Microsoft 365: Microsoft 365 Tenant - Please follow steps below to remediate violation for : Turn on User Risk Policy MongoDB Atlas: MongoDB Atlas Organization - Please follow steps below to remediate violation for : LDAP Authentication Salesforce: Salesforce Organization - Please follow steps below to remediate violation for : Allow Salesforce Authenticator only for users with the Lightning Login User permission ServiceNow: Servicenow Instance - Please follow steps below to remediate violation for : Maximize Reset Password Verification Delay Duration Workday: Workday Tenant - Please follow steps below to remediate violation for : Bypass Login Redirect for New Accounts, Please follow steps below to remediate violation for : Disable Trusted Devices",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/apps-are-utilize-a-variety-of-techniques-to-make-it-harder-for-attackers-to-gain-access-via-a",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

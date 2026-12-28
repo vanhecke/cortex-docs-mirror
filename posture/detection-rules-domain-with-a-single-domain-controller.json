@@ -1,0 +1,31 @@
+{
+  "asset_types": [
+    "AD_DOMAIN"
+  ],
+  "attack_tactics": [
+    "TA0040 (TA0040)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Detects Active Directory domains that have only one domain controller. A single DC is a single point of failure; if it goes offline or is compromised, authentication and directory services for the entire domain become unavailable.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Domain with a single domain controller",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-with-a-single-domain-controller",
+  "platform_module": "ITDR",
+  "remediation": "Deploy at least one additional domain controller for the affected domain to ensure redundancy and fault tolerance. Use 'Install-ADDSDomainController' in PowerShell or the Active Directory Domain Services Configuration Wizard to promote a new server as a domain controller. Ensure the new DC is placed in a different physical location or availability zone for maximum resilience.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/domain-with-a-single-domain-controller",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

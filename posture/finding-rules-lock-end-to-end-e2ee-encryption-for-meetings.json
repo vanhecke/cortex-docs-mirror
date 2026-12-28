@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Lock setting 'End-to-end (E2EE) encryption for meetings' to prevent subusers from changing. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002307",
+  "finding_type": "End-to-end (E2EE) encryption for meetings is not locked",
+  "generates_finding": false,
+  "name": "Lock: End-to-end (E2EE) encryption for meetings",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-end-to-end-e2ee-encryption-for-meetings",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: From the profile page expand the 'Account Management' section of side navigation panel. Click 'Account Settings' from the expanded section. Click the Meeting tab In the security section click on the lock button next to 'Allow use of end-to-end encryption.' Click lock on the pop-up that appears.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-end-to-end-e2ee-encryption-for-meetings",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

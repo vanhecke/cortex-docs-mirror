@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DOCHUB_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting is used to set expiry (in days) after a certain period. No additional changes can be made after expiration. Recommended Value: At most [ 30 ]",
+  "finding_id": "160002616",
+  "finding_type": "Expiration Period for Sign Requests is not enforced",
+  "generates_finding": false,
+  "name": "Expiration Period for Sign Requests",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/expiration-period-for-sign-requests",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Select your organization under 'ORGANIZATIONS' section from left panel. Click on 'Settings' from the left panel. Click on 'Sign Requests' from the left menu. Navigate to the 'Expiration'. Select the suggested value from the 'Expiration Period' dropdown. Click the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/expiration-period-for-sign-requests",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

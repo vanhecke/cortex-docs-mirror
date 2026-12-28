@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "AUTOMOX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Select the agent release channel your organization uses to control which version of the agent installs automatically when a new release becomes available. This setting applies to all devices in the organization. Recommended Value: Should be equal to [ Stable ]",
+  "finding_id": "160002986",
+  "finding_type": "Agent Release Channel is not configured",
+  "generates_finding": false,
+  "name": "Agent Release Channel",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/agent-release-channel",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to 'Automox' application Click on three dots menu on the top right corner Click on 'Agent' Navigate to 'Agent Release Channel' Select recommended option for setting for 'Agent Release Channel'",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/agent-release-channel",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

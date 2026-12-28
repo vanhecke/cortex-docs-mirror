@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "CISCO_DUO_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Legacy support for BlackBerry OS devices. Rarely used now but still configurable. Helps organizations block outdated platforms. Can aid compliance in regulated industries. Recommended Value: Should be a substring of [ blackberry ]",
+  "finding_id": "160000822",
+  "finding_type": "Operating systems Allow Blackberry devices is not blocked",
+  "generates_finding": false,
+  "name": "Operating systems Allow Blackberry devices",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/operating-systems-allow-blackberry-devices",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log in to the Cisco Admin Portal using your administrator credentials. Click on Policies in the navigation menu. Navigate to the Operating Systems section. Select Allow BlackBerry Devices to permit authentication from BlackBerry smartphones. Decide whether to encourage updates or block outdated versions (if applicable), though support for BlackBerry is limited and mostly legacy.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/operating-systems-allow-blackberry-devices",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

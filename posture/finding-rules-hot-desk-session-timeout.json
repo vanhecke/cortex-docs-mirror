@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "RINGCENTRAL_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Administrators can configure the Hot Desk Session Timeout which automatically logs Users out of the Common Phone after the set duration. Recommended Value: Should be equal to [ 1 Hour ]",
+  "finding_id": "160002789",
+  "finding_type": "Hot Desk Session Timeout is not configured",
+  "generates_finding": false,
+  "name": "Hot Desk Session Timeout",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hot-desk-session-timeout",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'More' in the menu bar. Click on 'Security and Compliance'. Click on 'Hot Desk Session Timeout' under 'Security and Compliance'. Click on the dropdown list, then select the suggested value. Click on 'Save'.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/hot-desk-session-timeout",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

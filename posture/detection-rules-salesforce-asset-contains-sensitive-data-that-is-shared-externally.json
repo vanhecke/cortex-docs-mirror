@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "SALESFORCE_KNOWLEDGE_BASE",
+    "SALESFORCE_USER_CHATTER",
+    "SALESFORCE_USER_STORAGE"
+  ],
+  "attack_tactics": [
+    "TA0010 (TA0010)"
+  ],
+  "attack_techniques": [
+    "T1537 (T1537)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "SALESFORCE"
+  ],
+  "description": "This rule detects Salesforce assets (Files in User Storage, Chatter posts, Knowledge articles) containing sensitive data that are shared with external community/portal users or via external channels. Organizations should restrict external visibility on these surfaces.",
+  "finding_id": "80000034",
+  "finding_type": "Asset contains a File that is shared with External User",
+  "generates_finding": true,
+  "name": "Salesforce Asset Contains Sensitive Data that is Shared Externally",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/salesforce-asset-contains-sensitive-data-that-is-shared-externally",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: For Files: 'Share' → remove external users and delete public links. For Chatter: remove external members; disable 'Allow Customers'; delete/edit sensitive posts. For Knowledge: deselect Customer/Partner/Public KB channels. Alternatively, restrict org-wide via Setup → Sharing Settings (External OWDs → Private).",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/salesforce-asset-contains-sensitive-data-that-is-shared-externally",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

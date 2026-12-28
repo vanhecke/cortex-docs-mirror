@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Require MDM policies for email profiles on iOS/iPadOS devices to ensure secure email access. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000332",
+  "finding_type": "Mobile device management policies are required for email profiles - iOS/iPadOS only is not ensured",
+  "generates_finding": false,
+  "name": "Ensure mobile device management policies are required for email profiles - iOS/iPadOS only",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-mobile-device-management-policies-are-required-for-email-profiles-ios-ipados-only",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: To set mobile device management profiles, use the Microsoft Intune admin center: Select Devices, then under Policy select Compliance policies For all the policies that are applied to \"iOS/iPadOS\" complete the following Select the policy by clicking on its name. Under Manage select Properties Select Edit next to Compliance settings Under Email ensure that Unable to set up email on the device is set to Require.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-mobile-device-management-policies-are-required-for-email-profiles-ios-ipados-only",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

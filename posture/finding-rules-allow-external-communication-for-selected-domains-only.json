@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WEBEX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting will allow external communication with specific domains, add the domains, set the permissions, and then switch on the toggle. Recommended Value: At least [ 1 ]",
+  "finding_id": "160002135",
+  "finding_type": "Allow external communication for selected domains only is not configured",
+  "generates_finding": false,
+  "name": "Allow external communication for selected domains only",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-external-communication-for-selected-domains-only",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to the 'Management' section from the left panel. Click on the 'Organization Settings'. Navigate to the 'External Communication' section. Select the option 'Allow selected domains only' for 'External messaging'. Click on the 'Confirm' button from 'Confirm domain permissions?' pop-up. Click on 'Allowed Domains' link. Manage domains as per the suggested value.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-external-communication-for-selected-domains-only",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

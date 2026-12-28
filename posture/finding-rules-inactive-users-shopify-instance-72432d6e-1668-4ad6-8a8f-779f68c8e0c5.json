@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SHOPIFY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Checking inactive users is a preventative control to reduce unauthorized access risk and meet compliance obligations. Recommended Value: Should be equal to [ 0 ]",
+  "finding_id": "160002821",
+  "finding_type": "Inactive Users is not restricted",
+  "generates_finding": false,
+  "name": "Inactive Users",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/inactive-users-shopify-instance-72432d6e-1668-4ad6-8a8f-779f68c8e0c5",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on Settings at bottom left. Click on 'Users' Check Activity status of user as recommended",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/inactive-users-shopify-instance-72432d6e-1668-4ad6-8a8f-779f68c8e0c5",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

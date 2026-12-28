@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SLACK_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Authorized apps can only be allowed from the Slack App Directory to organization members. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160001939",
+  "finding_type": "Only allow apps from the Slack App Directory is not configured",
+  "generates_finding": false,
+  "name": "Only allow apps from the Slack App Directory",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-allow-apps-from-the-slack-app-directory",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Manage Organization' in the top right corner. Click on 'Settings' from the left panel and click on the 'Organization policies' option. Click on the 'Apps' tab. Navigate to the 'Slack Marketplace Installations' section and click on the 'Add Policy button'. Select the suggested value for 'Require apps from Slack Marketplace' checkbox. Click on the 'Save Policy' button.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/only-allow-apps-from-the-slack-app-directory",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SUMOLOGIC_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Set the default data access level for all newly created dashboards to the viewer's role access filter. Otherwise, freshly made dashboards will default to the sharer's role access filter and might display data that the viewer's role doesn't allow them to view. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002089",
+  "finding_type": "Data Access Level for Shared Dashboards is not enabled",
+  "generates_finding": false,
+  "name": "Enable Data Access Level for Shared Dashboards",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-data-access-level-for-shared-dashboards",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Administration' from the left panel. Click on 'Security' under 'Administration'. Navigate to the 'Policies' tab. Set the suggested value for 'Enable Data Access Level for Shared Dashboards' checkbox under the 'Data Access Level for Shared Dashboards' section.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-data-access-level-for-shared-dashboards",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

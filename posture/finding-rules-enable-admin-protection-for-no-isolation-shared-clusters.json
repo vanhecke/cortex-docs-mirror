@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DATABRICKS_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Enabling admin protection prevents automatic generation of Databricks API credentials for Databricks admins on \"No Isolation Shared\" clusters. Noe that enabling admin protection may prevent some workloads from being run as an admin user on \"No Isolation Shared\" clusters Enable Admin Protection for “No Isolation Shared” Clusters, click the setting to enable or disable this feature. If the feature is enabled, Databricks prevents automatic generation of Databricks API internal credentials for Databricks workspace admins on No Isolation Shared clusters. Changes may take up to two minutes to take effect on all workspaces. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000879",
+  "finding_type": "Admin Protection for \"No Isolation Shared\" Clusters is not enabled",
+  "generates_finding": false,
+  "name": "Enable Admin Protection for \"No Isolation Shared\" Clusters",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-admin-protection-for-no-isolation-shared-clusters",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Databricks Administration. In the sidebar, click on Settings. Click the Feature enablement tab. Under Enable Admin Protection for \"No Isolation Shared\" Clusters, click the setting to enable this feature.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-admin-protection-for-no-isolation-shared-clusters",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

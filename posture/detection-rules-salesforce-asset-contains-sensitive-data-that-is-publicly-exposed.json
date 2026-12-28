@@ -1,0 +1,35 @@
+{
+  "asset_types": [
+    "SALESFORCE_KNOWLEDGE_BASE",
+    "SALESFORCE_USER_CHATTER",
+    "SALESFORCE_USER_STORAGE"
+  ],
+  "attack_tactics": [
+    "TA0010 (TA0010)"
+  ],
+  "attack_techniques": [
+    "T1537 (T1537)"
+  ],
+  "category": "DATA",
+  "cloud_providers": [
+    "SALESFORCE"
+  ],
+  "description": "This rule detects Salesforce assets (Files in User Storage, Chatter posts, Knowledge articles) containing sensitive data that are publicly exposed via public file links, public Chatter groups, or unauthenticated Knowledge channels. Public exposure increases the risk of data breaches and compliance violations.",
+  "finding_id": "80000033",
+  "finding_type": "Asset contains a File that is publicly exposed",
+  "generates_finding": true,
+  "name": "Salesforce Asset Contains Sensitive Data that is Publicly Exposed",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/salesforce-asset-contains-sensitive-data-that-is-publicly-exposed",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: For Files: Files → 'Share' → delete 'Public Link' entries → set privacy to 'Privately Shared'. For Chatter: convert public groups to Private; delete/edit posts with sensitive content. For Knowledge: edit article → deselect Public/Customer/Partner channels → Save and Publish. Alternatively, restrict org-wide via Setup → Sharing Settings and Setup → Salesforce Files → General Settings.",
+  "rule_type": "Detection",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/salesforce-asset-contains-sensitive-data-that-is-publicly-exposed",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "PAGERDUTY_INSTANCE"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting allows setting the timeout to trigger the Mobile App Session Locking. Recommended Value: At most [ 10 ]",
+  "finding_id": "160001632",
+  "finding_type": "Mobile App Lock Setting is not properly configured",
+  "generates_finding": false,
+  "name": "Mobile App Lock Setting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mobile-app-lock-setting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'Profile' icon at the top right corner. Click on the 'Account Settings' option. Click on the 'Mobile Security Settings' tab. Select the 'On' option from 'Mobile App Lock Setting' dropdown. Select the suggested value for the 'App Lock Timeout Setting (in minutes)' dropdown. Click on the 'Save Changes' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/mobile-app-lock-setting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

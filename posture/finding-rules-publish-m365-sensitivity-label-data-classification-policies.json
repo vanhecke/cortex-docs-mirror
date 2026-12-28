@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Publish M365 sensitivity label data classification policies to enforce data protection standards. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000479",
+  "finding_type": "Publish M365 sensitivity label data classification policies is not enabled",
+  "generates_finding": false,
+  "name": "Publish M365 sensitivity label data classification policies",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/publish-m365-sensitivity-label-data-classification-policies",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Open Microsoft Purview compliance portal Under Solutions click Information protection Ensure Labels exist Click on Label policies tab Ensure that a Label policy exists and is published accordingly Make sure Labels are published on all of your licensed users and groups",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/publish-m365-sensitivity-label-data-classification-policies",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow users to record voice messages that can be sent in direct messages or group conversations. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002336",
+  "finding_type": "Allow users to record voice messages in direct messages or group conversations is not configured",
+  "generates_finding": false,
+  "name": "Allow users to record voice messages in direct messages or group conversations",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-to-record-voice-messages-in-direct-messages-or-group-conversations",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Login to Zoom web portal: Access your Zoom account through the web browser. Go to Account Management: Click on \"Account Management\" from the navigation menu. Select Account Settings: Click on \"Account Settings\". Navigate to Team Chat tab: Within the Account Settings, choose the \"Team Chat\" tab. Enable Voice Message Recording: Find the \"Record voice messages\" option and toggle it to \"On\".",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-users-to-record-voice-messages-in-direct-messages-or-group-conversations",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

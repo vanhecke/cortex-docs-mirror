@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Resolve connectivity issues with the Windows Defender Antivirus cloud service to ensure up-to-date threat intelligence. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000497",
+  "finding_type": "Fix Windows Defender Antivirus cloud service connectivity is not configured",
+  "generates_finding": false,
+  "name": "Fix Windows Defender Antivirus cloud service connectivity",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/fix-windows-defender-antivirus-cloud-service-connectivity",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/fix-windows-defender-antivirus-cloud-service-connectivity",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

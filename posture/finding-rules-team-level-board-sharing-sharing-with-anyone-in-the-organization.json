@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MIRO_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting will allow board editors to share a board with an entire company in one click. Recommended Value: Should be equal to [ Not allowed ]",
+  "finding_id": "160001254",
+  "finding_type": "Board Sharing - Sharing with anyone in the organization is not configured",
+  "generates_finding": false,
+  "name": "Team Level: Board Sharing - Sharing with anyone in the organization",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-board-sharing-sharing-with-anyone-in-the-organization",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on the 'profile icon' from the top right corner. Click on the 'Admin Console' menu. Click on the 'Teams' menu from the left panel. Click on the team name and the expand the right sidebar panel. Navigate to the 'Settings' tab section. Click on the 'Settings' tab and scroll down to the 'Board Sharing' section. Select the option as per the suggested value for the 'Sharing with anyone in the organization'",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/team-level-board-sharing-sharing-with-anyone-in-the-organization",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

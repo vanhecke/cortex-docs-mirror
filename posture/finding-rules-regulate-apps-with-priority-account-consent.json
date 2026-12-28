@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Regulate apps with priority account consent, Improves security by regulating apps that have priority account consent. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000315",
+  "finding_type": "Regulate apps with priority account consent is not enabled",
+  "generates_finding": false,
+  "name": "Regulate apps with priority account consent",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/regulate-apps-with-priority-account-consent",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In app governance, open the predefined \"Unusual activity from an app with priority account consent\" policy and activate it. While you have the policy open, you can add an action to take on unused apps and add exceptions.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/regulate-apps-with-priority-account-consent",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

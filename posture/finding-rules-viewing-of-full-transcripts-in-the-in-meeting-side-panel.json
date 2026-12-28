@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Whether to enable the viewing of full transcripts in the in-meeting side panel. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002391",
+  "finding_type": "Viewing of full transcripts in the in-meeting side panel is not enabled",
+  "generates_finding": false,
+  "name": "Viewing of full transcripts in the in-meeting side panel",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/viewing-of-full-transcripts-in-the-in-meeting-side-panel",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click \"Account Management\" then \"Account Settings\". Click the \"Meeting\" tab. Under \"In Meeting (Advanced)\", find the setting \"Full transcript\". Toggle the setting.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/viewing-of-full-transcripts-in-the-in-meeting-side-panel",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

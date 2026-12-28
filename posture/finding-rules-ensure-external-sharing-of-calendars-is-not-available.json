@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "MICROSOFT_365_TENANT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Ensure 'External sharing' of calendars is not available, Enhances security by preventing external sharing of calendars. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160000317",
+  "finding_type": "Ensure 'External sharing' of calendars is not available",
+  "generates_finding": false,
+  "name": "Ensure 'External sharing' of calendars is not available",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-external-sharing-of-calendars-is-not-available",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: In the Microsoft 365 Exchange admin center, go to Organization > Sharing. Under Individual Sharing, make sure all policies are unticked.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/ensure-external-sharing-of-calendars-is-not-available",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "asset_types": [
+    "AD_GROUP"
+  ],
+  "attack_tactics": [
+    "TA0004 (TA0004)",
+    "TA0003 (TA0003)"
+  ],
+  "attack_techniques": [],
+  "category": "IDENTITY",
+  "cloud_providers": [
+    "ON_PREM"
+  ],
+  "description": "Identifies Active Directory operator groups (Server Operators, Account Operators, Backup Operators, Print Operators) that have members. These built-in groups grant significant privileges and should be empty in most environments. Members of these groups can perform privileged operations such as managing services, creating accounts, backing up data, or managing printers, which can be abused for privilege escalation.",
+  "finding_id": "",
+  "finding_type": "",
+  "generates_finding": false,
+  "name": "Operator groups that are not empty",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/operator-groups-that-are-not-empty",
+  "platform_module": "ITDR",
+  "remediation": "Review the membership of the operator group and remove any unnecessary members. Operator groups (Server Operators, Account Operators, Backup Operators, Print Operators) should be empty in most environments. Delegate specific administrative tasks using fine-grained delegation or Group Policy rather than relying on these legacy built-in groups. If members are required, ensure they are documented and regularly reviewed as part of your privileged access management process.",
+  "rule_type": "Detection",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/operator-groups-that-are-not-empty",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow host to disable participant video when scheduling a meeting. Recommended Value: Should be equal to [ false ]",
+  "finding_id": "160002442",
+  "finding_type": "Allow host to disable participant video when scheduling a meeting is not configured",
+  "generates_finding": false,
+  "name": "Allow host to disable participant video when scheduling a meeting",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-host-to-disable-participant-video-when-scheduling-a-meeting",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings. Under \"Schedule Meeting\", find \"Participants video\". Ensure the main \"Participants video\" setting is toggled ON (blue). This makes the option available during scheduling.",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-host-to-disable-participant-video-when-scheduling-a-meeting",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

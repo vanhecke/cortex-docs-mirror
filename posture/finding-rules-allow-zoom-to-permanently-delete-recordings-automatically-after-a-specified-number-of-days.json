@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "ZOOM_ACCOUNT"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "Allow Zoom to permanently delete recordings automatically after a specified number of days. Recommended Value: Should be equal to [ true ]",
+  "finding_id": "160002434",
+  "finding_type": "Allow Zoom to permanently delete recordings automatically after a specified number of days is not configured",
+  "generates_finding": false,
+  "name": "Allow Zoom to permanently delete recordings automatically after a specified number of days",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-zoom-to-permanently-delete-recordings-automatically-after-a-specified-number-of-days",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management, then Account Settings. Find the setting related to automatic deletion. The label might vary slightly depending on your Zoom version, but it will be similar to \"Automatically delete cloud recordings after\" or \"Cloud recordings auto-deletion\".",
+  "rule_type": "Finding",
+  "severity": "Low",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/allow-zoom-to-permanently-delete-recordings-automatically-after-a-specified-number-of-days",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

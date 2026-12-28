@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "DROPBOX_TEAM"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "With viewer info, you can see if someone is currently looking at a file. Depending on the Dropbox plan you have, you may also be able to see when someone last viewed a file. Recommended Value: Should be one of these values: [ Off completely ], [ Off by default ]",
+  "finding_id": "160000923",
+  "finding_type": "Let people see who viewed their files is not configured",
+  "generates_finding": false,
+  "name": "Let people see who viewed their files",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/let-people-see-who-viewed-their-files",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the dropbox application. Click on 'Admin console' menu from left menu bar. Click on 'Settings' menu from left menu bar. Click on 'Viewer info' option under 'Content' section. Select suggested value for 'Show viewer info on files' dropdown. Click on 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/let-people-see-who-viewed-their-files",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

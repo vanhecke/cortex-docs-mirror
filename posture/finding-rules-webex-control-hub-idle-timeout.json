@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "WEBEX_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This setting will set the time a Cisco Webex Control Hub user's session will stay idle before automatically signing out. Recommended Value: Should be one of these values: [ 10 Minutes ], [ 20 Minutes ], [ 40 Minutes ]",
+  "finding_id": "160002132",
+  "finding_type": "Webex Control Hub Idle Timeout is not configured",
+  "generates_finding": false,
+  "name": "Webex Control Hub Idle Timeout",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/webex-control-hub-idle-timeout",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Navigate to the 'Management' section from the left panel. Click on the 'Organization Settings'. Navigate to the 'Idle Timeouts' section. Enable the toggle button of 'Webex Web client idle Timeout'. Select the suggested value from the 'Webex Control Hub Idle Timeout' drop-down list.",
+  "rule_type": "Finding",
+  "severity": "High",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/webex-control-hub-idle-timeout",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}

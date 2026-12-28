@@ -1,0 +1,27 @@
+{
+  "asset_types": [
+    "SYNCPLICITY_ORGANIZATION"
+  ],
+  "attack_tactics": [],
+  "attack_techniques": [],
+  "category": "CONFIGURATION",
+  "cloud_providers": [],
+  "description": "This policy allows restricting website access to computers that are authorized to run the client and ensures the website can only be launched directly from the client via the Browse. Recommended Value: Should be equal to [ Company users can access My Syncplicity and use any Add-ins only from computers running an authenticated Syncplicity client. The mobile website will be inaccessible. This does not restrict access to administrators ]",
+  "finding_id": "160002847",
+  "finding_type": "Website Access Policy is not restricted",
+  "generates_finding": false,
+  "name": "Website Access Policy",
+  "path": "cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/website-access-policy",
+  "platform_module": "SSPM",
+  "remediation": "Remediation Instructions: Log into the application. Click on 'Admin' in the top right corner. Click on 'Policies'. Click on the 'Policy Sets' tab. Click on the policy set name from the list. Expand the 'Web Apps' section under policies. Click on the 'Access Restrictions' to expand. Navigate to the 'Website Access Policy'. Select the suggested value from the options listed. Click on the 'Save' button.",
+  "rule_type": "Finding",
+  "severity": "Medium",
+  "source_url": "https://cortex-docs.paloaltonetworks.com/posture-rules/cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/website-access-policy",
+  "tags": [
+    "cortex-data-security",
+    "cortex-cloud-posture",
+    "cortex-cloud",
+    "cortex-xdr",
+    "cortex-xsiam"
+  ]
+}
