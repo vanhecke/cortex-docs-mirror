@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-27",
+  "source": "appsec",
+  "sha": "ba2c6befba8ae47c7b9f4e8921c38c9bb90b901a",
+  "headline": "First AppSec rule export: 1,828 rules across IaC, secrets and CI/CD security",
+  "summary_md": "- The mirror's first AppSec snapshot: all 1,828 rules are additions, so this is a baseline, not a day of change.\n- IaC security carries 1,203 rules, secrets security 370 and CI/CD security 248; SAST, vulnerabilities, license compliance and malicious packages account for the remaining 7.\n- Severity splits 33 CRITICAL, 330 HIGH, 522 MEDIUM, 943 LOW.\n- Named cloud providers: AWS 450, Azure 305, GCP 164, Alibaba Cloud 41, Oracle 29, IBM 6; 625 rules name no provider.\n- The export is metadata-complete but body-light: remediation text is present on 1,671 of 1,828 rules, `sections` on 11, and `details` on none.",
+  "highlights": [
+    {
+      "title": "MCP server supply chain gets 21 rules, a 7-by-3 matrix",
+      "detail": "APPSEC_CICD_357 through 377 apply the same seven checks — unverified vendor, non-containerized, unmaintained, archived/deprecated, dangerous capability request, rejected, unapproved — at three locations: SCM repository, pipeline, and contributor IDE.",
+      "paths": [
+        "ci-cd-security/pipeline-configuration/appsec-cicd-360",
+        "ci-cd-security/pipeline-configuration/appsec-cicd-369",
+        "ci-cd-security/pipeline-configuration/appsec-cicd-374"
+      ]
+    },
+    {
+      "title": "Twelve secret detectors target AI-vendor credentials",
+      "detail": "OpenAI (plain, project, project V2, and Azure OpenAI key and endpoint), Anthropic (API key twice and an admin key), plus Hugging Face, Groq, Replicate and Cursor.",
+      "paths": [
+        "secrets-security/appsec-secret-378",
+        "secrets-security/appsec-secret-369",
+        "secrets-security/appsec-secret-290"
+      ]
+    },
+    {
+      "title": "Artifact integrity validation is its own category, 4 of 11 rules CRITICAL",
+      "detail": "Signing operation failure, signature verification failure on invalid signature, invalid signature in the registry, and an image signed by a recently removed trusted public key.",
+      "paths": [
+        "ci-cd-security/artifact-integrity-validation/appsec-attest-1",
+        "ci-cd-security/artifact-integrity-validation/appsec-attest-9"
+      ]
+    },
+    {
+      "title": "Rejected-and-vulnerable-tool checks cover GitHub Actions, Jenkins plugins and webhooks",
+      "detail": "CRITICAL rules fire on actions and Jenkins plugins carrying a CRITICAL-severity CVE, archived actions, deprecated Jenkins plugins, rejected supply-chain tools, and rejected SCM webhooks.",
+      "paths": [
+        "ci-cd-security/pipeline-configuration/appsec-cicd-344",
+        "ci-cd-security/pipeline-configuration/appsec-cicd-350",
+        "ci-cd-security/pipeline-configuration/appsec-cicd-345"
+      ]
+    },
+    {
+      "title": "Public Exposure is the largest category at 412 rules",
+      "detail": "Ahead of Storage (261), Kubernetes (165), IAM (157), Secrets (117) and API Keys (116).",
+      "paths": []
+    },
+    {
+      "title": "SAST, vulnerabilities and malicious packages ship as generic single rules",
+      "detail": "Unlike the per-check IaC and secrets corpora, these four rules are catch-alls — \"3rd party security weakness found in code\", \"Vulnerability found in code\", \"Malicious open-source package detected in code\".",
+      "paths": [
+        "sast/appsec-sast-1",
+        "vulnerabilities/appsec-vul-1",
+        "malicious-packages/appsec-mal-1"
+      ]
+    }
+  ],
+  "items": {
+    "appsec/appsec_cicd_360": "CRITICAL: an archived or deprecated MCP server referenced in an SCM repository config file.",
+    "appsec/appsec_cicd_362": "CRITICAL: an MCP server on the rejected list, recognized in an SCM repository config file.",
+    "appsec/appsec_cicd_367": "CRITICAL: an archived or deprecated MCP server detected in a pipeline.",
+    "appsec/appsec_cicd_374": "CRITICAL: an archived or deprecated MCP server in use in a contributor's IDE.",
+    "appsec/appsec_cicd_376": "CRITICAL: a contributor is using a rejected MCP server in their IDE.",
+    "appsec/appsec_cicd_344": "CRITICAL: a GitHub workflow uses an action carrying a CRITICAL-severity CVE.",
+    "appsec/appsec_cicd_350": "CRITICAL: a Jenkins instance has a plugin installed that carries a CRITICAL-severity CVE.",
+    "appsec/appsec_cicd_340": "CRITICAL credential hygiene: the pipeline uploads GITHUB_TOKEN inside a build artifact.",
+    "appsec/appsec_cicd_88": "CRITICAL data protection: a private repository was made public (APPSEC_CICD_245 covers BitBucket separately).",
+    "appsec/appsec_cicd_17": "CRITICAL: Jenkins grants full access to anonymous visitors.",
+    "appsec/appsec-attest-9": "CRITICAL: an image signed by a public key that was recently removed from the trust store.",
+    "appsec/appsec-attest-4": "CRITICAL: image signature verification failed in the pipeline because the signature is invalid.",
+    "appsec/appsec_mal_1": "CRITICAL and the only malicious-packages rule: a malicious open-source package detected in code.",
+    "appsec/appsec_secret_378": "CRITICAL: Anthropic API key in code — one of twelve AI-vendor credential detectors.",
+    "appsec/appsec_sast_1": "The sole SAST rule, MEDIUM and generic: \"3rd party security weakness found in code\"."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
