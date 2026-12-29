@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-28",
+  "source": "docs",
+  "sha": "00c059aa0af07b63c0959cbd088bfa7370455278",
+  "headline": "XDR and XSIAM RBAC reference becomes a permissions hub; content 2550 respun as 2550-44858",
+  "summary_md": "- The **Role-Based Access Control** reference for Cortex XDR and Cortex XSIAM grew from a two-sentence stub into a hub page: predefined-role groups, where to manage roles in the tenant, and a table routing to every permission-category page.\n- Content release **2550** was respun as `2550-44858` and re-dated from 21 to 28 December, adding one Malware Protection entry.\n- The allow/block list **supported file types** tables were corrected on all three products: `macho` → Mach-O, `ELFS` → ELF, and Linux `JE` → Java (JAR/WAR).\n- Nine files in total, and no page was added, removed or renamed.",
+  "highlights": [
+    {
+      "title": "Role-Based Access Control reference rewritten as a permissions hub",
+      "detail": "Both pages replace a single descriptive sentence with the Settings → Configurations → Access Management → Roles path, four predefined-role groups (super user/administrative, security/investigation, specialized domain, service account), and a table linking each permission category to its existing child page.",
+      "paths": [
+        "xdr/reference-and-developer-docs/role-based-access-control",
+        "xsiam/reference-and-developer-docs/role-based-access-control"
+      ]
+    },
+    {
+      "title": "The XDR and XSIAM permission category tables now differ",
+      "detail": "XDR lists Attack Surface and Vulnerability Management as separate categories, while XSIAM folds both into one \"Exposure and Vulnerability Management\" category.",
+      "paths": [
+        "xdr/reference-and-developer-docs/role-based-access-control",
+        "xsiam/reference-and-developer-docs/role-based-access-control"
+      ]
+    },
+    {
+      "title": "Content release 2550 respun as 2550-44858",
+      "detail": "A second Version Information block was prepended to the 2550 notes with one Malware Protection entry — Behavioral Threat Protection (agents 6.1 and above) and EDR detection module rules modified on Windows, MacOS and Linux under issue CTNGTR-18128 — and the release index re-dated 2550 from 21-December-2026 to 28-December-2026.",
+      "paths": [
+        "xdr-content-releases/readme/2550",
+        "xdr-content-releases/readme"
+      ]
+    },
+    {
+      "title": "Allow and block list file types corrected for Mac and Linux",
+      "detail": "Mac now reads Mach-O rather than \"macho\", and Linux reads ELF rather than \"ELFS\" and Java (JAR/WAR) rather than \"JE\" — the Linux row previously omitted JAR/WAR support that the Windows row already listed.",
+      "paths": [
+        "xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/investigate-files/manage-file-execution",
+        "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/investigate-files/manage-file-execution",
+        "cloud-runtime/cases-and-issues/investigation-and-response/investigate-files/manage-file-execution"
+      ]
+    }
+  ],
+  "items": {
+    "xdr/reference-and-developer-docs/role-based-access-control": "Stub replaced by a full hub: predefined-role groups, where to manage roles, and a table of the eight permission categories with links to each.",
+    "xsiam/reference-and-developer-docs/role-based-access-control": "Same rewrite as the XDR page, but with seven categories — attack surface and vulnerability management are combined into Exposure and Vulnerability Management.",
+    "xdr-content-releases/readme/2550": "Adds content version 2550-44858: Behavioral Threat Protection and EDR detection module rules modified on Windows, MacOS and Linux (CTNGTR-18128).",
+    "xdr-content-releases/readme": "Content release 2550 re-dated from 21-December-2026 to 28-December-2026.",
+    "xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/investigate-files/manage-file-execution": "Supported file types corrected: Mac macho → Mach-O, Linux ELFS → ELF and JE → Java (JAR/WAR).",
+    "xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/investigate-files/manage-file-execution": "Same file-type corrections as the XDR page: Mach-O, ELF, and Java (JAR/WAR) on Linux.",
+    "cloud-runtime/cases-and-issues/investigation-and-response/investigate-files/manage-file-execution": "Same file-type corrections as the XDR page: Mach-O, ELF, and Java (JAR/WAR) on Linux.",
+    "xdr/onboard-cortex-xdr/deployment-steps/set-up-users-and-roles": "\"Predefined user roles\" promoted from bold text to a heading, giving the rewritten RBAC page an anchor to link to."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
