@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-28",
+  "source": "content",
+  "sha": "c1c23f368c620ba5fade5cb0856159d395729292",
+  "headline": "A Docker auto-update sweeps 186 packs; Health Check gains 1,250 lines and ThreatZone moves to the 3.10 API",
+  "summary_md": "- 258 packs on only 3 upstream commits, +4,775/-870 — the widest-breadth content day of the month, and six times the pack count of 2026-12-23.\n- 186 packs move by an identical +9/-2 and another 40 sit in two more tight bands (+14/-3, +10/-3): 226 of the 258 carry nothing but the Docker auto-update of 2026-12-27 (#47091).\n- **Health Check** is the day's largest edit at +1,250/-5, 26% of all insertions and almost pure addition.\n- **ThreatZone** (+249/-149) is the only pack a commit subject names outright: support for SDK 1.5.1 and the Threat.Zone 3.10 API (#47078).\n- Real edits are confined to about a dozen packs — **Filters And Transformers** (+244/-49), **Integrations And Incidents Health Check** (+114/-23) and **Shift Management** (+54/-11) lead the rest.",
+  "highlights": [
+    {
+      "title": "ThreatZone rebuilt for SDK 1.5.1 and the Threat.Zone 3.10 API",
+      "detail": "Upstream #47078 (merged as #47100) at +249/-149 — the day's highest deletion ratio and the only pack a commit subject names, so a ThreatZone instance should be checked against the 3.10 API after upgrade.",
+      "paths": [
+        "Packs/ThreatZone"
+      ]
+    },
+    {
+      "title": "Health Check grows by 1,250 lines against 5 deletions",
+      "detail": "26% of the day's insertions in one pack; \"Xsiam workplan analyzer\" (#46706, merged as #47084) is the only subject of the day that could account for an addition this size, but the snapshot does not tie the two together.",
+      "paths": [
+        "Packs/HealthCheck"
+      ]
+    },
+    {
+      "title": "One Docker auto-update accounts for 226 of the 258 packs",
+      "detail": "From AHA to opswat-metadefender, 186 packs change by exactly +9/-2 and 40 more by +14/-3 or +10/-3 under #47091 (GitLab pipeline 16380250) — a base-image refresh, not a behaviour change.",
+      "paths": [
+        "Packs/AHA",
+        "Packs/Microsoft365Defender",
+        "Packs/Netskope",
+        "Packs/qualys"
+      ]
+    },
+    {
+      "title": "Filters And Transformers takes the second-largest edit",
+      "detail": "+244/-49 in the shared transformer layer, which every playbook draws on; no commit subject of the day names it.",
+      "paths": [
+        "Packs/FiltersAndTransformers"
+      ]
+    },
+    {
+      "title": "Three health-check and troubleshooting packs move together",
+      "detail": "Health Check (+1,250/-5), Integrations And Incidents Health Check (+114/-23) and Troubleshoot (+24/-5) all change on a day whose only non-Docker, non-ThreatZone commit is an analyzer addition.",
+      "paths": [
+        "Packs/HealthCheck",
+        "Packs/IntegrationsAndIncidentsHealthCheck",
+        "Packs/Troubleshoot"
+      ]
+    },
+    {
+      "title": "Only three upstream commits landed",
+      "detail": "A Docker PR, an analyzer addition and one integration update — against 9 commits on 2026-12-23 and 7 on 2026-12-24, so the breadth of this day is mechanical rather than substantive.",
+      "paths": []
+    }
+  ],
+  "items": {
+    "Packs/HealthCheck": "The day's largest edit at +1,250/-5, 26% of all insertions; no commit subject names it directly.",
+    "Packs/ThreatZone": "Support for SDK 1.5.1 and the Threat.Zone 3.10 API, +249/-149 — the day's highest deletion ratio, #47078 (#47100).",
+    "Packs/FiltersAndTransformers": "Second-largest at +244/-49 in the shared transformer layer; no commit subject of the day names it.",
+    "Packs/IntegrationsAndIncidentsHealthCheck": "Changed at +114/-23, the second health-check pack of the day; no commit subject names it directly.",
+    "Packs/ShiftManagement": "Changed at +54/-11; no commit subject of the day names it.",
+    "Packs/Core": "Changed at +52/-10; no commit subject of the day names it.",
+    "Packs/IBMResilientSystems": "Changed at +49/-10; no commit subject of the day names it.",
+    "Packs/DSPM": "Changed at +47/-9; no commit subject of the day names it.",
+    "Packs/PaloAltoNetworks_DeviceSecurity": "Changed at +44/-9; no commit subject of the day names it.",
+    "Packs/CortexAttackSurfaceManagement": "Changed at +37/-7; no commit subject of the day names it.",
+    "Packs/AzureSentinel": "Changed at +34/-7, one of three packs sharing that exact churn; no commit subject names it directly.",
+    "Packs/MalwareInvestigationAndResponse": "Changed at +34/-7; no commit subject of the day names it.",
+    "Packs/Algosec": "Changed at +29/-6; no commit subject of the day names it.",
+    "Packs/Troubleshoot": "Changed at +24/-5 alongside the day's two health-check packs; no commit subject names it directly.",
+    "Packs/AHA": "A bare +9/-2 Docker image bump, the first of 186 identical pack changes from #47091."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
