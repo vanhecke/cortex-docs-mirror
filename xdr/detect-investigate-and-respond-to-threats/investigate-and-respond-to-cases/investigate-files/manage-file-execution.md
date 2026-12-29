@@ -15,8 +15,8 @@ Supported file types are:
 | Operating system | Supported file types                                                                                                                                        |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Windows          | <ul><li>PE, PE64</li><li>doc, docx, xls, xlsx (only if they contain macro files)</li><li>PS1</li><li>VBS, VBE, JSE, Java (JAR/WAR), JS, JSP, JSPX</li></ul> |
-| Mac              | <ul><li>macho, DMG</li><li>JS, JSP, JSPX</li></ul>                                                                                                          |
-| Linux            | <ul><li>ELFS</li><li>JE, JSP, JSPX</li></ul>                                                                                                                |
+| Mac              | <ul><li>Mach-O, DMG</li><li>JS, JSP, JSPX</li></ul>                                                                                                         |
+| Linux            | <ul><li>ELF</li><li>Java (JAR/WAR), JSP, JSPX</li></ul>                                                                                                     |
 
 If **On-write File Examination** is enabled, the following file type hashes are also supported in the allow and block list: War, Asp, Aspx.
 
