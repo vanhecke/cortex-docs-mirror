@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "source": "posture",
+  "sha": "32ad59235bbc465f94fe80b4e017d1f66bc7f045",
+  "headline": "No posture rule changes — the export ran and the 4,552-rule corpus was unchanged",
+  "summary_md": "- **Nothing moved.** The export ran and wrote its run marker, but no file under `posture/` was added, modified or withdrawn.\n- The corpus stays at **4,552 rules**, the same count as the previous day's initial import.\n- This is the first settled day after that baseline, so it is the first real measure of day-to-day churn in the posture reference: zero.",
+  "highlights": [
+    {
+      "title": "A quiet day, not a missed export",
+      "detail": "The only file in the commit is the run marker, whose date advanced from 2026-12-27 to 2026-12-28 while its rule count held at 4,552 — the sync completed and found no change upstream.",
+      "paths": []
+    }
+  ],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
