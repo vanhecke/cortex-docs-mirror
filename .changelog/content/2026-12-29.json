@@ -2,56 +2,56 @@
   "date": "2026-12-29",
   "source": "content",
   "sha": "ae31da23071260206673aedb0302c7920a983475",
-  "headline": "IBM Storage Scale adds commands; a next_link fix ripples through ApiModules and the Microsoft packs",
-  "summary_md": "- **IBM Storage Scale** gained new commands, the day's largest single change at 947 added lines.\n- A `next_link` pagination fix landed in **ApiModules** (266/16) and shows up as extra churn across the Azure and Microsoft Graph packs.\n- **Elasticsearch v2** fixed security alert fetch timeouts; **Slack v3** fixed a thinking-indicator delete error and a missing user tag.\n- **Intezer** deprecated the `intezer-submit-alert` command — the only pack with more deletions than insertions.\n- Most of the 48 packs moved by an identical 7 insertions / 1 deletion: the 2026-12-28 automated Docker image bump.",
+  "headline": "IBM Storage Scale gains new commands; Intezer deprecates a command; a next_link fix ripples through Microsoft packs",
+  "summary_md": "- **IBM Storage Scale** is the day's largest change by far at +947/-13, adding new commands.\n- **Intezer** deprecates `intezer-submit-alert`, the only pack to lose more lines than it gained.\n- **Elasticsearch** fixes security alert fetch timeouts; **Slack** v3 fixes a thinking-indicator delete error and a missing user tag.\n- A `next_link` fix in **ApiModules** (+266/-16) and an automated Docker image bump account for most of the 48 packs that moved, around 30 of them by an identical +7/-1.",
   "highlights": [
     {
-      "title": "IBM Storage Scale gained new commands",
-      "detail": "947 insertions against 13 deletions, by far the day's largest pack change and almost entirely additive.",
+      "title": "IBM Storage Scale adds new commands",
+      "detail": "At +947 insertions against 13 deletions it is over three times the next largest pack on the day.",
       "paths": ["Packs/IBMStorageScale"]
     },
     {
-      "title": "A next_link pagination fix reached ApiModules and the Microsoft fleet",
-      "detail": "ApiModules took 266 insertions and 16 deletions, and every Azure or Microsoft Graph pack that moved by more than the day's uniform Docker bump sits downstream of it.",
-      "paths": ["Packs/ApiModules"]
-    },
-    {
-      "title": "Elasticsearch v2 fixed security alert fetch timeouts",
-      "detail": "143 insertions and 7 deletions; this was the commit the snapshot's head sha points at.",
+      "title": "Elasticsearch v2 fixes security alert fetch timeouts",
+      "detail": "The upstream commit is filed under XSUP-83824 and is the snapshot's head commit; the pack moved +143/-7.",
       "paths": ["Packs/Elasticsearch"]
     },
     {
-      "title": "Intezer deprecated the intezer-submit-alert command",
-      "detail": "23 insertions against 60 deletions, the only net removal of the day.",
+      "title": "Intezer deprecates the intezer-submit-alert command",
+      "detail": "The pack is the day's only net removal, at +23 against -60.",
       "paths": ["Packs/Intezer"]
     },
     {
-      "title": "An OpenAI platform change was reverted",
-      "detail": "OpenAIStandardConnector shows a single inserted line, the residue of a revert commit.",
-      "paths": ["Packs/OpenAIStandardConnector"]
+      "title": "A next_link fix lands in ApiModules",
+      "detail": "ApiModules moved +266/-16, and the Azure and Microsoft Graph packs that consume it moved alongside it.",
+      "paths": ["Packs/ApiModules"]
     },
     {
-      "title": "Search & Delete Emails - Generic v2 now matches on attachment name",
-      "detail": "The playbook's KQL query gained an attachment-name term; CommonPlaybooks moved 11 insertions and 4 deletions.",
-      "paths": ["Packs/CommonPlaybooks"]
+      "title": "Slack v3 fixes a thinking-indicator delete error and a missing user tag",
+      "detail": "Filed upstream as CRTX-312892; the pack moved +31/-2.",
+      "paths": ["Packs/Slack"]
+    },
+    {
+      "title": "Search & Delete Emails - Generic v2 adds attachment name to its KQL",
+      "detail": "Three packs moved together for it: Microsoft Exchange Online, Common Playbooks and Phishing.",
+      "paths": ["Packs/MicrosoftExchangeOnline", "Packs/CommonPlaybooks", "Packs/Phishing"]
     }
   ],
   "items": {
-    "Packs/IBMStorageScale": "New commands added — 947 insertions, 13 deletions.",
-    "Packs/ApiModules": "Carries the next_link pagination fix: 266 insertions, 16 deletions.",
-    "Packs/Elasticsearch": "Elasticsearch v2 fix for security alert fetch timeouts (143/7).",
-    "Packs/Intezer": "Deprecates the intezer-submit-alert command (23 insertions, 60 deletions).",
-    "Packs/MicrosoftGraphUser": "44 insertions, 7 deletions — more than the day's Docker bump alone.",
-    "Packs/AzureSentinel": "42 insertions, 8 deletions.",
-    "Packs/MicrosoftGraphCalendar": "39 insertions, 3 deletions.",
-    "Packs/Slack": "Slack v3 fixes a thinking-indicator delete error and a missing user tag in the final response.",
-    "Packs/Azure": "31 insertions, 4 deletions.",
-    "Packs/AzureRiskyUsers": "28 insertions, 3 deletions.",
-    "Packs/MicrosoftGraphGroups": "27 insertions, 3 deletions.",
-    "Packs/AzureActiveDirectory": "25 insertions, 2 deletions.",
-    "Packs/CommonPlaybooks": "Search & Delete Emails - Generic v2 adds attachment name to its KQL query.",
-    "Packs/OpenAIStandardConnector": "One line changed by a revert of an OpenAI platform change.",
-    "Packs/Phishing": "10 insertions, 3 deletions."
+    "Packs/IBMStorageScale": "New commands added; the day's largest pack change at +947/-13.",
+    "Packs/ApiModules": "A next_link fix, at +266/-16, shared by the Azure and Microsoft Graph packs that moved with it.",
+    "Packs/Elasticsearch": "Elasticsearch v2 fixes security alert fetch timeouts (+143/-7).",
+    "Packs/Intezer": "Deprecates the intezer-submit-alert command; the only pack with more deletions than insertions (+23/-60).",
+    "Packs/Slack": "Slack v3 fixes a thinking indicator delete error and a missing user tag in the final response.",
+    "Packs/MicrosoftExchangeOnline": "Search & Delete Emails - Generic v2 now includes the attachment name in its KQL.",
+    "Packs/CommonPlaybooks": "Moved with the Search & Delete Emails - Generic v2 KQL change (+11/-4).",
+    "Packs/Phishing": "Moved with the Search & Delete Emails - Generic v2 KQL change (+10/-3).",
+    "Packs/OpenAIStandardConnector": "A one-line change, from an upstream revert of the openaiplatform work.",
+    "Packs/AzureSentinel": "+42/-8, the largest of the Azure packs moving with the ApiModules next_link fix.",
+    "Packs/MicrosoftGraphUser": "+44/-7, the largest of the Microsoft Graph packs moving with the ApiModules next_link fix.",
+    "Packs/MicrosoftGraphCalendar": "+39/-3, moved with the ApiModules next_link fix.",
+    "Packs/AzureRiskyUsers": "+28/-3, moved with the ApiModules next_link fix.",
+    "Packs/MicrosoftGraphGroups": "+27/-3, moved with the ApiModules next_link fix.",
+    "Packs/AzureActiveDirectory": "+25/-2, moved with the ApiModules next_link fix."
   },
   "generated_by": "claude-code/claude-opus-5",
   "truncated": false
