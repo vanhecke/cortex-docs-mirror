@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-29",
+  "sha": "fec7548488f0cd429d5f05de66252b3539aa8fbf",
+  "committed_at": "2026-12-29T23:59:47+02:00",
+  "packs": [
+    {
+      "name": "ApiModules",
+      "insertions": 266,
+      "deletions": 16
+    },
+    {
+      "name": "Azure",
+      "insertions": 31,
+      "deletions": 4
+    },
+    {
+      "name": "AzureActiveDirectory",
+      "insertions": 25,
+      "deletions": 2
+    },
+    {
+      "name": "AzureCompute",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureDataExplorer",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureDevOps",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureFirewall",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureKeyVault",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureKubernetesServices",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureLogAnalytics",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureNetworkSecurityGroups",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureResourceGraph",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureRiskyUsers",
+      "insertions": 28,
+      "deletions": 3
+    },
+    {
+      "name": "AzureSQLManagement",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureSecurityCenter",
+      "insertions": 11,
+      "deletions": 1
+    },
+    {
+      "name": "AzureSentinel",
+      "insertions": 42,
+      "deletions": 8
+    },
+    {
+      "name": "AzureStorage",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "AzureWAF",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "CommonPlaybooks",
+      "insertions": 11,
+      "deletions": 4
+    },
+    {
+      "name": "Elasticsearch",
+      "insertions": 143,
+      "deletions": 7
+    },
+    {
+      "name": "IBMStorageScale",
+      "insertions": 947,
+      "deletions": 13
+    },
+    {
+      "name": "Intezer",
+      "insertions": 23,
+      "deletions": 60
+    },
+    {
+      "name": "ML",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Microsoft365Defender",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftCloudAppSecurity",
+      "insertions": 11,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftDefenderAdvancedThreatProtection",
+      "insertions": 11,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftDefenderThreatIntelligence",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftExchangeOnPremise",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftExchangeOnline",
+      "insertions": 11,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphAPI",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphApplications",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphCalendar",
+      "insertions": 39,
+      "deletions": 3
+    },
+    {
+      "name": "MicrosoftGraphDeviceManagement",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphFiles",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphFilesStandardConnector",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphGroups",
+      "insertions": 27,
+      "deletions": 3
+    },
+    {
+      "name": "MicrosoftGraphIdentityandAccess",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphMail",
+      "insertions": 11,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphSearch",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphSecurity",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphTeams",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphTeamsStandardConnector",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphUser",
+      "insertions": 44,
+      "deletions": 7
+    },
+    {
+      "name": "MicrosoftManagementActivity",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "OpenAIStandardConnector",
+      "insertions": 1,
+      "deletions": 0
+    },
+    {
+      "name": "Phishing",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "Slack",
+      "insertions": 31,
+      "deletions": 2
+    }
+  ],
+  "commits": [
+    {
+      "sha": "6414ddb266411c530bf488d6d53c1d64803b64a5",
+      "subject": "CRTX-312892 | Slack v3: fix thinking indicator delete error and missing user tag in final response (#47099)"
+    },
+    {
+      "sha": "470b275117ec8a3d7a9a4696e4ead4d431761a2e",
+      "subject": "Revert openaiplatform (#47104)"
+    },
+    {
+      "sha": "8c5751f806889701699c40758c4afce5a4e3661f",
+      "subject": "Search & Delete Emails - Generic v2 - Addition of attachment name to KQL (#47077)"
+    },
+    {
+      "sha": "399c047e7716c920d03c7e754c52cb1f11de7e79",
+      "subject": "Fix next_link (#46928)"
+    },
+    {
+      "sha": "0bc4dc8cb3a47c6fc8f0085efab7afd5eb148d33",
+      "subject": "IBM Storage Scale - Add New Commands (#44261)"
+    },
+    {
+      "sha": "181ec32a862e74076b14de327ccaf7de1e2aecd7",
+      "subject": "Auto Updated Docker PR from 2026-12-28 GitLab Pipeline ID 16428816 (#47101)"
+    },
+    {
+      "sha": "c0a8fc93fe8eda3441b5984c6e6b9a7d14114e21",
+      "subject": "Intezer: deprecate the intezer-submit-alert command (#47106)"
+    },
+    {
+      "sha": "fec7548488f0cd429d5f05de66252b3539aa8fbf",
+      "subject": "XSUP-83824: Elasticsearch v2 - fix security alert fetch timeouts (#47107)"
+    }
+  ]
+}
