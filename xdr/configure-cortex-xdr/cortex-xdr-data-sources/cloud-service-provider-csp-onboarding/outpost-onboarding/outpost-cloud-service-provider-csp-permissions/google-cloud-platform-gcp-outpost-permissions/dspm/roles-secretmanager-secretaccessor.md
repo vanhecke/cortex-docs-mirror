@@ -1,0 +1,15 @@
+---
+description: >-
+  Review the Google Cloud Platform (GCP) outpost permissions that Cortex XDR
+  requests for the roles/secretmanager.secretAccessor role in the DSPM module.
+tags:
+  - cortex-xdr
+---
+
+# roles/secretmanager.secretAccessor
+
+The following GCP permissions are granted by the `roles/secretmanager.secretAccessor` role.
+
+| Permission                           | Description                                                                                                                                                                                                                              |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `roles/secretmanager.secretAccessor` | Read secret values from Secret Manager. This permission allows the DSPM scanner or container registry scanner to retrieve credentials needed to access Cloud SQL databases, customer container registries, or other protected resources. |

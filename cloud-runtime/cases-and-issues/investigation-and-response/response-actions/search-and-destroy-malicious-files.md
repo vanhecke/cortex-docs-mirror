@@ -53,7 +53,7 @@ You can search for a file using **XQL Search**, or use the **Action Center** wiz
 
     * To search by hash, enter the file SHA256 value. When you search by hash, you can also search for deleted instances of this file on the endpoint.
     * To search by path, enter the specific path for the file on the endpoint or specify the path using wildcards. When you provide a partial path or partial file name using \*, the search will return all the results that match the partial expression. Note the following limitations:
-      * The file path must begin with a drive name, for example: **`c:\`**.
+      * On Windows endpoints, the file path must begin with a drive name, for example: **`c:\`**.
       * You must specify the exact path folder hierarchy, for example **`c:\users\user\file.exe`**. You must specify the exact path folder hierarchy also when you replace folder names with wildcards, by using a wildcard for each folder in the hierarchy. For example, **`c:\*\*\file.exe`**.
 
     Click **Next**.
@@ -79,7 +79,7 @@ You can search for a file using **XQL Search**, or use the **Action Center** wiz
 
 <summary>Destroy a file</summary>
 
-When you know a file is malicious, you can destroy all of its instances on your endpoints, directly from Cortex Cloud. You can destroy a file immediately from the File search action result, or initiate a new action from the **Action Center**. When you destroy a file, the Cortex XDR agent deletes all the file instances on the endpoint. To destroy a file from the file search results, see [Search a file](https://app.gitbook.com/s/FOhYBYLdbwpnbJgr6uaX/cortex-xdr-3.x-documentation/investigate-and-respond-to-incidents/response-actions/search-and-destroy-malicious-files#UUID-bb0535b5-c69c-301b-02c3-07987b380663_id288660eb-69e2-43a0-b445-bac7f792825b).
+When you know a file is malicious, you can destroy all of its instances on your endpoints, directly from Cortex Cloud. You can destroy a file immediately from the File search action result, or initiate a new action from the **Action Center**. When you destroy a file, the Cortex XDR agent deletes all the file instances on the endpoint. To destroy a file from the file search results, see [Search a file](search-and-destroy-malicious-files).
 
 1. From the **Action Center** select New Action → **Destroy File**.
 2. To destroy by hash, provide the SHA256 of the file. To destroy by path, specify the exact file path and file name. Click **Next**.

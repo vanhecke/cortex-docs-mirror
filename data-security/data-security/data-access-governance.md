@@ -40,5 +40,5 @@ The platform extends identity controls to agentic workflows and AI-driven data a
 * **Autonomous identity response:** Use playbooks to revoke access or trigger reviews when anomalous identity behavior is detected.
 
 {% hint style="info" icon="note-sticky" %}
-**Note:** For more information, see the [Cortex Cloud Identity Security documentation](https://app.gitbook.com/s/mxWuY3s7AUvWfzCV9p1A/cortex-cloud-identity-security/what-is-cortex-cloud-identity-security).
+**Note:** For more information, see the [Cortex Cloud Identity Security documentation](https://app.gitbook.com/s/Hpcayc1yGiwVhvGJ7DK1/cortex-cloud-identity-security/what-is-cortex-cloud-identity-security).
 {% endhint %}

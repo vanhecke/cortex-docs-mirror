@@ -15,7 +15,7 @@ records each book's navigation tree and the section it came from.
 
 | Book | Section | Pages |
 | ---- | ------- | ----- |
-| [Cortex XSIAM Documentation](xsiam/) | `cortex-xsiam` | 2491 |
+| [Cortex XSIAM Documentation](xsiam/) | `cortex-xsiam` | 2560 |
 | [Cortex XQL Command Reference](xql/) | `xql-command-reference-guide` | 200 |
 | [Cortex XQL Schema Reference](xql-schema/) | `xql-schema-reference` | 10 |
 | [Cortex XDR Agent Administrator Guide](agent/) | `cortex-xdr-agent/9.4-cortex-xdr-agent-admin-guide` | 36 |
@@ -41,22 +41,22 @@ records each book's navigation tree and the section it came from.
 | [API Ingestion](api-ingestion-releases/) | `api-ingestion-releases` | 6 |
 | [Cloud Onboarding Templates](cloud-onboarding-templates/) | `cloud-onboarding-template-releases` | 7 |
 | [Cortex API Documentation](cortex-api/) | `cortex-api-overview` | 1 |
-| [Cortex Cloud Runtime Security](cloud-runtime/) | `cortex-cloud-runtime-security` | 1520 |
+| [Cortex Cloud Runtime Security](cloud-runtime/) | `cortex-cloud-runtime-security` | 1588 |
 | [Cortex Cloud Runtime Security Release Information](cloud-runtime-rn/) | `cortex-cloud-runtime-security-rn` | 111 |
-| [Cortex Cloud Posture Management](cloud-posture/) | `cortex-cloud-posture-management` | 1225 |
+| [Cortex Cloud Posture Management](cloud-posture/) | `cortex-cloud-posture-management` | 1293 |
 | [Cortex Cloud Posture Management Release Information](cloud-posture-rn/) | `cloud-posture-management-rn` | 83 |
 | [Cortex Cloud Application Security](application-security/) | `application-security` | 517 |
 | [Kubernetes Security](kubernetes-security/) | `kubernetes-security` | 55 |
 | [Cortex Cloud Outposts](cloud-outposts/) | `cortex-cloud-outposts` | 11 |
 | [Cortex Cloud APIs](cloud-api/) | `cortex-cloud-api` | 175 |
-| [Cortex XDR Documentation](xdr/) | `cortex-xdr` | 1494 |
+| [Cortex XDR Documentation](xdr/) | `cortex-xdr` | 1562 |
 | [Cortex XDR 6.x Release Information](xdr-rn/) | `cortex-xdr-6.x-rn` | 97 |
 | [Upgrade to Cortex XDR 6](xdr-upgrade/) | `upgrade-to-cortex-xdr-6` | 9 |
 | [Cortex XDR 6.x APIs](xdr-api/) | `xdr-api` | 173 |
 | [Cortex AgentiX Documentation](agentix/) | `cortex-agentix` | 1020 |
 | [Cortex AgentiX Release Information](agentix-rn/) | `cortex-agentix-rn` | 20 |
 | [Cortex AgentiX APIs](agentix-api/) | `agentix-api` | 35 |
-| [Cortex Data Security Documentation](data-security/) | `data-security-documentation` | 441 |
+| [Cortex Data Security Documentation](data-security/) | `data-security-documentation` | 509 |
 | [Cortex Data Security Release Information](data-security-rn/) | `cortex-data-security` | 6 |
 | [Cortex XDR Agent iOS Guide](agent-ios/) | `cortex-xdr-agent-ios-guide/9.4` | 29 |
 | [Cortex XDR Agent Android Guide](agent-android/) | `cortex-xdr-agent-android-guide/9.4` | 10 |

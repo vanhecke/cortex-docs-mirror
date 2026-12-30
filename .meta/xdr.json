@@ -2,7 +2,7 @@
   "book": "xdr",
   "title": "Cortex XDR Documentation",
   "section": "cortex-xdr",
-  "page_count": 1494,
+  "page_count": 1562,
   "tree": [
     {
       "title": "Learn about Cortex XDR",
@@ -3378,19 +3378,443 @@
                           "title": "Amazon Web Services (AWS) outpost permissions",
                           "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions",
                           "type": "document",
-                          "children": []
+                          "children": [
+                            {
+                              "title": "Required base permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "artifact-bucket-delete-object-access",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/artifact-bucket-delete-object-access",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "artifact-bucket-list-access",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/artifact-bucket-list-access",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "artifact-bucket-put-policy-access",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/artifact-bucket-put-policy-access",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "artifact-bucket-write-access",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/artifact-bucket-write-access",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "assume-role-other-accounts",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/assume-role-other-accounts",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "cf-template-bucket-access",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/cf-template-bucket-access",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "cortex-communications-bucket-access",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/cortex-communications-bucket-access",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "cortex-communications-proxy-bucket-access",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/cortex-communications-proxy-bucket-access",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "cortex-ssm-read",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/cortex-ssm-read",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "dspm-kms-access",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/dspm-kms-access",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "redshit-operations",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/redshit-operations",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "saas-role-policy",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/saas-role-policy",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "saas-role-policy-ec2",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/saas-role-policy-ec2",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "scanner-communications-bucket-access",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/scanner-communications-bucket-access",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "ADS permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/ads",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "saas-role-policy-ec2",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/ads/saas-role-policy-ec2",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "DSPM permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "allow_outbound_federation_policy",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/allow-outbound-federation-policy",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "redshit-operations",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/redshit-operations",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "redshit-operations (CloudFormation only)",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/redshit-operations-cloudformation-only",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "saas-role-policy-ec2",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/saas-role-policy-ec2",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
                         },
                         {
                           "title": "Microsoft Azure outpost permissions",
                           "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions",
                           "type": "document",
-                          "children": []
+                          "children": [
+                            {
+                              "title": "Required base permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "Key Vault access policy",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/key-vault-access-policy",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "Storage Blob Data Contributor",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/storage-blob-data-contributor",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "Storage Queue Data Message Processor",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/storage-queue-data-message-processor",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "wo-role",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/wo-role",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "ADS permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/ads",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "Storage Blob Data Contributor",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/ads/storage-blob-data-contributor",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "wo-role",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/ads/wo-role",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "DSPM permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "Key Vault access policy",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/key-vault-access-policy",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "private-endpoint-role",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/private-endpoint-role",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "Storage Blob Data Contributor",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/storage-blob-data-contributor",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "wo-role",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/wo-role",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "Registry permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/registry",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "Key Vault access policy",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/registry/key-vault-access-policy",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "Storage Blob Data Contributor",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/registry/storage-blob-data-contributor",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "Serverless permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/serverless",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "Storage Blob Data Contributor",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/serverless/storage-blob-data-contributor",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "Proxy permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/proxy",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "wo-role",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/proxy/wo-role",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "Graph Application Integration permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/graph-application-integration",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "Microsoft Graph application permission",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/graph-application-integration/microsoft-graph-application-permission",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
                         },
                         {
                           "title": "Google Cloud Platform (GCP) outpost permissions",
                           "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions",
                           "type": "document",
-                          "children": []
+                          "children": [
+                            {
+                              "title": "Required base permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "dspmCustomerDataStorage",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/dspmcustomerdatastorage",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "dspmDeleteCustomerDataStorage",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/dspmdeletecustomerdatastorage",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/compute.admin",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/roles-compute-admin",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/iam.serviceAccountTokenCreator",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/roles-iam-serviceaccounttokencreator",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/iam.serviceAccountUser",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/roles-iam-serviceaccountuser",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/pubsub.subscriber",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/roles-pubsub-subscriber",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "scanRunnerBucketRole",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/scanrunnerbucketrole",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "DSPM permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "dspmBigQuery",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/dspmbigquery",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "dspmCloudKMS",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/dspmcloudkms",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "dspmCloudSql",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/dspmcloudsql",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "dspmSecretManager",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/dspmsecretmanager",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "Monitored project (customer-granted)",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/monitored-project-customer-granted",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/bigtable.reader",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-bigtable-reader",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/cloudkms.cryptoKeyEncrypterDecrypter",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-cloudkms-cryptokeyencrypterdecrypter",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/cloudkms.viewer",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-cloudkms-viewer",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/cloudsql.client",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-cloudsql-client",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/secretmanager.secretAccessor",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-secretmanager-secretaccessor",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/servicenetworking.serviceAgent",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-servicenetworking-serviceagent",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "title": "Registry permissions",
+                              "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/registry",
+                              "type": "document",
+                              "children": [
+                                {
+                                  "title": "dspmSecretManager",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/registry/dspmsecretmanager",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "Monitored project (customer-granted)",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/registry/monitored-project-customer-granted",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "roles/secretmanager.secretAccessor",
+                                  "path": "configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/registry/roles-secretmanager-secretaccessor",
+                                  "type": "document",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     }

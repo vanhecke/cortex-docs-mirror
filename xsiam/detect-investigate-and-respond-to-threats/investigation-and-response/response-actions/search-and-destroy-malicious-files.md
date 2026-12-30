@@ -46,7 +46,7 @@ You can search for a file using the following workflow:
 2. Configure the search method:
    * To search by hash, enter the file SHA256 value. When you search by hash, you can also search for deleted instances of this file on the endpoint.
    * To search by path, enter the specific path for the file on the endpoint or specify the path using wildcards. When you provide a partial path or partial file name using `*`, the search will return all the results that match the partial expression. Note the following limitations:
-     * The file path must begin with a drive name, for example: `c:\`.
+     * On Windows endpoints, the file path must begin with a drive name, for example: `c:\`.
      * You must specify the exact path folder hierarchy. For example, `c:\users\user\file.exe`. You must specify the exact path folder hierarchy also when you replace folder names with wildcards, by using a wildcard for each folder in the hierarchy. For example, `c:\*\file.exe`.
 3. Select the target endpoints on which you want to search for the file. Cortex XSIAM displays only endpoints eligible for file search. Click **Next**.
 4.  Review the summary and initiate the search.
