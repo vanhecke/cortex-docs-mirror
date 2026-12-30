@@ -1,0 +1,11 @@
+# AWS Load Balancer uses HTTP protocol misconfiguration detected in code
+
+ID: appsec/appsec_aws_378
+Severity: Medium
+Tags: cortex-cloud, appsec
+
+This rule detects whether AWS Load Balancer Target Groups or Listeners use the HTTP protocol. Using HTTP instead of HTTPS for load balancer communication can expose sensitive traffic to eavesdropping and compromise. It is a security best practice to always configure AWS Load Balancers to use HTTPS, which ensures data encryption in transit and prevents the exposure of sensitive information.
+
+## Response
+
+Resource: aws_lb_target_group, aws_alb_target_group, aws_lb_listener, aws_alb_listener Arguments: protocol To remediate this issue, update the protocol attribute to use HTTPS instead of HTTP for the following AWS Load Balancer components: aws_lb_target_group, aws_alb_target_group, aws_lb_listener, and aws_alb_listener. Example: resource "aws_lb_target_group" "example" { ... - protocal = "HTTP" + protocol = "HTTPS" }

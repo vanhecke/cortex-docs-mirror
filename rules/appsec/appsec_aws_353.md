@@ -1,0 +1,11 @@
+# RDS instances have performance insights disabled misconfiguration detected in code
+
+ID: appsec/appsec_aws_353
+Severity: Low
+Tags: cortex-cloud, appsec
+
+This rule is checking to verify if RDS instances have performance insights enabled. Performance insights allow for an advanced database monitoring feature that makes it easy to diagnose and solve performance issues on Amazon RDS databases. If this feature is not enabled, the user may struggle to identify the cause of issues impacting the performance of their RDS instances. Inadequate monitoring could lead to extended downtime, inefficient use of resources and potential loss of data, all of which may have significant impacts on a business's operations and profitability. Therefore, it's a bad practice not to enable performance insights on RDS instances.
+
+## Response
+
+Resource: 'aws_rds_cluster_instance', 'aws_db_instance' Arguments: performance_insights_enabled To fix the issue, you should enable Performance Insights for your RDS instance in your terraform file. Here is how you can do it: resource "aws_db_instance" "default" { allocated_storage = 10 engine = "mysql" engine_version = "5.7" instance_class = "db.t2.micro" name = "mydb" username = "foo" password = "foobarbaz" parameter_group_name = "default.mysql5.7" + performance_insights_enabled = true }

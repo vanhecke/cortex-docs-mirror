@@ -1,0 +1,67 @@
+# Microsoft Azure provider permissions
+
+Path: Cortex XSIAM Documentation > Configure Cortex XSIAM > Cortex XSIAM Data Sources and Connectors > Cloud service provider (CSP) onboarding > Microsoft Azure cloud onboarding > Microsoft Azure provider permissions
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-posture-management/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions
+Applies to: Cortex XSIAM, Cortex Cloud, Cortex XDR
+Products: cortex-xsiam
+Summary: List of Microsoft Azure provider permissions for Cortex XSIAM.
+
+When you onboard a Microsoft Azure tenant, management group, or subscription, the onboarding wizard generates an authentication template. When you deploy it, the template creates the roles, role assignments, and managed identities that Cortex XSIAM needs for the capabilities you selected. You don't need to create or assign the permissions for the roles yourself. Review them only to confirm that they meet your organization's security requirements, and then deploy with confidence.
+
+> **Note:** **Note:** If you onboard manually instead of with the template, you must create these roles yourself. See the Azure manual onboarding guide.
+
+Each capability page lists its roles, and each role page lists its permissions and their purpose.
+
+| Capability | Description |
+| --- | --- |
+| [Discovery Engine](microsoft-azure-provider-permissions/discovery-engine.md) | Mandatory. The Discovery Engine permissions (and Base permissions) form the core of Cortex XSIAM's visibility and asset inventory capabilities. |
+| [Automatic subscription deployment (Azure Policy)](microsoft-azure-provider-permissions/base.md) | Conditional. Cortex XSIAM uses Azure Policy to deploy the resources that some capabilities need into each subscription under a tenant or management group, including subscriptions added later. Deployed only when ADS, DSPM, Kubernetes Security, or Secret Security Posture and Correlation is enabled, and not for Entra ID-only onboarding. |
+| [Log Collection](microsoft-azure-provider-permissions/log-collection.md) | Conditional. Deployed only when the customer enables Audit Logs. |
+| [Agentless Disk Scanning (ADS)](microsoft-azure-provider-permissions/agentless-disk-scanning-ads.md) | Conditional. The Agentless Disk Scanning (ADS) permissions enable Cortex XSIAM to securely analyze virtual machine workloads and storage resources without installing software agents. |
+| [Serverless Scan](microsoft-azure-provider-permissions/serverless-scan.md) | Conditional. Deployed only when serverless scanning is enabled. |
+| [Registry Scan](microsoft-azure-provider-permissions/registry-scan.md) | Conditional. This capability is deployed only when Registry Scanning is enabled. |
+| [Data Security Posture Management (DSPM)](microsoft-azure-provider-permissions/data-security-posture-management-dspm.md) | Conditional. Deployed only when Data Security Posture Management is enabled. |
+| [Kubernetes Security](microsoft-azure-provider-permissions/kubernetes-security.md) | Conditional. Cortex XSIAM onboarding provisions read-only Kubernetes roles that let Cortex XSIAM assess the posture of your managed Kubernetes clusters. |
+| [Secret Security Posture and Correlation](microsoft-azure-provider-permissions/secret-security-posture-and-correlation.md) | Conditional. When you enable the **Secret Security Posture and Correlation** capability, Cortex XSIAM provisions a read-only role that lets it inventory the keys and certificates stored in your Azure key vaults. |
+| [Automations](microsoft-azure-provider-permissions/automations.md) | Conditional. Allows Cortex XSIAM to automatically remediate misconfigurations on customer Azure resources by modifying networking, storage, compute, identity-protection, and database resource configurations. |
+
+> **Warning:** **Important:** Don't remove or change the permissions that the template creates. Each capability needs all of its permissions. If one is missing, the capability stops working, and the problem might not appear until later, for example during a compliance check. In the **Security Capabilities** section of the cloud instance, the **Permissions** status changes to **Warning**, and the **Missing Permissions** tab lists what's missing.
+
+Take the following into consideration:
+
+* Which permissions are requested depends on your onboarding scope (tenant, management group, or subscription) and the capabilities you select:
+  * **Required at all scopes:** Discovery Engine. Discovery Engine provides the asset visibility that all other Cortex XSIAM capabilities depend on, and you can't deselect it. Onboarding also creates a Cortex XSIAM resource group and then notifies Cortex XSIAM that the deployment succeeded. The resource group is `cortex-{suffix}` for subscription onboarding, and `cortex-onboarding-{suffix}` in the subscription that you choose for tenant or management group onboarding. For tenant onboarding, and for management group onboarding with an Azure Resource Manager (ARM) template, Cortex XSIAM also requests Microsoft Graph application permissions. For details, see [Microsoft Graph Application (GRAPH_API)](microsoft-azure-provider-permissions/discovery-engine/microsoft-graph-application-graph-api.md).
+  * **Conditional on scope and capabilities:** Automatic subscription deployment (Azure Policy). Cortex XSIAM creates its onboarding managed identity and policy remediation role only for tenant or management group onboarding, and only when you enable at least one of ADS, DSPM, Kubernetes Security, or Secret Security Posture and Correlation. Cortex XSIAM doesn't create the identity or the role for subscription onboarding or Entra ID-only onboarding.
+  * **Conditional:** every other capability. Its permissions are requested only when you enable it. If you add or remove capabilities later, the requested permissions change to match.
+* A permission can appear in more than one capability. Its purpose can differ in each.
+* Make sure that your Azure Policy assignments don't block these permissions. Organization-level restrictions override the permissions granted at lower scopes.
+* Permissions can change with each release. Cortex XSIAM notifies you in the product and in the Cloud Onboarding Template Releases release notes. To apply new permissions, download the updated template and redeploy it. See [Update cloud permissions after Cortex XSIAM release updates](../update-cloud-permissions-after-cortex-release-updates.md).
+* This topic doesn't cover the following permissions:
+  * The administrator permissions needed to run the onboarding wizard. See [Prerequisites for onboarding Azure](prerequisites-for-onboarding-azure.md).
+  * The permissions for an outpost. See [Microsoft Azure outpost permissions](../outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions.md).
+
+## References
+
+### How Cortex XSIAM uses permissions
+
+Cortex XSIAM doesn't receive permissions directly. They flow through a layered trust model that the template creates:
+
+* **Identity:** The identity that Cortex XSIAM authenticates as, such as an IAM role (AWS), a service account (GCP and OCI), or a managed identity (Azure).
+* **Role:** A named collection of permissions assigned to the identity.
+* **Permissions:** The individual actions that the role allows.
+
+Cortex XSIAM uses these permissions to discover and inventory cloud assets, scan workloads for vulnerabilities, misconfigurations, and sensitive data, monitor audit logs and security events, and run remediation actions when you enable automation.
+
+### Foundational and conditional permissions
+
+Foundational permissions (Base and Discovery Engine) are always deployed. They let Cortex XSIAM authenticate, inventory assets, check that granted permissions are still valid, and confirm that the connection is active.
+
+All other permissions are conditional. Cortex XSIAM requests them only for the capabilities you enable and the scope you choose. To reduce the permission footprint, enable only the capabilities you need. Each capability's permissions are independent, so disabling a capability removes the need for its permissions.
+
+### Least privilege and its trade-offs
+
+Cortex XSIAM requests only the permissions that each enabled capability needs, and scopes each one as narrowly as possible.
+
+Least privilege is weighed against maintenance cost, time to value, and the constraints of each CSP. Sometimes a read permission is still considered intrusive, and Cortex XSIAM uses it only because Azure offers no narrower alternative.

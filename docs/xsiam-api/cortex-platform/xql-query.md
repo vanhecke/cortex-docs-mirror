@@ -1,0 +1,13 @@
+# XQL Query
+
+Path: Cortex XSIAM APIs > Cortex Platform > XQL Query
+Source: https://cortex-docs.paloaltonetworks.com/xsiam-api/cortex-platform/xql-query
+Server: https://api-yourfqdn
+API version: Cortex XSIAM 3.6
+Run XQL queries on your data sources using a series of APIs.
+
+
+## Parts
+
+- [Part 2](xql-query--02-start-an-xql-query.md)
+- [Part 3](xql-query--03-get-xql-query-quota.md)

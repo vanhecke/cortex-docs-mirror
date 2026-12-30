@@ -1,0 +1,36 @@
+# Configure server settings
+
+Path: Cortex AgentiX Documentation > Onboard Cortex AgentiX > Post-deployment steps > Configure server settings
+Source: https://cortex-docs.paloaltonetworks.com/cortex-agentix/onboard-cortex-agentix/post-deployment-steps/configure-server-settings
+Products: cortex-agentix
+Summary: Configure Cortex AgentiX server settings for user preferences, security controls, AI features, access, and tenant operations.
+You can configure server settings such as keyboard shortcuts, timezone, timestamp format, and custom logos for communications task emails to create a more personalized user experience in Cortex AgentiX. Go to Settings → Configurations → General → **Server Settings**.
+
+> **Note:** Keyboard shortcuts, timezone, and timestamp format are not set universally and only apply to the user who sets them.
+
+- Keyboard Shortcuts: Enables you to change the default shortcut settings. The shortcut value must be a keyboard letter, A through Z, and cannot be the same for both shortcuts.
+- Timezone: Select a specific timezone. The timezone affects the timestamps displayed in Cortex AgentiX, auditing logs and when exporting files.
+- Timestamp Format: The format in which to display Cortex AgentiX data. The format affects the timestamps displayed in Cortex AgentiX, auditing logs and when exporting files. This setting is configured per user and not per tenant.
+- Email Contacts: A list of email addresses Cortex AgentiX can use as a distribution list. The defined email addresses are used to send product maintenance, updates, and new version notifications. These addresses are in addition to the email addresses registered with your Customer Support Portal account.
+- Custom Logo: By default, the Cortex AgentiX logo displays on communication task emails. You can replace the default logo with a custom logo to match your organization's branding. Supported file formats are PNG, JPEG, SVG, and GIF. The minimum recommended image dimensions are 50px height and 50px width. The recommended maximum file size is 100 KB.
+- AI Configuration: Enable or disable the Cortex Agentic Assistant (**Agents & LLM Experience**).
+- AI Configuration: Enable or disable AI case summarization capabilities.
+- Password Protection (for downloaded files): Enable password protection when downloading retrieved files. This prevents users from opening potentially malicious files. Administrator permissions required. Note: If the Password Protection (for downloaded files) setting under Settings +' Configuration +' General +' Server Settings is enabled, enter the password 'suspicious' to download the file.
+- Google Maps Key: Enter the Google Maps API key to display the physical location of an entity on a Google map.
+- Scope-Based Access Control (SBAC): Enforces granular scoping on users with a scoping configuration. A user can inherit scoping configurations from a user group, or have the scoping configuration applied directly on top of the role assigned from either a user group or a generated API Key. By default, **Enable Scope Based Access Control** is disabled and granular scoping is not enforced. Before enabling SBAC, we recommend that an administrator or a user with **Access Management** permissions first ensure that the users, user groups, and API Keys defined in Cortex AgentiX are granted the required access by assigning the relevant scopes. For more information, see Manage user scope.
+- Data Ingestion Monitoring (Beta): **Ingestion health alerts**: Based on the data ingestion metrics and indicate disruptions in data collection
+- Data Ingestion Monitoring (Beta): **Collection health alerts**: Based on error statuses in collection integrations and indicate that a collector is not connected
+- Data Ingestion Monitoring (Beta): Use data ingestion health metrics in Cortex Query Language queries and to create correlation rules with your data ingestion logic. For more information, see Monitor data ingestion health.
+- Data Ingestion Monitoring (Beta): View all health alerts on the Health Alerts page. For more information, see About health issues.
+- XQL Configuration: Enables setting case sensitivity across Cortex AgentiX. By default, this setting is set to false and field values are evaluated as case insensitive.
+- Define the cases target MTTR per issue severity: Determines within how many days and hours you want issues resolved according to the issue severity Critical, High, Medium, and Low. The defined MTTR is used to display the Resolved Issue MTTR dashboard widgets.
+- Access Context Switching: Allows users to switch between their assigned user groups within a single session without requiring a re-login to adopt the specific permissions, data scope, and objects. By default, this setting is disabled. When enabled, users see their active access context in the navigation bar and can select a different assigned group from a dropdown menu. Administrators can also use this to adopt a specific user group context for troubleshooting purposes. **Note:** This option is not available by default. To enable it in your tenant, contact your [Customer Support Team](https://support.paloaltonetworks.com/Support/Index).
+- Impersonation Role: **Read-only**: Default setting; grants read-only access to your tenant.
+- Impersonation Role: **Support-related actions**: Grants permissions to tech support file collection, dump file collection, investigation query, correlation rule, BIOC and IOC rule editing, alert starring, exclusion, and exception editing
+- Impersonation Role: **Full role permissions**: No limitations are applied; grants full permissions to all actions and content on your tenant
+- Custom Content: **Export all custom content**: Exports custom content, such as playbooks and scripts as a content bundle, which you can import to another Cortex AgentiX tenant.
+- Custom Content: **Upload custom content**: Imports custom content created from another Cortex AgentiX tenant.
+- Case display modes: Allow users the access the Cases page in legacy mode.
+- Caching: Improve performance on the Cases and Issues pages by enabling a temporary data cache.
+- Issues: Create timer fields that display in the issues table and issue layouts. For more information, see Configure issue timer fields.
+- Indicators: Note: Requires the TIM add-on. If you have the TIM add-on, you can enable or disable system-wide automatic indicator extraction and enrichment from issues.

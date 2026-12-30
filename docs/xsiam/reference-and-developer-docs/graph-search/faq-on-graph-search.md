@@ -1,0 +1,41 @@
+# FAQ on Graph Search
+
+Path: Cortex XSIAM Documentation > Reference and developer docs > Graph Search > FAQ on Graph Search
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xsiam/reference-and-developer-docs/graph-search/faq-on-graph-search
+Products: cortex-xsiam
+Summary: Find answers to common Graph Search questions in Cortex XSIAM.
+> **Note:** Requires a Cloud Posture Security, Cloud Runtime Security, or Cortex XSIAM Premium license.
+>
+> **Note:** Graph Search requires **View** or **View/Edit** RBAC permissions for **Graph Search** under **Investigation & Response** → **Search**.
+
+**What data is currently searchable in Graph Search?**
+
+For this release, several assets and findings are supported. For the upcoming releases, we will roll out more assets and provide the ability to model new services. For more information on the supported assets and findings, see [Supported assets and findings](supported-assets-and-findings.md).
+
+**Can the Graph Search results be exported and in what formats?**
+
+For this release, you can export the Graph Search results to PNG, SVG, and TSV files.
+
+**Can the Graph Search results be grouped in the output?**
+
+Yes, there are two types of groupings possible - automatic groupings and manual groupings that you can apply to the graph results displayed.
+
+**How are the Graph Search query results displayed?**
+
+The query results are displayed in a graph (default) or table format. In a graph format, the paths on the graph that matched the node types and conditional attributes in the query are displayed. Each result is a full path of the matching query. Yet, in a table format the results are displayed in a table, where each row in the table represents a different path in the graph that goes through all the matching node types and attributes as they appear in the Graph Search query. You can view the full asset information of any cell in the table by clicking the cell. Every asset and finding table shows different default columns.
+
+**Are there any built-in manipulations to the query results that I can apply or are they automatically displayed without having to update and rerun the Graph Search query?**
+
+Yes, the following are available:
+
+* On the right side of the graph results, there are different icons that can help you drilldown into your graph results. These two icons provide built-in manipulations without having to make any changes to your Graph Search query:
+  * [image: layers_icon.png]: Use the layers icon to easily add or remove additional information to the graph without having to define these parameters in your Graph Search query. You can decide when to include these built-in layers, as needed. The following are available:
+    * **Public Exposure to the Internet**: Tracks the asset nodes with internet exposure that could be targeted for external surface attacks by displaying the exposure path. A Globe node called **Internet** is added to the graph, which links all exposed asset nodes to this Globe node. You can expand this connection by clicking the **+** icon to reveal the full internet path to include, for example, the NIC, Subnet, and Gateway. In the exposure path, you can select each node, or hover on it and select **More Info**; you'll see more information displayed in a dialog box. You can click **View Details** to drill down even further on the asset node to display more information on the node depending on the data collected for that asset node selected. Internet paths are collapsed by default.
+    * **Related Cases**: Displays the number of related Cases for each asset node with a breakdown by severity.
+    * **Runtime Events**: Adds the 100 most recent runtime events to the graph results, which are refreshed every hour. This enables you to investigate real-time activity and identify critical events, such as access to sensitive information typically contained in a storage bucket, which generate issues and cases. All the bucket nodes in the path include a runtime icon [image: runtime_icon.png] underneath and run an animation on all the bucket and virtual machine nodes. You can click the runtime icon to reveal more info, such as connection details and runtime events. Click **Show Recent Events** to display the **Runtime Events** table with more details on the last 100 events.
+  * [image: Group_nodes_icon.png]: Use the Group nodes icon to group by the Cloud Provider, Cloud Account, or Cloud Region. Selecting one of these groupings enables you to view the graph results in an aggregated format, providing a clearer and more organized perspective of the data. This feature also helps to identify patterns and trends more easily in your data by grouping similar entities together. In the future, the Group nodes feature will be expanded to enable additional groupings.
+* Vulnerability finding nodes automatically display under the node a breakdown of severity.
+
+**Are Graph Search queries accessible from the Query Library and are there any built-in queries that come out-of-the-box to view?**
+
+Cortex XSIAM provides, as part of Graph Search, a Query Library for saving and managing your own queries, queries shared with you, and built-in Graph Search queries provided by Palo Alto Networks to help illustrate how to build meaningful Graph Search queries on your data.

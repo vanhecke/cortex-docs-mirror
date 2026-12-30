@@ -1,0 +1,16 @@
+# Onboard and configure government cloud environments
+
+Path: Cortex XSIAM Documentation > Onboard Cortex XSIAM > Deployment steps > FedRAMP overview > Onboard and configure government cloud environments
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xsiam/onboard-cortex-xsiam/deployment-steps/fedramp-overview/onboarding-and-configuration
+Products: cortex-xsiam, compliance
+Summary: Onboard government cloud environments to Cortex XSIAM with the CSP wizard, Government tenant settings, and compliant scan modes.
+Use the following steps to onboard and configure a government-authorized cloud environment in Cortex XSIAM. These settings support federal security requirements for Government CSP environments.
+
+### Government cloud onboarding and configuration
+
+1. **Onboarding**: Use the cloud onboarding wizard to connect a Government Cloud Service Provider (CSP) environment to Cortex XSIAM.
+2. **Environment selection**: During configuration, select the **Government** option in the Environment menu to ensure the tenant adheres to federal security standards.
+3.  **Scan mode**: You can select **Cloud Scan** or **Scan with Outpost**.
+
+    > **Note:**
+> If you choose an outpost scan, you must select an outpost that has the environment type defined as Government to maintain compliance and connectivity.

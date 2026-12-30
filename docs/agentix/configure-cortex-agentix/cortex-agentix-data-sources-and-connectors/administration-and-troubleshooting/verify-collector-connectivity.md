@@ -1,0 +1,63 @@
+# Verify collector connectivity
+
+Path: Cortex AgentiX Documentation > Configure Cortex AgentiX > Cortex AgentiX Data Sources and Connectors > Administration and troubleshooting > Verify collector connectivity
+Source: https://cortex-docs.paloaltonetworks.com/cortex-agentix/configure-cortex-agentix/cortex-agentix-data-sources-and-connectors/administration-and-troubleshooting/verify-collector-connectivity
+Products: cortex-agentix
+Summary: Verify data collector connectivity and troubleshoot errors in Cortex AgentiX.
+You can verify the connectivity status of a collector instance on the Data Sources & Integrations page. Instances are grouped by integration, and the **Instances Status** column shows icons that summarize each integration's instance status. Click the integration to see details for each instance.
+
+In addition, Cortex AgentiX creates Collection health issues if connectivity disruptions occur in your collection integrations, custom collectors, and Marketplace integrations. For more information, see [About health issues](../../../reference-and-developer-docs/troubleshoot/about-health-issues.md).
+
+### **Troubleshooting collector errors in Cortex AgentiX**
+
+**Where can I see if I have a connectivity error on a collector instance?**
+
+On the **Data Sources &amp; Integrations** page, instances in error status display an error icon. Hover over the error icon next to the instance name to see the error message as received from the API.
+
+<details>
+
+<summary>Where can I trace the connectivity changes of a collector instance?</summary>
+
+Each status change of an instance is logged in the `collection_auditing` dataset. Querying this dataset can help you see all the connectivity changes of an instance over time, the escalation or recovery of the connectivity status, and the error, warning, and informational messages related to status changes.
+
+This example searches for status changes on Strata IOT integrations:
+
+```sql
+dataset = collection_auditing 
+|filter collector_type = "STRATA_IOT"
+```
+
+</details>
+
+<details>
+
+<summary>How can I set up correlation rules to trigger collection issues?</summary>
+
+Cortex AgentiX provides OOTB Collection issues that are triggered when a data collector instance is in error status, which means it is disconnected or not sending data. In addition, you can set up your own correlation rules that trigger collection issues for your specific needs. For example, you might want to be notified if a high-profile collector is in warning status so that you can fix the problem and prevent the collector from disconnecting.
+
+Example: Trigger collection issues for warning statuses on the STRATA_IOT collector
+
+In this example, a correlation rule triggers a Collection issue if an integration of the Strata IOT collector changes to warning status. Any issues will appear on the **Health Issues** page.
+
+Example XQL:
+
+```sql
+dataset = collection_auditing 
+|filter classification = "Warning" and collector_type = "STRATA_IOT"
+```
+
+Additional fields to specify in the correlation rule:
+
+| Field | Value |
+| --- | --- |
+| Time Schedule | Hourly |
+| Query time frame | 1 Hour |
+| Issue Suppression | Select **Enable issue suppression**. |
+| Action | Select **Generate issue**. |
+| Issue Domain | Health |
+| Severity | Medium |
+| Category | Collection |
+If an issue is triggered, the investigation options in the right-click menu of the **Health Issues** pages are context-specific. Make sure that you specify the relevant issue category.
+ |
+
+</details>

@@ -1,0 +1,22 @@
+# Retarus
+
+Path: Cortex XSIAM Documentation > Configure Cortex XSIAM > Cortex XSIAM Data Sources and Connectors > Vendor-specific data sources and connectors > Retarus
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/retarus/retarus
+Source: https://cortex-docs.paloaltonetworks.com/cortex-agentix/configure-cortex-agentix/cortex-agentix-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/retarus/retarus
+Applies to: Cortex XSIAM, Cortex AgentiX
+Products: cortex-xsiam
+Summary: Use Retarus Secure Email Gateway data in Cortex XSIAM.
+
+> **Warning:** **Important**
+>
+> **Warning:** This connector is only available for tenants that onboarded after July 26, 2026. For tenants that onboarded before this date, use Marketplace to access the standalone integration. For more information, see [Marketplace](../../../marketplace.md).
+
+This connector is available with any active Cortex XSIAM or Cortex AgentiX license.
+
+Retarus Secure Email Gateway is a fully managed cloud service that provides comprehensive, multi-layered security for organizations. It filters all inbound and outbound traffic to defend against threats like malware, ransomware, and phishing using advanced sandboxing technology.
+
+This connector includes the following sub-capabilities (Marketplace integrations link to PAN DEV for more information):
+
+* [Retarus Secure Email Gateway](https://xsoar.pan.dev/docs/reference/integrations/retarus-secure-email-gateway): Integrate Retarus Secure Email Gateway to seamlessly fetch events from Secure Email Gateway by Retarus and enhance email security.
+
+To configure this connector, follow the steps outlined in the configuration wizard.

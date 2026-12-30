@@ -1,0 +1,19 @@
+# Machine Account NTLM Relay
+
+ID: analytics/machine-account-ntlm-relay
+Severity: Low
+Type: analytics
+MITRE: Adversary-in-the-Middle: Name Resolution Poisoning and SMB Relay (T1557.001), Use Alternate Authentication Material: Pass the Hash (T1550.002)
+Tactics: Credential Access (TA0006), Lateral Movement (TA0008)
+Data sources: Palo Alto Networks Firewall traffic Logs, XDR Agent
+Tags: Non-Human Identity Analytics
+
+An NTLM NTProofStr was seen from more than one source. This indicates that machine account NTLM authentication data has been relayed.
+
+## Goal
+
+The attacker is attempting a man-in-the-middle NTLM relay attack to intercept authentication attempts and move laterally within an environment.
+
+## Response
+
+Check that the alerted host is not a NAT or a proxy that duplicates traffic as part of its normal behavior. Check if the protocols used are vulnerable to an NTLM relay attack (e.g. LDAP, SMB). Ensure that SMB signing is enabled in the case of a possible SMB relay attack.

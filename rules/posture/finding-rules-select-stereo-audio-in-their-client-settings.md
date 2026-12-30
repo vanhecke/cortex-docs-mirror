@@ -1,0 +1,12 @@
+# Select stereo audio in their client settings
+
+ID: posture/finding-rules-select-stereo-audio-in-their-client-settings
+Severity: Low
+Type: Finding
+Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+
+Allow users to select stereo audio in their client settings. Recommended Value: Should be equal to [ true ]
+
+## Response
+
+Remediation Instructions: Go to zoom.us and sign in with admin credentials. Click "Account Management" then "Account Settings". Click the "Meeting" tab. Under "In Meeting (Advanced)", locate the setting "Allow users to select stereo audio in their client settings". Toggle setting.

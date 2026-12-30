@@ -1,0 +1,42 @@
+# fieldset.xdm_identity
+
+Path: XSIAM Data Model Schema > XDM Fieldsets > fieldset.xdm_identity
+Source: https://cortex-docs.paloaltonetworks.com/xsiam-data-model-schema/fieldsets/xdm-identity
+Products: cortex-xsiam
+Returns a pre-defined set of the most relevant XDM schema fields for identity investigation:
+
+* [`_time`](../system-fields/time.md)
+* [`xdm.event.type`](../fields/event.md)
+* [`xdm.event.description`](../fields/event.md)
+* [`xdm.event.operation`](../fields/event.md)
+* [`xdm.event.operation_sub_type`](../fields/event.md)
+* [`xdm.source.ipv4`](../fields/source.md)
+* [`xdm.source.port`](../fields/source.md)
+* [`xdm.source.host.hostname`](../fields/source/host.md)
+* [`xdm.source.identity.username`](../fields/source/identity.md)
+* [`xdm.source.identity.sam_account_name`](../fields/source/identity.md)
+* [`xdm.source.identity.domain`](../fields/source/identity.md)
+* [`xdm.source.identity.user_type`](../fields/source/identity.md)
+* [`xdm.source.identity.first_name`](../fields/source/identity.md)
+* [`xdm.source.identity.last_name`](../fields/source/identity.md)
+* [`xdm.source.identity.identifier`](../fields/source/identity.md)
+* [`xdm.source.identity.identity_type`](../fields/source/identity.md)
+* [`xdm.source.identity.scope`](../fields/source/identity.md)
+* [`xdm.source.location.country`](../fields/source/location.md)
+* [`xdm.logon.type`](../fields/logon.md)
+* [`xdm.target.ipv4`](../fields/target.md)
+* [`xdm.target.port`](../fields/target.md)
+* [`xdm.target.host.hostname`](../fields/target/host.md)
+* [`xdm.target.identity.username`](../fields/target/identity.md)
+* [`xdm.target.identity.sam_account_name`](../fields/target/identity.md)
+* [`xdm.target.identity.domain`](../fields/target/identity.md)
+* [`xdm.target.identity.user_type`](../fields/target/identity.md)
+* [`xdm.target.identity.first_name`](../fields/target/identity.md)
+* [`xdm.target.identity.last_name`](../fields/target/identity.md)
+* [`xdm.target.identity.identifier`](../fields/target/identity.md)
+* [`xdm.target.identity.identity_type`](../fields/target/identity.md)
+* [`xdm.target.identity.scope`](../fields/target/identity.md)
+* [`xdm.target.location.country`](../fields/target/location.md)
+* [`xdm.event.outcome`](../fields/event.md)
+* [`xdm.event.outcome_reason`](../fields/event.md)
+* [`xdm.observer.product`](../fields/observer.md)

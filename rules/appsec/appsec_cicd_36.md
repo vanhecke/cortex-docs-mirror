@@ -1,0 +1,11 @@
+# Deploy key has a weak SSH signature
+
+ID: appsec/appsec_cicd_36
+Severity: Low
+Tags: cortex-cloud, appsec
+
+Repository deploy keys created with weak signature algorithms can allow attackers to perform a Man In The Middle attack and compromise the integrity and confidentiality of the communications with the SCM. A deploy key created with the deprecated ssh-dss algorithm is in use in the GitHub organization. The algorithm was deprecated in OpenSSH 7.0: http://www.openssh.com/legacy
+
+## Response
+
+Revoke all ssh-dss keys in use. Instead, use any of the following supported OpenSSH key types: ecdsa ecdsa-sk ed25519 ed25519-sk rsa To replace a deploy key: Create a new private key on the server intended to use it, using one of the recommended algorithms. Create a new deploy key using the matching public key in the same repository that the current key was created on. Direct the server to use the new deploy key. Delete the older deploy key from the GitHub repository.

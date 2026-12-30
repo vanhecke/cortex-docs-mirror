@@ -1,0 +1,36 @@
+# Ingest logs from Forcepoint DLP
+
+Path: Cortex XDR Documentation > Configure Cortex XDR > Cortex XDR Data Sources and Connectors > Generic on-premise data collectors > Broker VM data collector applets > Syslog Collector applet > Forcepoint DLP > Ingest logs from Forcepoint DLP
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/generic-on-premise-data-collectors/broker-vm-data-collector-applets/syslog-collector-applet/forcepoint-dlp/ingest-logs-from-forcepoint-dlp
+Products: cortex-xdr
+Summary: Configure on-premises data collection for Cortex XDR.
+> **Note:** **License**
+>
+> **Note:** Requires the Data Collection add-on.
+
+> **Note:** **Note**
+>
+> **Note:** Collecting data from Corelight Zeek, Forcepoint DLP, and PingFederate by activating the Syslog Collector applet is only possible in your tenant if the tenant was activated before October 1, 2025 with an active Data Collection add-on.
+
+If you use Forcepoint DLP to prevent data loss over endpoint channels, you can take advantage of Cortex XDR investigation and detection capabilities by forwarding your logs to Cortex XDR. This enables Cortex XDR to help you expand visibility into data violation by users and hosts in the organization, correlate and detect DLP incidents, and query Forcepoint DLP logs using XQL Search.
+
+When Cortex XDR starts to receive logs, Cortex XDR can analyze your logs in XQL Search and you can create new Correlation Rules.
+
+To integrate your logs, you first need to set up an applet in a Broker VM within your network to act as a Syslog Collector. You then configure forwarding on your log devices to send logs to the Syslog Collector in a CEF or LEEF format.
+
+Configure Forcepoint DLP collection in Cortex XDR.
+
+1. Verify that your Forcepoint DLP meet the following requirements.
+
+* Must use version 8.8.0.347 or a later release.
+* On premise installation only.
+
+2. [Activate the Syslog Collector](../activate-syslog-collector.md) applet on a Broker VM in your network. Ensure the Broker VM is configured with the following settings.
+
+* Format: Select either a CEF or LEEF Syslog format.
+* Vendor: Specify the Vendor as `forcepoint`.
+* Product: Specify the Product as `dlp_endpoint`.
+
+3. Increase log storage for Forcepoint DLP logs. As an estimate for initial sizing, note the average Forcepoint DLP log size. For proper sizing calculations, test the log sizes and log rates produced by your Forcepoint DLP. For more information, see Manage Your Log Storage.
+4. Configure the log device that receives Forcepoint DLP logs to forward syslog events to the Syslog Collector in a CEF or LEEF format. For more information, see the [Forcepoint DLP documentation](https://help.forcepoint.com/emailsec/en-us/on-prem/8.5.x/email_siem/guid-bde9b920-e7cb-4845-a1ac-4742ff2aeb1d.html).
+5. After Cortex XDR begins receiving data from Forcepoint DLP, you can use XQL Search to search your logs using the `forcepoint_dlp_endpoint` dataset.

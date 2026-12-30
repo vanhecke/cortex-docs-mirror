@@ -1,0 +1,11 @@
+# AWS VPC Flow Logs not enabled misconfiguration detected in code
+
+ID: appsec/appsec2_aws_11
+Severity: Low
+Tags: cortex-cloud, appsec
+
+VPC Flow Logs is a feature that enables you to capture information about the IP traffic going to and from network interfaces in your VPC. After you have created a flow log, you can view and retrieve its data in Amazon CloudWatch Logs. VPC Flow Logs provide visibility into network traffic that traverses the VPC. We recommend that VPC Flow Logs are enabled for packet Rejects for VPCs to help detect anomalous traffic and insight during security workflows.
+
+## Response
+
+Resource: aws_flow_log + aws_vpc Arguments: vpc_id (of aws_flow_log) resource "aws_flow_log" "example" { iam_role_arn = "arn" log_destination = "log" traffic_type = "ALL" + vpc_id = aws_vpc.ok_vpc.id } resource "aws_vpc" "ok_vpc" { cidr_block = "10.0.0.0/16" }

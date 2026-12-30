@@ -1,0 +1,10 @@
+# AIOps
+
+Path: Cortex Cloud Posture Management > Cortex Cloud Data Sources and Connectors > Vendor-specific data sources and connectors > AIOps
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/aiops/aiops
+Products: cortex-cloud-posture, cortex-cloud
+Summary: Use AIOps data for Cortex Cloud.
+Canonical: docs/cloud-runtime/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/aiops/aiops.md
+
+This page matches [the canonical copy](../../../../cloud-runtime/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/aiops/aiops.md).
+

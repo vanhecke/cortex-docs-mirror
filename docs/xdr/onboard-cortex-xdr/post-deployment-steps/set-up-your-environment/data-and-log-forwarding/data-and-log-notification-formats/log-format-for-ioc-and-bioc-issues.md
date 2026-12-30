@@ -1,0 +1,10 @@
+# Log format for IOC and BIOC issues
+
+Path: Cortex XDR Documentation > Onboard Cortex XDR > Post-deployment steps > Set up your environment > Data and log forwarding > Data and log notification formats > Log format for IOC and BIOC issues
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xdr/onboard-cortex-xdr/post-deployment-steps/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats/log-format-for-ioc-and-bioc-issues
+Products: cortex-xdr
+Summary: Review legacy log formats for IOC and BIOC issues.
+Canonical: docs/cloud-runtime/onboard-and-configure/post-deployment-steps/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats/log-format-for-ioc-and-bioc-issues.md
+
+This page matches [the canonical copy](../../../../../../cloud-runtime/onboard-and-configure/post-deployment-steps/set-up-your-environment/data-and-log-forwarding/data-and-log-notification-formats/log-format-for-ioc-and-bioc-issues.md).
+

@@ -1,0 +1,30 @@
+# Identity analytics and ITDR
+
+Path: Cortex Cloud Posture Management > Insights & tips - Cortex Cloud > Detection engineering and threat intelligence > Identity analytics and ITDR
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-posture-management/insights-and-tips-cortex-cloud/detection-engineering-and-threat-intelligence/identity-analytics-and-itdr
+Products: cortex-cloud-posture, cortex-cloud
+Summary: Learn how Identity Analytics and ITDR detect identity threats and assess user risk in Cortex Cloud Posture Management.
+Cortex Cloud provides user and entity behavior analytics (UEBA) at two levels.
+
+|  | Identity Analytics | ITDR add-on |
+| --- | --- | --- |
+| Availability | Included; enable it in Analytics settings | Add-on license |
+| Focus | Profiles users and flags anomalous behavior in analytics issues | Identity threat detection, risk management, and identity posture |
+| User context | User profile, Active Directory groups, logins, hosts, and issues in the analytics view | **User Risk View**, **Risk Management dashboard**, and automated **Asset Roles** |
+| Additional capabilities | — | Identity detection rules, Active Directory Security Posture Management (AD-SPM), Conditional Access Policy, LDAP protection, and response and remediation content |
+
+### Enable Identity Analytics
+
+1. Set up the Cloud Identity Engine.
+2. Activate Analytics.
+3. In **Settings** → **Configurations** → **Analytics**, enable **Identity Analytics**.
+
+Enable the Analytics Engine and Identity Analytics to use these detections.
+
+### ITDR
+
+For information about identity security capabilities, see [Identity assets](../../cloud-inventory-and-environment/asset-classes/identity-assets.md).
+
+### Data sources
+
+Identity analytics uses data from identity providers (such as Microsoft Entra ID, Okta, and Ping Identity), Active Directory, endpoints, and network logs. Third-party UEBA alerts can also be ingested through integrations.

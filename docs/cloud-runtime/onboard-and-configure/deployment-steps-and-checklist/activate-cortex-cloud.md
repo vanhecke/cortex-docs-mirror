@@ -1,0 +1,64 @@
+# Activate Cortex Cloud
+
+Path: Cortex Cloud Runtime Security > Onboard and Configure > Deployment steps and checklist > Activate Cortex Cloud
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-runtime-security/onboard-and-configure/deployment-steps-and-checklist/activate-cortex-cloud
+Products: cortex-cloud-runtime, cortex-cloud
+Summary: Learn how to activate your tenant.
+To activate a tenant, you need to log in to Cortex Gateway, a centralized portal for activating and managing tenants, users, roles, and user groups. After activating the tenant, you can then access the tenant. You must repeat this task for each tenant if you have multiple tenants. The activation process involves accessing Cortex Gateway, activating the tenant, and then accessing the tenant's resources.
+
+> **Warning:** ### Prerequisite
+>
+> **Warning:** * The Cortex Cloud activation email.
+> *   A Customer Support Portal (CSP) account.
+>
+> **Warning:** You need to set up your CSP account. For more information, see [How to Create Your CSP User Account](https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClNVCA0).
+>
+> **Warning:** When you create a CSP account, you can set up two-factor authentication (2FA) to log into the CSP by using an Email, Okta Verify, or Google Authenticator (non-FedRAMP accounts). For more information, see [How to Enable a Third Party IdP](https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA14u000000sZ8mCAE).
+> *   You have the following roles assigned in the CSP:
+>
+> **Warning:** | Role        | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+> | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+> **Warning:** | Super User  | Your Customer Support Portal account must have the Super User role. The user who creates the account receives this role.Use this role to sign in to Cortex Gateway for the first time. You then receive the initial Account Admin permissions required to activate the Cortex Cloud tenant.In Cortex Gateway, you can activate new tenants, access existing tenants, and create and manage role-based access control (RBAC) for all your tenants.
+                                                                    |
+> | Cortex User | You must be assigned the **Cortex User** role within the Customer Support Portal to ensure that user synchronization completes successfully during and after the activation process. Without this role assigned, activation fails.
+> **Note:**
+> If adding users through the CSP, assign them the Cortex User role; otherwise, they won't appear in the Cortex Gateway or tenant user lists and will be blocked from using the tenant.
+ |
+
+### How to activate Cortex Cloud
+
+1.  Log in to [Cortex Gateway](https://cortex-gateway.paloaltonetworks.com/signin/).
+
+    You can also access the link from the activation email.
+2.  Enter your username and password or multi-factor authentication (if set up) by using your Customer Support Portal account credentials to sign in.
+
+    After you sign in, you can view the following:
+
+    * If you are a CSP Account Admin, you can see tenants allocated to your CSP account and ready for activation. After activation, you cannot move your tenant to a different CSP account.
+    * Tenant details such as license type, number of endpoints, and purchase date.
+    * Tenants that were activated and are now available. If you have more than one Customer Support Portal account, the tenants are displayed according to the Customer Support Portal account name.
+3. In the **Available for Activation** section, use the serial number to locate the tenant that needs activation, and then click **Activate**.
+4.  On the **Tenant Activation** page, define the following:
+
+| Parameter | Description |
+| --- | --- |
+| Tenant Name | Enter the name of the tenant. Use a unique name across your company account up to 59 characters long. |
+| Region |  |
+| Tenant Subdomain | DNS record associated with your tenant. Enter a name that will be used to access the tenant directly using the full URL: |
+`https://xdr..paloaltonetworks.com`
+ |
+5.  Review and **agree to the terms and conditions of the Privacy policy, Terms of Use, and EULA** , and then **Activate** your tenant.
+
+    > **Note:**
+> NoteActivation can take about an hour and does not require you to remain on the activation page. Cortex Cloud sends a notification to your email when the process is complete.
+
+6. After activation, from Cortex Gateway, in the **Available Tenants**, when hovering over the activated tenant, do the following:
+   * Ensure that you can successfully access the tenant by clicking the Cortex Cloud tenant name (when the tenant is active).
+   *   In the dialog box, view the tenant status, region, serial number, and license details.
+
+       > **Note:**
+> NoteIf you want to change your tenant's name or the subdomain, on the right-hand side, click the ellipsis.
+> You can only change the subdomain once, and it cannot be undone.
+> After deleting the subdomain, you can reuse it after 7 days.
+
+7. Enable and verify access to Cortex Cloud communication servers, storage buckets, and various resources in your firewall configuration. For more information, see [Enable access to required PANW resources](activate-cortex-cloud/enable-access-to-required-panw-resources.md).

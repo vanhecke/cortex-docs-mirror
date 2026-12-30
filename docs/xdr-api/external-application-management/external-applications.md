@@ -1,0 +1,16 @@
+# External Applications
+
+Path: Cortex XDR 6.x APIs > External Application Management > External Applications
+Source: https://cortex-docs.paloaltonetworks.com/xdr-api/external-application-management/external-applications
+Server: https://api-{fqdn}
+API version: Cortex XDR 6.0
+Manage external application integrations for Cortex XDR.
+
+
+## Parts
+
+- [Part 2](external-applications--02-list-all-applications.md)
+- [Part 3](external-applications--03-create-a-new-application.md)
+- [Part 4](external-applications--04-update-an-existing-application-full-replacement.md)
+- [Part 5](external-applications--05-get-external-application-details-by-id.md)
+- [Part 6](external-applications--06-delete-an-application.md)

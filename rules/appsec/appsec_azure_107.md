@@ -1,0 +1,11 @@
+# API management services do not use virtual networks misconfiguration detected in code
+
+ID: appsec/appsec_azure_107
+Severity: Low
+Tags: cortex-cloud, appsec
+
+A virtual network is a logical network in Azure that is isolated from other networks. When you configure your API management service to use a virtual network, you can control the inbound and outbound network traffic to and from your service using network security groups (NSGs) and service endpoints. This can help to improve the security of your service and protect it from unauthorized access or attacks.
+
+## Response
+
+Resource: azurerm_api_management Arguments: virtual_network_configuration resource "azurerm_api_management" "example" { ... + virtual_network_configuration { subnet_id = azure_subnet.subnet_not_public_ip.id } .... }

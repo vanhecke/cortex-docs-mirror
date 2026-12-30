@@ -1,0 +1,25 @@
+# Manage Cortex XSIAM issue fields
+
+Path: Cortex XSIAM Documentation > Configure Cortex XSIAM > Customize cases and issues > Customize issue fields and layouts > Manage Cortex XSIAM issue fields
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/customize-cases-and-issues/customize-issue-fields-and-layouts/issue-fields
+Products: cortex-xsiam
+Summary: Manage Cortex XSIAM system and custom issue fields for mapping, correlation rules, issue layouts, and investigations.
+Use Cortex XSIAM issue fields to support field mapping, correlation rules, custom issue layouts, and investigations. Cortex XSIAM includes system issue fields, content pack fields, and user-defined custom issue fields.
+
+### View custom issue fields in the Issues table
+
+All system and custom issue fields are available in the **Issues** table. New custom fields are hidden by default. To show them, click the three-dot vertical ellipses and select the required columns.
+
+For Grid, HTML, and Markdown fields containing data, the Issues table shows **Data Available** instead of values. Open the issue and click **Investigate** to view the full issue layout. For multi-select fields, the table shows the first value and the number of additional values. For example, if a field holds `x`, `y`, and `z`, it shows `x + 2 More`.
+
+### Review issue field history
+
+Cortex XSIAM stores the original and current values when they differ. It does not store intermediate values. For example, if a value changes from `x` to `m` to `y`, Cortex XSIAM stores only `x` and `y`. To compare field values, hover over the updated issue fields icon [image: alert_fields_history.png] on the right side of an issue row. To revert all fields to their original values, click **Restore all fields to their original values**. This also restores original values in issue context data. You cannot undo this action.
+
+### Import and export custom issue fields
+
+Import and export custom issue fields. To export one field, right-click it in the fields table and select **Export**. To export all custom fields as one JSON file, click **Export All** above the table. You cannot import or export system issue fields.
+
+After you create a custom issue field, right-click its row to edit, delete, or export it. You cannot change the field name or field type. You cannot edit, delete, or export system fields.
+
+> **Warning:** Deleting an issue field or uninstalling a content pack containing an issue field may affect detection and other capabilities based on the deleted field. For example, correlation, layouts, case scoring, starring rules, and playbook triggers.

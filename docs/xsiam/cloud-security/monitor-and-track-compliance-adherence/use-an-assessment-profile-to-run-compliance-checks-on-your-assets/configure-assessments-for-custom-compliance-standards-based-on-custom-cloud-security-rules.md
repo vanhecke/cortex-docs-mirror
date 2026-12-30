@@ -1,0 +1,36 @@
+# Configure assessments for custom compliance standards based on custom cloud security rules
+
+Path: Cortex XSIAM Documentation > Cloud Security > Monitor and track compliance adherence > Use an assessment profile to run compliance checks on your assets > Configure assessments for custom compliance standards based on custom cloud security rules
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xsiam/cloud-security/monitor-and-track-compliance-adherence/use-an-assessment-profile-to-run-compliance-checks-on-your-assets/configure-assessments-for-custom-compliance-standards-based-on-custom-cloud-security-rules
+Products: cortex-xsiam
+Summary: Configure assessments for custom compliance standards that are based on custom cloud security rules.
+When using custom compliance standards based on custom cloud security rules, to ensure that accurate assessment results are generated, follow these guidelines.
+
+> **Note:** While a majority of these guidelines reflect standard practices applicable to other use cases, when using custom compliance standards based on custom cloud security rules, make sure to create a cloud security policy that includes your custom rules to ensure that accurate assessment results are generated.
+
+The following table describes the components that are necessary to configure custom compliance standards based on custom rules to ensure that the standard will be assessed against a configured scope of assets:
+
+- **Custom compliance standard**: Create a custom compliance standard as usual. — [Create a custom standard](../choose-compliance-standards-from-the-compliance-catalog/use-a-built-in-or-custom-standard.md)
+- **Custom compliance controls**: Create custom compliance controls and populate the custom standard with the relevant custom control — [#create-a-custom-control-to-use-in-a-custom-standard](../choose-compliance-standards-from-the-compliance-catalog/use-a-built-in-or-custom-control.md)
+- **Custom cloud security rules**: Create custom cloud security rules, which implement the detection capabilities necessary to determine the status of the corresponding controls. When creating the rules, make sure to associate them with the relevant custom compliance controls. — [Create custom cloud security rules](../../rules-and-policies/cloud-security-rules-and-policies/create-and-manage-cloud-security-rules.md)
+- **Asset group**: Create an asset group which includes the appropriate scope of assets based on the intended purpose of the custom compliance standard. — [Create an asset group](../../../detect-investigate-and-respond-to-threats/asset-management/asset-groups.md)
+- **Assessment profile**: Create an assessment profile for the custom standard using the asset group created above. Configure reporting as desired. — [Create an assessment profile]()
+- **Custom cloud security policy**: The custom compliance standard as the rule scope.
+- **Custom cloud security policy**: The asset group used for the assessment profile as the asset scope.
+
+## Create a cloud security policy with the correct rules and scope
+
+When creating a cloud security policy, make sure it fulfills the requirements listed above.
+
+1. Navigate to **Posture Management** → **Rules & Policies** → **Policies** → **Cloud Security**.
+2. Click **Create Policy**.
+3. On the **Details** page, provide Policy Name, Description, and Labels (optional).
+4. Click **Next**.
+5.  (Important) On the **Rules** page, select **All Matching Filter Criteria**. Next, select “Compliance Standards”, “Contains”, and then select your custom compliance standard. This ensures that all the cloud security rules from your custom compliance standard are attached to the cloud security policy.
+
+    <figure><figcaption></figcaption></figure>
+6. Click **Next**.
+7.  (Important) On the **Scope** page, select **From Asset Groups** and then select the asset group used for the assessment profile:
+
+    <figure><figcaption></figcaption></figure>
+8. Click **Done** to save the policy.

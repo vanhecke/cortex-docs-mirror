@@ -1,0 +1,12 @@
+# Require at least one Number (0-9) in password
+
+ID: posture/finding-rules-require-at-least-one-number-0-9-in-password
+Severity: Medium
+Type: Finding
+Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+
+The setting enforces user to set at least one numeric for all members in organization. Recommended Value: Should be equal to [ true ]
+
+## Response
+
+Remediation Instructions: Log into the application. Click on the 'Profile' at the top right corner. Click on the 'Settings' option. Click on 'Security' from the left panel. Click on the 'Password Policy' tab. Navigate to the 'SET PASSWORD STRENGTH' section. Select the suggested value for the 'Require at least one Number (0-9) in password' checkbox. Click on the 'Apply password policy' button.

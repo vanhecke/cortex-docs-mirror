@@ -1,0 +1,313 @@
+# Models
+
+Path: Cortex XDR 6.x APIs > Cloud Onboarding > Models
+Source: https://cortex-docs.paloaltonetworks.com/xdr-api/cloud-onboarding/models
+Part: 4 of 17
+## The AccountDetails object
+
+```yaml
+components:
+  schemas:
+    AccountDetails:
+      type: object
+      description: "`account_details` is required for onboarding Azure and is not used for onboarding AWS or GCP."
+      properties:
+        organization_id:
+          type: string
+          description: Azure tenant ID
+          minLength: 1
+```
+
+## The CustomResourceTag object
+
+```yaml
+components:
+  schemas:
+    CustomResourceTag:
+      type: object
+      properties:
+        key:
+          type: string
+          description: The key of the custom resource tag.
+          minLength: 1
+        value:
+          type: string
+          description: The value of the custom resource tag.
+```
+
+## The InstanceCollectionConfiguration object
+
+```yaml
+components:
+  schemas:
+    InstanceCollectionConfiguration:
+      type: object
+      description: This field is optional when onboarding or editing Alibaba Cloud.
+      properties:
+        audit_logs:
+          "$ref": "#/components/schemas/InstanceAuditLogsConfig"
+    InstanceAuditLogsConfig:
+      type: object
+      description: "To maximize security coverage, include collection of logs. This may require additional cloud service provider permissions. \nFor detailed information on the permissions required, see the provider permissions page for your cloud service provider, linked from [Cloud service provider (CSP) onboarding](https://app.gitbook.com/s/cyIgISZgANJYkmLlnwdK/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding)."
+      required:
+      - enabled
+      properties:
+        enabled:
+          type: boolean
+          description: Whether to enable audit log collection. If this is `false`, then the other fields in this object should not be used.
+        collection_method:
+          enum:
+          - CUSTOM
+          - AUTOMATED
+          description: "Indicates whether to use automated or custom log collection. \n**Note:** `collection_method` is only relevant for AWS or OCI. For OCI, the value of `collection_method` must be `CUSTOM` and you must include `custom_collectors` with the details of the existing buckets. In AWS, if `collection_method` is `CUSTOM`, you need to update the bucket information when you manually upload the template to AWS CloudFormation.\n"
+        data_events:
+          type: boolean
+          description: The `data_events` field is only relevant when `cloud_provider` is `AWS` and `collection_method` is `AUTOMATED`. Currently supports AWS Lambda and Amazon S3.
+        custom_collectors:
+          type: array
+          description: |-
+            A list of OCI bucket configurations for collecting logs.
+            **Note:** This is only relevant for OCI when `collection_method` is `CUSTOM`.
+          items:
+            type: object
+            properties:
+              region:
+                type: string
+                description: The geographic region where the collection bucket is located.
+              bucket_name:
+                type: string
+                description: The name of the storage bucket where the log collection data will be collected and stored.
+              compartment_ocid:
+                type: string
+                description: The unique OCID (Oracle Cloud Identifier) of the compartment that owns the specified bucket.
+        is_control_tower_byob:
+          type: boolean
+          default: false
+          description: |-
+            When `true`, configures the cloud instance to use AWS Control Tower Bring Your Own Bucket (BYOB) for audit log collection. This allows Cortex to collect audit logs from an existing S3 bucket managed by AWS Control Tower, rather than creating a new one.
+
+            **Requirements:**
+            - Only applicable when `cloud_provider` is `AWS`.
+            - Requires `collection_method` to be set to `CUSTOM`.
+            - Requires the cloud instance scope to be `ORGANIZATION`.
+            - The Control Tower BYOB feature must be enabled for your tenant.
+```
+
+## The InstanceAuditLogsConfig object
+
+```yaml
+components:
+  schemas:
+    InstanceAuditLogsConfig:
+      type: object
+      description: "To maximize security coverage, include collection of logs. This may require additional cloud service provider permissions. \nFor detailed information on the permissions required, see the provider permissions page for your cloud service provider, linked from [Cloud service provider (CSP) onboarding](https://app.gitbook.com/s/cyIgISZgANJYkmLlnwdK/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding)."
+      required:
+      - enabled
+      properties:
+        enabled:
+          type: boolean
+          description: Whether to enable audit log collection. If this is `false`, then the other fields in this object should not be used.
+        collection_method:
+          enum:
+          - CUSTOM
+          - AUTOMATED
+          description: "Indicates whether to use automated or custom log collection. \n**Note:** `collection_method` is only relevant for AWS or OCI. For OCI, the value of `collection_method` must be `CUSTOM` and you must include `custom_collectors` with the details of the existing buckets. In AWS, if `collection_method` is `CUSTOM`, you need to update the bucket information when you manually upload the template to AWS CloudFormation.\n"
+        data_events:
+          type: boolean
+          description: The `data_events` field is only relevant when `cloud_provider` is `AWS` and `collection_method` is `AUTOMATED`. Currently supports AWS Lambda and Amazon S3.
+        custom_collectors:
+          type: array
+          description: |-
+            A list of OCI bucket configurations for collecting logs.
+            **Note:** This is only relevant for OCI when `collection_method` is `CUSTOM`.
+          items:
+            type: object
+            properties:
+              region:
+                type: string
+                description: The geographic region where the collection bucket is located.
+              bucket_name:
+                type: string
+                description: The name of the storage bucket where the log collection data will be collected and stored.
+              compartment_ocid:
+                type: string
+                description: The unique OCID (Oracle Cloud Identifier) of the compartment that owns the specified bucket.
+        is_control_tower_byob:
+          type: boolean
+          default: false
+          description: |-
+            When `true`, configures the cloud instance to use AWS Control Tower Bring Your Own Bucket (BYOB) for audit log collection. This allows Cortex to collect audit logs from an existing S3 bucket managed by AWS Control Tower, rather than creating a new one.
+
+            **Requirements:**
+            - Only applicable when `cloud_provider` is `AWS`.
+            - Requires `collection_method` to be set to `CUSTOM`.
+            - Requires the cloud instance scope to be `ORGANIZATION`.
+            - The Control Tower BYOB feature must be enabled for your tenant.
+```
+
+## The InstanceScopeModifications object
+
+```yaml
+components:
+  schemas:
+    InstanceScopeModifications:
+      type: object
+      description: |-
+        Defines which accounts, regions, and organizational groupings Cortex should include in or exclude from security scanning for this cloud instance. The fields you use depend on the cloud provider:
+
+        - **AWS**: Use `accounts` to filter individual AWS accounts, `organizational_units` to filter AWS organizational units, and `regions` to restrict scanning to specific AWS regions.
+        - **GCP**: Use `projects` to filter individual GCP projects, `folders` to filter GCP folders, and `regions` to restrict scanning to specific GCP regions.
+        - **Azure**: Use `subscriptions` to filter individual Azure subscriptions, `management_groups` to filter Azure management groups, and `regions` to restrict scanning to specific Azure regions.
+        - **OCI**: Use `compartments` to filter OCI compartments and `regions` to restrict scanning to specific OCI regions.
+        - **Alibaba Cloud**: Use `accounts` to filter individual Alibaba Cloud accounts and `regions` to restrict scanning to specific regions.
+
+        Only one account-level bucket (`accounts`, `projects`, `subscriptions`, or `compartments`) and one organizational-level bucket (`organizational_units`, `management_groups`, or `folders`) may be enabled at a time.
+
+        Set `onboard_only_mode` to `true` to onboard the instance without turning on environment scanning.
+      required:
+      - regions
+      properties:
+        accounts:
+          "$ref": "#/components/schemas/InstanceAccountsConfig"
+          description: Filters individual AWS accounts within the cloud instance scope. Use this to include or exclude specific account IDs from security scanning. Not applicable for Azure, GCP, OCI, Alibaba Cloud, or IBM Cloud.
+        projects:
+          "$ref": "#/components/schemas/InstanceAccountsConfig"
+          description: Filters individual GCP projects within the cloud instance scope. Use this to include or exclude specific GCP project IDs from security scanning. Not applicable for AWS, Azure, OCI, Alibaba Cloud, or IBM Cloud.
+        subscriptions:
+          "$ref": "#/components/schemas/InstanceAccountsConfig"
+          description: Filters individual Azure subscriptions within the cloud instance scope. Use this to include or exclude specific Azure subscription IDs from security scanning. Not applicable for AWS, GCP, OCI, Alibaba Cloud, or IBM Cloud.
+        compartments:
+          "$ref": "#/components/schemas/InstanceAccountsConfig"
+          description: Filters OCI compartments within the cloud instance scope. Use this to include or exclude specific OCI compartment IDs from security scanning. Not applicable for AWS, GCP, Azure, Alibaba Cloud, or IBM Cloud.
+        organizational_units:
+          "$ref": "#/components/schemas/InstanceOUConfig"
+          description: Filters AWS organizational units (OUs) within the cloud instance scope. Use this to include or exclude entire OUs — and all accounts within them — from security scanning. Only valid for AWS with `ORGANIZATION` scope. Only one of `organizational_units`, `management_groups`, or `folders` may be enabled at a time.
+        management_groups:
+          "$ref": "#/components/schemas/InstanceOUConfig"
+          description: Filters Azure management groups within the cloud instance scope. Use this to include or exclude entire management groups — and all subscriptions within them — from security scanning. Only valid for Azure with `ORGANIZATION` scope. Only one of `organizational_units`, `management_groups`, or `folders` may be enabled at a time.
+        folders:
+          "$ref": "#/components/schemas/InstanceOUConfig"
+          description: Filters GCP folders within the cloud instance scope. Use this to include or exclude entire GCP folders — and all projects within them — from security scanning. Only valid for GCP with `ORGANIZATION` scope. Only one of `organizational_units`, `management_groups`, or `folders` may be enabled at a time.
+        regions:
+          "$ref": "#/components/schemas/InstanceRegionsConfig"
+          description: Restricts security scanning to specific geographic regions within the cloud provider. When `enabled` is `true`, Cortex scans only the regions listed (if `type` is `INCLUDE`) or scans all regions except those listed (if `type` is `EXCLUDE`). This field is required.
+        onboard_only_mode:
+          type: boolean
+          default: false
+          description: |-
+            When `true`, onboards the cloud instance without turning on environment scanning. Cortex provisions the instance, but it doesn't discover the accounts in scope, and every security capability is disabled. Use this mode to stagger scanning: onboard the instance first, and start scanning later.
+
+            To start scanning, call `POST /public_api/v1/cloud_onboarding/edit_instance` with `onboard_only_mode` set to `false`. Cortex then enables the instance accounts, runs account discovery with the account and organizational filters in the same request, and runs a permission check.
+
+            - Omitting the field is the same as setting it to `false`. Because `edit_instance` requires `scope_modifications`, include `"onboard_only_mode": true` in every edit of an onboard-only instance that should stay in onboard-only mode.
+            - After scanning starts, you can't set `onboard_only_mode` back to `true`. The request returns an error.
+            - If onboard-only mode isn't enabled for your tenant, setting it to `true` returns a validation error.
+    InstanceAccountsConfig:
+      type: object
+      properties:
+        enabled:
+          type: boolean
+          description: Whether to enable (`true`) or disable (`false`)  this scope modification.
+        type:
+          type: string
+          description: |-
+            Define whether the account IDs/project IDs/subscription IDs specified should be included in the scope or excluded from the scope. Valid values include:
+
+            - `INCLUDE`
+            - `EXCLUDE`
+          nullable: true
+        account_ids:
+          type: array
+          description: The list of account IDs to include or exclude (for AWS).
+          nullable: true
+          items:
+            type: string
+            minLength: 1
+        project_ids:
+          type: array
+          description: The list of account IDs to include or exclude (for GCP).
+          nullable: true
+          items:
+            type: string
+            minLength: 1
+        subscription_ids:
+          type: array
+          description: The list of account IDs to include or exclude (for Azure).
+          nullable: true
+          items:
+            type: string
+            minLength: 1
+        compartment_ids:
+          type: array
+          nullable: true
+          description: The list of compartment IDs to include or exclude (for OCI).
+          items:
+            type: string
+    InstanceOUConfig:
+      type: object
+      description: |-
+        Configuration for filtering an organizational grouping within a cloud instance scope. Organizational groupings let you include or exclude entire subtrees of your cloud hierarchy — such as all accounts under an AWS organizational unit, all subscriptions under an Azure management group, or all projects under a GCP folder — rather than listing individual account IDs.
+
+        Provide the IDs that match your cloud provider:
+        - **AWS**: Use `organizational_unit_ids`
+        - **Azure**: Use `management_group_ids`
+        - **GCP**: Use `folder_ids`
+
+        Only one ID list may be populated at a time. When `enabled` is `false`, no other fields should be set.
+      properties:
+        enabled:
+          type: boolean
+          description: Whether to activate this organizational-level scope filter. When `true`, Cortex applies the `type` and the corresponding ID list to determine which organizational groupings to include or exclude. When `false`, no organizational filtering is applied and no other fields in this object should be set.
+        type:
+          type: string
+          enum:
+          - INCLUDE
+          - EXCLUDE
+          nullable: true
+          description: |-
+            Determines how the provided ID list is applied to the scope. Required when `enabled` is `true`. Valid values include:
+
+            - `INCLUDE`: Cortex scans only the organizational groupings listed in the ID list, and all accounts, subscriptions, or projects that belong to them.
+            - `EXCLUDE`: Cortex scans all organizational groupings except those listed in the ID list.
+        organizational_unit_ids:
+          type: array
+          nullable: true
+          description: A list of AWS organizational unit (OU) IDs to include in or exclude from security scanning. Each OU ID must be a non-empty string in the format `ou-xxxx-xxxxxxxx`. All AWS accounts that are members of the specified OUs are affected. Use only when the cloud provider is `AWS`.
+          items:
+            type: string
+            minLength: 1
+        management_group_ids:
+          type: array
+          nullable: true
+          description: A list of Azure management group IDs to include in or exclude from security scanning. Each management group ID must be a non-empty string. All Azure subscriptions that belong to the specified management groups are affected. Use only when the cloud provider is `AZURE`.
+          items:
+            type: string
+            minLength: 1
+        folder_ids:
+          type: array
+          nullable: true
+          description: A list of GCP folder IDs to include in or exclude from security scanning. Each folder ID must be a non-empty string (numeric GCP folder ID). All GCP projects that reside under the specified folders are affected. Use only when the cloud provider is `GCP`.
+          items:
+            type: string
+            minLength: 1
+      required:
+      - enabled
+    InstanceRegionsConfig:
+      type: object
+      properties:
+        enabled:
+          type: boolean
+          description: Flag to enable or disable region configuration
+        type:
+          type: string
+          nullable: true
+          description: Type of region configuration (e.g., INCLUDE, EXCLUDE)
+        regions:
+          type: array
+          nullable: true
+          description: List of regions to include or exclude
+          items:
+            type: string
+            minLength: 1
+```
+

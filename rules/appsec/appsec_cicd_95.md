@@ -1,0 +1,11 @@
+# Excessive user permissions to a project
+
+ID: appsec/appsec_cicd_95
+Severity: High
+Tags: cortex-cloud, appsec
+
+A user with 'write' permissions to a project who has not performed any actions requiring write permissions for more than 90 days, may not require these permissions. This poses a threat, as attackers who gain control of a user account can access the project which the user potentially should not have 'write' permissions to (as they are not active in the project), thereby enlarging the surface of the attack.
+
+## Response
+
+Consider reducing permissions to the necessary minimum: Modify user permissions from write to read OR: Remove user permissions entirely if the user does not require access to the repository For more information about managing access to repositories refer to https://docs.gitlab.com/ee/user/permissions.html.

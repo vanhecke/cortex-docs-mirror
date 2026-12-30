@@ -1,0 +1,10 @@
+# OutpostDSPMScannerConnectorRole
+
+Path: Cortex Cloud Runtime Security > Onboard and Configure > Deployment steps and checklist > Cloud service provider (CSP) onboarding > Google Cloud Platform cloud onboarding > Google Cloud Platform (GCP) provider permissions > DSPM permissions > OutpostDSPMScannerConnectorRole
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-runtime-security/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/outpostdspmscannerconnectorrole
+Products: cortex-cloud-runtime, cortex-cloud
+Summary: Review the Google Cloud Platform (GCP) permissions that Cortex Cloud requests for the OutpostDSPMScannerConnectorRole role in the DSPM capability.
+Canonical: docs/xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/outpostdspmscannerconnectorrole.md
+
+This page matches [the canonical copy](../../../../../../../xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/outpostdspmscannerconnectorrole.md).
+

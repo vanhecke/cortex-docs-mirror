@@ -1,0 +1,26 @@
+# NIST
+
+Path: Cortex XSIAM Documentation > Configure Cortex XSIAM > Cortex XSIAM Data Sources and Connectors > Vendor-specific data sources and connectors > NIST
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/nist/nist
+Source: https://cortex-docs.paloaltonetworks.com/cortex-agentix/configure-cortex-agentix/cortex-agentix-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/nist/nist
+Applies to: Cortex XSIAM, Cortex AgentiX
+Products: cortex-xsiam
+Summary: Use NIST data with Cortex XSIAM.
+
+> **Warning:** **Important**
+>
+> **Warning:** This connector is only available for tenants that onboarded after July 26, 2026. For tenants that onboarded before this date, use Marketplace to access the standalone integration. For more information, see [Marketplace](../../../marketplace.md).
+
+This connector is available with any active Cortex XSIAM or Cortex AgentiX license.
+
+CVE feed from the NIST National Vulnerability Database (NVD). Use this feed to create a feed of CVEs from NIST, using v2 of the NVD API and supporting the latest CVSS - Common Vulnerability Scoring System standard.
+
+This connector includes the following sub-capabilities (Marketplace integrations link to PAN DEV for more information):
+
+*   [FeedNVDv2](https://xsoar.pan.dev/docs/reference/integrations/feed-nv-dv2): This feed pulls CVE information from the NIST National Vulnerability Database using v2.0 of the API.
+
+    By default, CVEs with a REJECTED status are excluded. Enable 'Include Rejected CVEs' to ingest them.
+
+    This integration/feed deprecates the original National Vulnerability Database Feed integraiton as v1.0 of the API is being sunsetted in 2023.
+
+To configure this connector, follow the steps outlined in the configuration wizard.

@@ -1,0 +1,103 @@
+# GCP Services
+
+Path: Discovery Catalog > GCP Services
+Source: https://cortex-docs.paloaltonetworks.com/discovery-catalog/readme/gcp
+Products: cortex-cloud, cortex-cloud-runtime, cortex-cloud-posture, cortex-xsiam
+Part: 5 of 5
+| RIT Name | Provider | Service | Action | Asset Type |
+| --- | --- | --- | --- | --- |
+| gcloud-traffic-director-network-service-http-route | gcp | networkservicesv1 | networkservices.projects.locations.httpRoutes.list | NETWORK_SERVICE_HTTP_ROUTE |
+| gcloud-traffic-director-network-service-mesh | gcp | networkservicesv1 | networkservices.projects.locations.meshes.list | NETWORK_SERVICE_MESH |
+| gcloud-traffic-director-network-service-tcp-route | gcp | networkservicesv1 | networkservices.projects.locations.tcpRoutes.list | NETWORK_SERVICE_TCP_ROUTE |
+| gcloud-traffic-director-network-service-tls-route | gcp | networkservicesv1 | networkservices.projects.locations.tlsRoutes.list | NETWORK_SERVICE_TLS_ROUTE |
+| gcloud-traffic-director-secure-web-proxy-url-list | gcp | networksecurityv1 | networksecurity.projects.locations.urlLists.list | SECURE_WEB_PROXY_URL_LIST |
+| gcloud-traffic-director-server-tls-policy | gcp | networksecurityv1 | networksecurity.projects.locations.serverTlsPolicies.getIamPolicy | GOOGLE_CLOUD_SERVER_TLS_POLICY |
+| gcloud-traffic-director-server-tls-policy | gcp | networksecurityv1 | networksecurity.projects.locations.serverTlsPolicies.list | GOOGLE_CLOUD_SERVER_TLS_POLICY |
+| gcloud-translation-glossary | gcp | translatev3 | translate.projects.locations.glossaries.list | GOOGLE_CLOUD_TRANSLATION_GLOSSARY |
+| gcloud-translation-glossary | gcp | translatev3 | translate.projects.locations.list | GOOGLE_CLOUD_TRANSLATION_GLOSSARY |
+| gcloud-translation-model | gcp | translatev3 | translate.projects.locations.list | GOOGLE_CLOUD_TRANSLATION_MODEL |
+| gcloud-translation-model | gcp | translatev3 | translate.projects.locations.models.list | GOOGLE_CLOUD_TRANSLATION_MODEL |
+| gcloud-translation-native-dataset | gcp | translatev3 | translate.projects.locations.datasets.list | GOOGLE_CLOUD_TRANSLATION_NATIVE_DATASET |
+| gcloud-translation-native-dataset | gcp | translatev3 | translate.projects.locations.list | GOOGLE_CLOUD_TRANSLATION_NATIVE_DATASET |
+| gcloud-vertex-ai-aiplatform-batch-prediction-job | gcp | aiplatformv1 | aiplatform.projects.locations.batchPredictionJobs.list | VERTEX_AI_AIPLATFORM_BATCH_PREDICTION_JOB |
+| gcloud-vertex-ai-aiplatform-custom-job | gcp | aiplatformv1 | aiplatform.projects.locations.customJobs.list | VERTEX_AI_AIPLATFORM_CUSTOM_JOB |
+| gcloud-vertex-ai-aiplatform-dataset | gcp | aiplatformv1 | aiplatform.projects.locations.datasets.list | VERTEX_AI_AIPLATFORM_DATASET |
+| gcloud-vertex-ai-aiplatform-deployment-resource-pool | gcp | aiplatformv1 | aiplatform.projects.locations.deploymentResourcePools.list | VERTEX_AI_AIPLATFORM_DEPLOYMENT_RESOURCE_POOL |
+| gcloud-vertex-ai-aiplatform-endpoint | gcp | aiplatformv1 | aiplatform.projects.locations.endpoints.list | VERTEX_AI_AIPLATFORM_ENDPOINT |
+| gcloud-vertex-ai-aiplatform-feature-group | gcp | aiplatformv1 | aiplatform.projects.locations.featureGroups.features.list | VERTEX_AI_AIPLATFORM_FEATURE_GROUP |
+| gcloud-vertex-ai-aiplatform-feature-group | gcp | aiplatformv1 | aiplatform.projects.locations.featureGroups.list | VERTEX_AI_AIPLATFORM_FEATURE_GROUP |
+| gcloud-vertex-ai-aiplatform-feature-online-store | gcp | aiplatformv1 | aiplatform.projects.locations.featureOnlineStores.featureViews.list | VERTEX_AI_AIPLATFORM_FEATURE_ONLINE_STORE |
+| gcloud-vertex-ai-aiplatform-feature-online-store | gcp | aiplatformv1 | aiplatform.projects.locations.featureOnlineStores.list | VERTEX_AI_AIPLATFORM_FEATURE_ONLINE_STORE |
+| gcloud-vertex-ai-aiplatform-feature-store | gcp | aiplatformv1 | aiplatform.projects.locations.featurestores.getIamPolicy | VERTEX_AI_AIPLATFORM_FEATURE_STORE |
+| gcloud-vertex-ai-aiplatform-feature-store | gcp | aiplatformv1 | aiplatform.projects.locations.featurestores.list | VERTEX_AI_AIPLATFORM_FEATURE_STORE |
+| gcloud-vertex-ai-aiplatform-feature-store-entity-type | gcp | aiplatformv1 | aiplatform.projects.locations.featurestores.entityTypes.features.list | VERTEX_AI_AIPLATFORM_FEATURE_STORE_ENTITY_TYPE |
+| gcloud-vertex-ai-aiplatform-feature-store-entity-type | gcp | aiplatformv1 | aiplatform.projects.locations.featurestores.entityTypes.getIamPolicy | VERTEX_AI_AIPLATFORM_FEATURE_STORE_ENTITY_TYPE |
+| gcloud-vertex-ai-aiplatform-feature-store-entity-type | gcp | aiplatformv1 | aiplatform.projects.locations.featurestores.entityTypes.list | VERTEX_AI_AIPLATFORM_FEATURE_STORE_ENTITY_TYPE |
+| gcloud-vertex-ai-aiplatform-feature-store-entity-type | gcp | aiplatformv1 | aiplatform.projects.locations.featurestores.list | VERTEX_AI_AIPLATFORM_FEATURE_STORE_ENTITY_TYPE |
+| gcloud-vertex-ai-aiplatform-garden-model | gcp | publishers | aiplatform.publishers.models.list | VERTEX_AI_AIPLATFORM_GARDEN_MODEL |
+| gcloud-vertex-ai-aiplatform-hyperparameter-tuning-job | gcp | aiplatformv1 | aiplatform.projects.locations.hyperparameterTuningJobs.list | VERTEX_AI_AIPLATFORM_HYPERPARAMETER_TUNING_JOB |
+| gcloud-vertex-ai-aiplatform-index | gcp | aiplatformv1 | aiplatform.projects.locations.indexes.list | VERTEX_AI_AIPLATFORM_INDEX |
+| gcloud-vertex-ai-aiplatform-index-endpoint | gcp | aiplatformv1 | aiplatform.projects.locations.indexEndpoints.list | VERTEX_AI_AIPLATFORM_INDEX_ENDPOINT |
+| gcloud-vertex-ai-aiplatform-metadata-store | gcp | aiplatformv1 | aiplatform.projects.locations.metadataStores.list | VERTEX_AI_AIPLATFORM_METADATA_STORE |
+| gcloud-vertex-ai-aiplatform-model | gcp | aiplatformv1 | aiplatform.projects.locations.models.list | VERTEX_AI_AIPLATFORM_MODEL |
+| gcloud-vertex-ai-aiplatform-monitoring-job | gcp | aiplatformv1 | aiplatform.projects.locations.modelDeploymentMonitoringJobs.list | VERTEX_AI_AIPLATFORM_MONITORING_JOB |
+| gcloud-vertex-ai-aiplatform-nas-job | gcp | aiplatformv1 | aiplatform.projects.locations.nasJobs.list | VERTEX_AI_AIPLATFORM_NAS_JOB |
+| gcloud-vertex-ai-aiplatform-notebook-runtime | gcp | aiplatformv1 | aiplatform.projects.locations.notebookRuntimes.list | VERTEX_AI_AIPLATFORM_NOTEBOOK_RUNTIME |
+| gcloud-vertex-ai-aiplatform-notebook-runtime-template | gcp | aiplatformv1 | aiplatform.projects.locations.notebookRuntimeTemplates.getIamPolicy | VERTEX_AI_AIPLATFORM_NOTEBOOK_RUNTIME_TEMPLATE |
+| gcloud-vertex-ai-aiplatform-notebook-runtime-template | gcp | aiplatformv1 | aiplatform.projects.locations.notebookRuntimeTemplates.list | VERTEX_AI_AIPLATFORM_NOTEBOOK_RUNTIME_TEMPLATE |
+| gcloud-vertex-ai-aiplatform-persistent-resource | gcp | aiplatformv1 | aiplatform.projects.locations.persistentResources.list | VERTEX_AI_AIPLATFORM_PERSISTENT_RESOURCE |
+| gcloud-vertex-ai-aiplatform-pipeline-job | gcp | aiplatformv1 | aiplatform.projects.locations.pipelineJobs.list | VERTEX_AI_AIPLATFORM_PIPELINE_JOB |
+| gcloud-vertex-ai-aiplatform-reasoning-engine | gcp | aiplatform | aiplatform.projects.locations.reasoningEngines.getIamPolicy | GCLOUD_VERTEX_AI_AIPLATFORM_REASONING_ENGINE |
+| gcloud-vertex-ai-aiplatform-reasoning-engine | gcp | aiplatform | aiplatform.projects.locations.reasoningEngines.list | GCLOUD_VERTEX_AI_AIPLATFORM_REASONING_ENGINE |
+| gcloud-vertex-ai-aiplatform-tensor-board | gcp | aiplatformv1 | aiplatform.projects.locations.tensorboards.list | VERTEX_AI_AIPLATFORM_TENSOR_BOARD |
+| gcloud-vertex-ai-aiplatform-training-pipeline | gcp | aiplatformv1 | aiplatform.projects.locations.trainingPipelines.list | VERTEX_AI_AIPLATFORM_TRAINING_PIPELINE |
+| gcloud-vertex-ai-aiplatform-tuning-job | gcp | aiplatformv1 | aiplatform.projects.locations.tuningJobs.list | VERTEX_AI_AIPLATFORM_TUNING_JOB |
+| gcloud-vertex-ai-aiplatform-vizier-study | gcp | aiplatformv1 | aiplatform.projects.locations.studies.list | VERTEX_AI_AIPLATFORM_VIZIER_STUDY |
+| gcloud-vertex-ai-notebook-environment | gcp | notebooksv1 | notebooks.projects.locations.environments.list | GOOGLE_CLOUD_NOTEBOOK_ENVIRONMENT |
+| gcloud-vertex-ai-notebook-instance | gcp | notebooksv1 | notebooks.projects.locations.instances.getIamPolicy | NOTEBOOK_INSTANCE |
+| gcloud-vertex-ai-notebook-instance | gcp | notebooksv1 | notebooks.projects.locations.instances.getInstanceHealth | NOTEBOOK_INSTANCE |
+| gcloud-vertex-ai-notebook-instance | gcp | notebooksv1 | notebooks.projects.locations.instances.isUpgradeable | NOTEBOOK_INSTANCE |
+| gcloud-vertex-ai-notebook-instance | gcp | notebooksv1 | notebooks.projects.locations.instances.list | NOTEBOOK_INSTANCE |
+| gcloud-vertex-ai-notebook-instance-schedule | gcp | notebooksv1 | notebooks.projects.locations.list | NOTEBOOK_INSTANCE_SCHEDULE |
+| gcloud-vertex-ai-notebook-instance-schedule | gcp | notebooksv1 | notebooks.projects.locations.schedules.list | NOTEBOOK_INSTANCE_SCHEDULE |
+| gcloud-vertex-ai-notebook-runtime | gcp | notebooksv1 | notebooks.projects.locations.runtimes.list | NOTEBOOK_RUNTIME |
+| gcloud-vertex-ai-platform-agent | gcp | dialogflowv3 | dialogflow.projects.locations.agents.list | VERTEX_AI_AIPLATFORM_AGENT |
+| gcloud-vertex-ai-platform-agent | gcp | dialogflowv3beta1 | dialogflow.projects.locations.agents.conversations.list | VERTEX_AI_AIPLATFORM_AGENT |
+| gcloud-vertex-ai-platform-agent | gcp | dialogflowv3beta1 | dialogflow.projects.locations.agents.playbooks.list | VERTEX_AI_AIPLATFORM_AGENT |
+| gcloud-vertex-ai-platform-data-store | gcp | discoveryenginev1 | discoveryengine.projects.locations.collections.dataStores.list | VERTEX_AI_AIPLATFORM_DATA_STORE |
+| gcloud-vertex-ai-platform-engine | gcp | discoveryenginev1 | discoveryengine.projects.locations.collections.engines.list | VERTEX_AI_AIPLATFORM_ENGINE |
+| gcloud-vertex-ai-workbench-instance | gcp | notebooks | notebooks.projects.locations.instances.getIamPolicy | WORKBENCH_INSTANCE |
+| gcloud-vertex-ai-workbench-instance | gcp | notebooks | notebooks.projects.locations.instances.list | WORKBENCH_INSTANCE |
+| gcloud-vm-manager-feature-settings | gcp | osconfigv1 | osconfig.projects.locations.global.getProjectFeatureSettings | GCLOUD_VM_MANAGER_FEATURE_SETTINGS |
+| gcloud-vm-manager-patch-deployment | gcp | osconfigv1 | osconfig.projects.patchDeployments.list | GCLOUD_VM_MANAGER_PATCH_DEPLOYMENT |
+| gcloud-vmware-engine-cluster | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.clusters.getIamPolicy | VMWARE_ENGINE_CLUSTER |
+| gcloud-vmware-engine-cluster | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.clusters.list | VMWARE_ENGINE_CLUSTER |
+| gcloud-vmware-engine-cluster | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.list | VMWARE_ENGINE_CLUSTER |
+| gcloud-vmware-engine-external-address | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.externalAddresses.list | VMWARE_ENGINE_EXTERNAL_ADDRESS |
+| gcloud-vmware-engine-external-address | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.list | VMWARE_ENGINE_EXTERNAL_ADDRESS |
+| gcloud-vmware-engine-hcx-activation-key | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.hcxActivationKeys.getIamPolicy | VMWARE_ENGINE_HCX_ACTIVATION_KEY |
+| gcloud-vmware-engine-hcx-activation-key | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.hcxActivationKeys.list | VMWARE_ENGINE_HCX_ACTIVATION_KEY |
+| gcloud-vmware-engine-hcx-activation-key | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.list | VMWARE_ENGINE_HCX_ACTIVATION_KEY |
+| gcloud-vmware-engine-network | gcp | vmwareenginev1 | vmwareengine.projects.locations.vmwareEngineNetworks.list | VMWARE_ENGINE_NETWORK |
+| gcloud-vmware-engine-network-policy | gcp | vmwareenginev1 | vmwareengine.projects.locations.networkPolicies.list | VMWARE_ENGINE_NETWORK_POLICY |
+| gcloud-vmware-engine-private-cloud | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.getIamPolicy | VMWARE_ENGINE_PRIVATE_CLOUD |
+| gcloud-vmware-engine-private-cloud | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.list | VMWARE_ENGINE_PRIVATE_CLOUD |
+| gcloud-vmware-engine-subnet | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.list | VMWARE_ENGINE_SUBNET |
+| gcloud-vmware-engine-subnet | gcp | vmwareenginev1 | vmwareengine.projects.locations.privateClouds.subnets.list | VMWARE_ENGINE_SUBNET |
+| gcloud-web-security-scan-config | gcp | websecurityscannerv1 | websecurityscanner.projects.scanConfigs.list | GOOGLE_WEB_SECURITY_SCANNER_SCAN_CONFIG |
+| gcloud-workflows-workflow | gcp | workflowsv1 | workflows.projects.locations.workflows.list | WORKFLOW |
+| gcp-compute-disk-list | gcp | computev1 | compute.disks.aggregatedList | GOOGLE_COMPUTE_ENGINE_DISK |
+| gcp-compute-disk-list | gcp | computev1 | compute.disks.getIamPolicy | GOOGLE_COMPUTE_ENGINE_DISK |
+| gcp-compute-disk-list | gcp | computev1 | compute.regionDisks.getIamPolicy | GOOGLE_COMPUTE_ENGINE_DISK |
+| gcp-gemini-agent-platform-agent-credential | gcp | agentidentity | agentidentity.projects.locations.authProviders.list | GCP_GEMINI_AGENT_PLATFORM_AGENT_CREDENTIAL |
+| gcp-gemini-agent-platform-agent-credential | gcp | agentregistry | agentregistry.projects.locations.bindings.list | GCP_GEMINI_AGENT_PLATFORM_AGENT_CREDENTIAL |
+| gcp-gemini-agent-platform-agent-gateway | gcp | networkservices | networkservices.projects.locations.agentGateways.list | GCP_GEMINI_AGENT_PLATFORM_AGENT_GATEWAY |
+| gcp-gemini-agent-platform-agent-identity | gcp | agentregistry | agentregistry.projects.locations.agents.list | GCP_GEMINI_AGENT_PLATFORM_AGENT_IDENTITY |
+| gcp-gemini-agent-platform-agent-registry | gcp | agentregistry | agentregistry.projects.locations.services.list | GCP_GEMINI_AGENT_PLATFORM_AGENT_REGISTRY |
+| gcp-gemini-agent-platform-iam-agent-communication-policy | gcp | agentregistry | agentregistry.projects.locations.mcpServers.list (via gcp-gemini-agent-platform-mcp-server) | GCP_GEMINI_AGENT_PLATFORM_IAM_AGENT_COMMUNICATION_POLICY |
+| gcp-gemini-agent-platform-iam-agent-communication-policy | gcp | iap | iap.getIamPolicy | GCP_GEMINI_AGENT_PLATFORM_IAM_AGENT_COMMUNICATION_POLICY |
+| gcp-gemini-agent-platform-managed-agent | gcp | aiplatform | aiplatform.projects.locations.agents.list | GCP_GEMINI_AGENT_PLATFORM_MANAGED_AGENT |
+| gcp-gemini-agent-platform-mcp-server | gcp | agentregistry | agentregistry.projects.locations.mcpServers.list | GCP_GEMINI_AGENT_PLATFORM_MCP_SERVER |
+| gcp-gemini-agent-platform-reasoning-engine-runtime-revision | gcp | aiplatform | aiplatform.projects.locations.reasoningEngines.list (via gcloud-vertex-ai-aiplatform-reasoning-engine) | GCP_GEMINI_AGENT_PLATFORM_REASONING_ENGINE_RUNTIME_REVISION |
+| gcp-gemini-agent-platform-reasoning-engine-runtime-revision | gcp | aiplatform | aiplatform.projects.locations.reasoningEngines.runtimeRevisions.list | GCP_GEMINI_AGENT_PLATFORM_REASONING_ENGINE_RUNTIME_REVISION |
+| gcp-gemini-agent-platform-skill | gcp | aiplatform | aiplatform.projects.locations.skills.list | GCP_GEMINI_AGENT_PLATFORM_AGENT_SKILL |

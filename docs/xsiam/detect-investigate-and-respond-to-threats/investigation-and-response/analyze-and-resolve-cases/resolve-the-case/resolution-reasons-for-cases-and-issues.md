@@ -1,0 +1,22 @@
+# Resolution reasons for cases and issues
+
+Path: Cortex XSIAM Documentation > Detect, Investigate, and respond to threats > Investigation and response > Analyze and resolve cases > Resolve the case > Resolution reasons for cases and issues
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases/resolve-the-case/resolution-reasons-for-cases-and-issues
+Products: cortex-xsiam
+Summary: Select resolution reasons when closing cases and issues in Cortex XSIAM.
+When you resolve a case or issue, you must also specify a resolution reason. The following table describes the resolution reasons for selection in Cortex XSIAM.
+
+> **Note:** ### Note
+>
+> **Note:** The displayed resolution reasons are domain-specific. You can see the resolution reasons that are defined for a domain under **Configurations** → **Object Setup** → **Cases** → **Domains**.
+
+| Resolution reason | Description |
+| --- | --- |
+| Resolved - True Positive | The case or issue was correctly identified as a real threat, and the case was successfully handled and resolved. &gt; **Note:** &gt; Cases and issues resolved as True Positive and False Positive help to identify real threats in your environment by comparing future cases and associated issues to the resolved cases. Therefore, the handling and scoring of future cases is affected by these resolutions. |
+| Resolved - False Positive | The case or issue is not a real threat. &gt; **Note:** &gt; Cases and issues resolved as True Positive and False Positive help to identify real threats in your environment by comparing future cases and associated issues to the resolved cases. Therefore, the handling and scoring of future cases is affected by these resolutions. |
+| Resolved - Security Testing | The case or issue is related to security testing or simulation activity, such as a BAS, pentest, or red team activity. |
+| Resolved - Known Issue | The case or issue is related to an existing issue or an issue that is already being handled. |
+| Resolved - Duplicate Case | The case or issue is a duplicate of another case. |
+| Resolved - Risk Accepted | The case or issue is related to a known mitigation or impact. |
+
+If you created a custom resolution, it is also available for selection.

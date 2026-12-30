@@ -1,0 +1,11 @@
+# The --secure-port argument is set to 0 misconfiguration detected in code
+
+ID: appsec/appsec_k8s_89
+Severity: Low
+Tags: cortex-cloud, appsec
+
+Do not disable the secure port. The secure port is used to serve https with authentication and authorization. If you disable it, no https traffic is served and all traffic is served unencrypted.
+
+## Response
+
+Kind: Pod { "apiVersion: v1 kind: Pod metadata: creationTimestamp: null labels: component: kube-apiserver tier: control-plane name: kube-apiserver namespace: kube-system spec: containers: - command: + - kube-apiserver + - --secure-port=80 image: gcr.io/google_containers/kube-apiserver-amd64:v1.6.0 ...", }

@@ -1,0 +1,65 @@
+# Enhancement scripts
+
+Path: Cortex XSIAM Documentation > Detect, Investigate, and respond to threats > Threat management > Threat Intel Management > Indicator configuration > Customize indicator fields and types > Create an indicator type > Enhancement scripts
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xsiam/detect-investigate-and-respond-to-threats/threat-management/threat-intel-management/indicator-configuration/customize-indicator-fields-and-types/create-an-indicator-type/enhancement-scripts
+Products: cortex-xsiam
+Summary: Use enhancement scripts to add threat intelligence context to indicators.
+Enhancement scripts enable you to gather additional data about the highlighted entry in the War Room. They can enrich indicators, search a SIEM for a specific indicator, write indicator details to context, and return entries to the War Room.
+
+Enhancement scripts are run manually from the **Indicator Quick View** window or the CLI after indicators are extracted to allow you to collect additional information about an indicator. If you have an issue that contains an IP indicator and you want to run one or more enhancement scripts, go to **Indicator Quick View** → **Actions** and under **Run Scripts**, select the desired script.
+
+> **Note:** ### Note
+>
+> **Note:** Enhancement scripts are different from reputation commands. A reputation command runs every integration that has that command within it, to enrich the indicator. The reputation command **`ip`** , for example, runs every IP integration command in your enabled integrations, to collect data from multiple sources. An enhancement script is manually run after the initial extraction and enrichment for the indicator type is complete.
+
+**Enhancement script input**
+
+The enhancement script requires the indicator value as the input argument.
+
+| Argument | Description |
+| --- | --- |
+| The value of the indicator | For example **`ip`**, **`email`**, **`url`**.The argument name should match the indicator type in lower case. For example, the **`IPReputation`** script requires the **`ip`** input. For an **`EmailReputation`** script the input is **`email`**. |
+
+In the following example, the **`DomainReputation`** script uses **`domain`** as the input.
+
+[image: domain-rep-8-input.png]
+
+<details>
+
+<summary>Enhancement script outputs</summary>
+
+The enhancement script output depends on its input because the script is run manually. If you want the output to be added to indicator enrichment or the Threat Intelligence screen, it should follow the DBotScore convention in the content output as described in [https://xsoar.pan.dev/docs/integrations/dbot](https://xsoar.pan.dev/docs/integrations/dbot).
+
+```programlisting
+output =
+   {
+       'Type': entryTypes['note'],
+       'ContentsFormat': formats['json'],
+       'Contents': ‘this is the enrichment data’,
+       'EntryContext': {
+           'Email': ‘xsoar@test.com’, 
+           ‘DBotScore’: {}},
+   }
+
+return_results(output)
+```
+
+</details>
+
+**Add an enhancement script to an indicator type**
+
+1. Go to Settings → Configurations → Object Setup → Indicators → **Types**
+2. Select the indicator type and click **Edit**.
+3.  Select one or more desired enhancement scripts.
+
+    &gt; **Note:**
+&gt; NoteEnhancement scripts must have the **enhancement** tag applied to appear in the list.
+
+**Run an enhancement script in the CLI**
+
+You can run out-of-the-box or custom enhancement scripts in the CLI to enrich specific indicator values.
+
+The following are examples of the syntax for running the out-of-the-box `IPReputation` and `URLReputation` enhancement scripts in the CLI.
+
+* **`!IPReputation ip=8.8.8.8`**
+* **`!URLReputation url=cardcom.com`**

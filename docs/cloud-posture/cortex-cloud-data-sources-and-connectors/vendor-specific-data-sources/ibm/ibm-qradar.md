@@ -1,0 +1,17 @@
+# IBM QRadar
+
+Path: Cortex Cloud Posture Management > Cortex Cloud Data Sources and Connectors > Vendor-specific data sources and connectors > IBM > IBM QRadar
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/ibm/ibm-qradar
+Products: cortex-cloud-posture, cortex-cloud
+Summary: Use IBM QRadar data for Cortex Cloud.
+> **Warning:** **Important**
+>
+> **Warning:** This connector is only available for tenants that onboarded after July 26, 2026. For tenants that onboarded before this date, use Marketplace to access the standalone integration. For more information, see Marketplace.
+
+Integrate with IBM QRadar to detect, prioritize, and respond to threats across the enterprise. IBM QRadar v3 (SIEM) aggregates and parses logs, fetches offenses with their enriched data as issues, and lets you run QRadar actions from the platform.
+
+This connector includes the following sub-capabilities (Marketplace integrations link to PAN DEV for more information):
+
+* [QRadar v3](https://xsoar.pan.dev/docs/reference/integrations/q-radar-v3): IBM QRadar SIEM helps security teams accurately detect and prioritize threats across the enterprise, supports API versions 10.1 and above. Provides intelligent insights that enable teams to respond quickly to reduce the impact of incidents. This connector is available with any active Cortex XSIAM, Cortex Cloud Posture Security, Cortex Cloud, Cortex Cloud Runtime Security, Cortex XDR, or Cortex AgentiX license.
+
+To configure this connector, follow the steps outlined in the configuration wizard.

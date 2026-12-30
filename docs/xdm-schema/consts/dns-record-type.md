@@ -1,0 +1,56 @@
+# XDM_CONST.DNS_RECORD_TYPE
+
+Path: XSIAM Data Model Schema > XDM Consts > XDM_CONST.DNS_RECORD_TYPE
+Source: https://cortex-docs.paloaltonetworks.com/xsiam-data-model-schema/consts/dns-record-type
+Products: cortex-xsiam
+The DNS record type
+
+| Original | Mapped | Description |
+| --- | --- | --- |
+| A | XDM_CONST.DNS_RECORD_TYPE_A | Address record \[RFC1035]. |
+| AAAA | XDM_CONST.DNS_RECORD_TYPE_AAAA | IPv6 address record \[RFC3596]. |
+| AFSDB | XDM_CONST.DNS_RECORD_TYPE_AFSDB | AFS database record \[RFC1183]. |
+| APL | XDM_CONST.DNS_RECORD_TYPE_APL | Address Prefix List \[RFC3123]. |
+| CAA | XDM_CONST.DNS_RECORD_TYPE_CAA | Certification Authority Authorization \[RFC6844]. |
+| CDNSKEY | XDM_CONST.DNS_RECORD_TYPE_CDNSKEY | None \[RFC7344]. |
+| CDS | XDM_CONST.DNS_RECORD_TYPE_CDS | Child DS \[RFC7344]. |
+| CERT | XDM_CONST.DNS_RECORD_TYPE_CERT | Certificate record \[RFC4398]. |
+| CNAME | XDM_CONST.DNS_RECORD_TYPE_CNAME | Canonical name record \[RFC1035]. |
+| CSYNC | XDM_CONST.DNS_RECORD_TYPE_CSYNC | Child-to-Parent Synchronization \[RFC7477]. |
+| DHCID | XDM_CONST.DNS_RECORD_TYPE_DHCID | DHCP identifier \[RFC4701]. |
+| DLV | XDM_CONST.DNS_RECORD_TYPE_DLV | DNSSEC Lookaside Validation record \[RFC4431]. |
+| DNAME | XDM_CONST.DNS_RECORD_TYPE_DNAME | Delegation name record \[RFC6672]. |
+| DNSKEY | XDM_CONST.DNS_RECORD_TYPE_DNSKEY | DNS Key record \[RFC4034]. |
+| DS | XDM_CONST.DNS_RECORD_TYPE_DS | Delegation signer \[RFC4034]. |
+| EUI48 | XDM_CONST.DNS_RECORD_TYPE_EUI48 | MAC address (EUI-48) \[RFC7043]. |
+| EUI64 | XDM_CONST.DNS_RECORD_TYPE_EUI64 | MAC address (EUI-64) \[RFC7043]. |
+| HINFO | XDM_CONST.DNS_RECORD_TYPE_HINFO | Host Information \[RFC8482]. |
+| HIP | XDM_CONST.DNS_RECORD_TYPE_HIP | Host Identity Protocol \[RFC8005]. |
+| HTTPS | XDM_CONST.DNS_RECORD_TYPE_HTTPS | HTTPS Binding, \[IETFDraft]. |
+| IPSECKEY | XDM_CONST.DNS_RECORD_TYPE_IPSECKEY | IPsec Key \[RFC4025]. |
+| KEY | XDM_CONST.DNS_RECORD_TYPE_KEY | Key record \[RFC2535, RFC2930]. |
+| KX | XDM_CONST.DNS_RECORD_TYPE_KX | Key Exchanger record \[RFC2230]. |
+| LOC | XDM_CONST.DNS_RECORD_TYPE_LOC | Location record \[RFC1876]. |
+| MX | XDM_CONST.DNS_RECORD_TYPE_MX | Mail exchange record \[RFC1035, RFC7505]. |
+| NAPTR | XDM_CONST.DNS_RECORD_TYPE_NAPTR | Naming Authority Pointer \[RFC3403]. |
+| NS | XDM_CONST.DNS_RECORD_TYPE_NS | Name server record \[RFC1035]. |
+| NSEC | XDM_CONST.DNS_RECORD_TYPE_NSEC | Next Secure record \[RFC4034]. |
+| NSEC3 | XDM_CONST.DNS_RECORD_TYPE_NSEC3 | Next Secure record version 3 \[RFC5155]. |
+| NSEC3PARAM | XDM_CONST.DNS_RECORD_TYPE_NSEC3PARAM | NSEC3 parameters \[RFC5155]. |
+| OPENPGPKEY | XDM_CONST.DNS_RECORD_TYPE_OPENPGPKEY | OpenPGP public key record \[RFC7929]. |
+| PTR | XDM_CONST.DNS_RECORD_TYPE_PTR | PTR Resource Record \[RFC1035]. |
+| RRSIG | XDM_CONST.DNS_RECORD_TYPE_RRSIG | DNSSEC signature \[RFC4034]. |
+| RP | XDM_CONST.DNS_RECORD_TYPE_RP | Responsible Person \[RFC1183]. |
+| SIG | XDM_CONST.DNS_RECORD_TYPE_SIG | Signature \[RFC2535]. |
+| SMIMEA | XDM_CONST.DNS_RECORD_TYPE_SMIMEA | S/MIME cert association \[RFC8162]. |
+| SOA | XDM_CONST.DNS_RECORD_TYPE_SOA | Start of \[a zone of] authority record \[RFC1035, RFC2308]. |
+| SRV | XDM_CONST.DNS_RECORD_TYPE_SRV | Service locator \[RFC2782]. |
+| SSHFP | XDM_CONST.DNS_RECORD_TYPE_SSHFP | SSH Public Key Fingerprint \[RFC4255]. |
+| SVCB | XDM_CONST.DNS_RECORD_TYPE_SVCB | Service Binding \[IETFDraft]. |
+| TA | XDM_CONST.DNS_RECORD_TYPE_TA | DNSSEC Trust Authorities \[IETFDraft]. |
+| TKEY | XDM_CONST.DNS_RECORD_TYPE_TKEY | Transaction Key record \[RFC2930]. |
+| TLSA | XDM_CONST.DNS_RECORD_TYPE_TLSA | TLSA certificate association \[RFC6698]. |
+| TSIG | XDM_CONST.DNS_RECORD_TYPE_TSIG | Transaction Signature \[RFC2845]. |
+| TXT | XDM_CONST.DNS_RECORD_TYPE_TXT | Text record \[RFC1035]. |
+| URI | XDM_CONST.DNS_RECORD_TYPE_URI | Uniform Resource Identifier \[RFC7553]. |
+| ZONEMD | XDM_CONST.DNS_RECORD_TYPE_ZONEMD | Message Digests for DNS Zones \[RFC8976]. |

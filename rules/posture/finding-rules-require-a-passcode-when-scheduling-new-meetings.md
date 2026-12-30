@@ -1,0 +1,12 @@
+# Require a passcode when scheduling new meetings
+
+ID: posture/finding-rules-require-a-passcode-when-scheduling-new-meetings
+Severity: Medium
+Type: Finding
+Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+
+Require a passcode for new meetings. Recommended Value: Should be equal to [ true ]
+
+## Response
+
+Remediation Instructions: From the profile page expand the 'Account Management' section of side navigation panel. Click 'Account Settings' from the expanded section. Click the Meeting tab In the security section toggle the switch for 'Meeting Passcode' to on. Click enable on the pop-up that appears.

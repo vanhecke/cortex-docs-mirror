@@ -1,0 +1,12 @@
+# Block untrusted and unsigned processes that run from USB
+
+ID: posture/finding-rules-block-untrusted-and-unsigned-processes-that-run-from-usb
+Severity: High
+Type: Finding
+Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+
+Block untrusted and unsigned processes that run from USB devices to prevent malware infections. Recommended Value: Should be equal to [ true ]
+
+## Response
+
+Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.

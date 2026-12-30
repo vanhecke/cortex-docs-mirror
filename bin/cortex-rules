@@ -1,0 +1,217 @@
+#!/usr/bin/env python3
+"""Read-only search over the Cortex docs pack rules database."""
+
+import argparse
+import json
+import os
+import sqlite3
+import sys
+
+
+def db_path():
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    return os.path.join(root, "data", "rules.db")
+
+
+def connect():
+    path = db_path()
+    uri = "file:%s?mode=ro" % path.replace("?", "%3F")
+    conn = sqlite3.connect(uri, uri=True)
+    conn.row_factory = sqlite3.Row
+    return conn
+
+
+def quote_match(words):
+    quoted = []
+    for word in words:
+        quoted.append('"%s"' % word.replace('"', '""'))
+    return " ".join(quoted)
+
+
+def parent_id(rule_id):
+    return rule_id.split("#", 1)[0]
+
+
+def techniques_for(conn, rule_id):
+    rows = conn.execute(
+        "SELECT technique_id FROM rule_techniques WHERE rule_id = ? ORDER BY technique_id",
+        (rule_id,),
+    )
+    return [row["technique_id"] for row in rows if row["technique_id"]]
+
+
+def data_for(conn, rule_id):
+    rows = conn.execute(
+        "SELECT source FROM rule_data WHERE rule_id = ? ORDER BY source",
+        (rule_id,),
+    )
+    return [row["source"] for row in rows]
+
+
+def rule_row(conn, rule_id):
+    return conn.execute("SELECT * FROM rules_full WHERE id = ?", (rule_id,)).fetchone()
+
+
+def matches_filters(conn, rule, args):
+    if args.kind and rule["kind"] != args.kind:
+        return False
+    if args.severity and rule["severity"].lower() != args.severity.lower():
+        return False
+    if args.technique:
+        prefix = args.technique.upper()
+        ids = techniques_for(conn, rule["id"])
+        if rule["parent_id"]:
+            ids += techniques_for(conn, rule["parent_id"])
+        if not any(item == prefix or item.startswith(prefix + ".") for item in ids):
+            return False
+    if args.data:
+        needle = args.data.lower()
+        sources = data_for(conn, rule["id"]) or data_for(conn, rule["parent_id"] or rule["id"])
+        if not any(needle in source.lower() for source in sources):
+            return False
+    return True
+
+
+def collect_ids(conn, args):
+    ids = []
+    if args.words:
+        query = quote_match(args.words)
+        rows = conn.execute(
+            "SELECT rules.id FROM rules_fts JOIN rules ON rules.rowid = rules_fts.rowid "
+            "WHERE rules_fts MATCH ? ORDER BY rules.id",
+            (query,),
+        )
+        ids = [row["id"] for row in rows]
+    else:
+        ids = [row["id"] for row in conn.execute("SELECT id FROM rules ORDER BY id")]
+    parents = []
+    seen = set()
+    for rule_id in ids:
+        rule = rule_row(conn, rule_id)
+        if rule is None or not matches_filters(conn, rule, args):
+            continue
+        pid = parent_id(rule_id)
+        if pid not in seen:
+            seen.add(pid)
+            parents.append(pid)
+        if len(parents) >= args.limit:
+            break
+    return parents
+
+
+def result_payload(conn, rule_id):
+    rule = rule_row(conn, rule_id)
+    return {
+        "id": rule["id"],
+        "severity": rule["severity"],
+        "techniques": techniques_for(conn, rule_id),
+        "data": data_for(conn, rule_id),
+        "card": rule["card"],
+        "name": rule["name"],
+        "kind": rule["kind"],
+    }
+
+
+def print_results(rows, as_json):
+    if as_json:
+        json.dump(rows, sys.stdout, indent=2)
+        sys.stdout.write("\n")
+        return
+    for row in rows:
+        print("%s  %s  %s  %s  %s" % (
+            row["id"],
+            row["severity"],
+            ",".join(row["techniques"]) or "-",
+            ",".join(row["data"]) or "-",
+            row["card"],
+        ))
+
+
+def cmd_search(args):
+    conn = connect()
+    try:
+        rows = [result_payload(conn, rule_id) for rule_id in collect_ids(conn, args)]
+        print_results(rows, args.json)
+    finally:
+        conn.close()
+
+
+def cmd_show(args):
+    conn = connect()
+    try:
+        rule = rule_row(conn, args.rule_id)
+        if rule is None:
+            sys.stderr.write("unknown rule %s\n" % args.rule_id)
+            return 1
+        payload = dict(rule)
+        payload["techniques"] = techniques_for(conn, rule["id"])
+        payload["data"] = data_for(conn, rule["id"])
+        if args.json:
+            json.dump(payload, sys.stdout, indent=2, default=str)
+            sys.stdout.write("\n")
+        else:
+            print(rule["id"])
+            print(rule["card"])
+            print(rule["severity"])
+            if rule["description"]:
+                print(rule["description"])
+            if rule["goal"]:
+                print(rule["goal"])
+            if rule["response"]:
+                print(rule["response"])
+        return 0
+    finally:
+        conn.close()
+
+
+def cmd_sql(args):
+    sql = args.query.strip()
+    if not sql.lower().startswith(("select", "with")):
+        sys.stderr.write("only SELECT queries are allowed\n")
+        return 1
+    conn = connect()
+    try:
+        rows = [dict(row) for row in conn.execute(sql)]
+        if args.json:
+            json.dump(rows, sys.stdout, indent=2, default=str)
+            sys.stdout.write("\n")
+        else:
+            for row in rows:
+                print("\t".join("" if value is None else str(value) for value in row.values()))
+        return 0
+    finally:
+        conn.close()
+
+
+def main(argv):
+    parser = argparse.ArgumentParser(prog="cortex-rules")
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    search = sub.add_parser("search")
+    search.add_argument("words", nargs="*")
+    search.add_argument("--technique")
+    search.add_argument("--data")
+    search.add_argument("--severity")
+    search.add_argument("--kind")
+    search.add_argument("--limit", type=int, default=20)
+    search.add_argument("--json", action="store_true")
+
+    show = sub.add_parser("show")
+    show.add_argument("rule_id")
+    show.add_argument("--json", action="store_true")
+
+    sql = sub.add_parser("sql")
+    sql.add_argument("query")
+    sql.add_argument("--json", action="store_true")
+
+    args = parser.parse_args(argv)
+    if args.command == "search":
+        cmd_search(args)
+        return 0
+    if args.command == "show":
+        return cmd_show(args)
+    return cmd_sql(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

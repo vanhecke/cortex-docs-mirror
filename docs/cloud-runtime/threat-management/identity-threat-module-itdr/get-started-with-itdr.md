@@ -1,0 +1,121 @@
+# Get started with ITDR
+
+Path: Cortex Cloud Runtime Security > Threat Management > Identity Threat Detection and Response (ITDR) > Get started with ITDR
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-runtime-security/threat-management/identity-threat-module-itdr/get-started-with-itdr
+Products: cortex-cloud-runtime, cortex-cloud
+Summary: Activate ITDR and configure Identity Profiles for Domain Controller protection.
+Identity Threat Detection and Response (ITDR) is an add-on license. You can add it to Cortex XDR Pro, Cortex XSIAM (all tiers, including NG SIEM), Cortex Cloud Runtime Security, and Cortex Data Security. Before you set up ITDR, check which capabilities and identity data sources your license supports.
+
+## ITDR availability by license
+
+> **Note:** ### Prerequisites
+>
+> **Note:** ITDR requires the Analytics engine and Identity Analytics to be enabled. Identity Analytics is enabled automatically when you activate the ITDR add-on. For more information, see [Identity Analytics](../analytics/identity-analytics.md).
+
+### ITDR capabilities
+
+After the ITDR add-on is activated, these capabilities work the same way with every license that supports it.
+
+| Capability | Cortex XDR Pro + ITDR | Cortex XSIAM + ITDR | Cortex Cloud Runtime Security + ITDR |
+| --- | --- | --- | --- |
+| ITDR analytics detectors (compromised accounts, insider threats) | Enabled | Enabled | Enabled |
+| User risk score, User Risk view | Enabled | Enabled | Enabled |
+| User 360 view: SaaS activity, roles, peer groups, and activity hours | Enabled | Enabled | Enabled |
+| Asset roles configuration and the `getrole` XQL stage | Enabled | Enabled | Enabled |
+| Identity profiles: Conditional Access, LDAP Protection, AD-SPM, Weak Password widget and column on identity assets (Cortex XDR agent 9.1 or later, Windows only) | Enabled | Enabled (NG SIEM requires Cortex XDR agents) | Enabled |
+
+> **Note:** The Cortex XSIAM Advanced SOC add-on includes ITDR.
+
+### Identity data sources
+
+What changes between licenses is how you bring identity and SaaS data into your tenant.
+
+| Data source | Cortex XDR Pro + ITDR | Cortex XSIAM + ITDR | Cortex Cloud Runtime Security + ITDR |
+| --- | --- | --- | --- |
+| Cortex XDR agent (endpoint authentication, LDAP events) | Enabled | Enabled | Enabled |
+| Active Directory and Microsoft Entra ID directory data through the Cloud Identity Engine | Enabled | Enabled | Enabled |
+| Identity-provider collectors: Okta, Microsoft Entra ID (Azure AD), PingOne, OneLogin, Google Workspace | Enabled | Enabled | Enabled with Data Collection add-on |
+| SaaS data collectors: Microsoft 365, Salesforce, Workday, ServiceNow, Box, Dropbox | Enabled with the Cortex Cloud Posture Management license | Enabled with licenses that include Cortex Cloud Posture Management | Enabled with Data Collection add-on |
+| HTTP log event collector (custom or unsupported sources) | Enabled | Enabled | Enabled with Data Collection add-on |
+| Broker VM Syslog and Windows Event Collector applets | Enabled | Enabled | Enabled with Data Collection add-on |
+| Marketplace integrations and event collectors, such as GitLab, GitHub, and Duo | Not supported | Enabled | Not supported (you can use the HTTP log event collector) |
+
+> **Warning:** ### Third-party data counts toward your ingestion license
+>
+> **Warning:** Third-party logs from identity providers and SaaS apps count toward your daily GB ingestion license.
+
+### Human identities and SaaS identity inventory
+
+ITDR analyzes identity activity from the sources above. A unified inventory of human identities across your SaaS apps, which correlates accounts, permissions, and posture for each person, requires a Cortex Cloud Posture Management license (SaaS Security Posture). For details, see [Cortex Cloud Identity Security functionality](../../cortex-cloud-identity-security/cortex-cloud-identity-security-functionality.md).
+
+| Goal | Licenses that support it |
+| --- | --- |
+| Detect identity threats on endpoints, Active Directory, and identity providers | Any of the following, each with the ITDR add-on: Cortex XDR Pro, Cortex XSIAM (all tiers), Cortex Cloud Runtime Security |
+| Onboard marketplace sources, such as GitLab | Cortex XSIAM (all tiers) with the ITDR add-on. Cortex XDR Pro doesn't support marketplace integrations. |
+| Build a SaaS human-identity inventory with posture | Cortex Cloud Posture Management or Cortex Cloud Runtime Security |
+
+## Set up ITDR
+
+To deploy and configure the Identity Threat Detection and Response module features, follow the steps below.
+
+1. Activate the ITDR add-on license from **Settings → Cortex Cloud License**. This automatically enables Identity Analytics. To confirm, go to **Settings → Configurations → Analytics**.
+2. Activate and onboard the [Cloud Identity Engine](https://docs.paloaltonetworks.com/identity/activation-and-onboarding/get-started-with-the-cloud-identity-engine).
+3. Set up the dedicated Identity permissions and roles in **Settings → Configurations → Access Management → Roles → Identity Security**. For more information, see RBAC in ITDR.
+4. Set up the [CyberArk ISP integration](https://xsoar.pan.dev/docs/reference/integrations/cyber-ark-isp) which collects the audit events for the analytics detectors.
+5. For identity insights, alerts, policies, or group hierarchies specific to cloud infrastructure platforms such as AWS, GCP, or Azure, onboard these cloud providers in **Settings → Configurations → Data Collection → Data Sources & Integrations**.
+6. [Configure Identity Profiles](#set-up-identity-profiles) to unify AD-SPM, Conditional Access, and LDAP Protection controls in one centralized hub.
+7. Onboard your identity data sources. Use the [Identity data sources](#identity-data-sources) table to choose the right method for your license.
+
+## Set up Identity Profiles
+
+The Identity Profile centralizes identity security policies for Domain Controllers. It supports consistent security controls across your environment. This Windows-only profile must be mapped to policies for Domain Controller endpoints.
+
+> **Note:** ### Note
+>
+> **Note:** Identity Profile requires Cortex XDR 3.5, Cortex XDR 5.1, or Cortex Cloud Runtime 2.1 or later. It also requires Cortex XDR agent 9.1 or later. It is unavailable for Cortex XDR 2.x and Cortex XDR 3.x tenants.
+>
+> **Note:** Conditional Access Policy (CAP) requires agent version 9.3 or later, and takes effect after agent restart.
+>
+> **Note:** Active Directory Security Posture Management (AD-SPM) requires agent version 9.3 or later.
+>
+> **Note:** Policies can contain an Identity Profile in mixed-agent environments. Agents earlier than version 9.1 ignore these settings.
+>
+> **Note:** Identity Profile is available in Windows endpoints.
+
+To customize settings for specific agents, create an Identity Profile and assign it to policy rules for Domain Controller endpoints.
+
+1. Add a profile and define its basic settings.
+   1.  Go to **Inventory** → **Endpoints** → **Policy Management** → **Prevention** → **Profiles**. Select **+ Add Profile**, then select whether to create or import a profile.
+
+       > **Note:**
+> Imported profiles are added. They do not replace existing profiles.
+
+   2. Select the **Windows** platform and **Identity** profile type.
+   3. Click **Next**.
+   4. Enter a unique **Profile Name**. Use only letters, numbers, or spaces. Names must contain 30 characters or fewer.
+   5. Add a **Description** with the profile's purpose or business reason. For example, include a case ID or help desk ticket link.
+2.  Use the toggle to enable or disable **AD-SPM**.\
+    Use **Active Directory Security Posture Management** to monitor Active Directory for risky account configurations, weak or compromised passwords, unused accounts, and excessive privileges.
+
+    When enabled, both **Weak Password** and **AD-SPM** are enabled.
+3.  Use the toggle to enable or disable **Conditional Access**. When enabled, configure these options:
+
+| Item | Options | More details |
+| --- | --- | --- |
+| Silent Logging Mode | `On` `Off` | When set to **On**, you can observe the impact of this profile before enforcing policies. |
+| Service Availability Fail-Mode | `Allow Access` `Block Access` | Defines global system behavior when the entire Conditional Access service is unavailable and rule evaluation is impossible. **Allow Access** minimizes disruption and helps prevent user lockout. **Block Access** maximizes security. |
+| Conditional Access Policy | — | Open the **Identity Access Rules** page to view or change current Conditional Access policies. |
+4.  Configure **LDAP Protection** to analyze and act on suspicious LDAP queries sent to Domain Controllers. This feature detects and blocks Active Directory reconnaissance attacks. Use the toggle to enable or disable it.
+
+    > **Note:**
+> LDAP Protection takes effect after an agent restart.
+
+| Item | Options | More details |
+| --- | --- | --- |
+| Action Mode | Block, Report, Disabled | The Cortex XDR agent performs this action when it detects suspicious Domain Controller queries. |
+| Monitor and Collect Domain Controller LDAP Events | Enabled, Disabled | When enabled, the agent collects LDAP query information and creates events for investigating suspicious queries. |
+5. Click **Create** to save the profile.
+
+### What to do next
+
+Apply the new profile by adding it to a policy rule. You can also define other profiles first. Policy rules let you select the endpoints that receive the policy.

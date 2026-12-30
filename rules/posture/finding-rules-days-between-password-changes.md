@@ -1,0 +1,12 @@
+# Days between password changes
+
+ID: posture/finding-rules-days-between-password-changes
+Severity: High
+Type: Finding
+Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+
+This setting is used to set password expiry. When the password expires, the system will prompt a user to change the password upon the next login. Recommended Value: Should be equal to [ 90 ]
+
+## Response
+
+Remediation Instructions: Log into the application. Navigate to the 'Management' section from the left panel. Click on the 'Organization Settings'. Navigate to the 'Authentication' section. Navigate to the 'Password policy' section. Enter the suggested value for the 'Days between password changes' drop-down.

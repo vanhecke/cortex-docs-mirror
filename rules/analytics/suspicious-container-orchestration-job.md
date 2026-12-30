@@ -1,0 +1,18 @@
+# Suspicious container orchestration job
+
+ID: analytics/suspicious-container-orchestration-job
+Severity: Low
+Type: analytics_bioc
+MITRE: Scheduled Task/Job: Container Orchestration Job (T1053.007)
+Tactics: Execution (TA0002), Persistence (TA0003), Privilege Escalation (TA0004)
+Data sources: XDR Agent
+
+A suspicious orchestration job ran with a rare command line.
+
+## Goal
+
+Adversaries may abuse task scheduling functionality provided by container orchestration tools The adversaries do that to schedule deployment of containers configured to execute malicious code.
+
+## Response
+
+Investigate The process activities and impact on the relevant container.

@@ -1,0 +1,382 @@
+# Roles
+
+Path: Cortex AgentiX APIs > Cortex Platform IAM > Roles
+Source: https://cortex-docs.paloaltonetworks.com/agentix-api/cortex-platform-iam/roles
+Server: https://api-{{fqdn}}
+API version: Cortex AgentiX
+Operations for managing roles including creation, editing, deletion, and listing roles.
+
+## List all roles
+
+```yaml
+paths:
+  "/platform/iam/v1/role":
+    get:
+      tags:
+      - Roles
+      summary: List all roles
+      description: 'This endpoint retrieves a list of roles and returns their attributes. This API does not list permissions for said roles. To receive that information, leverage the existing [Get-Roles](https://app.gitbook.com/s/jP7n9HvCP3W3VmkFvzE2/cortex-agentix/system-management#post-public_api-v1-rbac-get_roles) API. Note: ''role_id'' refers to the immutable role ID, while ''pretty_name'' refers to the display name.'
+      operationId: listRoles
+      responses:
+        '200':
+          description: Successfully retrieved roles
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  metadata:
+                    "$ref": "#/components/schemas/Metadata"
+        '401':
+          "$ref": "#/components/responses/Unauthorized"
+        '403':
+          "$ref": "#/components/responses/UnauthorizedImproperPermissions"
+        '500':
+          "$ref": "#/components/responses/InternalError"
+components:
+  schemas:
+    Metadata:
+      type: object
+      description: Metadata for the response
+  responses:
+    Unauthorized:
+      description: Unauthorized access
+      content:
+        application/json:
+          schema:
+            type: object
+    UnauthorizedImproperPermissions:
+      description: 'Unauthorized access due to lack of sufficient permissions. This includes Instance Administrator privilege escalation errors: non-admin API keys cannot assign, modify, or delete entities that have the Instance Administrator role.'
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              reply:
+                type: object
+                properties:
+                  err_msg:
+                    type: string
+                  err_extra:
+                    type: string
+                  err_code:
+                    type: integer
+                required:
+                - err_msg
+    InternalError:
+      description: Internal server error. A unified status for API communication type errors.
+```
+
+## Create a new role
+
+```yaml
+paths:
+  "/platform/iam/v1/role":
+    post:
+      tags:
+      - Roles
+      summary: Create a new role
+      description: 'To identify all potential permissions that can be entered into the ''component_permissions'' field, please utilize the ''GET /platform/iam/v1/role/permission-config'' endpoint and utilize the ''view_name'' and ''action_name'' properties. Note: if you input an ''action'' permission, then the relevant ''view'' permission will be added for you. There will also be checks done on sub-permissions, ensuring that the main ''action'' permissions are present as well. The available datasets can also be found by utilizing the ''GET /platform/iam/v1/role/permission-config'' endpoint. Any dataset related permissions are not permissible in the ''component_permissions'' field (an error will be thrown). The ''permissions'' field in the entry for ''dataset_permissions'' refers to dataset names for said dataset category.It is important to note that the ''access_all'' field will only grant the role access to all datasets in said category that the API key has access to.'
+      operationId: createRole
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              "$ref": "#/components/schemas/RoleCreateRequest"
+      responses:
+        '201':
+          "$ref": "#/components/responses/RoleCreatedSuccess"
+        '400':
+          "$ref": "#/components/responses/RoleCreatedBadRequest"
+        '401':
+          "$ref": "#/components/responses/Unauthorized"
+        '403':
+          "$ref": "#/components/responses/UnauthorizedImproperPermissions"
+        '500':
+          "$ref": "#/components/responses/InternalError"
+components:
+  schemas:
+    RoleCreateRequest:
+      type: object
+      additionalProperties: false
+      properties:
+        request_data:
+          type: object
+          properties:
+            component_permissions:
+              type: array
+              description: List of component permissions for the role. Possible values can be found by using the permission configs API and referring to the `rbac_permissions` field.
+              minItems: 1
+              items:
+                type: string
+            dataset_permissions:
+              type: array
+              nullable: true
+              description: 'Optional list of dataset permissions. This must be a list of JSONs. The layout for this JSON can be found under the ''DatasetPermission'' schema . Note: possible dataset values can be found by using the permission configs API and referring to the `datasetGroups` field.'
+              items:
+                type: object
+            pretty_name:
+              type: string
+              description: Name of the role
+              minLength: 1
+            description:
+              type: string
+              nullable: true
+              description: Optional description of the role
+          required:
+          - component_permissions
+          - pretty_name
+      required:
+      - request_data
+  responses:
+    RoleCreatedSuccess:
+      description: Role created successfully
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              data:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    description: Success message indicating the role was created
+                required:
+                - message
+            required:
+            - data
+    RoleCreatedBadRequest:
+      description: Bad request for role create call
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              data:
+                type: object
+                properties:
+                  err_msg:
+                    type: string
+                    description: Error message describing the issue
+                  metadata:
+                    type: object
+                    properties:
+                      err_extra:
+                        type: string
+                        description: Additional error details
+                      err_code:
+                        type: integer
+                        description: HTTP error code
+                    required:
+                    - err_extra
+                    - err_code
+                required:
+                - err_msg
+                - metadata
+            required:
+            - data
+    Unauthorized:
+      description: Unauthorized access
+      content:
+        application/json:
+          schema:
+            type: object
+    UnauthorizedImproperPermissions:
+      description: 'Unauthorized access due to lack of sufficient permissions. This includes Instance Administrator privilege escalation errors: non-admin API keys cannot assign, modify, or delete entities that have the Instance Administrator role.'
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              reply:
+                type: object
+                properties:
+                  err_msg:
+                    type: string
+                  err_extra:
+                    type: string
+                  err_code:
+                    type: integer
+                required:
+                - err_msg
+    InternalError:
+      description: Internal server error. A unified status for API communication type errors.
+```
+
+## Delete an existing role
+
+```yaml
+paths:
+  "/platform/iam/v1/role/{role_id}":
+    delete:
+      tags:
+      - Roles
+      summary: Delete an existing role
+      description: Delete an existing Role
+      operationId: deleteRole
+      parameters:
+      - name: role_id
+        in: path
+        description: Full role id of the custom role
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          "$ref": "#/components/responses/RoleDeletedSuccess"
+        '400':
+          "$ref": "#/components/responses/RoleDeletedBadRequest"
+        '401':
+          "$ref": "#/components/responses/Unauthorized"
+        '403':
+          "$ref": "#/components/responses/UnauthorizedImproperPermissions"
+        '500':
+          "$ref": "#/components/responses/InternalError"
+components:
+  responses:
+    RoleDeletedSuccess:
+      description: Role deleted successfully
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              data:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    description: Success message indicating the role was deleted
+                required:
+                - message
+            required:
+            - data
+    RoleDeletedBadRequest:
+      description: Bad request for role delete call
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              data:
+                type: object
+                properties:
+                  err_msg:
+                    type: string
+                    description: Error message describing the issue
+                  metadata:
+                    type: object
+                    properties:
+                      err_extra:
+                        type: string
+                        description: Additional error details
+                      err_code:
+                        type: integer
+                        description: HTTP error code
+                    required:
+                    - err_extra
+                    - err_code
+                required:
+                - err_msg
+                - metadata
+            required:
+            - data
+    Unauthorized:
+      description: Unauthorized access
+      content:
+        application/json:
+          schema:
+            type: object
+    UnauthorizedImproperPermissions:
+      description: 'Unauthorized access due to lack of sufficient permissions. This includes Instance Administrator privilege escalation errors: non-admin API keys cannot assign, modify, or delete entities that have the Instance Administrator role.'
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              reply:
+                type: object
+                properties:
+                  err_msg:
+                    type: string
+                  err_extra:
+                    type: string
+                  err_code:
+                    type: integer
+                required:
+                - err_msg
+    InternalError:
+      description: Internal server error. A unified status for API communication type errors.
+```
+
+## List all permission configs
+
+> Returns the current list of permissions available for the specified tenant. \
+> Each permission includes:\
+> - **name:** Display name of the permission as shown in the UI.  \
+> - **view_name:** Permission key for the "View" option, used in role creation APIs.  \
+> - **action_name:** Permission key for the "View/Edit" option, used in role creation APIs.  \
+> \
+> **Intended use:**  Use this endpoint to identify the correct permission keys corresponding to the display names visible in the UI.  \
+> Note - The response mirrors how permissions are organized and displayed in the UI (by category and subcategory).
+
+```yaml
+paths:
+  "/platform/iam/v1/role/permission-config":
+    get:
+      tags:
+      - Roles
+      summary: List all permission configs
+      description: "Returns the current list of permissions available for the specified tenant. \nEach permission includes:\n- **name:** Display name of the permission as shown in the UI.  \n- **view_name:** Permission key for the \"View\" option, used in role creation APIs.  \n- **action_name:** Permission key for the \"View/Edit\" option, used in role creation APIs.  \n\n**Intended use:**  Use this endpoint to identify the correct permission keys corresponding to the display names visible in the UI.  \nNote - The response mirrors how permissions are organized and displayed in the UI (by category and subcategory)."
+      operationId: listPermissionConfigs
+      responses:
+        '200':
+          description: Successfully retrieved permission configs
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  metadata:
+                    "$ref": "#/components/schemas/Metadata"
+        '401':
+          "$ref": "#/components/responses/Unauthorized"
+        '403':
+          "$ref": "#/components/responses/UnauthorizedImproperPermissions"
+        '500':
+          "$ref": "#/components/responses/InternalError"
+components:
+  schemas:
+    Metadata:
+      type: object
+      description: Metadata for the response
+  responses:
+    Unauthorized:
+      description: Unauthorized access
+      content:
+        application/json:
+          schema:
+            type: object
+    UnauthorizedImproperPermissions:
+      description: 'Unauthorized access due to lack of sufficient permissions. This includes Instance Administrator privilege escalation errors: non-admin API keys cannot assign, modify, or delete entities that have the Instance Administrator role.'
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              reply:
+                type: object
+                properties:
+                  err_msg:
+                    type: string
+                  err_extra:
+                    type: string
+                  err_code:
+                    type: integer
+                required:
+                - err_msg
+    InternalError:
+      description: Internal server error. A unified status for API communication type errors.
+```

@@ -1,0 +1,246 @@
+# System Management
+
+Path: Cortex XDR 6.x APIs > Cortex Platform > System Management
+Source: https://cortex-docs.paloaltonetworks.com/xdr-api/cortex-platform/system-management
+Part: 3 of 3
+## Get User Groups
+
+> Retrieve a list of the current user emails associated with one or more user groups in your environment.\
+> \
+> **Required license:** Cortex XDR.
+
+```yaml
+paths:
+  "/public_api/v1/rbac/get_user_group":
+    post:
+      tags:
+      - System management
+      summary: Get User Groups
+      description: |-
+        Retrieve a list of the current user emails associated with one or more user groups in your environment.
+
+        **Required license:** Cortex XDR.
+      operationId: post-public_api-v1-rbac-get_user_group
+      parameters:
+      - name: Authorization
+        in: header
+        description: "{api_key}"
+        required: true
+        schema:
+          type: string
+      - name: x-xdr-auth-id
+        in: header
+        description: "{api_key_id}"
+        required: true
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                request_data:
+                  type: object
+                  description: A dictionary containing the API request fields.
+                  properties:
+                    group_names:
+                      type: array
+                      description: List of one or more user group names for which you want the associated users.
+                      items:
+                        type: string
+              required:
+              - request_data
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  reply:
+                    type: array
+                    description: JSON object containing the query result.
+                    items:
+                      type: object
+                      properties:
+                        group_name:
+                          type: string
+                          description: Name of the User Group.
+                        description:
+                          type: string
+                          nullable: true
+                          description: Description of the User Group, if available.
+                        pretty_name:
+                          type: string
+                          description: Name of the User Group as it appears in the Management Console.
+                        insert_time:
+                          type: integer
+                          description: Timestamp of when the User Group was created.
+                        update_time:
+                          type: integer
+                          description: Timestamp of when the User Group was last updated.
+                        user_email:
+                          type: array
+                          description: List of email addresses belonging to the users associated with the User Group.
+                          items:
+                            type: string
+                        source:
+                          type: string
+                          description: Type of User Group.
+        '400':
+          description: Bad Request. Got an invalid JSON.
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/reply"
+        '401':
+          description: Unauthorized access. An issue occurred during authentication. This can indicate an incorrect key, id, or other invalid authentication parameters.
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/reply"
+        '402':
+          description: Unauthorized access. User does not have the required license type to run this API.
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/reply"
+        '403':
+          description: Forbidden access. The provided API Key does not have the required RBAC permissions to run this API.
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/reply"
+        '500':
+          description: Internal server error. A unified status for API communication type errors.
+components:
+  schemas:
+    reply:
+      type: object
+      title: reply
+      description: The query result upon error.
+      properties:
+        err_code:
+          type: string
+          description: HTTP response code.
+        err_msg:
+          type: string
+          description: Error message.
+        err_extra:
+          type: string
+          description: Additional information describing the error.
+```
+
+## Set a User Role
+
+> Add or remove one or more users from a role.\
+> \
+> **Required license:** Cortex XDR.
+
+```yaml
+paths:
+  "/public_api/v1/rbac/set_user_role":
+    post:
+      tags:
+      - System management
+      summary: Set a User Role
+      description: |-
+        Add or remove one or more users from a role.
+
+        **Required license:** Cortex XDR.
+      operationId: post-public_api-v1-rbac-set_user_role
+      parameters:
+      - name: Authorization
+        in: header
+        description: "{api_key}"
+        required: true
+        schema:
+          type: string
+      - name: x-xdr-auth-id
+        in: header
+        description: "{api_key_id}"
+        required: true
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                request_data:
+                  type: object
+                  description: A dictionary containing the API request fields.
+                  properties:
+                    user_emails:
+                      type: array
+                      description: List of one or more user emails of users you want to add to or remove from a role.
+                      items:
+                        type: string
+                    role_name:
+                      type: string
+                      description: Name of the role you want to add a user to. Send an empty field to remove the user.
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  reply:
+                    type: object
+                    description: JSON object containing the query result.
+                    properties:
+                      update_count:
+                        type: string
+                        description: Number of updated users.
+        '400':
+          description: Bad Request. Got an invalid JSON.
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/reply"
+        '401':
+          description: Unauthorized access. An issue occurred during authentication. This can indicate an incorrect key, id, or other invalid authentication parameters.
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/reply"
+        '402':
+          description: Unauthorized access. User does not have the required license type to run this API.
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/reply"
+        '403':
+          description: Forbidden access. The provided API Key does not have the required RBAC permissions to run this API.
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/reply"
+        '500':
+          description: Internal Server Error
+          content:
+            application/json:
+              schema:
+                "$ref": "#/components/schemas/reply"
+components:
+  schemas:
+    reply:
+      type: object
+      title: reply
+      description: The query result upon error.
+      properties:
+        err_code:
+          type: string
+          description: HTTP response code.
+        err_msg:
+          type: string
+          description: Error message.
+        err_extra:
+          type: string
+          description: Additional information describing the error.
+```

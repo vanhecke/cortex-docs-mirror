@@ -1,0 +1,11 @@
+# The --cert-file and --key-file arguments are not set appropriately misconfiguration detected in code
+
+ID: appsec/appsec_k8s_116
+Severity: High
+Tags: cortex-cloud, appsec
+
+Configure TLS encryption for the etcd service. etcd is a highly-available key value store used by Kubernetes deployments for persistent storage of all of its REST API objects. These objects are sensitive in nature and should be encrypted in transit.
+
+## Response
+
+Kind: Pod { "apiVersion: v1 kind: Pod metadata: creationTimestamp: null labels: component: kube-apiserver tier: control-plane name: kube-apiserver namespace: kube-system spec: containers: - command: + - kube-apiserver + - --etcd-certfile=/path/to/cert + - --etcd-keyfile=/path/to/key image: gcr.io/google_containers/kube-apiserver-amd64:v1.6.0", }

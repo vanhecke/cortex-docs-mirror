@@ -1,0 +1,12 @@
+# Analyze and resolve cases
+
+Path: Cortex Cloud Runtime Security > Cases and issues > Analyze and resolve cases
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-runtime-security/cases-and-issues/analyze-and-resolve-cases
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-posture-management/cases-and-issues/analyze-and-resolve-cases
+Source: https://cortex-docs.paloaltonetworks.com/cortex-xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/analyze-and-resolve-cases
+Source: https://cortex-docs.paloaltonetworks.com/cortex-agentix/detect-investigate-and-respond-to-threats/investigation-and-response/analyze-and-resolve-cases
+Applies to: Cortex Cloud, Cortex XDR, Cortex AgentiX
+Products: cortex-cloud-runtime, cortex-cloud
+Summary: Learn how to analyze and resolve cases.
+
+The following sections explain how to review, analyze, and resolve cases. You can start reviewing the cases in your environment on the **Cases** page.

@@ -1,0 +1,10 @@
+# Custom outpost troubleshooting
+
+Path: Cortex Cloud Runtime Security > Onboard and Configure > Deployment steps and checklist > Cloud service provider (CSP) onboarding > Outpost onboarding > Working with custom outposts > Custom outpost troubleshooting
+Source: https://cortex-docs.paloaltonetworks.com/cortex-cloud-runtime-security/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-troubleshooting
+Products: cortex-cloud-runtime, cortex-cloud
+Summary: Diagnose and fix custom outpost failures, including custom networking (BYON), your own Azure app registration (BYOA), and Egress routing off, during Terraform plan, Terraform apply, or runtime.
+Canonical: docs/xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-troubleshooting.md
+
+This page matches [the canonical copy](../../../../../../xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/working-with-custom-outposts/custom-outpost-troubleshooting.md).
+
