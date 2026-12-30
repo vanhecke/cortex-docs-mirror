@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-10",
+  "source": "content",
+  "sha": "1336d17f6e027690e91a25911ad139aa8ebe1ac1",
+  "headline": "Cognyte Luminar V3 feeds added, Azure SQL Management commands migrated, GitHub Maltrail Feed deprecated",
+  "summary_md": "- **Cognyte Luminar V3 Feeds** arrived as a new integration — 4,939 added lines, the largest pack change of the day.\n- **Azure** took 2,162 insertions migrating the Azure SQL Management commands.\n- **ThreatMon Threat Feed (Community) 1.1.0** was rewritten to fetch every IOC from the TAXII 2.1 server (1,538 insertions, 520 deletions).\n- **Anomali ThreatStream Feed** switched its threat intel push to streaming; **Microsoft Teams** gained chat mentions; **Duo Admin** added `username_list` and `user_id_list` filters.\n- The **GitHub Maltrail Feed** integration was deprecated.\n- 114 of the day's 128 packs moved by one of three tiny uniform shapes (9/2, 14/3, 10/3) — a bulk bump, not per-pack change.",
+  "highlights": [
+    {
+      "title": "Cognyte Luminar V3 Feeds is a new integration",
+      "detail": "4,939 insertions against 3 deletions — a brand new feed pack rather than a revision of an existing one.",
+      "paths": ["Packs/FeedCognyteLuminar"]
+    },
+    {
+      "title": "Azure SQL Management commands were migrated",
+      "detail": "The Azure pack took 2,162 insertions and only 4 deletions, consolidating those commands rather than replacing them.",
+      "paths": ["Packs/Azure"]
+    },
+    {
+      "title": "ThreatMon Threat Feed (Community) 1.1.0 now fetches every IOC from the TAXII 2.1 server",
+      "detail": "1,538 insertions and 520 deletions, the day's only large rewrite as opposed to addition.",
+      "paths": ["Packs/ThreatMonThreatFeed"]
+    },
+    {
+      "title": "The GitHub Maltrail Feed integration was deprecated",
+      "detail": "Deprecation commit CIAC-18445 landed on this day; the pack's own files move in the following day's snapshot.",
+      "paths": []
+    },
+    {
+      "title": "Anomali ThreatStream Feed pushes threat intel by streaming",
+      "detail": "724 insertions and 80 deletions reworking how the feed delivers indicators.",
+      "paths": ["Packs/AnomaliThreatStreamFeed"]
+    },
+    {
+      "title": "Rasterize fixed Chrome's slow start on script workers",
+      "detail": "152 insertions, 2 deletions — a performance fix in the shared rasterize pack many playbooks depend on.",
+      "paths": ["Packs/rasterize"]
+    }
+  ],
+  "items": {
+    "Packs/FeedCognyteLuminar": "New Cognyte Luminar V3 Feeds integration — 4,939 insertions, 3 deletions.",
+    "Packs/Azure": "Azure SQL Management commands migrated in (2,162 insertions, 4 deletions).",
+    "Packs/ThreatMonThreatFeed": "Version 1.1.0 fetches every IOC from the TAXII 2.1 server (1,538/520).",
+    "Packs/AnomaliThreatStreamFeed": "Threat intel feed push reworked to stream (724 insertions, 80 deletions).",
+    "Packs/MicrosoftTeams": "Chat mentions added — 346 insertions, 24 deletions.",
+    "Packs/DuoAdminApi": "duoadmin-get-users gained username_list and user_id_list filters (305/11).",
+    "Packs/rasterize": "Fixes Chrome slow start on script workers (152 insertions, 2 deletions).",
+    "Packs/ThreatMon": "15 insertions and 6 deletions alongside the feed pack's 1.1.0 release.",
+    "Packs/GoogleChronicleBackstory": "24 insertions, 5 deletions.",
+    "Packs/Core": "19 insertions, 4 deletions.",
+    "Packs/PcapAnalysis": "19 insertions, 4 deletions.",
+    "Packs/Zoom": "17 insertions, 3 deletions."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
