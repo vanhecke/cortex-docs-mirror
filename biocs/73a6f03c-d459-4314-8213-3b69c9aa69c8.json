@@ -1,0 +1,162 @@
+{
+  "BIOC_CATEGORY": "CREDENTIAL_ACCESS",
+  "GLOBAL_RULE_ID": "73a6f03c-d459-4314-8213-3b69c9aa69c8",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0006 - Credential Access"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1003 - OS Credential Dumping"
+  ],
+  "RULE_COMMENT": "Attackers may attempt to dump ntds.dit, which stores all Active Directory account information, to later extract passwords and hashes from it.",
+  "RULE_ID": 149,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "File",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "all",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "file name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "ntds.dit",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "ntdsutil.exe",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Ntdsutil.exe accessing ntds.dit file",
+  "RULE_SEVERITY": "SEV_040_HIGH",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "FILE_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "1",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "2",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "3",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "5",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "6",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_file_name",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "ntds.dit",
+              "isExtended": false
+            },
+            {
+              "EXTRA_FIELDS": [
+                "causality_actor_process_image_name"
+              ],
+              "SEARCH_FIELD": "actor_process_image_name",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "ntdsutil.exe",
+              "isExtended": false,
+              "node": "xdr_actor"
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "FILE_EVENT",
+    "runOnCGO": false
+  }
+}

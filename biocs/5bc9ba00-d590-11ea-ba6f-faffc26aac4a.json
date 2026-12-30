@@ -1,0 +1,138 @@
+{
+  "BIOC_CATEGORY": "EVASION",
+  "GLOBAL_RULE_ID": "5bc9ba00-d590-11ea-ba6f-faffc26aac4a",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0005 - Stealth"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1127 - Trusted Developer Utilities Proxy Execution"
+  ],
+  "RULE_COMMENT": "Cmd.exe created an executable file in the Microsoft .NET directory. This behavior is exhibited in the PowerLessShell tool to disguise MSBuild.exe.",
+  "RULE_ID": 151,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "File",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "file path",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*windows\\microsoft.net*.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "action",
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "create",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "cmd.exe",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Suspicious executable created in a .NET directory",
+  "RULE_SEVERITY": "SEV_040_HIGH",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "FILE_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "SEARCH_FIELD": "event_sub_type",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "1",
+              "isExtended": false
+            },
+            {
+              "EXTRA_FIELDS": [
+                "causality_actor_process_image_name",
+                "os_actor_process_image_name"
+              ],
+              "SEARCH_FIELD": "actor_process_image_name",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "cmd.exe",
+              "isExtended": false,
+              "node": "xdr_actor"
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_file_path",
+              "SEARCH_TYPE": "WILDCARD",
+              "SEARCH_VALUE": "*windows\\microsoft.net*.exe",
+              "isExtended": false,
+              "node": "attributes"
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "FILE_EVENT",
+    "is_bql": false,
+    "query_text": null,
+    "runOnCGO": false
+  }
+}

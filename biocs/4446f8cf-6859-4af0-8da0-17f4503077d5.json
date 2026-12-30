@@ -1,0 +1,229 @@
+{
+  "BIOC_CATEGORY": "EVASION",
+  "GLOBAL_RULE_ID": "4446f8cf-6859-4af0-8da0-17f4503077d5",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0005 - Stealth"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1055 - Process Injection"
+  ],
+  "RULE_COMMENT": "An attacker may be trying to use a known tracing tool to gather information from other processes.",
+  "RULE_ID": 183,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "strace",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "xtrace",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "dtrace",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "ltrace",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "ftrace",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "truss",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "sysdig",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "systemtap",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1770828366623,
+  "RULE_NAME": "Usage of tracing tool",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "strace",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "xtrace",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "dtrace",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "ltrace",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "ftrace",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "truss",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "sysdig",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "systemtap",
+                  "isExtended": false
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "runOnCGO": true
+  }
+}

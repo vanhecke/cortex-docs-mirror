@@ -1,0 +1,598 @@
+{
+  "BIOC_CATEGORY": "EXFILTRATION",
+  "GLOBAL_RULE_ID": "5e1b87b5-e0db-4ff9-9901-ed73a5190322",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0010 - Exfiltration"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1048 - Exfiltration Over Alternative Protocol"
+  ],
+  "RULE_COMMENT": "Wget is a command-line utility used to transfer data. Attackers may use wget to exfiltrate data outside your organization.",
+  "RULE_ID": 348,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Network",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "action",
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "outgoing",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "failed",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "COMPLEX",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "remote ip",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "10.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.16.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.17.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.18.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.19.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.20.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.21.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.22.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.23.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.24.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.25.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.26.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.27.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.28.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.29.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.30.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "172.31.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "192.168.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "127.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "169.254.*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "INTNC",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "remote port",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "53",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "0",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "wget",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Wget connection to an external network",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "NETWORK_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"NETWORK_DIRECTION\", \"COLLECTION_VALUE\": \"OUTGOING\"}",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"NETWORK_DIRECTION\", \"COLLECTION_VALUE\": \"FAILED\"}",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "AND": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "10.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.16.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.17.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.18.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.19.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.20.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.21.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.22.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.23.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.24.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.25.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.26.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.27.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.28.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.29.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.30.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "172.31.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "192.168.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "127.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_ip",
+                  "SEARCH_TYPE": "NIP_MATCH",
+                  "SEARCH_VALUE": "169.254.*",
+                  "isExtended": false,
+                  "node": "attributes"
+                }
+              ]
+            },
+            {
+              "AND": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_port",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "53",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_remote_port",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "0",
+                  "isExtended": false,
+                  "node": "attributes"
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "actor_process_image_name",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "wget",
+              "isExtended": false,
+              "node": "xdr_actor"
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "NETWORK_EVENT",
+    "is_bql": false,
+    "query_text": null,
+    "runOnCGO": false
+  }
+}

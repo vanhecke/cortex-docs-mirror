@@ -1,0 +1,391 @@
+{
+  "BIOC_CATEGORY": "EXFILTRATION",
+  "GLOBAL_RULE_ID": "dd5d1886-f14a-4581-a894-a583b1bde38f",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0010 - Exfiltration"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1048 - Exfiltration Over Alternative Protocol"
+  ],
+  "RULE_COMMENT": "Seeing FTP/SSH related software accessing office files could be an indication of data exfiltration.",
+  "RULE_ID": 122,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "File",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "file name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*.docx",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*.doc",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*.xlsx",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*.xls",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*.ppt",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*.pptx",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "action",
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "read",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "ftp.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "putty.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "winscp.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "plink.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "bash.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "scp.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "pscp.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "psftp.exe",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "FTP/SSH client reads office files",
+  "RULE_SEVERITY": "SEV_020_LOW",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "FILE_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "SEARCH_FIELD": "event_sub_type",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "2",
+              "isExtended": false
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_name",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*.docx",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_name",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*.doc",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_name",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*.xlsx",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_name",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*.xls",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_name",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*.ppt",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_name",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*.pptx",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "ftp.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "putty.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "winscp.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "plink.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "bash.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "scp.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "pscp.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "psftp.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "FILE_EVENT",
+    "runOnCGO": false
+  }
+}

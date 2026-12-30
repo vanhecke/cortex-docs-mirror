@@ -1,0 +1,721 @@
+{
+  "BIOC_CATEGORY": "EVASION",
+  "GLOBAL_RULE_ID": "61079392-db2f-4b7a-b7f8-b87562137f73",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0005 - Stealth"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1497 - Virtualization/Sandbox Evasion"
+  ],
+  "RULE_COMMENT": "Pinging a known external IP address is often used by malware to check internet connectivity.",
+  "RULE_ID": 354,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "ping.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "ping",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*8.8.8.8*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*8.8.4.4*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*9.9.9.9*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*149.112.112.112*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*208.67.222.222*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*208.67.220.220*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*1.1.1.1*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*1.0.0.1*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*185.228.168.9*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*185.228.169.9*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*64.6.64.6*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*64.6.65.6*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*198.101.242.72*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*23.253.163.53*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*176.103.130.130*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*176.103.130.131*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "cgo name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "cmd.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "thorium.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "4nt.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "cgo signature",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "Signed",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "Unsigned",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "N/A",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "Invalid Signature",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "Weak Hash",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "cgo signer",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "BeyondTrust Software Inc",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "HP Inc.",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Host",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "host os",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "windows",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Ping to a known external IP address",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "ping.exe",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "ping",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*8.8.8.8*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*8.8.4.4*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*9.9.9.9*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*149.112.112.112*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*208.67.222.222*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*208.67.220.220*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*1.1.1.1*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*1.0.0.1*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*185.228.168.9*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*185.228.169.9*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*64.6.64.6*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*64.6.65.6*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*198.101.242.72*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*23.253.163.53*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*176.103.130.130*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*176.103.130.131*",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "AND": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "cmd.exe",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "thorium.exe",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "4nt.exe",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                }
+              ]
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_signature_status",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_SIGNED\"}",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_signature_status",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_UNSIGNED\"}",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_signature_status",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_UNAVAILABLE\"}",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_signature_status",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_INVALID\"}",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_signature_status",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_WEAK_HASH\"}",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                }
+              ]
+            },
+            {
+              "AND": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_signature_vendor",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "BeyondTrust Software Inc",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "causality_actor_process_signature_vendor",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "HP Inc.",
+                  "isExtended": true,
+                  "node": "xdr_causality_actor"
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "agent_os_type",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": 1,
+              "isExtended": false
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "runOnCGO": false
+  }
+}

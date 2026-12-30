@@ -1,0 +1,164 @@
+{
+  "BIOC_CATEGORY": "DISCOVERY",
+  "GLOBAL_RULE_ID": "9a5b28a6-0a67-4386-9707-e7e4f1791c8a",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0007 - Discovery",
+    "TA0006 - Credential Access"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1046 - Network Service Discovery",
+    "T1110 - Brute Force"
+  ],
+  "RULE_COMMENT": "The Fsociety tool pack is an array of tools for information gathering, password attacks, exploitation, and more.",
+  "RULE_ID": 116,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*fsociety.py*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "fsociety",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Host",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "host os",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "linux",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Execution of Fsociety tool pack",
+  "RULE_SEVERITY": "SEV_030_MEDIUM",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "fsociety",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*fsociety.py*",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "agent_os_type",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": 4,
+              "isExtended": false,
+              "node": "xdr_agent"
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "runOnCGO": true
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "BIOC_CATEGORY": "EVASION",
+  "GLOBAL_RULE_ID": "d445a34f-07c3-11eb-82a7-faffc26aac4a",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0112 - Defense Impairment"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1685 - Disable or Modify Tools",
+    "T1686 - Disable or Modify System Firewall"
+  ],
+  "RULE_COMMENT": "An attacker may modify a firewall via command line to bypass network controls.",
+  "RULE_ID": 242,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "socketfilterfw",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "launchctl",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "kextunload",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*unblockapp*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*--setglobalstate off*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*unload*com.apple.alf.useragent.plist*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*com.apple.nke.applicationfirewall*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Host",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "host os",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "macos",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "MacOS firewall manipulation",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "socketfilterfw",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "launchctl",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "kextunload",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "agent_os_type",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": 2,
+              "isExtended": false,
+              "node": "xdr_agent"
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*unblockapp*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*--setglobalstate off*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*unload*com.apple.alf.useragent.plist*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*com.apple.nke.applicationfirewall*",
+                  "isExtended": false
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "is_bql": false,
+    "query_text": null,
+    "runOnCGO": true
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "BIOC_CATEGORY": "PERSISTENCE",
+  "GLOBAL_RULE_ID": "3be30b63-d245-4ef7-b806-16f42247af50",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": true,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0003 - Persistence"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1505.003 - Server Software Component: Web Shell"
+  ],
+  "RULE_COMMENT": "Possible command execution via a web shell for reconnaissance.",
+  "RULE_ID": 57,
+  "RULE_INDICATOR_TEXT": "dataset = xdr_data | filter event_type = PROCESS and actor_process_image_name IN (\"w3wp.exe\", \"httpd.exe\", \"php-cgi.exe\", \"nginx.exe\", \"tomcat.exe\") \r\nand (action_process_image_command_line CONTAINS \"nslookup\" or action_process_image_command_line CONTAINS \"whoami\" or action_process_image_command_line CONTAINS \" hostname\" or\r\naction_process_image_command_line CONTAINS \" arp \" or action_process_image_command_line CONTAINS \" net \" or action_process_image_command_line CONTAINS \"qwinsta\" or action_process_image_command_line CONTAINS \"netstat\" or\r\naction_process_image_command_line CONTAINS \"quser\" or action_process_image_command_line CONTAINS \" powershell\" or action_process_image_command_line CONTAINS \"tasklist\" or action_process_image_command_line CONTAINS \"ipconfig\" or\r\naction_process_image_command_line CONTAINS \"ping\" or action_process_image_command_line CONTAINS \"certutil\" or action_process_image_command_line CONTAINS \"rundll32\" or action_process_image_command_line CONTAINS \"vssadmin\" \r\nor action_process_image_command_line CONTAINS \"tracert\" or action_process_image_command_line CONTAINS \"systeminfo\" or action_process_image_command_line CONTAINS \"netsh\")\r\n",
+  "RULE_MODIFY_TIME": 1771323920952,
+  "RULE_NAME": "Possible web shell command execution",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": "{\"stages\":[{\"FILTER\":{\"filter\":{\"AND\":[{\"AND\":[{\"LEFT\":\"$event_type\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"$PROCESS\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"OR\":[{\"LEFT\":\"$actor_process_image_name\",\"OPERATOR\":\"IN\",\"RIGHT\":[\"w3wp.exe\",\"httpd.exe\",\"php-cgi.exe\",\"nginx.exe\",\"tomcat.exe\"],\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}]},{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"nslookup\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"whoami\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\" hostname\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\" arp \",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\" net \",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"qwinsta\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"netstat\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"quser\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\" powershell\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"tasklist\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"ipconfig\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"ping\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"certutil\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"rundll32\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"vssadmin\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"tracert\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"systeminfo\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"netsh\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}]}}}],\"original_query\":null,\"tables\":[\"xdr_data\"]}",
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "AND": [
+                {
+                  "OR": [
+                    {
+                      "SEARCH_FIELD": "actor_process_image_name",
+                      "SEARCH_TYPE": "IN",
+                      "SEARCH_VALUE": [
+                        "w3wp.exe",
+                        "httpd.exe",
+                        "php-cgi.exe",
+                        "nginx.exe",
+                        "tomcat.exe"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "OR": [
+                {
+                  "OR": [
+                    {
+                      "OR": [
+                        {
+                          "OR": [
+                            {
+                              "OR": [
+                                {
+                                  "OR": [
+                                    {
+                                      "OR": [
+                                        {
+                                          "OR": [
+                                            {
+                                              "OR": [
+                                                {
+                                                  "OR": [
+                                                    {
+                                                      "OR": [
+                                                        {
+                                                          "OR": [
+                                                            {
+                                                              "OR": [
+                                                                {
+                                                                  "OR": [
+                                                                    {
+                                                                      "OR": [
+                                                                        {
+                                                                          "OR": [
+                                                                            {
+                                                                              "OR": [
+                                                                                {
+                                                                                  "SEARCH_FIELD": "action_process_image_command_line",
+                                                                                  "SEARCH_TYPE": "CONTAINS",
+                                                                                  "SEARCH_VALUE": "nslookup"
+                                                                                },
+                                                                                {
+                                                                                  "SEARCH_FIELD": "action_process_image_command_line",
+                                                                                  "SEARCH_TYPE": "CONTAINS",
+                                                                                  "SEARCH_VALUE": "whoami"
+                                                                                }
+                                                                              ]
+                                                                            },
+                                                                            {
+                                                                              "SEARCH_FIELD": "action_process_image_command_line",
+                                                                              "SEARCH_TYPE": "CONTAINS",
+                                                                              "SEARCH_VALUE": " hostname"
+                                                                            }
+                                                                          ]
+                                                                        },
+                                                                        {
+                                                                          "SEARCH_FIELD": "action_process_image_command_line",
+                                                                          "SEARCH_TYPE": "CONTAINS",
+                                                                          "SEARCH_VALUE": " arp "
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "SEARCH_FIELD": "action_process_image_command_line",
+                                                                      "SEARCH_TYPE": "CONTAINS",
+                                                                      "SEARCH_VALUE": " net "
+                                                                    }
+                                                                  ]
+                                                                },
+                                                                {
+                                                                  "SEARCH_FIELD": "action_process_image_command_line",
+                                                                  "SEARCH_TYPE": "CONTAINS",
+                                                                  "SEARCH_VALUE": "qwinsta"
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "SEARCH_FIELD": "action_process_image_command_line",
+                                                              "SEARCH_TYPE": "CONTAINS",
+                                                              "SEARCH_VALUE": "netstat"
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "SEARCH_FIELD": "action_process_image_command_line",
+                                                          "SEARCH_TYPE": "CONTAINS",
+                                                          "SEARCH_VALUE": "quser"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "SEARCH_FIELD": "action_process_image_command_line",
+                                                      "SEARCH_TYPE": "CONTAINS",
+                                                      "SEARCH_VALUE": " powershell"
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "SEARCH_FIELD": "action_process_image_command_line",
+                                                  "SEARCH_TYPE": "CONTAINS",
+                                                  "SEARCH_VALUE": "tasklist"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "SEARCH_FIELD": "action_process_image_command_line",
+                                              "SEARCH_TYPE": "CONTAINS",
+                                              "SEARCH_VALUE": "ipconfig"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "SEARCH_FIELD": "action_process_image_command_line",
+                                          "SEARCH_TYPE": "CONTAINS",
+                                          "SEARCH_VALUE": "ping"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "SEARCH_FIELD": "action_process_image_command_line",
+                                      "SEARCH_TYPE": "CONTAINS",
+                                      "SEARCH_VALUE": "certutil"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "SEARCH_FIELD": "action_process_image_command_line",
+                                  "SEARCH_TYPE": "CONTAINS",
+                                  "SEARCH_VALUE": "rundll32"
+                                }
+                              ]
+                            },
+                            {
+                              "SEARCH_FIELD": "action_process_image_command_line",
+                              "SEARCH_TYPE": "CONTAINS",
+                              "SEARCH_VALUE": "vssadmin"
+                            }
+                          ]
+                        },
+                        {
+                          "SEARCH_FIELD": "action_process_image_command_line",
+                          "SEARCH_TYPE": "CONTAINS",
+                          "SEARCH_VALUE": "tracert"
+                        }
+                      ]
+                    },
+                    {
+                      "SEARCH_FIELD": "action_process_image_command_line",
+                      "SEARCH_TYPE": "CONTAINS",
+                      "SEARCH_VALUE": "systeminfo"
+                    }
+                  ]
+                },
+                {
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "CONTAINS",
+                  "SEARCH_VALUE": "netsh"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT"
+  }
+}

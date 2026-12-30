@@ -1,0 +1,138 @@
+{
+  "BIOC_CATEGORY": "EXFILTRATION",
+  "GLOBAL_RULE_ID": "03347621-15db-11ea-8454-88e9fe502c1f",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0011 - Command and Control"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1071 - Application Layer Protocol"
+  ],
+  "RULE_COMMENT": "DNS resolution to the Palo Alto Networks sinkhole.",
+  "RULE_ID": 296,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Network",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "action",
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "incoming",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "outgoing",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "failed",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "COMPLEX",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "remote ip",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "198.135.184.22",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1776004578472,
+  "RULE_NAME": "DNS resolution to the Palo Alto Networks sinkhole",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "NETWORK_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"NETWORK_DIRECTION\", \"COLLECTION_VALUE\": \"INCOMING\"}",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"NETWORK_DIRECTION\", \"COLLECTION_VALUE\": \"OUTGOING\"}",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"NETWORK_DIRECTION\", \"COLLECTION_VALUE\": \"FAILED\"}",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_remote_ip",
+              "SEARCH_TYPE": "IP_MATCH",
+              "SEARCH_VALUE": "198.135.184.22",
+              "isExtended": false
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "NETWORK_EVENT",
+    "runOnCGO": true
+  }
+}

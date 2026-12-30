@@ -1,0 +1,323 @@
+{
+  "BIOC_CATEGORY": "CREDENTIAL_ACCESS",
+  "GLOBAL_RULE_ID": "4f7818dc-5c6b-49db-a716-a2dd0094a424",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0006 - Credential Access"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1555.004 - Credentials from Password Stores: Windows Credential Manager"
+  ],
+  "RULE_COMMENT": "The credential manager stores credentials for logging in to websites, applications and devices in encrypted Windows Vault Credential Files which can be accessed and decrypted by an attacker.",
+  "RULE_ID": 117,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "File",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "all",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "file path",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*.vcrd",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*policy.vpol",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiator signature",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "Unsigned",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "cgo signature",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "Unsigned",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_os_actor",
+      "pretty_name": "os parent signature",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_os_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_os_actor",
+      "pretty_name": "Unsigned",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Host",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "host os",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "linux",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "host os",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "windows",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Unsigned process accessed a credential locker file",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "FILE_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "1",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "2",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "3",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "5",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "6",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_path",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*.vcrd",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_path",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*policy.vpol",
+                  "isExtended": false,
+                  "node": "attributes"
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "agent_os_type",
+              "SEARCH_TYPE": "NEQ",
+              "SEARCH_VALUE": 4,
+              "isExtended": false,
+              "node": "xdr_agent"
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_signature_status",
+                    "os_actor_process_signature_status"
+                  ],
+                  "SEARCH_FIELD": "actor_process_signature_status",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_UNSIGNED\"}",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_signature_status",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_UNSIGNED\"}",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "os_actor_process_signature_status",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_UNSIGNED\"}",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "agent_os_type",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": 1,
+              "isExtended": false,
+              "node": "xdr_agent"
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "FILE_EVENT",
+    "runOnCGO": true
+  }
+}

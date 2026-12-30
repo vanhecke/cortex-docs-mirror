@@ -1,0 +1,225 @@
+{
+  "BIOC_CATEGORY": "EVASION",
+  "GLOBAL_RULE_ID": "450e1ab2-22f5-4efd-beb9-ddd81823a5b9",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0011 - Command and Control"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1090.003 - Proxy: Multi-hop Proxy"
+  ],
+  "RULE_COMMENT": "Unlikely behavior in standard systems.",
+  "RULE_ID": 39,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Network",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "action",
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "incoming",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "outgoing",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "failed",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "socat.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "nc.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "cryptcat.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiator cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "*onion*",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Socat/Netcat connects to TOR domain",
+  "RULE_SEVERITY": "SEV_030_MEDIUM",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "NETWORK_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"NETWORK_DIRECTION\", \"COLLECTION_VALUE\": \"INCOMING\"}",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"NETWORK_DIRECTION\", \"COLLECTION_VALUE\": \"OUTGOING\"}",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "COMPLEX_EQ",
+                  "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"NETWORK_DIRECTION\", \"COLLECTION_VALUE\": \"FAILED\"}",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [
+                "causality_actor_process_command_line"
+              ],
+              "SEARCH_FIELD": "actor_process_command_line",
+              "SEARCH_TYPE": "WILDCARD",
+              "SEARCH_VALUE": "*onion*",
+              "isExtended": false,
+              "node": "xdr_actor"
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "socat.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "nc.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "cryptcat.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "NETWORK_EVENT",
+    "runOnCGO": false
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "BIOC_CATEGORY": "LATERAL_MOVEMENT",
+  "GLOBAL_RULE_ID": "7cdcafb1-cc36-4608-87da-eaed966d3c7e",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0112 - Defense Impairment"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1685 - Disable or Modify Tools"
+  ],
+  "RULE_COMMENT": "AMSI (Antimalware Scan Interface) provides enhanced malware protection on Windows 10 machines. Attackers may try to bypass this mechanism and run malicious code.",
+  "RULE_ID": 342,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*system.management.automation.amsiutils*amsiinitfailed*",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1770828397992,
+  "RULE_NAME": "AMSI Bypass",
+  "RULE_SEVERITY": "SEV_030_MEDIUM",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_process_image_command_line",
+              "SEARCH_TYPE": "WILDCARD",
+              "SEARCH_VALUE": "*system.management.automation.amsiutils*amsiinitfailed*",
+              "isExtended": false
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "runOnCGO": true
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "BIOC_CATEGORY": "EXFILTRATION",
+  "GLOBAL_RULE_ID": "d793d95c-0236-11eb-9597-faffc26aac4a",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0011 - Command and Control"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1572 - Protocol Tunneling"
+  ],
+  "RULE_COMMENT": "PuTTY link (Plink) / SSH can be used to create encrypted tunnels to communicate back to an attacker's C2 server.",
+  "RULE_ID": 179,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=~",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "\\s+-R\\s+((\\d{1,3}\\.){3}\\d{1,3}:)?(\\d+:)?(localhost|127\\.0\\.0\\.1):(3389|445|135|139|389|636)",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Plink/SSH reverse tunnel",
+  "RULE_SEVERITY": "SEV_020_LOW",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_process_image_command_line",
+              "SEARCH_TYPE": "REGEX",
+              "SEARCH_VALUE": "\\s+-R\\s+((\\d{1,3}\\.){3}\\d{1,3}:)?(\\d+:)?(localhost|127\\.0\\.0\\.1):(3389|445|135|139|389|636)",
+              "isExtended": false,
+              "node": "attributes"
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "is_bql": false,
+    "query_text": null,
+    "runOnCGO": true
+  }
+}

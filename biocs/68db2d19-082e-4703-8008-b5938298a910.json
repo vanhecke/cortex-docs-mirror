@@ -1,0 +1,261 @@
+{
+  "BIOC_CATEGORY": "EXECUTION",
+  "GLOBAL_RULE_ID": "68db2d19-082e-4703-8008-b5938298a910",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0005 - Stealth"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1218.011 - System Binary Proxy Execution: Rundll32",
+    "T1218.002 - System Binary Proxy Execution: Control Panel"
+  ],
+  "RULE_COMMENT": "This execution mechanism is known to be used by malware to load malicious DLLs.",
+  "RULE_ID": 327,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*Shell32.dll*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "rundll32.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "process execution signature",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "Signed",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "process execution signer",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "Microsoft Corporation",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_os_actor",
+      "pretty_name": "os parent name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_os_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_os_actor",
+      "pretty_name": "control.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Host",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "host os",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "linux",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Suspicious DLL load using Control.exe",
+  "RULE_SEVERITY": "SEV_030_MEDIUM",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_process_image_name",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "rundll32.exe",
+              "isExtended": false,
+              "node": "attributes"
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_process_image_command_line",
+              "SEARCH_TYPE": "WILDCARD_NOT",
+              "SEARCH_VALUE": "*Shell32.dll*",
+              "isExtended": false,
+              "node": "attributes"
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "os_actor_process_image_name",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "control.exe",
+              "isExtended": true,
+              "node": "xdr_os_actor"
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "agent_os_type",
+              "SEARCH_TYPE": "NEQ",
+              "SEARCH_VALUE": 4,
+              "isExtended": false,
+              "node": "xdr_agent"
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_process_signature_status",
+              "SEARCH_TYPE": "COMPLEX_EQ",
+              "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_SIGNED\"}",
+              "isExtended": false
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_process_signature_vendor",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "Microsoft Corporation",
+              "isExtended": false
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "is_bql": false,
+    "query_text": null,
+    "runOnCGO": false
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "BIOC_CATEGORY": "PERSISTENCE",
+  "GLOBAL_RULE_ID": "4cc829d5-6fba-4167-8c4c-25e538bcd993",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0003 - Persistence"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1505.003 - Server Software Component: Web Shell"
+  ],
+  "RULE_COMMENT": "A web-app script file was installed on a web server. This can indicate an installation of web shell.",
+  "RULE_ID": 152,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "File",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "action",
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "create",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "write",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "file path",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "/var/www/html/*.php",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "/var/www/html/*.asp",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "/var/www/html/*.aspx",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "/var/www/html/*.cfm",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "/var/www/html/*.jsp",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "/var/www/html/*.pl",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Potential web shell installation",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "FILE_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "1",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "6",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_path",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "/var/www/html/*.php",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_path",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "/var/www/html/*.asp",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_path",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "/var/www/html/*.aspx",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_path",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "/var/www/html/*.cfm",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_path",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "/var/www/html/*.jsp",
+                  "isExtended": false,
+                  "node": "attributes"
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_file_path",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "/var/www/html/*.pl",
+                  "isExtended": false,
+                  "node": "attributes"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "FILE_EVENT",
+    "runOnCGO": true
+  }
+}

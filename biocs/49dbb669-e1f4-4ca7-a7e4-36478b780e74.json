@@ -1,0 +1,581 @@
+{
+  "BIOC_CATEGORY": "PERSISTENCE",
+  "GLOBAL_RULE_ID": "49dbb669-e1f4-4ca7-a7e4-36478b780e74",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0003 - Persistence"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1547.006 - Boot or Logon Autostart Execution: Kernel Modules and Extensions"
+  ],
+  "RULE_COMMENT": "The insmod/depmod command loads a kernel module; attackers may use kernel modules as rootkits.",
+  "RULE_ID": 61,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*ksplice*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "insmod",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "ds_am",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "ds_agent",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "ds_agent.init",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "savd*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "gpfsrunlevel",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "runmmfs",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "cgo name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "ds_am",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "ds_agent",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "ds_agent.init",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "cgo name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "savd*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "gpfsrunlevel",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "runmmfs",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiator cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "*sophos-av*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "*McAfee*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "*cisco*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "cgo cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "*sophos-av*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "*McAfee*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "*cisco*",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Kernel modules loaded via command-line tool",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_process_image_name",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "insmod",
+              "isExtended": false,
+              "node": "attributes"
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_process_image_command_line",
+              "SEARCH_TYPE": "WILDCARD_NOT",
+              "SEARCH_VALUE": "*ksplice*",
+              "isExtended": false
+            },
+            {
+              "AND": [
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "ds_am",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "ds_agent",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "ds_agent.init",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "WILDCARD_NOT",
+                  "SEARCH_VALUE": "savd*",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "gpfsrunlevel",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "runmmfs",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "ds_am",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "ds_agent",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "ds_agent.init",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "WILDCARD_NOT",
+                  "SEARCH_VALUE": "savd*",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "gpfsrunlevel",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "runmmfs",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                }
+              ]
+            },
+            {
+              "AND": [
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_command_line"
+                  ],
+                  "SEARCH_FIELD": "actor_process_command_line",
+                  "SEARCH_TYPE": "WILDCARD_NOT",
+                  "SEARCH_VALUE": "*sophos-av*",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_command_line"
+                  ],
+                  "SEARCH_FIELD": "actor_process_command_line",
+                  "SEARCH_TYPE": "WILDCARD_NOT",
+                  "SEARCH_VALUE": "*McAfee*",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_command_line"
+                  ],
+                  "SEARCH_FIELD": "actor_process_command_line",
+                  "SEARCH_TYPE": "WILDCARD_NOT",
+                  "SEARCH_VALUE": "*cisco*",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_command_line",
+                  "SEARCH_TYPE": "WILDCARD_NOT",
+                  "SEARCH_VALUE": "*sophos-av*",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_command_line",
+                  "SEARCH_TYPE": "WILDCARD_NOT",
+                  "SEARCH_VALUE": "*McAfee*",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_command_line",
+                  "SEARCH_TYPE": "WILDCARD_NOT",
+                  "SEARCH_VALUE": "*cisco*",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "runOnCGO": true
+  }
+}

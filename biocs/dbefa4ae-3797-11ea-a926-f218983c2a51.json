@@ -1,0 +1,127 @@
+{
+  "BIOC_CATEGORY": "PRIVILEGE_ESCALATION",
+  "GLOBAL_RULE_ID": "dbefa4ae-3797-11ea-a926-f218983c2a51",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0004 - Privilege Escalation"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1548.002 - Abuse Elevation Control Mechanism: Bypass User Account Control"
+  ],
+  "RULE_COMMENT": "Attackers may use the sysprep.exe built-in Windows tools to bypass Windows UAC.",
+  "RULE_ID": 302,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "sysprep.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "winlogon.exe",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1770828389500,
+  "RULE_NAME": "Bypassing Windows UAC using sysprep",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_process_image_name",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": "sysprep.exe",
+              "isExtended": false
+            },
+            {
+              "EXTRA_FIELDS": [
+                "causality_actor_process_image_name"
+              ],
+              "SEARCH_FIELD": "actor_process_image_name",
+              "SEARCH_TYPE": "NEQ",
+              "SEARCH_VALUE": "winlogon.exe",
+              "isExtended": false
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "runOnCGO": false
+  }
+}

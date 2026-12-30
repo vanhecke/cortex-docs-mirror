@@ -1,0 +1,372 @@
+{
+  "BIOC_CATEGORY": "PERSISTENCE",
+  "GLOBAL_RULE_ID": "95f23ec2-ebc5-493a-8884-1062e97a4787",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0003 - Persistence"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1546.011 - Event Triggered Execution: Application Shimming"
+  ],
+  "RULE_COMMENT": "Application Shims were created to allow backward compatibility of applications, which can be abused to establish persistence or elevate privileges. The creation of SDB (Shim Database) files by an unsigned process may be indicative of this technique.",
+  "RULE_ID": 40,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "File",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "action",
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "create",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "action",
+      "pretty_name": "write",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "file name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*.sdb",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "file path",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "!=~",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "[.].[a-zA-Z0-9]{2,3}\\.[a-zA-Z0-9]{2,3}$",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "libero.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "heyex.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "avevamarinesample2.1.0.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "wmiproviders_2.1.5.6002.exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiator path",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "!=~",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "Xilinx|Flowlink 5.1|CST Studio Suite 2020|Program Files|wish.*exe",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiator signature",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "Unsigned",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Host",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "host os",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "!=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "linux",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "Suspicious SDB file written to disk by an unsigned process",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "FILE_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "1",
+                  "isExtended": false
+                },
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "6",
+                  "isExtended": false
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_file_name",
+              "SEARCH_TYPE": "WILDCARD",
+              "SEARCH_VALUE": "*.sdb",
+              "isExtended": false,
+              "node": "attributes"
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_file_path",
+              "SEARCH_TYPE": "REGEX_NOT",
+              "SEARCH_VALUE": "[.].[a-zA-Z0-9]{2,3}\\.[a-zA-Z0-9]{2,3}$",
+              "isExtended": false,
+              "node": "attributes"
+            },
+            {
+              "EXTRA_FIELDS": [
+                "causality_actor_process_image_path",
+                "os_actor_process_image_path"
+              ],
+              "SEARCH_FIELD": "actor_process_image_path",
+              "SEARCH_TYPE": "REGEX_NOT",
+              "SEARCH_VALUE": "Xilinx|Flowlink 5.1|CST Studio Suite 2020|Program Files|wish.*exe",
+              "isExtended": false,
+              "node": "xdr_actor"
+            },
+            {
+              "AND": [
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name",
+                    "os_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "libero.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name",
+                    "os_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "heyex.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name",
+                    "os_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "avevamarinesample2.1.0.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name",
+                    "os_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "NEQ",
+                  "SEARCH_VALUE": "wmiproviders_2.1.5.6002.exe",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                }
+              ]
+            },
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "agent_os_type",
+              "SEARCH_TYPE": "NEQ",
+              "SEARCH_VALUE": 4,
+              "isExtended": false,
+              "node": "xdr_agent"
+            },
+            {
+              "EXTRA_FIELDS": [
+                "causality_actor_process_signature_status",
+                "os_actor_process_signature_status"
+              ],
+              "SEARCH_FIELD": "actor_process_signature_status",
+              "SEARCH_TYPE": "COMPLEX_EQ",
+              "SEARCH_VALUE": "{\"COLLECTION_TYPE\": \"SIGNATURE_STATUS\", \"COLLECTION_VALUE\": \"SIGNATURE_UNSIGNED\"}",
+              "isExtended": false,
+              "node": "xdr_actor"
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "FILE_EVENT",
+    "is_bql": false,
+    "query_text": null,
+    "runOnCGO": false
+  }
+}

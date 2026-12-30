@@ -1,0 +1,117 @@
+{
+  "BIOC_CATEGORY": "CREDENTIAL_ACCESS",
+  "GLOBAL_RULE_ID": "90e50124-8bf2-4631-861e-4b3e1766af5f",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0006 - Credential Access",
+    "TA0008 - Lateral Movement"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1550.003 - Use Alternate Authentication Material: Pass the Ticket",
+    "T1558.003 - Steal or Forge Kerberos Tickets: Kerberoasting"
+  ],
+  "RULE_COMMENT": "Asking for a specific Kerberos service ticket can indicate an attacker's attempt to \"Kerberoast\" or use the ticket directly.",
+  "RULE_ID": 91,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": null,
+      "dml_type": null,
+      "entity_map": null,
+      "pretty_name": "action type",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "execution",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": "AND",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "target process cmd",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "* KerberosRequestorSecurityToken*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*Invoke-Kerberoast*",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1770828346896,
+  "RULE_NAME": "Kerberos service ticket request in PowerShell command",
+  "RULE_SEVERITY": "SEV_040_HIGH",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "* KerberosRequestorSecurityToken*",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_process_image_command_line",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*Invoke-Kerberoast*",
+                  "isExtended": false
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT",
+    "runOnCGO": true
+  }
+}

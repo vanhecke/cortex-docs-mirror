@@ -1,0 +1,366 @@
+{
+  "BIOC_CATEGORY": "INFILTRATION",
+  "GLOBAL_RULE_ID": "89308c56-40e9-43d4-8f0a-1c7f018a15d4",
+  "IS_PREVENTABLE": true,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0001 - Initial Access",
+    "TA0011 - Command and Control"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1195 - Supply Chain Compromise",
+    "T1071 - Application Layer Protocol"
+  ],
+  "RULE_COMMENT": "Sunburst malware hash loaded into SolarWinds.BusinessLayerHost.exe.",
+  "RULE_ID": 229,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Image Load",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "module sha256",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "32519b85c0b422e4656de6e6c41878e95fd95026267daab4215ee59c107d6c77",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "dab758bf98d9b36fa057a66cd0284737abf89857b73ca89280267ee7caf62f3b",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "eb6fab5a2964c5817fb239a7a5079cabca0a00464fb3e07155f28b0a57a2c0ed",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "c09040d35630d75dfef0f804f320f8b3d16a481071076918e9b236a321c1ea77",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "ac1b2b89e60707a20e9eb1ca480bc3410ead40643b386d624c5d21b47c02917c",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "019085a76ba7126fff22770d71bd901c325fc68ac55aa743327984e89f4b0134",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "ce77d116a074dab7a22a0fd4f2c1ab475f16eec42e1ded3c0b0aa8211fe858d6",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "a25cadd48d70f6ea0c4a241d99c5241269e6faccb4054e62d16784640f8e53bc",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "D3c6785e18fba3749fb785bc313cf8346182f532c59172b69adfb31b96a5d0af",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Process",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "initiated by",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_actor",
+      "pretty_name": "*businesslayerhost*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "cgo name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_causality_actor",
+      "pretty_name": "*businesslayerhost*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "entity_map": null,
+      "pretty_name": ",",
+      "render_type": "connector"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "xdr_os_actor",
+      "pretty_name": "os parent name",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_os_actor",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_os_actor",
+      "pretty_name": "*businesslayerhost*",
+      "render_type": "value"
+    },
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Host",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "ENUM",
+      "dml_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "host os",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "=",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "xdr_agent",
+      "pretty_name": "windows",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1798372066819,
+  "RULE_NAME": "SunBurst Module loaded",
+  "RULE_SEVERITY": "SEV_040_HIGH",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "MODULE_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "agent_os_type",
+              "SEARCH_TYPE": "EQ",
+              "SEARCH_VALUE": 1,
+              "isExtended": false,
+              "node": "xdr_agent"
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [
+                    "causality_actor_process_image_name",
+                    "os_actor_process_image_name"
+                  ],
+                  "SEARCH_FIELD": "actor_process_image_name",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*businesslayerhost*",
+                  "isExtended": false,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "causality_actor_process_image_name",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*businesslayerhost*",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                },
+                {
+                  "SEARCH_FIELD": "os_actor_process_image_name",
+                  "SEARCH_TYPE": "WILDCARD",
+                  "SEARCH_VALUE": "*businesslayerhost*",
+                  "isExtended": true,
+                  "node": "xdr_actor"
+                }
+              ]
+            },
+            {
+              "OR": [
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_module_sha256",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "32519b85c0b422e4656de6e6c41878e95fd95026267daab4215ee59c107d6c77",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_module_sha256",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "dab758bf98d9b36fa057a66cd0284737abf89857b73ca89280267ee7caf62f3b",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_module_sha256",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "eb6fab5a2964c5817fb239a7a5079cabca0a00464fb3e07155f28b0a57a2c0ed",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_module_sha256",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "c09040d35630d75dfef0f804f320f8b3d16a481071076918e9b236a321c1ea77",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_module_sha256",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "ac1b2b89e60707a20e9eb1ca480bc3410ead40643b386d624c5d21b47c02917c",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_module_sha256",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "019085a76ba7126fff22770d71bd901c325fc68ac55aa743327984e89f4b0134",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_module_sha256",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "ce77d116a074dab7a22a0fd4f2c1ab475f16eec42e1ded3c0b0aa8211fe858d6",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_module_sha256",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "a25cadd48d70f6ea0c4a241d99c5241269e6faccb4054e62d16784640f8e53bc",
+                  "isExtended": false
+                },
+                {
+                  "EXTRA_FIELDS": [],
+                  "SEARCH_FIELD": "action_module_sha256",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "D3c6785e18fba3749fb785bc313cf8346182f532c59172b69adfb31b96a5d0af",
+                  "isExtended": false
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "MODULE_EVENT",
+    "is_bql": false,
+    "query_text": null,
+    "runOnCGO": true
+  }
+}

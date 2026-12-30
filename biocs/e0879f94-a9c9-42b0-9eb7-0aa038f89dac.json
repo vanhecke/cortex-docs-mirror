@@ -1,0 +1,67 @@
+{
+  "BIOC_CATEGORY": "EXFILTRATION",
+  "GLOBAL_RULE_ID": "e0879f94-a9c9-42b0-9eb7-0aa038f89dac",
+  "IS_PREVENTABLE": false,
+  "IS_XQL": false,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0010 - Exfiltration"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1048 - Exfiltration Over Alternative Protocol"
+  ],
+  "RULE_COMMENT": "The host used BitTorrent for P2P file sharing (according to the App-ID), which is typically not allowed in corporate networks and may be used to exfiltrate information.",
+  "RULE_ID": 76,
+  "RULE_INDICATOR_TEXT": [
+    {
+      "data_type": null,
+      "dml_ui": false,
+      "entity_map": null,
+      "pretty_name": "Network Connections",
+      "render_type": "entity"
+    },
+    {
+      "data_type": "TEXT",
+      "dml_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "app id",
+      "render_type": "attribute"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "contains",
+      "render_type": "operator"
+    },
+    {
+      "data_type": null,
+      "entity_map": "attributes",
+      "pretty_name": "*bittorrent*",
+      "render_type": "value"
+    }
+  ],
+  "RULE_MODIFY_TIME": 1770828343924,
+  "RULE_NAME": "BitTorrent P2P file sharing",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": null,
+  "the_indicator": {
+    "investigation": {
+      "DML_CONNECTION": {
+        "filter": {
+          "AND": [
+            {
+              "EXTRA_FIELDS": [],
+              "SEARCH_FIELD": "action_app_id_transitions",
+              "SEARCH_TYPE": "CONTAINS",
+              "SEARCH_VALUE": "*bittorrent*",
+              "isExtended": false
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "DML_CONNECTION",
+    "runOnCGO": true
+  }
+}

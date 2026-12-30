@@ -1,0 +1,91 @@
+{
+  "BIOC_CATEGORY": "DISCOVERY",
+  "GLOBAL_RULE_ID": "5ce678af-ca4b-4c5a-bc5b-8725b50f6047",
+  "IS_PREVENTABLE": false,
+  "IS_XQL": true,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0007 - Discovery"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1135 - Network Share Discovery"
+  ],
+  "RULE_COMMENT": "A Linux network share discovery command was executed.",
+  "RULE_ID": 315,
+  "RULE_INDICATOR_TEXT": "dataset = xdr_data | filter event_type = PROCESS and event_sub_type = PROCESS_START and ((action_process_image_name = \"df\" and action_process_image_command_line ~= \".*((-aH)|(-a.*-H)|(-H.*-a)|(-Ha)).*\") or (action_process_image_name = \"smbutil\" and action_process_image_command_line contains \"view\" and action_process_image_command_line contains \"-g\") or (action_process_image_name = \"showmount\"))",
+  "RULE_MODIFY_TIME": 1771323920952,
+  "RULE_NAME": "Linux network share discovery",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": "{\"stages\":[{\"FILTER\":{\"filter\":{\"AND\":[{\"AND\":[{\"LEFT\":\"$event_type\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"$PROCESS\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$event_sub_type\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"$PROCESS_START\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"OR\":[{\"OR\":[{\"AND\":[{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"df\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"REGEX\",\"RIGHT\":\".*((-aH)|(-a.*-H)|(-H.*-a)|(-Ha)).*\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"AND\":[{\"AND\":[{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"smbutil\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"view\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"-g\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}]},{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"showmount\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}]}}}],\"original_query\":null,\"tables\":[\"xdr_data\"]}",
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "AND": [
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": 1
+                }
+              ]
+            },
+            {
+              "OR": [
+                {
+                  "OR": [
+                    {
+                      "AND": [
+                        {
+                          "SEARCH_FIELD": "action_process_image_name",
+                          "SEARCH_TYPE": "EQ",
+                          "SEARCH_VALUE": "df"
+                        },
+                        {
+                          "SEARCH_FIELD": "action_process_image_command_line",
+                          "SEARCH_TYPE": "REGEX",
+                          "SEARCH_VALUE": ".*((-aH)|(-a.*-H)|(-H.*-a)|(-Ha)).*"
+                        }
+                      ]
+                    },
+                    {
+                      "AND": [
+                        {
+                          "AND": [
+                            {
+                              "SEARCH_FIELD": "action_process_image_name",
+                              "SEARCH_TYPE": "EQ",
+                              "SEARCH_VALUE": "smbutil"
+                            },
+                            {
+                              "SEARCH_FIELD": "action_process_image_command_line",
+                              "SEARCH_TYPE": "CONTAINS",
+                              "SEARCH_VALUE": "view"
+                            }
+                          ]
+                        },
+                        {
+                          "SEARCH_FIELD": "action_process_image_command_line",
+                          "SEARCH_TYPE": "CONTAINS",
+                          "SEARCH_VALUE": "-g"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "showmount"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT"
+  }
+}

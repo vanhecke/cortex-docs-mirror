@@ -1,0 +1,136 @@
+{
+  "BIOC_CATEGORY": "DISCOVERY",
+  "GLOBAL_RULE_ID": "7d9524ea-a458-46e5-a954-2442a294e583",
+  "IS_PREVENTABLE": false,
+  "IS_XQL": true,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0007 - Discovery"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1016 - System Network Configuration Discovery"
+  ],
+  "RULE_COMMENT": "System network configuration discovery using Linux command-line utilities.",
+  "RULE_ID": 108,
+  "RULE_INDICATOR_TEXT": "dataset = xdr_data | filter event_type = PROCESS and event_sub_type = PROCESS_START and ((action_process_image_name = \"arp\" and action_process_image_command_line contains \"-a\") or (action_process_image_name = \"ip\" and (action_process_image_command_line contains \"addr\" or action_process_image_command_line contains \"route\")) or (action_process_image_name = \"ifconfig\") or (action_process_image_name = \"netstat\" and action_process_image_command_line ~= \"netstat\\s(\\s*-\\w*[rnat]+\\s?)+\") or (action_process_image_name = \"route\" and action_process_image_command_line contains \"-n\")) and actor_process_image_name ~= \"(ba|z|fi|tc|c|k)?sh\"",
+  "RULE_MODIFY_TIME": 1771323920952,
+  "RULE_NAME": "System network configuration discovery",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": "{\"stages\":[{\"FILTER\":{\"filter\":{\"AND\":[{\"AND\":[{\"AND\":[{\"LEFT\":\"$event_type\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"$PROCESS\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$event_sub_type\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"$PROCESS_START\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"OR\":[{\"OR\":[{\"OR\":[{\"OR\":[{\"AND\":[{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"arp\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"-a\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"AND\":[{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"ip\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"OR\":[{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"addr\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"route\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}]}]},{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"ifconfig\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"AND\":[{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"netstat\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"REGEX\",\"RIGHT\":\"netstat\\\\s(\\\\s*-\\\\w*[rnat]+\\\\s?)+\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}]},{\"AND\":[{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"route\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"-n\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}]}]},{\"LEFT\":\"$actor_process_image_name\",\"OPERATOR\":\"REGEX\",\"RIGHT\":\"(ba|z|fi|tc|c|k)?sh\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}}}],\"original_query\":null,\"tables\":[\"xdr_data\"]}",
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "AND": [
+                {
+                  "AND": [
+                    {
+                      "SEARCH_FIELD": "event_sub_type",
+                      "SEARCH_TYPE": "EQ",
+                      "SEARCH_VALUE": 1
+                    }
+                  ]
+                },
+                {
+                  "OR": [
+                    {
+                      "OR": [
+                        {
+                          "OR": [
+                            {
+                              "OR": [
+                                {
+                                  "AND": [
+                                    {
+                                      "SEARCH_FIELD": "action_process_image_name",
+                                      "SEARCH_TYPE": "EQ",
+                                      "SEARCH_VALUE": "arp"
+                                    },
+                                    {
+                                      "SEARCH_FIELD": "action_process_image_command_line",
+                                      "SEARCH_TYPE": "CONTAINS",
+                                      "SEARCH_VALUE": "-a"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "AND": [
+                                    {
+                                      "SEARCH_FIELD": "action_process_image_name",
+                                      "SEARCH_TYPE": "EQ",
+                                      "SEARCH_VALUE": "ip"
+                                    },
+                                    {
+                                      "OR": [
+                                        {
+                                          "SEARCH_FIELD": "action_process_image_command_line",
+                                          "SEARCH_TYPE": "CONTAINS",
+                                          "SEARCH_VALUE": "addr"
+                                        },
+                                        {
+                                          "SEARCH_FIELD": "action_process_image_command_line",
+                                          "SEARCH_TYPE": "CONTAINS",
+                                          "SEARCH_VALUE": "route"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "SEARCH_FIELD": "action_process_image_name",
+                              "SEARCH_TYPE": "EQ",
+                              "SEARCH_VALUE": "ifconfig"
+                            }
+                          ]
+                        },
+                        {
+                          "AND": [
+                            {
+                              "SEARCH_FIELD": "action_process_image_name",
+                              "SEARCH_TYPE": "EQ",
+                              "SEARCH_VALUE": "netstat"
+                            },
+                            {
+                              "SEARCH_FIELD": "action_process_image_command_line",
+                              "SEARCH_TYPE": "REGEX",
+                              "SEARCH_VALUE": "netstat\\s(\\s*-\\w*[rnat]+\\s?)+"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "AND": [
+                        {
+                          "SEARCH_FIELD": "action_process_image_name",
+                          "SEARCH_TYPE": "EQ",
+                          "SEARCH_VALUE": "route"
+                        },
+                        {
+                          "SEARCH_FIELD": "action_process_image_command_line",
+                          "SEARCH_TYPE": "CONTAINS",
+                          "SEARCH_VALUE": "-n"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "SEARCH_FIELD": "actor_process_image_name",
+              "SEARCH_TYPE": "REGEX",
+              "SEARCH_VALUE": "(ba|z|fi|tc|c|k)?sh"
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT"
+  }
+}

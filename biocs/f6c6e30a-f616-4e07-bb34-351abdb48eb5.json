@@ -1,0 +1,91 @@
+{
+  "BIOC_CATEGORY": "RECONNAISSANCE",
+  "GLOBAL_RULE_ID": "f6c6e30a-f616-4e07-bb34-351abdb48eb5",
+  "IS_PREVENTABLE": false,
+  "IS_XQL": true,
+  "MITRE_TACTIC_ID_AND_NAME": [
+    "TA0007 - Discovery"
+  ],
+  "MITRE_TECHNIQUE_ID_AND_NAME": [
+    "T1018 - Remote System Discovery"
+  ],
+  "RULE_COMMENT": "Remote system discovery using a system utility.",
+  "RULE_ID": 332,
+  "RULE_INDICATOR_TEXT": "dataset = xdr_data | filter event_type = PROCESS and event_sub_type = PROCESS_START and ((action_process_image_name = \"arp\" and action_process_image_command_line contains \"-a\") or (action_process_image_name = \"ping\" and action_process_image_command_line contains \"-c\") or (action_process_image_name = \"iwconfig\") or (action_process_image_name = \"route\"))",
+  "RULE_MODIFY_TIME": 1771323920952,
+  "RULE_NAME": "Remote system discovery",
+  "RULE_SEVERITY": "SEV_010_INFO",
+  "RULE_SOURCE": "Palo Alto Networks",
+  "RULE_STATUS": "ENABLED",
+  "XQL": "{\"stages\":[{\"FILTER\":{\"filter\":{\"AND\":[{\"AND\":[{\"LEFT\":\"$event_type\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"$PROCESS\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$event_sub_type\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"$PROCESS_START\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"OR\":[{\"OR\":[{\"OR\":[{\"AND\":[{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"arp\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"-a\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"AND\":[{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"ping\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"},{\"LEFT\":\"$action_process_image_command_line\",\"OPERATOR\":\"CONTAINS\",\"RIGHT\":\"-c\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}]},{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"iwconfig\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]},{\"LEFT\":\"$action_process_image_name\",\"OPERATOR\":\"EQ\",\"RIGHT\":\"route\",\"FILTER_DIALECT\":\"EXTENDED_FILTER_OBJ\"}]}]}}}],\"original_query\":null,\"tables\":[\"xdr_data\"]}",
+  "the_indicator": {
+    "investigation": {
+      "PROCESS_EXECUTION_EVENT": {
+        "filter": {
+          "AND": [
+            {
+              "AND": [
+                {
+                  "SEARCH_FIELD": "event_sub_type",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": 1
+                }
+              ]
+            },
+            {
+              "OR": [
+                {
+                  "OR": [
+                    {
+                      "OR": [
+                        {
+                          "AND": [
+                            {
+                              "SEARCH_FIELD": "action_process_image_name",
+                              "SEARCH_TYPE": "EQ",
+                              "SEARCH_VALUE": "arp"
+                            },
+                            {
+                              "SEARCH_FIELD": "action_process_image_command_line",
+                              "SEARCH_TYPE": "CONTAINS",
+                              "SEARCH_VALUE": "-a"
+                            }
+                          ]
+                        },
+                        {
+                          "AND": [
+                            {
+                              "SEARCH_FIELD": "action_process_image_name",
+                              "SEARCH_TYPE": "EQ",
+                              "SEARCH_VALUE": "ping"
+                            },
+                            {
+                              "SEARCH_FIELD": "action_process_image_command_line",
+                              "SEARCH_TYPE": "CONTAINS",
+                              "SEARCH_VALUE": "-c"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "SEARCH_FIELD": "action_process_image_name",
+                      "SEARCH_TYPE": "EQ",
+                      "SEARCH_VALUE": "iwconfig"
+                    }
+                  ]
+                },
+                {
+                  "SEARCH_FIELD": "action_process_image_name",
+                  "SEARCH_TYPE": "EQ",
+                  "SEARCH_VALUE": "route"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "investigationType": "PROCESS_EXECUTION_EVENT"
+  }
+}
