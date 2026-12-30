@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-29",
+  "source": "docs",
+  "sha": "c5b67467544c6927d0569ce11822638cd9815807",
+  "headline": "Outpost CSP permissions split into per-module and per-policy pages across five books",
+  "summary_md": "- The **Outpost CSP permissions** pages for AWS, GCP and Azure stopped being three long permission tables and became a tree: one page per security module, one page under it per IAM policy.\n- That split landed identically in five books — Cortex XSIAM, Cortex XDR, Cortex Cloud Runtime Security, Cortex Cloud Posture Management and Cortex Data Security — adding 68 pages to each.\n- **Downgrade a Cortex XDR agent** was rewritten with a real eligibility list, a day/time scheduling window and all-or-nothing API behavior, and the page now also exists in the Cortex XSIAM book.\n- Cortex XDR agent 9.4 known issues gained one entry: you cannot upgrade a 9.3 agent running in **AES only** mode.\n- The rest is link and wording repair on three pages.",
+  "highlights": [
+    {
+      "title": "Outpost permission tables broken out one page per IAM policy",
+      "detail": "Each cloud's single permissions page now only indexes its modules — Required base permissions, DSPM, ADS, Registry, Proxy, Serverless, Graph application integration — with the permission tables moved into a page per policy beneath them.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions"
+      ]
+    },
+    {
+      "title": "Agent downgrade now has a scheduling window and a hard eligibility list",
+      "detail": "The rewrite adds a days/time-range schedule that runs in the endpoint's local time zone and is abandoned after 7 days, requires the endpoint to be Connected or Disconnected with both versions at 9.3.0 or later on the same release track (CE to CE), and notes the action is hidden until you Alt+right-click the endpoint.",
+      "paths": [
+        "xdr/protect-your-endpoints/install-and-manage-endpoints/manage-endpoint-protection/downgrade-a-cortex-xdr-agent"
+      ]
+    },
+    {
+      "title": "A downgrade API request now fails as a whole if any endpoint is ineligible",
+      "detail": "POST /public_api/v1/endpoints/downgrade still takes up to 2,000 endpoints, but the page now states that one ineligible endpoint fails the entire request and nothing is downgraded.",
+      "paths": [
+        "xdr/protect-your-endpoints/install-and-manage-endpoints/manage-endpoint-protection/downgrade-a-cortex-xdr-agent"
+      ]
+    },
+    {
+      "title": "Cannot upgrade a 9.3 agent in AES only run-mode to 9.4",
+      "detail": "On Windows and macOS, AES only falls back to Disabled on 9.4 and the agent then applies every protection capability in its profiles; the fix is to uninstall 9.3 and install 9.4 with the Targeted agent type, or downgrade back to 9.3.",
+      "paths": [
+        "agent-release-info/release-information/known-issues"
+      ]
+    },
+    {
+      "title": "Cortex XSIAM gained its own agent downgrade page",
+      "detail": "The procedure previously lived only in the Cortex XDR and Cloud Runtime Security books; the XSIAM book now carries it too.",
+      "paths": [
+        "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/downgrade-a-cortex-xdr-agent"
+      ]
+    },
+    {
+      "title": "File search path rule clarified as Windows-only",
+      "detail": "In Search and destroy malicious files, the requirement that a path begin with a drive letter is now scoped to Windows endpoints rather than stated for all of them.",
+      "paths": [
+        "xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/response-actions/search-and-destroy-malicious-files"
+      ]
+    }
+  ],
+  "items": {
+    "xdr/protect-your-endpoints/install-and-manage-endpoints/manage-endpoint-protection/downgrade-a-cortex-xdr-agent": "Rewritten: eligibility list, scheduling window, reboot methods, tracking, and all-or-nothing API behavior.",
+    "cloud-runtime/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/downgrade-a-cortex-xdr-agent": "Same rewrite of the agent downgrade procedure as in the Cortex XDR book.",
+    "xsiam/protect-your-endpoints/endpoint-security/install-and-manage-endpoints/manage-endpoint-protection/downgrade-a-cortex-xdr-agent": "New page: the agent downgrade procedure now also appears in the Cortex XSIAM book.",
+    "agent-release-info/release-information/known-issues": "Adds a 9.4 known issue: upgrading from 9.3 with AES run-mode set to AES only is unsupported on Windows and macOS.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions": "Reduced to an index; the AWS policy tables moved to 22 new pages under Required base permissions, DSPM and ADS.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions": "Reduced to an index; the GCP role tables moved to new pages under Required base permissions, DSPM and Registry.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions": "Reduced to an index over seven modules, including Proxy, Serverless and Graph application integration.",
+    "xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/response-actions/search-and-destroy-malicious-files": "The drive-letter requirement for file search paths is now stated as applying to Windows endpoints only.",
+    "xdr/detect-investigate-and-respond-to-threats/investigate-and-respond-to-cases/investigate-endpoints/scan-an-endpoint-for-malware": "The reference to the Cortex XDR Agent Administrator's Guide for Windows became a link.",
+    "data-security/data-security/data-access-governance": "Repoints the Cortex Cloud Identity Security link at a different documentation space.",
+    "data-security/inventory-and-monitoring/dashboards-and-reports/data-security-dashboards": "Whitespace-only change in the Identity Security dashboard row.",
+    "README": "Page counts rise by 68 for Cortex XDR, Cloud Runtime Security, Cloud Posture Management and Data Security, and by 69 for Cortex XSIAM."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
