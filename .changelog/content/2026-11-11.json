@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-11",
+  "source": "content",
+  "sha": "30ac1f1e66744fe5dbf1141a3c9ef1c77b9c4fe6",
+  "headline": "Censys 3.2.4, BMC packs gain cloud licences, and enrichment scripts now skip XDR tenants",
+  "summary_md": "- A short day: eight packs, all of them real changes with no bulk bump mixed in.\n- **Censys** shipped release 3.2.4 — 523 insertions and 148 deletions, the day's largest change.\n- **BMC Helix Remedyforce** and **BMC ITSM** both added the `cloud` and `cloud_runtime_security` licences.\n- The `*-enrichment` scripts in **AggregatedScripts** now skip the enrichment flow on Cortex XDR tenants.\n- **Armis Event Collector** now saves fetch progress when an event type fails, and **URLScan.io** extended its outputs.",
+  "highlights": [
+    {
+      "title": "Censys release 3.2.4",
+      "detail": "523 insertions and 148 deletions — the only pack of the day with substantial removal as well as addition.",
+      "paths": ["Packs/Censys"]
+    },
+    {
+      "title": "BMC Helix Remedyforce and BMC ITSM added the cloud and cloud_runtime_security licences",
+      "detail": "A licence-gating change affecting which tenants can run these integrations at all (342/37 and 292/66).",
+      "paths": ["Packs/BmcHelixRemedyForce", "Packs/BmcITSM"]
+    },
+    {
+      "title": "The *-enrichment scripts skip the enrichment flow on Cortex XDR tenants",
+      "detail": "52 insertions in AggregatedScripts; behaviour now branches on tenant type.",
+      "paths": ["Packs/AggregatedScripts"]
+    },
+    {
+      "title": "Armis Event Collector saves fetch progress when an event type fails",
+      "detail": "177 insertions and 13 deletions so a single failing event type no longer discards the whole fetch.",
+      "paths": ["Packs/Armis"]
+    },
+    {
+      "title": "GithubMaltrailFeed moved for the first time since its deprecation commit",
+      "detail": "10 insertions and 5 deletions, the day after the CIAC-18445 deprecation landed.",
+      "paths": ["Packs/GithubMaltrailFeed"]
+    }
+  ],
+  "items": {
+    "Packs/Censys": "Release 3.2.4 — 523 insertions, 148 deletions.",
+    "Packs/BmcHelixRemedyForce": "Adds the cloud and cloud_runtime_security licences (342 insertions, 37 deletions).",
+    "Packs/BmcITSM": "Adds the cloud and cloud_runtime_security licences (292 insertions, 66 deletions).",
+    "Packs/Armis": "Event Collector saves fetch progress when an event type fails (177/13).",
+    "Packs/UrlScan": "URLScan.io extends its command outputs — 88 insertions, 4 deletions.",
+    "Packs/AggregatedScripts": "The *-enrichment scripts skip the enrichment flow on Cortex XDR tenants.",
+    "Packs/ApiModules": "28 insertions, 1 deletion.",
+    "Packs/GithubMaltrailFeed": "10 insertions and 5 deletions, following the previous day's deprecation commit."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
