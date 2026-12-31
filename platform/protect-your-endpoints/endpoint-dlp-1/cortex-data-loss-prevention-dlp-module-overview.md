@@ -48,6 +48,21 @@ The following table lists the platform, browser, and endpoint requirements for t
 | Archived and compressed files (supported from 9.3) | zip, 7z, rar, tar, gz, tar.bz2, tbz2, tar.bz, tbz, tar.xz, txz, tar.zst, tzst `tgz` will not be supported in 9.4.
 |
 
+[only XDR]
+
+****Key capabilities****
+
+The DLP module includes the following capabilities, which extend how DLP inspects files, where it enforces data-in-motion rules, and what evidence it keeps for investigation.
+
+| Capability | What the capability does | Availability |
+|---|---|---|
+| Archive file classification | Inspects the files inside archives, including compressed and nested archives up to 50 levels deep, and applies the matching rule action to the entire archive. | Cortex XDR agent 9.3 and later |
+| True-file type detection | Identifies binary files by their content instead of their file extension, so renaming a file doesn't bypass data-in-motion rules. | Cortex XDR agent 9.4 and later |
+| File share channel | Applies data-in-motion rules to files that users copy from an endpoint to a network file share. | Cortex XDR agent 9.4 and later, Windows and macOS |
+| File retrieval for DLP issues | Retrieves the exact file version that triggered a DLP issue, even after the user changes or deletes the original file. | Cortex XDR agent 9.4 and later |
+
+[/only]
+
 ****Agent limitations****
 
 **Platform**

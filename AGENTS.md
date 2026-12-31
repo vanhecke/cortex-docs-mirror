@@ -1,6 +1,6 @@
 # Cortex documentation, offline
 
-Condensed copy of the Palo Alto Networks Cortex docs portal, built by cortexpack from the mirror exported 2026-12-29. Local use only. Plain Markdown: read with Read, search with Grep/rg.
+Condensed copy of the Palo Alto Networks Cortex docs portal, built by cortexpack from the mirror exported 2026-12-30. Local use only. Plain Markdown: read with Read, search with Grep/rg.
 
 Your working directory is this folder, and every path in this file is relative to it. Run `rg`, `awk` and `head` directly on those paths: no `cd`, and one command per call. Read-only permission setups refuse commands chained with `cd`, `;`, `&&` or `| xargs`.
 

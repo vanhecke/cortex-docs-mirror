@@ -821,6 +821,7 @@ changes/2026-12-29-biocs.md
 changes/2026-12-29-content.md
 changes/2026-12-29-docs.md
 changes/2026-12-29-posture.md
+changes/2026-12-30-docs.md
 changes/INDEX.md
 platform/INDEX-advanced-tools.md
 platform/INDEX-agentic-ai-cortex-agentic-assistant.md
@@ -7737,6 +7738,7 @@ releases/content/2026-12-26.md
 releases/content/2026-12-27.md
 releases/content/2026-12-28.md
 releases/content/2026-12-29.md
+releases/content/2026-12-30.md
 releases/content/INDEX.md
 releases/data-security-rn/INDEX.md
 releases/data-security-rn/readme.md
@@ -7994,7 +7996,7 @@ releases/xsiam-rn/readme/features-introduced-in-2026-xsiam/november-2026/feature
 releases/xsiam-rn/readme/features-introduced-in-2026-xsiam/november-2026/release-highlights.md
 releases/xsiam-rn/readme/features-introduced-in-2026-xsiam/september-6-2026.md
 releases/xsiam-rn/readme/features-introduced-in-2027-xsiam.md
-releases/xsiam-rn/readme/features-introduced-in-2027-xsiam/january-4-2027.md
+releases/xsiam-rn/readme/features-introduced-in-2027-xsiam/january-6-2027.md
 releases/xsiam-rn/readme/maintenance-releases.md
 releases/xsiam-rn/readme/maintenance-releases/broker-vm-312001.md
 releases/xsiam-rn/readme/maintenance-releases/broker-vm-312003.md

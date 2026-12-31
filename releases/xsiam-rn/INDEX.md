@@ -4,7 +4,7 @@ One line per page: title | file | applies to | description. Indented lines are s
 
 - Cortex XSIAM Release Information | readme.md | XSIAM
   - Features introduced in 2027 | readme/features-introduced-in-2027-xsiam.md | XSIAM
-    - January 4, 2027 | readme/features-introduced-in-2027-xsiam/january-4-2027.md | XSIAM
+    - January 6, 2027 | readme/features-introduced-in-2027-xsiam/january-6-2027.md | XSIAM
   - Features introduced in 2026 | readme/features-introduced-in-2026-xsiam.md | XSIAM
     - November 2026 | readme/features-introduced-in-2026-xsiam/november-2026.md | XSIAM
       - Release Highlights | readme/features-introduced-in-2026-xsiam/november-2026/release-highlights.md | XSIAM

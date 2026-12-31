@@ -1,12 +1,12 @@
-# January 4, 2027
+# January 6, 2027
 Applies to: XSIAM
-src: cortex-xsiam-rn/readme/features-introduced-in-2027-xsiam/january-4-2027
+src: cortex-xsiam-rn/readme/features-introduced-in-2027-xsiam/january-6-2027
 
 This section describes the new features and updates of the Cortex XSIAM 4.0 release.
 
 ## XDR Collectors
 
-XDR Collectors: Windows 1.6.0.XXXX and Linux 1.6.0.XXXX
+XDR Collectors: Windows 1.6.0.5545 and Linux 1.6.0.5548
 
 | FEATURE/ISSUE | DESCRIPTION |
 |---|---|

@@ -2,6 +2,7 @@
 
 One line per day and source: date source | headline | file
 
+- 2026-12-30 docs | XSIAM 4.0 first deployment moves to January 6; XDR Collectors 1.6.0 builds named | 2026-12-30-docs.md
 - 2026-12-29 analytics | No detector changed; a second quiet day after the 27 December batch | 2026-12-29-analytics.md
 - 2026-12-29 appsec | No AppSec rule changed; a second consecutive quiet day | 2026-12-29-appsec.md
 - 2026-12-29 biocs | First BIOC export: 360 Palo Alto Networks behavioral rules, all enabled | 2026-12-29-biocs.md
