@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-30",
+  "source": "biocs",
+  "sha": "d7f27b292f1973f0c54d459d51d29f8e53e12726",
+  "headline": "Quiet day: all 360 BIOC rules unchanged, no additions or withdrawals",
+  "summary_md": "- Nothing moved in the BIOC rule catalog. The export ran and re-stamped its marker; not one of the 360 rule files changed.\n- No rules were added, withdrawn, re-enabled or disabled, and no severity, MITRE mapping or filter was touched.\n- The catalog still stands at 360 rules, the same count as the 29 December baseline export.",
+  "highlights": [
+    {
+      "title": "The day's only commit is the export's own run marker",
+      "detail": "`.meta/exported-biocs.json` advanced its date from 2026-12-29 to 2026-12-30 with the count held at 360, which is how a confirmed-quiet day is distinguished from an export that never ran.",
+      "paths": [".meta/exported-biocs.json"]
+    }
+  ],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
