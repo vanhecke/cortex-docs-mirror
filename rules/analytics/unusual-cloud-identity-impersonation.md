@@ -1,38 +1,43 @@
 # Unusual cloud identity impersonation
-
-ID: analytics/unusual-cloud-identity-impersonation
-Severity: Low
-Type: analytics_bioc
-MITRE: Valid Accounts: Cloud Accounts (T1078.004), Abuse Elevation Control Mechanism: Temporary Elevated Cloud Access (T1548.005), Trusted Relationship (T1199)
-Tactics: Privilege Escalation (TA0004), Stealth (TA0005), Initial Access (TA0001)
-Data sources: AWS Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Low
+Tactic: Privilege Escalation (TA0004); Stealth (TA0005); Initial Access (TA0001)
+Tech: Valid Accounts: Cloud Accounts (T1078.004); Abuse Elevation Control Mechanism: Temporary Elevated Cloud Access (T1548.005); Trusted Relationship (T1199)
+ReqData: AWS Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/unusual-cloud-identity-impersonation
+
+## Description
 
 A cloud identity attempted to impersonate another identity for the first time.
 
-## Goal
+## Attacker's goals
 
 Escalate privileges and bypass access controls Avoid detection throughout their compromise.
 
-## Response
+## Investigative actions
 
 Check the identity's designation. Verify that the identity did not perform any sensitive operation on behalf of the impersonated identity.
 
-## Variation 1: Unusual cloud identity impersonation of a management role
+## Variations (fields that differ from the rule above)
 
-Name: Unusual cloud identity impersonation of a management role
-Severity: Informational
-Description: A cloud identity attempted to impersonate a management role for the first time.
+### Unusual cloud identity impersonation of a management role
+Sev: Informational
 
-## Variation 2: Suspicious cloud identity impersonation was succeeded
+**Description:**
+A cloud identity attempted to impersonate a management role for the first time.
 
-Name: Suspicious cloud identity impersonation was succeeded
-Severity: Medium
-Description: A cloud identity has impersonated another identity for the first time.
+### Suspicious cloud identity impersonation was succeeded
+Sev: Medium
 
-## Variation 3: Suspicious cloud identity impersonation was failed
+**Description:**
+A cloud identity has impersonated another identity for the first time.
 
-Name: Suspicious cloud identity impersonation was failed
-Severity: Informational
-Description: A cloud identity has failed to impersonate another identity.
+### Suspicious cloud identity impersonation was failed
+Sev: Informational
+
+**Description:**
+A cloud identity has failed to impersonate another identity.

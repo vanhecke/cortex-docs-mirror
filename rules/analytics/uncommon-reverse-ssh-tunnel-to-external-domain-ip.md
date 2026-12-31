@@ -1,33 +1,32 @@
 # Uncommon reverse SSH tunnel to external domain/ip
-
-ID: analytics/uncommon-reverse-ssh-tunnel-to-external-domain-ip
-Severity: Low
-Type: analytics_bioc
-MITRE: Protocol Tunneling (T1572)
-Tactics: Command and Control (TA0011)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Command and Control (TA0011)
+Tech: Protocol Tunneling (T1572)
+ReqData: XDR Agent
 Tags: Abnormal Communication Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-reverse-ssh-tunnel-to-external-domain-ip
+
+## Description
 
 An uncommon reverse SSH tunnel might have been created.
 
-## Goal
+## Attacker's goals
 
 Attackers may use SSH to create an encrypted tunnel to allow an attacker to covertly connect to an internal host.
 
-## Response
+## Investigative actions
 
 Review the external ip/domain. Investigate the causality of the process.
 
-## Variation 1: Uncommon reverse SOCKS proxy SSH tunnel to external domain/ip
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon reverse SOCKS proxy SSH tunnel to external domain/ip
-Severity: Medium
+### Uncommon reverse SOCKS proxy SSH tunnel to external domain/ip
+Sev: Medium
 
-## Variation 2: Uncommon reverse SSH tunnel to external domain/ip to a sensitive port via a non-default bind port
+### Uncommon reverse SSH tunnel to external domain/ip to a sensitive port via a non-default bind port
+Sev: Medium
 
-Name: Uncommon reverse SSH tunnel to external domain/ip to a sensitive port via a non-default bind port
-Severity: Medium
-
-## Variation 3: Uncommon reverse SSH tunnel to external domain/ip using a sensitive port
-
-Name: Uncommon reverse SSH tunnel to external domain/ip using a sensitive port
+### Uncommon reverse SSH tunnel to external domain/ip using a sensitive port

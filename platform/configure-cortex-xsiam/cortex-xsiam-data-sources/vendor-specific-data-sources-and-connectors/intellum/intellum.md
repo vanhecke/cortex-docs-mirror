@@ -1,0 +1,20 @@
+# Intellum
+> Use Intellum data with Cortex XSIAM.
+Applies to: XSIAM
+Other versions: AGENTIX `../../../../configure-cortex-agentix/cortex-agentix-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/intellum.md`; AGENTIX `../../../../configure-cortex-agentix/cortex-agentix-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/intellum/intellum.md`; XDR `../../../../configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-data-sources/intellum.md`; XDR `../../../../configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-data-sources/intellum/intellum.md`; XSIAM `../intellum.md`
+src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/intellum/intellum
+
+**Warning:**
+**Important**
+
+[shared B0041]
+
+This connector is available with any active Cortex XSIAM, Cortex XDR, or Cortex AgentiX license.
+
+Manage the identity lifecycle of users in Intellum ExceedLMS. Use this connector as part of the [Identity Lifecycle Management](https://xsoar.pan.dev/docs/reference/articles/identity-lifecycle-management) premium pack to create, update, enable, and disable users. Tested with version v2 of ExceedLMS.
+
+[shared B0024]
+
+* [ExceedLMS IAM](https://xsoar.pan.dev/docs/reference/integrations/exceed-lms-iam)
+
+[shared B0025]

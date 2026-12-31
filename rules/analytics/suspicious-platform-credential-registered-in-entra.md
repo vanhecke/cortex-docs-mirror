@@ -1,29 +1,30 @@
 # Suspicious platform credential registered in Entra
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Account Manipulation: Additional Cloud Credentials (T1098.001); Modify Authentication Process (T1556)
+ReqData: AzureAD Audit Log
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-platform-credential-registered-in-entra
 
-ID: analytics/suspicious-platform-credential-registered-in-entra
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation: Additional Cloud Credentials (T1098.001), Modify Authentication Process (T1556)
-Tactics: Persistence (TA0003)
-Data sources: AzureAD Audit Log
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 A platform credential with an abnormal AAGuid or attestation value was registered to a device in Entra.
 
-## Goal
+## Attacker's goals
 
 An adversary would try to register a platform credential to maintain persistent access to the account.
 
-## Response
+## Investigative actions
 
 Confirm whether the user legitimately registered a new platform credential on a new device. Review the source IP and ASN of the registration for anomalies. Check for other suspicious activity around the registration time (device registration, sign-ins, MFA changes).
 
-## Variation 1: Suspicious platform credential registered in Entra with an unknown authenticator type
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious platform credential registered in Entra with an unknown authenticator type
-Severity: Low
+### Suspicious platform credential registered in Entra with an unknown authenticator type
+Sev: Low
 
-## Variation 2: Suspicious platform credential registered in Entra from a risky IP address
-
-Name: Suspicious platform credential registered in Entra from a risky IP address
-Severity: Low
+### Suspicious platform credential registered in Entra from a risky IP address
+Sev: Low

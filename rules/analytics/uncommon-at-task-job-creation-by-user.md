@@ -1,29 +1,34 @@
 # Uncommon AT task-job creation by user
+Sev: Low
+Tactic: Persistence (TA0003)
+Tech: Scheduled Task/Job: At (T1053.002)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-at-task-job-creation-by-user
 
-ID: analytics/uncommon-at-task-job-creation-by-user
-Severity: Low
-Type: analytics_bioc
-MITRE: Scheduled Task/Job: At (T1053.002)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 An unpopular AT task-job was created by a user.
 
-## Goal
+## Attacker's goals
 
 Attackers may use at task-jobs for persistence or executing malicious files.
 
-## Response
+## Investigative actions
 
 Check the AT job task for suspicious activity.
 
-## Variation 1: Uncommon AT task-job creation by user from a web server process
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon AT task-job creation by user from a web server process
-Severity: Medium
-Description: A web process used the AT command to create a new AT task-job.
+### Uncommon AT task-job creation by user from a web server process
+Sev: Medium
 
-## Variation 2: Uncommon AT task-job creation by user from unpopular process
+**Description:**
+A web process used the AT command to create a new AT task-job.
 
-Name: Uncommon AT task-job creation by user from unpopular process
-Description: An unpopular process created an AT task-job on the host, which is not popular in the organization.
+### Uncommon AT task-job creation by user from unpopular process
+
+**Description:**
+An unpopular process created an AT task-job on the host, which is not popular in the organization.

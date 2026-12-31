@@ -1,35 +1,40 @@
 # A commonly abused process connected to a rare external host
-
-ID: analytics/a-commonly-abused-process-connected-to-a-rare-external-host
-Severity: Low
-Type: analytics_bioc
-MITRE: Application Layer Protocol: Web Protocols (T1071.001)
-Tactics: Command and Control (TA0011)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Command and Control (TA0011)
+Tech: Application Layer Protocol: Web Protocols (T1071.001)
+ReqData: XDR Agent
 Tags: EDR Windows C2 Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-commonly-abused-process-connected-to-a-rare-external-host
+
+## Description
 
 A commonly abused process connected to a rare external host.
 
-## Goal
+## Attacker's goals
 
 Communicate with the attacker's Command and Control (C2) infrastructure.
 
-## Response
+## Investigative actions
 
 Investigate the actor process connected to the external host. Get further details about the uncommon external destination. Assess whether this communication pattern is expected or not.
 
-## Variation 1: A commonly abused renamed process connected to a rare external host
+## Variations (fields that differ from the rule above)
 
-Name: A commonly abused renamed process connected to a rare external host
-Severity: Medium
-Description: A commonly abused renamed process connected to a rare external host.
+### A commonly abused renamed process connected to a rare external host
+Sev: Medium
 
-## Variation 2: A commonly abused process connected to a globally rare external host
+**Description:**
+A commonly abused renamed process connected to a rare external host.
 
-Name: A commonly abused process connected to a globally rare external host
-Description: A commonly abused process connected to a globally rare external host.
+### A commonly abused process connected to a globally rare external host
 
-## Variation 3: A commonly abused rare process connected to a rare external host
+**Description:**
+A commonly abused process connected to a globally rare external host.
 
-Name: A commonly abused rare process connected to a rare external host
-Description: A commonly abused rare process connected to a rare external host.
+### A commonly abused rare process connected to a rare external host
+
+**Description:**
+A commonly abused rare process connected to a rare external host.

@@ -1,12 +1,20 @@
 # AWS Log metric filter and alarm does not exist for AWS Organization changes
-
-ID: posture/detection-rules-aws-log-metric-filter-and-alarm-does-not-exist-for-aws-organization-changes
-Severity: Informational
+Sev: Informational
 Type: Detection
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: CSPM
+Assets: CLOUDWATCH_LOG_GROUP_METRIC_FILTER
+Clouds: AWS
+FID: 60000842
+FType: AWS Log metric filter and alarm does not exist for AWS Organization changes
+GenFinding: yes
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/aws-log-metric-filter-and-alarm-does-not-exist-for-aws-organization-changes
+
+## Description
 
 AWS accounts lacking log metric filters and alarms for AWS Organizations changes represent a critical security misconfiguration. Unmonitored alterations to organizational structure can conceal malicious activity, leading to undetected policy modifications and unauthorized resource access. AWS Organizations enables centralized management across multiple accounts, making configuration changes highly sensitive. Without a dedicated log metric filter and alarm, modifications like account additions, removals, or policy updates can proceed unnoticed. This provides attackers an opportunity to establish persistence, expand their foothold, or exfiltrate data by altering service control policies or creating new accounts to bypass security controls. The impact of this misconfiguration includes unauthorized access, data breaches, and service disruption from unapproved resource management. An attacker could quietly modify organizational policies, gaining access to sensitive resources or disabling security logging across accounts. Establishing a metric filter and alarm ensures immediate flagging of any attempt to alter the core structure, enabling rapid response to potential threats and maintaining environmental integrity. To mitigate this risk, implement a robust log metric filter and an associated alarm for AWS Organizations events. The filter should monitor API calls modifying organizational units, policies, or accounts. Configure the alarm to notify security teams through appropriate channels upon detection. This proactive monitoring ensures timely detection and response to unauthorized or suspicious changes, safeguarding the entire cloud infrastructure. NOTE: This rule will trigger an issue if you have at least one Cloudtrail with the multi trial enabled, Logs all management events in your account, and is not set with a specific log metric filter and alarm.
 
-## Response
+## Remediation
 
 Sign in to the AWS Console. Navigate to the CloudWatch dashboard. Click on 'Log groups' in the 'Logs' section (Left panel) Select the log group created for your CloudTrail trail event logs (Cloudtrail should be multi-trail enabled with all Management Events captured) and click the Actions Dropdown Button -> Click 'Create Metric Filter' button. In the 'Define Pattern' page, add the 'Filter pattern' value as { ($.eventSource = organizations.amazonaws.com) && (($.eventName = "AcceptHandshake") || ($.eventName = "AttachPolicy") || ($.eventName = "CreateAccount") || ($.eventName = "CreateOrganizationalUnit") || ($.eventName = "CreatePolicy") || ($.eventName = "DeclineHandshake") || ($.eventName = "DeleteOrganization") || ($.eventName = "DeleteOrganizationalUnit") || ($.eventName = "DeletePolicy") || ($.eventName = "DetachPolicy") || ($.eventName = "DisablePolicyType") || ($.eventName = "EnablePolicyType") || ($.eventName = "InviteAccountToOrganization") || ($.eventName = "LeaveOrganization") || ($.eventName = "MoveAccount") || ($.eventName = "RemoveAccountFromOrganization") || ($.eventName = "UpdatePolicy") || ($.eventName = "UpdateOrganizationalUnit")) } and Click on 'NEXT'. In the 'Assign Metric' page, Choose Filter Name, and Metric Details parameter according to your requirement and click on 'Next'. Under the ‘Review and Create' page, Review details and click 'Create Metric Filter’. To create an alarm based on a log group-metric filter, Refer to the below link https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/Create_alarm_log_group_metric_filter.html

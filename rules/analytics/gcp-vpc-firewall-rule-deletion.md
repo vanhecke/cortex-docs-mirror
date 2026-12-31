@@ -1,19 +1,22 @@
 # GCP VPC Firewall Rule Deletion
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify System Firewall: Cloud Firewall (T1686.001)
+ReqData: Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 3 Hours
+src: analytics-alerts/alerts-by-name/gcp-vpc-firewall-rule-deletion
 
-ID: analytics/gcp-vpc-firewall-rule-deletion
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify System Firewall: Cloud Firewall (T1686.001)
-Tactics: Defense Impairment (TA0112)
-Data sources: Gcp Audit Log
-Modules: Cloud
+## Description
 
 A GCP VPC firewall rule was deleted. An attacker might use this technique to access restricted resources.
 
-## Goal
+## Attacker's goals
 
 Access restricted resources.
 
-## Response
+## Investigative actions
 
 Check if there were any network attempts that fit the deleted rule. Check The cloud identity activity prior/after to the rule deletion.

@@ -1,49 +1,54 @@
 # Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer
-
-ID: analytics/uncommon-ntwritevirtualmemoryremote-api-invocation-with-a-pe-header-buffer
-Severity: Low
-Type: analytics_bioc
-MITRE: Process Injection: Portable Executable Injection (T1055.002)
-Tactics: Stealth (TA0005), Privilege Escalation (TA0004)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Low
+Tactic: Stealth (TA0005); Privilege Escalation (TA0004)
+Tech: Process Injection: Portable Executable Injection (T1055.002)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Injection Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-ntwritevirtualmemoryremote-api-invocation-with-a-pe-header-buffer
+
+## Description
 
 A process wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
 
-## Goal
+## Attacker's goals
 
 Gain code execution on the host in the context of another process.
 
-## Response
+## Investigative actions
 
 Investigate the acting process for other malicious activities. Check if the target process was injected and for anomalies in its behavior after this event.
 
-## Variation 1: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an office process
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an office process
-Severity: High
-Description: An office process wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
+### Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an office process
+Sev: High
 
-## Variation 2: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an injected thread
+**Description:**
+An office process wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
 
-Name: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an injected thread
-Severity: Medium
-Description: An injected thread wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
+### Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an injected thread
+Sev: Medium
 
-## Variation 3: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from a LOLBIN process
+**Description:**
+An injected thread wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
 
-Name: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from a LOLBIN process
-Severity: Medium
-Description: A LOLBIN process wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
+### Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from a LOLBIN process
+Sev: Medium
 
-## Variation 4: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an unsigned process by an AI agent
+**Description:**
+A LOLBIN process wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
 
-Name: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an unsigned process by an AI agent
-Severity: Medium
-Description: An unsigned process wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
+### Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an unsigned process by an AI agent
+Sev: Medium
 
-## Variation 5: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an unsigned process
+**Description:**
+An unsigned process wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
 
-Name: Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an unsigned process
-Severity: Medium
-Description: An unsigned process wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.
+### Uncommon NtWriteVirtualMemoryRemote API invocation with a PE header buffer from an unsigned process
+Sev: Medium
+
+**Description:**
+An unsigned process wrote a PE header to another process by calling the NtWriteVirtualMemoryRemote API function.

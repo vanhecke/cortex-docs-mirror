@@ -1,25 +1,28 @@
 # A Kubernetes node service account activity from external IP
-
-ID: analytics/a-kubernetes-node-service-account-activity-from-external-ip
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Default Accounts (T1078.001)
-Tactics: Initial Access (TA0001)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log, Kubernetes Audit Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts: Default Accounts (T1078.001)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log; Kubernetes Audit Logs
+DetMods: Cloud
 Tags: Kubernetes - API
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-kubernetes-node-service-account-activity-from-external-ip
+
+## Description
 
 A Kubernetes node service account was seen operating from an external IP.
 
-## Goal
+## Attacker's goals
 
 Gain access to the Kubernetes cluster.
 
-## Response
+## Investigative actions
 
 Determine which resources were accessed by the node service account. Investigate other actions made by the node service account.
 
-## Variation 1: A Kubernetes node service account was used outside the cluster
+## Variations (fields that differ from the rule above)
 
-Name: A Kubernetes node service account was used outside the cluster
-Severity: Low
+### A Kubernetes node service account was used outside the cluster
+Sev: Low

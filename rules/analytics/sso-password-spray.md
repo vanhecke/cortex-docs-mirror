@@ -1,39 +1,36 @@
 # SSO Password Spray
+Sev: Informational
+Tactic: Credential Access (TA0006); Resource Development (TA0042)
+Tech: Brute Force: Password Spraying (T1110.003); Brute Force: Password Guessing (T1110.001); Compromise Accounts (T1586)
+ReqData: AzureAD; Azure SignIn Log; Idira; Duo; Google Workspace Authentication; Okta; OneLogin; PingOne
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/sso-password-spray
 
-ID: analytics/sso-password-spray
-Severity: Informational
-Type: analytics
-MITRE: Brute Force: Password Spraying (T1110.003), Brute Force: Password Guessing (T1110.001), Compromise Accounts (T1586)
-Tactics: Credential Access (TA0006), Resource Development (TA0042)
-Data sources: AzureAD, Azure SignIn Log, Idira, Duo, Google Workspace Authentication, Okta, OneLogin, PingOne
-Modules: Identity Analytics
+## Description
 
 An abnormally high amount of SSO authentication attempts were seen within a short period of time. This may have resulted from a login password spray attack.
 
-## Goal
+## Attacker's goals
 
 An attacker may be attempting to gain unauthorized access to user accounts.
 
-## Response
+## Investigative actions
 
 See whether this was a legitimate action. Check if the user usually logs in from this country. Check whether a successful login was made after unsuccessful attempts.
 
-## Variation 1: SSO Password Spray Involving a Honey User
+## Variations (fields that differ from the rule above)
 
-Name: SSO Password Spray Involving a Honey User
-Severity: Medium
+### SSO Password Spray Involving a Honey User
+Sev: Medium
 
-## Variation 2: SSO Password Spray Threat Detected
+### SSO Password Spray Threat Detected
+Sev: Medium
 
-Name: SSO Password Spray Threat Detected
-Severity: Medium
+### SSO Password Spray with at least one IP tagged as a suspicious IP
+Sev: Low
 
-## Variation 3: SSO Password Spray with at least one IP tagged as a suspicious IP
-
-Name: SSO Password Spray with at least one IP tagged as a suspicious IP
-Severity: Low
-
-## Variation 4: SSO Password Spray Activity Observed
-
-Name: SSO Password Spray Activity Observed
-Severity: Low
+### SSO Password Spray Activity Observed
+Sev: Low

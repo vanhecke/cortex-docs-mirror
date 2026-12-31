@@ -1,44 +1,39 @@
 # Remote PsExec-like command execution
-
-ID: analytics/remote-psexec-like-command-execution
-Severity: Informational
-Type: analytics_bioc
-MITRE: Remote Services (T1021), System Services: Service Execution (T1569.002), Lateral Tool Transfer (T1570)
-Tactics: Lateral Movement (TA0008), Execution (TA0002)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Lateral Movement (TA0008); Execution (TA0002)
+Tech: Remote Services (T1021); System Services: Service Execution (T1569.002); Lateral Tool Transfer (T1570)
+ReqData: XDR Agent
 Tags: Impacket Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/remote-psexec-like-command-execution
+
+## Description
 
 A remotely triggered service initiated a command execution in a PsExec-like manner by a host that rarely triggers services to other remote hosts.
 
-## Goal
+## Attacker's goals
 
 Perform lateral movement to new hosts to expand the foothold within a network.
 
-## Response
+## Investigative actions
 
 Investigate the processes being spawned on the host for malicious activities. Correlate the RPC call from the source host and understand which software initiated it.
 
-## Variation 1: Remote PsExec-like LOLBIN command execution from an unsigned non-standard PsExec service
+## Variations (fields that differ from the rule above)
 
-Name: Remote PsExec-like LOLBIN command execution from an unsigned non-standard PsExec service
-Severity: High
+### Remote PsExec-like LOLBIN command execution from an unsigned non-standard PsExec service
+Sev: High
 
-## Variation 2: Remote PsExec-like LOLBIN command execution from a signed non-standard PsExec service
+### Remote PsExec-like LOLBIN command execution from a signed non-standard PsExec service
+Sev: Medium
 
-Name: Remote PsExec-like LOLBIN command execution from a signed non-standard PsExec service
-Severity: Medium
+### Remote PsExec-like command execution from an unsigned non-standard PsExec service
+Sev: Medium
 
-## Variation 3: Remote PsExec-like command execution from an unsigned non-standard PsExec service
+### Remote PsExec-like command execution from a signed non-standard PsExec service
+Sev: Low
 
-Name: Remote PsExec-like command execution from an unsigned non-standard PsExec service
-Severity: Medium
-
-## Variation 4: Remote PsExec-like command execution from a signed non-standard PsExec service
-
-Name: Remote PsExec-like command execution from a signed non-standard PsExec service
-Severity: Low
-
-## Variation 5: Remote PsExec command execution
-
-Name: Remote PsExec command execution
-Severity: Low
+### Remote PsExec command execution
+Sev: Low

@@ -1,24 +1,27 @@
 # AWS web ACL deletion
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/aws-web-acl-deletion
 
-ID: analytics/aws-web-acl-deletion
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 Web ACL defines a collection of rules to use to inspect and control web requests. A Web ACL has been deleted.
 
-## Goal
+## Attacker's goals
 
 To impair defense, this may assist data exfiltration.
 
-## Response
+## Investigative actions
 
 Verify if the identity intended to delete the Web ACL. Check what resources are affected by the Web ACL deletion.
 
-## Variation 1: Successful AWS web ACL deletion by a non-admin identity
+## Variations (fields that differ from the rule above)
 
-Name: Successful AWS web ACL deletion by a non-admin identity
-Severity: Low
+### Successful AWS web ACL deletion by a non-admin identity
+Sev: Low

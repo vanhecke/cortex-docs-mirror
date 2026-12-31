@@ -1,12 +1,19 @@
 # Number of Admins
-
-ID: posture/finding-rules-number-of-admins-lokalise-organization-20810f44-e258-420b-a140-3ea90da540a0
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: LOKALISE_ORGANIZATION
+FID: 160001231
+FType: Number of Account Admins is not reviewed
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-lokalise-organization-20810f44-e258-420b-a140-3ea90da540a0
 
-This setting allows the user to view/manage the admins in the application. Recommended Value: At most [ 5 ]
+## Description
 
-## Response
+[shared B0263]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on the 'profile icon' at the bottom left panel. Select the team. Click on 'Team settings' option. Click on 'Team' from the extended left panel. Manage Team role next to user-name as per suggested value.

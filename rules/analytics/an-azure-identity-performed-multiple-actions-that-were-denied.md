@@ -1,35 +1,34 @@
 # An Azure identity performed multiple actions that were denied
-
-ID: analytics/an-azure-identity-performed-multiple-actions-that-were-denied
-Severity: Informational
-Type: analytics
-MITRE: Account Discovery (T1087), Permission Groups Discovery (T1069)
-Tactics: Discovery (TA0007)
-Data sources: Azure Audit Log, Microsoft Graph Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Account Discovery (T1087); Permission Groups Discovery (T1069)
+ReqData: Azure Audit Log; Microsoft Graph Logs
+DetMods: Cloud
 Tags: Microsoft Graph Activity Logs
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/an-azure-identity-performed-multiple-actions-that-were-denied
+
+## Description
 
 An identity performed multiple Microsoft Graph actions that were denied, which may indicate it is being misused.
 
-## Goal
+## Attacker's goals
 
 Execute various of commands to explore the cloud environment.
 
-## Response
+## Investigative actions
 
 Check the identity's role designation in the organization. Check if there are additional calls executed by the identity.
 
-## Variation 1: An Azure application attempted multiple actions on resources that were denied
+## Variations (fields that differ from the rule above)
 
-Name: An Azure application attempted multiple actions on resources that were denied
-Severity: Medium
+### An Azure application attempted multiple actions on resources that were denied
+Sev: Medium
 
-## Variation 2: An Azure identity attempted multiple actions on resources that were denied
+### An Azure identity attempted multiple actions on resources that were denied
+Sev: Low
 
-Name: An Azure identity attempted multiple actions on resources that were denied
-Severity: Low
-
-## Variation 3: An Azure application performed multiple actions that were denied
-
-Name: An Azure application performed multiple actions that were denied
-Severity: Low
+### An Azure application performed multiple actions that were denied
+Sev: Low

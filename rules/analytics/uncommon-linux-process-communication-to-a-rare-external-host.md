@@ -1,52 +1,45 @@
 # Uncommon Linux process communication to a rare external host
-
-ID: analytics/uncommon-linux-process-communication-to-a-rare-external-host
-Severity: Informational
-Type: analytics_bioc
-MITRE: Application Layer Protocol (T1071)
-Tactics: Command and Control (TA0011)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Command and Control (TA0011)
+Tech: Application Layer Protocol (T1071)
+ReqData: XDR Agent
 Tags: Abnormal Communication Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-linux-process-communication-to-a-rare-external-host
+
+## Description
 
 An uncommon process is connecting to an external domain that is rarely accessed within the organization. This connection pattern is consistent with malware initiating connection to its command and control server.
 
-## Goal
+## Attacker's goals
 
 Communicate with malware running on your network to control malware activities, perform software updates on the malware, or to take inventory of infected machines.
 
-## Response
+## Investigative actions
 
 Identify the process contacting the remote domain and determine whether the traffic is malicious. Look for other endpoints on your network that are alsocontacting the suspicious domain. Inspect the domain or URL for suspicious indicators or its presence in malicious reputation lists.
 
-## Variation 1: Uncommon Linux process communication to a rare external host by an automated penetration testing tool
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon Linux process communication to a rare external host by an automated penetration testing tool
-Severity: Medium
+### Uncommon Linux process communication to a rare external host by an automated penetration testing tool
+Sev: Medium
 
-## Variation 2: Uncommon Linux process communication to a rare external host involving a code sharing website
+### Uncommon Linux process communication to a rare external host involving a code sharing website
+Sev: Low
+Tech: Application Layer Protocol (T1071); Web Service (T1102)
 
-Name: Uncommon Linux process communication to a rare external host involving a code sharing website
-Severity: Low
-MITRE: Application Layer Protocol (T1071), Web Service (T1102)
+### Uncommon Linux process communication to a rare external host involving a low-prevalence process connecting to a rare Top-Level Domain
+Sev: Low
 
-## Variation 3: Uncommon Linux process communication to a rare external host involving a low-prevalence process connecting to a rare Top-Level Domain
+### Uncommon Linux process communication to a rare external host with an external IP in the command line
+Sev: Low
 
-Name: Uncommon Linux process communication to a rare external host involving a low-prevalence process connecting to a rare Top-Level Domain
-Severity: Low
+### Uncommon Linux process communication to a rare external host using a data transfer tool
+Sev: Low
+Tactic: Command and Control (TA0011); Exfiltration (TA0010)
+Tech: Application Layer Protocol (T1071); Exfiltration Over C2 Channel (T1041)
 
-## Variation 4: Uncommon Linux process communication to a rare external host with an external IP in the command line
-
-Name: Uncommon Linux process communication to a rare external host with an external IP in the command line
-Severity: Low
-
-## Variation 5: Uncommon Linux process communication to a rare external host using a data transfer tool
-
-Name: Uncommon Linux process communication to a rare external host using a data transfer tool
-Severity: Low
-MITRE: Application Layer Protocol (T1071), Exfiltration Over C2 Channel (T1041)
-Tactics: Command and Control (TA0011), Exfiltration (TA0010)
-
-## Variation 6: Uncommon Linux process communication to a rare external host identified as global anomaly
-
-Name: Uncommon Linux process communication to a rare external host identified as global anomaly
-Severity: Low
+### Uncommon Linux process communication to a rare external host identified as global anomaly
+Sev: Low

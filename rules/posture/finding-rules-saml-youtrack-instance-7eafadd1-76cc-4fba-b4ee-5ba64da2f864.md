@@ -1,12 +1,19 @@
 # SAML
-
-ID: posture/finding-rules-saml-youtrack-instance-7eafadd1-76cc-4fba-b4ee-5ba64da2f864
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: YOUTRACK_INSTANCE
+FID: 160002935
+FType: SAML is not enforced
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/saml-youtrack-instance-7eafadd1-76cc-4fba-b4ee-5ba64da2f864
 
-This setting allows enforcement of SAML SSO so that all organization members must authenticate via an identity provider (IdP). Recommended Value: Should be equal to [ true ]
+## Description
 
-## Response
+[shared B0262]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on the 'Administration' icon in the top right corner. Click on 'Access Management'. Click on 'Auth modules'. Select 'SAML' from Auth modules list. Add SAML details and click on the suggested value.

@@ -1,23 +1,26 @@
 # Uncommon execution of ODBCConf
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: System Binary Proxy Execution: Odbcconf (T1218.008)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-execution-of-odbcconf
 
-ID: analytics/uncommon-execution-of-odbcconf
-Severity: Low
-Type: analytics_bioc
-MITRE: System Binary Proxy Execution: Odbcconf (T1218.008)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+## Description
 
 Attackers may abuse the Odbcconf.exe Windows utility to proxy the execution of malicious DLL files.
 
-## Goal
+## Attacker's goals
 
 Execute arbitrary code or load malicious DLL modules undetected within Microsoft signed program from Microsoft signed process.
 
-## Response
+## Investigative actions
 
 Check the execution command-line, in case of 'REGSVR' points to a DLL, then check it. If the command-line contains '/f' argument (for script file) check the content of the script.
 
-## Variation 1: Uncommon execution of ODBCConf to load dll directly
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon execution of ODBCConf to load dll directly
-Severity: High
+### Uncommon execution of ODBCConf to load dll directly
+Sev: High

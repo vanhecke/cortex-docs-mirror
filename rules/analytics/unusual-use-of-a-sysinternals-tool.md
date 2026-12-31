@@ -1,33 +1,34 @@
 # Unusual use of a 'SysInternals' tool
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Obfuscated Files or Information (T1027)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/unusual-use-of-a-sysinternals-tool
 
-ID: analytics/unusual-use-of-a-sysinternals-tool
-Severity: Informational
-Type: analytics_bioc
-MITRE: Obfuscated Files or Information (T1027)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 An attacker may be trying to avoid detection by using an obfuscated copy of SysInternals tools.
 
-## Goal
+## Attacker's goals
 
 Attackers may leverage SysInternals tools for lateral movement, credential access, or to delete recovery backups to cause impact.
 
-## Response
+## Investigative actions
 
 Check if the file is familiar to the user, if not, investigate further the source of it.
 
-## Variation 1: Unusual use of a 'SysInternals' tool by a process with an invalid or non-standard signature
+## Variations (fields that differ from the rule above)
 
-Name: Unusual use of a 'SysInternals' tool by a process with an invalid or non-standard signature
-Severity: High
+### Unusual use of a 'SysInternals' tool by a process with an invalid or non-standard signature
+Sev: High
 
-## Variation 2: Unusual use of a 'SysInternals' tool that can be used for offensive operations
+### Unusual use of a 'SysInternals' tool that can be used for offensive operations
+Sev: High
 
-Name: Unusual use of a 'SysInternals' tool that can be used for offensive operations
-Severity: High
+### A registry key related to SysInternals was modified by a known registry editor
 
-## Variation 3: A registry key related to SysInternals was modified by a known registry editor
-
-Name: A registry key related to SysInternals was modified by a known registry editor
-Description: A registry key related to SysInternals was modified by a known registry editor to circumvent a EULA prompt.
+**Description:**
+A registry key related to SysInternals was modified by a known registry editor to circumvent a EULA prompt.

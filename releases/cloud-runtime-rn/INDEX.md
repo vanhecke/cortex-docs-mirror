@@ -1,0 +1,115 @@
+# Cortex Cloud Runtime Security Release Information
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- Cortex Cloud Runtime Security Release Information | readme.md | CLOUD CLOUD-RT
+  - Features introduced in 2027 | readme/features-introduced-in-2027-cloud.md | CLOUD CLOUD-RT
+    - January 4, 2027 | readme/features-introduced-in-2027-cloud/january-4-2027.md | CLOUD CLOUD-RT
+  - Features introduced in 2026 | readme/features-introduced-in-2026-cloud.md | CLOUD CLOUD-RT
+    - November 2026 | readme/features-introduced-in-2026-cloud/november-2026.md | CLOUD CLOUD-RT
+      - Release Highlights | readme/features-introduced-in-2026-cloud/november-2026/release-highlights.md | CLOUD CLOUD-RT
+      - Feature Enhancements | readme/features-introduced-in-2026-cloud/november-2026/feature-enhancements.md | CLOUD CLOUD-RT
+      - Changed Features | readme/features-introduced-in-2026-cloud/november-2026/changed-features.md | CLOUD CLOUD-RT
+    - September 6, 2026 | readme/features-introduced-in-2026-cloud/september-6-2026.md | CLOUD CLOUD-RT
+    - July 2026 | readme/features-introduced-in-2026-cloud/july-2026.md | CLOUD CLOUD-RT
+      - Release Highlights | readme/features-introduced-in-2026-cloud/july-2026/release-highlights.md | CLOUD CLOUD-RT
+      - Feature Enhancements | readme/features-introduced-in-2026-cloud/july-2026/feature-enhancements.md | CLOUD CLOUD-RT
+      - Changed Features | readme/features-introduced-in-2026-cloud/july-2026/changed-features.md | CLOUD CLOUD-RT
+    - July 20, 2026 | readme/features-introduced-in-2026-cloud/july-20-2026.md | CLOUD CLOUD-RT
+    - May 17, 2026 | readme/features-introduced-in-2026-cloud/may-17-2026.md | CLOUD CLOUD-RT
+    - May 2026 | readme/features-introduced-in-2026-cloud/may-2026.md | CLOUD CLOUD-RT
+      - Release Highlights | readme/features-introduced-in-2026-cloud/may-2026/release-highlights.md | CLOUD CLOUD-RT
+      - Feature Enhancements | readme/features-introduced-in-2026-cloud/may-2026/feature-enhancements.md | CLOUD CLOUD-RT
+      - Changed Features | readme/features-introduced-in-2026-cloud/may-2026/changed-features.md | CLOUD CLOUD-RT
+    - February 22, 2026 | readme/features-introduced-in-2026-cloud/february-22-2026.md | CLOUD CLOUD-RT
+    - February 8, 2026 | readme/features-introduced-in-2026-cloud/february-08-2026.md | CLOUD CLOUD-RT
+    - February 2026 | readme/features-introduced-in-2026-cloud/february-2026.md | CLOUD CLOUD-RT
+      - Release Highlights | readme/features-introduced-in-2026-cloud/february-2026/release-highlights.md | CLOUD CLOUD-RT
+      - Feature Enhancements | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements.md | CLOUD CLOUD-RT
+        - AI Security | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/ai-security.md | CLOUD CLOUD-RT
+        - Application Security | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/application-security.md | CLOUD CLOUD-RT
+        - ASPM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/aspm.md | CLOUD CLOUD-RT
+        - Broker VM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/broker-vm.md | CLOUD CLOUD-RT
+        - Cloud ASM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cloud-asm.md | CLOUD CLOUD-RT
+        - Cloud Workload Rules | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cloud-workload-rules.md | CLOUD CLOUD-RT | CWP
+        - Compliance | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/compliance.md | CLOUD CLOUD-RT
+        - Cortex Agentix Assistant | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cortex-agentix-assistant.md | CLOUD CLOUD-RT
+        - Cortex Query Language (XQL) | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cortex-query-language-xql.md | CLOUD CLOUD-RT
+        - CSPM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cspm.md | CLOUD CLOUD-RT
+        - Data Security | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/data-security.md | CLOUD CLOUD-RT
+        - Endpoint | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/endpoint.md | CLOUD CLOUD-RT
+        - External Data Management | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/external-data-management.md | CLOUD CLOUD-RT
+        - KSPM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/kspm.md | CLOUD CLOUD-RT
+        - Licensing | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/licensing.md | CLOUD CLOUD-RT
+        - Playbooks | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/playbooks.md | CLOUD CLOUD-RT
+        - Playbooks and Scripts | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/playbooks-and-scripts.md | CLOUD CLOUD-RT
+        - RBAC and SBAC permissions | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/rbac-and-sbac-permissions.md | CLOUD CLOUD-RT
+        - Vulnerablity Management | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/vulnerablity-management.md | CLOUD CLOUD-RT
+        - XDR Collectors | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/xdr-collectors.md | CLOUD CLOUD-RT
+      - Changed Features | readme/features-introduced-in-2026-cloud/february-2026/changed-features.md | CLOUD CLOUD-RT
+  - Features introduced in 2025 | readme/features-introduced-in-2025-cloud.md | CLOUD CLOUD-RT
+    - December 22, 2025 | readme/features-introduced-in-2025-cloud/december-22-2025.md | CLOUD CLOUD-RT
+    - November 23, 2025 | readme/features-introduced-in-2025-cloud/november-23-2025.md | CLOUD CLOUD-RT
+    - November 2025 | readme/features-introduced-in-2025-cloud/november-2025.md | CLOUD CLOUD-RT
+      - Release Highlights | readme/features-introduced-in-2025-cloud/november-2025/release-highlights.md | CLOUD CLOUD-RT
+      - Feature Enhancements | readme/features-introduced-in-2025-cloud/november-2025/feature-enhancements.md | CLOUD CLOUD-RT
+      - Changed Features | readme/features-introduced-in-2025-cloud/november-2025/changed-features.md | CLOUD CLOUD-RT
+    - July 2025 | readme/features-introduced-in-2025-cloud/july-2025.md | CLOUD CLOUD-RT
+      - Release Highlights | readme/features-introduced-in-2025-cloud/july-2025/release-highlights.md | CLOUD CLOUD-RT
+      - Feature Enhancements | readme/features-introduced-in-2025-cloud/july-2025/feature-enhancements.md | CLOUD CLOUD-RT
+      - Changed Features | readme/features-introduced-in-2025-cloud/july-2025/changed-features.md | CLOUD CLOUD-RT
+    - April 2025 | readme/features-introduced-in-2025-cloud/april-2025.md | CLOUD CLOUD-RT
+      - Release Highlights | readme/features-introduced-in-2025-cloud/april-2025/release-highlights.md | CLOUD CLOUD-RT
+      - Feature Enhancements | readme/features-introduced-in-2025-cloud/april-2025/feature-enhancements.md | CLOUD CLOUD-RT
+  - Maintenance releases | readme/maintenance-releases.md | CLOUD CLOUD-RT
+    - Broker VM 33.0.60 (Major) | readme/maintenance-releases/broker-vm-33060-major.md | CLOUD CLOUD-RT
+    - Broker VM 31.200.4 | readme/maintenance-releases/broker-vm-312004.md | CLOUD CLOUD-RT
+    - Broker VM 33.0.57 (Major) | readme/maintenance-releases/broker-vm-33057-major.md | CLOUD CLOUD-RT
+    - Broker VM 33.0.55 (Major) | readme/maintenance-releases/broker-vm-33055-major.md | CLOUD CLOUD-RT
+    - Broker VM 31.200.3 | readme/maintenance-releases/broker-vm-312003.md | CLOUD CLOUD-RT
+    - Broker VM 33.0.53 (Major) | readme/maintenance-releases/broker-vm-33053-major.md | CLOUD CLOUD-RT
+    - Broker VM 31.200.1 | readme/maintenance-releases/broker-vm-312001.md | CLOUD CLOUD-RT
+    - XDR Collectors 1.6.0 (Major) | readme/maintenance-releases/xdr-collectors-160-major.md | CLOUD CLOUD-RT
+    - XDR Collectors 1.5.3 (Major) | readme/maintenance-releases/xdr-collectors-153-major.md | CLOUD CLOUD-RT
+    - XDR Collectors 1.4.3 (Major) | readme/maintenance-releases/xdr-collectors-143-major.md | CLOUD CLOUD-RT
+  - Previous maintenance releases | readme/previous-maintenance-releases.md | CLOUD CLOUD-RT
+    - Broker VM | readme/previous-maintenance-releases/broker-vm.md | CLOUD CLOUD-RT
+      - Broker VM 32.0.52 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-32052-major.md | CLOUD CLOUD-RT
+      - Broker VM 31.100.2 | readme/previous-maintenance-releases/broker-vm/broker-vm-311002.md | CLOUD CLOUD-RT
+      - Broker VM 32.0.51 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-32051-major.md | CLOUD CLOUD-RT
+      - Broker VM 31.0.58 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-31058-major.md | CLOUD CLOUD-RT
+      - Broker VM 31.0.57 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-31057-major.md | CLOUD CLOUD-RT
+      - Broker VM 30.0.63 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30063-major.md | CLOUD CLOUD-RT
+      - Broker VM 30.0.61 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30061-major.md | CLOUD CLOUD-RT
+      - Broker VM 30.0.52 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30052-major.md | CLOUD CLOUD-RT
+      - Broker VM 29.0.77 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-29077-major.md | CLOUD CLOUD-RT
+      - Broker VM 29.0.71 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-29071-major.md | CLOUD CLOUD-RT
+      - Broker VM 28.0.99 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-28099-major.md | CLOUD CLOUD-RT
+      - Broker VM 28.0.96 | readme/previous-maintenance-releases/broker-vm/broker-vm-28096-major.md | CLOUD CLOUD-RT
+      - Broker VM 27.100.18 | readme/previous-maintenance-releases/broker-vm/broker-vm-2710018.md | CLOUD CLOUD-RT
+      - Broker VM 27.100.17 | readme/previous-maintenance-releases/broker-vm/broker-vm-2710017.md | CLOUD CLOUD-RT
+      - Broker VM 27.0.47 | readme/previous-maintenance-releases/broker-vm/broker-vm-27047-major.md | CLOUD CLOUD-RT
+      - Broker VM 26.100.10 | readme/previous-maintenance-releases/broker-vm/broker-vm-2610010.md | CLOUD CLOUD-RT
+      - Broker VM 26.100.3 | readme/previous-maintenance-releases/broker-vm/broker-vm-261003.md | CLOUD CLOUD-RT
+      - Broker VM 26.0.119 | readme/previous-maintenance-releases/broker-vm/broker-vm-260119-major.md | CLOUD CLOUD-RT
+    - XDR Collectors | readme/previous-maintenance-releases/xdr-collectors.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.5.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-153-major-22.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-22.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.5.2 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-152-major-21.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-21.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.5.2 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-152-major-20.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.5.1 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-151-major-20.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-20.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.5.1 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-151-major-13.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-13.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.5.1 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-151-major.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major.md | CLOUD CLOUD-RT
+      - XDR Collectors 1.5.0 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-150-major.md | CLOUD CLOUD-RT
+  - Compliance standards updates | readme/compliance-standards-updates.md | CLOUD CLOUD-RT
+    - December 2026 | readme/compliance-standards-updates/december-2026.md | CLOUD CLOUD-RT
+    - October 2026 | readme/compliance-standards-updates/october-2026.md | CLOUD CLOUD-RT
+    - July 2026 | readme/compliance-standards-updates/july-2026.md | CLOUD CLOUD-RT
+    - June 2026 | readme/compliance-standards-updates/june-2026.md | CLOUD CLOUD-RT
+    - April 2026 | readme/compliance-standards-updates/april-2026.md | CLOUD CLOUD-RT
+    - February 2026 | readme/compliance-standards-updates/february-2026.md | CLOUD CLOUD-RT
+  - API Ingestions | readme/api-ingestion.md | CLOUD CLOUD-RT

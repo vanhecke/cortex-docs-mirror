@@ -1,40 +1,39 @@
 # A user accessed multiple unusual resources via SSO
+Sev: Informational
+Tactic: Discovery (TA0007); Initial Access (TA0001)
+Tech: Valid Accounts (T1078); Cloud Service Dashboard (T1538); Cloud Service Discovery (T1526)
+ReqData: AzureAD; Azure SignIn Log; Idira; Duo; Okta; OneLogin; PingOne
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-user-accessed-multiple-unusual-resources-via-sso
 
-ID: analytics/a-user-accessed-multiple-unusual-resources-via-sso
-Severity: Informational
-Type: analytics
-MITRE: Valid Accounts (T1078), Cloud Service Dashboard (T1538), Cloud Service Discovery (T1526)
-Tactics: Discovery (TA0007), Initial Access (TA0001)
-Data sources: AzureAD, Azure SignIn Log, Idira, Duo, Okta, OneLogin, PingOne
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 A user accessed multiple resources via SSO that are unusual for this user. This may be indicative of a compromised account.
 
-## Goal
+## Attacker's goals
 
 Unusual resources may be accessed for various purposes, including exfiltration, lateral movement, etc.
 
-## Response
+## Investigative actions
 
 Investigate the resources that were accessed to determine if they were used for legitimate purposes or malicious activity.
 
-## Variation 1: A user accessed multiple resources via SSO using an anonymized proxy
+## Variations (fields that differ from the rule above)
 
-Name: A user accessed multiple resources via SSO using an anonymized proxy
-Severity: Medium
-Description: A user accessed multiple resources via SSO, using an anonymized proxy, that are unusual for this user. This may be indicative of a compromised account.
+### A user accessed multiple resources via SSO using an anonymized proxy
+Sev: Medium
 
-## Variation 2: A user accessed multiple unusual resources via SSO with at least one IP tagged as a suspicious IP
+**Description:**
+A user accessed multiple resources via SSO, using an anonymized proxy, that are unusual for this user. This may be indicative of a compromised account.
 
-Name: A user accessed multiple unusual resources via SSO with at least one IP tagged as a suspicious IP
-Severity: Low
+### A user accessed multiple unusual resources via SSO with at least one IP tagged as a suspicious IP
+Sev: Low
 
-## Variation 3: Suspicious user access to multiple resources via SSO
+### Suspicious user access to multiple resources via SSO
+Sev: Low
 
-Name: Suspicious user access to multiple resources via SSO
-Severity: Low
-
-## Variation 4: Multiple Resource Access from a New IP via SSO
-
-Name: Multiple Resource Access from a New IP via SSO
-Severity: Low
+### Multiple Resource Access from a New IP via SSO
+Sev: Low

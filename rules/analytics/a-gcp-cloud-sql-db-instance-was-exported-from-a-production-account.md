@@ -1,20 +1,23 @@
 # A GCP Cloud SQL DB instance was exported from a production account
-
-ID: analytics/a-gcp-cloud-sql-db-instance-was-exported-from-a-production-account
-Severity: Informational
-Type: analytics_bioc
-MITRE: Transfer Data to Cloud Account (T1537)
-Tactics: Exfiltration (TA0010)
-Data sources: Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Exfiltration (TA0010)
+Tech: Transfer Data to Cloud Account (T1537)
+ReqData: Gcp Audit Log
+DetMods: Cloud
 Tags: Data Detection & Response, Cloud Data Asset Exfiltration
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-gcp-cloud-sql-db-instance-was-exported-from-a-production-account
+
+## Description
 
 A GCP Cloud SQL DB instance was exported to a storage bucket. The DB instance was exported from a production account.
 
-## Goal
+## Attacker's goals
 
 Exfiltrate data to an unknown bucket.
 
-## Response
+## Investigative actions
 
 Check the legitimacy of the referenced destination bucket. Review further logs for the source Cloud DB instance. Review further actions performed by the identity.

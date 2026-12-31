@@ -1,55 +1,48 @@
 # Unsigned and unpopular process performed an injection
-
-ID: analytics/unsigned-and-unpopular-process-performed-an-injection
-Severity: Low
-Type: analytics_bioc
-MITRE: Process Injection (T1055)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: Process Injection (T1055)
+ReqData: XDR Agent
 Tags: Injection Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/unsigned-and-unpopular-process-performed-an-injection
+
+## Description
 
 An unsigned process with low popularity injected code to another process.
 
-## Goal
+## Attacker's goals
 
 Attackers may inject code into processes to evade process-based defenses, as well as possibly elevate privileges.
 
-## Response
+## Investigative actions
 
 Check whether the injecting process is benign and if this was a desired behavior as part of its normal execution flow.
 
-## Variation 1: Unsigned and unpopular process performed process hollowing injection
+## Variations (fields that differ from the rule above)
 
-Name: Unsigned and unpopular process performed process hollowing injection
-Severity: High
+### Unsigned and unpopular process performed process hollowing injection
+Sev: High
 
-## Variation 2: Unsigned and unpopular process performed queue APC injection
+### Unsigned and unpopular process performed queue APC injection
+Sev: High
 
-Name: Unsigned and unpopular process performed queue APC injection
-Severity: High
+### Unsigned and unpopular process performed injection into a sensitive process
+Sev: Medium
 
-## Variation 3: Unsigned and unpopular process performed injection into a sensitive process
+### Unsigned and unpopular process performed injection into svchost.exe
+Sev: High
+Tactic: Stealth (TA0005); Privilege Escalation (TA0004)
 
-Name: Unsigned and unpopular process performed injection into a sensitive process
-Severity: Medium
+**Description:**
+An unsigned process with low popularity injected code to another process. This process attempted to obtain System user permissions.
 
-## Variation 4: Unsigned and unpopular process performed injection into svchost.exe
+### Unsigned and unpopular process performed injection into a commonly abused process
+Sev: High
 
-Name: Unsigned and unpopular process performed injection into svchost.exe
-Severity: High
-Description: An unsigned process with low popularity injected code to another process. This process attempted to obtain System user permissions.
-Tactics: Stealth (TA0005), Privilege Escalation (TA0004)
+### Unsigned and unpopular process performed injection into a process signed by a security vendor
+Sev: Medium
 
-## Variation 5: Unsigned and unpopular process performed injection into a commonly abused process
-
-Name: Unsigned and unpopular process performed injection into a commonly abused process
-Severity: High
-
-## Variation 6: Unsigned and unpopular process performed injection into a process signed by a security vendor
-
-Name: Unsigned and unpopular process performed injection into a process signed by a security vendor
-Severity: Medium
-
-## Variation 7: Unsigned and unpopular process executed by a scheduled task performed an injection
-
-Name: Unsigned and unpopular process executed by a scheduled task performed an injection
+### Unsigned and unpopular process executed by a scheduled task performed an injection

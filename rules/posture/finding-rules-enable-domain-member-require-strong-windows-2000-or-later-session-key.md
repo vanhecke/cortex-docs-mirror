@@ -1,12 +1,19 @@
 # Enable 'Domain member: Require strong (Windows 2000 or later) session key'
-
-ID: posture/finding-rules-enable-domain-member-require-strong-windows-2000-or-later-session-key
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000544
+FType: Require strong (Windows 2000 or later) session key' is not required
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-domain-member-require-strong-windows-2000-or-later-session-key
+
+## Description
 
 Enable Domain member: Require strong (Windows 2000 or later) session key to ensure secure communications. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

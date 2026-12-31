@@ -1,24 +1,27 @@
 # AWS SSM parameters discovery
-
-ID: analytics/aws-ssm-parameters-discovery
-Severity: Informational
-Type: analytics_bioc
-MITRE: Credentials from Password Stores: Cloud Secrets Management Stores (T1555.006), Cloud Service Discovery (T1526)
-Tactics: Credential Access (TA0006), Discovery (TA0007)
-Data sources: AWS Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Credential Access (TA0006); Discovery (TA0007)
+Tech: Credentials from Password Stores: Cloud Secrets Management Stores (T1555.006); Cloud Service Discovery (T1526)
+ReqData: AWS Audit Log
+DetMods: Cloud
 Tags: SSM Remote Management Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/aws-ssm-parameters-discovery
+
+## Description
 
 An attempt was made to list parameters stored in AWS SSM.
 
-## Goal
+## Attacker's goals
 
 Exfiltrate sensitive secrets stored in SSM parameter store.
 
-## Response
+## Investigative actions
 
 Check if the secrets manager activity aligns with known workflows or automation, or if it indicates abnormal activity. Follow further actions done by the identity.
 
-## Variation 1: Unusual AWS SSM parameters discovery
+## Variations (fields that differ from the rule above)
 
-Name: Unusual AWS SSM parameters discovery
+### Unusual AWS SSM parameters discovery

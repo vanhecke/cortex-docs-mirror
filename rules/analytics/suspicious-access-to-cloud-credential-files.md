@@ -1,54 +1,45 @@
 # Suspicious access to cloud credential files
-
-ID: analytics/suspicious-access-to-cloud-credential-files
-Severity: Informational
-Type: analytics
-MITRE: Unsecured Credentials: Credentials In Files (T1552.001)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Cloud
+Sev: Informational
+Tactic: Credential Access (TA0006)
+Tech: Unsecured Credentials: Credentials In Files (T1552.001)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Cloud
 Tags: Cloud Lateral Movement Analytics
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-access-to-cloud-credential-files
+
+## Description
 
 A process accessed multiple cloud credential files, which may indicate a credential theft activity.
 
-## Goal
+## Attacker's goals
 
 Gain initial access to the cloud environment.
 
-## Response
+## Investigative actions
 
 Verify if the executing process is doing more suspicious activities. Verify if the exposed credential files were used to access to the cloud environment. Verify which operations were used against the cloud environment with the exposed credentials.
 
-## Variation 1: Suspicious access to Amazon SSM Hybrid Activation credential files
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious access to Amazon SSM Hybrid Activation credential files
-Severity: Medium
+### Suspicious access to Amazon SSM Hybrid Activation credential files
+Sev: Medium
 
-## Variation 2: Suspicious access to cloud credential files of various cloud providers within a cloud instance
+### Suspicious access to cloud credential files of various cloud providers within a cloud instance
+Sev: Low
 
-Name: Suspicious access to cloud credential files of various cloud providers within a cloud instance
-Severity: Low
+### Suspicious access to cloud credential files within a cloud instance
 
-## Variation 3: Suspicious access to cloud credential files within a cloud instance
+### Suspicious access to Windows cloud credential files of various cloud providers
+Sev: Medium
 
-Name: Suspicious access to cloud credential files within a cloud instance
+### Suspicious access to Windows cloud credential files by an unusual process
+Sev: Low
 
-## Variation 4: Suspicious access to Windows cloud credential files of various cloud providers
+### Suspicious access to cloud credential files of various cloud providers
+Sev: Medium
 
-Name: Suspicious access to Windows cloud credential files of various cloud providers
-Severity: Medium
-
-## Variation 5: Suspicious access to Windows cloud credential files by an unusual process
-
-Name: Suspicious access to Windows cloud credential files by an unusual process
-Severity: Low
-
-## Variation 6: Suspicious access to cloud credential files of various cloud providers
-
-Name: Suspicious access to cloud credential files of various cloud providers
-Severity: Medium
-
-## Variation 7: Suspicious access to cloud credential files by an unusual process
-
-Name: Suspicious access to cloud credential files by an unusual process
-Severity: Low
+### Suspicious access to cloud credential files by an unusual process
+Sev: Low

@@ -1,30 +1,35 @@
 # Short-lived user account
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: Valid Accounts (T1078)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Hour
+src: analytics-alerts/alerts-by-name/short-lived-user-account
 
-ID: analytics/short-lived-user-account
-Severity: Low
-Type: analytics
-MITRE: Valid Accounts (T1078)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Identity Analytics
+## Description
 
 A user was created and deleted within a short period of time.
 
-## Goal
+## Attacker's goals
 
 Evasion using a valid account.
 
-## Response
+## Investigative actions
 
 Check the user who created the account and verify the activity. Confirm that the account creation was not accidental.
 
-## Variation 1: Abnormal short-lived user account
+## Variations (fields that differ from the rule above)
 
-Name: Abnormal short-lived user account
-Description: A user was observed creating and deleting an account a short time later. This user does not regularly create and delete accounts.
+### Abnormal short-lived user account
 
-## Variation 2: Short-lived hidden user account
+**Description:**
+A user was observed creating and deleting an account a short time later. This user does not regularly create and delete accounts.
 
-Name: Short-lived hidden user account
-Severity: Medium
-Description: A user was created with a name that mimics a machine account and later deleted within a short period of time. This may be an attacker's attempt to evade detection.
+### Short-lived hidden user account
+Sev: Medium
+
+**Description:**
+A user was created with a name that mimics a machine account and later deleted within a short period of time. This may be an attacker's attempt to evade detection.

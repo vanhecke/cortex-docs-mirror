@@ -1,12 +1,19 @@
 # Set 'Maximum password age' to '90 or fewer days, but not 0' in macOS
-
-ID: posture/finding-rules-set-maximum-password-age-to-90-or-fewer-days-but-not-0-in-macos
-Severity: Medium
+Sev: Medium
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000564
+FType: Maximum password age' to '90 or fewer days, but not 0' in macOS is not set
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-maximum-password-age-to-90-or-fewer-days-but-not-0-in-macos
+
+## Description
 
 Set 'Maximum password age' to '90 or fewer days, but not 0' in macOS to require periodic password changes, enhancing security. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

@@ -1,11 +1,17 @@
 # Athena Database is not encrypted at rest misconfiguration detected in code
+RuleID: APPSEC_AWS_77
+Sev: MEDIUM
+Cat: Storage
+Subcat: Encryption
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/storage/appsec-aws-77
 
-ID: appsec/appsec_aws_77
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 AWS Athena is a query service managed by AWS that uses standard SQL to analyze data directly in Amazon S3. Encryption of data while in transit between Amazon Athena and S3 is provided by default using SSL/TLS, but encryption of query results at rest is not enabled by default. Athena encryption at rest provides an additional layer of data protection by helping secure your data against unauthorized access to the underlying Amazon S3 storage. We recommend enabling encryption at rest.
 
-## Response
+## How to Fix
 
 Resource: aws_athena_database Arguments: encryption_configuration - (Optional) The encryption key block AWS Athena uses to decrypt the data in S3, such as an AWS Key Management Service (AWS KMS) key. An encryption_configuration block is documented below. resource "aws_athena_database" "example" { ... name = "database_name" + encryption_configuration { + encryption_option = var.encryption_option + kms_key = var.kms_key_arn + } ... }

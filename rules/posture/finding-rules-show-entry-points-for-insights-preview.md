@@ -1,12 +1,19 @@
 # Show entry points for insights (preview)
-
-ID: posture/finding-rules-show-entry-points-for-insights-preview
-Severity: Medium
+Sev: Medium
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: POWER_BI_TENANT
+FID: 160003125
+FType: Show entry points for insights (preview) is not configured
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/show-entry-points-for-insights-preview
+
+## Description
 
 Users in the organization can use entry points for requesting insights inside reports. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Visit Power BI using this url - https://app.powerbi.com/ Navigate to settings page from right panel. Click on Admin portal Choose the Tenant settings tab. Click on the Allow 'Show entry points for insights (preview)' under Insights settings Choose the toogle button according to the suggested recommended value .

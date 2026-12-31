@@ -1,24 +1,27 @@
 # A rare local administrator login
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts (T1078)
+ReqData: XDR Agent
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-rare-local-administrator-login
 
-ID: analytics/a-rare-local-administrator-login
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078)
-Tactics: Initial Access (TA0001)
-Data sources: XDR Agent
-Modules: Identity Analytics
+## Description
 
 A rare local administrator login was observed. This may indicate an attempt to change sensitive settings on the host.
 
-## Goal
+## Attacker's goals
 
 The attacker attempts to change sensitive settings on the host.
 
-## Response
+## Investigative actions
 
 Check for any other suspicious activity related to the host and the user involved in the alert.
 
-## Variation 1: Suspicious local administrator login
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious local administrator login
-Severity: Low
+### Suspicious local administrator login
+Sev: Low

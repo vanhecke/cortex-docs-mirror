@@ -1,32 +1,37 @@
 # A cloud snapshot of AWS database or storage was modified or shared
-
-ID: analytics/a-cloud-snapshot-of-aws-database-or-storage-was-modified-or-shared
-Severity: Informational
-Type: analytics_bioc
-MITRE: Transfer Data to Cloud Account (T1537)
-Tactics: Exfiltration (TA0010)
-Data sources: AWS Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Exfiltration (TA0010)
+Tech: Transfer Data to Cloud Account (T1537)
+ReqData: AWS Audit Log
+DetMods: Cloud
 Tags: Cloud Data Asset Disaster Recovery Risks, Cloud Data Asset Configuration, Data Detection & Response
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-cloud-snapshot-of-aws-database-or-storage-was-modified-or-shared
+
+## Description
 
 A cloud identity has shared a snapshot of an AWS database or storage instance.
 
-## Goal
+## Attacker's goals
 
 Exfiltrate sensitive data that resides on the snapshot.
 
-## Response
+## Investigative actions
 
 Check if the identity intended to modify the snapshot. Check if the identity performed additional malicious operations within the cloud environment.
 
-## Variation 1: Cloud snapshot of a database or storage instance was shared public
+## Variations (fields that differ from the rule above)
 
-Name: Cloud snapshot of a database or storage instance was shared public
-Severity: Low
-Response: Check if the identity intended to modify the snapshot. Check if the identity performed additional malicious operations within the cloud environment. Check if snapshot contained sensitive information and investigate aws account that shared it.
+### Cloud snapshot of a database or storage instance was shared public
+Sev: Low
 
-## Variation 2: Cloud snapshot of a database or storage instance was shared with an unknown AWS account
+**Investigative actions:**
+Check if the identity intended to modify the snapshot. Check if the identity performed additional malicious operations within the cloud environment. Check if snapshot contained sensitive information and investigate aws account that shared it.
 
-Name: Cloud snapshot of a database or storage instance was shared with an unknown AWS account
-Severity: Low
-Response: Check if the identity intended to modify the snapshot. Check if the identity performed additional malicious operations within the cloud environment. Check which AWS accounts the snapshot was shared with.
+### Cloud snapshot of a database or storage instance was shared with an unknown AWS account
+Sev: Low
+
+**Investigative actions:**
+Check if the identity intended to modify the snapshot. Check if the identity performed additional malicious operations within the cloud environment. Check which AWS accounts the snapshot was shared with.

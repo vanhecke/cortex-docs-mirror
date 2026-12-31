@@ -1,39 +1,40 @@
 # Abnormal User Login to Domain Controller
+Sev: Informational
+Tactic: Lateral Movement (TA0008); Privilege Escalation (TA0004)
+Tech: Valid Accounts (T1078); Use Alternate Authentication Material (T1550)
+ReqData: XDR Agent
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/abnormal-user-login-to-domain-controller
 
-ID: analytics/abnormal-user-login-to-domain-controller
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078), Use Alternate Authentication Material (T1550)
-Tactics: Lateral Movement (TA0008), Privilege Escalation (TA0004)
-Data sources: XDR Agent
-Modules: Identity Analytics
+## Description
 
 A user account has successfully logged on to a Domain Controller (DC), generating a Windows Event Log. This may be a sign of DC and Active Directory (AD) compromise.
 
-## Goal
+## Attacker's goals
 
 A malicious user may attempt to access a domain controller to access and control Active Directory.
 
-## Response
+## Investigative actions
 
 Ensure that the user is not a Domain Admin account. By default, Administrator groups have permission to access the domain controller. Check if the user is a service account that accesses a domain controller as part of its normal behavior. Verify that the user is not authenticating to group policy.
 
-## Variation 1: Rare RDP User Login to Domain Controller by an Abnormal Department
+## Variations (fields that differ from the rule above)
 
-Name: Rare RDP User Login to Domain Controller by an Abnormal Department
-Severity: Medium
-Description: A user account has successfully interactively logged on to a Domain Controller (DC), generating a Windows Event Log. This may be a sign of DC and Active Directory (AD) compromise.
+### Rare RDP User Login to Domain Controller by an Abnormal Department
+Sev: Medium
 
-## Variation 2: Abnormal RDP User Login to Domain Controller
+**Description:**
+A user account has successfully interactively logged on to a Domain Controller (DC), generating a Windows Event Log. This may be a sign of DC and Active Directory (AD) compromise.
 
-Name: Abnormal RDP User Login to Domain Controller
-Severity: Low
-Description: A user account has successfully interactively logged on to a Domain Controller (DC), generating a Windows Event Log. This may be a sign of DC and Active Directory (AD) compromise.
+### Abnormal RDP User Login to Domain Controller
+Sev: Low
 
-## Variation 3: RDP User Login to Domain Controller
+**Description:**
+A user account has successfully interactively logged on to a Domain Controller (DC), generating a Windows Event Log. This may be a sign of DC and Active Directory (AD) compromise.
 
-Name: RDP User Login to Domain Controller
+### RDP User Login to Domain Controller
 
-## Variation 4: Abnormal User Login to Domain Controller by an Abnormal Department
-
-Name: Abnormal User Login to Domain Controller by an Abnormal Department
+### Abnormal User Login to Domain Controller by an Abnormal Department

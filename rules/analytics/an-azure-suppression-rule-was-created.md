@@ -1,20 +1,23 @@
 # An Azure Suppression Rule was created
-
-ID: analytics/an-azure-suppression-rule-was-created
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685)
-Tactics: Defense Impairment (TA0112)
-Data sources: Azure Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685)
+ReqData: Azure Audit Log
+DetMods: Cloud
 Tags: Cloud Log Tampering Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/an-azure-suppression-rule-was-created
+
+## Description
 
 An Azure Suppression Rule was created.
 
-## Goal
+## Attacker's goals
 
 Bypass security measures.
 
-## Response
+## Investigative actions
 
 Investigate the user's activity to determine the cause of the alert.

@@ -1,33 +1,32 @@
 # First SSO access from ASN in organization
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts: Domain Accounts (T1078.002)
+ReqData: AzureAD; Azure SignIn Log; Idira; Duo; Google Workspace Authentication; Okta; OneLogin; PingOne
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/first-sso-access-from-asn-in-organization
 
-ID: analytics/first-sso-access-from-asn-in-organization
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Domain Accounts (T1078.002)
-Tactics: Initial Access (TA0001)
-Data sources: AzureAD, Azure SignIn Log, Idira, Duo, Google Workspace Authentication, Okta, OneLogin, PingOne
-Modules: Identity Analytics
+## Description
 
 An SSO authentication was made with a new ASN.
 
-## Goal
+## Attacker's goals
 
-Use an account that was possibly compromised to gain access to the network.
+[shared B0249]
 
-## Response
+## Investigative actions
 
 Confirm that the activity is benign (e.g. the provider or location is allowed or a new user). Verify if the ASN is an approved ASN to authenticate from. Follow further actions done by the user.
 
-## Variation 1: First successful SSO access from ASN in the organization via a suspicious IP
+## Variations (fields that differ from the rule above)
 
-Name: First successful SSO access from ASN in the organization via a suspicious IP
-Severity: Medium
+### First successful SSO access from ASN in the organization via a suspicious IP
+Sev: Medium
 
-## Variation 2: First SSO access from ASN in organization via a suspicious IP
+### First SSO access from ASN in organization via a suspicious IP
+Sev: Low
 
-Name: First SSO access from ASN in organization via a suspicious IP
-Severity: Low
-
-## Variation 3: First successful SSO access from ASN in the organization
-
-Name: First successful SSO access from ASN in the organization
+### First successful SSO access from ASN in the organization

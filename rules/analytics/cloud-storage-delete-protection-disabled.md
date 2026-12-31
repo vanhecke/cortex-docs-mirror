@@ -1,25 +1,30 @@
 # Cloud storage delete protection disabled
-
-ID: analytics/cloud-storage-delete-protection-disabled
-Severity: Informational
-Type: analytics_bioc
-MITRE: Inhibit System Recovery (T1490)
-Tactics: Impact (TA0040)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: Inhibit System Recovery (T1490)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: Cloud Data Asset Disaster Recovery Risks, Cloud Data Asset Protection Tampering, Data Detection & Response
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/cloud-storage-delete-protection-disabled
+
+## Description
 
 Delete protection of a cloud storage resource was disabled.
 
-## Goal
+## Attacker's goals
 
 Impair built-in protection of the cloud environment. This action may be a preliminary action before deleting the cloud resource itself.
 
-## Response
+## Investigative actions
 
 Confirm that the identity intended to disable deletion protection on this resource. Follow further actions done by the identity. Monitor this resource for other suspicious activities.
 
-## Variation 1: Cloud storage delete protection disabled by an unusual identity
+## Variations (fields that differ from the rule above)
 
-Name: Cloud storage delete protection disabled by an unusual identity
-Description: Delete protection of a cloud storage resource was disabled by an unusual identity.
+### Cloud storage delete protection disabled by an unusual identity
+
+**Description:**
+Delete protection of a cloud storage resource was disabled by an unusual identity.

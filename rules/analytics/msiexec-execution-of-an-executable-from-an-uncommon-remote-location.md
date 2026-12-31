@@ -1,36 +1,39 @@
 # Msiexec execution of an executable from an uncommon remote location
-
-ID: analytics/msiexec-execution-of-an-executable-from-an-uncommon-remote-location
-Severity: Informational
-Type: analytics_bioc
-MITRE: System Binary Proxy Execution: Msiexec (T1218.007)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: System Binary Proxy Execution: Msiexec (T1218.007)
+ReqData: XDR Agent
 Tags: LOLBIN Execution Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 7 Days
+src: analytics-alerts/alerts-by-name/msiexec-execution-of-an-executable-from-an-uncommon-remote-location
+
+## Description
 
 Msiexec is the command-line utility for the Windows Installer. Adversaries may abuse msiexec.exe to proxy execution of malicious payloads from remote locations.
 
-## Goal
+## Attacker's goals
 
 Evading security controls and executing arbitrary files from the web.
 
-## Response
+## Investigative actions
 
 Monitor the command-line arguments of msiexec.exe, For example, the command line - msiexec /i http://some_domain.com/www/executable.msi can be legitimate or malicious. Validate the following criteria, if none of them are correct, follow incident response procedures: Check execution of msiexec and the IP/Domain that used. Is the URL that is encoded in the command line trusted. Is executed DLL or MSI file known as legitimate. Is the initiating process legitimate and the user running it knows of its use.
 
-## Variation 1: Msiexec execution of an executable from an uncommon remote location by an RMM tool
+## Variations (fields that differ from the rule above)
 
-Name: Msiexec execution of an executable from an uncommon remote location by an RMM tool
-Severity: High
-Description: Msiexec is the command-line utility for the Windows Installer. Adversaries may abuse msiexec.exe to proxy execution of malicious payloads from remote locations. This process was executed by a Remote Monitoring & Management tool.
+### Msiexec execution of an executable from an uncommon remote location by an RMM tool
+Sev: High
 
-## Variation 2: Msiexec execution of an executable from an uncommon remote location with a specific port
+**Description:**
+Msiexec is the command-line utility for the Windows Installer. Adversaries may abuse msiexec.exe to proxy execution of malicious payloads from remote locations. This process was executed by a Remote Monitoring & Management tool.
 
-Name: Msiexec execution of an executable from an uncommon remote location with a specific port
-Severity: High
+### Msiexec execution of an executable from an uncommon remote location with a specific port
+Sev: High
 
-## Variation 3: Msiexec execution of an executable from an uncommon remote location without properties
+### Msiexec execution of an executable from an uncommon remote location without properties
+Sev: Medium
 
-Name: Msiexec execution of an executable from an uncommon remote location without properties
-Severity: Medium
-Description: Msiexec is the command-line utility for the Windows Installer. Adversaries may abuse msiexec.exe to proxy execution of malicious payloads from remote locations. Execution without properties is more common in malware.
+**Description:**
+Msiexec is the command-line utility for the Windows Installer. Adversaries may abuse msiexec.exe to proxy execution of malicious payloads from remote locations. Execution without properties is more common in malware.

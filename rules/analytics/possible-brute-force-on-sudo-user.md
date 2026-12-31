@@ -1,22 +1,26 @@
 # Possible brute force on sudo user
+Sev: Informational
+Tactic: Credential Access (TA0006)
+Tech: Brute Force: Password Guessing (T1110.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/possible-brute-force-on-sudo-user
 
-ID: analytics/possible-brute-force-on-sudo-user
-Severity: Informational
-Type: analytics
-MITRE: Brute Force: Password Guessing (T1110.001)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
+## Description
 
 A user executed an unusual amount of sudo commands in a short time period. This may indicate an attempt to guess the sudo password.
 
-## Goal
+## Attacker's goals
 
 The attacker may gain full privileges to the host.
 
-## Response
+## Investigative actions
 
 Verify which user ran these commands and if it is a legitimate behavior on this host.
 
-## Variation 1: Possible brute force on sudo user
+## Variations (fields that differ from the rule above)
 
-Severity: Low
+### Possible brute force on sudo user
+Sev: Low

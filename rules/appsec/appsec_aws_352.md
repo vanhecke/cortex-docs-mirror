@@ -1,11 +1,17 @@
 # NACL ingress allows all ports misconfiguration detected in code
+RuleID: APPSEC_AWS_352
+Sev: HIGH
+Cat: Public Exposure
+Subcat: Sensitive Ports
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec-aws-352
 
-ID: appsec/appsec_aws_352
-Severity: High
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule is checking to ensure that Network Access Control Lists (NACLs) in AWS do not allow ingress (incoming traffic) on all ports. This is a basic security measure aiming to reduce the potential exposure of your system. Allowing all ports for ingress can expose your system to unwanted or malicious traffic from any port, potentially opening the door for a cyber attack or system compromise. It's a good practise to limit the ports exposed to only those necessary for your system's operations to manage the security risks.
 
-## Response
+## How to Fix
 
 Resource: aws_network_acl_rule Arguments: from_port To fix this issue, specify the ports whenever you are creating a NACL ingress rule. Avoid using "-1" or "0" as the 'from_port' or 'to_port' as these denote all ports. resource "aws_network_acl_rule" "example" { network_acl_id = aws_network_acl.example.id rule_number = 200 egress = false protocol = "tcp" rule_action = "allow" cidr_block = "0.0.0.0/0" from_port = 80 to_port = 80 }

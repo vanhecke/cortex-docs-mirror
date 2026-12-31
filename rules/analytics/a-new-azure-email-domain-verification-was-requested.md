@@ -1,25 +1,30 @@
 # A new Azure email domain verification was requested
+Sev: Informational
+Tactic: Resource Development (TA0042)
+Tech: Compromise Accounts: Email Accounts (T1586.002)
+ReqData: Azure Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-new-azure-email-domain-verification-was-requested
 
-ID: analytics/a-new-azure-email-domain-verification-was-requested
-Severity: Informational
-Type: analytics_bioc
-MITRE: Compromise Accounts: Email Accounts (T1586.002)
-Tactics: Resource Development (TA0042)
-Data sources: Azure Audit Log
-Modules: Cloud
+## Description
 
 A new Azure email domain verification was requested.
 
-## Goal
+## Attacker's goals
 
 Use an existing domain to launch phishing attacks from your environment.
 
-## Response
+## Investigative actions
 
 Check if you recognize the added email domain.
 
-## Variation 1: A new Azure email domain verification was requested by an unusual identity
+## Variations (fields that differ from the rule above)
 
-Name: A new Azure email domain verification was requested by an unusual identity
-Severity: Low
-Description: A new Azure email domain verification was requested. The identity was not seen performing operations on this resource type in the last 30 days.
+### A new Azure email domain verification was requested by an unusual identity
+Sev: Low
+
+**Description:**
+A new Azure email domain verification was requested. The identity was not seen performing operations on this resource type in the last 30 days.

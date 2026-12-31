@@ -1,7 +1,11 @@
 # 3rd party security weakness found in code
+RuleID: APPSEC_SAST_1
+Sev: MEDIUM
+Cat: Sast
+FW: SAST
+Tags: cortex-cloud; appsec
+src: sast/appsec-sast-1
 
-ID: appsec/appsec_sast_1
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 Code weakness found in code

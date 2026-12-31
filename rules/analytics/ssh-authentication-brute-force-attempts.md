@@ -1,30 +1,33 @@
 # SSH authentication brute force attempts
+Sev: Informational
+Tactic: Credential Access (TA0006)
+Tech: Brute Force (T1110)
+ReqData: XDR Agent
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 15 Minutes
+DedupP: 3 Hours
+src: analytics-alerts/alerts-by-name/ssh-authentication-brute-force-attempts
 
-ID: analytics/ssh-authentication-brute-force-attempts
-Severity: Informational
-Type: analytics
-MITRE: Brute Force (T1110)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
-Modules: Identity Analytics
+## Description
 
 A user attempted to authenticate via SSH an excessive number of times in a short period. This may indicate a brute force attack.
 
-## Goal
+## Attacker's goals
 
 Attackers attempt to log in to a remote host.
 
-## Response
+## Investigative actions
 
 Verify any successful authentication by the user account referenced by the alert, as these can indicate the attacker managed to guess the credentials.
 
-## Variation 1: Successful SSH Brute Force
+## Variations (fields that differ from the rule above)
 
-Name: Successful SSH Brute Force
-Severity: Low
-Description: A user successfully authenticated via SSH after an excessive number of failures in a short period.
+### Successful SSH Brute Force
+Sev: Low
 
-## Variation 2: Possible SSH Brute Force
+**Description:**
+A user successfully authenticated via SSH after an excessive number of failures in a short period.
 
-Name: Possible SSH Brute Force
-Severity: Low
+### Possible SSH Brute Force
+Sev: Low

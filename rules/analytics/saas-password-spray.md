@@ -1,39 +1,36 @@
 # SaaS Password Spray
+Sev: Informational
+Tactic: Credential Access (TA0006); Resource Development (TA0042)
+Tech: Brute Force: Password Spraying (T1110.003); Brute Force: Password Guessing (T1110.001); Compromise Accounts: Cloud Accounts (T1586.003)
+ReqData: OpenAI Audit; Salesforce; Slack Audit Log
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/saas-password-spray
 
-ID: analytics/saas-password-spray
-Severity: Informational
-Type: analytics
-MITRE: Brute Force: Password Spraying (T1110.003), Brute Force: Password Guessing (T1110.001), Compromise Accounts: Cloud Accounts (T1586.003)
-Tactics: Credential Access (TA0006), Resource Development (TA0042)
-Data sources: OpenAI Audit, Salesforce, Slack Audit Log
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 An abnormally high amount of SaaS authentication attempts were seen within a short period of time. This may have resulted from a login password spray attack.
 
-## Goal
+## Attacker's goals
 
 An attacker may be attempting to gain unauthorized access to user accounts.
 
-## Response
+## Investigative actions
 
 See whether this was a legitimate action. Check if the user usually logs in from this country. Check whether a successful login was made after unsuccessful attempts.
 
-## Variation 1: SaaS Password Spray Involving a Honey User
+## Variations (fields that differ from the rule above)
 
-Name: SaaS Password Spray Involving a Honey User
-Severity: Medium
+### SaaS Password Spray Involving a Honey User
+Sev: Medium
 
-## Variation 2: SaaS Password Spray Threat Detected
+### SaaS Password Spray Threat Detected
+Sev: Medium
 
-Name: SaaS Password Spray Threat Detected
-Severity: Medium
+### SaaS Password Spray Activity Observed
+Sev: Low
 
-## Variation 3: SaaS Password Spray Activity Observed
-
-Name: SaaS Password Spray Activity Observed
-Severity: Low
-
-## Variation 4: SaaS Password Spray via a suspicious IP
-
-Name: SaaS Password Spray via a suspicious IP
-Severity: Low
+### SaaS Password Spray via a suspicious IP
+Sev: Low

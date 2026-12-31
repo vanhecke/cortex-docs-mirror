@@ -1,23 +1,26 @@
 # Windows CGO, actor process and action module with anomalous characteristics
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: User Execution (T1204)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/windows-cgo-actor-process-and-action-module-with-anomalous-characteristics
 
-ID: analytics/windows-cgo-actor-process-and-action-module-with-anomalous-characteristics
-Severity: Informational
-Type: analytics_bioc
-MITRE: User Execution (T1204)
-Tactics: Execution (TA0002)
-Data sources: XDR Agent
+## Description
 
 Windows CGO, actor process and action module with anomalous characteristics.
 
-## Goal
+## Attacker's goals
 
 Loading modules with anomalous characteristics that commonly appear in malicious activities.
 
-## Response
+## Investigative actions
 
 Investigate the loaded image and check if it is malicious. Investigate the CGO process and actor process that loaded the module and check if they are malicious.
 
-## Variation 1: Windows CGO, actor process and action module with very anomalous characteristics
+## Variations (fields that differ from the rule above)
 
-Name: Windows CGO, actor process and action module with very anomalous characteristics
-Severity: Low
+### Windows CGO, actor process and action module with very anomalous characteristics
+Sev: Low

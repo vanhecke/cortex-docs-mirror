@@ -1,33 +1,32 @@
 # A cloud function was created with an unusual runtime
+Sev: Low
+Tactic: Execution (TA0002)
+Tech: Serverless Execution (T1648)
+ReqData: AWS Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-cloud-function-was-created-with-an-unusual-runtime
 
-ID: analytics/a-cloud-function-was-created-with-an-unusual-runtime
-Severity: Low
-Type: analytics_bioc
-MITRE: Serverless Execution (T1648)
-Tactics: Execution (TA0002)
-Data sources: AWS Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 A cloud function was created with an unusual runtime.
 
-## Goal
+## Attacker's goals
 
 Execute arbitrary code in cloud environments.
 
-## Response
+## Investigative actions
 
 Examine the cloud function's code implementation and look for any unusual invocations. Check for any unusual activities within the same project.
 
-## Variation 1: A cloud function was created with an unusual runtime by a known cloud identity
+## Variations (fields that differ from the rule above)
 
-Name: A cloud function was created with an unusual runtime by a known cloud identity
-Severity: Informational
+### A cloud function was created with an unusual runtime by a known cloud identity
+Sev: Informational
 
-## Variation 2: A cloud function was created with a runtime that was not seen in the organization
+### A cloud function was created with a runtime that was not seen in the organization
 
-Name: A cloud function was created with a runtime that was not seen in the organization
-
-## Variation 3: A cloud function was created with a custom runtime
-
-Name: A cloud function was created with a custom runtime
-Severity: Medium
+### A cloud function was created with a custom runtime
+Sev: Medium

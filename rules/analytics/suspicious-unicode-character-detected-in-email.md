@@ -1,33 +1,32 @@
 # Suspicious Unicode character detected in email
-
-ID: analytics/suspicious-unicode-character-detected-in-email
-Severity: Informational
-Type: analytics_bioc
-MITRE: Masquerading (T1036), Social Engineering: Impersonation (T1684.001)
-Tactics: Stealth (TA0005)
-Data sources: Microsoft 365 Emails
-Modules: Email
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Masquerading (T1036); Social Engineering: Impersonation (T1684.001)
+ReqData: Microsoft 365 Emails
+DetMods: Email
 Tags: Evasion, Phishing
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-unicode-character-detected-in-email
+
+## Description
 
 Unicode characters can be used for obfuscation, allowing malicious actors to disguise harmful intent, URLs or attachments By embedding non-printing Unicode characters, attackers can bypass security filters and evade detection mechanisms Such characters may also be used for phishing attempts that appear legitimate to both users and security systems.
 
-## Goal
+## Attacker's goals
 
 Embedding suspicious Unicode characters in the email to appear legitimate, evade security filters and bypass detection mechanisms.
 
-## Response
+## Investigative actions
 
 Check the email address for any unusual spellings, missing letters, or unknown domains. If the message contains attachments or links, scrutinize them for any suspicious indications. Monitor further actions taken, such as file downloads or access to potentially malicious links.
 
-## Variation 1: Phishing terms obfuscation using Unicode characters detected in email
+## Variations (fields that differ from the rule above)
 
-Name: Phishing terms obfuscation using Unicode characters detected in email
-Severity: Low
+### Phishing terms obfuscation using Unicode characters detected in email
+Sev: Low
 
-## Variation 2: Words obfuscation using Unicode characters detected in email
+### Words obfuscation using Unicode characters detected in email
 
-Name: Words obfuscation using Unicode characters detected in email
-
-## Variation 3: Multiple suspicious Unicode characters detected in email
-
-Name: Multiple suspicious Unicode characters detected in email
+### Multiple suspicious Unicode characters detected in email

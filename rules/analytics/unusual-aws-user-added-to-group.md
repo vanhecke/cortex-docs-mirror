@@ -1,23 +1,26 @@
 # Unusual AWS user added to group
-
-ID: analytics/unusual-aws-user-added-to-group
-Severity: Low
-Type: analytics_bioc
-MITRE: Account Manipulation (T1098)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Persistence (TA0003)
+Tech: Account Manipulation (T1098)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/unusual-aws-user-added-to-group
+
+## Description
 
 AWS user added to AWS group, possibly to elevate privileges and gain more access to resources.
 
-## Goal
+## Attacker's goals
 
 Gain persistence and elevate privileges.
 
-## Response
+## Investigative actions
 
 Check if the action was done using an automation service. Check if there are any other suspicious activities originated from the same machine/executing user.
 
-## Variation 1: Unusual AWS user added to group from a Kubernetes Pod
+## Variations (fields that differ from the rule above)
 
-Name: Unusual AWS user added to group from a Kubernetes Pod
+### Unusual AWS user added to group from a Kubernetes Pod

@@ -1,11 +1,15 @@
 # Redshift credentials detected in code
+RuleID: APPSEC_SECRET_243
+Sev: HIGH
+Cat: Database Credentials
+FW: Git
+Tags: cortex-cloud; appsec
+src: secrets-security/appsec-secret-243
 
-ID: appsec/appsec_secret_243
-Severity: High
-Tags: cortex-cloud, appsec
+## Impact
 
 Redshift Credentials grant Critical Risk access to the data warehouse cluster. Exposure allows the attacker to execute queries, potentially leading to the theft or manipulation of large, sensitive datasets.
 
-## Response
+## How to Fix
 
-To remediate exposed Database credentials: Log in to your database administration tool or console. Identify the database user associated with the exposed connection string. Rotate the password for that specific database user immediately. Update the connection strings in your application configuration or secrets manager. Restart your application instances if necessary to apply the new connection string. Next, remove the secret from your codebase: Locate the exposed connection string in your codebase. Replace the hardcoded value with a secure variable or reference. Finally, clean your version control history: Permanently remove the sensitive data from your version control history to ensure it cannot be retrieved.
+[shared B0253]

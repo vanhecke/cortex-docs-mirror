@@ -1,24 +1,27 @@
 # Abnormal sensitive RPC traffic to multiple hosts
-
-ID: analytics/abnormal-sensitive-rpc-traffic-to-multiple-hosts
-Severity: Low
-Type: analytics
-MITRE: Remote Services (T1021)
-Tactics: Lateral Movement (TA0008)
-Data sources: Palo Alto Networks Firewall EAL Logs, XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Low
+Tactic: Lateral Movement (TA0008)
+Tech: Remote Services (T1021)
+ReqData: Palo Alto Networks Firewall EAL Logs; XDR Agent with eXtended Threat Hunting (XTH)
 Tags: NDR Lateral Movement Analytics
+ActP: 14 Days
+TestP: 5 Hours
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/abnormal-sensitive-rpc-traffic-to-multiple-hosts
+
+## Description
 
 The endpoint performed unfamiliar RPC activity to multiple hosts using a known sensitive interface.
 
-## Goal
+## Attacker's goals
 
 An adversary may enumerate different protocols to gain information and plan its lateral movement over the network.
 
-## Response
+## Investigative actions
 
 Check if the host is a newly deployed server that provides RPC based services to multiple hosts. Verify the legitimacy of the actor process (and its causality) that initiated this RPC traffic.
 
-## Variation 1: Abnormal sensitive RPC traffic to multiple IPs
+## Variations (fields that differ from the rule above)
 
-Name: Abnormal sensitive RPC traffic to multiple IPs
-Severity: Informational
+### Abnormal sensitive RPC traffic to multiple IPs
+Sev: Informational

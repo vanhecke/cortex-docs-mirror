@@ -1,11 +1,17 @@
 # Security policies missing descriptions in Palo Alto Networks devices misconfiguration detected in co
+RuleID: APPSEC_PAN_8
+Sev: LOW
+Cat: Public Exposure
+Subcat: Ingress Controls
+FW: Ansible
+Prov: OTHER
+Tags: cortex-cloud; appsec
+src: iac-security/logging/appsec-pan-8
 
-ID: appsec/appsec_pan_8
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule ensures that all security policies in Palo Alto Networks devices have a populated 'description' field. Descriptions are essential for providing context and understanding the purpose of each security rule, facilitating easier management and auditing of security policies. This check verifies that the description attribute in panos_security_rule resources is not empty, promoting better documentation and clarity in security rule definitions.
 
-## Response
+## How to Fix
 
 Palo Alto Networks Resource: panos_security_rule Attribute: description To mitigate this issue, ensure that every panos_security_rule resource contains a descriptive description attribute. This description should offer clear and concise information about the rule’s purpose, facilitating effective management and documentation of security policies. Secure Code Example: - name: Example tasks: - name: Example paloaltonetworks.panos.panos_security_rule: ... + description: "Block traffic from untrusted zones to critical servers" In this example, including meaningful descriptions in your security rules clarity and manageability of your security policies.

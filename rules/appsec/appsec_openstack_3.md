@@ -1,11 +1,17 @@
 # OpenStack Security groups allow ingress from 0.0.0.0:0 to port 3389 (tcp / udp) misconfiguration det
+RuleID: APPSEC_OPENSTACK_3
+Sev: LOW
+Cat: Public Exposure
+Subcat: Sensitive Ports
+FW: Terraform, Terraform Plan
+Prov: OTHER
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec-openstack-3
 
-ID: appsec/appsec_openstack_3
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 In OpenStack, firewall rules are used to allow or deny traffic to or from a specific network or subnet. When you create a firewall rule, you can specify the destination IP address or range that the rule applies to. This allows you to control which traffic is allowed or denied based on the destination IP of the traffic.
 
-## Response
+## How to Fix
 
 Resource: openstack_compute_secgroup_v2 Arguments: rule.to_port + rule.from_port resource "openstack_compute_secgroup_v2" "secgroup_1" { name = "my_secgroup" description = "my security group" rule { from_port = 3389 to_port = 3389 ip_protocol = "tcp" - cidr = "0.0.0.0/0" } }

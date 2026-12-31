@@ -1,22 +1,25 @@
 # Possible Search For Password Files
+Sev: Medium
+Tactic: Credential Access (TA0006)
+Tech: Unsecured Credentials: Credentials In Files (T1552.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Hour
+src: analytics-alerts/alerts-by-name/possible-search-for-password-files
 
-ID: analytics/possible-search-for-password-files
-Severity: Medium
-Type: analytics_bioc
-MITRE: Unsecured Credentials: Credentials In Files (T1552.001)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
+## Description
 
 Attackers often search for files that have passwords in them.
 
-## Goal
+## Attacker's goals
 
 Gain user-account credentials.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Possible Search For Password Files was initiated By An AI Agent
+## Variations (fields that differ from the rule above)
 
-Name: Possible Search For Password Files was initiated By An AI Agent
+### Possible Search For Password Files was initiated By An AI Agent

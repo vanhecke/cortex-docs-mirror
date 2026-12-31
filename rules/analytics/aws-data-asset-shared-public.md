@@ -1,20 +1,23 @@
 # AWS data asset shared public
-
-ID: analytics/aws-data-asset-shared-public
-Severity: Low
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log
-Modules: Cloud
+Sev: Low
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685)
+ReqData: AWS Audit Log
+DetMods: Cloud
 Tags: Cloud Data Asset Exfiltration, Data Detection & Response
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/aws-data-asset-shared-public
+
+## Description
 
 A data asset was publicly shared.
 
-## Goal
+## Attacker's goals
 
 The attacker wants to maintain indirect control over the resource. The attacker intends to allow public access, making it harder to detect future activity. Attackers are constantly monitoring for public assets to steal sensitive information.
 
-## Response
+## Investigative actions
 
 Check if the identity intended to change the state of the data asset to public. Change the access policy for the affected asset. Restrict permissions for the identity if needed.

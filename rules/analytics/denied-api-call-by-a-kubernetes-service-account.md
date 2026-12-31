@@ -1,29 +1,30 @@
 # Denied API call by a Kubernetes service account
-
-ID: analytics/denied-api-call-by-a-kubernetes-service-account
-Severity: Informational
-Type: analytics_bioc
-MITRE: User Execution (T1204)
-Tactics: Execution (TA0002)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log, Kubernetes Audit Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: User Execution (T1204)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log; Kubernetes Audit Logs
+DetMods: Cloud
 Tags: Kubernetes - API
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/denied-api-call-by-a-kubernetes-service-account
+
+## Description
 
 A Kubernetes service account API call was denied.
 
-## Goal
+## Attacker's goals
 
 Gain access to the Kubernetes cluster.
 
-## Response
+## Investigative actions
 
 Check whether the service account should be making this API call. Check service account's activity, including additional executed API calls.
 
-## Variation 1: Denied API call by Kubernetes service account for the first time in the cluster
+## Variations (fields that differ from the rule above)
 
-Name: Denied API call by Kubernetes service account for the first time in the cluster
-Severity: Low
+### Denied API call by Kubernetes service account for the first time in the cluster
+Sev: Low
 
-## Variation 2: Suspicious denied API call by a Kubernetes service account
-
-Name: Suspicious denied API call by a Kubernetes service account
+### Suspicious denied API call by a Kubernetes service account

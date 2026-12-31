@@ -1,23 +1,27 @@
 # Rare SMB session to a remote host
-
-ID: analytics/rare-smb-session-to-a-remote-host
-Severity: Low
-Type: analytics_bioc
-MITRE: Remote Services (T1021)
-Tactics: Lateral Movement (TA0008)
-Data sources: Palo Alto Networks Firewall traffic Logs, XDR Agent, Third-Party Firewalls
+Sev: Low
+Tactic: Lateral Movement (TA0008)
+Tech: Remote Services (T1021)
+ReqData: Palo Alto Networks Firewall traffic Logs; XDR Agent; Third-Party Firewalls
 Tags: NDR Lateral Movement Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 2 Days
+src: analytics-alerts/alerts-by-name/rare-smb-session-to-a-remote-host
+
+## Description
 
 The endpoint performed a rare SMB activity to a remote host.
 
-## Goal
+## Attacker's goals
 
 Attackers may use the SMB protocol in an attempt to move laterally in the network, and expand their foothold in the organization.
 
-## Response
+## Investigative actions
 
 Check whether the username used in the SMB connection is legitimate. Verify that this isn't IT activity.
 
-## Variation 1: Rare SMB session to a remote host
+## Variations (fields that differ from the rule above)
 
-Severity: Informational
+### Rare SMB session to a remote host
+Sev: Informational

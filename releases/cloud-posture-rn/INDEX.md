@@ -1,0 +1,87 @@
+# Cortex Cloud Posture Management Release Information
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- Cortex Cloud Posture Management Release Information | readme.md | CLOUD CLOUD-PM
+  - Features introduced in 2026 | readme/features-introduced-in-2026-cloud.md | CLOUD CLOUD-PM
+    - November 2026 | readme/features-introduced-in-2026-cloud/november-2026.md | CLOUD CLOUD-PM
+      - Release Highlights | readme/features-introduced-in-2026-cloud/november-2026/release-highlights.md | CLOUD CLOUD-PM
+      - Feature Enhancements | readme/features-introduced-in-2026-cloud/november-2026/feature-enhancements.md | CLOUD CLOUD-PM
+      - Changed Features | readme/features-introduced-in-2026-cloud/november-2026/changed-features.md | CLOUD CLOUD-PM
+    - September 6, 2026 | readme/features-introduced-in-2026-cloud/september-6-2026.md | CLOUD CLOUD-PM
+    - July 2026 | readme/features-introduced-in-2026-cloud/july-2026.md | CLOUD CLOUD-PM
+      - Release Highlights | readme/features-introduced-in-2026-cloud/july-2026/release-highlights.md | CLOUD CLOUD-PM
+      - Feature Enhancements | readme/features-introduced-in-2026-cloud/july-2026/feature-enhancements.md | CLOUD CLOUD-PM
+      - Changed Features | readme/features-introduced-in-2026-cloud/july-2026/changed-features.md | CLOUD CLOUD-PM
+    - May 17, 2026 | readme/features-introduced-in-2026-cloud/may-17-2026.md | CLOUD CLOUD-PM
+    - May 2026 | readme/features-introduced-in-2026-cloud/may-2026.md | CLOUD CLOUD-PM
+      - Release Highlights | readme/features-introduced-in-2026-cloud/may-2026/release-highlights.md | CLOUD CLOUD-PM
+      - Feature Enhancements | readme/features-introduced-in-2026-cloud/may-2026/feature-enhancements.md | CLOUD CLOUD-PM
+      - Changed Features | readme/features-introduced-in-2026-cloud/may-2026/changed-features.md | CLOUD CLOUD-PM
+    - February 22, 2026 | readme/features-introduced-in-2026-cloud/february-22-2026.md | CLOUD CLOUD-PM
+    - February 8, 2026 | readme/features-introduced-in-2026-cloud/february-08-2026.md | CLOUD CLOUD-PM
+    - February 2026 | readme/features-introduced-in-2026-cloud/february-2026.md | CLOUD CLOUD-PM
+      - Release Highlights | readme/features-introduced-in-2026-cloud/february-2026/release-highlights.md | CLOUD CLOUD-PM
+      - Feature Enhancements | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements.md | CLOUD CLOUD-PM
+        - AI Security | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/ai-security.md | CLOUD CLOUD-PM
+        - Application Security | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/application-security.md | CLOUD CLOUD-PM
+        - ASPM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/aspm.md | CLOUD CLOUD-PM
+        - Broker VM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/broker-vm.md | CLOUD CLOUD-PM
+        - Cloud ASM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cloud-asm.md | CLOUD CLOUD-PM
+        - Cloud Workspace Rules (CWP) | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cloud-workspace-rules-cwp.md | CLOUD CLOUD-PM
+        - Compliance | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/compliance.md | CLOUD CLOUD-PM
+        - Cortex Agentic Assistant | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cortex-agentic-assistant.md | CLOUD CLOUD-PM
+        - Cortex Query Language (XQL) | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cortex-query-language-xql.md | CLOUD CLOUD-PM
+        - CSPM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/cspm.md | CLOUD CLOUD-PM
+        - Data Security | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/data-security.md | CLOUD CLOUD-PM
+        - External Data Ingestion and Management | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/external-data-ingestion-and-management.md | CLOUD CLOUD-PM
+        - KSPM | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/kspm.md | CLOUD CLOUD-PM
+        - Licensing | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/licensing.md | CLOUD CLOUD-PM
+        - Playbooks | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/playbooks.md | CLOUD CLOUD-PM
+        - Playbooks and Scripts | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/playbooks-and-scripts.md | CLOUD CLOUD-PM
+        - RBAC and SBAC permissions | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/rbac-and-sbac-permissions.md | CLOUD CLOUD-PM
+        - Vulnerability Management | readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/vulnerability-management.md | CLOUD CLOUD-PM
+      - Changed Features | readme/features-introduced-in-2026-cloud/february-2026/changed-features.md | CLOUD CLOUD-PM
+  - Features introduced in 2025 | readme/features-introduced-in-2025-cloud.md | CLOUD CLOUD-PM
+    - November 23, 2025 | readme/features-introduced-in-2025-cloud/november-23-2025.md | CLOUD CLOUD-PM
+    - November 2025 | readme/features-introduced-in-2025-cloud/november-2025.md | CLOUD CLOUD-PM
+      - Release Highlights | readme/features-introduced-in-2025-cloud/november-2025/release-highlights.md | CLOUD CLOUD-PM
+      - Feature Enhancements | readme/features-introduced-in-2025-cloud/november-2025/feature-enhancements.md | CLOUD CLOUD-PM
+      - Changed Features | readme/features-introduced-in-2025-cloud/november-2025/changed-features.md | CLOUD CLOUD-PM
+    - July 2025 | readme/features-introduced-in-2025-cloud/july-2025.md | CLOUD CLOUD-PM
+      - Release Highlights | readme/features-introduced-in-2025-cloud/july-2025/release-highlights.md | CLOUD CLOUD-PM
+      - Feature Enhancements | readme/features-introduced-in-2025-cloud/july-2025/feature-enhancements.md | CLOUD CLOUD-PM
+    - April 2025 | readme/features-introduced-in-2025-cloud/april-2025.md | CLOUD CLOUD-PM
+      - Release Highlights | readme/features-introduced-in-2025-cloud/april-2025/release-highlights.md | CLOUD CLOUD-PM
+      - Feature Enhancements | readme/features-introduced-in-2025-cloud/april-2025/feature-enhancements.md | CLOUD CLOUD-PM
+  - Known Issues | readme/known-issues.md | CLOUD CLOUD-PM
+  - Maintenance releases | readme/maintenance-releases.md | CLOUD CLOUD-PM
+    - Broker VM 33.0.60 (Major) | readme/maintenance-releases/broker-vm-33060-major.md | CLOUD CLOUD-PM
+    - Broker VM 31.200.4 | readme/maintenance-releases/broker-vm-312004.md | CLOUD CLOUD-PM
+    - Broker VM 33.0.57 (Major) | readme/maintenance-releases/broker-vm-33057-major.md | CLOUD CLOUD-PM
+    - Broker VM 33.0.55 (Major) | readme/maintenance-releases/broker-vm-33055-major.md | CLOUD CLOUD-PM
+    - Broker VM 31.200.3 | readme/maintenance-releases/broker-vm-312003.md | CLOUD CLOUD-PM
+    - Broker VM 33.0.53 (Major) | readme/maintenance-releases/broker-vm-33053-major.md | CLOUD CLOUD-PM
+    - Broker VM 31.200.1 | readme/maintenance-releases/broker-vm-312001.md | CLOUD CLOUD-PM
+  - Previous maintenance releases | readme/previous-maintenance-releases.md | CLOUD CLOUD-PM
+    - Broker VM | readme/previous-maintenance-releases/broker-vm.md | CLOUD CLOUD-PM
+      - Broker VM 32.0.52 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-32052-major.md | CLOUD CLOUD-PM
+      - Broker VM 31.100.2 | readme/previous-maintenance-releases/broker-vm/broker-vm-311002.md | CLOUD CLOUD-PM
+      - Broker VM 32.0.51 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-32051-major.md | CLOUD CLOUD-PM
+      - Broker VM 31.0.58 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-31058-major.md | CLOUD CLOUD-PM
+      - Broker VM 31.0.57 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-31057-major.md | CLOUD CLOUD-PM
+      - Broker VM 30.0.63 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30063-major.md | CLOUD CLOUD-PM
+      - Broker VM 30.0.61 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30061-major.md | CLOUD CLOUD-PM
+      - Broker VM 30.0.52 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30052-major.md | CLOUD CLOUD-PM
+      - Broker VM 29.0.77 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-29077-major.md | CLOUD CLOUD-PM
+      - Broker VM 29.0.71 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-29071-major.md | CLOUD CLOUD-PM
+      - Broker VM 28.0.99 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-28099-major.md | CLOUD CLOUD-PM
+      - Broker VM 28.0.96 | readme/previous-maintenance-releases/broker-vm/broker-vm-28096-major.md | CLOUD CLOUD-PM
+  - Compliance standards updates | readme/compliance-standards-updates.md | CLOUD CLOUD-PM
+    - December 2026 | readme/compliance-standards-updates/december-2026.md | CLOUD CLOUD-PM
+    - October 2026 | readme/compliance-standards-updates/october-2026.md | CLOUD CLOUD-PM
+    - July 2026 | readme/compliance-standards-updates/july-2026.md | CLOUD CLOUD-PM
+    - June 2026 | readme/compliance-standards-updates/june-2026.md | CLOUD CLOUD-PM
+    - April 2026 | readme/compliance-standards-updates/april-2026.md | CLOUD CLOUD-PM
+    - February 2026 | readme/compliance-standards-updates/february-2026.md | CLOUD CLOUD-PM
+  - API Ingestions | readme/api-ingestion.md | CLOUD CLOUD-PM

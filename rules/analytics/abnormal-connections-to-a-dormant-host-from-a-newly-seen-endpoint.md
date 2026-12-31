@@ -1,23 +1,26 @@
 # Abnormal connections to a dormant host from a newly seen endpoint
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Remote System Discovery (T1018)
+ReqData: Palo Alto Networks Firewall traffic Logs; XDR Agent
+ActP: 14 Days
+TestP: 6 Hours
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/abnormal-connections-to-a-dormant-host-from-a-newly-seen-endpoint
 
-ID: analytics/abnormal-connections-to-a-dormant-host-from-a-newly-seen-endpoint
-Severity: Informational
-Type: analytics
-MITRE: Remote System Discovery (T1018)
-Tactics: Discovery (TA0007)
-Data sources: Palo Alto Networks Firewall traffic Logs, XDR Agent
+## Description
 
 The endpoint has performed multiple connections to an endpoint that is relatively inactive on the network.
 
-## Goal
+## Attacker's goals
 
 While probing the network, an attacker may discover dormant hosts. These inactive systems can then be used for lateral movement or privilege escalation.
 
-## Response
+## Investigative actions
 
 Validate that the source is not a sanctioned port scanner. Check for suspicious artifacts in the endpoint profile.
 
-## Variation 1: Abnormal connections to a dormant host
+## Variations (fields that differ from the rule above)
 
-Name: Abnormal connections to a dormant host
-Severity: Low
+### Abnormal connections to a dormant host
+Sev: Low

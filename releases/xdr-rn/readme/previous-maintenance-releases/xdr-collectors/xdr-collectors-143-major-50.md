@@ -1,0 +1,19 @@
+# XDR Collectors 1.4.3 (Major)
+Applies to: XDR
+src: cortex-xdr-6.x-rn/readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-50
+
+The XDR Collectors major release for Windows 1.4.3.1686 was released as part of the following releases of Cortex XDR:
+
+* 4.0 on February 16, 2025
+* 4.1 on April 27, 2025
+* 4.2 on July 20, 2025
+* 4.3 on November 9, 2025
+* 5.0 on January 25, 2026
+
+[shared B0241]
+
+| FEATURE/ISSUE | DESCRIPTION |
+|---|---|
+| New XDR Collector release versions for supporting different versions of Windows | To provide compatibility to older and newer versions of Windows, Cortex XDR now supports the following XDR Collector major versions:
+
+[shared B0242 B0243 B0244]

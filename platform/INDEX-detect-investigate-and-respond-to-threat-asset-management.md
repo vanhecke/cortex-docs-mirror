@@ -1,0 +1,52 @@
+# Asset management
+
+Up: INDEX-detect-investigate-and-respond-to-threat.md
+
+- Asset inventory overview | detect-investigate-and-respond-to-threats/asset-management/asset-inventory-overview.md | XSIAM XDR CLOUD-PM CLOUD-RT | Learn asset inventory concepts, features, and lifecycles in Cortex.
+- Asset ownership | detect-investigate-and-respond-to-threats/asset-management/asset-ownership.md | XSIAM XDR CLOUD-PM CLOUD-RT | Asset ownership adds an Owners field to asset records in the Cortex asset inventory, derived automatically from ownership tags.
+- All assets | detect-investigate-and-respond-to-threats/asset-management/all-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and manage all discovered assets in Cortex Asset Inventory.
+- All cloud assets | detect-investigate-and-respond-to-threats/asset-management/all-cloud-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and assess cloud assets and your cloud footprint in Cortex.
+  - Discovery Engine | detect-investigate-and-respond-to-threats/asset-management/all-cloud-assets/discovery-engine.md | XSIAM XDR CLOUD-PM CLOUD-RT | Learn how Cortex Discovery Engine identifies and discovers cloud assets.
+  - Asset hierarchy | detect-investigate-and-respond-to-threats/asset-management/all-cloud-assets/asset-hierarchy.md | XSIAM XDR CLOUD-PM CLOUD-RT | Explore asset relationships and hierarchy views in Cortex.
+- Asset classes | detect-investigate-and-respond-to-threats/asset-management/asset-classes~xsiam.md | XSIAM CLOUD-PM CLOUD-RT | Explore Cortex asset classes and the resources each class represents.
+  - AI assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/ai-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate AI assets in Cortex.
+  - API assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/api-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate API assets in Cortex.
+  - Application assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/application-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate application assets in Cortex.
+  - Code and Supply Chain Security assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/code-and-ci-cd-assets.md | XSIAM XDR | View code and supply chain security assets in Cortex.
+    - IaC resources assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/code-and-ci-cd-assets/iac-resources-assets.md | XSIAM CLOUD-PM CLOUD-RT | View infrastructure-as-code resource assets in Cortex.
+    - Repository assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/code-and-ci-cd-assets/repository-assets.md | XSIAM CLOUD-PM CLOUD-RT | View repository assets in Cortex.
+    - VCS organization assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/code-and-ci-cd-assets/vcs-organization-assets.md | XSIAM CLOUD-PM CLOUD-RT | View VCS organization assets in Cortex.
+    - CI/CD pipeline assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/code-and-ci-cd-assets/ci-cd-pipeline-assets.md | XSIAM CLOUD-PM CLOUD-RT | View CI/CD pipeline assets in Cortex.
+    - CI/CD instances assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/code-and-ci-cd-assets/ci-cd-instances-assets.md | XSIAM CLOUD-PM CLOUD-RT | View CI/CD instance assets in Cortex.
+    - Software package assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/code-and-ci-cd-assets/software-package-assets.md | XSIAM CLOUD-PM CLOUD-RT | View software package assets in Cortex.
+  - Compute assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View compute assets across your environment in Cortex.
+    - Container image assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/container-image-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate container image assets in Cortex.
+    - Serverless functions assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/serverless-functions-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate serverless function assets in Cortex.
+    - VM instances assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/vm-instances-assets.md | XSIAM CLOUD-PM CLOUD-RT | Track the virtual machines running in your cloud and on-premises environments.
+    - VM images assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/vm-images-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate virtual machine image assets in Cortex.
+    - Tanzu TAS assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/compute-assets/tanzu-tas-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | Review Tanzu Application Service (TAS) assets and their vulnerabilities in your environment.
+  - Data assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/data-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate data assets in Cortex.
+  - Device assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/device-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate device assets in Cortex.
+  - External Surface assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/external-surface-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View external surface assets discovered by Cortex.
+    - Website assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/external-surface-assets/website-assets.md | XSIAM CLOUD-PM CLOUD-RT | View and investigate website assets in Cortex.
+    - Service assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/external-surface-assets/service-assets.md | XSIAM CLOUD-PM CLOUD-RT | View and investigate service assets in Cortex.
+    - Domain assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/external-surface-assets/domain-assets.md | XSIAM CLOUD-PM CLOUD-RT | View and investigate domain assets in Cortex.
+    - Certificate assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/external-surface-assets/certificate-assets.md | XSIAM CLOUD-PM CLOUD-RT | View and investigate certificate assets in Cortex.
+    - External Surface attribution evidence | detect-investigate-and-respond-to-threats/asset-management/asset-classes/external-surface-assets/external-surface-attribution-evidence.md | XSIAM CLOUD-PM CLOUD-RT | Review external surface attribution evidence in Cortex.
+  - Identity assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/identity-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate identity assets in Cortex.
+  - Network assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/network-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate network assets in Cortex.
+  - Security services assets | detect-investigate-and-respond-to-threats/asset-management/asset-classes/security-services-assets.md | XSIAM XDR CLOUD-PM CLOUD-RT | View managed security service assets in Cortex.
+  - Code and CI/CD assets | cloud-inventory-and-environment/asset-classes/code-and-ci-cd-assets.md | CLOUD-PM CLOUD-RT | Review code repositories and CI/CD assets in your environment.
+- Asset groups | detect-investigate-and-respond-to-threats/asset-management/asset-groups.md | XSIAM XDR CLOUD-PM CLOUD-RT | Create and manage asset groups in Cortex for filtering and access control.
+- Manage Risk Scores | detect-investigate-and-respond-to-threats/asset-management/manage-asset-scores.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and investigate user and host risk scores in Cortex.
+- Asset configurations | detect-investigate-and-respond-to-threats/asset-management/asset-configurations.md | XSIAM XDR CLOUD-PM CLOUD-RT | Configure networks, application criteria, and asset roles in Cortex.
+  - Network configurations | detect-investigate-and-respond-to-threats/asset-management/asset-configurations/network-configuration.md | XSIAM XDR CLOUD-PM | Configure your internal network parameters, trusted networks, and external IP ranges to help Cortex identify and map your network assets.
+  - Application criteria | detect-investigate-and-respond-to-threats/asset-management/asset-configurations/application-criteria.md | XSIAM XDR CLOUD-PM CLOUD-RT | Configure application criteria for asset management in Cortex.
+  - Asset Roles | detect-investigate-and-respond-to-threats/asset-management/asset-configurations/asset-roles.md | XSIAM XDR CLOUD-PM CLOUD-RT | View and manage user and endpoint asset roles in Cortex.
+    - Manage Asset Roles for Endpoints | detect-investigate-and-respond-to-threats/asset-management/asset-configurations/asset-roles/manage-asset-roles-for-endpoints.md | XSIAM XDR CLOUD-PM CLOUD-RT | Manage endpoint asset roles in Cortex.
+    - Manage Asset Roles for Users | detect-investigate-and-respond-to-threats/asset-management/asset-configurations/asset-roles/manage-asset-roles-for-users.md | XSIAM XDR CLOUD-PM CLOUD-RT | Manage user asset roles in Cortex.
+      - Honey user | detect-investigate-and-respond-to-threats/asset-management/asset-configurations/asset-roles/manage-asset-roles-for-users/honey-user.md | XSIAM XDR CLOUD-PM CLOUD-RT | Configure and manage honey users in Cortex.
+  - Network configuration | asset-managment/asset-configurations/network-configuration.md | CLOUD-RT | Configure your internal network parameters, trusted networks, and external IP ranges to help Cortex Cloud identify and map your network...
+- Vulnerability Assessment | detect-investigate-and-respond-to-threats/asset-management/vulnerability-assessment.md | XSIAM XDR | Assess asset vulnerabilities and associated risk in Cortex.
+- Query the asset inventory via XQL | detect-investigate-and-respond-to-threats/asset-management/query-the-asset-inventory-via-xql.md | XSIAM | Query asset inventory data with XQL in Cortex XSIAM.
+- Asset classes | detect-investigate-and-respond-to-threats/asset-management/asset-classes.md | XDR | Cortex XDR organizes cloud, code, identity, network, and device resources into asset classes, providing inventory visibility, risk context,...

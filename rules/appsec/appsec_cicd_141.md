@@ -1,7 +1,10 @@
 # Packages insecurely installed through “npm install” command in Circle CI pipeline
+RuleID: APPSEC_CICD_141
+Sev: MEDIUM
+Cat: Dependency Chains
+Tags: cortex-cloud; appsec
+src: ci-cd-security/dependency-chains/appsec-cicd-141
 
-ID: appsec/appsec_cicd_141
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 In common package.json configurations, the "npm install" command updates and installs package versions. "npm install" doesn't check for package integrity, allowing attackers who have gained control of a dependency package to upload a malicious version, which is then downloaded and installed automatically when running "npm install".

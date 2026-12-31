@@ -1,38 +1,40 @@
 # Globally uncommon root domain from a signed process
-
-ID: analytics/globally-uncommon-root-domain-from-a-signed-process
-Severity: Low
-Type: analytics_bioc
-MITRE: System Binary Proxy Execution (T1218), Application Layer Protocol (T1071)
-Tactics: Stealth (TA0005), Command and Control (TA0011)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Stealth (TA0005); Command and Control (TA0011)
+Tech: System Binary Proxy Execution (T1218); Application Layer Protocol (T1071)
+ReqData: XDR Agent
 Tags: Global Anomaly Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/globally-uncommon-root-domain-from-a-signed-process
+
+## Description
 
 A signed process connected to an external domain that, on a global level, it usually doesn't connect to.
 
-## Goal
+## Attacker's goals
 
 Attackers may use various methods to execute code in the context of a signed process to avoid detection.
 
-## Response
+## Investigative actions
 
 Check the destination domain reputation. Check if the actor process loaded a suspicious dll before the alert. Check if the actor process was injected before the alert. Check if the process execution and connections are legitimate.
 
-## Variation 1: Globally uncommon root domain from an injected thread in a signed process
+## Variations (fields that differ from the rule above)
 
-Name: Globally uncommon root domain from an injected thread in a signed process
-Severity: High
-Description: An injected thread in a signed process connected to an external domain that, on a global level, it usually doesn't connect to.
-MITRE: System Binary Proxy Execution (T1218), Application Layer Protocol (T1071), Process Injection (T1055)
+### Globally uncommon root domain from an injected thread in a signed process
+Sev: High
+Tech: System Binary Proxy Execution (T1218); Application Layer Protocol (T1071); Process Injection (T1055)
 
-## Variation 2: Globally uncommon root domain from a signed process
+**Description:**
+An injected thread in a signed process connected to an external domain that, on a global level, it usually doesn't connect to.
 
-Severity: High
+### Globally uncommon root domain from a signed process
+Sev: High
 
-## Variation 3: Globally uncommon root domain from a signed process
+### Globally uncommon root domain from a signed process
+Sev: High
 
-Severity: High
-
-## Variation 4: Globally uncommon root domain from a signed process
-
-Severity: Medium
+### Globally uncommon root domain from a signed process
+Sev: Medium

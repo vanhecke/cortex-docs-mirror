@@ -1,19 +1,22 @@
 # Cloud Watch alarm deletion
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/cloud-watch-alarm-deletion
 
-ID: analytics/cloud-watch-alarm-deletion
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 A Cloud Watch alarm was deleted.
 
-## Goal
+## Attacker's goals
 
 Delete alarm to evade detection.
 
-## Response
+## Investigative actions
 
 Check the identity that deleted the alarm. Check the which resource were related to the deleted alarm.

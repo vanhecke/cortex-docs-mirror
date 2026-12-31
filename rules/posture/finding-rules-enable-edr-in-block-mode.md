@@ -1,12 +1,19 @@
 # Enable EDR in block mode
-
-ID: posture/finding-rules-enable-edr-in-block-mode
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000492
+FType: EDR in block mode is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-edr-in-block-mode
+
+## Description
 
 Enable EDR (Endpoint Detection and Response) in block mode to automatically block malicious activities. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

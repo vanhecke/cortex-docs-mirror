@@ -1,24 +1,27 @@
 # Short-lived Azure AD user account
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Valid Accounts (T1078)
+ReqData: AzureAD Audit Log
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/short-lived-azure-ad-user-account
 
-ID: analytics/short-lived-azure-ad-user-account
-Severity: Informational
-Type: analytics
-MITRE: Valid Accounts (T1078)
-Tactics: Stealth (TA0005)
-Data sources: AzureAD Audit Log
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 An Azure AD user was created and deleted within a short period of time.
 
-## Goal
+## Attacker's goals
 
 Evasion using a valid account.
 
-## Response
+## Investigative actions
 
 Check the user who created the account and verify the activity. Confirm that the account creation was not accidental.
 
-## Variation 1: Abnormal Short-lived Azure AD user account
+## Variations (fields that differ from the rule above)
 
-Name: Abnormal Short-lived Azure AD user account
-Severity: Low
+### Abnormal Short-lived Azure AD user account
+Sev: Low

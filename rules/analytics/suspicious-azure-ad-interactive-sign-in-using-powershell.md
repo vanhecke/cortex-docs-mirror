@@ -1,25 +1,30 @@
 # Suspicious Azure AD interactive sign-in using PowerShell
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts (T1078)
+ReqData: AzureAD
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-azure-ad-interactive-sign-in-using-powershell
 
-ID: analytics/suspicious-azure-ad-interactive-sign-in-using-powershell
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078)
-Tactics: Initial Access (TA0001)
-Data sources: AzureAD
-Modules: Identity Analytics
+## Description
 
 A user interactively logged in to Azure AD via PowerShell.
 
-## Goal
+## Attacker's goals
 
 The attacker attempts to gain access to the organization's resources.
 
-## Response
+## Investigative actions
 
 Analyze the actions taken by the user during the session and verify that this is a legitimate session. Look for signs that the user account is compromised (e.g. abnormal logins, unusual activity).
 
-## Variation 1: Unusual Azure AD interactive sign-in using PowerShell
+## Variations (fields that differ from the rule above)
 
-Name: Unusual Azure AD interactive sign-in using PowerShell
-Severity: Low
-Description: A user interactively logged in to Azure AD via PowerShell from an unusual geolocation or ASN.
+### Unusual Azure AD interactive sign-in using PowerShell
+Sev: Low
+
+**Description:**
+A user interactively logged in to Azure AD via PowerShell from an unusual geolocation or ASN.

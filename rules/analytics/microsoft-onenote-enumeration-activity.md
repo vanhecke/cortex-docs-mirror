@@ -1,20 +1,23 @@
 # Microsoft OneNote enumeration activity
-
-ID: analytics/microsoft-onenote-enumeration-activity
-Severity: Informational
-Type: analytics
-MITRE: Cloud Service Discovery (T1526)
-Tactics: Discovery (TA0007)
-Data sources: Azure Audit Log, Microsoft Graph Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Cloud Service Discovery (T1526)
+ReqData: Azure Audit Log; Microsoft Graph Logs
+DetMods: Cloud
 Tags: Microsoft Graph Activity Logs
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/microsoft-onenote-enumeration-activity
+
+## Description
 
 The Microsoft Graph API was used to enumerate Microsoft OneNote items.
 
-## Goal
+## Attacker's goals
 
 To extract sensitive information stored in Microsoft OneNote.
 
-## Response
+## Investigative actions
 
 Determine which OneNote items were enumerated and whether they contained any sensitive information. Investigate the identity following actions.

@@ -1,11 +1,17 @@
 # Amazon EMR clusters' security groups are open to the world misconfiguration detected in code
+RuleID: APPSEC2_AWS_7
+Sev: LOW
+Cat: Public Exposure
+Subcat: Ingress Controls
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec2-aws-7
 
-ID: appsec/appsec2_aws_7
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 It is generally a good security practice to ensure that the security groups for your Amazon EMR clusters are not open to the world, as this means that the clusters are only accessible from within your private network or from certain approved IP addresses or security groups. This can help to protect your EMR clusters from unauthorized access, as external parties will not be able to connect to them over the internet.
 
-## Response
+## How to Fix
 
 Resource: aws_emr_cluster and aws_security_group Arguments: ingress of aws_security_group resource "aws_emr_cluster" "cluster_ok" { name = "emr-test-arn" release_label = "emr-4.6.0" applications = ["Spark"] ec2_attributes { emr_managed_master_security_group = aws_security_group.block_access_ok.id emr_managed_slave_security_group = aws_security_group.block_access_ok.id instance_profile = "connected_to_aws_iam_instance_profile" } } resource "aws_security_group" "block_access_ok" { name = "block_access" description = "Block all traffic" ingress { from_port = 0 to_port = 0 protocol = "-1" cidr_blocks = ["10.0.0.0/16"] } egress { from_port = 0 to_port = 0 protocol = "-1" cidr_blocks = ["10.0.0.0/16"] } }

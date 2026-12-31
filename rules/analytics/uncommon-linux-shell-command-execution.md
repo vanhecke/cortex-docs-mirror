@@ -1,107 +1,82 @@
 # Uncommon Linux shell command execution
-
-ID: analytics/uncommon-linux-shell-command-execution
-Severity: Informational
-Type: analytics_bioc
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059)
-Tactics: Execution (TA0002)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059)
+ReqData: XDR Agent
 Tags: Shell Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-linux-shell-command-execution
+
+## Description
 
 An unusual process execution of a shell command on Linux. This action may indicate possible exploitation or shell command execution via a backdoor.
 
-## Goal
+## Attacker's goals
 
 An attacker may attempt to execute a malicious shell command on the system.
 
-## Response
+## Investigative actions
 
 Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow. Check the executed shell command (and possible child processes) for malicious actions.
 
-## Variation 1: Uncommon Linux shell command execution by a BAS solution
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon Linux shell command execution by a BAS solution
-Severity: High
+### Uncommon Linux shell command execution by a BAS solution
+Sev: High
 
-## Variation 2: Uncommon Linux shell command execution disabling firewall
+### Uncommon Linux shell command execution disabling firewall
+Sev: High
+Tactic: Execution (TA0002); Defense Impairment (TA0112)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059); Disable or Modify Tools (T1685)
 
-Name: Uncommon Linux shell command execution disabling firewall
-Severity: High
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059), Disable or Modify Tools (T1685)
-Tactics: Execution (TA0002), Defense Impairment (TA0112)
+### Uncommon Linux shell command execution, possibly running LinPEAS
+Sev: High
+Tactic: Execution (TA0002); Privilege Escalation (TA0004)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059); Exploitation for Privilege Escalation (T1068)
 
-## Variation 3: Uncommon Linux shell command execution, possibly running LinPEAS
+### Uncommon Linux shell command execution using exploitation tool
+Sev: High
 
-Name: Uncommon Linux shell command execution, possibly running LinPEAS
-Severity: High
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059), Exploitation for Privilege Escalation (T1068)
-Tactics: Execution (TA0002), Privilege Escalation (TA0004)
+### Uncommon Linux shell command execution taking a screenshot
+Sev: Low
+Tactic: Execution (TA0002); Collection (TA0009)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059); Screen Capture (T1113)
 
-## Variation 4: Uncommon Linux shell command execution using exploitation tool
+### Uncommon Linux shell command execution trying to gather information about the system
+Sev: Low
+Tactic: Execution (TA0002); Discovery (TA0007)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059); System Information Discovery (T1082); Software Discovery (T1518); Account Discovery (T1087); Account Discovery: Local Account (T1087.001); System Owner/User Discovery (T1033); Network Service Discovery (T1046); System Network Configuration Discovery (T1016); System Network Connections Discovery (T1049); File and Directory Discovery (T1083); Peripheral Device Discovery (T1120); Software Discovery: Security Software Discovery (T1518.001)
 
-Name: Uncommon Linux shell command execution using exploitation tool
-Severity: High
+### Uncommon Linux shell command execution loading a kernel module
+Sev: Low
+Tactic: Execution (TA0002); Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059); Boot or Logon Autostart Execution: Kernel Modules and Extensions (T1547.006)
 
-## Variation 5: Uncommon Linux shell command execution taking a screenshot
+### Uncommon Linux shell command execution, possibly granting file execution permissions
+Sev: Low
+Tactic: Execution (TA0002); Defense Impairment (TA0112)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059); File and Directory Permissions Modification (T1222)
 
-Name: Uncommon Linux shell command execution taking a screenshot
-Severity: Low
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059), Screen Capture (T1113)
-Tactics: Execution (TA0002), Collection (TA0009)
+### Uncommon Linux shell command execution running a network tool
+Sev: Low
+Tactic: Execution (TA0002); Discovery (TA0007)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059); Network Service Discovery (T1046)
 
-## Variation 6: Uncommon Linux shell command execution trying to gather information about the system
+### Uncommon Linux shell command execution setting a scheduled task
+Sev: Low
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059); Scheduled Task/Job (T1053)
 
-Name: Uncommon Linux shell command execution trying to gather information about the system
-Severity: Low
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059), System Information Discovery (T1082), Software Discovery (T1518), Account Discovery (T1087), Account Discovery: Local Account (T1087.001), System Owner/User Discovery (T1033), Network Service Discovery (T1046), System Network Configuration Discovery (T1016), System Network Connections Discovery (T1049), File and Directory Discovery (T1083), Peripheral Device Discovery (T1120), Software Discovery: Security Software Discovery (T1518.001)
-Tactics: Execution (TA0002), Discovery (TA0007)
+### Uncommon Linux shell command execution running a process kill command
+Sev: Low
 
-## Variation 7: Uncommon Linux shell command execution loading a kernel module
+### Uncommon Linux shell command execution with su/sudo elevation
 
-Name: Uncommon Linux shell command execution loading a kernel module
-Severity: Low
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059), Boot or Logon Autostart Execution: Kernel Modules and Extensions (T1547.006)
-Tactics: Execution (TA0002), Persistence (TA0003), Privilege Escalation (TA0004)
+### Uncommon Linux shell command execution accessing history (e.g. bash history or login records)
+Tactic: Execution (TA0002); Credential Access (TA0006)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004); Command and Scripting Interpreter (T1059); Unsecured Credentials: Shell History (T1552.003)
 
-## Variation 8: Uncommon Linux shell command execution, possibly granting file execution permissions
+### Uncommon Linux shell command execution from a scripting language interpreter
 
-Name: Uncommon Linux shell command execution, possibly granting file execution permissions
-Severity: Low
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059), File and Directory Permissions Modification (T1222)
-Tactics: Execution (TA0002), Defense Impairment (TA0112)
-
-## Variation 9: Uncommon Linux shell command execution running a network tool
-
-Name: Uncommon Linux shell command execution running a network tool
-Severity: Low
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059), Network Service Discovery (T1046)
-Tactics: Execution (TA0002), Discovery (TA0007)
-
-## Variation 10: Uncommon Linux shell command execution setting a scheduled task
-
-Name: Uncommon Linux shell command execution setting a scheduled task
-Severity: Low
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059), Scheduled Task/Job (T1053)
-
-## Variation 11: Uncommon Linux shell command execution running a process kill command
-
-Name: Uncommon Linux shell command execution running a process kill command
-Severity: Low
-
-## Variation 12: Uncommon Linux shell command execution with su/sudo elevation
-
-Name: Uncommon Linux shell command execution with su/sudo elevation
-
-## Variation 13: Uncommon Linux shell command execution accessing history (e.g. bash history or login records)
-
-Name: Uncommon Linux shell command execution accessing history (e.g. bash history or login records)
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004), Command and Scripting Interpreter (T1059), Unsecured Credentials: Shell History (T1552.003)
-Tactics: Execution (TA0002), Credential Access (TA0006)
-
-## Variation 14: Uncommon Linux shell command execution from a scripting language interpreter
-
-Name: Uncommon Linux shell command execution from a scripting language interpreter
-
-## Variation 15: Uncommon Linux shell command execution executed from within a web server
-
-Name: Uncommon Linux shell command execution executed from within a web server
+### Uncommon Linux shell command execution executed from within a web server

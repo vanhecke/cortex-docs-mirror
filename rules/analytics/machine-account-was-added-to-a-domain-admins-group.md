@@ -1,20 +1,23 @@
 # Machine account was added to a domain admins group
-
-ID: analytics/machine-account-was-added-to-a-domain-admins-group
-Severity: Medium
-Type: analytics_bioc
-MITRE: Valid Accounts: Domain Accounts (T1078.002)
-Tactics: Privilege Escalation (TA0004)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Identity Analytics
+Sev: Medium
+Tactic: Privilege Escalation (TA0004)
+Tech: Valid Accounts: Domain Accounts (T1078.002)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Identity Analytics
 Tags: Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/machine-account-was-added-to-a-domain-admins-group
+
+## Description
 
 A machine account was added to a domain admins group.
 
-## Goal
+## Attacker's goals
 
 Privilege escalation using a valid account.
 
-## Response
+## Investigative actions
 
 Check the user who added the account to the group and verify its activity.

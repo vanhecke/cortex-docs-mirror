@@ -1,30 +1,35 @@
 # Office process spawned with suspicious command-line arguments
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: Process Injection: Process Hollowing (T1055.012)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/office-process-spawned-with-suspicious-command-line-arguments
 
-ID: analytics/office-process-spawned-with-suspicious-command-line-arguments
-Severity: Low
-Type: analytics_bioc
-MITRE: Process Injection: Process Hollowing (T1055.012)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+## Description
 
 An Office process was executed with LOLBIN-like command-line arguments. This behavior is exhibited in the VBA-RunPE tool that executes executables from the memory of Word/Excel/PowerPoint.
 
-## Goal
+## Attacker's goals
 
 Execute arbitrary code or run malicious applications undetected.
 
-## Response
+## Investigative actions
 
 Check the file that spawns the office application and search for macros, formulas, or scripts.
 
-## Variation 1: Masqueraded office process spawned with suspicious command-line arguments
+## Variations (fields that differ from the rule above)
 
-Name: Masqueraded office process spawned with suspicious command-line arguments
-Severity: Medium
-Description: An executable masquerading an office process was executed with LOLBIN-like command-line arguments.
-MITRE: Process Injection: Process Hollowing (T1055.012), Masquerading (T1036)
+### Masqueraded office process spawned with suspicious command-line arguments
+Sev: Medium
+Tech: Process Injection: Process Hollowing (T1055.012); Masquerading (T1036)
 
-## Variation 2: PowerPoint process accesses a suspicious PPAM file
+**Description:**
+An executable masquerading an office process was executed with LOLBIN-like command-line arguments.
 
-Name: PowerPoint process accesses a suspicious PPAM file
-Description: A PowerPoint process opened a PPAM file which might be used to execute malicious code.
+### PowerPoint process accesses a suspicious PPAM file
+
+**Description:**
+A PowerPoint process opened a PPAM file which might be used to execute malicious code.

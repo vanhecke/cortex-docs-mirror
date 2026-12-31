@@ -1,19 +1,22 @@
 # AWS resource discovery
+Sev: Low
+Tactic: Discovery (TA0007)
+Tech: Account Discovery: Cloud Account (T1087.004)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/aws-resource-discovery
 
-ID: analytics/aws-resource-discovery
-Severity: Low
-Type: analytics_bioc
-MITRE: Account Discovery: Cloud Account (T1087.004)
-Tactics: Discovery (TA0007)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 A cloud identity has enumerated resources.
 
-## Goal
+## Attacker's goals
 
 Obtaining a list of resources that could be targeted for lateral movement.
 
-## Response
+## Investigative actions
 
-Investigate any unusual activity originating from the suspected identity.
+[shared B0247]

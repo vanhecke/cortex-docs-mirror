@@ -1,11 +1,17 @@
 # IAM policies allow data exfiltration misconfiguration detected in code
+RuleID: APPSEC_AWS_288
+Sev: HIGH
+Cat: IAM
+Subcat: Overly Permissive
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/iam/appsec-aws-288
 
-ID: appsec/appsec_aws_288
-Severity: High
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule is checking to ensure that Identity and Access Management (IAM) policies do not permit data exfiltration. It is part of the IAM category of policies. Data exfiltration, or data theft, is a security breach that occurs when an organization's data is copied, transferred or retrieved from a computer or server without authorization. If an IAM policy allows data exfiltration, it could lead to serious security incidents and potential loss of sensitive data to unauthorized individuals or organizations. Therefore, it's extremely important to ensure that IAM policies are robustly designed to prevent data exfiltration.
 
-## Response
+## How to Fix
 
 Resource: aws_iam_policy Arguments: policy To fix this issue, you need to limit the permissions of your IAM policies to prevent data exfiltration. You should deny any actions that allow the read or write of data to AWS services outside of the ones required. More detail can be found here: https://cloudsplaining.readthedocs.io/en/latest/glossary/data-exfiltration/ resource "aws_iam_policy" "restrict_exfil" { name = "prevent_data_exfil" path = "/" description = "IAM policy to prevent data exfiltration" policy = <<EOF { "Version": "2012-10-17", "Statement": [ { "Sid": "DenyAllOutsideTraffic", "Effect": "Deny", "NotAction": [ "s3:GetObject", "dynamodb:GetItem", "kms:Decrypt" ], "Resource": "*" } ] } EOF }

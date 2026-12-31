@@ -1,19 +1,22 @@
 # Multiple Rare Process Executions in Organization
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: User Execution (T1204)
+ReqData: XDR Agent
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 30 Days
+src: analytics-alerts/alerts-by-name/multiple-rare-process-executions-in-organization
 
-ID: analytics/multiple-rare-process-executions-in-organization
-Severity: Informational
-Type: analytics
-MITRE: User Execution (T1204)
-Tactics: Execution (TA0002)
-Data sources: XDR Agent
-Modules: Identity Analytics
+## Description
 
 Multiple unusual processes were executed in the organization. This may be indicative of a compromised account.
 
-## Goal
+## Attacker's goals
 
 Unusual processes may be executed for various purposes, including exfiltration, lateral movement, etc.
 
-## Response
+## Investigative actions
 
 Investigate the processes that were executed to determine if they were used for legitimate purposes or malicious activity.

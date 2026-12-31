@@ -1,34 +1,35 @@
 # Uncommon signed process execution by scheduled task
-
-ID: analytics/uncommon-signed-process-execution-by-scheduled-task
-Severity: Informational
-Type: analytics_bioc
-MITRE: Scheduled Task/Job (T1053)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Scheduled Task/Job (T1053)
+ReqData: XDR Agent
 Tags: Scheduled tasks Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-signed-process-execution-by-scheduled-task
+
+## Description
 
 An uncommon process was executed by a scheduled task.
 
-## Goal
+## Attacker's goals
 
 Attackers may attempt to gain persistence, privilege escalation or proxy execution on the endpoint using scheduled tasks.
 
-## Response
+## Investigative actions
 
 Review the process executed by the schedule task. Investigate the specific scheduled task execution chain. Check if the vendor is known in the organization for creating scheduled tasks to execute his product.
 
-## Variation 1: Uncommon Microsoft signed process execution by scheduled task
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon Microsoft signed process execution by scheduled task
+### Uncommon Microsoft signed process execution by scheduled task
 
-## Variation 2: Uncommon signed process execution by scheduled task on a sensitive server
+### Uncommon signed process execution by scheduled task on a sensitive server
+Sev: Low
 
-Name: Uncommon signed process execution by scheduled task on a sensitive server
-Severity: Low
+### Rare signed process execution by scheduled task
+Sev: Low
 
-## Variation 3: Rare signed process execution by scheduled task
-
-Name: Rare signed process execution by scheduled task
-Severity: Low
-Description: A rare process was executed by a scheduled task.
+**Description:**
+A rare process was executed by a scheduled task.

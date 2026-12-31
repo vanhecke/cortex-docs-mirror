@@ -1,12 +1,19 @@
 # Restrict file versions visibility for guest
-
-ID: posture/finding-rules-restrict-file-versions-visibility-for-guest
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: WRIKE_ACCOUNT
+FID: 160002900
+FType: File versions visibility for guest is not restricted
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/restrict-file-versions-visibility-for-guest
+
+## Description
 
 This setting allows hiding file versions while sharing. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Log into the application. Click on the profile icon in the top right corner. Click on 'Settings'. Click on 'Security' from the left panel. Navigate to the 'External sharing policy' section. Select the check box as suggested for 'Restrict file versions visibility' under 'File approvals'. Click on the 'Save changes' button.

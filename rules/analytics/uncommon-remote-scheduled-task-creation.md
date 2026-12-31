@@ -1,29 +1,30 @@
 # Uncommon remote scheduled task creation
-
-ID: analytics/uncommon-remote-scheduled-task-creation
-Severity: Low
-Type: analytics_bioc
-MITRE: Scheduled Task/Job (T1053)
-Tactics: Execution (TA0002)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Execution (TA0002)
+Tech: Scheduled Task/Job (T1053)
+ReqData: XDR Agent
 Tags: Scheduled tasks Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-remote-scheduled-task-creation
+
+## Description
 
 The schtasks.exe command enables creating, deleting, querying, changing, running, and ending scheduled tasks on a local or remote computer. Adversaries may attempt to use the command to execute programs or persist malware on remote machines.
 
-## Goal
+## Attacker's goals
 
 Attackers can attempt to use the command to execute programs or persist malware on remote endpoints.
 
-## Response
+## Investigative actions
 
 Investigate the initiator process and whether it should create remote tasks. Investigate the scheduled task execution on the remote machine.
 
-## Variation 1: Uncommon remote scheduled task creation via RDP by an AI agent
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon remote scheduled task creation via RDP by an AI agent
-Severity: High
+### Uncommon remote scheduled task creation via RDP by an AI agent
+Sev: High
 
-## Variation 2: Uncommon remote scheduled task creation by a remote actor via RDP
-
-Name: Uncommon remote scheduled task creation by a remote actor via RDP
-Severity: High
+### Uncommon remote scheduled task creation by a remote actor via RDP
+Sev: High

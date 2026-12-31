@@ -1,48 +1,44 @@
 # A compute-attached identity executed API calls outside the instance's region
-
-ID: analytics/a-compute-attached-identity-executed-api-calls-outside-the-instance-s-region
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Cloud Accounts (T1078.004), Steal Application Access Token (T1528), Unsecured Credentials (T1552)
-Tactics: Initial Access (TA0001), Credential Access (TA0006)
-Data sources: AWS Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Initial Access (TA0001); Credential Access (TA0006)
+Tech: Valid Accounts: Cloud Accounts (T1078.004); Steal Application Access Token (T1528); Unsecured Credentials (T1552)
+ReqData: AWS Audit Log
+DetMods: Cloud
 Tags: Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-compute-attached-identity-executed-api-calls-outside-the-instance-s-region
+
+## Description
 
 A compute-attached identity performed actions outside the compute instance region.
 
-## Goal
+## Attacker's goals
 
 Exfiltrate token and abuse it remotely.
 
-## Response
+## Investigative actions
 
 Verify whether the compute-attached identity's credentials were intentionally used remotely. Check what API calls were executed using instance's attached role. Check if the suspected instance is compromised.
 
-## Variation 1: A compute-attached identity executed API calls outside the Lambda function's region
+## Variations (fields that differ from the rule above)
 
-Name: A compute-attached identity executed API calls outside the Lambda function's region
-Description: A compute-attached identity performed actions outside the Lambda function region.
+### A compute-attached identity executed API calls outside the Lambda function's region
 
-## Variation 2: A compute-attached identity executed API calls outside the instance's region from an unusual geolocation and ASN
+**Description:**
+A compute-attached identity performed actions outside the Lambda function region.
 
-Name: A compute-attached identity executed API calls outside the instance's region from an unusual geolocation and ASN
-Severity: High
+### A compute-attached identity executed API calls outside the instance's region from an unusual geolocation and ASN
+Sev: High
 
-## Variation 3: A compute-attached identity executed API calls outside the instance's region from an unusual geolocation
+### A compute-attached identity executed API calls outside the instance's region from an unusual geolocation
+Sev: Medium
 
-Name: A compute-attached identity executed API calls outside the instance's region from an unusual geolocation
-Severity: Medium
+### A compute-attached identity executed API calls outside the instance's region from an unusual ASN
+Sev: Low
 
-## Variation 4: A compute-attached identity executed API calls outside the instance's region from an unusual ASN
+### A compute-attached identity executed API calls outside the instance's region
+Sev: Low
 
-Name: A compute-attached identity executed API calls outside the instance's region from an unusual ASN
-Severity: Low
-
-## Variation 5: A compute-attached identity executed API calls outside the instance's region
-
-Severity: Low
-
-## Variation 6: A compute-attached identity failed to execute API calls outside the instance's region
-
-Name: A compute-attached identity failed to execute API calls outside the instance's region
+### A compute-attached identity failed to execute API calls outside the instance's region

@@ -1,25 +1,28 @@
 # A Kubernetes API operation was successfully invoked by an anonymous user
-
-ID: analytics/a-kubernetes-api-operation-was-successfully-invoked-by-an-anonymous-user
-Severity: Medium
-Type: analytics_bioc
-MITRE: Valid Accounts: Default Accounts (T1078.001)
-Tactics: Initial Access (TA0001)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log, Kubernetes Audit Logs
-Modules: Cloud
+Sev: Medium
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts: Default Accounts (T1078.001)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log; Kubernetes Audit Logs
+DetMods: Cloud
 Tags: Kubernetes - API
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-kubernetes-api-operation-was-successfully-invoked-by-an-anonymous-user
+
+## Description
 
 An unauthenticated user successfully invoked API calls within the Kubernetes cluster.
 
-## Goal
+## Attacker's goals
 
 Gain initial access to a Kubernetes cluster.
 
-## Response
+## Investigative actions
 
 Determine which resources were accessed anonymously. Verify whether the affected resource should be accessed by unauthenticated users.
 
-## Variation 1: A Kubernetes API operation was successfully invoked by an anonymous user outside the cluster
+## Variations (fields that differ from the rule above)
 
-Name: A Kubernetes API operation was successfully invoked by an anonymous user outside the cluster
-Severity: High
+### A Kubernetes API operation was successfully invoked by an anonymous user outside the cluster
+Sev: High

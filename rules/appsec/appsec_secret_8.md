@@ -1,11 +1,15 @@
 # IBM COS HMAC credential detected in code
+RuleID: APPSEC_SECRET_8
+Sev: LOW
+Cat: Cloud Service Provider Keys
+FW: Git
+Tags: cortex-cloud; appsec
+src: secrets-security/appsec-secret-8
 
-ID: appsec/appsec_secret_8
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 IBM COS HMAC Credentials (Access Key/Secret Key) grant S3-compatible access to IBM Cloud Object Storage. Exposure allows an attacker to upload, download, or delete objects, resulting in data breaches, data corruption, or unauthorized usage charges.
 
-## Response
+## How to Fix
 
-To remediate exposed Cloud & Infrastructure credentials: Log in to your cloud provider's console. Locate the identity or service account associated with the compromised credentials. Revoke or deactivate the compromised keys immediately. Generate a new set of credentials. Update your environment variables, secrets manager, or pipelines with the new values. Next, remove the secret from your codebase: Locate the exposed secret in your codebase. Replace the hardcoded value with a secure variable or reference. Finally, clean your version control history: Permanently remove the sensitive data from your version control history to ensure it cannot be retrieved. Warning: Revoking infrastructure keys may cause immediate downtime. Ensure you have identified all dependent services before revoking.
+[shared B0252]

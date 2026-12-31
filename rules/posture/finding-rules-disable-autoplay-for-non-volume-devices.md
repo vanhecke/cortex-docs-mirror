@@ -1,12 +1,19 @@
 # Disable 'Autoplay for non-volume devices'
-
-ID: posture/finding-rules-disable-autoplay-for-non-volume-devices
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000598
+FType: Autoplay for non-volume devices is not disabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/disable-autoplay-for-non-volume-devices
+
+## Description
 
 Disable 'Autoplay for non-volume devices' to prevent automatic execution of potentially harmful content from non-volume devices. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

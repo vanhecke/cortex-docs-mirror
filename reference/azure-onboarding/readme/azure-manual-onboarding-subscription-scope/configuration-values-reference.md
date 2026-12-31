@@ -1,0 +1,31 @@
+# Configuration values reference
+Applies to: CLOUD
+src: microsoft-azure-manual-onboarding/readme/azure-manual-onboarding-subscription-scope/configuration-values-reference
+
+Use the table below to record the IDs, names, and values generated during your manual onboarding setup. These values are used in the commands and configuration steps throughout this guide.
+
+| Placeholder | Source | Value |
+|---|---|---|
+| `<SUBSCRIPTION_ID>` | Azure subscription ID | |
+| `<RG_NAME>` | Resource group name | |
+| `<LOCATION>` | Azure region where all resources are created | |
+| `<PLATFORM_BASE_ROLE_NAME>` | Name of the platform base custom role | |
+| `<DSPM_ROLE_NAME>` | Name of the DSPM custom role | |
+| `<DSPM_RG_ROLE_NAME>` | DSPM resource group name | |
+| `<ADS_ROLE_NAME>` | Name of the ADS custom role | |
+| `<ADS_RG_ROLE_NAME>` | ADS resource group name | |
+| `<ADS_GALLERY_NAME>` | ADS gallery name | |
+| `<REGISTRY_ROLE_NAME>` | Name of the registry scanning custom role | |
+| `<AUTOMATION_ROLE_NAME>` | Name of the automation custom role | |
+| `<SERVERLESS_PRIVATE_ROLE_NAME>` | Name of the private serverless scanning custom role | |
+| `<KSPM_ROLE_NAME>` | Name of the Kubernetes security custom role | |
+| `<AUDIT_UAMI_NAME>` | UAMI name | |
+| `<STORAGE_ACCOUNT_NAME>` | Storage account name | |
+| `<EH_NAMESPACE>` | Event Hub namesame name (globally unique) | |
+| `<EH_NAME>` | Event Hub name | |
+| `<EH_CONSUMER_GROUP>` | Event Hub consumer group | |
+| `<EH_NAMESPACE_AUTH_RULE>` | Event Hub namespace authorization rule name | |
+| `<CORTEX_OBJECT_ID>` | Cortex service principal object ID, obtained from the identifiers file | |
+| `<AUDIENCE>` | OIDC audience for the federated credential. Always api://AzureADTokenExchange for commercial Azure. | |
+| `<COLLECTOR_SA_UNIQUE_ID>` | ID of the Cortex Collector's Google service account. Obtained from the identifiers file. | |
+| `<COLLECTOR_ALLOWED_IPS>` | Comma-separated list of Cortex Collector egress IPs. Obtained from the identifiers file). | |

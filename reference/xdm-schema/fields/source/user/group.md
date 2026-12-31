@@ -1,0 +1,78 @@
+# xdm.source.user.group
+Applies to: XSIAM
+src: xsiam-data-model-schema/fields/source/user/group
+
+The user who initiated the activity.
+
+Datatype: Compound.Group
+Dataclass: Compound
+
+## Fields
+
+#### `xdm.source.user.group.is_empty`
+
+Description: Is group empty.
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.source.user.group.number_of_users`
+
+[shared B0070]
+
+#### `xdm.source.user.group.number_of_groups`
+
+[shared B0071]
+
+#### `xdm.source.user.group.is_nested`
+
+Description: Is nested
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.source.user.group.dn`
+
+Description: The distinguished name of the user who initiated the activity.
+Datatype: String
+Dataclass: Scalar
+
+#### `xdm.source.user.group.domain_name`
+
+Description: The domain name of the user who initiated the activity.
+Datatype: String
+Dataclass: Scalar
+
+#### `xdm.source.user.group.group_type`
+
+Description: The type of the group (e.g., security).
+Datatype: String
+Dataclass: Scalar
+
+#### `xdm.source.user.group.guid`
+
+Description: The unique GUID of the user who initiated the activity.
+Datatype: String
+Dataclass: Scalar
+
+#### `xdm.source.user.group.sid`
+
+Description: The Security Identifier (SID) of the user who initiated the activity.
+Datatype: String
+Dataclass: Scalar
+
+#### `xdm.source.user.group.creation_time`
+
+Description: The creation time of the user who initiated the activity
+Datatype: UnixMillis
+Dataclass: Scalar
+
+#### `xdm.source.user.group.last_modified_time`
+
+Description: The last modification time to the group.
+Datatype: UnixMillis
+Dataclass: Scalar
+
+#### `xdm.source.user.group.member_of`
+
+Description: An array of the groups that this group is a member of.
+Datatype: String
+Dataclass: Array

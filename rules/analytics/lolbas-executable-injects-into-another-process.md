@@ -1,24 +1,27 @@
 # LOLBAS executable injects into another process
-
-ID: analytics/lolbas-executable-injects-into-another-process
-Severity: Informational
-Type: analytics_bioc
-MITRE: Process Injection (T1055)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Process Injection (T1055)
+ReqData: XDR Agent
 Tags: Injection Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/lolbas-executable-injects-into-another-process
+
+## Description
 
 A signed binary, which can be abused to run code, injected code to another process.
 
-## Goal
+## Attacker's goals
 
 Gain code execution on the host and evade security controls.
 
-## Response
+## Investigative actions
 
 Check whether the injecting process is benign, and if this was a desired behavior as part of its normal execution flow.
 
-## Variation 1: LOLBAS executable injects into another process under an uncommon CGO
+## Variations (fields that differ from the rule above)
 
-Name: LOLBAS executable injects into another process under an uncommon CGO
-Severity: Low
+### LOLBAS executable injects into another process under an uncommon CGO
+Sev: Low

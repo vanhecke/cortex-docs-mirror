@@ -1,7 +1,10 @@
 # SCM is using an unapproved Webhook
+RuleID: APPSEC_CICD_354
+Sev: LOW
+Cat: SCM System Configuration
+Tags: cortex-cloud; appsec
+src: ci-cd-security/scm-system-configuration/appsec-cicd-354
 
-ID: appsec/appsec_cicd_354
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 SCM Webhook is in Pending status in the Cortex-Cloud Supply Chain Tools portal, yet, it is still being used by the SCM

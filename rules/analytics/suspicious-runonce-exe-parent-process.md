@@ -1,18 +1,21 @@
 # Suspicious runonce.exe parent process
+Sev: Low
+Tactic: Persistence (TA0003)
+Tech: Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder (T1547.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 6 Hours
+src: analytics-alerts/alerts-by-name/suspicious-runonce-exe-parent-process
 
-ID: analytics/suspicious-runonce-exe-parent-process
-Severity: Low
-Type: analytics_bioc
-MITRE: Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder (T1547.001)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent
+## Description
 
 Runonce.exe executes commands under the Registry key HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce, typically on computer boot and user logon events.
 
-## Goal
+## Attacker's goals
 
 Command execution and persistence on the host.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]

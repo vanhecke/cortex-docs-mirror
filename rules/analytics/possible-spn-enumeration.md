@@ -1,25 +1,28 @@
 # Possible SPN enumeration
-
-ID: analytics/possible-spn-enumeration
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Discovery (T1087)
-Tactics: Discovery (TA0007)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Identity Analytics
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Account Discovery (T1087)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Identity Analytics
 Tags: LDAP Analytics (Client), LDAP Analytics (Server)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/possible-spn-enumeration
+
+## Description
 
 A possible SPN enumeration via LDAP was performed. Such enumeration may be used during attacks against the organization.
 
-## Goal
+## Attacker's goals
 
 An attacker is attempting to enumerate Active Directory.
 
-## Response
+## Investigative actions
 
 Check if the process executes LDAP search queries as part of its normal behavior. Investigate the LDAP search query for any suspicious indicators. Determine whether the search query is generic. Wide search queries (often using wildcards) tend to be more suspicious. In our case, we are looking for targeted search queries.
 
-## Variation 1: Suspicious SPN enumeration via LDAP
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious SPN enumeration via LDAP
-Severity: Low
+### Suspicious SPN enumeration via LDAP
+Sev: Low

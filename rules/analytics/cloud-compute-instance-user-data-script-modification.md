@@ -1,24 +1,27 @@
 # Cloud compute instance user data script modification
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: Cloud Administration Command (T1651)
+ReqData: AWS Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/cloud-compute-instance-user-data-script-modification
 
-ID: analytics/cloud-compute-instance-user-data-script-modification
-Severity: Informational
-Type: analytics_bioc
-MITRE: Cloud Administration Command (T1651)
-Tactics: Execution (TA0002)
-Data sources: AWS Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 The user data of a cloud compute instance was modified.
 
-## Goal
+## Attacker's goals
 
 Execute commands within virtual machines.
 
-## Response
+## Investigative actions
 
 Verify whether this action is expected. Inspect the user data script for malicious content.
 
-## Variation 1: Unusual Cloud compute instance user data script modification
+## Variations (fields that differ from the rule above)
 
-Name: Unusual Cloud compute instance user data script modification
-Severity: Low
+### Unusual Cloud compute instance user data script modification
+Sev: Low

@@ -1,39 +1,36 @@
 # Executable moved to Windows system folder
-
-ID: analytics/executable-moved-to-windows-system-folder
-Severity: Informational
-Type: analytics_bioc
-MITRE: Masquerading (T1036)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Masquerading (T1036)
+ReqData: XDR Agent
 Tags: EDR Windows Disguised Processes
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/executable-moved-to-windows-system-folder
+
+## Description
 
 An attacker may be trying to avoid detection by moving an executable to a Windows system folder.
 
-## Goal
+## Attacker's goals
 
 An attacker may be trying to avoid detection by moving an executable to a Windows system folder.
 
-## Response
+## Investigative actions
 
 Check if the file is known in organization or malicious. Check if the digital signature of the file is valid and belongs to a known good software vendor. Investigate the process that has moved the file to the system folder.
 
-## Variation 1: Rare executable moved to Windows system folder by rare causality actor
+## Variations (fields that differ from the rule above)
 
-Name: Rare executable moved to Windows system folder by rare causality actor
-Severity: Medium
+### Rare executable moved to Windows system folder by rare causality actor
+Sev: Medium
 
-## Variation 2: Executable moved to Windows system folder by remote causality and a rare actor
+### Executable moved to Windows system folder by remote causality and a rare actor
+Sev: Medium
 
-Name: Executable moved to Windows system folder by remote causality and a rare actor
-Severity: Medium
+### Rare executable moved to Windows system folder by rare actor
+Sev: Low
 
-## Variation 3: Rare executable moved to Windows system folder by rare actor
-
-Name: Rare executable moved to Windows system folder by rare actor
-Severity: Low
-
-## Variation 4: Executable moved to Windows system folder by rare and unsigned actor
-
-Name: Executable moved to Windows system folder by rare and unsigned actor
-Severity: Low
+### Executable moved to Windows system folder by rare and unsigned actor
+Sev: Low

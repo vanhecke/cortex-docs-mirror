@@ -1,23 +1,26 @@
 # A compressed file was exfiltrated over SSH
-
-ID: analytics/a-compressed-file-was-exfiltrated-over-ssh
-Severity: Informational
-Type: analytics_bioc
-MITRE: Exfiltration Over Alternative Protocol (T1048)
-Tactics: Exfiltration (TA0010)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Exfiltration (TA0010)
+Tech: Exfiltration Over Alternative Protocol (T1048)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-compressed-file-was-exfiltrated-over-ssh
+
+## Description
 
 Exfiltration of a compressed file over SSH.
 
-## Goal
+## Attacker's goals
 
 Attackers may try to exfiltrate data over encrypted network protocol.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: A compressed file was exfiltrated over SSH from a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: A compressed file was exfiltrated over SSH from a Kubernetes pod
+### A compressed file was exfiltrated over SSH from a Kubernetes pod

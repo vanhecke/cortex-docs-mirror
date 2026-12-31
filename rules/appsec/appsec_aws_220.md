@@ -1,11 +1,17 @@
 # AWS Cloudsearch does not use HTTPs misconfiguration detected in code
+RuleID: APPSEC_AWS_220
+Sev: LOW
+Cat: Public Exposure
+Subcat: Encryption And Protocols
+FW: Terraform
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec-aws-220
 
-ID: appsec/appsec_aws_220
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 CloudSearch is a managed search service for your web service. CloudSearch Domains allow you to enforce that requests come over HTTPS, encrypting those requests.
 
-## Response
+## How to Fix
 
 Terraform resource "aws_cloudsearch_domain" "example" { ... ... }

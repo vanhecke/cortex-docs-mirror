@@ -1,18 +1,21 @@
 # Collection error
+Sev: High
+Tactic: Impact (TA0040)
+Tech: Network Denial of Service (T1498); Service Stop (T1489)
+ReqData: Health Monitoring Data
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/collection-error
 
-ID: analytics/collection-error
-Severity: High
-Type: analytics_bioc
-MITRE: Network Denial of Service (T1498), Service Stop (T1489)
-Tactics: Impact (TA0040)
-Data sources: Health Monitoring Data
+## Description
 
 A collection error was detected.
 
-## Goal
+## Attacker's goals
 
 N/A.
 
-## Response
+## Investigative actions
 
 N/A.

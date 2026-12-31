@@ -1,19 +1,22 @@
 # An IAM group was created
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Create Account (T1136)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/an-iam-group-was-created
 
-ID: analytics/an-iam-group-was-created
-Severity: Informational
-Type: analytics_bioc
-MITRE: Create Account (T1136)
-Tactics: Persistence (TA0003)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 An IAM group was created.
 
-## Goal
+## Attacker's goals
 
 Gain persistence through an IAM user who may be a member of the newly created group.
 
-## Response
+## Investigative actions
 
 Review the group's permissions. Identify which users were added to the group.

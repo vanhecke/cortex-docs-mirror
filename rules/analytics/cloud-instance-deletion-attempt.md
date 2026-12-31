@@ -1,23 +1,26 @@
 # Cloud instance deletion attempt
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Modify Cloud Compute Infrastructure: Delete Cloud Instance (T1578.003)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/cloud-instance-deletion-attempt
 
-ID: analytics/cloud-instance-deletion-attempt
-Severity: Informational
-Type: analytics_bioc
-MITRE: Modify Cloud Compute Infrastructure: Delete Cloud Instance (T1578.003)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 An attempt was made to delete a cloud compute instance.
 
-## Goal
+## Attacker's goals
 
 To remove evidence or disrupt operations.
 
-## Response
+## Investigative actions
 
 Review recent activity associated with the identity and the deleted instance.
 
-## Variation 1: Cloud instance deletion attempt using Cloud Formation or Terraform
+## Variations (fields that differ from the rule above)
 
-Name: Cloud instance deletion attempt using Cloud Formation or Terraform
+### Cloud instance deletion attempt using Cloud Formation or Terraform

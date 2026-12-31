@@ -1,23 +1,26 @@
 # Run downloaded script using pipe
-
-ID: analytics/run-downloaded-script-using-pipe
-Severity: Informational
-Type: analytics_bioc
-MITRE: Command and Scripting Interpreter: Unix Shell (T1059.004)
-Tactics: Execution (TA0002)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: Command and Scripting Interpreter: Unix Shell (T1059.004)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/run-downloaded-script-using-pipe
+
+## Description
 
 Downloading a script using wget or curl and executing it using a pipe to a shell.
 
-## Goal
+## Attacker's goals
 
 Attackers may try to download a script using wget or curl.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Run downloaded script using pipe in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Run downloaded script using pipe in a Kubernetes pod
+### Run downloaded script using pipe in a Kubernetes pod

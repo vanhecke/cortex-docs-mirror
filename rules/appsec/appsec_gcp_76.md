@@ -1,11 +1,17 @@
 # GCP VPC Network subnets have Private Google access for IPv6 disabled misconfiguration detected in co
+RuleID: APPSEC_GCP_76
+Sev: LOW
+Cat: Public Exposure
+Subcat: VPC VCN VNet
+FW: Terraform
+Prov: GCP
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec-gcp-76
 
-ID: appsec/appsec_gcp_76
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 Enabling Private Google Access for IPv6 can help improve the security of your Google Cloud Platform (GCP) resources by allowing them to access Google APIs and services over IPv6 networks, rather than over the public internet. This can help reduce the risk of your traffic being intercepted or tampered with, as it is routed through Google's private network. Additionally, Private Google Access can help improve the performance and reliability of your GCP resources by reducing network latency and eliminating the need to route traffic through third-party networks.
 
-## Response
+## How to Fix
 
 The inspected key is `private_ipv6_google_access``, and the acceptable values for this rule to pass are: ENABLE_OUTBOUND_VM_ACCESS_TO_GOOGLE ENABLE_BIDIRECTIONAL_ACCESS_TO_GOOGLE resource "google_compute_subnetwork" "pass_bidi" { name = "log-test-subnetwork" ip_cidr_range = "10.2.0.0/16" stack_type = "IPV4_IPV6" ipv6_access_type = "EXTERNAL" region = "us-central1" network = google_compute_network.custom-test.id # purpose="INTERNAL_HTTPS_LOAD_BALANCER" if set ignored # log_config { # metadata="EXCLUDE_ALL_METADATA" # } private_ip_google_access = true + private_ipv6_google_access = "ENABLE_BIDIRECTIONAL_ACCESS_TO_GOOGLE" }

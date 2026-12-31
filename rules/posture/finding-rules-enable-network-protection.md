@@ -1,12 +1,19 @@
 # Enable 'Network Protection'
-
-ID: posture/finding-rules-enable-network-protection
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000626
+FType: Network Protection is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-network-protection
+
+## Description
 
 Enable 'Network Protection' to block connections to malicious or risky network resources. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

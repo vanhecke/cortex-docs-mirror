@@ -1,11 +1,17 @@
 # Azure App's service slot does not use the latest version of TLS encryption misconfiguration detected
+RuleID: APPSEC_AZURE_154
+Sev: LOW
+Cat: Public Exposure
+Subcat: Encryption And Protocols
+FW: Terraform
+Prov: AZURE
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec-azure-154
 
-ID: appsec/appsec_azure_154
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 The Transport Layer Security (TLS) protocol secures transmission of data between servers and web browsers, over the Internet, using standard encryption technology. To follow security best practices and the latest PCI compliance standards, enable the latest version of TLS protocol (i.e. TLS 1.2) for all your App service slots.
 
-## Response
+## How to Fix
 
 Resource: azurerm_app_service_slot Arguments: min_tls_version resource "azurerm_app_service_slot" "pass2" { name = "ted" app_service_name = azurerm_app_service.example.name location = azurerm_resource_group.example.location resource_group_name = azurerm_resource_group.example.name app_service_plan_id = azurerm_app_service_plan.example.id https_only = false #thedefault site_config { dotnet_framework_version = "v4.0" min_tls_version = "1.2" #the default is 1.2 remote_debugging_enabled = true #default is false } app_settings = { "SOME_KEY" = "some-value" } connection_string { name = "Database" type = "SQLServer" value = "Server=some-server.mydomain.com;Integrated Security=SSPI" } }

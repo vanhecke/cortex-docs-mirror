@@ -1,57 +1,70 @@
 # Rare scheduled task created
-
-ID: analytics/rare-scheduled-task-created
-Severity: Informational
-Type: analytics_bioc
-MITRE: Scheduled Task/Job (T1053)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Scheduled Task/Job (T1053)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Impacket Analytics, Scheduled tasks Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/rare-scheduled-task-created
+
+## Description
 
 A new rare scheduled task was created with a rare path and a rare command line.
 
-## Goal
+## Attacker's goals
 
 Attackers may attempt to gain persistence on the endpoint using scheduled task.
 
-## Response
+## Investigative actions
 
 Review the action of the created scheduled task. Investigate the execution chain of the process creating the scheduled task.
 
-## Variation 1: Rare scheduled task created by an injected actor
+## Variations (fields that differ from the rule above)
 
-Name: Rare scheduled task created by an injected actor
-Severity: High
-Description: A new rare scheduled task was created by an injected actor with a rare path and a rare command line.
+### Rare scheduled task created by an injected actor
+Sev: High
 
-## Variation 2: Uncommon remote scheduled task created
+**Description:**
+A new rare scheduled task was created by an injected actor with a rare path and a rare command line.
 
-Name: Uncommon remote scheduled task created
-Severity: Medium
-Description: A new uncommon remote scheduled task was created with a rare path and a rare command line.
-Goal: Attackers may attempt to gain persistence or perform lateral movement to new hosts to expand the foothold within a network.
-Response: Review the action of the created scheduled task. Correlate the RPC call from the source host and understand which software initiated it.
-MITRE: Scheduled Task/Job (T1053), Remote Services (T1021)
-Tactics: Persistence (TA0003), Lateral Movement (TA0008)
+### Uncommon remote scheduled task created
+Sev: Medium
+Tactic: Persistence (TA0003); Lateral Movement (TA0008)
+Tech: Scheduled Task/Job (T1053); Remote Services (T1021)
 
-## Variation 3: Rare masquerading scheduled task created
+**Description:**
+A new uncommon remote scheduled task was created with a rare path and a rare command line.
 
-Name: Rare masquerading scheduled task created
-Severity: Low
-Description: A new rare masquerading scheduled task was created with a rare masquerading path and a rare masquerading command line.
-Goal: Attackers may attempt to gain persistence or perform lateral movement to new hosts to expand the foothold within a network.
-Response: Review the action of the created scheduled task. Correlate the RPC call from the source host and understand which software initiated it.
-MITRE: Scheduled Task/Job (T1053), Remote Services (T1021)
-Tactics: Persistence (TA0003), Lateral Movement (TA0008)
+**Attacker's goals:**
+Attackers may attempt to gain persistence or perform lateral movement to new hosts to expand the foothold within a network.
 
-## Variation 4: Uncommon local scheduled task created
+**Investigative actions:**
+Review the action of the created scheduled task. Correlate the RPC call from the source host and understand which software initiated it.
 
-Name: Uncommon local scheduled task created
-Severity: Low
-Description: A new uncommon local scheduled task was created with a rare path and a rare command line.
+### Rare masquerading scheduled task created
+Sev: Low
+Tactic: Persistence (TA0003); Lateral Movement (TA0008)
+Tech: Scheduled Task/Job (T1053); Remote Services (T1021)
 
-## Variation 5: Highly rare scheduled task created
+**Description:**
+A new rare masquerading scheduled task was created with a rare masquerading path and a rare masquerading command line.
 
-Name: Highly rare scheduled task created
-Severity: Low
-Description: A new highly rare scheduled task was created with a rare path and a rare command line.
+**Attacker's goals:**
+Attackers may attempt to gain persistence or perform lateral movement to new hosts to expand the foothold within a network.
+
+**Investigative actions:**
+Review the action of the created scheduled task. Correlate the RPC call from the source host and understand which software initiated it.
+
+### Uncommon local scheduled task created
+Sev: Low
+
+**Description:**
+A new uncommon local scheduled task was created with a rare path and a rare command line.
+
+### Highly rare scheduled task created
+Sev: Low
+
+**Description:**
+A new highly rare scheduled task was created with a rare path and a rare command line.

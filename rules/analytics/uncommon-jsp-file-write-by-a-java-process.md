@@ -1,22 +1,25 @@
 # Uncommon jsp file write by a Java process
+Sev: Medium
+Tactic: Persistence (TA0003)
+Tech: Server Software Component: Web Shell (T1505.003)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-jsp-file-write-by-a-java-process
 
-ID: analytics/uncommon-jsp-file-write-by-a-java-process
-Severity: Medium
-Type: analytics_bioc
-MITRE: Server Software Component: Web Shell (T1505.003)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 An uncommon jsp file was written by a Java process.
 
-## Goal
+## Attacker's goals
 
 Persistence on the host.
 
-## Response
+## Investigative actions
 
 Check if the file was added during regular java process actions. Check if the jsp file contains malicious content.
 
-## Variation 1: Uncommon jsp file write by a Java process by an AI agent
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon jsp file write by a Java process by an AI agent
+### Uncommon jsp file write by a Java process by an AI agent

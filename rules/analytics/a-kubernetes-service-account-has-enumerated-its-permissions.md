@@ -1,31 +1,34 @@
 # A Kubernetes service account has enumerated its permissions
-
-ID: analytics/a-kubernetes-service-account-has-enumerated-its-permissions
-Severity: Informational
-Type: analytics_bioc
-MITRE: Container and Resource Discovery (T1613)
-Tactics: Discovery (TA0007)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log, Kubernetes Audit Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Container and Resource Discovery (T1613)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log; Kubernetes Audit Logs
+DetMods: Cloud
 Tags: Kubernetes - API
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 3 Days
+src: analytics-alerts/alerts-by-name/a-kubernetes-service-account-has-enumerated-its-permissions
+
+## Description
 
 A Kubernetes service account has enumerated its permissions using the self subject review API.
 
-## Goal
+## Attacker's goals
 
 Discover permissions to the Kubernetes cluster.
 
-## Response
+## Investigative actions
 
 Determine the scope of the Kubernetes service account permissions. Review additional activity of the Kubernetes service account.
 
-## Variation 1: Suspicious permission enumeration by a Kubernetes service account
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious permission enumeration by a Kubernetes service account
-Severity: Low
+### Suspicious permission enumeration by a Kubernetes service account
+Sev: Low
 
-## Variation 2: A Kubernetes service account attempted to enumerate its permissions
+### A Kubernetes service account attempted to enumerate its permissions
+Sev: Low
 
-Name: A Kubernetes service account attempted to enumerate its permissions
-Severity: Low
-Description: A Kubernetes service account has attempted to enumerate its permissions using the self subject review API.
+**Description:**
+A Kubernetes service account has attempted to enumerate its permissions using the self subject review API.

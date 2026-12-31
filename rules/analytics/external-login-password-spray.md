@@ -1,51 +1,50 @@
 # External Login Password Spray
+Sev: Informational
+Tactic: Credential Access (TA0006)
+Tech: Brute Force: Password Spraying (T1110.003)
+ReqData: XDR Agent
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/external-login-password-spray
 
-ID: analytics/external-login-password-spray
-Severity: Informational
-Type: analytics
-MITRE: Brute Force: Password Spraying (T1110.003)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
-Modules: Identity Analytics
+## Description
 
 An abnormally high amount of user account login attempts were seen on a host within a short period of time. This may have resulted from a login password spray attack.
 
-## Goal
+## Attacker's goals
 
 An attacker may be attempting to gain unauthorized access to user accounts.
 
-## Response
+## Investigative actions
 
 Check the amount of time in between each login attempt. Investigate the reason behind the login failures and if any accounts were locked out. Look for any successful login attempts and the ratio of login success versus login failures.
 
-## Variation 1: External Login Password Spray Involving a Honey User
+## Variations (fields that differ from the rule above)
 
-Name: External Login Password Spray Involving a Honey User
-Severity: Medium
+### External Login Password Spray Involving a Honey User
+Sev: Medium
 
-## Variation 2: External Login Password Spray from Multiple Source Hosts
+### External Login Password Spray from Multiple Source Hosts
 
-Name: External Login Password Spray from Multiple Source Hosts
+### Successful External Login Password Spray on a Domain Controller
+Sev: Medium
 
-## Variation 3: Successful External Login Password Spray on a Domain Controller
+**Description:**
+An abnormally high amount of user account login attempts were seen on a domain controller within a short period of time.
 
-Name: Successful External Login Password Spray on a Domain Controller
-Severity: Medium
-Description: An abnormally high amount of user account login attempts were seen on a domain controller within a short period of time.
+### Successful External Login Password Spray on a sensitive server
+Sev: Medium
 
-## Variation 4: Successful External Login Password Spray on a sensitive server
+**Description:**
+An abnormally high amount of user account login attempts were seen on a sensitive server within a short period of time.
 
-Name: Successful External Login Password Spray on a sensitive server
-Severity: Medium
-Description: An abnormally high amount of user account login attempts were seen on a sensitive server within a short period of time.
+### Successful External Login Password Spray
+Sev: Low
 
-## Variation 5: Successful External Login Password Spray
+### External Login Password Spray on a Domain Controller
+Sev: Low
 
-Name: Successful External Login Password Spray
-Severity: Low
-
-## Variation 6: External Login Password Spray on a Domain Controller
-
-Name: External Login Password Spray on a Domain Controller
-Severity: Low
-Description: An abnormally high amount of user account login attempts were seen on a domain controller within a short period of time.
+**Description:**
+An abnormally high amount of user account login attempts were seen on a domain controller within a short period of time.

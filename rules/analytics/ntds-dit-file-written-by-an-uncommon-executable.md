@@ -1,36 +1,41 @@
 # NTDS.dit file written by an uncommon executable
+Sev: Low
+Tactic: Credential Access (TA0006)
+Tech: OS Credential Dumping (T1003); OS Credential Dumping: NTDS (T1003.003)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/ntds-dit-file-written-by-an-uncommon-executable
 
-ID: analytics/ntds-dit-file-written-by-an-uncommon-executable
-Severity: Low
-Type: analytics_bioc
-MITRE: OS Credential Dumping (T1003), OS Credential Dumping: NTDS (T1003.003)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 The Active Directory database file was written by an uncommon process to a non-default location.
 
-## Goal
+## Attacker's goals
 
 Dump the sensitive contents of the database to masquerade as legitimate domain users.
 
-## Response
+## Investigative actions
 
 Investigate the nature of the process writing the sensitive file. Is it a standard backup procedure? Check the path the file was written to. Is it local? Are there other relevant artifacts in this location?
 
-## Variation 1: NTDS.dit file written by a remote actor
+## Variations (fields that differ from the rule above)
 
-Name: NTDS.dit file written by a remote actor
-Severity: High
-Description: The Active Directory database file was written to the disk by a remote actor.
+### NTDS.dit file written by a remote actor
+Sev: High
 
-## Variation 2: NTDS.dit file written by a rare executable to a suspicious path
+**Description:**
+The Active Directory database file was written to the disk by a remote actor.
 
-Name: NTDS.dit file written by a rare executable to a suspicious path
-Severity: High
-Description: The Active Directory database file was written by a rare process to a suspicious path.
+### NTDS.dit file written by a rare executable to a suspicious path
+Sev: High
 
-## Variation 3: NTDS.dit file written by a rare executable
+**Description:**
+The Active Directory database file was written by a rare process to a suspicious path.
 
-Name: NTDS.dit file written by a rare executable
-Severity: Medium
-Description: The Active Directory database file was written by a rare process to a non-default location.
+### NTDS.dit file written by a rare executable
+Sev: Medium
+
+**Description:**
+The Active Directory database file was written by a rare process to a non-default location.

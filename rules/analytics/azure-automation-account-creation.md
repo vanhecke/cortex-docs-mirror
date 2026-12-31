@@ -1,19 +1,22 @@
 # Azure Automation Account Creation
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Valid Accounts (T1078)
+ReqData: Azure Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/azure-automation-account-creation
 
-ID: analytics/azure-automation-account-creation
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078)
-Tactics: Persistence (TA0003)
-Data sources: Azure Audit Log
-Modules: Cloud
+## Description
 
 Azure Automation account was created. An attacker might create an account for persistence.
 
-## Goal
+## Attacker's goals
 
 Persistence using a valid account.
 
-## Response
+## Investigative actions
 
 Check the identity that created the account and verify its activity.

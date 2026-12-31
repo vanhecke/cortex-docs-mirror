@@ -1,12 +1,19 @@
 # Plugin Approval
-
-ID: posture/finding-rules-plugin-approval
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: FIGMA_ORGANIZATION
+FID: 160002647
+FType: Plugin Approval is not required
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/plugin-approval
+
+## Description
 
 plugins have access to information about members and files, organization admins can restrict access to them by requiring approval before they can be used. Recommended Value: Should be equal to [ Only admin-approved plugins ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Log into the application. Click on 'Admin' in the left sidebar. Select the 'Settings' tab. Navigate to 'Resources' Click on 'Plugin Approval'. Change setting as per suggested value

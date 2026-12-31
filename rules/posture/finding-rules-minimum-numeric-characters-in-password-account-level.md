@@ -1,12 +1,19 @@
 # Minimum Numeric Characters In Password - Account Level
-
-ID: posture/finding-rules-minimum-numeric-characters-in-password-account-level
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: SNOWFLAKE_ACCOUNT
+FID: 160001993
+FType: Minimum Numeric Characters In Password - Account Level is not required
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/minimum-numeric-characters-in-password-account-level
+
+## Description
 
 Specifies the minimum number of numeric characters the password must contain. Recommended Value: At least [ 1 ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Log in to your Snowflake account via the Web UI. Go to the Worksheet tab. For 'Custom Password Policy - Account Level' alter the policy using ALTER PASSWORD POLICY query (https://docs.snowflake.com/en/sql-reference/sql/alter-password-policy). Set PASSWORD_MIN_NUMERIC_CHARS as per the recommended value.

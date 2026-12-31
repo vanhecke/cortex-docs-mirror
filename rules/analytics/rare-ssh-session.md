@@ -1,18 +1,21 @@
 # Rare SSH Session
+Sev: Low
+Tactic: Lateral Movement (TA0008)
+Tech: Remote Services (T1021)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Hour
+src: analytics-alerts/alerts-by-name/rare-ssh-session
 
-ID: analytics/rare-ssh-session
-Severity: Low
-Type: analytics_bioc
-MITRE: Remote Services (T1021)
-Tactics: Lateral Movement (TA0008)
-Data sources: XDR Agent
+## Description
 
 Secure Shell (SSH) provides a secure means of remote administration. Attackers can use valid SSH credentials and keys to remotely connect to endpoints running the SSH service.
 
-## Goal
+## Attacker's goals
 
 Secure Shell (SSH) provides a secure means of remote administration. Attackers can use valid SSH credentials and keys to remotely connect to endpoints running the SSH service.
 
-## Response
+## Investigative actions
 
 Verify that the process is allowed in the organization. Check if the user should access the destination and whether the session was successful or not.

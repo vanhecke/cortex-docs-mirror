@@ -1,39 +1,39 @@
 # Suspicious access to shadow file
-
-ID: analytics/suspicious-access-to-shadow-file
-Severity: Informational
-Type: analytics_bioc
-MITRE: OS Credential Dumping (T1003)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Informational
+Tactic: Credential Access (TA0006)
+Tech: OS Credential Dumping (T1003)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 7 Days
+src: analytics-alerts/alerts-by-name/suspicious-access-to-shadow-file
+
+## Description
 
 An unpopular process accessed the shadow file.
 
-## Goal
+## Attacker's goals
 
 Attackers may attempt to dump the contents of these sensitive files to perform offline password cracking.
 
-## Response
+## Investigative actions
 
 Check the process for more suspicious activity. Check whether this was a legitimate action.
 
-## Variation 1: Suspicious access to shadow file in a Kubernetes Pod using a known text editor
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious access to shadow file in a Kubernetes Pod using a known text editor
-Severity: Medium
-Description: An unpopular process accessed the shadow file in a Kubernetes Pod.
+### Suspicious access to shadow file in a Kubernetes Pod using a known text editor
+Sev: Medium
 
-## Variation 2: Suspicious access to shadow file using a known text editor
+**Description:**
+An unpopular process accessed the shadow file in a Kubernetes Pod.
 
-Name: Suspicious access to shadow file using a known text editor
-Severity: Medium
+### Suspicious access to shadow file using a known text editor
+Sev: Medium
 
-## Variation 3: Suspicious access to shadow file in a Kubernetes Pod
+### Suspicious access to shadow file in a Kubernetes Pod
+Sev: Low
 
-Name: Suspicious access to shadow file in a Kubernetes Pod
-Severity: Low
-
-## Variation 4: Suspicious access to shadow file
-
-Severity: Low
+### Suspicious access to shadow file
+Sev: Low

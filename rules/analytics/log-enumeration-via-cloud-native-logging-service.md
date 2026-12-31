@@ -1,24 +1,27 @@
 # Log enumeration via cloud native logging service
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Log Enumeration (T1654)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/log-enumeration-via-cloud-native-logging-service
 
-ID: analytics/log-enumeration-via-cloud-native-logging-service
-Severity: Informational
-Type: analytics
-MITRE: Log Enumeration (T1654)
-Tactics: Discovery (TA0007)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 An activity of log enumeration operations via cloud native logging service was detected.
 
-## Goal
+## Attacker's goals
 
 Gaining information about your environment as part of the discovery phase.
 
-## Response
+## Investigative actions
 
 Check the identity which invoked the operations.
 
-## Variation 1: Log enumeration via cloud native logging service invoked by an identity for the first time
+## Variations (fields that differ from the rule above)
 
-Name: Log enumeration via cloud native logging service invoked by an identity for the first time
-Severity: Low
+### Log enumeration via cloud native logging service invoked by an identity for the first time
+Sev: Low

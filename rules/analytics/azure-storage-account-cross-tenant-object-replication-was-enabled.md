@@ -1,26 +1,31 @@
 # Azure storage account cross-tenant object replication was enabled
-
-ID: analytics/azure-storage-account-cross-tenant-object-replication-was-enabled
-Severity: Informational
-Type: analytics_bioc
-MITRE: Transfer Data to Cloud Account (T1537)
-Tactics: Exfiltration (TA0010)
-Data sources: Azure Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Exfiltration (TA0010)
+Tech: Transfer Data to Cloud Account (T1537)
+ReqData: Azure Audit Log
+DetMods: Cloud
 Tags: Cloud Data Asset Stealth Tactics, Cloud Data Asset Exfiltration, Data Detection & Response
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/azure-storage-account-cross-tenant-object-replication-was-enabled
+
+## Description
 
 Azure cross-tenant object replication in a storage account was enabled.
 
-## Goal
+## Attacker's goals
 
 Enable unauthorized data transfer to an external or attacker-controlled environment. Establish a persistent channel for ongoing data exfiltration. Conceal malicious activity by utilizing legitimate cross-tenant object replication functionality.
 
-## Response
+## Investigative actions
 
 Confirm that the identity intended to enable cross-tenant replication. Follow further actions done by the identity. Monitor the storage account for other suspicious activities.
 
-## Variation 1: Azure storage account cross-tenant object replication was enabled for the first time in a subscription
+## Variations (fields that differ from the rule above)
 
-Name: Azure storage account cross-tenant object replication was enabled for the first time in a subscription
-Severity: Low
-Description: Azure cross-tenant object replication in a storage account was enabled for the first time in a subscription.
+### Azure storage account cross-tenant object replication was enabled for the first time in a subscription
+Sev: Low
+
+**Description:**
+Azure cross-tenant object replication in a storage account was enabled for the first time in a subscription.

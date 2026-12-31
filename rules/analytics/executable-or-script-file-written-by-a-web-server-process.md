@@ -1,36 +1,35 @@
 # Executable or Script file written by a web server process
-
-ID: analytics/executable-or-script-file-written-by-a-web-server-process
-Severity: Low
-Type: analytics_bioc
-MITRE: External Remote Services (T1133), Server Software Component: Web Shell (T1505.003)
-Tactics: Initial Access (TA0001), Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Low
+Tactic: Initial Access (TA0001); Persistence (TA0003)
+Tech: External Remote Services (T1133); Server Software Component: Web Shell (T1505.003)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Webshell Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/executable-or-script-file-written-by-a-web-server-process
+
+## Description
 
 An uncommon executable or script file was created, written, or renamed by a web server process.
 
-## Goal
+## Attacker's goals
 
 Gain the ability to execute commands on the host and establish persistence.
 
-## Response
+## Investigative actions
 
 Review web server access logs for suspicious requests or uploads. Inspect the dropped file to determine whether it contains malicious content.
 
-## Variation 1: A driver was written by a web server process
+## Variations (fields that differ from the rule above)
 
-Name: A driver was written by a web server process
-Description: An uncommon driver file was created, written, or renamed by a web server process.
+### A driver was written by a web server process
 
-## Variation 2: Executable or Script file written by a web server process in an internet facing server
+**Description:**
+An uncommon driver file was created, written, or renamed by a web server process.
 
-Name: Executable or Script file written by a web server process in an internet facing server
+### Executable or Script file written by a web server process in an internet facing server
 
-## Variation 3: Executable or Script file written by a web server process with connections from various sources and high web traffic
+### Executable or Script file written by a web server process with connections from various sources and high web traffic
 
-Name: Executable or Script file written by a web server process with connections from various sources and high web traffic
-
-## Variation 4: Executable or Script file written by a web server process by an AI agent
-
-Name: Executable or Script file written by a web server process by an AI agent
+### Executable or Script file written by a web server process by an AI agent

@@ -1,29 +1,30 @@
 # Kubernetes nsenter container escape
-
-ID: analytics/kubernetes-nsenter-container-escape
-Severity: Informational
-Type: analytics_bioc
-MITRE: Escape to Host (T1611)
-Tactics: Privilege Escalation (TA0004)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Privilege Escalation (TA0004)
+Tech: Escape to Host (T1611)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 7 Days
+src: analytics-alerts/alerts-by-name/kubernetes-nsenter-container-escape
+
+## Description
 
 The nsenter command was used to execute a process in the context of the initialization process.
 
-## Goal
+## Attacker's goals
 
 Attackers may break out of a container to run commands on the host.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Kubernetes nsenter container escape from a new Pod
+## Variations (fields that differ from the rule above)
 
-Name: Kubernetes nsenter container escape from a new Pod
-Severity: Medium
+### Kubernetes nsenter container escape from a new Pod
+Sev: Medium
 
-## Variation 2: Kubernetes nsenter container escape from a Pod
-
-Name: Kubernetes nsenter container escape from a Pod
-Severity: Low
+### Kubernetes nsenter container escape from a Pod
+Sev: Low

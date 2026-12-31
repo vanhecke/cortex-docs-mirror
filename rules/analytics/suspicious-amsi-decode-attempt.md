@@ -1,18 +1,21 @@
 # Suspicious AMSI decode attempt
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Deobfuscate/Decode Files or Information (T1140)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Minute
+src: analytics-alerts/alerts-by-name/suspicious-amsi-decode-attempt
 
-ID: analytics/suspicious-amsi-decode-attempt
-Severity: Informational
-Type: analytics_bioc
-MITRE: Deobfuscate/Decode Files or Information (T1140)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 A script has executed commands that can be used to decode commands or files.
 
-## Goal
+## Attacker's goals
 
 Avoid security mitigations and detections.
 
-## Response
+## Investigative actions
 
 Check the payload for malicious activity.

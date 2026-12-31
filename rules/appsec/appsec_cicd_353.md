@@ -1,7 +1,10 @@
 # SCM is using a rejected Webhook
+RuleID: APPSEC_CICD_353
+Sev: CRITICAL
+Cat: SCM System Configuration
+Tags: cortex-cloud; appsec
+src: ci-cd-security/scm-system-configuration/appsec-cicd-353
 
-ID: appsec/appsec_cicd_353
-Severity: Critical
-Tags: cortex-cloud, appsec
+## Impact
 
 SCM Webhook is in Rejected status in the Cortex-Cloud Supply Chain Tools portal, yet, it is still being used by the SCM

@@ -1,11 +1,17 @@
 # AWS API deployments do not enable Create before Destroy misconfiguration detected in code
+RuleID: APPSEC_AWS_217
+Sev: LOW
+Cat: Compute
+Subcat: Unsanctioned Resource Or Type
+FW: Terraform
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/compute/appsec-aws-217
 
-ID: appsec/appsec_aws_217
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 It is recommended to enable create_before_destroy argument inside the resource lifecycle configuration block to avoid possible return errors such as BadRequestException: Active stages pointing to this deployment must be moved or deleted on recreation.
 
-## Response
+## How to Fix
 
 resource "aws_api_gateway_deployment" "example" { rest_api_id = aws_api_gateway_rest_api.example.id stage_name = "example" + lifecycle { + create_before_destroy = true + } }

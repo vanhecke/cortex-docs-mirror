@@ -1,11 +1,18 @@
 # Azure Synapse Workspace vulnerability assessment is disabled misconfiguration detected in code
+RuleID: APPSEC2_AZURE_46
+Sev: MEDIUM
+Cat: Monitoring
+Subcat: Unintegrated
+FW: ARM, Bicep, Terraform, Terraform Plan
+Prov: AZURE
+MappedRule: c1f0192d-713d-41d0-956e-1444947edd02
+Tags: cortex-cloud; appsec
+src: iac-security/ai-and-machine-learning/appsec2-azure-46
 
-ID: appsec/appsec2_azure_46
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule checks whether the 'Vulnerability Assessment' setting in Azure Synapse workspaces is disabled. The Vulnerability Assessment service scans Synapse workspaces for known security vulnerabilities, highlighting deviations from best practices, including misconfigurations, excessive permissions, and unprotected sensitive data. It is recommended to enable the Vulnerability Assessment on Synapse workspaces for enhanced security.
 
-## Response
+## How to Fix
 
 Terraform Resource: azurerm_synapse_workspace_security_alert_policy, azurerm_synapse_workspace, azurerm_synapse_workspace_vulnerability_assessment Arguments: workspace_security_alert_policy_id To fix this issue, enable the 'Vulnerability Assessment' setting in your Azure Synapse workspace. resource "azurerm_synapse_workspace" "synapse_ws_pass_1" { ... } resource "azurerm_synapse_workspace_security_alert_policy" "synapse_ws_policy_1" { synapse_workspace_id = azurerm_synapse_workspace.synapse_ws_pass_1.id policy_state = "Enabled" ... } resource "azurerm_synapse_workspace_vulnerability_assessment" "va_pass" { workspace_security_alert_policy_id = azurerm_synapse_workspace_security_alert_policy.synapse_ws_policy_1.id ... recurring_scans { enabled = true } } This code enhances security by activating the 'Vulnerability Assessment' feature on Azure Synapse. This feature proactively identifies, tracks, and assists in remediating potential database vulnerabilities, thereby enhancing the security of your Synapse workspace. The feature can be scheduled for weekly scans, utilizing a Storage Account to store the detected vulnerabilities.

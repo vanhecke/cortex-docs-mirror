@@ -1,0 +1,11 @@
+# Code-to-Cloud context and visibility
+> Manage security risk across the SDLC by tracing technical asset lineage. View asset dependencies and runtime context in assets, issues, and policies.
+Applies to: APPSEC
+src: application-security/application-security-posture-management-aspm/code-to-cloud/code-to-cloud-context-and-visibility
+
+Code-to-Cloud context is integrated throughout the user interface to help you visualize dependencies and enforce security.
+
+* **Topology graph**: Located in the **Business Applications** side card, this tab visualizes the entire path to production (`Code → Build → Deploy → Run`), allowing you to see how assets are interconnected
+* Dedicated Cortex Cloud Application Security asset inventories: **Repository**, **Software Package** and **IaC Resources** side cards include the **Code-to-Cloud** tab. This graph maps the specific asset to its upstream source and downstream runtime deployments
+* **Issue investigation**: **Vulnerabilities** and **IaC Misconfiguration** issues include a **Code-to-Cloud** tab. This view traces the specific defect from the code file to the impacted runtime resource, helping verify if a vulnerability is actively deployed
+* **Policy enforcement**: Policies can be configured with runtime conditions. For example, you can block a build only if the detected vulnerability affects an asset that is destined for an internet-facing environment. For more information on creating policies, refer to [Create a policy](../unified-application-security-policies/tenant-ui-workflow/create-a-policy.md).

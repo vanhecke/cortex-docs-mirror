@@ -1,36 +1,35 @@
 # Unusual resource modification by newly seen IAM user
-
-ID: analytics/unusual-resource-modification-by-newly-seen-iam-user
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Cloud Accounts (T1078.004), Data Destruction (T1485)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004), Impact (TA0040)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004); Impact (TA0040)
+Tech: Valid Accounts: Cloud Accounts (T1078.004); Data Destruction (T1485)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: OCI Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/unusual-resource-modification-by-newly-seen-iam-user
+
+## Description
 
 A cloud resource was modified by a newly seen IAM user.
 
-## Goal
+## Attacker's goals
 
 Leverage access to manipulate cloud infrastructure.
 
-## Response
+## Investigative actions
 
 Examine which resources were affected and how. Investigate any unusual activity originating from the identity.
 
-## Variation 1: Unusual Kubernetes resource modification by newly seen IAM user
+## Variations (fields that differ from the rule above)
 
-Name: Unusual Kubernetes resource modification by newly seen IAM user
+### Unusual Kubernetes resource modification by newly seen IAM user
 
-## Variation 2: Unusual IAM resource modification by newly seen IAM user
+### Unusual IAM resource modification by newly seen IAM user
+Sev: Low
+Tactic: Persistence (TA0003)
+Tech: Account Manipulation (T1098)
 
-Name: Unusual IAM resource modification by newly seen IAM user
-Severity: Low
-MITRE: Account Manipulation (T1098)
-Tactics: Persistence (TA0003)
-
-## Variation 3: Unusual resource modification by newly seen IAM user from an uncommon IP
-
-Name: Unusual resource modification by newly seen IAM user from an uncommon IP
-Severity: Low
+### Unusual resource modification by newly seen IAM user from an uncommon IP
+Sev: Low

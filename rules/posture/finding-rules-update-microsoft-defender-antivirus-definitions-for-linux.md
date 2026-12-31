@@ -1,12 +1,19 @@
 # Update Microsoft Defender Antivirus definitions for Linux
-
-ID: posture/finding-rules-update-microsoft-defender-antivirus-definitions-for-linux
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000591
+FType: Update Microsoft Defender Antivirus definitions for Linux is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/update-microsoft-defender-antivirus-definitions-for-linux
+
+## Description
 
 Update Microsoft Defender Antivirus definitions for Linux to receive the latest malware definitions and security updates. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

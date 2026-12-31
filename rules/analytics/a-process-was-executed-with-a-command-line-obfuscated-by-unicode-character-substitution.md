@@ -1,18 +1,21 @@
 # A process was executed with a command line obfuscated by Unicode character substitution
+Sev: Medium
+Tactic: Stealth (TA0005)
+Tech: Obfuscated Files or Information (T1027)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 6 Hours
+src: analytics-alerts/alerts-by-name/a-process-was-executed-with-a-command-line-obfuscated-by-unicode-character-substitution
 
-ID: analytics/a-process-was-executed-with-a-command-line-obfuscated-by-unicode-character-substitution
-Severity: Medium
-Type: analytics_bioc
-MITRE: Obfuscated Files or Information (T1027)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+## Description
 
 A process was executed with a command line obfuscated by Unicode character substitution.
 
-## Goal
+## Attacker's goals
 
 Hide its action and avoid detection.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]

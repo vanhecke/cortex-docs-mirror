@@ -1,11 +1,17 @@
 # The admission control plugin NodeRestriction is not set misconfiguration detected in code
+RuleID: APPSEC_K8S_85
+Sev: MEDIUM
+Cat: Kubernetes
+Subcat: Native Security Controls
+FW: Helm, Kubernetes, Kustomize
+Prov: OTHER
+Tags: cortex-cloud; appsec
+src: iac-security/iam/appsec-k8s-85
 
-ID: appsec/appsec_k8s_85
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 Limit the Node and Pod objects that a kubelet could modify. Using the NodeRestriction plug-in ensures that the kubelet is restricted to the Node and Pod objects that it could modify as defined. Such kubelets will only be allowed to modify their own Node API object, and only modify Pod API objects that are bound to their node.
 
-## Response
+## How to Fix
 
 Kind: Pod { "apiVersion: v1 kind: Pod metadata: creationTimestamp: null labels: component: kube-apiserver tier: control-plane name: kube-apiserver namespace: kube-system spec: containers: - command: + - kube-apiserver + - --enable-admission-plugins=NodeRestriction image: gcr.io/google_containers/kube-apiserver-amd64:v1.6.0 ...", }

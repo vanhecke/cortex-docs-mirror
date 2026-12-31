@@ -1,29 +1,30 @@
 # Execution of an uncommon process at an early startup stage
-
-ID: analytics/execution-of-an-uncommon-process-at-an-early-startup-stage
-Severity: Informational
-Type: analytics_bioc
-MITRE: Boot or Logon Autostart Execution (T1547)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Boot or Logon Autostart Execution (T1547)
+ReqData: XDR Agent
 Tags: Generic Persistence Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/execution-of-an-uncommon-process-at-an-early-startup-stage
+
+## Description
 
 Uncommon execution of an executable found in an early startup stage.
 
-## Goal
+## Attacker's goals
 
 Adversaries continuously find and develop new undetectable, novel methods of launching malware during startup. Attackers aim to get persistence to continue operating even after a reboot.
 
-## Response
+## Investigative actions
 
 Check if the CGO (causality group owner) is familiar and if one of it configuration/parameters/registry keys has been modified.
 
-## Variation 1: Execution of an uncommon process at an early startup stage with suspicious characteristics
+## Variations (fields that differ from the rule above)
 
-Name: Execution of an uncommon process at an early startup stage with suspicious characteristics
-Severity: Low
+### Execution of an uncommon process at an early startup stage with suspicious characteristics
+Sev: Low
 
-## Variation 2: Execution of an uncommon process at an early startup stage with uncommon characteristics
-
-Name: Execution of an uncommon process at an early startup stage with uncommon characteristics
-Severity: Low
+### Execution of an uncommon process at an early startup stage with uncommon characteristics
+Sev: Low

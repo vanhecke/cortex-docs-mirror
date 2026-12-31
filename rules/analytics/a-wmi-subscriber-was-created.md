@@ -1,19 +1,22 @@
 # A WMI subscriber was created
-
-ID: analytics/a-wmi-subscriber-was-created
-Severity: Informational
-Type: analytics_bioc
-MITRE: Event Triggered Execution: Windows Management Instrumentation Event Subscription (T1546.003)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Informational
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Event Triggered Execution: Windows Management Instrumentation Event Subscription (T1546.003)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Impacket Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-wmi-subscriber-was-created
+
+## Description
 
 A WMI subscriber was created.
 
-## Goal
+## Attacker's goals
 
 Command execution and persistence on the host.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]

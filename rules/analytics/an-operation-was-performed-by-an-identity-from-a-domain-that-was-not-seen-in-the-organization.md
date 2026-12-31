@@ -1,24 +1,27 @@
 # An operation was performed by an identity from a domain that was not seen in the organization
-
-ID: analytics/an-operation-was-performed-by-an-identity-from-a-domain-that-was-not-seen-in-the-organization
-Severity: Low
-Type: analytics_bioc
-MITRE: External Remote Services (T1133)
-Tactics: Initial Access (TA0001)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Low
+Tactic: Initial Access (TA0001)
+Tech: External Remote Services (T1133)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: OCI Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/an-operation-was-performed-by-an-identity-from-a-domain-that-was-not-seen-in-the-organization
+
+## Description
 
 An operation was performed by an identity. This identity belongs to a domain that was not seen in the organization before.
 
-## Goal
+## Attacker's goals
 
 Gain their initial foothold within the organization and explore the environment to achieve their target.
 
-## Response
+## Investigative actions
 
 Investigate the external domain name. Check The cloud identity activity in the organization.
 
-## Variation 1: An operation was performed by an identity from a domain that was not seen in the tenant
+## Variations (fields that differ from the rule above)
 
-Name: An operation was performed by an identity from a domain that was not seen in the tenant
+### An operation was performed by an identity from a domain that was not seen in the tenant

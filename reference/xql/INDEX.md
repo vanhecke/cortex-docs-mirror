@@ -1,0 +1,204 @@
+# Cortex XQL Command Reference
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- Cortex XQL Command Reference | readme.md | XSIAM XDR
+  - Reference overview | readme/introduction.md | XSIAM XDR
+  - Browse the reference | readme/summary.md | XSIAM XDR
+  - Functions | readme/functions.md | XSIAM XDR
+    - Functions overview | readme/functions/index.md | XSIAM XDR
+    - Functions list | readme/functions/functions-list.md | XSIAM XDR
+    - acos | readme/functions/acos.md | XSIAM XDR | Calculates the inverse cosine of a numeric value in radians.
+    - acosh | readme/functions/acosh.md | XSIAM XDR
+    - add | readme/functions/add.md | XSIAM XDR | Returns the sum of two numeric values.
+    - approx_count | readme/functions/approx_count.md | XSIAM XDR | Estimates the number of distinct field values in a `comp` aggregation.
+    - approx_quantiles | readme/functions/approx_quantiles.md | XSIAM XDR | Returns approximate quantile boundaries for a field in a `comp` aggregation.
+    - approx_top | readme/functions/approx_top.md | XSIAM XDR | Returns approximate top values by frequency or weighted sum.
+    - array_all | readme/functions/array_all.md | XSIAM XDR
+    - array_any | readme/functions/array_any.md | XSIAM XDR
+    - array_length | readme/functions/array_length.md | XSIAM XDR
+    - arrayconcat | readme/functions/arrayconcat.md | XSIAM XDR
+    - arraycreate | readme/functions/arraycreate.md | XSIAM XDR
+    - arraydistinct | readme/functions/arraydistinct.md | XSIAM XDR
+    - arrayfilter | readme/functions/arrayfilter.md | XSIAM XDR
+    - arrayindex | readme/functions/arrayindex.md | XSIAM XDR
+    - arrayindexof | readme/functions/arrayindexof.md | XSIAM XDR
+    - arraymap | readme/functions/arraymap.md | XSIAM XDR
+    - arraymerge | readme/functions/arraymerge.md | XSIAM XDR
+    - arrayrange | readme/functions/arrayrange.md | XSIAM XDR
+    - arraystring | readme/functions/arraystring.md | XSIAM XDR
+    - asin | readme/functions/asin.md | XSIAM XDR
+    - asinh | readme/functions/asinh.md | XSIAM XDR
+    - atan | readme/functions/atan.md | XSIAM XDR
+    - atan2 | readme/functions/atan2.md | XSIAM XDR
+    - atanh | readme/functions/atanh.md | XSIAM XDR
+    - avg (comp) | readme/functions/avg_with_comp_stage.md | XSIAM XDR
+    - avg (windowcomp) | readme/functions/avg_with_windowcomp_stage.md | XSIAM XDR
+    - bitwise_and | readme/functions/bitwise_and.md | XSIAM XDR
+    - bitwise_or | readme/functions/bitwise_or.md | XSIAM XDR
+    - bitwise_sleft | readme/functions/bitwise_sleft.md | XSIAM XDR
+    - bitwise_sright | readme/functions/bitwise_sright.md | XSIAM XDR
+    - bitwise_xor | readme/functions/bitwise_xor.md | XSIAM XDR
+    - cbrt | readme/functions/cbrt.md | XSIAM XDR
+    - ceil | readme/functions/ceil.md | XSIAM XDR
+    - coalesce | readme/functions/coalesce.md | XSIAM XDR
+    - concat | readme/functions/concat.md | XSIAM XDR
+    - convert_from_base_64 | readme/functions/convert_from_base_64.md | XSIAM XDR
+    - convert_to_base_64 | readme/functions/convert_to_base_64.md | XSIAM XDR
+    - cos | readme/functions/cos.md | XSIAM XDR
+    - cosh | readme/functions/cosh.md | XSIAM XDR
+    - cosine_distance | readme/functions/cosine_distance.md | XSIAM XDR
+    - cot | readme/functions/cot.md | XSIAM XDR
+    - coth | readme/functions/coth.md | XSIAM XDR
+    - count (comp) | readme/functions/count_with_comp_stage.md | XSIAM XDR
+    - count (windowcomp) | readme/functions/count_with_windowcomp_stage.md | XSIAM XDR
+    - count_distinct | readme/functions/count_distinct.md | XSIAM XDR
+    - csc | readme/functions/csc.md | XSIAM XDR
+    - csch | readme/functions/csch.md | XSIAM XDR | Calculates the hyperbolic cosecant of a numeric value.
+    - current_time | readme/functions/current_time.md | XSIAM XDR
+    - date_floor | readme/functions/date_floor.md | XSIAM XDR
+    - div | readme/functions/div.md | XSIAM XDR
+    - divide | readme/functions/divide.md | XSIAM XDR | Divides two numeric values and returns the quotient.
+    - earliest | readme/functions/earliest.md | XSIAM XDR
+    - euclidean_distance | readme/functions/euclidean_distance.md | XSIAM XDR
+    - exp | readme/functions/exp.md | XSIAM XDR
+    - extract_time | readme/functions/extract_time.md | XSIAM XDR
+    - extract_url_host | readme/functions/extract_url_host.md | XSIAM XDR
+    - extract_url_pub_suffix | readme/functions/extract_url_pub_suffix.md | XSIAM XDR
+    - extract_url_registered_domain | readme/functions/extract_url_registered_domain.md | XSIAM XDR
+    - first | readme/functions/first.md | XSIAM XDR
+    - first_value | readme/functions/first_value.md | XSIAM XDR
+    - floor | readme/functions/floor.md | XSIAM XDR
+    - format_string | readme/functions/format_string.md | XSIAM XDR
+    - format_timestamp | readme/functions/format_timestamp.md | XSIAM XDR
+    - greatest | readme/functions/greatest.md | XSIAM XDR
+    - hierarchy_match | readme/functions/hierarchy_match.md | XSIAM XDR
+    - if | readme/functions/if.md | XSIAM XDR
+    - incidr | readme/functions/incidr.md | XSIAM XDR
+    - incidr6 | readme/functions/incidr6.md | XSIAM XDR
+    - incidrlist | readme/functions/incidrlist.md | XSIAM XDR
+    - int_to_ip | readme/functions/int_to_ip.md | XSIAM XDR
+    - ip_to_int | readme/functions/ip_to_int.md | XSIAM XDR
+    - is_ipv4 | readme/functions/is_ipv4.md | XSIAM XDR
+    - is_ipv6 | readme/functions/is_ipv6.md | XSIAM XDR
+    - is_known_private_ipv4 | readme/functions/is_known_private_ipv4.md | XSIAM XDR
+    - is_known_private_ipv6 | readme/functions/is_known_private_ipv6.md | XSIAM XDR
+    - is_sla_breached | readme/functions/is_sla_breached.md | XSIAM XDR
+    - json_extract | readme/functions/json_extract.md | XSIAM XDR
+    - json_extract_array | readme/functions/json_extract_array.md | XSIAM XDR
+    - json_extract_scalar | readme/functions/json_extract_scalar.md | XSIAM XDR
+    - json_extract_scalar_array | readme/functions/json_extract_scalar_array.md | XSIAM XDR
+    - json_path_extract | readme/functions/json_path_extract.md | XSIAM XDR
+    - XQL JSON Functions Reference | readme/functions/xql-json-functions-reference.md | XSIAM XDR
+    - lag | readme/functions/lag.md | XSIAM XDR
+    - last | readme/functions/last.md | XSIAM XDR
+    - last_value | readme/functions/last_value.md | XSIAM XDR
+    - latest | readme/functions/latest.md | XSIAM XDR
+    - least | readme/functions/least.md | XSIAM XDR
+    - len | readme/functions/len.md | XSIAM XDR
+    - list (comp) | readme/functions/list_with_comp_stage.md | XSIAM XDR
+    - ln | readme/functions/ln.md | XSIAM XDR
+    - log | readme/functions/log.md | XSIAM XDR
+    - log10 | readme/functions/log10.md | XSIAM XDR
+    - lowercase | readme/functions/lowercase.md | XSIAM XDR
+    - ltrim | readme/functions/ltrim.md | XSIAM XDR
+    - max (comp) | readme/functions/max_with_comp_stage.md | XSIAM XDR
+    - max (windowcomp) | readme/functions/max_with_windowcomp_stage.md | XSIAM XDR
+    - max_by | readme/functions/max_by.md | XSIAM XDR
+    - md5 | readme/functions/md5.md | XSIAM XDR
+    - median (comp) | readme/functions/median_with_comp_stage.md | XSIAM XDR
+    - median (windowcomp) | readme/functions/median_with_windowcomp_stage.md | XSIAM XDR
+    - min (comp) | readme/functions/min_with_comp_stage.md | XSIAM XDR
+    - min (windowcomp) | readme/functions/min_with_windowcomp_stage.md | XSIAM XDR
+    - min_by | readme/functions/min_by.md | XSIAM XDR
+    - mod | readme/functions/mod.md | XSIAM XDR
+    - multiply | readme/functions/multiply.md | XSIAM XDR
+    - object_create | readme/functions/object_create.md | XSIAM XDR
+    - object_merge | readme/functions/object_merge.md | XSIAM XDR
+    - parse_epoch | readme/functions/parse_epoch.md | XSIAM XDR
+    - parse_timestamp | readme/functions/parse_timestamp.md | XSIAM XDR
+    - pow | readme/functions/pow.md | XSIAM XDR
+    - power | readme/functions/power.md | XSIAM XDR
+    - rand | readme/functions/rand.md | XSIAM XDR
+    - range_bucket | readme/functions/range_bucket.md | XSIAM XDR
+    - rank (windowcomp) | readme/functions/rank_with_windowcomp_stage.md | XSIAM XDR
+    - regexcapture | readme/functions/regexcapture.md | XSIAM XDR
+    - regextract | readme/functions/regextract.md | XSIAM XDR
+    - replace | readme/functions/replace.md | XSIAM XDR
+    - replex | readme/functions/replex.md | XSIAM XDR
+    - round | readme/functions/round.md | XSIAM XDR
+    - row_number (windowcomp) | readme/functions/row_number_with_windowcomp_stage.md | XSIAM XDR
+    - rtrim | readme/functions/rtrim.md | XSIAM XDR
+    - safe_add | readme/functions/safe_add.md | XSIAM XDR
+    - safe_divide | readme/functions/safe_divide.md | XSIAM XDR
+    - safe_multiply | readme/functions/safe_multiply.md | XSIAM XDR
+    - safe_negate | readme/functions/safe_negate.md | XSIAM XDR
+    - safe_subtract | readme/functions/safe_subtract.md | XSIAM XDR
+    - sec | readme/functions/sec.md | XSIAM XDR
+    - sech | readme/functions/sech.md | XSIAM XDR
+    - sha1 | readme/functions/sha1.md | XSIAM XDR
+    - sha256 | readme/functions/sha256.md | XSIAM XDR
+    - sha512 | readme/functions/sha512.md | XSIAM XDR
+    - sign | readme/functions/sign.md | XSIAM XDR
+    - sin | readme/functions/sin.md | XSIAM XDR
+    - sinh | readme/functions/sinh.md | XSIAM XDR
+    - sla_time_remaining | readme/functions/sla_time_remaining.md | XSIAM XDR
+    - split | readme/functions/split.md | XSIAM XDR
+    - sqrt | readme/functions/sqrt.md | XSIAM XDR
+    - stddev_population (comp) | readme/functions/stddev_population_with_comp_stage.md | XSIAM XDR
+    - stddev_population (windowcomp) | readme/functions/stddev_population_with_windowcomp_stage.md | XSIAM XDR
+    - stddev_sample (comp) | readme/functions/stddev_sample_with_comp_stage.md | XSIAM XDR
+    - stddev_sample (windowcomp) | readme/functions/stddev_sample_with_windowcomp_stage.md | XSIAM XDR
+    - string_count | readme/functions/string_count.md | XSIAM XDR
+    - subtract | readme/functions/subtract.md | XSIAM XDR
+    - sum (comp) | readme/functions/sum_with_comp_stage.md | XSIAM XDR
+    - sum (windowcomp) | readme/functions/sum_with_windowcomp_stage.md | XSIAM XDR
+    - tan | readme/functions/tan.md | XSIAM XDR
+    - tanh | readme/functions/tanh.md | XSIAM XDR
+    - time_frame_end | readme/functions/time_frame_end.md | XSIAM XDR
+    - timestamp_diff | readme/functions/timestamp_diff.md | XSIAM XDR
+    - timestamp_seconds | readme/functions/timestamp_seconds.md | XSIAM XDR
+    - to_boolean | readme/functions/to_boolean.md | XSIAM XDR
+    - to_epoch | readme/functions/to_epoch.md | XSIAM XDR
+    - to_float | readme/functions/to_float.md | XSIAM XDR
+    - to_integer | readme/functions/to_integer.md | XSIAM XDR
+    - to_json_string | readme/functions/to_json_string.md | XSIAM XDR
+    - to_number | readme/functions/to_number.md | XSIAM XDR
+    - to_string | readme/functions/to_string.md | XSIAM XDR
+    - to_timestamp | readme/functions/to_timestamp.md | XSIAM XDR
+    - trim | readme/functions/trim.md | XSIAM XDR
+    - trunc | readme/functions/trunc.md | XSIAM XDR
+    - uppercase | readme/functions/uppercase.md | XSIAM XDR
+    - values | readme/functions/values.md | XSIAM XDR
+    - var | readme/functions/var.md | XSIAM XDR
+    - wildcard_match | readme/functions/wildcard_match.md | XSIAM XDR
+  - Stages | readme/stages.md | XSIAM XDR
+    - Stages overview | readme/stages/index.md | XSIAM XDR
+    - Stages list | readme/stages/stages-list.md | XSIAM XDR
+    - alter | readme/stages/alter.md | XSIAM XDR
+    - arrayexpand | readme/stages/arrayexpand.md | XSIAM XDR
+    - bin | readme/stages/bin.md | XSIAM XDR
+    - call | readme/stages/call.md | XSIAM XDR
+    - comp | readme/stages/comp.md | XSIAM XDR
+    - config | readme/stages/config.md | XSIAM XDR
+    - dataset | readme/stages/dataset.md | XSIAM XDR
+    - dedup | readme/stages/dedup.md | XSIAM XDR
+    - fields | readme/stages/fields.md | XSIAM XDR
+    - filter | readme/stages/filter.md | XSIAM XDR
+    - iploc | readme/stages/iploc.md | XSIAM XDR
+    - join | readme/stages/join.md | XSIAM XDR
+    - limit | readme/stages/limit.md | XSIAM XDR
+    - pivot | readme/stages/pivot.md | XSIAM XDR
+    - preset | readme/stages/presets.md | XSIAM XDR
+    - replacenull | readme/stages/replacenull.md | XSIAM XDR
+    - search | readme/stages/search.md | XSIAM XDR
+    - sort | readme/stages/sort.md | XSIAM XDR
+    - switch | readme/stages/switch.md | XSIAM XDR
+    - tag | readme/stages/tag.md | XSIAM XDR
+    - target | readme/stages/target.md | XSIAM XDR
+    - top | readme/stages/top.md | XSIAM XDR
+    - transaction | readme/stages/transaction.md | XSIAM XDR
+    - transpose | readme/stages/transpose.md | XSIAM XDR
+    - union | readme/stages/union.md | XSIAM XDR
+    - view | readme/stages/view.md | XSIAM XDR
+    - windowcomp | readme/stages/windowcomp.md | XSIAM XDR

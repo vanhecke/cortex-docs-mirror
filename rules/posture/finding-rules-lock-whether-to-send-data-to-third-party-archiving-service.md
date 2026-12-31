@@ -1,12 +1,19 @@
 # Lock: Whether to send data to third-party archiving service
-
-ID: posture/finding-rules-lock-whether-to-send-data-to-third-party-archiving-service
-Severity: Medium
+Sev: Medium
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: ZOOM_ACCOUNT
+FID: 160002470
+FType: Whether to send data to third-party archiving service is not configured
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/lock-whether-to-send-data-to-third-party-archiving-service
+
+## Description
 
 Whether to send data to third-party archiving service. Recommended Value: Should be equal to [ false ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Go to your Zoom settings (zoom.us) as an admin (Account Management > Account Settings > Team Chat tab). Under "Storage," find "Send data to third-party archiving service." Toggle this setting.

@@ -1,58 +1,65 @@
 # A process connected to a rare external host
+Sev: Informational
+Tactic: Command and Control (TA0011)
+Tech: Application Layer Protocol (T1071)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-process-connected-to-a-rare-external-host
 
-ID: analytics/a-process-connected-to-a-rare-external-host
-Severity: Informational
-Type: analytics_bioc
-MITRE: Application Layer Protocol (T1071)
-Tactics: Command and Control (TA0011)
-Data sources: XDR Agent
+## Description
 
 A process connected to an external host name or directly to an IP address, which is rarely connected to from the organization.
 
-## Goal
+## Attacker's goals
 
 Beacon to C2 server and/or exfiltrate data.
 
-## Response
+## Investigative actions
 
 Check whether the process was injected or otherwise subverted for malicious use.
 
-## Variation 1: MSBuild process connected to a rare external host
+## Variations (fields that differ from the rule above)
 
-Name: MSBuild process connected to a rare external host
-Severity: High
-Description: MSBuild normally does not make any network connections. This unusual activity may be malicious since attackers can leverage MSBuild for code execution.
-Response: Check if CGO actor process is not code developing tool (IDE) and whether the actor process subverted for malicious use.
-MITRE: Trusted Developer Utilities Proxy Execution: MSBuild (T1127.001), Application Layer Protocol (T1071)
-Tactics: Stealth (TA0005), Command and Control (TA0011)
+### MSBuild process connected to a rare external host
+Sev: High
+Tactic: Stealth (TA0005); Command and Control (TA0011)
+Tech: Trusted Developer Utilities Proxy Execution: MSBuild (T1127.001); Application Layer Protocol (T1071)
 
-## Variation 2: MSBuild process connected to a rare external host
+**Description:**
+MSBuild normally does not make any network connections. This unusual activity may be malicious since attackers can leverage MSBuild for code execution.
 
-Name: MSBuild process connected to a rare external host
-Severity: Medium
-Description: MSBuild normally does not make any network connections. This unusual activity may be malicious since attackers can leverage MSBuild for code execution.
-Response: Check if CGO actor process is not code developing tool (IDE) and whether the actor process subverted for malicious use.
-MITRE: Trusted Developer Utilities Proxy Execution: MSBuild (T1127.001)
-Tactics: Stealth (TA0005)
+**Investigative actions:**
+Check if CGO actor process is not code developing tool (IDE) and whether the actor process subverted for malicious use.
 
-## Variation 3: LOLBIN spawned by an Office executable connected to a rare external host
+### MSBuild process connected to a rare external host
+Sev: Medium
+Tactic: Stealth (TA0005)
+Tech: Trusted Developer Utilities Proxy Execution: MSBuild (T1127.001)
 
-Name: LOLBIN spawned by an Office executable connected to a rare external host
-Severity: High
-Description: A LOLBIN run by an Office process connected to an external IP address or host, which is rarely connected to from the organization.
+**Description:**
+MSBuild normally does not make any network connections. This unusual activity may be malicious since attackers can leverage MSBuild for code execution.
 
-## Variation 4: A curl process connected to a rare external host
+**Investigative actions:**
+Check if CGO actor process is not code developing tool (IDE) and whether the actor process subverted for malicious use.
 
-Name: A curl process connected to a rare external host
+### LOLBIN spawned by an Office executable connected to a rare external host
+Sev: High
 
-## Variation 5: VSCode extension process connected to a rare external host
+**Description:**
+A LOLBIN run by an Office process connected to an external IP address or host, which is rarely connected to from the organization.
 
-Name: VSCode extension process connected to a rare external host
-Severity: Low
-Description: A VSCode extension connected to an external IP address or host, which is rarely connected to from the organization.
+### A curl process connected to a rare external host
 
-## Variation 6: UNIX LOLBIN process connected to a rare external host
+### VSCode extension process connected to a rare external host
+Sev: Low
 
-Name: UNIX LOLBIN process connected to a rare external host
-Severity: Low
-Description: A UNIX LOLBIN connected to an external IP address or host, which is rarely connected to from the organization.
+**Description:**
+A VSCode extension connected to an external IP address or host, which is rarely connected to from the organization.
+
+### UNIX LOLBIN process connected to a rare external host
+Sev: Low
+
+**Description:**
+A UNIX LOLBIN connected to an external IP address or host, which is rarely connected to from the organization.

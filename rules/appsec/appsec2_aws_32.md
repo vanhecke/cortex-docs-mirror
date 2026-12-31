@@ -1,11 +1,17 @@
 # AWS CloudFront distribution does not have a strict security headers policy attached misconfiguration
+RuleID: APPSEC2_AWS_32
+Sev: LOW
+Cat: Public Exposure
+Subcat: APIs
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec2-aws-32
 
-ID: appsec/appsec2_aws_32
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 Amazon CloudFront is a content delivery network (CDN) that delivers static and dynamic web content using a global network of edge locations. CloudFront introduced response headers policies to address this need and give the customers more control in defining header modifications performed by CloudFront. While it has been possible to manipulate response headers with CloudFront's edge serverless options, typically it doesn't require a custom logic unique to the use case.
 
-## Response
+## How to Fix
 
 Resource: aws_cloudfront_distribution Argument: response_headers_policy_id (Optional) - The identifier for a response headers policy. resource "aws_cloudfront_distribution" "s3_distribution" { origin { domain_name = aws_s3_bucket.b.bucket_regional_domain_name origin_id = local.s3_origin_id s3_origin_config { origin_access_identity = "origin-access-identity/cloudfront/ABCDEFG1234567" } } + default_cache_behavior { + response_headers_policy_id = aws_cloudfront_response_headers_policy.pass.id + }

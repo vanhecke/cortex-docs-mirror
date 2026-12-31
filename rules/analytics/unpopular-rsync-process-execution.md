@@ -1,23 +1,26 @@
 # Unpopular rsync process execution
-
-ID: analytics/unpopular-rsync-process-execution
-Severity: Informational
-Type: analytics_bioc
-MITRE: Hide Artifacts: Hidden Files and Directories (T1564.001)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Hide Artifacts: Hidden Files and Directories (T1564.001)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/unpopular-rsync-process-execution
+
+## Description
 
 An unpopular rsync process was executed on the host.
 
-## Goal
+## Attacker's goals
 
 Attackers may attempt to transfer tools or other files to a compromised host.
 
-## Response
+## Investigative actions
 
 Verify that this isn't IT activity. Look for other hosts executing similar commands.
 
-## Variation 1: Unpopular rsync process execution in a Kubernetes Pod
+## Variations (fields that differ from the rule above)
 
-Name: Unpopular rsync process execution in a Kubernetes Pod
+### Unpopular rsync process execution in a Kubernetes Pod

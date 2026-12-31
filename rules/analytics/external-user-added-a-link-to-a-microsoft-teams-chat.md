@@ -1,31 +1,34 @@
 # External user added a link to a Microsoft Teams chat
-
-ID: analytics/external-user-added-a-link-to-a-microsoft-teams-chat
-Severity: Informational
-Type: analytics_bioc
-MITRE: Phishing (T1566)
-Tactics: Initial Access (TA0001)
-Data sources: Office 365 Audit
-Modules: Identity Threat Module, SaaS Threat Detection
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Phishing (T1566)
+ReqData: Office 365 Audit
+DetMods: Identity Threat Module, SaaS Threat Detection
 Tags: Microsoft Teams
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/external-user-added-a-link-to-a-microsoft-teams-chat
+
+## Description
 
 An external user added a link to a Microsoft Teams chat.
 
-## Goal
+## Attacker's goals
 
 Attackers may leverage Microsoft Teams to conduct phishing attacks by exploiting trusted communication channels with users inside the organization.
 
-## Response
+## Investigative actions
 
 Confirm that the external tenant and user are authorized to share links or files with users in the organization. Verify the content of the conversation and validate that there is no phishing attempt being made. Inspect links and URLs that have been sent in the conversation. Evaluate the external domain reputation. Review past communication from the external user. Follow further actions done by the account.
 
-## Variation 1: An external user sent a link via Microsoft Teams with suspicious parameters
+## Variations (fields that differ from the rule above)
 
-Name: An external user sent a link via Microsoft Teams with suspicious parameters
-Severity: Low
-Description: An external user sent a link with suspicious parameters in a Microsoft Teams conversation.
+### An external user sent a link via Microsoft Teams with suspicious parameters
+Sev: Low
 
-## Variation 2: External user added a link to a Microsoft Teams chat with suspicious characteristics
+**Description:**
+An external user sent a link with suspicious parameters in a Microsoft Teams conversation.
 
-Name: External user added a link to a Microsoft Teams chat with suspicious characteristics
-Severity: Low
+### External user added a link to a Microsoft Teams chat with suspicious characteristics
+Sev: Low

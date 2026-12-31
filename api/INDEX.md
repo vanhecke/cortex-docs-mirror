@@ -1,0 +1,273 @@
+# API documentation index
+
+XSIAM, XDR, Cortex Cloud and AgentiX APIs, merged.
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- Get started with Cortex APIs | get-started-with-cortex-apis.md | XSIAM CLOUD AGENTIX
+- What's new in this release | api-release-notes~xsiam.md | XSIAM
+- Create a new API key | create-a-new-api-key.md | XSIAM XDR CLOUD AGENTIX
+- Get your Cortex API key ID | get-your-cortex-api-key-id.md | XSIAM XDR CLOUD AGENTIX
+- Get your FQDN | get-your-fqdn.md | XSIAM XDR CLOUD AGENTIX
+- Make your first API call | make-your-first-api-call.md | XSIAM XDR CLOUD AGENTIX
+- Understand Cortex XSIAM licenses | understand-cortex-xsiam-licenses.md | XSIAM
+- **Cortex Platform**
+  - Cortex XSIAM Platform Overview | cortex-platform/cortex-xsiam-platform-overview.md | XSIAM
+  - API Keys | cortex-platform/api-keys.md | XSIAM XDR CLOUD
+  - Analytics Rules (ABIOCs) | cortex-platform/analytics-rules-abiocs.md | XSIAM XDR CLOUD
+  - Asset Groups | cortex-platform/asset-groups.md | XSIAM XDR CLOUD
+  - Asset Inventory | cortex-platform/asset-inventory.md | XSIAM XDR CLOUD
+  - Attack Surface Management | cortex-platform/attack-surface-management~xsiam.md | XSIAM
+  - Audit Log | cortex-platform/audit-log.md | XSIAM XDR CLOUD
+  - Authentication Settings | cortex-platform/authentication-settings.md | XSIAM XDR CLOUD AGENTIX
+  - BIOCs | cortex-platform/biocs.md | XSIAM XDR CLOUD
+  - Correlation Rules | cortex-platform/correlation-rules.md | XSIAM XDR CLOUD AGENTIX
+  - Cortex CLI | cortex-platform/cortex-cli.md | XSIAM XDR CLOUD
+  - Dashboards | cortex-platform/dashboards.md | XSIAM XDR CLOUD AGENTIX
+  - Dataset Management | cortex-platform/dataset-management.md | XSIAM XDR CLOUD AGENTIX
+  - Endpoint Management | cortex-platform/endpoint-management.md | XSIAM
+  - IOCs | cortex-platform/iocs.md | XSIAM XDR CLOUD
+  - Lookup Datasets | cortex-platform/lookup-datasets.md | XSIAM XDR CLOUD AGENTIX
+  - Playbooks | cortex-platform/playbooks.md | XSIAM XDR CLOUD AGENTIX
+  - Query Library | cortex-platform/query-library.md | XSIAM XDR CLOUD AGENTIX
+  - Response Action | cortex-platform/response-action.md | XSIAM
+  - Scheduled Queries | cortex-platform/scheduled-queries.md | XSIAM XDR CLOUD AGENTIX
+  - Script Execution | cortex-platform/script-execution.md | XSIAM
+  - Scripts | cortex-platform/scripts.md | XSIAM XDR CLOUD AGENTIX
+  - Syslog Servers | cortex-platform/syslog-servers.md | XSIAM XDR CLOUD AGENTIX
+  - System Management | cortex-platform/system-management.md | XSIAM
+  - Widgets | cortex-platform/widgets.md | XSIAM XDR CLOUD AGENTIX
+  - XQL Query | cortex-platform/xql-query.md | XSIAM XDR CLOUD AGENTIX
+  - XQL User Datasets | cortex-platform/xql-user-datasets.md | XSIAM CLOUD
+  - Models | cortex-platform/models.md | XSIAM XDR CLOUD
+  - Run XQL query APIs | cortex-platform/run-xql-query-apis.md | XSIAM XDR CLOUD AGENTIX
+  - Additional References | cortex-platform/cortex-platform-papi-tables.md | XSIAM XDR
+  - Cortex XDR Platform Overview | cortex-platform/cortex-xdr-platform-overview.md | XDR
+  - Attack Surface Management | cortex-platform/attack-surface-management~xdr.md | XDR
+  - Endpoint Management | cortex-platform/endpoint-management~xdr.md | XDR
+  - Indicator Rules | cortex-platform/indicator-rules.md | XDR
+  - Response Action | cortex-platform/response-action~xdr.md | XDR
+  - Script Execution | cortex-platform/script-execution~xdr.md | XDR
+  - System Management | cortex-platform/system-management~xdr.md | XDR
+  - Cortex Cloud Platform Overview | cortex-platform/cortex-cloud-platform-overview.md | CLOUD
+  - Attack Surface Management | cortex-platform/attack-surface-management.md | CLOUD
+  - Endpoint Management | cortex-platform/endpoint-management~cloud.md | CLOUD
+  - Response Action | cortex-platform/response-action~cloud.md | CLOUD
+  - Script Execution | cortex-platform/script-execution~cloud.md | CLOUD
+  - System Management | cortex-platform/system-management~cloud.md | CLOUD
+  - Additional References | cortex-platform/cortex-cloud-platform-papi-tables.md | CLOUD
+- **Alert Notification Rules**
+  - Alert Notification Rules overview | alert-notification-rules/alert-notification-rules-overview.md | XSIAM XDR
+  - Alert Notification Rules | alert-notification-rules/alert-notification-rules.md | XSIAM XDR CLOUD
+  - Models | alert-notification-rules/models.md | XSIAM XDR
+- **ASPM, CICD and Application Security**
+  - ASPM, CI/CD, and Application Security Overview | aspm-cicd-and-application-security/aspm-cicd-and-application-security-overview.md | XSIAM XDR CLOUD
+  - Additional References | aspm-cicd-and-application-security/appsec-papi-tables.md | XSIAM XDR CLOUD
+  - Billing | aspm-cicd-and-application-security/billing.md | XSIAM XDR CLOUD
+  - Applications | aspm-cicd-and-application-security/applications.md | XSIAM
+  - Criteria | aspm-cicd-and-application-security/criteria.md | XSIAM XDR CLOUD
+  - Data Sources | aspm-cicd-and-application-security/data-sources.md | XSIAM XDR CLOUD
+  - Policies | aspm-cicd-and-application-security/policies.md | XSIAM XDR CLOUD
+  - Policy Exceptions | aspm-cicd-and-application-security/policy-exceptions.md | XSIAM XDR CLOUD
+  - Package Explorer | aspm-cicd-and-application-security/package-explorer.md | XSIAM XDR CLOUD
+  - Repositories | aspm-cicd-and-application-security/repositories.md | XSIAM XDR CLOUD
+  - Remediations | aspm-cicd-and-application-security/remediations.md | XSIAM XDR CLOUD
+  - Rules | aspm-cicd-and-application-security/rules.md | XSIAM XDR CLOUD
+  - SBOM Management | aspm-cicd-and-application-security/sbom-management.md | XSIAM XDR CLOUD
+  - Scan Management | aspm-cicd-and-application-security/scan-management.md | XSIAM XDR CLOUD
+  - Code To Cloud Coverage | aspm-cicd-and-application-security/code-to-cloud-coverage.md | XSIAM XDR CLOUD
+  - Attestation Public Keys | aspm-cicd-and-application-security/attestation-public-keys.md | XSIAM XDR CLOUD
+  - Attestation Pipelines | aspm-cicd-and-application-security/attestation-pipelines.md | XSIAM XDR CLOUD
+  - Models | aspm-cicd-and-application-security/models.md | XSIAM XDR CLOUD
+  - Applications | aspm-cicd-and-application-security/applications~xdr.md | XDR
+  - Applications | aspm-cicd-and-application-security/applications~cloud.md | CLOUD
+- **Asset Compliance**
+  - Asset Compliance overview | asset-compliance/asset-compliance-overview.md | XSIAM XDR CLOUD
+  - Control Findings | asset-compliance/control-findings.md | XSIAM XDR CLOUD
+  - Models | asset-compliance/models.md | XSIAM XDR CLOUD
+  - Additional References | asset-compliance/asset-compliance-papi-tables.md | XSIAM XDR CLOUD
+- **Broker VM (On-Appliance)**
+  - Broker VM (On-Appliance) overview | broker-vm-on-appliance/broker-vm-appliance-overview.md | XSIAM XDR CLOUD
+  - Auth (bootstrap) | broker-vm-on-appliance/auth-bootstrap.md | XSIAM XDR CLOUD
+  - Registration | broker-vm-on-appliance/registration.md | XSIAM XDR CLOUD
+  - Network configuration | broker-vm-on-appliance/network-configuration.md | XSIAM XDR CLOUD
+  - Local log bundle | broker-vm-on-appliance/local-log-bundle.md | XSIAM XDR CLOUD
+  - Models | broker-vm-on-appliance/models.md | XSIAM XDR CLOUD
+- **Broker VM (Tenant-Side)**
+  - Broker VM (Tenant-Side) overview | broker-vm-tenant-side/broker-vm-tenant-overview.md | XSIAM XDR CLOUD
+  - Brokers | broker-vm-tenant-side/brokers.md | XSIAM XDR CLOUD
+  - Actions | broker-vm-tenant-side/actions.md | XSIAM XDR CLOUD
+  - Install images | broker-vm-tenant-side/install-images.md | XSIAM XDR CLOUD
+  - Applets | broker-vm-tenant-side/applets.md | XSIAM XDR CLOUD
+  - Remote log bundle | broker-vm-tenant-side/remote-log-bundle.md | XSIAM XDR CLOUD
+  - Models | broker-vm-tenant-side/models.md | XSIAM XDR CLOUD
+  - Additional References | broker-vm-tenant-side/broker-papi-tables.md | XSIAM XDR CLOUD
+- **Cases APIs**
+  - Cases APIs overview | cases-apis/cases-apis-overview.md | XSIAM XDR CLOUD
+  - Cases | cases-apis/cases.md | XSIAM XDR CLOUD
+  - Models | cases-apis/models.md | XSIAM XDR CLOUD
+  - Additional References | cases-apis/cases-papi-tables.md | XSIAM XDR CLOUD
+- **Cloud Infrastructure Entitlement Management (CIEM)**
+  - Cloud Infrastructure Entitlement Management (CIEM) overview | cloud-infrastructure-entitlement-management-ciem/cloud-infrastructure-entitlement-management-ciem-overview.md | XSIAM XDR CLOUD
+  - CIEM | cloud-infrastructure-entitlement-management-ciem/ciem.md | XSIAM XDR CLOUD
+  - Models | cloud-infrastructure-entitlement-management-ciem/models.md | XSIAM XDR CLOUD
+- **Cloud Onboarding**
+  - Cloud Onboarding API overview | cloud-onboarding/cloud-onboarding-overview.md | XSIAM XDR CLOUD
+  - Cloud Instance Management | cloud-onboarding/cloud-instance-management.md | XSIAM XDR CLOUD
+  - Manual Onboarding | cloud-onboarding/manual-onboarding.md | XSIAM
+  - Cloud Account Management | cloud-onboarding/cloud-account-management.md | XSIAM XDR CLOUD
+  - Outpost Management | cloud-onboarding/outpost-management.md | XSIAM XDR CLOUD
+  - General | cloud-onboarding/general.md | XSIAM XDR CLOUD
+  - Models | cloud-onboarding/models.md | XSIAM XDR CLOUD
+  - Manual Onboarding | cloud-onboarding/manual-onboarding~xdr.md | XDR
+  - Manual Onboarding | cloud-onboarding/manual-onboarding~cloud.md | CLOUD
+- **Cloud Workload Protection**
+  - Cloud Workload Protection Overview | cloud-workload-protection/cloud-workload-protection-overview.md | XSIAM XDR CLOUD
+  - Policies | cloud-workload-protection/policies.md | XSIAM XDR CLOUD
+  - SBOM | cloud-workload-protection/sbom.md | XSIAM XDR CLOUD
+  - Registry Onboarding | cloud-workload-protection/registry-onboarding.md | XSIAM XDR CLOUD
+  - Models | cloud-workload-protection/models.md | XSIAM XDR CLOUD
+- **Compliance Controls**
+  - Compliance Controls Overview | compliance-controls/compliance-controls-overview.md | XSIAM XDR CLOUD
+  - Assessment Profiles | compliance-controls/assessment-profiles.md | XSIAM XDR CLOUD
+  - Assessment Results | compliance-controls/assessment-results.md | XSIAM XDR CLOUD
+  - Categories | compliance-controls/categories.md | XSIAM XDR CLOUD
+  - Compliance Assets | compliance-controls/compliance-assets.md | XSIAM XDR CLOUD
+  - Controls | compliance-controls/controls.md | XSIAM XDR CLOUD
+  - Reports | compliance-controls/reports.md | XSIAM XDR CLOUD
+  - Results | compliance-controls/results.md | XSIAM XDR CLOUD
+  - Rules | compliance-controls/rules.md | XSIAM XDR CLOUD
+  - Standards | compliance-controls/standards.md | XSIAM XDR CLOUD
+  - Models | compliance-controls/models.md | XSIAM XDR CLOUD
+  - Pagination | compliance-controls/pagination.md | CLOUD
+  - Rule Association | compliance-controls/rule-association.md | CLOUD
+- **Data Security Posture Management**
+  - Data Security Posture Management overview | data-security-posture-management/data-security-posture-management-overview.md | XSIAM XDR CLOUD
+  - Data Security Posture Management APIs | data-security-posture-management/data-security-posture-management-apis.md | XSIAM
+  - Models | data-security-posture-management/models.md | XSIAM XDR CLOUD
+  - Inventory | data-security-posture-management/inventory.md | XDR CLOUD
+- **Disable Injection and Prevention Rules**
+  - Disable Injection and Prevention Rules overview | disable-injection-and-prevention-rules/disable-injection-and-prevention-rules-overview.md | XSIAM XDR CLOUD
+  - Disable Injection and Prevention Rules Public API | disable-injection-and-prevention-rules/disable-injection-and-prevention-rules-public-api.md | XSIAM XDR CLOUD
+  - Models | disable-injection-and-prevention-rules/models.md | XSIAM XDR CLOUD
+- **Disable Prevention Rule**
+  - Disable Prevention Rule overview | disable-prevention-rule/disable-prevention-rule-overview.md | XSIAM XDR CLOUD
+  - Disable Prevention Rule Public APIs | disable-prevention-rule/disable-prevention-rule-public-apis.md | XSIAM XDR CLOUD
+  - Models | disable-prevention-rule/models.md | XSIAM XDR CLOUD
+- **External Application Management**
+  - External Application Management overview | external-application-management/external-application-management-overview.md | XSIAM XDR
+  - External Applications | external-application-management/external-applications.md | XSIAM XDR CLOUD
+  - Models | external-application-management/models.md | XSIAM XDR
+- **Forensics**
+  - Forensics overview | forensics/forensics-overview.md | XSIAM XDR CLOUD
+  - Forensics | forensics/forensics.md | XSIAM XDR CLOUD
+  - Models | forensics/models.md | XSIAM XDR CLOUD
+  - Forensics | forensics-1/forensics.md | XSIAM CLOUD
+  - Models | forensics-1/models.md | XSIAM CLOUD
+- **Identity and Access Management (IAM)**
+  - Cortex Platform IAM Overview | identity-and-access-management-iam/cortex-platform-iam-overview.md | XSIAM XDR CLOUD
+  - API Keys | identity-and-access-management-iam/api-keys.md | XSIAM XDR
+  - Objects | identity-and-access-management-iam/objects.md | XSIAM XDR CLOUD
+  - Roles | identity-and-access-management-iam/roles.md | XSIAM XDR CLOUD AGENTIX
+  - Scopes | identity-and-access-management-iam/scopes.md | XSIAM XDR CLOUD AGENTIX
+  - User | identity-and-access-management-iam/user.md | XSIAM XDR CLOUD
+  - User Groups | identity-and-access-management-iam/user-groups.md | XSIAM XDR CLOUD AGENTIX
+  - Models | identity-and-access-management-iam/models.md | XSIAM XDR
+- **Integrations**
+  - Integrations overview | integrations/integrations-overview.md | XSIAM
+  - Integrations | integrations/integrations.md | XSIAM
+  - Models | integrations/models.md | XSIAM
+- **Issues APIs**
+  - Issues APIs overview | issues-apis/issues-apis-overview.md | XSIAM XDR CLOUD
+  - Issues | issues-apis/issues.md | XSIAM
+  - Models | issues-apis/models.md | XSIAM XDR CLOUD
+  - Additional References | issues-apis/issues-papi-tables.md | XSIAM XDR CLOUD
+  - Issues | issues-apis/issues~xdr.md | XDR
+  - Issues | issues-apis/issues~cloud.md | CLOUD
+- **Logging and Collection Service Management**
+  - Logging and Collection Service Management overview | logging-and-collection-service-management/logging-and-collection-service-management-overview.md | XSIAM XDR
+  - CLCS Management | logging-and-collection-service-management/clcs-management.md | XSIAM XDR CLOUD
+  - Models | logging-and-collection-service-management/models.md | XSIAM XDR
+- **Managed Services**
+  - Managed Services Overview | managed-services/managed-services-overview.md | XSIAM XDR CLOUD
+  - Assignment | managed-services/assignment.md | XSIAM XDR CLOUD
+  - Comments | managed-services/comments.md | XSIAM XDR CLOUD
+  - Reports | managed-services/reports.md | XSIAM XDR CLOUD
+  - Status | managed-services/status.md | XSIAM XDR CLOUD
+  - Models | managed-services/models.md | XSIAM XDR CLOUD
+- **Netscan**
+  - Netscan overview | netscan/netscan-overview.md | XSIAM XDR CLOUD
+  - Vulnerability Network Scan Management | netscan/vulnerability-network-scan-management.md | XSIAM XDR CLOUD
+  - Models | netscan/models.md | XSIAM XDR CLOUD
+- **Policies**
+  - Policies overview | policies/policies-overview.md | XSIAM XDR CLOUD
+  - Cloud Security Policies | policies/cloud-security-policies.md | XSIAM XDR CLOUD
+  - Models | policies/models.md | XSIAM XDR CLOUD
+- **Restore Distributions**
+  - Restore Distributions overview | restore-distributions/restore-distributions-overview.md | XSIAM XDR CLOUD
+  - Restore Distributions | restore-distributions/restore-distributions.md | XSIAM XDR CLOUD
+  - Models | restore-distributions/models.md | XSIAM XDR CLOUD
+- **Unified Rules**
+  - Unified Rules overview | unified-rules/unified-rules-overview.md | XSIAM XDR CLOUD
+  - Unified Rules | unified-rules/unified-rules.md | XSIAM XDR CLOUD
+  - Models | unified-rules/models.md | XSIAM XDR CLOUD
+- **Vulnerability Intelligence**
+  - Vulnerability Intelligence Overview | vulnerability-intelligence/vulnerability-intelligence-overview.md | XSIAM XDR CLOUD
+  - Affected Software | vulnerability-intelligence/affected-software.md | XSIAM XDR CLOUD
+  - Vulnerabilities | vulnerability-intelligence/vulnerabilities.md | XSIAM XDR CLOUD
+  - Models | vulnerability-intelligence/models.md | XSIAM XDR CLOUD
+  - Additional References | vulnerability-intelligence/vulnerability-intelligence-papi-tables.md | XSIAM XDR CLOUD
+- **Vulnerability Management**
+  - Vulnerability Management Overview | vulnerability-management/vulnerability-management-overview.md | XSIAM XDR CLOUD
+  - Vulnerability Management | vulnerability-management/vulnerability-management.md | XSIAM XDR CLOUD
+  - Vulnerability Findings | vulnerability-management/vulnerability-findings.md | XSIAM XDR CLOUD
+  - Vulnerability Findings Snapshot | vulnerability-management/vulnerability-findings-snapshot.md | XSIAM XDR CLOUD
+  - Bring Your Own Scanner | vulnerability-management/bring-your-own-scanner.md | XSIAM XDR CLOUD
+  - Models | vulnerability-management/models.md | XSIAM XDR CLOUD
+- **Cloud Consumption Dashboard**
+  - Cloud Consumption Dashboard API overview | cloud-consumption-dashboard/cloud-consumption-overview.md | XSIAM CLOUD
+  - Cloud Consumption Dashboard | cloud-consumption-dashboard/cloud-consumption-dashboard.md | XSIAM CLOUD | Retrieve workload consumption data per asset type, over time, and in a paginated details grid.
+  - Models | cloud-consumption-dashboard/models.md | XSIAM CLOUD
+- **YARA Rules and Scans**
+  - YARA Rules and Scans overview | yara-rules-and-scans/yara-rules-and-scans-overview.md | XSIAM XDR
+  - Additional References | yara-rules-and-scans/yara-papi-tables.md | XSIAM XDR
+  - YARA Rules | yara-rules-and-scans/yara-rules.md | XSIAM XDR | Add, list, and delete YARA custom detection rules.
+    - YARA Scans | yara-rules-and-scans/yara-rules/yara-scans.md | XSIAM XDR | Start and abort on-demand YARA scans on your endpoints.
+  - Models | yara-rules-and-scans/models.md | XSIAM XDR
+- Get started with Cortex XDR 6.x APIs | readme.md | XDR
+- What's new in this release | api-release-notes~xdr.md | XDR
+- Understand Cortex XDR licenses | understand-cortex-xdr-licenses.md | XDR
+- **Detection Rules Management**
+  - Detection Rules Management overview | detection-rules-management/detection-rules-management-overview.md | XDR CLOUD
+  - Detection Rules | detection-rules-management/detection-rules.md | XDR CLOUD
+  - Models | detection-rules-management/models.md | XDR CLOUD
+- What's new in this release | api-release-notes~cloud.md | CLOUD
+- Understand Cortex Cloud licenses | understand-cortex-cloud-licenses.md | CLOUD
+- **Cortex Cloud Alert Notification Rules**
+  - Cortex Cloud Alert Notification Rules overview | cortex-cloud-alert-notification-rules/cortex-cloud-alert-notification-rules-overview.md | CLOUD
+  - Models | cortex-cloud-alert-notification-rules/models.md | CLOUD
+- **Cortex Cloud External Application Management**
+  - Cortex Cloud External Application Management overview | cortex-cloud-external-application-management/cortex-cloud-external-application-management-overview.md | CLOUD
+  - Models | cortex-cloud-external-application-management/models.md | CLOUD
+- **Cortex Cloud Logging and Collection Service Management**
+  - Cortex Cloud Logging and Collection Service Management overview | cortex-cloud-logging-and-collection-service-management/cortex-cloud-logging-and-collection-service-management-overview.md | CLOUD
+  - Models | cortex-cloud-logging-and-collection-service-management/models.md | CLOUD
+- **Cortex Platform Identity and Access Management (IAM)**
+  - API Keys | cortex-platform-identity-and-access-management-iam/api-keys.md | CLOUD
+  - Models | cortex-platform-identity-and-access-management-iam/models.md | CLOUD
+- What's new in this release | api-release-notes.md | AGENTIX
+- Understand Cortex AgentiX licenses | understand-cortex-agentix-licenses.md | AGENTIX
+- **Cortex Agentix**
+  - Cortex AgentiX Platform Overview | cortex-agentix/cortex-agentix-platform-overview.md | AGENTIX
+  - API Keys | cortex-agentix/api-keys.md | AGENTIX
+  - Audit Log | cortex-agentix/audit-log.md | AGENTIX
+  - Cases | cortex-agentix/cases.md | AGENTIX
+  - Issues | cortex-agentix/issues.md | AGENTIX
+  - Script Execution | cortex-agentix/script-execution.md | AGENTIX
+  - System Management | cortex-agentix/system-management.md | AGENTIX
+  - Models | cortex-agentix/models.md | AGENTIX
+- **Cortex Platform IAM**
+  - Cortex Platform IAM Overview | cortex-platform-iam/cortex-platform-iam-overview.md | AGENTIX
+  - API Keys | cortex-platform-iam/api-keys.md | AGENTIX
+  - User | cortex-platform-iam/user.md | AGENTIX
+  - Models | cortex-platform-iam/models.md | AGENTIX

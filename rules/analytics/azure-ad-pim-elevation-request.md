@@ -1,19 +1,22 @@
 # Azure AD PIM elevation request
+Sev: Informational
+Tactic: Privilege Escalation (TA0004)
+Tech: Valid Accounts (T1078)
+ReqData: AzureAD Audit Log
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/azure-ad-pim-elevation-request
 
-ID: analytics/azure-ad-pim-elevation-request
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078)
-Tactics: Privilege Escalation (TA0004)
-Data sources: AzureAD Audit Log
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 An Azure AD PIM elevation request was denied/approved.
 
-## Goal
+## Attacker's goals
 
 Getting elevated permissions to perform malicious actions.
 
-## Response
+## Investigative actions
 
 Check if the elevation is authorized. Follow further actions or suspicious logins from the elevated account.

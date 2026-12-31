@@ -1,12 +1,19 @@
 # Use a Personal Meeting ID (PMI) when scheduling a meeting
-
-ID: posture/finding-rules-use-a-personal-meeting-id-pmi-when-scheduling-a-meeting
-Severity: Medium
+Sev: Medium
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: ZOOM_ACCOUNT
+FID: 160002446
+FType: Use a Personal Meeting ID (PMI) when scheduling a meeting is not configured
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/use-a-personal-meeting-id-pmi-when-scheduling-a-meeting
+
+## Description
 
 Use a Personal Meeting ID (PMI) when scheduling a meeting. Recommended Value: Should be equal to [ false ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings. Under "Schedule Meeting", find "Use Personal Meeting ID (PMI) when scheduling a meeting". Toggle this setting.

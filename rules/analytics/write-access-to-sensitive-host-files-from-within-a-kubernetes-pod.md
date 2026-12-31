@@ -1,34 +1,33 @@
 # Write access to sensitive host files from within a Kubernetes pod
-
-ID: analytics/write-access-to-sensitive-host-files-from-within-a-kubernetes-pod
-Severity: Low
-Type: analytics_bioc
-MITRE: Escape to Host (T1611)
-Tactics: Privilege Escalation (TA0004)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Low
+Tactic: Privilege Escalation (TA0004)
+Tech: Escape to Host (T1611)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Kubernetes - AGENT, Kubernetes Sensitive File Access Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/write-access-to-sensitive-host-files-from-within-a-kubernetes-pod
+
+## Description
 
 A process wrote to sensitive host files from within a Kubernetes pod, indicating a potential container escape or host compromise attempt.
 
-## Goal
+## Attacker's goals
 
 Modify sensitive host files for persistence, privilege escalation, or container escape.
 
-## Response
+## Investigative actions
 
 Look for additional suspicious activities from the same pod. Verify if the written files were modified maliciously (e.g., backdoor accounts in /etc/shadow). Investigate the bind mount configuration that allowed host filesystem write access. Check if the container has elevated privileges or capabilities.
 
-## Variation 1: Write access to sensitive host files from within a Kubernetes pod via an interactive shell
+## Variations (fields that differ from the rule above)
 
-Name: Write access to sensitive host files from within a Kubernetes pod via an interactive shell
-Severity: High
+### Write access to sensitive host files from within a Kubernetes pod via an interactive shell
+Sev: High
 
-## Variation 2: Write access to sensitive host files from within a Kubernetes pod in a privileged or scanning context
+### Write access to sensitive host files from within a Kubernetes pod in a privileged or scanning context
+Sev: Medium
 
-Name: Write access to sensitive host files from within a Kubernetes pod in a privileged or scanning context
-Severity: Medium
-
-## Variation 3: Unusual write access to sensitive host files from within a Kubernetes pod
-
-Name: Unusual write access to sensitive host files from within a Kubernetes pod
-Severity: Medium
+### Unusual write access to sensitive host files from within a Kubernetes pod
+Sev: Medium

@@ -1,18 +1,21 @@
 # Local account discovery
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Account Discovery: Local Account (T1087.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/local-account-discovery
 
-ID: analytics/local-account-discovery
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Discovery: Local Account (T1087.001)
-Tactics: Discovery (TA0007)
-Data sources: XDR Agent
+## Description
 
 One of several local account discovery commands were executed.
 
-## Goal
+## Attacker's goals
 
 Account discovery.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]

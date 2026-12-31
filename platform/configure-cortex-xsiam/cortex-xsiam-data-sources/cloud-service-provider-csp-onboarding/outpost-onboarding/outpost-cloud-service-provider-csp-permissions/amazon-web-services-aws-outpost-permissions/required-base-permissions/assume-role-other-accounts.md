@@ -1,0 +1,10 @@
+# assume-role-other-accounts
+> Review the Amazon Web Services (AWS) outpost permissions that Cortex requests for the assume-role-other-accounts policy in the Required base permissions module.
+Applies to: XSIAM XDR CLOUD-PM CLOUD-RT DSPM
+src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/assume-role-other-accounts, cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/assume-role-other-accounts, cortex-cloud-posture-management/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/assume-role-other-accounts, cortex-cloud-runtime-security/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/assume-role-other-accounts, data-security-documentation/onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/assume-role-other-accounts
+
+The following AWS permissions are granted by the `assume-role-other-accounts` policy.
+
+| Permission | Scope | Used By IAM Roles | Description |
+|---|---|---|---|
+| `sts:AssumeRole` | Resource belongs to a different AWS account than the current account. | `dspm_scanner`, `registry_scanner`, `scanner_of_serverless`, `gcp_saas_role` | Assume an IAM role. This permission allows the outpost to temporarily adopt the permissions of another role, typically in a different account. This is the mechanism used to perform cross-account scanning or to elevate privileges for specific tasks securely. |

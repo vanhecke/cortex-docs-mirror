@@ -1,23 +1,26 @@
 # Unsigned process running from a temporary directory
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Hide Artifacts: Hidden Files and Directories (T1564.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/unsigned-process-running-from-a-temporary-directory
 
-ID: analytics/unsigned-process-running-from-a-temporary-directory
-Severity: Informational
-Type: analytics_bioc
-MITRE: Hide Artifacts: Hidden Files and Directories (T1564.001)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+## Description
 
 Malware often runs from a temporary folder.
 
-## Goal
+## Attacker's goals
 
 Evade detection by staging and executing unsigned malware from a temporary directory.
 
-## Response
+## Investigative actions
 
 Investigate the unsigned process. Verify whether the process is legitimate (e.g., an installer extracting to %TEMP%) or potentially malicious. Review the parent process command line and the causality chain. Check the SHA256 of the unsigned binary against threat intelligence.
 
-## Variation 1: Unsigned process running from a temporary directory spawned by an untrusted parent process
+## Variations (fields that differ from the rule above)
 
-Name: Unsigned process running from a temporary directory spawned by an untrusted parent process
-Severity: Low
+### Unsigned process running from a temporary directory spawned by an untrusted parent process
+Sev: Low

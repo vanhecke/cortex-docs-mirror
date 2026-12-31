@@ -1,25 +1,30 @@
 # Mailbox enumeration activity by Azure application
-
-ID: analytics/mailbox-enumeration-activity-by-azure-application
-Severity: Informational
-Type: analytics
-MITRE: Cloud Service Discovery (T1526)
-Tactics: Discovery (TA0007)
-Data sources: Azure Audit Log, Microsoft Graph Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Cloud Service Discovery (T1526)
+ReqData: Azure Audit Log; Microsoft Graph Logs
+DetMods: Cloud
 Tags: Microsoft Graph Activity Logs, Non-Human Identity Analytics
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/mailbox-enumeration-activity-by-azure-application
+
+## Description
 
 Microsoft Graph API was used to enumerate mailboxes in Azure tenant.
 
-## Goal
+## Attacker's goals
 
 To extract sensitive information stored in mailboxes.
 
-## Response
+## Investigative actions
 
 Determine which mailboxes were enumerated and whether they contained any sensitive information. Investigate the identity following actions.
 
-## Variation 1: Mailbox enumeration activity by Azure user
+## Variations (fields that differ from the rule above)
 
-Name: Mailbox enumeration activity by Azure user
-Description: Microsoft Graph API was used by a user to enumerate mailboxes.
+### Mailbox enumeration activity by Azure user
+
+**Description:**
+Microsoft Graph API was used by a user to enumerate mailboxes.

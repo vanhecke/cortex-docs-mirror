@@ -1,11 +1,17 @@
 # Authorization type for API GatewayV2 routes is not specified misconfiguration detected in code
+RuleID: APPSEC_AWS_309
+Sev: MEDIUM
+Cat: IAM
+Subcat: Authentication Policies
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/iam/appsec-aws-309
 
-ID: appsec/appsec_aws_309
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule is reviewing AWS API GatewayV2 configurations to ensure that all routes specify an authorization type. Without specifiying an authorization type within the routes, it might allow unauthorized users to access sensitive data or execute harmful operations. Therefore, not setting an authorization type can potentially lead to data leakage or other security issues.
 
-## Response
+## How to Fix
 
 Resource: aws_apigatewayv2_route Arguments: authorization_type To fix this issue, you should explicitly define the authorization type for the API GatewayV2 route of either "AWS_IAM", "CUSTOM", or "JWT". The provided code is secure because it specifies the authorization type for the API GatewayV2 route which controls who can access the API. In this specific case, we are using AWS_IAM as the authorization type which restricts access to users with the necessary IAM policies. By specifying the authorization type, you can ensure that only authorized users can access your API, thus reducing the risk of unauthorized access. resource "aws_apigatewayv2_route" "example" { api_id = aws_apigatewayv2_api.example.id route_key = "$default" target = "integrations/${aws_apigatewayv2_integration.example.id}" authorization_type = "AWS_IAM" }

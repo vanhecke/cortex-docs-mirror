@@ -1,12 +1,20 @@
 # IP Hijacking risk due to a publicly exposed and vulnerable EC2 instance with risky Elastic IP Hijacking permissions
-
-ID: posture/detection-rules-ip-hijacking-risk-due-to-a-publicly-exposed-and-vulnerable-ec2-instance-with-risky-elastic-ip
-Severity: High
+Sev: High
 Type: Detection
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: POSTURE
+Module: CSPM
+Assets: EC2_INSTANCE
+Clouds: AWS
+FID: 60001108
+FType: IP Hijacking risk due to a publicly exposed and vulnerable EC2 instance with risky Elastic IP Hijacking permissions
+GenFinding: yes
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/ip-hijacking-risk-due-to-a-publicly-exposed-and-vulnerable-ec2-instance-with-risky-elastic-ip
+
+## Description
 
 Publicly exposed and vulnerable EC2 instances with 'ec2:DisassociateAddress' and 'ec2:EnableAddressTransfer' permissions pose a significant risk of Elastic IP hijacking. Attackers can exploit vulnerabilities in publicly accessible EC2 instances to gain unauthorized access. These permissions then allow attackers to disassociate and transfer the Elastic IP address associated with the compromised instance, potentially impacting other resources and services. This leads to data breaches, service disruptions, and reputational damage. Mitigate this risk by immediately revoking 'ec2:DisassociateAddress' and 'ec2:EnableAddressTransfer' permissions from the vulnerable EC2 instance unless explicitly required for legitimate operational needs. Implement strong access controls, regularly patch vulnerabilities, and minimize public exposure of EC2 instances. To prevent hijacking, enforce the principle of least privilege, regularly scan for vulnerabilities, and restrict public access to only necessary instances. Immediately patch vulnerabilities and revoke unnecessary permissions to minimize the attack surface.
 
-## Response
+## Remediation
 
-[INTERNET_EXPOSURE] Restrict access to the AWS EC2 instance by configuring Security group rules Sign in to AWS Console Navigate to EC2 Dashboard Identify the reported EC2 instances that you want to restrict public access Go to the 'Security' tab For each security group listed under the 'Security group' section Select 'Edit inbound rules' Update inbound rules that allow unrestricted access (0.0.0.0/0) such that CIDR range 0.0.0.0/0 do not exists Click 'Save rules' to apply the changes [PERMISSION] Remediation steps: Log in to the AWS console Navigate to the EC2 instance Find the role used by the EC2 instance Navigate to the IAM service Click on Roles Choose the relevant role Under 'Permissions policies', find the relevant policy according to the alert details and remove the risky actions [VULNERABILITY] Investigate, assess, prioritize, and patch high or critical vulnerabilities 1: Investigate the affected software or package. Understand what the vulnerability is, what it affects, and how it can potentially be exploited. 2: Determine the exploitability of the vulnerability based on your system's configurations and environment. For instance, if the vulnerable software is not currently running or if the package is not in use, it may not be exploitable. 3: Prioritize the vulnerabilities that can be exploited remotely as they pose a higher risk. Once prioritized, apply patches or updates to fix the vulnerabilities. If patches are not immediately available, consider implementing temporary workarounds or mitigations to reduce the risk until a patch is released.
+[shared B0257]

@@ -1,8 +1,15 @@
 # Dormant Anthropic Agent
-
-ID: posture/finding-rules-dormant-anthropic-agent-anthropic-agent-307f267c-3a53-4ddd-8ca2-000000000017
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: (uncategorized)
+Module: SSPM
+Assets: ANTHROPIC_AGENT
+FID: 180000003
+FType: Dormant agent activity detected
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/dormant-anthropic-agent-anthropic-agent-307f267c-3a53-4ddd-8ca2-000000000017
+
+## Description
 
 Identifies agents that have shown no activity in the last 30 days. Specifically, this indicates agents that have not engaged in any chat interactions in that period. Dormant agents can become a security liability if compromised, as their inactivity might delay detection of malicious use.

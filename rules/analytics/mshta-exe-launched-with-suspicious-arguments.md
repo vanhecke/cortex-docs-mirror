@@ -1,19 +1,22 @@
 # Mshta.exe launched with suspicious arguments
-
-ID: analytics/mshta-exe-launched-with-suspicious-arguments
-Severity: Low
-Type: analytics_bioc
-MITRE: System Binary Proxy Execution: Mshta (T1218.005)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: System Binary Proxy Execution: Mshta (T1218.005)
+ReqData: XDR Agent
 Tags: LOLBIN Execution Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/mshta-exe-launched-with-suspicious-arguments
+
+## Description
 
 Microsoft HTML application host process has been launched with suspicious arguments, which may indicate malicious intent.
 
-## Goal
+## Attacker's goals
 
 Gain code execution on the host and evade security controls.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]

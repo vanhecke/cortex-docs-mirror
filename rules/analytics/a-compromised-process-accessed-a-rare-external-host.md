@@ -1,43 +1,48 @@
 # A compromised process accessed a rare external host
-
-ID: analytics/a-compromised-process-accessed-a-rare-external-host
-Severity: Low
-Type: analytics
-MITRE: Application Layer Protocol (T1071)
-Tactics: Command and Control (TA0011)
-Data sources: XDR Agent, XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Low
+Tactic: Command and Control (TA0011)
+Tech: Application Layer Protocol (T1071)
+ReqData: XDR Agent; XDR Agent with eXtended Threat Hunting (XTH)
 Tags: EDR Windows C2 Analytics
+ActP: 14 Days
+TestP: 2 Hours
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-compromised-process-accessed-a-rare-external-host
+
+## Description
 
 A compromised process accessed a rare external host.
 
-## Goal
+## Attacker's goals
 
 Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.
 
-## Response
+## Investigative actions
 
 Investigate the compromised process. Check the rare remote host.
 
-## Variation 1: An injected process accessed a rare external host
+## Variations (fields that differ from the rule above)
 
-Name: An injected process accessed a rare external host
-Severity: Informational
-Description: An injected process accessed a rare external host.
+### An injected process accessed a rare external host
+Sev: Informational
 
-## Variation 2: A process compromised by DLL sideloading accessed a rare external host and transferred a large amount of data
+**Description:**
+An injected process accessed a rare external host.
 
-Name: A process compromised by DLL sideloading accessed a rare external host and transferred a large amount of data
-Severity: High
-Description: A process compromised by DLL sideloading accessed a rare external host and transferred a large amount of data.
+### A process compromised by DLL sideloading accessed a rare external host and transferred a large amount of data
+Sev: High
 
-## Variation 3: A process sideloading a DLL accessed a rare external host with unusual characteristics
+**Description:**
+A process compromised by DLL sideloading accessed a rare external host and transferred a large amount of data.
 
-Name: A process sideloading a DLL accessed a rare external host with unusual characteristics
-Severity: Medium
-Description: A process sideloading a DLL accessed a rare external host with unusual characteristics.
+### A process sideloading a DLL accessed a rare external host with unusual characteristics
+Sev: Medium
 
-## Variation 4: A process compromised by DLL sideloading accessed a rare external host
+**Description:**
+A process sideloading a DLL accessed a rare external host with unusual characteristics.
 
-Name: A process compromised by DLL sideloading accessed a rare external host
-Severity: Informational
-Description: A process compromised by DLL sideloading accessed a rare external host.
+### A process compromised by DLL sideloading accessed a rare external host
+Sev: Informational
+
+**Description:**
+A process compromised by DLL sideloading accessed a rare external host.

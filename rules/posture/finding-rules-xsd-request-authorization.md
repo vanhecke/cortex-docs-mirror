@@ -1,12 +1,19 @@
 # XSD Request Authorization
-
-ID: posture/finding-rules-xsd-request-authorization
-Severity: Medium
+Sev: Medium
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: SERVICENOW_INSTANCE
+FID: 160001798
+FType: XSD Request Authorization is not configured
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/xsd-request-authorization
+
+## Description
 
 Designates if incoming XSD requests should require authorization. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Navigate to 'System Security' from the home page, then click 'High Security Properties' Select the suggested value from the 'Require authorization for incoming XSD requests.' check box. Click the 'Save' button at the bottom of the section.

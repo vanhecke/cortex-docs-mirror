@@ -1,20 +1,23 @@
 # Azure application removed
-
-ID: analytics/azure-application-removed
-Severity: Informational
-Type: analytics_bioc
-MITRE: Hide Artifacts (T1564)
-Tactics: Stealth (TA0005)
-Data sources: Azure Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Hide Artifacts (T1564)
+ReqData: Azure Audit Log
+DetMods: Cloud
 Tags: Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/azure-application-removed
+
+## Description
 
 An Azure application has been deleted.
 
-## Goal
+## Attacker's goals
 
 Delete apps used for malicious activities.* Delete evidence of activity.
 
-## Response
+## Investigative actions
 
 Check the Azure Portal for any changes in applications. Review the activities performed by the application.

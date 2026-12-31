@@ -1,23 +1,27 @@
 # GCP sensitive role granted to group
+Sev: Low
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Account Manipulation (T1098); Account Manipulation: Additional Cloud Roles (T1098.003)
+ReqData: Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/gcp-sensitive-role-granted-to-group
 
-ID: analytics/gcp-sensitive-role-granted-to-group
-Severity: Low
-Type: analytics_bioc
-MITRE: Account Manipulation (T1098), Account Manipulation: Additional Cloud Roles (T1098.003)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: Gcp Audit Log
-Modules: Cloud
+## Description
 
 A cloud identity granted a sensitive role to a group.
 
-## Goal
+## Attacker's goals
 
 Maintain persistent access or escalate privileges within cloud environment.
 
-## Response
+## Investigative actions
 
 Verify which permissions were granted to the group.
 
-## Variation 1: GCP sensitive role granted to group
+## Variations (fields that differ from the rule above)
 
-Severity: Medium
+### GCP sensitive role granted to group
+Sev: Medium

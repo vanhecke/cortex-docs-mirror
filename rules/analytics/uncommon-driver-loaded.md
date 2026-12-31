@@ -1,64 +1,67 @@
 # Uncommon driver loaded
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: Rootkit (T1014)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-driver-loaded
 
-ID: analytics/uncommon-driver-loaded
-Severity: Low
-Type: analytics_bioc
-MITRE: Rootkit (T1014)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+## Description
 
 An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit.
 
-## Goal
+## Attacker's goals
 
 Install a rootkit to gain kernel-level to gain full control over the machine or disable security products.
 
-## Response
+## Investigative actions
 
 Investigate which process created the driver or how it has been loaded.
 
-## Variation 1: Known malicious driver loaded
+## Variations (fields that differ from the rule above)
 
-Name: Known malicious driver loaded
-Severity: High
-Description: Known malicious driver loaded.
+### Known malicious driver loaded
+Sev: High
 
-## Variation 2: Uncommon driver loaded by a Web server process
+**Description:**
+Known malicious driver loaded.
 
-Name: Uncommon driver loaded by a Web server process
-Severity: High
-Description: An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit by a Web server process.
+### Uncommon driver loaded by a Web server process
+Sev: High
 
-## Variation 3: Uncommon and known vulnerable driver loaded
+**Description:**
+An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit by a Web server process.
 
-Name: Uncommon and known vulnerable driver loaded
-Severity: Medium
-Description: Uncommon and known vulnerable driver loaded.
+### Uncommon and known vulnerable driver loaded
+Sev: Medium
 
-## Variation 4: Globally rare and unsigned driver loaded from a non-standard path
+**Description:**
+Uncommon and known vulnerable driver loaded.
 
-Name: Globally rare and unsigned driver loaded from a non-standard path
-Severity: High
-Description: Globally rare and unsigned driver loaded from a non-standard path.
+### Globally rare and unsigned driver loaded from a non-standard path
+Sev: High
 
-## Variation 5: Globally rare and unsigned driver loaded
+**Description:**
+Globally rare and unsigned driver loaded from a non-standard path.
 
-Name: Globally rare and unsigned driver loaded
-Severity: Medium
-Description: Globally rare and unsigned driver loaded.
+### Globally rare and unsigned driver loaded
+Sev: Medium
 
-## Variation 6: Uncommon driver with a globally rare vendor loaded as a service
+**Description:**
+Globally rare and unsigned driver loaded.
 
-Name: Uncommon driver with a globally rare vendor loaded as a service
-Severity: Medium
+### Uncommon driver with a globally rare vendor loaded as a service
+Sev: Medium
 
-## Variation 7: Uncommon driver loaded from a non-standard path
+### Uncommon driver loaded from a non-standard path
+Sev: Medium
 
-Name: Uncommon driver loaded from a non-standard path
-Severity: Medium
-Description: An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit from a non-standard path.
+**Description:**
+An uncommon driver was loaded which may be an attempt to terminate the EDR or install rootkit from a non-standard path.
 
-## Variation 8: Uncommon driver loaded with test signing mode enabled
+### Uncommon driver loaded with test signing mode enabled
 
-Name: Uncommon driver loaded with test signing mode enabled
-Description: An uncommon driver was loaded on an endpoint running in test signing mode which may be an attempt to terminate the EDR or install rootkit.
+**Description:**
+An uncommon driver was loaded on an endpoint running in test signing mode which may be an attempt to terminate the EDR or install rootkit.

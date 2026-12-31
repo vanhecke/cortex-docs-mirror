@@ -1,0 +1,15 @@
+# February 8, 2026
+Applies to: XDR
+src: cortex-xdr-6.x-rn/readme/features-introduced-in-2026/february-08-2026
+
+This section describes the new features and updates of the Cortex XDR 5.0 release.
+
+## Broker VM
+
+**Version 30.0.61 (reboot required)**
+
+For more information on maintenance releases, see [Maintenance releases](../maintenance-releases.md)
+
+| FEATURE | DESCRIPTION |
+|---|---|
+| Broker VM upgrade enhancements | This update improves the reliability and stability of the Broker VM upgrade process. We’ve addressed several underlying issues to ensure a smoother transition between versions with reduced downtime. |

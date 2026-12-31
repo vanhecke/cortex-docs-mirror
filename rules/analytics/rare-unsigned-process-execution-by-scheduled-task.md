@@ -1,50 +1,53 @@
 # Rare unsigned process execution by scheduled task
-
-ID: analytics/rare-unsigned-process-execution-by-scheduled-task
-Severity: Low
-Type: analytics_bioc
-MITRE: Scheduled Task/Job (T1053)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Persistence (TA0003)
+Tech: Scheduled Task/Job (T1053)
+ReqData: XDR Agent
 Tags: Scheduled tasks Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/rare-unsigned-process-execution-by-scheduled-task
+
+## Description
 
 Rare and unsigned process was executed by a scheduled task.
 
-## Goal
+## Attacker's goals
 
 Attackers may attempt to gain persistence on the endpoint using scheduled tasks.
 
-## Response
+## Investigative actions
 
 Review the process executed by the schedule task. Investigate the specific scheduled task execution chain.
 
-## Variation 1: Uncommon unsigned process execution by scheduled task
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon unsigned process execution by scheduled task
-Severity: Informational
-Description: Uncommon and unsigned process was executed by a scheduled task.
+### Uncommon unsigned process execution by scheduled task
+Sev: Informational
 
-## Variation 2: Process, with a rare untrusted signature, execution by scheduled task
+**Description:**
+Uncommon and unsigned process was executed by a scheduled task.
 
-Name: Process, with a rare untrusted signature, execution by scheduled task
-Description: Process with a rare and untrusted signature was executed by a scheduled task.
+### Process, with a rare untrusted signature, execution by scheduled task
 
-## Variation 3: Rare unsigned process execution from a suspicious folder by scheduled task
+**Description:**
+Process with a rare and untrusted signature was executed by a scheduled task.
 
-Name: Rare unsigned process execution from a suspicious folder by scheduled task
-Description: Rare and unsigned process was execution from a suspicious folder by a scheduled task.
+### Rare unsigned process execution from a suspicious folder by scheduled task
 
-## Variation 4: Rare unsigned process execution with high entropy by scheduled task
+**Description:**
+Rare and unsigned process was execution from a suspicious folder by a scheduled task.
 
-Name: Rare unsigned process execution with high entropy by scheduled task
-Description: Rare and unsigned process was execution with high entropy by a scheduled task.
+### Rare unsigned process execution with high entropy by scheduled task
 
-## Variation 5: Rare unsigned process execution with high integrity level by scheduled task
+**Description:**
+Rare and unsigned process was execution with high entropy by a scheduled task.
 
-Name: Rare unsigned process execution with high integrity level by scheduled task
-Description: Rare and unsigned process was execution with high integrity level by a scheduled task.
+### Rare unsigned process execution with high integrity level by scheduled task
 
-## Variation 6: Rare unsigned process execution by scheduled task on a sensitive server
+**Description:**
+Rare and unsigned process was execution with high integrity level by a scheduled task.
 
-Name: Rare unsigned process execution by scheduled task on a sensitive server
-Severity: Medium
+### Rare unsigned process execution by scheduled task on a sensitive server
+Sev: Medium

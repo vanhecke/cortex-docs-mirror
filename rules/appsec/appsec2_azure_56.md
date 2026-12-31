@@ -1,11 +1,16 @@
 # Azure MySQL Flexible Server not configured with private endpoint misconfiguration detected in code
+RuleID: APPSEC2_AZURE_56
+Sev: MEDIUM
+Cat: Networking
+FW: Terraform, Terraform Plan
+Prov: AZURE
+Tags: cortex-cloud; appsec
+src: iac-security/networking/appsec2-azure-56
 
-ID: appsec/appsec2_azure_56
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule checks whether Azure MySQL Flexible Server is configured to use a private endpoint. Private endpoints allow secure connections to Azure services over a private IP address within a virtual network, preventing exposure to the public internet. Failing to configure private endpoints for Azure MySQL Flexible Server can lead to several security issues, including unauthorized access and data breaches. When databases are accessible over the public internet, they are more vulnerable to attacks, increasing the risk of exploitation by malicious actors. By using private endpoints, organizations can enhance their security posture, ensuring that data communication is restricted to trusted private networks and significantly reducing the attack surface.
 
-## Response
+## How to Fix
 
 To comply with the rule, ensure that your Azure MySQL Flexible Server is configured with a private endpoint. This involves creating a private_endpoint_connection block within your azurerm_mysql_flexible_server resource to secure the server's connection and ensure it does not expose any public IP addresses. resource "azurerm_mysql_flexible_server" "example" { name = "example" ... } + resource "azurerm_private_endpoint" "example" { + ... + private_service_connection { + ... + private_connection_resource_id = azurerm_mysql_flexible_server.example.id + } + }

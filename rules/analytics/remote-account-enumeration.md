@@ -1,29 +1,30 @@
 # Remote account enumeration
+Sev: Informational
+Tactic: Discovery (TA0007); Credential Access (TA0006)
+Tech: Account Discovery (T1087); Brute Force (T1110)
+ReqData: XDR Agent
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/remote-account-enumeration
 
-ID: analytics/remote-account-enumeration
-Severity: Informational
-Type: analytics
-MITRE: Account Discovery (T1087), Brute Force (T1110)
-Tactics: Discovery (TA0007), Credential Access (TA0006)
-Data sources: XDR Agent
-Modules: Identity Analytics
+## Description
 
 Multiple non-existing accounts failed to remotely log in to a host in a short period of time. This may indicate an attacker is trying to remotely enumerate accounts.
 
-## Goal
+## Attacker's goals
 
 Discover valid accounts to gain credentials.
 
-## Response
+## Investigative actions
 
 Check if the login attempts were part of a legitimate misunderstanding of the system or part of an attack.
 
-## Variation 1: Suspicious Remote domain account enumeration
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious Remote domain account enumeration
-Severity: Medium
+### Suspicious Remote domain account enumeration
+Sev: Medium
 
-## Variation 2: Remote account enumeration on domain accounts
-
-Name: Remote account enumeration on domain accounts
-Severity: Low
+### Remote account enumeration on domain accounts
+Sev: Low

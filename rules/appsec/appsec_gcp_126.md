@@ -1,11 +1,17 @@
 # GCP Vertex AI Workbench user-managed notebook has vTPM disabled misconfiguration detected in code
+RuleID: APPSEC_GCP_126
+Sev: LOW
+Cat: Compute
+FW: Terraform, Terraform Plan
+Prov: GCP
+MappedRule: e8800ee6-ef2f-4515-a837-6333f86d50b4
+Tags: cortex-cloud; appsec
+src: iac-security/ai-and-machine-learning/appsec-gcp-126
 
-ID: appsec/appsec_gcp_126
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule identifies GCP Vertex AI Workbench user-managed notebooks that have Virtual Trusted Platform Module (vTPM) feature disabled. Virtual Trusted Platform Module (vTPM) validates guest VM pre-boot and boot integrity and offers key generation and protection. The vTPM's root keys and the keys it generates can't leave the vTPM, thus gaining enhanced protection from compromised operating systems or highly privileged project admins. It is recommended to enable virtual TPM device on supported virtual machines to facilitate measured Boot and other OS security features that require a TPM.
 
-## Response
+## How to Fix
 
 Ensure that your Vertex AI Notebook instances are launched with Shielded VM enabled by specifying the shielded_instance_config block in your Terraform configuration. This block should include the enable_vtpm attribute set to true. resource "google_notebooks_instance" "example" { ... shielded_instance_config { - enable_vtpm = false } }

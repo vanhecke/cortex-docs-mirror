@@ -1,24 +1,27 @@
 # Unusual resource access by Azure application
-
-ID: analytics/unusual-resource-access-by-azure-application
-Severity: Low
-Type: analytics_bioc
-MITRE: Cloud Service Discovery (T1526)
-Tactics: Discovery (TA0007)
-Data sources: Azure Audit Log, Microsoft Graph Logs
-Modules: Cloud
+Sev: Low
+Tactic: Discovery (TA0007)
+Tech: Cloud Service Discovery (T1526)
+ReqData: Azure Audit Log; Microsoft Graph Logs
+DetMods: Cloud
 Tags: Microsoft Graph Activity Logs, Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/unusual-resource-access-by-azure-application
+
+## Description
 
 An Azure application had interacted with an unusual resource using the Microsoft Graph API.
 
-## Goal
+## Attacker's goals
 
 Abuse applications to gain access to the Azure tenant.
 
-## Response
+## Investigative actions
 
 Verify whether the application is intended to use the resource in question. Investigate any unusual activity originating from the application.
 
-## Variation 1: Suspicious resource access by Azure application
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious resource access by Azure application
+### Suspicious resource access by Azure application

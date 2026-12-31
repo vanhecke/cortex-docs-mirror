@@ -1,29 +1,30 @@
 # Browser Extension Installed
-
-ID: analytics/browser-extension-installed
-Severity: Informational
-Type: analytics_bioc
-MITRE: Software Extensions: Browser Extensions (T1176.001)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Software Extensions: Browser Extensions (T1176.001)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Chromium Extensions Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/browser-extension-installed
+
+## Description
 
 Uncommon browser extension installed.
 
-## Goal
+## Attacker's goals
 
 Establish persistent access to victim systems through Chromium-based browser, steal sensitive data such credentials, cookies hijacking and financial data.
 
-## Response
+## Investigative actions
 
 Investigate the extension and how it was loaded. Check if this extension is currently present at the relevant extensions web store by looking up for its extension ID.
 
-## Variation 1: Uncommon Browser Extension Installed by an AI agent
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon Browser Extension Installed by an AI agent
-Severity: Low
+### Uncommon Browser Extension Installed by an AI agent
+Sev: Low
 
-## Variation 2: Uncommon Browser Extension Installed
-
-Name: Uncommon Browser Extension Installed
-Severity: Low
+### Uncommon Browser Extension Installed
+Sev: Low

@@ -1,65 +1,52 @@
 # Uncommon attempt at grabbing credentials from a sensitive file
-
-ID: analytics/uncommon-attempt-at-grabbing-credentials-from-a-sensitive-file
-Severity: Informational
-Type: analytics_bioc
-MITRE: OS Credential Dumping (T1003), Unsecured Credentials: Credentials In Files (T1552.001), Unsecured Credentials (T1552), Credentials from Password Stores (T1555), Account Discovery (T1087)
-Tactics: Credential Access (TA0006), Discovery (TA0007)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Informational
+Tactic: Credential Access (TA0006); Discovery (TA0007)
+Tech: OS Credential Dumping (T1003); Unsecured Credentials: Credentials In Files (T1552.001); Unsecured Credentials (T1552); Credentials from Password Stores (T1555); Account Discovery (T1087)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Credentials Grabbing Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-attempt-at-grabbing-credentials-from-a-sensitive-file
+
+## Description
 
 A process made an uncommon attempt to access a file that may contain sensitive information.
 
-## Goal
+## Attacker's goals
 
 Attackers may attempt to access sensitive files to steal credentials, perform reconnaissance on system configurations and users, and find pathways for lateral movement.
 
-## Response
+## Investigative actions
 
 Review the event's context - examine the process, its command line, and its origin to gain a comprehensive understanding of the anomalous access.* Assess the behavior's legitimacy: Given that this is an uncommon event, determine if this file access is an expected and authorized behavior for the actor process.
 
-## Variation 1: Uncommon attempt at grabbing credentials from a sensitive file by a security testing tool
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon attempt at grabbing credentials from a sensitive file by a security testing tool
-Severity: High
+### Uncommon attempt at grabbing credentials from a sensitive file by a security testing tool
+Sev: High
 
-## Variation 2: Uncommon attempt at grabbing credentials from a sensitive file by a potentially known credential dumper or enumeration script
+### Uncommon attempt at grabbing credentials from a sensitive file by a potentially known credential dumper or enumeration script
+Sev: Medium
 
-Name: Uncommon attempt at grabbing credentials from a sensitive file by a potentially known credential dumper or enumeration script
-Severity: Medium
+### Uncommon attempt at grabbing credentials from an SSH private key
+Sev: Low
+Tech: OS Credential Dumping (T1003); Unsecured Credentials: Credentials In Files (T1552.001); Unsecured Credentials (T1552); Credentials from Password Stores (T1555); Account Discovery (T1087); Unsecured Credentials: Private Keys (T1552.004)
 
-## Variation 3: Uncommon attempt at grabbing credentials from an SSH private key
+### Uncommon attempt at grabbing credentials from a sensitive file by a potential Webshell
+Sev: Low
 
-Name: Uncommon attempt at grabbing credentials from an SSH private key
-Severity: Low
-MITRE: OS Credential Dumping (T1003), Unsecured Credentials: Credentials In Files (T1552.001), Unsecured Credentials (T1552), Credentials from Password Stores (T1555), Account Discovery (T1087), Unsecured Credentials: Private Keys (T1552.004)
+### Uncommon attempt at grabbing credentials from a sensitive file using a script with a rare causality, initiated by an AI agent
+Sev: Low
 
-## Variation 4: Uncommon attempt at grabbing credentials from a sensitive file by a potential Webshell
+### Uncommon attempt at grabbing credentials from a sensitive file using a script with a rare causality
+Sev: Low
 
-Name: Uncommon attempt at grabbing credentials from a sensitive file by a potential Webshell
-Severity: Low
+### Uncommon attempt at grabbing credentials from a sensitive file from temporary or world writable directories
+Sev: Low
 
-## Variation 5: Uncommon attempt at grabbing credentials from a sensitive file using a script with a rare causality, initiated by an AI agent
+### Uncommon attempt at grabbing credentials from a sensitive file by a rare process that was executed by cron
+Sev: Low
 
-Name: Uncommon attempt at grabbing credentials from a sensitive file using a script with a rare causality, initiated by an AI agent
-Severity: Low
-
-## Variation 6: Uncommon attempt at grabbing credentials from a sensitive file using a script with a rare causality
-
-Name: Uncommon attempt at grabbing credentials from a sensitive file using a script with a rare causality
-Severity: Low
-
-## Variation 7: Uncommon attempt at grabbing credentials from a sensitive file from temporary or world writable directories
-
-Name: Uncommon attempt at grabbing credentials from a sensitive file from temporary or world writable directories
-Severity: Low
-
-## Variation 8: Uncommon attempt at grabbing credentials from a sensitive file by a rare process that was executed by cron
-
-Name: Uncommon attempt at grabbing credentials from a sensitive file by a rare process that was executed by cron
-Severity: Low
-
-## Variation 9: Uncommon attempt at grabbing credentials from a sensitive file by a non-GTFOBIN process
-
-Name: Uncommon attempt at grabbing credentials from a sensitive file by a non-GTFOBIN process
-Severity: Low
+### Uncommon attempt at grabbing credentials from a sensitive file by a non-GTFOBIN process
+Sev: Low

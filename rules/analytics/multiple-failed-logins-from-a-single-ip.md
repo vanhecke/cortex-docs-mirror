@@ -1,30 +1,33 @@
 # Multiple failed logins from a single IP
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Trusted Relationship (T1199); Valid Accounts: Cloud Accounts (T1078.004)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/multiple-failed-logins-from-a-single-ip
 
-ID: analytics/multiple-failed-logins-from-a-single-ip
-Severity: Informational
-Type: analytics
-MITRE: Trusted Relationship (T1199), Valid Accounts: Cloud Accounts (T1078.004)
-Tactics: Initial Access (TA0001)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 Multiple failed logins were observed in a short period of time from a single external IP. The IP is not a known identity provider.
 
-## Goal
+## Attacker's goals
 
 Gain initial access to the cloud console.
 
-## Response
+## Investigative actions
 
 Check if the IP is a known IP. Check if a successful login from the same IP occurred after the failed login attempts.
 
-## Variation 1: Multiple failed logins from an unknown IP
+## Variations (fields that differ from the rule above)
 
-Name: Multiple failed logins from an unknown IP
-Severity: Medium
-Description: Multiple failed logins were observed in a short period of time from a single external IP. The IP is not a known identity provider. The IP is not a known IP in the organization. This could indicate on an active brute force attempt.
+### Multiple failed logins from an unknown IP
+Sev: Medium
 
-## Variation 2: Multiple failed logins from a single IP by a compromised AWS access key
+**Description:**
+Multiple failed logins were observed in a short period of time from a single external IP. The IP is not a known identity provider. The IP is not a known IP in the organization. This could indicate on an active brute force attempt.
 
-Name: Multiple failed logins from a single IP by a compromised AWS access key
-Severity: High
+### Multiple failed logins from a single IP by a compromised AWS access key
+Sev: High

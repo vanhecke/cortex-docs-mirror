@@ -1,12 +1,19 @@
 # Number of Admins
-
-ID: posture/finding-rules-number-of-admins-alteryx-organization-1370e848-5414-443e-860f-eeb53cbe8bda
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: ALTERYX_ORGANIZATION
+FID: 160001231
+FType: Number of Account Admins is not reviewed
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-alteryx-organization-1370e848-5414-443e-860f-eeb53cbe8bda
 
-This setting allows the user to view/manage the admins in the application. Recommended Value: At most [ 5 ]
+## Description
 
-## Response
+[shared B0263]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Select the workspace. Click on the profile icon on the top right corner. Click on the 'Admin console' option. Click on the 'Users' from the extended left panel. Manage roles as per the suggested value.

@@ -1,19 +1,22 @@
 # Certutil pfx parsing
-
-ID: analytics/certutil-pfx-parsing
-Severity: Low
-Type: analytics_bioc
-MITRE: Data from Local System (T1005)
-Tactics: Collection (TA0009)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Collection (TA0009)
+Tech: Data from Local System (T1005)
+ReqData: XDR Agent
 Tags: Active Directory Certificate Services Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/certutil-pfx-parsing
+
+## Description
 
 Certutil was used to parse a pfx certificate file.
 
-## Goal
+## Attacker's goals
 
 Attackers want to check pfx details. If details suffice, the correct certificate can be used for authentication, persistence or NTLM extraction.
 
-## Response
+## Investigative actions
 
 Check if the pfx parsing is legitimate for the user (Testing, IT, etc.). Follow further actions done by the user (ex. authentication using certificates).

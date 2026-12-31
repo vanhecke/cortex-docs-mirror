@@ -1,31 +1,36 @@
 # Rare binary connected to a rare cloud resource
-
-ID: analytics/rare-binary-connected-to-a-rare-cloud-resource
-Severity: Low
-Type: analytics_bioc
-MITRE: Application Layer Protocol: Web Protocols (T1071.001)
-Tactics: Command and Control (TA0011)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Command and Control (TA0011)
+Tech: Application Layer Protocol: Web Protocols (T1071.001)
+ReqData: XDR Agent
 Tags: EDR Windows C2 Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/rare-binary-connected-to-a-rare-cloud-resource
+
+## Description
 
 Rare binary connected to a rare cloud resource.
 
-## Goal
+## Attacker's goals
 
 Communicate with the attacker's Command and Control (C2) infrastructure.
 
-## Response
+## Investigative actions
 
 Check the binary file. Get further details about the uncommon external cloud resource.
 
-## Variation 1: Software development tool connected to a rare cloud resource
+## Variations (fields that differ from the rule above)
 
-Name: Software development tool connected to a rare cloud resource
-Severity: Informational
-Description: Software development tool connected to a rare cloud resource.
+### Software development tool connected to a rare cloud resource
+Sev: Informational
 
-## Variation 2: Recently downloaded rare binary connected to a rare cloud resource
+**Description:**
+Software development tool connected to a rare cloud resource.
 
-Name: Recently downloaded rare binary connected to a rare cloud resource
-Severity: Medium
-Description: Recently downloaded rare binary connected to a rare cloud resource.
+### Recently downloaded rare binary connected to a rare cloud resource
+Sev: Medium
+
+**Description:**
+Recently downloaded rare binary connected to a rare cloud resource.

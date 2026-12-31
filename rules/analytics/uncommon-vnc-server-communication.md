@@ -1,41 +1,46 @@
 # Uncommon VNC server communication
+Sev: Low
+Tactic: Command and Control (TA0011); Lateral Movement (TA0008)
+Tech: Remote Access Tools (T1219); Remote Services: VNC (T1021.005)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-vnc-server-communication
 
-ID: analytics/uncommon-vnc-server-communication
-Severity: Low
-Type: analytics_bioc
-MITRE: Remote Access Tools (T1219), Remote Services: VNC (T1021.005)
-Tactics: Command and Control (TA0011), Lateral Movement (TA0008)
-Data sources: XDR Agent
+## Description
 
 Uncommon VNC server network traffic was observed.
 
-## Goal
+## Attacker's goals
 
 Accessing a remote machine with full interactive graphic interface capabilities.
 
-## Response
+## Investigative actions
 
 Check if the product usage is approved. Check if it was executed remotely or locally.
 
-## Variation 1: Uncommon VNC scanning activity detected from a scanning tool
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon VNC scanning activity detected from a scanning tool
-Severity: Medium
-Description: An uncommon VNC scanning network traffic was observed from a scanning tool.
+### Uncommon VNC scanning activity detected from a scanning tool
+Sev: Medium
 
-## Variation 2: Uncommon VNC server communication from an unmanaged previously unseen external host
+**Description:**
+An uncommon VNC scanning network traffic was observed from a scanning tool.
 
-Name: Uncommon VNC server communication from an unmanaged previously unseen external host
-Description: Uncommon VNC server network traffic was observed from an unmanaged, previously unseen external host.
-Response: Check the external client's IP address. Check if the product usage is approved. Check if it was executed remotely or locally.
+### Uncommon VNC server communication from an unmanaged previously unseen external host
 
-## Variation 3: Partially uncommon VNC server communication
+**Description:**
+Uncommon VNC server network traffic was observed from an unmanaged, previously unseen external host.
 
-Name: Partially uncommon VNC server communication
-Severity: Informational
+**Investigative actions:**
+Check the external client's IP address. Check if the product usage is approved. Check if it was executed remotely or locally.
 
-## Variation 4: Uncommon VNC server connection
+### Partially uncommon VNC server communication
+Sev: Informational
 
-Name: Uncommon VNC server connection
-Severity: Informational
-Description: An uncommon VNC Server network connection was observed.
+### Uncommon VNC server connection
+Sev: Informational
+
+**Description:**
+An uncommon VNC Server network connection was observed.

@@ -1,31 +1,36 @@
 # IAM inline policy was added to group
+Sev: Informational
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Account Manipulation: Additional Cloud Roles (T1098.003)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/iam-inline-policy-was-added-to-group
 
-ID: analytics/iam-inline-policy-was-added-to-group
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation: Additional Cloud Roles (T1098.003)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 A cloud identity added an AWS IAM inline policy to an IAM group.
 
-## Goal
+## Attacker's goals
 
 Add additional cloud roles or permissions to maintain persistent access or escalate permissions.
 
-## Response
+## Investigative actions
 
-Investigate any unusual activity originating from the suspected identity.
+[shared B0247]
 
-## Variation 1: IAM inline admin policy was added to group
+## Variations (fields that differ from the rule above)
 
-Name: IAM inline admin policy was added to group
-Severity: Medium
-Description: A cloud identity added an AWS IAM inline admin policy to an IAM group.
+### IAM inline admin policy was added to group
+Sev: Medium
 
-## Variation 2: Suspicious addition of an IAM inline policy to a group
+**Description:**
+A cloud identity added an AWS IAM inline admin policy to an IAM group.
 
-Name: Suspicious addition of an IAM inline policy to a group
-Severity: Medium
-Description: An AWS IAM inline policy was added to an IAM group by an identity performing suspicious activity.
+### Suspicious addition of an IAM inline policy to a group
+Sev: Medium
+
+**Description:**
+An AWS IAM inline policy was added to an IAM group by an identity performing suspicious activity.

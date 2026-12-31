@@ -1,12 +1,19 @@
 # Number of Admins
-
-ID: posture/finding-rules-number-of-admins-wrike-account-9aee397b-4303-49bc-a5a3-a29433d59b72
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: WRIKE_ACCOUNT
+FID: 160001231
+FType: Number of Account Admins is not reviewed
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-wrike-account-9aee397b-4303-49bc-a5a3-a29433d59b72
 
-This setting allows the user to view/manage the admins in the application. Recommended Value: At most [ 5 ]
+## Description
 
-## Response
+[shared B0263]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on the profile icon in the top right corner. Click on 'Settings'. Navigate to the 'Account management' section from left panel. Click on 'Users' under Account management section. Manage roles as per suggested value.

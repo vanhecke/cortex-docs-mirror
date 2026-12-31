@@ -1,12 +1,19 @@
 # Show international numbers link on the invitation email
-
-ID: posture/finding-rules-show-international-numbers-link-on-the-invitation-email
-Severity: Medium
+Sev: Medium
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: ZOOM_ACCOUNT
+FID: 160002455
+FType: Show international numbers link on the invitation email is not configured
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/show-international-numbers-link-on-the-invitation-email
+
+## Description
 
 Show international numbers link on the invitation email. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings. Find "Show international numbers link on the invitation email". Toggle this setting.

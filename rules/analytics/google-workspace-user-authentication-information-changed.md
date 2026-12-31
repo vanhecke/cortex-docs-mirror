@@ -1,30 +1,31 @@
 # Google Workspace user authentication information changed
-
-ID: analytics/google-workspace-user-authentication-information-changed
-Severity: Informational
-Type: analytics_bioc
-MITRE: Modify Authentication Process: Multi-Factor Authentication (T1556.006), Account Manipulation (T1098)
-Tactics: Credential Access (TA0006), Persistence (TA0003)
-Data sources: Google Workspace Audit Logs
-Modules: Identity Threat Module, SaaS Threat Detection, Email
+Sev: Informational
+Tactic: Credential Access (TA0006); Persistence (TA0003)
+Tech: Modify Authentication Process: Multi-Factor Authentication (T1556.006); Account Manipulation (T1098)
+ReqData: Google Workspace Audit Logs
+DetMods: Identity Threat Module, SaaS Threat Detection, Email
 Tags: Google Workspace
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/google-workspace-user-authentication-information-changed
+
+## Description
 
 Google Workspace authentication information was changed for a user.
 
-## Goal
+## Attacker's goals
 
 Adversaries may manipulate user authentication information to obtain Persistence or Bypass Multi-Factor Authentication (MFA) controls.
 
-## Response
+## Investigative actions
 
 Verify if the authentication information change was authorized. Follow further actions done by the user and IP address.
 
-## Variation 1: Google Workspace administrative user authentication information changed
+## Variations (fields that differ from the rule above)
 
-Name: Google Workspace administrative user authentication information changed
-Severity: Low
+### Google Workspace administrative user authentication information changed
+Sev: Low
 
-## Variation 2: Google Workspace user authentication information changed by another account
-
-Name: Google Workspace user authentication information changed by another account
-Severity: Low
+### Google Workspace user authentication information changed by another account
+Sev: Low

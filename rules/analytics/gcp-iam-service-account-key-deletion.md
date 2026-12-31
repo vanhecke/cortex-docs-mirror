@@ -1,20 +1,23 @@
 # GCP IAM Service Account Key Deletion
-
-ID: analytics/gcp-iam-service-account-key-deletion
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Access Removal (T1531)
-Tactics: Impact (TA0040)
-Data sources: Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: Account Access Removal (T1531)
+ReqData: Gcp Audit Log
+DetMods: Cloud
 Tags: Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 3 Hours
+src: analytics-alerts/alerts-by-name/gcp-iam-service-account-key-deletion
+
+## Description
 
 A GCP IAM service account key was deleted. An attacker might use this technique to interrupt business operations.
 
-## Goal
+## Attacker's goals
 
 Account access removal.
 
-## Response
+## Investigative actions
 
 Check which operations were corrupted after the deletion.

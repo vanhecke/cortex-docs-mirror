@@ -1,24 +1,27 @@
 # Exchange anti-phish policy disabled or removed
+Sev: Low
+Tactic: Initial Access (TA0001); Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685); Phishing (T1566)
+ReqData: Office 365 Audit
+DetMods: Identity Threat Module, SaaS Threat Detection, Email
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/exchange-anti-phish-policy-disabled-or-removed
 
-ID: analytics/exchange-anti-phish-policy-disabled-or-removed
-Severity: Low
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685), Phishing (T1566)
-Tactics: Initial Access (TA0001), Defense Impairment (TA0112)
-Data sources: Office 365 Audit
-Modules: Identity Threat Module, SaaS Threat Detection, Email
+## Description
 
 A user disabled or removed an Exchange anti-phish policy, which may indicate evasion of a possible phishing campaign.
 
-## Goal
+## Attacker's goals
 
 An attacker is attempting to evade detection.
 
-## Response
+## Investigative actions
 
 Follow further actions done by the account. Verify that the configuration change was expected. Check for a possible phishing campaign on the organization.
 
-## Variation 1: Recently configured Exchange anti-phish policy disabled or removed
+## Variations (fields that differ from the rule above)
 
-Name: Recently configured Exchange anti-phish policy disabled or removed
-Severity: Informational
+### Recently configured Exchange anti-phish policy disabled or removed
+Sev: Informational

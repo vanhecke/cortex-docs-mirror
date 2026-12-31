@@ -1,12 +1,19 @@
 # Single Sign On
-
-ID: posture/finding-rules-single-sign-on-kanbantool-organization-2462f1d3-b9f5-4867-80e7-951a624d6cc5
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: KANBANTOOL_ORGANIZATION
+FID: 160003061
+FType: SSO is not enforced
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/single-sign-on-kanbantool-organization-2462f1d3-b9f5-4867-80e7-951a624d6cc5
 
-This setting allows enforcement of SAML SSO so that all organization members must authenticate via an identity provider (IdP). Recommended Value: Should be equal to [ true ]
+## Description
 
-## Response
+[shared B0262]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on 'Account Administration' from the top menu bar. Click on 'Single Sign-On'. Click on the suggested value for the 'Single sign on' checkbox and add the necessary details. Click on the 'Save changes' button.

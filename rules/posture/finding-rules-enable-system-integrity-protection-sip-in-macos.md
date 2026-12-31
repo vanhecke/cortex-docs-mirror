@@ -1,12 +1,19 @@
 # Enable System Integrity Protection (SIP) in macOS
-
-ID: posture/finding-rules-enable-system-integrity-protection-sip-in-macos
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000568
+FType: System Integrity Protection (SIP) in macOS is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-system-integrity-protection-sip-in-macos
+
+## Description
 
 Enable System Integrity Protection (SIP) in macOS to protect system processes and files from malicious changes. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

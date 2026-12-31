@@ -1,0 +1,136 @@
+# Ingest Azure APIM
+> Collect Azure APIM data with Cortex XSIAM.
+Applies to: XSIAM
+Other versions: XDR `../../../../../configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-data-sources/api-security/ingest-data-for-api-security/ingest-azure-apim.md`; XSIAM `../../../../../cloud-security/overview/secure-your-api-landscape/configure-api-security-from-end-to-end/ingest-azure-apim.md`
+src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/api-security/ingest-data-for-api-security/ingest-azure-apim
+
+Integrate Azure APIM with Cortex XSIAM to start scanning its APIs for potential threats and vulnerabilities.
+
+You need to set up a policy that enables you to customize the behavior of managed APIs. You can configure the sending of HTTP request/response data to Cortex XSIAM. The data is saved and analyzed by API security modules, which provide information on the security risks associated with the APIs.
+
+**Note:**
+Microsoft Azure APIM service must be running before starting to configure the integration.
+
+## Settings in Cortex XSIAM
+
+In Cortex XSIAM, set up the Azure API Management data source to integrate with the Azure API Gateway.
+
+1. From Settings → Data Sources & Integrations, click + Add New, search for Azure API Management, then hover over it and click Add.
+2. In the APIM Collector wizard, enter a relevant name and then click Create and Proceed.
+3. Copy the key and paste it somewhere so that you can access it for later. If you forget to record the key and close the window, you must generate a new key and repeat this process.
+4. Click Close.
+
+## Settings in Azure APIM policy
+
+Configure an inbound and outbound policy to send HTTP traffic data of the APIs to Cortex XSIAM. You can configure a policy for individual operations (endpoints) or all operations of a single API.
+
+Follow the steps to configure the policy.
+
+1. Log in to [Microsoft Azure](https://portal.azure.com/).
+2. Go to API Management services and select the relevant service.
+3.  From the left-hand menu, select APIs → Named values.
+
+    From the URL, save the UUID and the resource group - `/resource/subscriptions/&#x3C;UUID>/resourceGroups/&#x3C;ResourceGroup>`.
+The UUID is the Azure account/subscription ID and the resource group, which is the group where the APIM Service is defined.
+
+4.  Configure the settings in each section. Follow the listed order.
+
+    Use search to navigate to each section.
+
+    **Named values**: Add these values:
+
+    * cloud-account-id
+      * Type: Plain
+      * Value: The UUID you saved from the previous step.
+    * cloud-resource-group
+      * Type: Plain
+      * Value: The resource group you saved from the previous step.
+    * cortex-api-key
+      * Type: Secret
+      * Value: The token that you saved from data sources in Cortex.
+    * cortex-api-url
+      * Type: Plain
+      * Value: The API URL from data sources in Cortex.
+    * cortex-http-body-size-limit-bytes
+      * Type: Plain
+      * Value: 131072
+
+    131072 bytes = 128 KB. This value determines the size (in bytes) of request and response bodies to send to Cortex. Any bytes beyond this limit are truncated.
+
+    **APIs**: From the left-hand menu, go to APIs → APIs.
+
+    1. You can create a policy on a specific API or choose to create a policy on all APIs.
+    2.  From Inbound Processing, click [icon: code bracket].
+
+        The Policies screen opens. There are three sections:
+
+        * `<inbound>`
+        * `<backend>`
+        * `<outbound>`
+
+        The `<inbound>` includes the request before it's sent to the `<outbound>`. The parameters are saved before they're sent.
+
+        Add the following inside the `<inbound>`:
+
+        <pre class="language-xml" data-overflow="wrap">`&#x3C;!-- Save the request body and headers to be sent to Cortex. This should always be placed at the very beginning of the inbound element. -->
+        &#x3C;set-variable name="requestBody" value="@((context.Request?.Body?.As&#x3C;string>(preserveContent: true)) ?? string.Empty)" />
+        &#x3C;set-variable name="requestHeaders" value="@(JsonConvert.SerializeObject(context.Request.Headers))" />
+        &#x3C;!-- End of setting variables for sending to Cortex -->
+        `</pre>
+
+        If any other inbound policies should be added, they must be added after these elements.
+
+        The `<outbound>` includes the request before it returns a response.
+
+        Add the following inside the `<outbound>` element, at the end, after the other child elements:
+
+        <pre class="language-xml" data-overflow="wrap">`&#x3C;!-- Send data to Cortex. This should always be placed at the very end of the outbound element. -->
+        &#x3C;send-request mode="new" response-variable-name="mirrorMessage">
+            &#x3C;set-url>{{cortex-api-url}}&#x3C;/set-url>
+            &#x3C;set-method>POST&#x3C;/set-method>
+            &#x3C;set-header name="Content-Type" exists-action="override">
+                &#x3C;value>application/json&#x3C;/value>
+            &#x3C;/set-header>
+            &#x3C;set-header name="Authorization" exists-action="override">
+                &#x3C;value>{{cortex-api-key}}&#x3C;/value>
+            &#x3C;/set-header>
+            &#x3C;set-body>@{
+                        string requestBody = context.Variables.GetValueOrDefault&#x3C;string>("requestBody");
+                        string responseBody = context.Response.Body.As&#x3C;string>(preserveContent: true);
+                        int bodySizeLimit = {{cortex-http-body-size-limit-bytes}};
+                        bool requestBodySizeExceedsLimit = requestBody.Length > bodySizeLimit;
+                        bool responseBodySizeExceedsLimit = responseBody.Length > bodySizeLimit;
+
+                        return JsonConvert.SerializeObject(new {
+                            accountId               = "{{cloud-account-id}}",
+                            serviceId               = context.Deployment.ServiceId,
+                            requestId               = context.RequestId,
+                            url                     = context.Request.OriginalUrl,
+                            httpMethod              = context.Request.Method,
+                            requestBody             = requestBodySizeExceedsLimit ? requestBody.Substring(0, bodySizeLimit) : requestBody,
+                            requestBodyTruncated    = requestBodySizeExceedsLimit,
+                            requestHeaders          = JsonConvert.DeserializeObject(context.Variables.GetValueOrDefault&#x3C;string>("requestHeaders")),
+                            timestamp               = new DateTimeOffset(context.Timestamp).ToUnixTimeMilliseconds(),
+                            requestIpAddress        = context.Request.IpAddress,
+                            statusCode              = context.Response.StatusCode,
+                            responseBody            = responseBodySizeExceedsLimit ? responseBody.Substring(0, bodySizeLimit) : responseBody,
+                            responseBodyTruncated   = responseBodySizeExceedsLimit,
+                            responseHeaders         = context.Response.Headers,
+                            region                  = context.Deployment.Region,
+                            subscription            = context.Subscription,
+                        });
+                    }
+            &#x3C;/set-body>
+        &#x3C;/send-request>
+        &#x3C;!-- End of sending data to Cortex -->
+        `</pre>
+
+        **Important**
+If you want to add additional data to the &#x3C;outbound>, add it at the start of the &#x3C;outbound> code.
+
+    3. Click Save. Your APIM traffic collection is now configured. Request and response data for the configured endpoints are sent to Cortex XSIAM for inspection by API security modules.
+5. Go to Azure API Management data source to validate that data is ingested from Azure APIM.
+6. Do the following to remove the integration of Azure APIM with Cortex XSIAM:
+   * Remove the snippets you added to the policies.
+   * Remove the named values from the API service.
+   * Delete the HTTP log collector from Data Sources & Integrations in Cortex.

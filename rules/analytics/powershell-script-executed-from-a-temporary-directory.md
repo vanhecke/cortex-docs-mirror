@@ -1,24 +1,27 @@
 # PowerShell script executed from a temporary directory
-
-ID: analytics/powershell-script-executed-from-a-temporary-directory
-Severity: Informational
-Type: analytics_bioc
-MITRE: Data Staged: Local Data Staging (T1074.001)
-Tactics: Collection (TA0009)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Collection (TA0009)
+Tech: Data Staged: Local Data Staging (T1074.001)
+ReqData: XDR Agent
 Tags: LOLBIN Execution Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/powershell-script-executed-from-a-temporary-directory
+
+## Description
 
 An attacker may try to avoid detection by executing a PowerShell script from a temporary directory.
 
-## Goal
+## Attacker's goals
 
 Execute malicious PowerShell scripts from a temporary directory to avoid detection.
 
-## Response
+## Investigative actions
 
 Review the full PowerShell command line and script content. Check the temporary directory for additional suspicious files. Determine if this is a legitimate administrative script or a malicious payload.
 
-## Variation 1: PowerShell script executed from a temporary directory by an untrusted parent process
+## Variations (fields that differ from the rule above)
 
-Name: PowerShell script executed from a temporary directory by an untrusted parent process
-Severity: Low
+### PowerShell script executed from a temporary directory by an untrusted parent process
+Sev: Low

@@ -1,18 +1,21 @@
 # Suspicious Process Spawned by Adobe Reader
+Sev: Low
+Tactic: Initial Access (TA0001)
+Tech: Phishing: Spearphishing Attachment (T1566.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-process-spawned-by-adobe-reader
 
-ID: analytics/suspicious-process-spawned-by-adobe-reader
-Severity: Low
-Type: analytics_bioc
-MITRE: Phishing: Spearphishing Attachment (T1566.001)
-Tactics: Initial Access (TA0001)
-Data sources: XDR Agent
+## Description
 
 Unusual process spawned by Adobe Reader with an uncommon command line.
 
-## Goal
+## Attacker's goals
 
 An attacker attempts to gain code execution via a phishing document.
 
-## Response
+## Investigative actions
 
 Check the source of the document (received by mail or loaded locally). Investigate the child processes for malicious activity and network connections to an external host.

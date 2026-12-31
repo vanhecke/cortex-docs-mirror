@@ -1,24 +1,27 @@
 # Injection into rundll32.exe
-
-ID: analytics/injection-into-rundll32-exe
-Severity: Informational
-Type: analytics_bioc
-MITRE: Process Injection (T1055)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Process Injection (T1055)
+ReqData: XDR Agent
 Tags: Injection Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/injection-into-rundll32-exe
+
+## Description
 
 A process injected into an instance of rundll32.exe.
 
-## Goal
+## Attacker's goals
 
 Attackers may inject code into processes to evade process-based defenses, as well as possibly elevate privileges.
 
-## Response
+## Investigative actions
 
 Check whether the injecting process is benign and if this was a desired behavior as part of its normal execution flow.
 
-## Variation 1: Injection into rundll32.exe which was executed by a scheduled task
+## Variations (fields that differ from the rule above)
 
-Name: Injection into rundll32.exe which was executed by a scheduled task
-Severity: Low
+### Injection into rundll32.exe which was executed by a scheduled task
+Sev: Low

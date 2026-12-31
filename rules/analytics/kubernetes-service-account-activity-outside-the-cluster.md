@@ -1,30 +1,31 @@
 # Kubernetes service account activity outside the cluster
-
-ID: analytics/kubernetes-service-account-activity-outside-the-cluster
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Default Accounts (T1078.001)
-Tactics: Initial Access (TA0001)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log, Kubernetes Audit Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts: Default Accounts (T1078.001)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log; Kubernetes Audit Logs
+DetMods: Cloud
 Tags: Kubernetes - API, Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/kubernetes-service-account-activity-outside-the-cluster
+
+## Description
 
 A service account user successfully invoked API calls outside the Kubernetes cluster.
 
-## Goal
+## Attacker's goals
 
 Gain access to the Kubernetes cluster.
 
-## Response
+## Investigative actions
 
 Determine which Kubernetes resources were accessed using the service account. Verify whether the service account token was exposed.
 
-## Variation 1: Unusual Kubernetes service account activity outside the cluster
+## Variations (fields that differ from the rule above)
 
-Name: Unusual Kubernetes service account activity outside the cluster
-Severity: Low
+### Unusual Kubernetes service account activity outside the cluster
+Sev: Low
 
-## Variation 2: Kubernetes service account activity outside the cluster from non-cloud IP
-
-Name: Kubernetes service account activity outside the cluster from non-cloud IP
-Severity: Low
+### Kubernetes service account activity outside the cluster from non-cloud IP
+Sev: Low

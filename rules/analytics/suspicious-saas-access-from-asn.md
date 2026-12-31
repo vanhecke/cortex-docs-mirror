@@ -1,24 +1,27 @@
 # Suspicious SaaS access from ASN
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts: Cloud Accounts (T1078.004)
+ReqData: OpenAI Audit; Salesforce; Slack Audit Log
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-saas-access-from-asn
 
-ID: analytics/suspicious-saas-access-from-asn
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Cloud Accounts (T1078.004)
-Tactics: Initial Access (TA0001)
-Data sources: OpenAI Audit, Salesforce, Slack Audit Log
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 A suspicious SaaS authentication was made by a user.
 
-## Goal
+## Attacker's goals
 
-Use an account that was possibly compromised to gain access to the network.
+[shared B0249]
 
-## Response
+## Investigative actions
 
 Confirm that the activity is benign (e.g. the user has switched locations and providers). Verify if the ASN is an approved ASN to authenticate from. Follow further actions done by the user.
 
-## Variation 1: Suspicious SaaS access from ASN via a suspicious IP
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious SaaS access from ASN via a suspicious IP
-Severity: Low
+### Suspicious SaaS access from ASN via a suspicious IP
+Sev: Low

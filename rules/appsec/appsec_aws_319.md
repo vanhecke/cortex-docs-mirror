@@ -1,11 +1,17 @@
 # CloudWatch alarm actions are not enabled misconfiguration detected in code
+RuleID: APPSEC_AWS_319
+Sev: MEDIUM
+Cat: Monitoring
+Subcat: Alerting And Notifications
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/monitoring/appsec-aws-319
 
-ID: appsec/appsec_aws_319
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule is verifying that alarm actions in AWS CloudWatch are enabled. AWS CloudWatch is a monitoring service that provides data and actionable insights for AWS applications, resources, and services. Alarm actions are essential functionalities that trigger specific automated responses based on predefined conditions, such as stopping an instance when CPU utilization is too high. If these are not enabled, AWS users may miss alerts on critical issues within their resources and services. Consequently, this could lead to performance degradation, service disruption, or even a security breach. Thus, it's considered a poor security practice not to have CloudWatch alarm actions enabled.
 
-## Response
+## How to Fix
 
 Resource: aws_cloudwatch_metric_alarm Arguments: actions_enabled To fix the issue indicated by this rule, you will need to ensure that all your CloudWatch alarms have actions_enabled not set to false. resource "aws_cloudwatch_metric_alarm" "pass2" { alarm_name = "alarmname" comparison_operator = "LessThanThreshold" evaluation_periods = 1 metric_name = "HealthyHostCount" namespace = "AWS/NetworkELB" period = 60 statistic = "Average" threshold = var.logstash_servers_count alarm_description = "Number of healthy nodes in Target Group" + actions_enabled = true alarm_actions = [aws_sns_topic.sns.arn] ok_actions = [aws_sns_topic.sns.arn] dimensions = { TargetGroup = aws_lb_target_group.lb-tg.arn_suffix LoadBalancer = aws_lb.lb.arn_suffix } }

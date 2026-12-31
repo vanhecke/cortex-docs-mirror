@@ -1,23 +1,26 @@
 # Keylogging using system commands
-
-ID: analytics/keylogging-using-system-commands
-Severity: Low
-Type: analytics_bioc
-MITRE: Input Capture: Keylogging (T1056.001)
-Tactics: Credential Access (TA0006), Collection (TA0009)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Credential Access (TA0006); Collection (TA0009)
+Tech: Input Capture: Keylogging (T1056.001)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/keylogging-using-system-commands
+
+## Description
 
 Usage of a Linux system utility to capture input.
 
-## Goal
+## Attacker's goals
 
 Attackers may capture keystrokes to intercept user credentials.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Keylogging using system commands in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Keylogging using system commands in a Kubernetes pod
+### Keylogging using system commands in a Kubernetes pod

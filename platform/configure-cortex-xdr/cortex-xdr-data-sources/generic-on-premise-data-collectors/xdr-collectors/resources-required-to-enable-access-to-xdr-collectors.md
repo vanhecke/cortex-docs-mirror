@@ -1,0 +1,79 @@
+# Resources required to enable access to XDR collectors
+> Configure on-premises data collection for Cortex XDR.
+Applies to: XDR
+Other versions: CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/generic-on-premise-data-collectors/xdr-collectors/resources-required-to-enable-access-to-xdr-collectors.md`; XSIAM `../../../../configure-cortex-xsiam/cortex-xsiam-data-sources/generic-on-premise-data-collectors/xdr-collectors/resources-required-to-enable-access-to-xdr-collectors.md`
+src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/generic-on-premise-data-collectors/xdr-collectors/resources-required-to-enable-access-to-xdr-collectors
+
+**Note:**
+**License**
+
+Requires the Data Collection add-on.
+
+To enable access to XDR Collectors components, you must allow access to various Palo Alto Networks resources. If you use the specific Palo Alto Networks [App-IDs](https://docs.paloaltonetworks.com/pan-os/8-1/pan-os-admin/app-id) indicated in the table, you do not need to explicitly allow access to the resource. A dash (-) indicates there is no App-ID coverage for a resource.
+
+**Note:**
+Some of the IP addresses required for access are registered in the United States. As a result, some GeoIP databases do not correctly pinpoint the location in which IP addresses are used. All customer data is stored in your deployment region, regardless of the IP address registration and restricts data transmission through any infrastructure to that region. For considerations, see [Plan and prepare](../../../../onboard-cortex-xdr/deployment-steps/plan-and-prepare.md).
+
+Throughout this topic, `<xsiam-tenant>` refers to the chosen subdomain of your Cortex XDR tenant and `<region>` is the region in which your Strata Logging Service is deployed.
+
+Refer to the following tables for the FQDNs, IP addresses, ports, and App-ID coverage for your deployment.
+
+For IP address ranges in GCP, refer to the following tables for IP address coverage for your deployment.
+
+* [https://www.gstatic.com/ipranges/goog.json](https://www.gstatic.com/ipranges/goog.json): Refer to this list to look up and allow access to the IP address ranges subnets.
+* [https://www.gstatic.com/ipranges/cloud.json](https://www.gstatic.com/ipranges/cloud.json): Refer to this list to look up and allow access to the IP address ranges associated with your region.
+
+The following table shows the required resources by region.
+
+| FQDN | IP addresses and port | App-ID coverage |
+|---|---|---|
+| `&#x3C;xdr-tenant>.xdr.&#x3C;region>.paloaltonetworks.com` Used to connect to the Cortex XDR management console. | IP address by region: AU (Australia): 34.120.229.65; BR (Brasil): 34.96.83.202; CA (Canada): 34.120.31.199; CH (Switzerland): 34.111.6.153; DE (Germany): 34.98.68.183; DL (Delhi): 34.8.67.192; ES (Spain): 34.111.188.248; EU (Europe): 35.227.237.180; FA (France): 34.111.134.57; FI (Finland): 34.160.63.63; ID (Indonesia): 34.111.58.152; IL (Israel): 34.111.129.144; IN (India): 35.186.207.80; IT (Italy): 34.8.224.70; JP (Japan): 35.241.28.254; KR (South Korea): 34.54.5.247; PL (Poland): 34.117.240.208; QT (Qatar): 35.190.0.180; SA (Saudi Arabia): 35.244.157.127; SG (Singapore): 34.117.211.129; TW (Taiwan): 34.160.28.41; UK (United Kingdom): 34.120.87.77; US (United States): 35.244.250.18; ZA (South Africa): 34.149.165.12 Port: 443 | `cortex-xdr` |
+| `distributions.traps.paloaltonetworks.com` Used for the first request in registration flow where the agent passes the distribution id and obtains the `ch-&#x3C;xdr-tenant>.traps.paloaltonetworks.com` of its tenant. | IP address: 35.223.6.69; Port: 443 | `traps-management-service` |
+| `panw-xdr-installers-prod-us.storage.googleapis.com` Used to download installers for upgrade actions from the server.This storage bucket is used for all regions. | IP ranges in GCP; Port: 443 | `cortex-xdr` |
+| `global-content-profiles-policy.storage.googleapis.com` Used to download content updates. The following table lists the required resources for Federal (United States - Government). | IP ranges in GCP; Port: 443 | `cortex-xdr` |
+| `ch-&#x3C;xdr-tenant>.traps.paloaltonetworks.com` Used for all other requests between the agent and its tenant server including heartbeat, uploads, action results, and scan reports. | IP address by region: US (United States): 34.98.77.231; EU (Europe): 34.102.140.103; CA (Canada): 34.96.120.25; UK (United Kingdom): 35.244.133.254; JP (Japan): 34.95.66.187; SG (Singapore): 34.120.142.18; AU (Australia): 34.102.237.151; DE (Germany): 34.107.161.143; IN (India): 34.120.213.188; CH (Switzerland): 34.149.180.250; PL (Poland): 35.190.13.237; TW (Taiwan): 34.149.248.76; QT (Qatar): 34.107.129.254; FA (France): 34.36.155.211; IL (Israel): 34.128.157.130; SA (Saudi Arabia): 34.107.213.85; ID (Indonesia): 34.128.156.84; ES (Spain): 34.120.102.147; IT (Italy): 34.8.234.58; KR (South Korea): 34.54.155.245; ZA (South Africa): 35.190.79.68; FI (Finland): 136.110.165.34 Port: 443 | `traps-management-service` |
+| `api-&#x3C;xdr-tenant>.xdr.federal.paloaltonetworks.com` Used for API requests and responses. | IP address by region: US (United States): 35.222.81.194; EU (Europe): 34.90.67.58; CA (Canada): 35.203.82.121; UK (United Kingdom): 34.89.56.78; JP (Japan): 34.84.125.129; SG (Singapore): 34.87.83.144; AU (Australia): 35.189.18.208; DE (Germany): 34.107.57.23; IN (India): 35.200.158.164; CH (Switzerland): 34.65.248.119; PL (Poland): 34.116.216.55; TW (Taiwan): 35.234.8.249; QT (Qatar): 34.18.46.240; FA (France): 34.155.222.152; IL (Israel): 34.165.156.139; SA (Saudi Arabia): 34.166.58.79; ID (Indonesia): 34.128.115.238; ES (Spain): 34.175.30.176; IT (Italy): 34.154.195.120; KR (South Korea): 34.64.54.175; ZA (South Africa): 34.35.64.191; FI (Finland): 35.228.73.215 Port: 443 | - |
+| **Log forwarding to a syslog receiver** | | |
+| See [Integrate a syslog receiver](../../../../onboard-cortex-xsiam/post-deployment/data-and-log-forwarding/forward-logs-and-data-from-cortex-xsiam-to-external-services/configure-external-applications-for-forwarding/integrate-a-syslog-receiver.md) for information about log forwarding IP addresses per region for syslog receivers. | | |
+
+The following table lists the required resources for Federal (United States - Government).
+
+| FQDN | IP addresses and port | App-ID coverage | Required for XDR Collectors |
+|---|---|---|---|
+| `distributions-prod-fed.traps.paloaltonetworks.com` Used for the first request in registration flow where the agent passes the distribution ID and obtains the `ch-<xsiam-tenant>.traps.paloaltonetworks.com` of its tenant. |
+
+- IP address: 104.198.132.24
+
+- Port: 443
+
+| `traps-management-service` | |
+| `panw-xdr-installers-prod-fr.storage.googleapis.com` Used to download installers for upgrade actions from the server. |
+
+- IP ranges in GCP
+
+- Port: 443
+
+| `cortex-xdr` | |
+| `global-content-profiles-policy-prod-fr.storage.googleapis.com` Used to download content updates. |
+
+- IP ranges in GCP
+
+- Port: 443
+
+| `cortex-xdr` | |
+| `ch-<xdr-tenant>.traps.paloaltonetworks.com` Used for all other requests between the agent and its tenant server including heartbeat, uploads, action results, and scan reports. |
+
+- IP address: 130.211.195.231
+
+- Port: 443
+
+| `traps-management-service` | |
+| `api-<xdr-tenant>.xdr.federal.paloaltonetworks.com` Used for API requests and responses. |
+
+- IP address: 130.211.195.231
+
+- Port: 443
+
+|---||
+| **Log forwarding to a syslog receiver** | | | |
+| See [Integrate a syslog receiver](../../../../onboard-cortex-xsiam/post-deployment/data-and-log-forwarding/forward-logs-and-data-from-cortex-xsiam-to-external-services/configure-external-applications-for-forwarding/integrate-a-syslog-receiver.md) for information about log forwarding IP addresses per region for syslog receivers. | | | |

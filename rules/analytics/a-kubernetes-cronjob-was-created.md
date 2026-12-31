@@ -1,20 +1,23 @@
 # A Kubernetes Cronjob was created
-
-ID: analytics/a-kubernetes-cronjob-was-created
-Severity: Informational
-Type: analytics_bioc
-MITRE: Scheduled Task/Job: Container Orchestration Job (T1053.007)
-Tactics: Persistence (TA0003)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log, Kubernetes Audit Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Scheduled Task/Job: Container Orchestration Job (T1053.007)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log; Kubernetes Audit Logs
+DetMods: Cloud
 Tags: Kubernetes - API
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-kubernetes-cronjob-was-created
+
+## Description
 
 A Kubernetes CronJob was created.
 
-## Goal
+## Attacker's goals
 
 Maintain persistence by scheduling deployment of containers configured to execute malicious code.
 
-## Response
+## Investigative actions
 
 Check which changes were made to the Kubernetes CronJob.

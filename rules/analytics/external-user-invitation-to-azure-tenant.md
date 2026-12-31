@@ -1,20 +1,23 @@
 # External user invitation to Azure tenant
-
-ID: analytics/external-user-invitation-to-azure-tenant
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation (T1098)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: Azure Audit Log, Microsoft Graph Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Account Manipulation (T1098)
+ReqData: Azure Audit Log; Microsoft Graph Logs
+DetMods: Cloud
 Tags: Microsoft Graph Activity Logs, Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/external-user-invitation-to-azure-tenant
+
+## Description
 
 An external user was invited to Azure tenant.
 
-## Goal
+## Attacker's goals
 
 Gain unauthorized access to the tenant.
 
-## Response
+## Investigative actions
 
 Look for any unusual behavior originated from the suspected identity, and check if they're compromised.

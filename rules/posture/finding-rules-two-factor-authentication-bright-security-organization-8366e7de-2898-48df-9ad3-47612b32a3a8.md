@@ -1,12 +1,19 @@
 # Two-factor authentication
-
-ID: posture/finding-rules-two-factor-authentication-bright-security-organization-8366e7de-2898-48df-9ad3-47612b32a3a8
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: BRIGHT_SECURITY_ORGANIZATION
+FID: 160002738
+FType: Two-Factor Authentication is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/two-factor-authentication-bright-security-organization-8366e7de-2898-48df-9ad3-47612b32a3a8
 
-This setting enforces 2FA for all members of the Organization during login. This will add an extra layer of security to the user's account. Recommended Value: Should be equal to [ true ]
+## Description
 
-## Response
+[shared B0259]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on 'Organization' from the left panel. Navigate to 'Organization Settings' Section. Select the suggested value for the 'Require two-factor authentication for everyone in the organization' checkbox.

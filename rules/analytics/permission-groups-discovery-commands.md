@@ -1,23 +1,26 @@
 # Permission Groups discovery commands
-
-ID: analytics/permission-groups-discovery-commands
-Severity: Informational
-Type: analytics_bioc
-MITRE: Permission Groups Discovery: Local Groups (T1069.001)
-Tactics: Discovery (TA0007)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Permission Groups Discovery: Local Groups (T1069.001)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/permission-groups-discovery-commands
+
+## Description
 
 Permission group discovery command execution.
 
-## Goal
+## Attacker's goals
 
 Collect information about the host.
 
-## Response
+## Investigative actions
 
 Verify if the script or process initiating the discovery commands is benign. Verify that this isn't sanctioned IT activity. Look for other hosts executing similar commands.
 
-## Variation 1: Permission Groups discovery commands in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Permission Groups discovery commands in a Kubernetes pod
+### Permission Groups discovery commands in a Kubernetes pod

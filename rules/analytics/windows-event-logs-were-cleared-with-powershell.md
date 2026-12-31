@@ -1,33 +1,32 @@
 # Windows event logs were cleared with PowerShell
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools: Clear Windows Event Logs (T1685.005)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/windows-event-logs-were-cleared-with-powershell
 
-ID: analytics/windows-event-logs-were-cleared-with-powershell
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools: Clear Windows Event Logs (T1685.005)
-Tactics: Defense Impairment (TA0112)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 Windows event logs were cleared or deleted with PowerShell.
 
-## Goal
+## Attacker's goals
 
 Attackers may clear events from Windows event logs to remove traces of their malicious activity.
 
-## Response
+## Investigative actions
 
 Validate if the script that was executed is from a legitimate IT activity. Look for additional suspicious actions that were executed on the host.
 
-## Variation 1: Suspicious clear or delete security provider event logs with PowerShell
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious clear or delete security provider event logs with PowerShell
-Severity: High
+### Suspicious clear or delete security provider event logs with PowerShell
+Sev: High
 
-## Variation 2: Suspicious clear or delete default providers event logs with PowerShell
+### Suspicious clear or delete default providers event logs with PowerShell
+Sev: Medium
 
-Name: Suspicious clear or delete default providers event logs with PowerShell
-Severity: Medium
-
-## Variation 3: Windows event logs were cleared with uncommon PowerShell command line
-
-Name: Windows event logs were cleared with uncommon PowerShell command line
-Severity: Low
+### Windows event logs were cleared with uncommon PowerShell command line
+Sev: Low

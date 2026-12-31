@@ -1,19 +1,22 @@
 # A cloud instance was stopped
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: System Shutdown/Reboot (T1529)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-cloud-instance-was-stopped
 
-ID: analytics/a-cloud-instance-was-stopped
-Severity: Informational
-Type: analytics_bioc
-MITRE: System Shutdown/Reboot (T1529)
-Tactics: Impact (TA0040)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 A cloud compute instance was stopped.
 
-## Goal
+## Attacker's goals
 
 Interrupt business services.
 
-## Response
+## Investigative actions
 
 Review recent activity related to the identity and the affected cloud instance.

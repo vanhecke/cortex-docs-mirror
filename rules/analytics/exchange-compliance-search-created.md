@@ -1,30 +1,33 @@
 # Exchange compliance search created
+Sev: Informational
+Tactic: Collection (TA0009)
+Tech: Email Collection (T1114)
+ReqData: Office 365 Audit
+DetMods: Identity Threat Module, SaaS Threat Detection, Email
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/exchange-compliance-search-created
 
-ID: analytics/exchange-compliance-search-created
-Severity: Informational
-Type: analytics_bioc
-MITRE: Email Collection (T1114)
-Tactics: Collection (TA0009)
-Data sources: Office 365 Audit
-Modules: Identity Threat Module, SaaS Threat Detection, Email
+## Description
 
 A user created an Exchange compliance search. This feature enables Administrators to search mailboxes in an organization.
 
-## Goal
+## Attacker's goals
 
 An attacker is searching mailboxes to access sensitive information.
 
-## Response
+## Investigative actions
 
 Follow further actions done by the account. Check to see if the search contained sensitive information. Check if any data was exfiltrated after the search. Look for suspicious search terms.
 
-## Variation 1: Suspicious Exchange compliance search created
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious Exchange compliance search created
-Severity: Low
-Description: A user created an Exchange compliance search. This feature enables Administrators to search mailboxes in an organization. The query contains potentially suspicious keywords, which could indicate an attempt of sensitive data collection.
+### Suspicious Exchange compliance search created
+Sev: Low
 
-## Variation 2: Exchange compliance search created for the first time
+**Description:**
+A user created an Exchange compliance search. This feature enables Administrators to search mailboxes in an organization. The query contains potentially suspicious keywords, which could indicate an attempt of sensitive data collection.
 
-Name: Exchange compliance search created for the first time
-Severity: Low
+### Exchange compliance search created for the first time
+Sev: Low

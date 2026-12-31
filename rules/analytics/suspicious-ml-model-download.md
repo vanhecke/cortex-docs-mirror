@@ -1,26 +1,31 @@
 # Suspicious ML Model Download
-
-ID: analytics/suspicious-ml-model-download
-Severity: Low
-Type: analytics_bioc
-MITRE: Data from Cloud Storage (T1530)
-Tactics: Collection (TA0009)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Low
+Tactic: Collection (TA0009)
+Tech: Data from Cloud Storage (T1530)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: Cloud AI Infrastructure Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/suspicious-ml-model-download
+
+## Description
 
 A model artifact was accessed from cloud storage by an identity that typically doesn't interact with model files. MITRE ATLAS Technique: AML.T0035 - ML Artifact Collection.
 
-## Goal
+## Attacker's goals
 
 Adversaries may collect ML artifacts for exfiltration or for use in ML Attack Staging.
 
-## Response
+## Investigative actions
 
 Examine the bucket to determine which model was accessed. Verify that this command was executed by a trusted source.
 
-## Variation 1: Suspicious First-Time AI Model Download by Identity
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious First-Time AI Model Download by Identity
-Severity: Medium
-Description: A model artifact was accessed from cloud storage by an identity that did not interact with model files recently.
+### Suspicious First-Time AI Model Download by Identity
+Sev: Medium
+
+**Description:**
+A model artifact was accessed from cloud storage by an identity that did not interact with model files recently.

@@ -1,29 +1,30 @@
 # Unusual AWS S3 objects deletion
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: Inhibit System Recovery (T1490); Data Destruction (T1485)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/unusual-aws-s3-objects-deletion
 
-ID: analytics/unusual-aws-s3-objects-deletion
-Severity: Informational
-Type: analytics
-MITRE: Inhibit System Recovery (T1490), Data Destruction (T1485)
-Tactics: Impact (TA0040)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 An identity deleted multiple S3 bucket objects from the project, considerably more than usual.
 
-## Goal
+## Attacker's goals
 
 Adversaries may delete data to prevent the recovery of a corrupted system. They may also aim to interrupt availability to resources.
 
-## Response
+## Investigative actions
 
 Identify the deleted objects and their containing bucket. Investigate the identity that performed the deletion and review recent related activity.
 
-## Variation 1: An identity permanently deleted multiple S3 objects from a project
+## Variations (fields that differ from the rule above)
 
-Name: An identity permanently deleted multiple S3 objects from a project
-Severity: Medium
+### An identity permanently deleted multiple S3 objects from a project
+Sev: Medium
 
-## Variation 2: A non administrative identity deleted multiple S3 objects from a project
-
-Name: A non administrative identity deleted multiple S3 objects from a project
-Severity: Low
+### A non administrative identity deleted multiple S3 objects from a project
+Sev: Low

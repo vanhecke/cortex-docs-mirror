@@ -1,24 +1,27 @@
 # Multiple Rare LOLBIN Process Executions by User
+Sev: Low
+Tactic: Execution (TA0002)
+Tech: User Execution (T1204)
+ReqData: XDR Agent
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 30 Days
+src: analytics-alerts/alerts-by-name/multiple-rare-lolbin-process-executions-by-user
 
-ID: analytics/multiple-rare-lolbin-process-executions-by-user
-Severity: Low
-Type: analytics
-MITRE: User Execution (T1204)
-Tactics: Execution (TA0002)
-Data sources: XDR Agent
-Modules: Identity Analytics
+## Description
 
 A user executed multiple living-off-the-land binary (LOLBIN) processes that are unusual for this user. This may be indicative of a compromised account.
 
-## Goal
+## Attacker's goals
 
 Unusual processes may be executed for various purposes, including exfiltration, lateral movement, etc.
 
-## Response
+## Investigative actions
 
 Investigate the processes that were executed to determine if they were used for legitimate purposes or malicious activity.
 
-## Variation 1: Multiple curl process executions by user
+## Variations (fields that differ from the rule above)
 
-Name: Multiple curl process executions by user
-Severity: Informational
+### Multiple curl process executions by user
+Sev: Informational

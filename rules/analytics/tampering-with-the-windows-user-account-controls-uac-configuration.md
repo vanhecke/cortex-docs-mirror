@@ -1,31 +1,32 @@
 # Tampering with the Windows User Account Controls (UAC) configuration
+Sev: Informational
+Tactic: Privilege Escalation (TA0004)
+Tech: Abuse Elevation Control Mechanism: Bypass User Account Control (T1548.002)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/tampering-with-the-windows-user-account-controls-uac-configuration
 
-ID: analytics/tampering-with-the-windows-user-account-controls-uac-configuration
-Severity: Informational
-Type: analytics_bioc
-MITRE: Abuse Elevation Control Mechanism: Bypass User Account Control (T1548.002)
-Tactics: Privilege Escalation (TA0004)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 EnableLUA specifies whether Windows User Account Controls (UAC) notifies the user when programs try to modify the computer. UAC was formerly known as Limited User Account (LUA).
 
-## Goal
+## Attacker's goals
 
 Gain higher privileges by bypassing the User Account Control (UAC).
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Tampering with the Windows User Account Controls (UAC) configuration by a remote host
+## Variations (fields that differ from the rule above)
 
-Name: Tampering with the Windows User Account Controls (UAC) configuration by a remote host
-Severity: Medium
+### Tampering with the Windows User Account Controls (UAC) configuration by a remote host
+Sev: Medium
 
-## Variation 2: Tampering with the Windows User Account Controls (UAC) configuration
+### Tampering with the Windows User Account Controls (UAC) configuration
+Sev: Low
 
-Severity: Low
-
-## Variation 3: Tampering with the Windows User Account Controls (UAC) configuration
-
-Severity: Low
+### Tampering with the Windows User Account Controls (UAC) configuration
+Sev: Low

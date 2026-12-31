@@ -1,25 +1,28 @@
 # Impossible travel by a cloud identity
-
-ID: analytics/impossible-travel-by-a-cloud-identity
-Severity: Informational
-Type: analytics
-MITRE: Valid Accounts: Cloud Accounts (T1078.004)
-Tactics: Initial Access (TA0001)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts: Cloud Accounts (T1078.004)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: OCI Analytics
+ActP: 14 Days
+TestP: 2 Hours
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/impossible-travel-by-a-cloud-identity
+
+## Description
 
 Cloud identity activity detected from distant geographic regions within an short time window. This suggests unauthorized use of credentials, possibly indicating a compromised account.
 
-## Goal
+## Attacker's goals
 
 Obtain and abuse credentials of cloud accounts.
 
-## Response
+## Investigative actions
 
 Verify if the identity's credentials have been compromised. Examine the recent activity of the identity in question.
 
-## Variation 1: Impossible travel by an unusual cloud identity
+## Variations (fields that differ from the rule above)
 
-Name: Impossible travel by an unusual cloud identity
-Severity: Low
+### Impossible travel by an unusual cloud identity
+Sev: Low

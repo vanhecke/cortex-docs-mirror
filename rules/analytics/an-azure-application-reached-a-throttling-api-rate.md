@@ -1,29 +1,30 @@
 # An Azure application reached a throttling API rate
-
-ID: analytics/an-azure-application-reached-a-throttling-api-rate
-Severity: Informational
-Type: analytics_bioc
-MITRE: Cloud Service Discovery (T1526)
-Tactics: Discovery (TA0007)
-Data sources: Azure Audit Log, Microsoft Graph Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Cloud Service Discovery (T1526)
+ReqData: Azure Audit Log; Microsoft Graph Logs
+DetMods: Cloud
 Tags: Microsoft Graph Activity Logs, Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/an-azure-application-reached-a-throttling-api-rate
+
+## Description
 
 An Azure application has executed a high volume of Microsoft Graph API calls, causing a throttling error.
 
-## Goal
+## Attacker's goals
 
 Enumerate cloud services in an Azure tenant.
 
-## Response
+## Investigative actions
 
 Check the application's role designation in the organization. Look for any unusual behavior originated from the suspected application.
 
-## Variation 1: An Azure application reached an unusual throttling API rate
+## Variations (fields that differ from the rule above)
 
-Name: An Azure application reached an unusual throttling API rate
+### An Azure application reached an unusual throttling API rate
 
-## Variation 2: An Azure application reached an unusual throttling API rate
-
-Name: An Azure application reached an unusual throttling API rate
-Severity: Low
+### An Azure application reached an unusual throttling API rate
+Sev: Low

@@ -1,27 +1,28 @@
 # Uncommon attempt to clear shell history
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: Indicator Removal (T1070)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-attempt-to-clear-shell-history
 
-ID: analytics/uncommon-attempt-to-clear-shell-history
-Severity: Low
-Type: analytics_bioc
-MITRE: Indicator Removal (T1070)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+## Description
 
 An attempt to clear or manipulate shell history files was detected.
 
-## Goal
+## Attacker's goals
 
 Attackers may clear or modify shell history files to remove traces of their activities.
 
-## Response
+## Investigative actions
 
 Investigate the user and process that executed the command. Examine other related activities on the host to understand the context of this action.
 
-## Variation 1: Globally uncommon attempt to clear shell history
+## Variations (fields that differ from the rule above)
 
-Name: Globally uncommon attempt to clear shell history
-Severity: Medium
+### Globally uncommon attempt to clear shell history
+Sev: Medium
 
-## Variation 2: Uncommon attempt to clear shell history, initiated by an AI agent
-
-Name: Uncommon attempt to clear shell history, initiated by an AI agent
+### Uncommon attempt to clear shell history, initiated by an AI agent

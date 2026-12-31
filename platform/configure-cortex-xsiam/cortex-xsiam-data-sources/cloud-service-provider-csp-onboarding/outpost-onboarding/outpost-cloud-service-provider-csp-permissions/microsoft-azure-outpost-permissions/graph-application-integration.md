@@ -1,0 +1,8 @@
+# Graph Application Integration permissions
+> Review the Microsoft Azure outpost permissions that Cortex requests for the Graph Application Integration module, organized by role.
+Applies to: XSIAM XDR CLOUD-PM CLOUD-RT DSPM
+src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/graph-application-integration, cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/graph-application-integration, cortex-cloud-posture-management/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/graph-application-integration, cortex-cloud-runtime-security/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/graph-application-integration, data-security-documentation/onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/graph-application-integration
+
+The following Azure roles are required for the **Graph Application Integration** module.
+
+* [Microsoft Graph application permission](graph-application-integration/microsoft-graph-application-permission.md)

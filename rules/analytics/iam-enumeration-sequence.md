@@ -1,51 +1,52 @@
 # IAM Enumeration sequence
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Account Discovery (T1087); Permission Groups Discovery (T1069); Cloud Service Discovery (T1526)
+ReqData: AWS Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/iam-enumeration-sequence
 
-ID: analytics/iam-enumeration-sequence
-Severity: Informational
-Type: analytics
-MITRE: Account Discovery (T1087), Permission Groups Discovery (T1069), Cloud Service Discovery (T1526)
-Tactics: Discovery (TA0007)
-Data sources: AWS Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 An identity has executed a sequence of events which may be related to an IAM recon enumeration.
 
-## Goal
+## Attacker's goals
 
 Gather information about the cloud environment, including IAM users, groups, roles, and policies.
 
-## Response
+## Investigative actions
 
 Verify whether the API calls were made by the identity and check for any additional related calls.
 
-## Variation 1: Suspicious IAM enumeration sequence
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious IAM enumeration sequence
-Severity: Low
-Description: A sequence of events which may be related to an IAM recon enumeration was executed by an identity performing suspicious activity.
+### Suspicious IAM enumeration sequence
+Sev: Low
 
-## Variation 2: IAM Enumeration sequence by a workload identity
+**Description:**
+A sequence of events which may be related to an IAM recon enumeration was executed by an identity performing suspicious activity.
 
-Name: IAM Enumeration sequence by a workload identity
-Severity: Low
+### IAM Enumeration sequence by a workload identity
+Sev: Low
 
-## Variation 3: IAM Enumeration sequence executed from a cloud Internet facing instance
+### IAM Enumeration sequence executed from a cloud Internet facing instance
+Sev: Low
 
-Name: IAM Enumeration sequence executed from a cloud Internet facing instance
-Severity: Low
-Description: A cloud Internet facing instance performed an unusual IAM enumeration.
+**Description:**
+A cloud Internet facing instance performed an unusual IAM enumeration.
 
-## Variation 4: IAM Enumeration sequence by an identity that was not seen before
+### IAM Enumeration sequence by an identity that was not seen before
+Sev: Low
 
-Name: IAM Enumeration sequence by an identity that was not seen before
-Severity: Low
+### IAM Enumeration sequence on OCI
 
-## Variation 5: IAM Enumeration sequence on OCI
+**Description:**
+An identity has executed a sequence of events on OCI which may be related to an IAM recon enumeration.
 
-Name: IAM Enumeration sequence on OCI
-Description: An identity has executed a sequence of events on OCI which may be related to an IAM recon enumeration.
+### IAM Enumeration sequence on OCI without principal enumeration
 
-## Variation 6: IAM Enumeration sequence on OCI without principal enumeration
-
-Name: IAM Enumeration sequence on OCI without principal enumeration
-Description: An identity has executed a sequence of OCI IAM read operations without enumerating principals or credentials.
+**Description:**
+An identity has executed a sequence of OCI IAM read operations without enumerating principals or credentials.

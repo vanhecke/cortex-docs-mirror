@@ -1,25 +1,28 @@
 # Suspicious AI Dataset Download
-
-ID: analytics/suspicious-ai-dataset-download
-Severity: Low
-Type: analytics_bioc
-MITRE: Data Manipulation: Stored Data Manipulation (T1565.001)
-Tactics: Impact (TA0040)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Low
+Tactic: Impact (TA0040)
+Tech: Data Manipulation: Stored Data Manipulation (T1565.001)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: Cloud AI Infrastructure Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/suspicious-ai-dataset-download
+
+## Description
 
 A model dataset was accessed by an identity that typically doesn't interact with dataset files. MITRE ATLAS Technique: AML.T0035 - ML Artifact Collection.
 
-## Goal
+## Attacker's goals
 
 Manipulate datasets used by ML models.
 
-## Response
+## Investigative actions
 
 Determine which dataset was accessed. Examine the changes made to the dataset.
 
-## Variation 1: Suspicious First-Time AI Dataset Download by Identity
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious First-Time AI Dataset Download by Identity
-Severity: Medium
+### Suspicious First-Time AI Dataset Download by Identity
+Sev: Medium

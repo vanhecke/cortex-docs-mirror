@@ -1,24 +1,27 @@
 # IAM role was created
+Sev: Informational
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Account Manipulation: Additional Cloud Roles (T1098.003)
+ReqData: AWS Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/iam-role-was-created
 
-ID: analytics/iam-role-was-created
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation: Additional Cloud Roles (T1098.003)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: AWS Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 An IAM role was created.
 
-## Goal
+## Attacker's goals
 
 Add additional cloud roles or permissions to maintain persistent access or escalate permissions.
 
-## Response
+## Investigative actions
 
 Investigate any unusual activity originating from the suspected identity or role.
 
-## Variation 1: IAM role was created with anomalous indicators
+## Variations (fields that differ from the rule above)
 
-Name: IAM role was created with anomalous indicators
-Severity: Medium
+### IAM role was created with anomalous indicators
+Sev: Medium

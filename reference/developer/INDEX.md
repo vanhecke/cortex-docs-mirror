@@ -1,0 +1,99 @@
+# Cortex XSIAM Developer Guide
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- **Cortex XSIAM Development Guide**
+  - Getting Started | cortex-xsiam-development-guide/readme.md | XSIAM | Get started developing content for\_Cortex XSIAM.
+    - Design | cortex-xsiam-development-guide/readme/design.md | XSIAM | Cortex XSIAM design guidance for content and Marketplace packs.
+      - Use Case Design for Cortex XSIAM | cortex-xsiam-development-guide/readme/design/use-case-design-for-cortex-xsiam.md | XSIAM | Cortex XSIAM guidance for designing efficient incident investigation workflows.
+      - Development scope | cortex-xsiam-development-guide/readme/design/development-scope.md | XSIAM | Cortex XSIAM guidance for defining your content development scope.
+      - Integration design | cortex-xsiam-development-guide/readme/design/integration-design.md | XSIAM | Cortex XSIAM guidance for designing reliable, documented integrations.
+      - Design best practices | cortex-xsiam-development-guide/readme/design/design-best-practices.md | XSIAM | Cortex XSIAM best practices for designing integrations.
+    - Content development environments | cortex-xsiam-development-guide/readme/content-development-environments.md | XSIAM | Cortex XSIAM development environments and tools for content authors.
+      - IDE for script development | cortex-xsiam-development-guide/readme/content-development-environments/ide-for-script-development.md | XSIAM | Use the Cortex XSIAM built-in IDE to create and edit automation scripts, access Script Helper functions, configure script settings, and use...
+      - Set up a local development environment | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment.md | XSIAM | Steps for setting up a local integration development environment in Cortex XSIAM.
+        - Verify prerequisites | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/verify-prerequisites.md | XSIAM | Verify Cortex XSIAM, GitHub, and Docker prerequisites before setting up local development.
+        - Fork the GitHub repo | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/fork-the-github-repo.md | XSIAM | Fork the Cortex XSIAM content repository on GitHub before contributing code.
+        - Clone the GitHub fork locally | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/clone-the-github-fork-locally.md | XSIAM | Clone your Cortex XSIAM content repository fork locally to begin development.
+        - Set up environments | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/set-up-environments.md | XSIAM | Set up a local or remote Cortex XSIAM development environment for content development.
+          - Set up a remote environment | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/set-up-environments/set-up-a-remote-environment.md | XSIAM | Set up a remote development environment using VS Code Dev Containers, Docker, and WSL.
+          - Set up a local environment | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/set-up-environments/set-up-a-local-environment.md | XSIAM | Set up a local Cortex XSIAM development environment with pyenv, Poetry, Node.js, pipx, and Demisto SDK.
+        - Run linters and unit tests | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/run-linters-and-unit-tests.md | XSIAM | Run demisto-sdk linters and unit tests to verify your local Cortex XSIAM development environment.
+        - Create a branch | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/create-a-branch.md | XSIAM | Create a Git branch for your Cortex XSIAM integration before submitting a pull request.
+        - Create your integration directory | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/create-your-integration-directory.md | XSIAM | Create a Cortex XSIAM integration directory and initialize its pack using demisto-sdk.
+        - Commit and push | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-local-development-environment/commit-and-push.md | XSIAM | Commit and push your Cortex XSIAM integration changes after running validation checks.
+      - Set up a GitHub Codespace environment | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-github-codespace-environment.md | XSIAM | Steps for setting up a GitHub Codespaces development environment in Cortex XSIAM.
+      - Set up a containerized development environment | cortex-xsiam-development-guide/readme/content-development-environments/set-up-a-containerized-development-environment.md | XSIAM | Set up a Docker-based Cortex XSIAM content development environment with Visual Studio Code and Dev Containers.
+      - Demisto SDK | cortex-xsiam-development-guide/readme/content-development-environments/demisto-sdk.md | XSIAM | Use the Demisto SDK Python library to facilitate the Cortex XSIAM content development process.
+      - Visual Studio Code extension | cortex-xsiam-development-guide/readme/content-development-environments/visual-studio-code-extension.md | XSIAM | Use Visual Studio Code extension to design and author scripts and integrations for Cortex XSIAM directly from VS Code.
+    - Frequently asked questions | cortex-xsiam-development-guide/readme/frequently-asked-questions.md | XSIAM | Cortex XSIAM development FAQs covering IDEs, tools, languages, operating systems, licensing, and CLA troubleshooting.
+  - Integrations and scripts | cortex-xsiam-development-guide/integrations-and-scripts.md | XSIAM | Cortex XSIAM guidance for developing and testing integrations and scripts.
+    - Components | cortex-xsiam-development-guide/integrations-and-scripts/components.md | XSIAM | Cortex XSIAM integration and script components, metadata, and file requirements.
+      - Integration directory structure | cortex-xsiam-development-guide/integrations-and-scripts/components/integration-directory-structure.md | XSIAM | Cortex XSIAM integration directory structure and required files.
+      - Integration metadata YAML file | cortex-xsiam-development-guide/integrations-and-scripts/components/integration-metadata-yaml-file.md | XSIAM | Cortex XSIAM integration and script metadata YAML file reference.
+      - Integration and script parameter types | cortex-xsiam-development-guide/integrations-and-scripts/components/integration-and-script-parameter-types.md | XSIAM | Cortex XSIAM parameter types for integration instances and scripts.
+      - Integration description file | cortex-xsiam-development-guide/integrations-and-scripts/components/integration-description-file.md | XSIAM | Cortex XSIAM integration description files and instance configuration.
+      - Integration Logo Requirements | cortex-xsiam-development-guide/integrations-and-scripts/components/integration-logo-requirements.md | XSIAM | Cortex XSIAM integration logo requirements for size and background.
+    - Developing | cortex-xsiam-development-guide/integrations-and-scripts/developing.md | XSIAM | Code conventions for\_Cortex XSIAM.
+      - Python code conventions | cortex-xsiam-development-guide/integrations-and-scripts/developing/python-code-conventions.md | XSIAM | Python code conventions for\_Cortex XSIAM.
+      - PowerShell | cortex-xsiam-development-guide/integrations-and-scripts/developing/powershell.md | XSIAM | Cortex XSIAM PowerShell development guidance.
+      - General naming conventions | cortex-xsiam-development-guide/integrations-and-scripts/developing/general-naming-conventions.md | XSIAM | Cortex XSIAM naming conventions for integrations, commands, and outputs.
+      - Integration Parameters | cortex-xsiam-development-guide/integrations-and-scripts/developing/integration-parameters.md | XSIAM | Cortex XSIAM configurable integration parameter types.
+      - Context and outputs | cortex-xsiam-development-guide/integrations-and-scripts/developing/context-and-outputs.md | XSIAM | Cortex XSIAM context maps and outputs for integrations and playbooks.
+      - Context standards | cortex-xsiam-development-guide/integrations-and-scripts/developing/context-standards.md | XSIAM | Cortex XSIAM standards for structuring context data returned by integration commands and scripts.
+      - Generic commands | cortex-xsiam-development-guide/integrations-and-scripts/developing/generic-commands.md | XSIAM | Cortex XSIAM generic commands for consistent integration workflows.
+      - Reputation and DBot score | cortex-xsiam-development-guide/integrations-and-scripts/developing/reputation-and-dbot-score.md | XSIAM | Cortex XSIAM guidance for indicator reputation and DBot scores.
+      - Integration commands | cortex-xsiam-development-guide/integrations-and-scripts/developing/integration-commands.md | XSIAM | Cortex XSIAM integration command design, arguments, and outputs.
+      - Using Docker | cortex-xsiam-development-guide/integrations-and-scripts/developing/using-docker.md | XSIAM | Cortex XSIAM guidance for running integrations and scripts with Docker.
+    - Advanced topics | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics.md | XSIAM | Advanced information for content development in Cortex XSIAM.
+      - Fetching credentials | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/fetching-credentials.md | XSIAM | Integrate with third-party credential vaults for Cortex XSIAM to authenticate with integrations.
+      - Event collector integrations | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/event-collector-integrations.md | XSIAM | Develop event collector integrations to fetch events and logs from external products to Cortex XSIAM.
+      - Feed Integrations | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/feed-integrations.md | XSIAM | Cortex XSIAM guidance for developing feed integrations.
+      - Long Running Containers | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/long-running-containers.md | XSIAM | Cortex XSIAM guidance for long-running integration containers.
+      - Transform Language (DT) | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/transform-language-dt.md | XSIAM | Use DT for various context related functions in Cortex XSIAM. DT is a query language for JSON objects, similar to JSONQuery.
+      - Integration cache | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/integration-cache.md | XSIAM | Cortex XSIAM integration cache storage between command runs.
+      - OpenAPI (Swagger) Codegen | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/openapi-swagger-codegen.md | XSIAM | Use the openapi-codegen command in the Demisto SDK to generate a Cortex XSIAM integration package (YAML and Python files).
+      - Postman code generator | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/postman-code-generator.md | XSIAM | Cortex XSIAM guidance for generating integrations from Postman collections.
+      - Generate Integration Python Code from JSON | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/generate-integration-python-code-from-json.md | XSIAM | use the\_demisto-sdk generate-integration \_command to generate a Cortex XSIAM integration from an integration config JSON file.
+      - Generate YAML from Python | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/generate-yaml-from-python.md | XSIAM | Cortex XSIAM guidance for generating integration YAML from Python.
+      - Scheduled Commands | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/scheduled-commands.md | XSIAM | Cortex XSIAM guidance for scheduling commands in playbook tasks.
+      - Fetch missing issues with generic lookback methods | cortex-xsiam-development-guide/integrations-and-scripts/advanced-topics/fetch-missing-incidents-with-generic-lookback-methods.md | XSIAM | Use the generic lookback methods to retrieve issues that a fetch-incidents run missed in Cortex XSIAM.
+    - Create a sample integration | cortex-xsiam-development-guide/integrations-and-scripts/create-a-sample-integration.md | XSIAM | Create a sample integration for Cortex XSIAM.
+      - Define sample integration settings | cortex-xsiam-development-guide/integrations-and-scripts/create-a-sample-integration/define-sample-integration-settings.md | XSIAM | Define integration settings for a sample integration in Cortex XSIAM.
+      - Write integration code | cortex-xsiam-development-guide/integrations-and-scripts/create-a-sample-integration/write-integration-code.md | XSIAM | Cortex XSIAM steps for writing sample integration code.
+      - Test the integration | cortex-xsiam-development-guide/integrations-and-scripts/create-a-sample-integration/test-the-integration.md | XSIAM | Cortex XSIAM steps for testing a sample integration.
+  - Playbooks | cortex-xsiam-development-guide/playbooks.md | XSIAM | Create playbooks with the Playbook Editor to automate complex workflows in\_Cortex XSIAM without requiring complicated coding. Add the...
+    - Add a Playbook to a Content Pack | cortex-xsiam-development-guide/playbooks/add-a-playbook-to-a-content-pack.md | XSIAM | Cortex XSIAM steps for adding a playbook to a content pack.
+    - Playbook conventions | cortex-xsiam-development-guide/playbooks/playbook-conventions.md | XSIAM | Cortex XSIAM conventions for playbook design, tasks, and naming.
+    - Generic playbooks | cortex-xsiam-development-guide/playbooks/generic-playbooks.md | XSIAM | Cortex XSIAM generic playbooks for common analyst workflows.
+  - Lists | cortex-xsiam-development-guide/lists.md | XSIAM | Cortex XSIAM steps for creating and packaging lists.
+  - Issues | cortex-xsiam-development-guide/alerts.md | XSIAM | Create a content pack for\_Cortex XSIAM with custom content for issues.
+  - Data modeling rules | cortex-xsiam-development-guide/data-modeling-rules.md | XSIAM | Map your Cortex XSIAM logs into a single, unified\_data\_model with a consolidated schema.
+    - Create data model rules | cortex-xsiam-development-guide/data-modeling-rules/create-data-model-rules.md | XSIAM | Once events are ingested in the data set, create data model rules in the repository and then map the ingested raw events to Cortex XSIAM...
+      - Test Data Model Rules | cortex-xsiam-development-guide/data-modeling-rules/create-data-model-rules/test-data-model-rules.md | XSIAM | Cortex XSIAM steps for testing data model rules.
+  - Indicators | cortex-xsiam-development-guide/indicators.md | XSIAM | Cortex XSIAM guidance for indicators, relationships, and extraction.
+    - URL extraction | cortex-xsiam-development-guide/indicators/url-extraction.md | XSIAM | Cortex XSIAM guidance for extracting URL indicators from text.
+    - Domain extraction | cortex-xsiam-development-guide/indicators/domain-extraction.md | XSIAM | Cortex XSIAM guidance for extracting domain indicators from text.
+    - Relationships | cortex-xsiam-development-guide/indicators/relationships.md | XSIAM | Cortex XSIAM guidance for creating indicator relationships during enrichment.
+  - Documentation | cortex-xsiam-development-guide/documentation.md | XSIAM | Cortex XSIAM documentation best practices for content packs and contributions.
+    - Documentation best practices | cortex-xsiam-development-guide/documentation/documentation-best-practices.md | XSIAM | Cortex XSIAM documentation best practices for content authors.
+    - Content pack metadata file | cortex-xsiam-development-guide/documentation/content-pack-metadata-file.md | XSIAM | Cortex XSIAM content pack metadata file reference for Marketplace publishing.
+    - Content pack release notes | cortex-xsiam-development-guide/documentation/content-pack-release-notes.md | XSIAM | Cortex XSIAM best practices for content pack release notes.
+    - Content Pack README | cortex-xsiam-development-guide/documentation/content-pack-readme.md | XSIAM | Cortex XSIAM guidance for writing content pack README files.
+    - README files for content entities | cortex-xsiam-development-guide/documentation/readme-files-for-content-entities.md | XSIAM | Cortex XSIAM guidance for README files for content entities.
+    - Images in documentation | cortex-xsiam-development-guide/documentation/images-in-documentation.md | XSIAM | Cortex XSIAM guidance for adding images to documentation.
+    - Videos in documentation | cortex-xsiam-development-guide/documentation/videos-in-documentation.md | XSIAM | Cortex XSIAM guidance for adding videos to documentation.
+    - Documentation Contributions | cortex-xsiam-development-guide/documentation/documentation-contributions.md | XSIAM | Cortex XSIAM steps for contributing documentation or reporting issues.
+  - Testing | cortex-xsiam-development-guide/testing.md | XSIAM | Cortex XSIAM methods for linting, testing, and debugging content.
+    - Linting | cortex-xsiam-development-guide/testing/linting.md | XSIAM | Cortex XSIAM guidance for linting content and finding code issues.
+    - Unit testing | cortex-xsiam-development-guide/testing/unit-testing.md | XSIAM | Cortex XSIAM guidance for writing and running unit tests.
+    - Test playbooks | cortex-xsiam-development-guide/testing/test-playbooks.md | XSIAM | Cortex XSIAM steps for testing integration commands and scripts with playbooks.
+    - Debugging | cortex-xsiam-development-guide/testing/debugging.md | XSIAM | Cortex XSIAM debugging guidance for logs, War Room, and IDE tools.
+  - Contributing content | cortex-xsiam-development-guide/contributing-content.md | XSIAM | How to contribute content for Cortex XSIAM.
+    - Contribution requirements | cortex-xsiam-development-guide/contributing-content/contribution-requirements.md | XSIAM | Prerequisite tools and environments for developing content for contributions to Cortex XSIAM.
+    - File checklist | cortex-xsiam-development-guide/contributing-content/file-checklist.md | XSIAM | A checklist of all the files you need to\_contribute\_to the Cortex XSIAM content repository.
+    - Content pack structure | cortex-xsiam-development-guide/contributing-content/content-pack-structure.md | XSIAM | File structure for files included in the Cortex XSIAM content pack.
+    - Content pack dependencies | cortex-xsiam-development-guide/contributing-content/content-pack-dependencies.md | XSIAM | Cortex XSIAM steps for identifying and fixing content pack dependencies.
+    - Pull request conventions | cortex-xsiam-development-guide/contributing-content/pull-request-conventions.md | XSIAM | Cortex XSIAM pull request conventions and build process guidance.
+    - Contribution demo preparation | cortex-xsiam-development-guide/contributing-content/contribution-demo-preparation.md | XSIAM | Cortex XSIAM guidance for preparing a content contribution demo.
+    - Contribution SLA | cortex-xsiam-development-guide/contributing-content/contribution-sla.md | XSIAM | An SLA detailing the required services and the expected level of services when contributing content to the Cortex XSIAM Marketplace

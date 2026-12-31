@@ -1,18 +1,21 @@
 # Parsing Rule Error
+Sev: Medium
+Tactic: Impact (TA0040)
+Tech: Network Denial of Service (T1498); Service Stop (T1489)
+ReqData: Health Monitoring Data
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 6 Hours
+src: analytics-alerts/alerts-by-name/parsing-rule-error
 
-ID: analytics/parsing-rule-error
-Severity: Medium
-Type: analytics_bioc
-MITRE: Network Denial of Service (T1498), Service Stop (T1489)
-Tactics: Impact (TA0040)
-Data sources: Health Monitoring Data
+## Description
 
 A Parsing Rule error was detected.
 
-## Goal
+## Attacker's goals
 
 N/A.
 
-## Response
+## Investigative actions
 
 N/A.

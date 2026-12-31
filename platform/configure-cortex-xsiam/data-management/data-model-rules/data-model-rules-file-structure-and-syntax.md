@@ -1,0 +1,43 @@
+# Data Model Rules file structure and syntax
+> Learn Cortex XSIAM Data Model Rules file structure and syntax.
+Applies to: XSIAM
+Topics: parsing-and-mapping
+src: cortex-xsiam/configure-cortex-xsiam/data-management/data-model-rules/data-model-rules-file-structure-and-syntax
+
+**Warning:**
+### Prerequisite
+
+Data Model Rules requires **View/Edit** RBAC permissions for **Data Management** (under **Configurations** → **Data Management**), which are the same permissions required for Dataset Management, Parsing Rules, and Event Forwarding.
+
+**File structure**
+
+The Data Model Rules file consists of multiple sections of the following two types, which also represent the custom syntax specific to Data Model Rules:
+
+* [MODEL](data-model-rules-file-structure-and-syntax/model.md): This section is used to define the mapping between a single dataset and the data model.
+* (OPTIONAL) [RULE](data-model-rules-file-structure-and-syntax/rule.md): Rules are part of the Cortex Query Language (XQL) syntax, which are tagged with a name, and can be reused in the code in the **MODEL** sections, or in other **RULE** sections (recursively), by using `[rule:ruleName]`.
+
+The order of the sections is not significant.
+
+**Syntax**
+
+The syntax used in the Data Model Rules file is derived from XQL, with a few modifications. This subset of XQL is called _XQL for Data Modeling (XQLm)_.
+
+**Note:**
+For more information on XQL syntax, see the XQL Language Reference Guide.
+
+In the `MODEL` and `RULE` sections, the following modifications apply to the XQLm syntax:
+
+*   Only the following XQL stages are permitted: [alter](../../../../reference/xql/readme/stages/alter.md) and [filter](../../../../reference/xql/readme/stages/filter.md). An additional `call` stage is supported, which is used to invoke another rule.
+
+    You cannot `call` a `RULE` section that exists in Default Rules from the User Defined Rules section.
+
+* No output stages are supported.
+* `XDM_ALIAS` cannot be used in rules. It is only supported in queries. For more information, see the [search](../../../../reference/xql/readme/stages/search.md) stage.
+* Every model definition in the Data Model Rules file must end with a semicolon (`;`).
+*   Each XDM field used in the `MODEL` and `RULE` sections is constructed using dot notation using the following format:
+
+    ```sql
+    xdm.[<context>].[<compound>].<field>
+    ```
+
+    For more information, see [Field structure](data-model-rules-file-structure-and-syntax/field-structure.md).

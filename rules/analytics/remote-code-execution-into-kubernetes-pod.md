@@ -1,29 +1,30 @@
 # Remote code execution into Kubernetes Pod
-
-ID: analytics/remote-code-execution-into-kubernetes-pod
-Severity: Informational
-Type: analytics_bioc
-MITRE: Container Administration Command (T1609)
-Tactics: Execution (TA0002)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: Container Administration Command (T1609)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/remote-code-execution-into-kubernetes-pod
+
+## Description
 
 A container administration service was used to execute commands within a Kubernetes Pod.
 
-## Goal
+## Attacker's goals
 
 Attackers may use the container administration commands to execute commands within a Kubernetes Pod.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Remote code execution into Kubernetes Pod from another Pod for the first time
+## Variations (fields that differ from the rule above)
 
-Name: Remote code execution into Kubernetes Pod from another Pod for the first time
-Severity: Medium
+### Remote code execution into Kubernetes Pod from another Pod for the first time
+Sev: Medium
 
-## Variation 2: Remote code execution into Kubernetes Pod from another Pod
-
-Name: Remote code execution into Kubernetes Pod from another Pod
-Severity: Low
+### Remote code execution into Kubernetes Pod from another Pod
+Sev: Low

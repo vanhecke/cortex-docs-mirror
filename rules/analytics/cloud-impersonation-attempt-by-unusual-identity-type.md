@@ -1,31 +1,36 @@
 # Cloud impersonation attempt by unusual identity type
-
-ID: analytics/cloud-impersonation-attempt-by-unusual-identity-type
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078), Trusted Relationship (T1199)
-Tactics: Initial Access (TA0001)
-Data sources: AWS Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts (T1078); Trusted Relationship (T1199)
+ReqData: AWS Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/cloud-impersonation-attempt-by-unusual-identity-type
+
+## Description
 
 A suspicious identity type has attempted to impersonate another identity.
 
-## Goal
+## Attacker's goals
 
 Escalate privileges to bypass access controls Avoid detection throughout their compromise.
 
-## Response
+## Investigative actions
 
 Check the identity's designation. Verify that the identity did not perform sensitive operation on behalf of the impersonated identity.
 
-## Variation 1: Cloud impersonation attempt of a management role by unusual identity type
+## Variations (fields that differ from the rule above)
 
-Name: Cloud impersonation attempt of a management role by unusual identity type
-Description: An unusual cloud identity type attempted to impersonate a management role.
+### Cloud impersonation attempt of a management role by unusual identity type
 
-## Variation 2: Successful cloud impersonation by an unusual identity type
+**Description:**
+An unusual cloud identity type attempted to impersonate a management role.
 
-Name: Successful cloud impersonation by an unusual identity type
-Severity: Medium
-Description: A suspicious identity type has successfully impersonated another identity.
+### Successful cloud impersonation by an unusual identity type
+Sev: Medium
+
+**Description:**
+A suspicious identity type has successfully impersonated another identity.

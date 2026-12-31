@@ -1,19 +1,22 @@
 # An AWS Route 53 domain was transferred to another AWS account
+Sev: Informational
+Tactic: Resource Development (TA0042)
+Tech: Acquire Infrastructure: Domains (T1583.001)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/an-aws-route-53-domain-was-transferred-to-another-aws-account
 
-ID: analytics/an-aws-route-53-domain-was-transferred-to-another-aws-account
-Severity: Informational
-Type: analytics_bioc
-MITRE: Acquire Infrastructure: Domains (T1583.001)
-Tactics: Resource Development (TA0042)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 An AWS Route 53 domain was transferred to another AWS account.
 
-## Goal
+## Attacker's goals
 
 Gain access to DNS records and abuse them for malicious purposes.
 
-## Response
+## Investigative actions
 
 Check if the domain transfer was done by an authorized user.

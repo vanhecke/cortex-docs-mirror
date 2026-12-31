@@ -1,14 +1,22 @@
 # Compute Resource with Deployment Manager Permissions
-
-ID: posture/detection-rules-compute-resource-with-deployment-manager-permissions
-Severity: Low
+Sev: Low
 Type: Detection
-MITRE: T1078.004 (T1078.004) (T1078.004)
-Tactics: TA0040 (TA0040) (TA0040)
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: IDENTITY
+Module: CIEM
+Assets: AZURE_APP_SERVICE; AZURE_VIRTUAL_MACHINE; EC2_INSTANCE; GOOGLE_CLOUD_FUNCTION; GOOGLE_CLOUD_RUN_SERVICE; GOOGLE_COMPUTE_ENGINE_VM_INSTANCE; LAMBDA_FUNCTION; OCI_COMPUTE_INSTANCE
+Clouds: AWS; AZURE; GCP; OCI
+FID: 40005041
+FType: Compute Resource with deployment manager permissions found
+GenFinding: yes
+Tactic: TA0040 (TA0040)
+Tech: T1078.004 (T1078.004)
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/compute-resource-with-deployment-manager-permissions
+
+## Description
 
 Identifies compute resources which have Deployment Manager permissions. Deployment Manager permissions grant access to manage Deployment Manager resources and are generally not required by compute resources. Granting these permissions to a compute resource unnecessarily increases the blast radius in case of a compromise, allowing adversaries to potentially access, modify or delete resources within the environment. As compute resources are prone to attacks due to potential for accidental misconfigurations, they are often targeted by adversaries. As such, the minimal permissions for them to perform their intended purposes should be granted.
 
-## Response
+## Remediation
 
-GCP: Google Compute Engine VM Instance - Modify associated service account permissions, Detach service account from compute resource Google Cloud Function - Change the Service Account associated with the Cloud Function, Modify associated service account permissions Google Cloud Run Service - Modify associated service account permissions, Modify the Service Account associated with the Cloud Run service AWS: EC2 Instance - Modify associated IAM role permissions, Detach IAM role from the EC2 instance Lambda Function - Modify IAM role associated with Lambda Function, Change the Lambda function execution role AZURE: Azure Virtual Machine - Detach associated User Assigned Identities from the virtual machine, Disable System Assigned Managed Identities for the virtual machine Azure App Service - Disable System Assigned Managed Identities for the application, Detach associated User Assigned Identities from the app service OCI: OCI Compute Instance - Modify IAM policy statements for the associated dynamic group, Remove compute instance from the dynamic group
+[shared B0258]

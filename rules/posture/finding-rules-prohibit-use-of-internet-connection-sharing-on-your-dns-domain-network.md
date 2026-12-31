@@ -1,12 +1,19 @@
 # Prohibit use of Internet Connection Sharing on your DNS domain network
-
-ID: posture/finding-rules-prohibit-use-of-internet-connection-sharing-on-your-dns-domain-network
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000584
+FType: Prohibit use of Internet Connection Sharing on your DNS domain network is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/prohibit-use-of-internet-connection-sharing-on-your-dns-domain-network
+
+## Description
 
 Prohibit the use of Internet Connection Sharing on your DNS domain network to prevent users from sharing their Internet connection, which can pose security risks. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

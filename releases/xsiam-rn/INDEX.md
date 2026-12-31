@@ -1,0 +1,102 @@
+# Cortex XSIAM Release Information
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- Cortex XSIAM Release Information | readme.md | XSIAM
+  - Features introduced in 2027 | readme/features-introduced-in-2027-xsiam.md | XSIAM
+    - January 4, 2027 | readme/features-introduced-in-2027-xsiam/january-4-2027.md | XSIAM
+  - Features introduced in 2026 | readme/features-introduced-in-2026-xsiam.md | XSIAM
+    - November 2026 | readme/features-introduced-in-2026-xsiam/november-2026.md | XSIAM
+      - Release Highlights | readme/features-introduced-in-2026-xsiam/november-2026/release-highlights.md | XSIAM
+      - Feature Enhancements | readme/features-introduced-in-2026-xsiam/november-2026/feature-enhancements.md | XSIAM
+      - Changed Features | readme/features-introduced-in-2026-xsiam/november-2026/changed-features.md | XSIAM
+    - September 6, 2026 | readme/features-introduced-in-2026-xsiam/september-6-2026.md | XSIAM
+    - July 2026 | readme/features-introduced-in-2026-xsiam/july-2026.md | XSIAM
+      - Release Highlights | readme/features-introduced-in-2026-xsiam/july-2026/release-highlights.md | XSIAM
+      - Feature Enhancements | readme/features-introduced-in-2026-xsiam/july-2026/feature-enhancements.md | XSIAM
+      - Changed Features | readme/features-introduced-in-2026-xsiam/july-2026/changed-features.md | XSIAM
+      - Cortex Cloud Posture Management and Cortex Cloud Runtime Security | readme/features-introduced-in-2026-xsiam/july-2026/cortex-cloud-posture-management-and-cortex-cloud-runtime-security.md | XSIAM
+    - July 20, 2026 | readme/features-introduced-in-2026-xsiam/july-20-2026.md | XSIAM
+    - May 17, 2026 | readme/features-introduced-in-2026-xsiam/may-17-2026.md | XSIAM
+    - May 2026 | readme/features-introduced-in-2026-xsiam/may-2026.md | XSIAM
+      - Release Highlights | readme/features-introduced-in-2026-xsiam/may-2026/release-highlights.md | XSIAM
+      - Feature Enhancements | readme/features-introduced-in-2026-xsiam/may-2026/feature-enhancements.md | XSIAM
+      - Changed Features | readme/features-introduced-in-2026-xsiam/may-2026/changed-features.md | XSIAM
+      - Marketplace content changes | readme/features-introduced-in-2026-xsiam/may-2026/marketplace-content-changes.md | XSIAM
+      - Cortex Cloud Posture Management and Cortex Cloud Runtime Security | readme/features-introduced-in-2026-xsiam/may-2026/cortex-cloud-posture-management-and-cortex-cloud-runtime-security.md | XSIAM
+    - February 22, 2026 | readme/features-introduced-in-2026-xsiam/february-22-2026.md | XSIAM
+    - February 8, 2026 | readme/features-introduced-in-2026-xsiam/february-08-2026.md | XSIAM
+    - February 2026 | readme/features-introduced-in-2026-xsiam/february-2026.md | XSIAM
+      - Release Highlights | readme/features-introduced-in-2026-xsiam/february-2026/release-highlights.md | XSIAM
+      - Feature Enhancements | readme/features-introduced-in-2026-xsiam/february-2026/feature-enhancements.md | XSIAM
+      - Changed Features | readme/features-introduced-in-2026-xsiam/february-2026/changed-features.md | XSIAM
+      - Cortex Cloud Posture Management and Cortex Cloud Runtime Security | readme/features-introduced-in-2026-xsiam/february-2026/cortex-cloud-posture-management-and-cortex-cloud-runtime-security.md | XSIAM
+  - Features Introduced in 2025 | readme/features-introduced-in-2025-xsiam.md | XSIAM
+    - December 22, 2025 | readme/features-introduced-in-2025-xsiam/december-22-2025.md | XSIAM
+    - November 23, 2025 | readme/features-introduced-in-2025-xsiam/november-23-2025.md | XSIAM
+    - November 2025 | readme/features-introduced-in-2025-xsiam/november-2025.md | XSIAM
+      - Release Highlights | readme/features-introduced-in-2025-xsiam/november-2025/release-highlights.md | XSIAM
+      - Feature Enhancements | readme/features-introduced-in-2025-xsiam/november-2025/feature-enhancements.md | XSIAM
+      - Changed Features | readme/features-introduced-in-2025-xsiam/november-2025/changed-features.md | XSIAM
+      - Marketplace content changes | readme/features-introduced-in-2025-xsiam/november-2025/marketplace-content-changes.md | XSIAM
+    - July 2025 | readme/features-introduced-in-2025-xsiam/july-2025.md | XSIAM
+      - Release Highlights | readme/features-introduced-in-2025-xsiam/july-2025/release-highlights.md | XSIAM
+      - Feature Enhancements | readme/features-introduced-in-2025-xsiam/july-2025/feature-enhancements.md | XSIAM
+      - Changed features | readme/features-introduced-in-2025-xsiam/july-2025/changed-features.md | XSIAM
+    - April 2025 | readme/features-introduced-in-2025-xsiam/april-2025.md | XSIAM
+      - Release highlights | readme/features-introduced-in-2025-xsiam/april-2025/release-highlights.md | XSIAM
+      - Feature enhancements | readme/features-introduced-in-2025-xsiam/april-2025/feature-enhancements.md | XSIAM
+      - Changed Features | readme/features-introduced-in-2025-xsiam/april-2025/changed-features.md | XSIAM
+  - Maintenance releases | readme/maintenance-releases.md | XSIAM
+    - Broker VM 33.0.60 (Major) | readme/maintenance-releases/broker-vm-33060-major.md | XSIAM
+    - Broker VM 31.200.4 | readme/maintenance-releases/broker-vm-312004.md | XSIAM
+    - Broker VM 33.0.57 (Major) | readme/maintenance-releases/broker-vm-33057-major.md | XSIAM
+    - Broker VM 33.0.55 (Major) | readme/maintenance-releases/broker-vm-33055-major.md | XSIAM
+    - Broker VM 31.200.3 | readme/maintenance-releases/broker-vm-312003.md | XSIAM
+    - Broker VM 33.0.53 (Major) | readme/maintenance-releases/broker-vm-33053-major.md | XSIAM
+    - Broker VM 31.200.1 | readme/maintenance-releases/broker-vm-312001.md | XSIAM
+    - XDR Collectors 1.6.0 (Major) | readme/maintenance-releases/xdr-collectors-160-major.md | XSIAM
+    - XDR Collectors 1.5.3 (Major) | readme/maintenance-releases/xdr-collectors-153-major.md | XSIAM
+    - XDR Collectors 1.4.3 (Major) | readme/maintenance-releases/xdr-collectors-143-major.md | XSIAM
+  - Cortex XDR Agent Release Information | readme/cortex-xdr-agent-release-information.md | XSIAM
+  - Previous maintenance releases | readme/previous-maintenance-releases.md | XSIAM
+    - Broker VM | readme/previous-maintenance-releases/broker-vm.md | XSIAM
+      - Broker VM 32.0.52 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-32052-major.md | XSIAM
+      - Broker VM 31.100.2 | readme/previous-maintenance-releases/broker-vm/broker-vm-311002.md | XSIAM
+      - Broker VM 32.0.51 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-32051-major.md | XSIAM
+      - Broker VM 31.0.58 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-31058-major.md | XSIAM
+      - Broker VM 31.0.57 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-31057-major.md | XSIAM
+      - Broker VM 30.0.63 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30063-major.md | XSIAM
+      - Broker VM 30.0.61 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30061-major.md | XSIAM
+      - Broker VM 30.0.52 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30052-major.md | XSIAM
+      - Broker VM 29.0.77 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-29077-major.md | XSIAM
+      - Broker VM 29.0.71 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-29071-major.md | XSIAM
+      - Broker VM 28.0.99 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-28099-major.md | XSIAM
+      - Broker VM 28.0.96 | readme/previous-maintenance-releases/broker-vm/broker-vm-28096-major.md | XSIAM
+      - Broker VM 27.100.18 | readme/previous-maintenance-releases/broker-vm/broker-vm-2710018.md | XSIAM
+      - Broker VM 27.100.17 | readme/previous-maintenance-releases/broker-vm/broker-vm-2710017.md | XSIAM
+      - Broker VM 27.0.47 | readme/previous-maintenance-releases/broker-vm/broker-vm-27047-major.md | XSIAM
+      - Broker VM 26.100.10 | readme/previous-maintenance-releases/broker-vm/broker-vm-2610010.md | XSIAM
+      - Broker VM 26.100.3 | readme/previous-maintenance-releases/broker-vm/broker-vm-261003.md | XSIAM
+      - Broker VM 26.0.119 | readme/previous-maintenance-releases/broker-vm/broker-vm-260119-major.md | XSIAM
+    - XDR Collectors | readme/previous-maintenance-releases/xdr-collectors.md | XSIAM
+      - XDR Collectors 1.5.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-153-major-36.md | XSIAM
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-36.md | XSIAM
+      - XDR Collectors 1.5.2 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-152-major-35.md | XSIAM
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-35.md | XSIAM
+      - XDR Collectors 1.5.2 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-152-major-34.md | XSIAM
+      - XDR Collectors 1.5.1 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-151-major-34.md | XSIAM
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-34.md | XSIAM
+      - XDR Collectors 1.5.1 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-151-major-33.md | XSIAM
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-33.md | XSIAM
+      - XDR Collectors 1.5.1 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-151-major.md | XSIAM
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major.md | XSIAM
+      - XDR Collectors 1.5.0 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-150-major.md | XSIAM
+  - Compliance standards updates | readme/compliance-standards-updates.md | XSIAM
+    - December 2026 | readme/compliance-standards-updates/december-2026.md | XSIAM
+    - October 2026 | readme/compliance-standards-updates/october-2026.md | XSIAM
+    - July 2026 | readme/compliance-standards-updates/july-2026.md | XSIAM
+    - June 2026 | readme/compliance-standards-updates/june-2026.md | XSIAM
+    - April 2026 | readme/compliance-standards-updates/april-2026.md | XSIAM
+    - February 2026 | readme/compliance-standards-updates/february-2026.md | XSIAM
+  - API Ingestions | readme/api-ingestion.md | XSIAM

@@ -1,0 +1,43 @@
+# Cortex Commands Guide
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- Cortex commands overview | readme.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX | Use Cortex commands to investigate, respond, and manage Cortex platform data.
+- Cortex Commands Guide | cortex-commands-guide.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX | Use Cortex commands to investigate, respond, and manage Cortex platform data.
+  - Cortex commands overview | cortex-commands-guide/cortex-commands-overview.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX | Use Cortex commands to investigate, respond, and manage Cortex platform data.
+  - Action commands | cortex-commands-guide/action-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Analytics commands | cortex-commands-guide/analytics-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - API keys commands | cortex-commands-guide/api-keys-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - AppSec commands | cortex-commands-guide/appsec-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - AppSec policy commands | cortex-commands-guide/appsec-policy-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Asset commands | cortex-commands-guide/asset-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Audit commands | cortex-commands-guide/audit-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - BIOC commands | cortex-commands-guide/bioc-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Case commands | cortex-commands-guide/case-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Correlation rule commands | cortex-commands-guide/correlation-rule-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Coverage commands | cortex-commands-guide/coverage-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Dataset commands | cortex-commands-guide/dataset-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Distribution commands | cortex-commands-guide/distribution-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Endpoint commands | cortex-commands-guide/endpoint-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Exceptions commands | cortex-commands-guide/exceptions-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Exclusions commands | cortex-commands-guide/exclusions-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - File commands | cortex-commands-guide/file-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Findings commands | cortex-commands-guide/findings-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Groups commands | cortex-commands-guide/groups-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Hash exceptions commands | cortex-commands-guide/hash-exceptions-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Indicators commands | cortex-commands-guide/indicators-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Issues commands | cortex-commands-guide/issues-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Playbooks commands | cortex-commands-guide/playbooks-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Prevalence commands | cortex-commands-guide/prevalence-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - RCS commands | cortex-commands-guide/rcs-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Risk commands | cortex-commands-guide/risk-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Scanner commands | cortex-commands-guide/scanner-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Script commands | cortex-commands-guide/script-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - System commands | cortex-commands-guide/system-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Timeline commands | cortex-commands-guide/timeline-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Triage commands | cortex-commands-guide/triage-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - User commands | cortex-commands-guide/user-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - Vulnerability commands | cortex-commands-guide/vulnerability-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - War Room commands | cortex-commands-guide/war-room-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - XQL commands | cortex-commands-guide/xql-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX
+  - XQL library commands | cortex-commands-guide/xql-library-commands.md | XSIAM XDR CLOUD CLOUD-RT CLOUD-PM AGENTIX

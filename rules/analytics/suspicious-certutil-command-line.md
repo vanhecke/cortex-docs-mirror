@@ -1,23 +1,26 @@
 # Suspicious certutil command line
-
-ID: analytics/suspicious-certutil-command-line
-Severity: Medium
-Type: analytics_bioc
-MITRE: System Binary Proxy Execution (T1218), Ingress Tool Transfer (T1105)
-Tactics: Command and Control (TA0011), Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Medium
+Tactic: Command and Control (TA0011); Stealth (TA0005)
+Tech: System Binary Proxy Execution (T1218); Ingress Tool Transfer (T1105)
+ReqData: XDR Agent
 Tags: LOLBIN Execution Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-certutil-command-line
+
+## Description
 
 An attacker may use certutil to download malware.
 
-## Goal
+## Attacker's goals
 
 An attacker may use certutil to download malware.
 
-## Response
+## Investigative actions
 
 Check whether the URL is benign and if this was a desired behavior as part of its normal execution flow. Check whether the downloaded file is malicious.
 
-## Variation 1: Suspicious certutil command line by an AI agent
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious certutil command line by an AI agent
+### Suspicious certutil command line by an AI agent

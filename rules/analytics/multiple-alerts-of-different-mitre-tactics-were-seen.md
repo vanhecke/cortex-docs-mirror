@@ -1,40 +1,45 @@
 # Multiple alerts of different MITRE tactics were seen
+Sev: Low
+Tactic: Execution (TA0002)
+Tech: User Execution (T1204); Native API (T1106)
+ReqData: Palo Alto Networks Platform Alerts
+ActP: 14 Days
+TestP: 3 Hours
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/multiple-alerts-of-different-mitre-tactics-were-seen
 
-ID: analytics/multiple-alerts-of-different-mitre-tactics-were-seen
-Severity: Low
-Type: analytics
-MITRE: User Execution (T1204), Native API (T1106)
-Tactics: Execution (TA0002)
-Data sources: Palo Alto Networks Platform Alerts
+## Description
 
 Multiple alerts of different MITRE tactics were seen on the same host under the same causality.
 
-## Goal
+## Attacker's goals
 
 Execute multiple covert actions to circumvent detection.
 
-## Response
+## Investigative actions
 
 Investigate the causality of all the linked alerts. It is visible in the bottom of the causality page. Assess whether it looks like a threat actor executing multiple tactics.
 
-## Variation 1: Multiple MITRE tactic alerts and offensive framework markers under a server
+## Variations (fields that differ from the rule above)
 
-Name: Multiple MITRE tactic alerts and offensive framework markers under a server
-Severity: High
-Description: Multiple alerts of different MITRE tactics were seen on the same host under a web, application or database server causality, and the command lines show markers of an agentic offensive framework.
-MITRE: Exploit Public-Facing Application (T1190), User Execution (T1204), Native API (T1106)
-Tactics: Initial Access (TA0001), Execution (TA0002)
+### Multiple MITRE tactic alerts and offensive framework markers under a server
+Sev: High
+Tactic: Initial Access (TA0001); Execution (TA0002)
+Tech: Exploit Public-Facing Application (T1190); User Execution (T1204); Native API (T1106)
 
-## Variation 2: Multiple alerts of different MITRE tactics under a server process
+**Description:**
+Multiple alerts of different MITRE tactics were seen on the same host under a web, application or database server causality, and the command lines show markers of an agentic offensive framework.
 
-Name: Multiple alerts of different MITRE tactics under a server process
-Severity: Medium
-Description: Multiple alerts of different MITRE tactics were seen on the same host under a web, application or database server causality, and at least one alert is on a process other than the normal server compilation and helper processes.
-MITRE: Exploit Public-Facing Application (T1190), User Execution (T1204), Native API (T1106)
-Tactics: Initial Access (TA0001), Execution (TA0002)
+### Multiple alerts of different MITRE tactics under a server process
+Sev: Medium
+Tactic: Initial Access (TA0001); Execution (TA0002)
+Tech: Exploit Public-Facing Application (T1190); User Execution (T1204); Native API (T1106)
 
-## Variation 3: Multiple uncommon alerts of different MITRE tactics were seen
+**Description:**
+Multiple alerts of different MITRE tactics were seen on the same host under a web, application or database server causality, and at least one alert is on a process other than the normal server compilation and helper processes.
 
-Name: Multiple uncommon alerts of different MITRE tactics were seen
-Severity: Medium
-Description: Several uncommon alerts of different MITRE tactics were seen on the same host under the same causality, and the causality process is not a common trusted application.
+### Multiple uncommon alerts of different MITRE tactics were seen
+Sev: Medium
+
+**Description:**
+Several uncommon alerts of different MITRE tactics were seen on the same host under the same causality, and the causality process is not a common trusted application.

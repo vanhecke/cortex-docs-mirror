@@ -1,23 +1,26 @@
 # Uncommon kernel module load
-
-ID: analytics/uncommon-kernel-module-load
-Severity: Informational
-Type: analytics_bioc
-MITRE: Rootkit (T1014)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Rootkit (T1014)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-kernel-module-load
+
+## Description
 
 Loading of a kernel module using the modprobe command.
 
-## Goal
+## Attacker's goals
 
 Gain persistence using the kernel module.
 
-## Response
+## Investigative actions
 
 Verify that this isn't IT activity. Look for other hosts executing similar commands.
 
-## Variation 1: Uncommon kernel module load in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon kernel module load in a Kubernetes pod
+### Uncommon kernel module load in a Kubernetes pod

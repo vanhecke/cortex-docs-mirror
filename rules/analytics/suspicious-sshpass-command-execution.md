@@ -1,23 +1,26 @@
 # Suspicious sshpass command execution
-
-ID: analytics/suspicious-sshpass-command-execution
-Severity: Low
-Type: analytics_bioc
-MITRE: Brute Force: Credential Stuffing (T1110.004)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Credential Access (TA0006)
+Tech: Brute Force: Credential Stuffing (T1110.004)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-sshpass-command-execution
+
+## Description
 
 The sshpass command was executed, This could be an attempt to check for credential stuffing.
 
-## Goal
+## Attacker's goals
 
 Attackers may try to check and reuse credentials on the host.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Suspicious sshpass command execution in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious sshpass command execution in a Kubernetes pod
+### Suspicious sshpass command execution in a Kubernetes pod

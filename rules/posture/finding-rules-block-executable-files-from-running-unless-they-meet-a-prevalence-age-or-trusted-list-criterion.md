@@ -1,12 +1,19 @@
 # Block executable files from running unless they meet a prevalence, age, or trusted list criterion
-
-ID: posture/finding-rules-block-executable-files-from-running-unless-they-meet-a-prevalence-age-or-trusted-list-criterion
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000522
+FType: Executable files from running unless they meet a prevalence, age, or trusted list criterion is not blocked
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-executable-files-from-running-unless-they-meet-a-prevalence-age-or-trusted-list-criterion
+
+## Description
 
 Block executable files from running unless they meet a prevalence, age, or trusted list criterion to ensure file safety. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

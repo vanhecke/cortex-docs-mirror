@@ -1,23 +1,26 @@
 # EBS volume detachment attempt
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Modify Cloud Compute Infrastructure (T1578)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/ebs-volume-detachment-attempt
 
-ID: analytics/ebs-volume-detachment-attempt
-Severity: Informational
-Type: analytics_bioc
-MITRE: Modify Cloud Compute Infrastructure (T1578)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 An attempt was made to detach an AWS EBS volume from an EC2 instance.
 
-## Goal
+## Attacker's goals
 
 Exfiltrate sensitive data stored on the detached volume.
 
-## Response
+## Investigative actions
 
 Review recent activity related to the identity and the detached volume.
 
-## Variation 1: EBS volume detachment attempt using Cloud Formation or Terraform
+## Variations (fields that differ from the rule above)
 
-Name: EBS volume detachment attempt using Cloud Formation or Terraform
+### EBS volume detachment attempt using Cloud Formation or Terraform

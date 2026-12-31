@@ -1,12 +1,19 @@
 # Insights: System Insights: MacOS
-
-ID: posture/finding-rules-insights-system-insights-macos
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: JUMPCLOUD_ORGANIZATION
+FID: 160002706
+FType: System Insights: MacOS is not configured
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/insights-system-insights-macos
+
+## Description
 
 System Insights provides fleet-wide inventory, security, and configuration intelligence. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Login to JumpCloud Admin Portal with valid Admin credentials. Click on the 'Settings' tab from the left navbar. Navigate to 'Features' tab. Navigate to the 'Insights' section. Navigate to 'System Insights On' section. Update the 'macOS' checkbox as the recommended value. Click 'Save' button.

@@ -1,11 +1,18 @@
 # AWS Lambda Function resource-based policy is overly permissive misconfiguration detected in code
+RuleID: APPSEC_AWS_301
+Sev: LOW
+Cat: IAM
+Subcat: Overly Permissive
+FW: Terraform, Terraform Plan
+Prov: AWS
+MappedRule: dc0d3fb7-4c3e-4930-b68b-931908d36d71
+Tags: cortex-cloud; appsec
+src: iac-security/iam/appsec-aws-301
 
-ID: appsec/appsec_aws_301
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule is examining AWS Lambda functions to ensure they aren't publicly accessible. Having AWS Lambda functions that can be accessed by anyone can lead to sinister activities such as data theft, data manipulation, or other forms of unauthorized access. It's considered bad practice and a security risk, as it allows any anonymous user to invoke the function, potentially leading to misuse of the function or exposure of sensitive information. Therefore, it's important to have controls on who can execute the function, for example, authenticated or identified users only.
 
-## Response
+## How to Fix
 
 Resource: aws_lambda_permission Arguments: principal To fix this issue, ensure the AWS Lambda function is not publicly accessible by restricting access to trusted entities only. Set 'principal' to a specific AWS resource or user-account other than '*'. resource "aws_lambda_permission" "with_s3" { statement_id = "AllowExecutionFromS3Bucket" action = "lambda:InvokeFunction" function_name = aws_lambda_function.example.function_name - principal = "*" source_arn = "arn:aws:s3:::example_bucket" }

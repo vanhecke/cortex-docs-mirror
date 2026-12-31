@@ -1,29 +1,32 @@
 # EBS volume attachment attempt
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Modify Cloud Compute Infrastructure (T1578)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/ebs-volume-attachment-attempt
 
-ID: analytics/ebs-volume-attachment-attempt
-Severity: Informational
-Type: analytics_bioc
-MITRE: Modify Cloud Compute Infrastructure (T1578)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 An attempt was made to attach an EBS volume to an EC2 instance.
 
-## Goal
+## Attacker's goals
 
 Attach a volume to a cloud instance to exfiltrate sensitive data stored on EBS volumes.
 
-## Response
+## Investigative actions
 
 Review recent activity related to the identity, the attached volume and the cloud instance.
 
-## Variation 1: EBS volume attachment attempt for volume with sensitive data
+## Variations (fields that differ from the rule above)
 
-Name: EBS volume attachment attempt for volume with sensitive data
-Severity: Low
-Description: An attempt was made to attach an EBS volume with sensitive data to an EC2 instance.
+### EBS volume attachment attempt for volume with sensitive data
+Sev: Low
 
-## Variation 2: EBS volume attachment attempt using Cloud Formation or Terraform
+**Description:**
+An attempt was made to attach an EBS volume with sensitive data to an EC2 instance.
 
-Name: EBS volume attachment attempt using Cloud Formation or Terraform
+### EBS volume attachment attempt using Cloud Formation or Terraform

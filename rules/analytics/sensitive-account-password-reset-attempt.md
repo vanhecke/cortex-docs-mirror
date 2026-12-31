@@ -1,24 +1,27 @@
 # Sensitive account password reset attempt
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: Account Access Removal (T1531)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/sensitive-account-password-reset-attempt
 
-ID: analytics/sensitive-account-password-reset-attempt
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Access Removal (T1531)
-Tactics: Impact (TA0040)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Identity Analytics
+## Description
 
 An attempt was made to reset a sensitive account's password.
 
-## Goal
+## Attacker's goals
 
 An attacker may attempt to gain access to the account.
 
-## Response
+## Investigative actions
 
 Verify this action with the user who performed the change.
 
-## Variation 1: Sensitive account password reset attempt for the first time
+## Variations (fields that differ from the rule above)
 
-Name: Sensitive account password reset attempt for the first time
-Severity: Low
+### Sensitive account password reset attempt for the first time
+Sev: Low

@@ -1,30 +1,31 @@
 # Data exfiltration from cloud database
-
-ID: analytics/data-exfiltration-from-cloud-database
-Severity: Low
-Type: analytics
-MITRE: Data from Cloud Storage (T1530), Automated Exfiltration (T1020)
-Tactics: Exfiltration (TA0010), Collection (TA0009)
-Data sources: Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Low
+Tactic: Exfiltration (TA0010); Collection (TA0009)
+Tech: Data from Cloud Storage (T1530); Automated Exfiltration (T1020)
+ReqData: Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: Cloud Data Asset Exfiltration, Data Detection & Response
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/data-exfiltration-from-cloud-database
+
+## Description
 
 An identity tries to exfiltrate data from cloud database, as indicated by multiple signals.
 
-## Goal
+## Attacker's goals
 
 Exfiltrate data from the cloud environment.
 
-## Response
+## Investigative actions
 
 Check the identity which invoked the operation.
 
-## Variation 1: Data exfiltration from cloud database containing sensitive data from a production account toa foreign account
+## Variations (fields that differ from the rule above)
 
-Name: Data exfiltration from cloud database containing sensitive data from a production account toa foreign account
-Severity: High
+### Data exfiltration from cloud database containing sensitive data from a production account toa foreign account
+Sev: High
 
-## Variation 2: Suspicious data exfiltration from cloud database
-
-Name: Suspicious data exfiltration from cloud database
-Severity: High
+### Suspicious data exfiltration from cloud database
+Sev: High

@@ -1,20 +1,23 @@
 # An unusual process in ingress-nginx has accessed a service-account token file
-
-ID: analytics/an-unusual-process-in-ingress-nginx-has-accessed-a-service-account-token-file
-Severity: High
-Type: analytics
-MITRE: Exploit Public-Facing Application (T1190), Unsecured Credentials (T1552)
-Tactics: Initial Access (TA0001), Credential Access (TA0006)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Cloud
+Sev: High
+Tactic: Initial Access (TA0001); Credential Access (TA0006)
+Tech: Exploit Public-Facing Application (T1190); Unsecured Credentials (T1552)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Cloud
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/an-unusual-process-in-ingress-nginx-has-accessed-a-service-account-token-file
+
+## Description
 
 An unusual process in ingress-nginx has read a service-account token.
 
-## Goal
+## Attacker's goals
 
 An attacker is attempting to gain unauthorized access by leveraging valid credentials.
 
-## Response
+## Investigative actions
 
 Check if the process is intended to preform these actions.

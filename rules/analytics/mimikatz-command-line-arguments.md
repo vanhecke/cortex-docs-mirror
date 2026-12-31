@@ -1,22 +1,25 @@
 # Mimikatz command-line arguments
+Sev: High
+Tactic: Credential Access (TA0006)
+Tech: OS Credential Dumping (T1003)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/mimikatz-command-line-arguments
 
-ID: analytics/mimikatz-command-line-arguments
-Severity: High
-Type: analytics_bioc
-MITRE: OS Credential Dumping (T1003)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
+## Description
 
 These command-line arguments are often used by Mimikatz to dump and harvest credentials.
 
-## Goal
+## Attacker's goals
 
 An attacker is attempting to use Mimikatz, a known credential theft tool, to dump and harvest credentials.
 
-## Response
+## Investigative actions
 
 Investigate the executed process to verify if it is malicious. Investigate the command line purpose.
 
-## Variation 1: Mimikatz command-line arguments by an AI agent
+## Variations (fields that differ from the rule above)
 
-Name: Mimikatz command-line arguments by an AI agent
+### Mimikatz command-line arguments by an AI agent

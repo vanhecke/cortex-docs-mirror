@@ -1,23 +1,26 @@
 # Installation of a new System-V service
-
-ID: analytics/installation-of-a-new-system-v-service
-Severity: Low
-Type: analytics_bioc
-MITRE: Create or Modify System Process: Systemd Service (T1543.002)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Create or Modify System Process: Systemd Service (T1543.002)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/installation-of-a-new-system-v-service
+
+## Description
 
 Installation of a new System-V service.
 
-## Goal
+## Attacker's goals
 
 Attackers may create systemd services to run malicious payloads.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Installation of a new System-V service in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Installation of a new System-V service in a Kubernetes pod
+### Installation of a new System-V service in a Kubernetes pod

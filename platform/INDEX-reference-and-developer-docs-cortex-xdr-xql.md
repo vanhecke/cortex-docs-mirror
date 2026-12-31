@@ -1,0 +1,41 @@
+# Cortex XDR XQL
+
+Up: INDEX-reference-and-developer-docs.md
+
+- Get started with XQL | reference-and-developer-docs/cortex-xdr-xql/get-started-with-xql.md | XDR CLOUD-PM CLOUD-RT | XQL is the Palo Alto Networks Cortex Query Language used in Cortex.
+  - XQL Language Structure | reference-and-developer-docs/cortex-xdr-xql/get-started-with-xql/xql-language-structure.md | XDR CLOUD-PM CLOUD-RT | Learn more about the Cortex Query Language structure when creating a query.
+  - Supported operators | reference-and-developer-docs/cortex-xdr-xql/get-started-with-xql/supported-operators.md | XDR | Cortex Query Language supports specific comparison, boolean, and set operators in Cortex XDR.
+  - Supported operators | cortex-cloud-xql/get-started-with-xql/supported-operators.md | CLOUD-PM | Cortex Query Language supports specific comparison, boolean, and set operators in Cortex Cloud.
+  - Datasets and presets | cortex-cloud-xql/get-started-with-xql/datasets-and-presets.md | CLOUD-PM CLOUD-RT | The Cortex Query Language supports built-in datasets, custom datasets, and presets.
+  - JSON functions | cortex-cloud-xql/get-started-with-xql/json-functions.md | CLOUD-PM CLOUD-RT | Learn more about how Cortex treats JSON functions in the Cortex Query Language.
+  - How to filter for empty values in the results table | cortex-cloud-xql/get-started-with-xql/how-to-filter-for-empty-values-in-the-results-table.md | CLOUD-PM CLOUD-RT | Learn how to filter for empty values in the results table in Cortex Query Language.
+  - Supported operators | cortex-cloud-xql/get-started-with-xql/supported-operators~cloud-rt.md | CLOUD-RT | Cortex Query Language supports specific comparison, boolean, and set operators in Cortex Cloud.
+- Build XQL queries | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries.md | XDR | Learn more about how to build Cortex Query Language (XQL) queries using the Query Builder.
+  - About the Query Builder | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/about-the-query-builder.md | XDR | The Query Builder facilitates threat detection, case expansion, and data analytics for suspected threats.
+  - How to build XQL queries | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries.md | XDR | Learn more about how to build XQL queries in the Query Builder.
+    - Get started with XQL queries | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries/get-started-with-xql-queries.md | XDR | Get started writing and running XQL queries.
+    - Useful XQL user interface features | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries/useful-xql-user-interface-features.md | XDR | Use Query Builder features to create and run XQL queries.
+    - XQL Query best practices | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries/xql-query-best-practices.md | XDR | Write effective and performant XQL queries in Cortex XDR.
+    - Expected results when querying fields | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries/expected-results-when-querying-fields.md | XDR | Define expected results before writing an XQL query.
+    - Create XQL query | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries/create-xql-query.md | XDR | Create an XQL query to search and analyze data.
+    - Review XQL query results | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results.md | XDR | Review and refine the results returned by an XQL query.
+    - Translate to XQL | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries/translate-to-xql.md | XDR | Translate supported search queries into XQL syntax.
+    - Graph query results | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/how-to-build-xql-queries/graph-query-results.md | XDR | Visualize XQL query results as a graph.
+  - XQL query entities | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder.md | XDR | Learn more about the entities in the Legacy Query Builder.
+    - Create authentication query | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder/create-authentication-query.md | XDR | Query authentication events with XQL.
+    - Create event log query | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder/create-event-log-query.md | XDR | Query Windows event log data with XQL.
+    - Create file query | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder/create-file-query.md | XDR | Query file activity data with XQL.
+    - Create image load query | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder/create-image-load-query.md | XDR | Query image load events with XQL.
+    - Create network connections query | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder/create-network-connections-query.md | XDR | Query network connection data with XQL.
+    - Create network query | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder/create-network-query.md | XDR | Query network event data with XQL.
+    - Create process query | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder/create-process-query.md | XDR | Query process activity data with XQL.
+    - Create registry query | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder/create-registry-query.md | XDR | Query registry activity data with XQL.
+    - Query across all entities | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/legacy-query-builder/query-across-all-entities.md | XDR | Query across multiple datasets with XQL.
+  - Overview of the Query Center | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/overview-of-the-query-center.md | XDR | View information about the In Progress and Completed queries that that were run on the tenant.
+    - Edit and run queries in Query Center | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/overview-of-the-query-center/edit-and-run-queries-in-query-center.md | XDR | Edit, test, and run XQL queries in Query Center.
+    - Query Center reference information | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/overview-of-the-query-center/query-center-reference-information.md | XDR | Reference XQL query syntax, functions, and commands.
+  - Manage scheduled queries | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/manage-scheduled-queries.md | XDR | Learn how to manage your scheduled and recurring queries.
+    - Scheduled Queries reference information | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/manage-scheduled-queries/scheduled-queries-reference-information.md | XDR | Reference fields and settings for scheduled XQL queries.
+  - Manage your query library | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/manage-your-personal-query-library.md | XDR | Cortex XDR provides as part of the Query Library a personal library for saving and managing your own queries.
+  - XQL macros | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/xql-macros.md | XDR | Create reusable XQL logic with query macros.
+  - Manage your macros | reference-and-developer-docs/cortex-xdr-xql/build-xql-queries/manage-your-macros.md | XDR | Create, edit, and manage XQL query macros.

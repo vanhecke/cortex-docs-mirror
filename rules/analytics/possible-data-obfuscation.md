@@ -1,24 +1,27 @@
 # Possible data obfuscation
-
-ID: analytics/possible-data-obfuscation
-Severity: Informational
-Type: analytics_bioc
-MITRE: Deobfuscate/Decode Files or Information (T1140)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Deobfuscate/Decode Files or Information (T1140)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/possible-data-obfuscation
+
+## Description
 
 A command that can be used for file obfuscation was executed with an uncommon command line.
 
-## Goal
+## Attacker's goals
 
 Attackers may use obfuscated files to cover their tracks.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Possible data obfuscation in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Possible data obfuscation in a Kubernetes pod
-Severity: Low
+### Possible data obfuscation in a Kubernetes pod
+Sev: Low

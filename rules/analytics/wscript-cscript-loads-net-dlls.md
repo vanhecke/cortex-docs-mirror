@@ -1,19 +1,22 @@
 # Wscript/Cscript loads .NET DLLs
-
-ID: analytics/wscript-cscript-loads-net-dlls
-Severity: Low
-Type: analytics_bioc
-MITRE: Process Injection (T1055)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: Process Injection (T1055)
+ReqData: XDR Agent
 Tags: LOLBIN Execution Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/wscript-cscript-loads-net-dlls
+
+## Description
 
 An unusual script loads .NET DLLs, possibly indicating JScriptToDotnet execution.
 
-## Goal
+## Attacker's goals
 
 Gain code execution on the host.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]

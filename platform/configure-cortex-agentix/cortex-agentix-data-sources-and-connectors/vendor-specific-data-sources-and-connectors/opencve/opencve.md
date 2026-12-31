@@ -1,0 +1,18 @@
+# OpenCVE
+> Use OpenCVE data for Cortex AgentiX.
+Applies to: AGENTIX
+Other versions: AGENTIX `../opencve.md`; XSIAM `../../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/opencve.md`; XSIAM `../../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/opencve/opencve.md`
+src: cortex-agentix/configure-cortex-agentix/cortex-agentix-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/opencve/opencve
+
+**Warning:**
+**Important**
+
+[shared B0023 B0026]
+
+OpenCVE is a platform used to locally import the list of CVEs and perform searches on it (by vendors, products, CVSS, CWE...). Users subscribe to vendors or products, and OpenCVE alerts them when a new CVE is created or when an update is done in an existing CVE.
+
+[shared B0024]
+
+* [OpenCVE](https://xsoar.pan.dev/docs/reference/integrations/open-cve): Searches for CVE information using OpenCVE.
+
+[shared B0025]

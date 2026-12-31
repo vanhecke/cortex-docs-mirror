@@ -1,30 +1,31 @@
 # AWS SSM send command attempt
-
-ID: analytics/aws-ssm-send-command-attempt
-Severity: Informational
-Type: analytics_bioc
-MITRE: Remote Services: Direct Cloud VM Connections (T1021.008), Cloud Administration Command (T1651)
-Tactics: Lateral Movement (TA0008), Execution (TA0002)
-Data sources: AWS Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Lateral Movement (TA0008); Execution (TA0002)
+Tech: Remote Services: Direct Cloud VM Connections (T1021.008); Cloud Administration Command (T1651)
+ReqData: AWS Audit Log
+DetMods: Cloud
 Tags: Cloud Lateral Movement Analytics, SSM Remote Management Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 3 Days
+src: analytics-alerts/alerts-by-name/aws-ssm-send-command-attempt
+
+## Description
 
 An identity executed an AWS SSM Document.
 
-## Goal
+## Attacker's goals
 
 Gaining unauthorized access, executing unauthorized commands, or compromising sensitive information within the target system.
 
-## Response
+## Investigative actions
 
 Examine the code in the SSM document, and the target objects. Validate the permissions and roles associated with the user initiating the SSM session to ensure they align with the expected level of access. Follow further actions taken by the identity or on the relevant targets.
 
-## Variation 1: AWS SSM SendCommand targeting multiple instances
+## Variations (fields that differ from the rule above)
 
-Name: AWS SSM SendCommand targeting multiple instances
-Severity: Low
+### AWS SSM SendCommand targeting multiple instances
+Sev: Low
 
-## Variation 2: Unusual AWS SSM send command
-
-Name: Unusual AWS SSM send command
-Severity: Low
+### Unusual AWS SSM send command
+Sev: Low

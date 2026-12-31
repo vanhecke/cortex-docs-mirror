@@ -1,14 +1,22 @@
 # Service Accounts with Unused List Permissions
-
-ID: posture/detection-rules-service-accounts-with-unused-list-permissions
-Severity: Low
+Sev: Low
 Type: Detection
-MITRE: T1078.004 (T1078.004) (T1078.004)
-Tactics: TA0001 (TA0001) (TA0001)
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: IDENTITY
+Module: CIEM
+Assets: ACTIVE_DIRECTORY_SERVICE_PRINCIPAL_APP; AWS_IAM_ROLE; AZURE_MANAGED_IDENTITY_USER_ASSIGNED_IDENTITIES; GOOGLE_CLOUD_IAM_SERVICE_ACCOUNT
+Clouds: AWS; AZURE; GCP
+FID: 40005061
+FType: Service accounts with unused list permissions found
+GenFinding: yes
+Tactic: TA0001 (TA0001)
+Tech: T1078.004 (T1078.004)
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/service-accounts-with-unused-list-permissions
+
+## Description
 
 Identifies service accounts which are granted list permissions and have not used them in the past 90 days or more. Following the principle of least privilege and limiting unused permissions minimizes the attack surface that can be exploited by adversaries within the environment. As such, unused privileges should be removed, based on usage requirements.
 
-## Response
+## Remediation
 
 GCP: Google Cloud IAM Service Account - Remove unused List permissions from service account AWS: AWS IAM Role - Remove unused List permissions from the IAM Role AZURE: Active Directory Service Principal App - Remove unused List permissions from the application Azure Managed Identity User Assigned Identities - Remove unused List permissions from the managed identity

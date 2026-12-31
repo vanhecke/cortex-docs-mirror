@@ -1,12 +1,20 @@
 # Security group tampering risk due to a publicly exposed and vulnerable AWS EC2 instance with 'write' permission over security groups
-
-ID: posture/detection-rules-security-group-tampering-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2-instance-with
-Severity: Critical
+Sev: Critical
 Type: Detection
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: POSTURE
+Module: CSPM
+Assets: EC2_INSTANCE
+Clouds: AWS
+FID: 60001117
+FType: Security group tampering risk due to a publicly exposed and vulnerable AWS EC2 instance with 'write' permission over security groups
+GenFinding: yes
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/security-group-tampering-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2-instance-with
+
+## Description
 
 Publicly exposed AWS EC2 instances with critical or high vulnerabilities and 'write' permissions to security groups represent a significant security risk. Attackers can exploit these vulnerabilities to gain unauthorized access to the EC2 instance. With 'write' access to security groups, they can then modify rules, potentially granting themselves broader access to other AWS resources like RDS, Redshift, or other EC2 instances. This could lead to data breaches and complete compromise of the AWS environment. Mitigate this risk by immediately patching all critical and high vulnerabilities on the affected EC2 instances. Restrict network access to these instances, removing public exposure. Implement the principle of least privilege; only grant the EC2 instance the minimum necessary 'write' permissions to security groups. Regularly review and audit security group configurations. To prevent future occurrences, enforce strong security group management practices. Regularly scan for vulnerabilities and promptly remediate them. Implement robust access control mechanisms, and regularly review and audit all assigned permissions. Immediately revoke unnecessary 'write' permissions on security groups.
 
-## Response
+## Remediation
 
-[INTERNET_EXPOSURE] Restrict access to the AWS EC2 instance by configuring Security group rules Sign in to AWS Console Navigate to EC2 Dashboard Identify the reported EC2 instances that you want to restrict public access Go to the 'Security' tab For each security group listed under the 'Security group' section Select 'Edit inbound rules' Update inbound rules that allow unrestricted access (0.0.0.0/0) such that CIDR range 0.0.0.0/0 do not exists Click 'Save rules' to apply the changes [PERMISSION] Remediation steps: Log in to the AWS console Navigate to the EC2 instance Find the role used by the EC2 instance Navigate to the IAM service Click on Roles Choose the relevant role Under 'Permissions policies', find the relevant policy according to the alert details and remove the risky actions [VULNERABILITY] Investigate, assess, prioritize, and patch high or critical vulnerabilities 1: Investigate the affected software or package. Understand what the vulnerability is, what it affects, and how it can potentially be exploited. 2: Determine the exploitability of the vulnerability based on your system's configurations and environment. For instance, if the vulnerable software is not currently running or if the package is not in use, it may not be exploitable. 3: Prioritize the vulnerabilities that can be exploited remotely as they pose a higher risk. Once prioritized, apply patches or updates to fix the vulnerabilities. If patches are not immediately available, consider implementing temporary workarounds or mitigations to reduce the risk until a patch is released.
+[shared B0257]

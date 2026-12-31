@@ -1,18 +1,21 @@
 # Indirect command execution using the Program Compatibility Assistant
+Sev: Medium
+Tactic: Stealth (TA0005)
+Tech: Indirect Command Execution (T1202)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/indirect-command-execution-using-the-program-compatibility-assistant
 
-ID: analytics/indirect-command-execution-using-the-program-compatibility-assistant
-Severity: Medium
-Type: analytics_bioc
-MITRE: Indirect Command Execution (T1202)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+## Description
 
 Pcalua.exe (Program Compatibility Assistant) is used for running old programs that have compatibility issues. Attackers can use pcalua.exe to indirectly execute their malicious programs.
 
-## Goal
+## Attacker's goals
 
 Evading detection by indirectly executing their malicious programs.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]

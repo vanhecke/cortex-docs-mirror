@@ -1,23 +1,26 @@
 # AWS Security Service Enumeration
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Software Discovery (T1518); Software Discovery: Security Software Discovery (T1518.001); Cloud Infrastructure Discovery (T1580)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: 15 Minutes
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/aws-security-service-enumeration
 
-ID: analytics/aws-security-service-enumeration
-Severity: Informational
-Type: analytics
-MITRE: Software Discovery (T1518), Software Discovery: Security Software Discovery (T1518.001), Cloud Infrastructure Discovery (T1580)
-Tactics: Discovery (TA0007)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 AWS security service enumeration activity, potentially indicating reconnaissance.
 
-## Goal
+## Attacker's goals
 
 Reconnaissance of security defenses to assess and identify exploitable weaknesses.
 
-## Response
+## Investigative actions
 
 Review which API calls were executed and their frequency. Analyze the identity performing the actions. Inspect configurations of enumerated services.
 
-## Variation 1: AWS Multiple Security Services Enumeration
+## Variations (fields that differ from the rule above)
 
-Name: AWS Multiple Security Services Enumeration
+### AWS Multiple Security Services Enumeration

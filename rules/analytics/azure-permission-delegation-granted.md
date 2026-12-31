@@ -1,25 +1,28 @@
 # Azure permission delegation granted
-
-ID: analytics/azure-permission-delegation-granted
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation (T1098)
-Tactics: Persistence (TA0003)
-Data sources: Azure Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Account Manipulation (T1098)
+ReqData: Azure Audit Log
+DetMods: Cloud
 Tags: Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/azure-permission-delegation-granted
+
+## Description
 
 An identity delegated permissions to access a certain resource or application.
 
-## Goal
+## Attacker's goals
 
 Gain access to sensitive data.* Gain control over user accounts.
 
-## Response
+## Investigative actions
 
 Check the user access logs for any suspicious activity.* Review the permissions granted and the scope of the permissions.
 
-## Variation 1: Azure permission delegation granted by an Azure AD privileged user
+## Variations (fields that differ from the rule above)
 
-Name: Azure permission delegation granted by an Azure AD privileged user
-Severity: Low
+### Azure permission delegation granted by an Azure AD privileged user
+Sev: Low

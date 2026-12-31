@@ -1,28 +1,29 @@
 # A LOLBIN was copied to a different location
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Masquerading: Rename Legitimate Utilities (T1036.003)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 6 Hours
+src: analytics-alerts/alerts-by-name/a-lolbin-was-copied-to-a-different-location
 
-ID: analytics/a-lolbin-was-copied-to-a-different-location
-Severity: Informational
-Type: analytics_bioc
-MITRE: Masquerading: Rename Legitimate Utilities (T1036.003)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+## Description
 
 To evade detection, attackers may copy a LOLBIN executable to a different location.
 
-## Goal
+## Attacker's goals
 
 Command execution via lolbins and detection avoidance via file rename.
 
-## Response
+## Investigative actions
 
 Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow. Check the destination path of the lolbin and try to see if it's benign.
 
-## Variation 1: A LOLBIN was copied to a different location using a rare command line
+## Variations (fields that differ from the rule above)
 
-Name: A LOLBIN was copied to a different location using a rare command line
-Severity: High
+### A LOLBIN was copied to a different location using a rare command line
+Sev: High
 
-## Variation 2: A LOLBIN was copied to a different location using a rare command line via a commonly used method
-
-Name: A LOLBIN was copied to a different location using a rare command line via a commonly used method
-Severity: Low
+### A LOLBIN was copied to a different location using a rare command line via a commonly used method
+Sev: Low

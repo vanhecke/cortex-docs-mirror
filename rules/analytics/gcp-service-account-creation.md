@@ -1,25 +1,28 @@
 # GCP Service Account creation
-
-ID: analytics/gcp-service-account-creation
-Severity: Informational
-Type: analytics_bioc
-MITRE: Create Account (T1136)
-Tactics: Persistence (TA0003)
-Data sources: Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Create Account (T1136)
+ReqData: Gcp Audit Log
+DetMods: Cloud
 Tags: Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/gcp-service-account-creation
+
+## Description
 
 A GCP service account was created. An attacker might use this technique to evade detection.
 
-## Goal
+## Attacker's goals
 
 Persistence with service account. An attacker might use this technique to evade detection.
 
-## Response
+## Investigative actions
 
 Check the identity that created the account and its actions.
 
-## Variation 1: GCP Service Account creation with anomalous indicators
+## Variations (fields that differ from the rule above)
 
-Name: GCP Service Account creation with anomalous indicators
-Severity: Medium
+### GCP Service Account creation with anomalous indicators
+Sev: Medium

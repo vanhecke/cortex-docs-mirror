@@ -1,11 +1,18 @@
 # Azure Application Gateway is configured with SSL policy having TLS version 1.1 or lower misconfigura
+RuleID: APPSEC_AZURE_218
+Sev: LOW
+Cat: Public Exposure
+Subcat: Encryption And Protocols
+FW: ARM, Bicep, Terraform, Terraform Plan
+Prov: AZURE
+MappedRule: 9aaa2409-fdc4-4a85-af2d-8b2613a57fb4
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec-azure-218
 
-ID: appsec/appsec_azure_218
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule is verifying that the Application Gateway in Azure is set to use secure protocols for communication while data is in transit. In short, it is ensuring that encrypted channels are used when data is moved across the network. It's essential for the security of data as unsecured protocols can potentially expose the data to risks such as unauthorized access, data leaks, or privacy breaches. Unencrypted data could be intercepted in transit and viewed or stolen by malicious actors, creating a significant security vulnerability. Therefore, only secure protocols should be used for in-transit communication to protect the data and maintain its confidentiality and integrity.
 
-## Response
+## How to Fix
 
 Resource: azurerm_application_gateway Arguments: ssl_policy.policy_type To fix this issue, you need to ensure that your Application Gateway resource is configured to use secure protocols for in transit communication, such as HTTPS. Your Terraform code will need to include a ssl_policy block within the gateway block, and specify a minimum version of TLSv1_2. resource "azurerm_application_gateway" "example" { name = "example-appgateway" location = azurerm_resource_group.example.location resource_group_name = azurerm_resource_group.example.name ssl_policy { policy_type = "Predefined" policy_name = "AppGwSslPolicy20170401" disabled_protocols = [ "TLSv1_0", "TLSv1_1", ] } ... }

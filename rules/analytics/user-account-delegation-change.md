@@ -1,33 +1,38 @@
 # User account delegation change
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Account Manipulation (T1098)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/user-account-delegation-change
 
-ID: analytics/user-account-delegation-change
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation (T1098)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Identity Analytics
+## Description
 
 A user account was modified with delegation to a service.
 
-## Goal
+## Attacker's goals
 
 An attacker may attempt to control an Active Directory environment.
 
-## Response
+## Investigative actions
 
 Verify this action with the user who performed the change. Check if the account modified is a service account. Follow actions by the user, including TGT and TGS requests. Monitor for anomalous Kerberos activity.
 
-## Variation 1: User account delegation to KRBTGT
+## Variations (fields that differ from the rule above)
 
-Name: User account delegation to KRBTGT
-Severity: High
-Description: A user account was modified with delegation to the KRBTGT service.
-MITRE: Steal or Forge Kerberos Tickets (T1558)
-Tactics: Credential Access (TA0006)
+### User account delegation to KRBTGT
+Sev: High
+Tactic: Credential Access (TA0006)
+Tech: Steal or Forge Kerberos Tickets (T1558)
 
-## Variation 2: User account delegation to a DC
+**Description:**
+A user account was modified with delegation to the KRBTGT service.
 
-Name: User account delegation to a DC
-Severity: Low
-Description: A user account was modified with delegation to a service on a domain controller.
+### User account delegation to a DC
+Sev: Low
+
+**Description:**
+A user account was modified with delegation to a service on a domain controller.

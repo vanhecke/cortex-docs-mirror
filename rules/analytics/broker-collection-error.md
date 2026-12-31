@@ -1,28 +1,29 @@
 # Broker Collection Error
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: Data Destruction (T1485); Service Stop (T1489)
+ReqData: Health Monitoring Data
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/broker-collection-error
 
-ID: analytics/broker-collection-error
-Severity: Informational
-Type: analytics_bioc
-MITRE: Data Destruction (T1485), Service Stop (T1489)
-Tactics: Impact (TA0040)
-Data sources: Health Monitoring Data
+## Description
 
 A collection error was detected on a broker VM.
 
-## Goal
+## Attacker's goals
 
 N/A.
 
-## Response
+## Investigative actions
 
 N/A.
 
-## Variation 1: Broker Collector Critical Error
+## Variations (fields that differ from the rule above)
 
-Name: Broker Collector Critical Error
-Severity: High
+### Broker Collector Critical Error
+Sev: High
 
-## Variation 2: Broker Collection Issue
-
-Name: Broker Collection Issue
-Severity: Medium
+### Broker Collection Issue
+Sev: Medium

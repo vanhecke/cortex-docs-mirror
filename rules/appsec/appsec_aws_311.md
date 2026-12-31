@@ -1,11 +1,17 @@
 # CodeBuild S3 logs are not encrypted misconfiguration detected in code
+RuleID: APPSEC_AWS_311
+Sev: HIGH
+Cat: Storage
+Subcat: Encryption
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/storage/appsec-aws-311
 
-ID: appsec/appsec_aws_311
-Severity: High
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule verifies that AWS CodeBuild S3 logs are encrypted. If not properly encrypted, these logs, which might contain sensitive information, can be exploited by attackers for malicious activities, posing a significant security risk.
 
-## Response
+## How to Fix
 
 Resource: aws_codebuild_project Arguments: logs_config.s3_logs.encryption_disabled You need to ensure that the CodeBuild project is using an S3 bucket for logging that is configured with server-side encryption. In the below code sample, the encryption_disabled argument in the s3_logs block is set to false. resource "aws_codebuild_project" "example" { name = "test-project" artifacts { type = "NO_ARTIFACTS" } environment { compute_type = "BUILD_GENERAL1_SMALL" image = "aws/codebuild/standard:4.0" type = "LINUX_CONTAINER" } logs_config { cloudwatch_logs { group_name = "log-group" stream_name = "log-stream" } s3_logs { status = "ENABLED" location = "aws_s3_bucket.default.id/codebuild-logs" + encryption_disabled = false } } source { type = "GITHUB" location = "https://github.com/my-account/my-repo.git" } tags = { Environment = "Test" } }

@@ -1,11 +1,16 @@
 # PostgreSQL Flexible Server not configured with private endpoint misconfiguration detected in code
+RuleID: APPSEC2_AZURE_57
+Sev: MEDIUM
+Cat: Networking
+FW: Terraform, Terraform Plan
+Prov: AZURE
+Tags: cortex-cloud; appsec
+src: iac-security/networking/appsec2-azure-57
 
-ID: appsec/appsec2_azure_57
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 The rule checks whether PostgreSQL Flexible Server instances are configured with a private endpoint. A private endpoint allows secure access to the database server over a private network instead of the public internet. Not configuring the PostgreSQL Flexible Server with a private endpoint can expose the database to unauthorized access and vulnerabilities. This creates a significant security risk as sensitive data may be accessible to potential attackers who could exploit the public endpoint. Utilizing a private endpoint helps to isolate the database from the public internet, thereby enhancing security and reducing the attack surface.
 
-## Response
+## How to Fix
 
 Ensure that your PostgreSQL Flexible Server is configured with a private endpoint. This can be done by adding a azurerm_private_endpoint block that is connected to the azurerm_postgresql_flexible_server resource. resource "azurerm_postgresql_flexible_server" "example" { name = "example" ... } + resource "azurerm_private_endpoint" "example" { + ... + private_service_connection { + ... + private_connection_resource_id = azurerm_postgresql_flexible_server.example.id + } + }

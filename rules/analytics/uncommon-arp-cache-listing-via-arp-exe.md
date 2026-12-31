@@ -1,18 +1,21 @@
 # Uncommon ARP cache listing via arp.exe
+Sev: Low
+Tactic: Discovery (TA0007)
+Tech: System Network Configuration Discovery (T1016)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Hour
+src: analytics-alerts/alerts-by-name/uncommon-arp-cache-listing-via-arp-exe
 
-ID: analytics/uncommon-arp-cache-listing-via-arp-exe
-Severity: Low
-Type: analytics_bioc
-MITRE: System Network Configuration Discovery (T1016)
-Tactics: Discovery (TA0007)
-Data sources: XDR Agent
+## Description
 
 The arp.exe command is used to display and modify entries in the Address Resolution Protocol (ARP) cache. Adversaries may attempt to use the command to discover remote systems they could compromise.
 
-## Goal
+## Attacker's goals
 
 Adversaries may attempt to use the command to discover remote systems they could compromise.
 
-## Response
+## Investigative actions
 
 Check whether the initiating process is allowed in your organization. (If the parent process is cmd.exe, check the process that spawned it).

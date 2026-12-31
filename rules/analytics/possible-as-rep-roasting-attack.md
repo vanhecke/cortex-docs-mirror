@@ -1,24 +1,27 @@
 # Possible AS-REP Roasting Attack
+Sev: Medium
+Tactic: Credential Access (TA0006)
+Tech: Steal or Forge Kerberos Tickets: AS-REP Roasting (T1558.004)
+ReqData: XDR Agent; XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/possible-as-rep-roasting-attack
 
-ID: analytics/possible-as-rep-roasting-attack
-Severity: Medium
-Type: analytics
-MITRE: Steal or Forge Kerberos Tickets: AS-REP Roasting (T1558.004)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent, XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Identity Analytics
+## Description
 
 A user enumerated all accounts that don't require pre-authentication in the organization and specifically requested tickets for those accounts. This is typically a sign of an AS-REP Roasting attack.
 
-## Goal
+## Attacker's goals
 
 Crack account credentials by obtaining an easy-to-crack Kerberos ticket.
 
-## Response
+## Investigative actions
 
 Check who used the host at the time of the alert, to rule out a benign service or tool requesting weak Kerberos encryption.
 
-## Variation 1: AS-REP Roasting Attack
+## Variations (fields that differ from the rule above)
 
-Name: AS-REP Roasting Attack
-Severity: High
+### AS-REP Roasting Attack
+Sev: High

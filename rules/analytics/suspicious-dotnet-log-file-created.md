@@ -1,30 +1,33 @@
 # Suspicious DotNet log file created
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: Reflective Code Loading (T1620); Process Injection (T1055)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-dotnet-log-file-created
 
-ID: analytics/suspicious-dotnet-log-file-created
-Severity: Low
-Type: analytics_bioc
-MITRE: Reflective Code Loading (T1620), Process Injection (T1055)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 Payloads that use the DotNet framework may generate suspicious Microsoft DotNet log files.
 
-## Goal
+## Attacker's goals
 
 Run/Inject DotNet code in the context of a signed process.
 
-## Response
+## Investigative actions
 
 Verify if the actor process is using DotNet in a valid way.* Check if a new application was recently installed on the host at the time of the alert.
 
-## Variation 1: DotNet log file created by svchost from 'Absolute software Corp' causality
+## Variations (fields that differ from the rule above)
 
-Name: DotNet log file created by svchost from 'Absolute software Corp' causality
-Severity: Informational
-Description: Causality 'Absolute software Corp' loads/injects into svchost and creates DotNet log files.
+### DotNet log file created by svchost from 'Absolute software Corp' causality
+Sev: Informational
 
-## Variation 2: Suspicious DotNet log file created from an injected thread
+**Description:**
+Causality 'Absolute software Corp' loads/injects into svchost and creates DotNet log files.
 
-Name: Suspicious DotNet log file created from an injected thread
+### Suspicious DotNet log file created from an injected thread
 
-## Variation 3: Suspicious DotNet log file created
+### Suspicious DotNet log file created

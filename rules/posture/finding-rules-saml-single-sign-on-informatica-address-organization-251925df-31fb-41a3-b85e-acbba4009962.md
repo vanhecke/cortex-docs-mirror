@@ -1,12 +1,19 @@
 # SAML Single Sign-On
-
-ID: posture/finding-rules-saml-single-sign-on-informatica-address-organization-251925df-31fb-41a3-b85e-acbba4009962
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: INFORMATICA_ADDRESS_ORGANIZATION
+FID: 160003061
+FType: SSO is not enforced
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/saml-single-sign-on-informatica-address-organization-251925df-31fb-41a3-b85e-acbba4009962
 
-This setting allows enforcement of SAML SSO so that all organization members must authenticate via an identity provider (IdP). Recommended Value: Should be equal to [ true ]
+## Description
 
-## Response
+[shared B0262]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on 'Administrator' on the 'My Services' page. Click on the 'SAML Setup' menu. Input the required details in 'SAML Setup. 'Click on the 'Save' button which is in the right upper corner.

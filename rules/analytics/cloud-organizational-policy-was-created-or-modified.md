@@ -1,23 +1,27 @@
 # Cloud Organizational policy was created or modified
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685); Domain or Tenant Policy Modification (T1484)
+ReqData: Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/cloud-organizational-policy-was-created-or-modified
 
-ID: analytics/cloud-organizational-policy-was-created-or-modified
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685), Domain or Tenant Policy Modification (T1484)
-Tactics: Defense Impairment (TA0112)
-Data sources: Gcp Audit Log
-Modules: Cloud
+## Description
 
 Cloud organizational policy was created or modified.
 
-## Goal
+## Attacker's goals
 
 Gain elevated privileges, disable security measures, misuse resources or cause disruption.
 
-## Response
+## Investigative actions
 
 Check which services were affected by the policy creation. Check The cloud identity activity prior/after the policy creation.
 
-## Variation 1: Cloud Organizational policy was created or modified
+## Variations (fields that differ from the rule above)
 
-Severity: Low
+### Cloud Organizational policy was created or modified
+Sev: Low

@@ -1,23 +1,26 @@
 # Setuid and Setgid file bit manipulation
-
-ID: analytics/setuid-and-setgid-file-bit-manipulation
-Severity: Low
-Type: analytics_bioc
-MITRE: Abuse Elevation Control Mechanism: Setuid and Setgid (T1548.001)
-Tactics: Privilege Escalation (TA0004)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Privilege Escalation (TA0004)
+Tech: Abuse Elevation Control Mechanism: Setuid and Setgid (T1548.001)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/setuid-and-setgid-file-bit-manipulation
+
+## Description
 
 The setuid or setgid bits were set on a file.
 
-## Goal
+## Attacker's goals
 
 Attackers may try to run the executable application as a different user.
 
-## Response
+## Investigative actions
 
 Verify that this isn't IT activity. Look for other hosts executing similar commands.
 
-## Variation 1: Setuid and Setgid file bit manipulation in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Setuid and Setgid file bit manipulation in a Kubernetes pod
+### Setuid and Setgid file bit manipulation in a Kubernetes pod

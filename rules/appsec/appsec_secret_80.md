@@ -1,11 +1,15 @@
 # Random High Entropy String detected in code
+RuleID: APPSEC_SECRET_80
+Sev: LOW
+Cat: Environment Variables
+FW: Git
+Tags: cortex-cloud; appsec
+src: secrets-security/appsec-secret-80
 
-ID: appsec/appsec_secret_80
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 A Random High Entropy String indicates the presence of a highly random, unstructured secret that does not conform to common vendor patterns. Exposure is a High Risk that grants an attacker unauthenticated access to the associated system once the secret's format is identified.
 
-## Response
+## How to Fix
 
-To remediate a generic or high-entropy secret: Identify the service or resource protected by this secret (investigate variable names or surrounding code for context). Log in to the identified service and rotate the credentials. If the service cannot be identified, treat the secret as critical: check if it matches internal passwords or keys and rotate them as a precaution. Update your application configuration with the new value. Next, remove the secret from your codebase: Locate the exposed string in your codebase. Remove it or replace it with a secure variable or reference. Finally, clean your version control history: Permanently remove the sensitive data from your version control history to ensure it cannot be retrieved.
+[shared B0255]

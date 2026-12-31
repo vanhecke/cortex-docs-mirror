@@ -1,40 +1,37 @@
 # Remote usage of an Azure Managed Identity token
-
-ID: analytics/remote-usage-of-an-azure-managed-identity-token
-Severity: Low
-Type: analytics_bioc
-MITRE: Steal Application Access Token (T1528), Unsecured Credentials (T1552)
-Tactics: Credential Access (TA0006)
-Data sources: Azure Audit Log
-Modules: Cloud
+Sev: Low
+Tactic: Credential Access (TA0006)
+Tech: Steal Application Access Token (T1528); Unsecured Credentials (T1552)
+ReqData: Azure Audit Log
+DetMods: Cloud
 Tags: Cloud Serverless Function Credentials Theft Analytics, Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/remote-usage-of-an-azure-managed-identity-token
+
+## Description
 
 An Azure Managed Identity token, which is attached to a compute service, was used externally of the cloud environment.
 
-## Goal
+## Attacker's goals
 
 Exfiltrate valid token and abuse it remotely.
 
-## Response
+## Investigative actions
 
 Verify whether the Managed Identity should be used remotely. Check what API calls were executed by the Managed Identity. Check if the relevant compute service is compromised.
 
-## Variation 1: Remote usage of an Azure Function App's Managed Identity token
+## Variations (fields that differ from the rule above)
 
-Name: Remote usage of an Azure Function App's Managed Identity token
-Severity: Medium
+### Remote usage of an Azure Function App's Managed Identity token
+Sev: Medium
 
-## Variation 2: Remote usage of an Azure Automation Account's Managed Identity token
+### Remote usage of an Azure Automation Account's Managed Identity token
+Sev: Medium
 
-Name: Remote usage of an Azure Automation Account's Managed Identity token
-Severity: Medium
+### Remote usage of an Azure Managed Identity token from an unusual ASN
+Sev: High
 
-## Variation 3: Remote usage of an Azure Managed Identity token from an unusual ASN
-
-Name: Remote usage of an Azure Managed Identity token from an unusual ASN
-Severity: High
-
-## Variation 4: Remote usage of an Azure Managed Identity token from an unusual IP
-
-Name: Remote usage of an Azure Managed Identity token from an unusual IP
-Severity: Medium
+### Remote usage of an Azure Managed Identity token from an unusual IP
+Sev: Medium

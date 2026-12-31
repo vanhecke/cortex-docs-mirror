@@ -1,11 +1,17 @@
 # Azure Synapse SQL Pool vulnerability assessment disabled misconfiguration detected in code
+RuleID: APPSEC2_AZURE_52
+Sev: LOW
+Cat: Monitoring
+Subcat: Unintegrated
+FW: ARM, Bicep, Terraform, Terraform Plan
+Prov: AZURE
+Tags: cortex-cloud; appsec
+src: iac-security/ai-and-machine-learning/appsec2-azure-52
 
-ID: appsec/appsec2_azure_52
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule detects whether a Synapse SQL Pool in an Azure environment has a vulnerability assessment enabled. Vulnerability assessments are essential for maintaining a strong security posture. They help mitigate potential security risks by detecting vulnerabilities and providing recommendations for addressing them. Without vulnerability assessments, your Synapse SQL Pool could be exposed to security threats, potentially leading to data breaches, loss, or other cyberattacks. Monitoring and maintaining the security of your database services is crucial for protecting sensitive data and complying with regulatory standards. Vulnerability assessments play a vital role in achieving this by proactively identifying and mitigating potential risks.
 
-## Response
+## How to Fix
 
 Terraform Resource: azurerm_synapse_sql_pool Arguments: azurerm_synapse_sql_pool_security_alert_policy, recurring_scans.*.enabled Ensure that all azurerm_synapse_sql_pool resources have an associated azurerm_synapse_sql_pool_security_alert_policy block with recurring security scans (recurring_scans.property) enabled. In this example, an azurerm_synapse_sql_pool_vulnerability_assessment resource is configured to enable automatic vulnerability scanning for your Synapse SQL Pool. This ensures your pool is regularly checked for potential security weaknesses. resource "azurerm_synapse_sql_pool_vulnerability_assessment" "example" { + sql_pool_security_alert_policy_id = azurerm_synapse_sql_pool_security_alert_policy.example.id ... recurring_scans { + enabled = true ... } }

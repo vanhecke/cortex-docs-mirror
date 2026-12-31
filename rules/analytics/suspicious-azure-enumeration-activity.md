@@ -1,20 +1,23 @@
 # Suspicious Azure enumeration activity
-
-ID: analytics/suspicious-azure-enumeration-activity
-Severity: Medium
-Type: analytics
-MITRE: Cloud Service Discovery (T1526)
-Tactics: Discovery (TA0007)
-Data sources: Azure Audit Log, Microsoft Graph Logs
-Modules: Cloud
+Sev: Medium
+Tactic: Discovery (TA0007)
+Tech: Cloud Service Discovery (T1526)
+ReqData: Azure Audit Log; Microsoft Graph Logs
+DetMods: Cloud
 Tags: Microsoft Graph Activity Logs
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-azure-enumeration-activity
+
+## Description
 
 An Azure identity performed resource enumeration across multiple services using Microsoft Graph.
 
-## Goal
+## Attacker's goals
 
 Map the Azure tenant and detect potential resources to abuse.
 
-## Response
+## Investigative actions
 
 Check the identity's role designation in the organization. Identify which resources were discovered. Investigate if the discovered resources were used to extract sensitive information or perform other attacks in the cloud environment.

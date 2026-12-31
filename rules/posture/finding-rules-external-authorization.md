@@ -1,12 +1,19 @@
 # External Authorization
-
-ID: posture/finding-rules-external-authorization
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MULESOFT_ORGANIZATION
+FID: 160002752
+FType: External Authorization is not required
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/external-authorization
 
-All calls to the API must include a client ID and client secret for an application that is registered to use the API. This policy will require updates to the RAML/OAS definition in order to function. You can obtain the RAML/OAS snippet. Recommended Value: Should be equal to [ Applied to all Environments ]
+## Description
 
-## Response
+[shared B0260]
+
+## Remediation
 
 Remediation Instructions: Sign in to Anypoint Platform using an account that has the Organization Administrator permission. In the navigation bar or the main Anypoint Platform page, click API Manager. In API Manager, select Automated Policies from the left navigation menu. Click Apply new automated policy. Select the External Authorization policy that you want to configure as a provided policy. You can configure any included policies as an automated policy. Click Apply.

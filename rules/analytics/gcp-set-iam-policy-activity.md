@@ -1,19 +1,22 @@
 # GCP set IAM policy activity
+Sev: Informational
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Account Manipulation (T1098); Account Manipulation: Additional Cloud Roles (T1098.003)
+ReqData: Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/gcp-set-iam-policy-activity
 
-ID: analytics/gcp-set-iam-policy-activity
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation (T1098), Account Manipulation: Additional Cloud Roles (T1098.003)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: Gcp Audit Log
-Modules: Cloud
+## Description
 
 A cloud identity had modified a resource policy bindings.
 
-## Goal
+## Attacker's goals
 
 Maintain persistent access or escalate privileges within cloud environment.
 
-## Response
+## Investigative actions
 
 Verify which permissions were granted to the identity.

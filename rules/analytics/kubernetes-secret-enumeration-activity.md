@@ -1,43 +1,38 @@
 # Kubernetes secret enumeration activity
-
-ID: analytics/kubernetes-secret-enumeration-activity
-Severity: Informational
-Type: analytics_bioc
-MITRE: Unsecured Credentials: Container API (T1552.007)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Credential Access (TA0006)
+Tech: Unsecured Credentials: Container API (T1552.007)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Kubernetes Credentials Theft Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/kubernetes-secret-enumeration-activity
+
+## Description
 
 Kubectl secret enumeration command was executed.
 
-## Goal
+## Attacker's goals
 
 Attackers may gather sensitive information within a container environment.
 
-## Response
+## Investigative actions
 
 Check whether the executing process is performed by authorized identity and if this was a desired behavior as part of its normal execution flow.
 
-## Variation 1: Kubernetes secret describe activity from a Kubernetes Pod
+## Variations (fields that differ from the rule above)
 
-Name: Kubernetes secret describe activity from a Kubernetes Pod
-Severity: Medium
+### Kubernetes secret describe activity from a Kubernetes Pod
+Sev: Medium
 
-## Variation 2: Kubernetes secret value extraction activity from a Kubernetes pod
+### Kubernetes secret value extraction activity from a Kubernetes pod
+Sev: Medium
 
-Name: Kubernetes secret value extraction activity from a Kubernetes pod
-Severity: Medium
+### Kubernetes secret enumeration activity from a Kubernetes Pod
+Sev: Medium
 
-## Variation 3: Kubernetes secret enumeration activity from a Kubernetes Pod
+### Kubernetes secret enumeration activity from a host
+Sev: Low
 
-Name: Kubernetes secret enumeration activity from a Kubernetes Pod
-Severity: Medium
-
-## Variation 4: Kubernetes secret enumeration activity from a host
-
-Name: Kubernetes secret enumeration activity from a host
-Severity: Low
-
-## Variation 5: Kubernetes secret value extraction activity
-
-Name: Kubernetes secret value extraction activity
+### Kubernetes secret value extraction activity

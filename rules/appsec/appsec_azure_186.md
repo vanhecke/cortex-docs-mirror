@@ -1,11 +1,17 @@
 # App Configuration Encryption Block Not Set misconfiguration detected in code
+RuleID: APPSEC_AZURE_186
+Sev: MEDIUM
+Cat: Storage
+Subcat: Encryption
+FW: Terraform, Terraform Plan
+Prov: AZURE
+Tags: cortex-cloud; appsec
+src: iac-security/storage/appsec-azure-186
 
-ID: appsec/appsec_azure_186
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 Encryption is a key aspect of ensuring data confidentiality and integrity. Azure App Configuration supports encryption of the configuration data at rest, which helps safeguard sensitive application data against unauthorized access. This rule ensures that an encryption block is defined with a Key Vault key identifier in Azure App Configuration resources. This promotes the practice of encrypting sensitive application configuration data.
 
-## Response
+## How to Fix
 
 Resource: azurerm_app_configuration Arguments: encryption.key_vault_key_identifier resource "azurerm_app_configuration" "example" { name = "example-app-configuration" location = azurerm_resource_group.example.location resource_group_name = azurerm_resource_group.example.name # ... other configurations ... + encryption { + key_vault_key_identifier = "key-vault-key-id" // Ensure encryption block with key vault key identifier is set + } }

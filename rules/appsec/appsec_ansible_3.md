@@ -1,11 +1,17 @@
 # SSL certificate validation disabled with Ansible Yum misconfiguration detected in code
+RuleID: APPSEC_ANSIBLE_3
+Sev: MEDIUM
+Cat: Public Exposure
+Subcat: Encryption And Protocols
+FW: Ansible
+Prov: OTHER
+Tags: cortex-cloud; appsec
+src: iac-security/compute/appsec-ansible-3
 
-ID: appsec/appsec_ansible_3
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule detects whether Ansible yum tasks enforce SSL certificate validation to confirm the authenticity of the SSL certificates being used during package installation and updates. Disabling certificate validation with Ansible yum can lead to serious security risks, such as exposure to man-in-the-middle attacks.
 
-## Response
+## How to Fix
 
 Module: ansible.builtin.yum or yum Attribute: validate_certs To mitigate this risk, ensure the validate_certs attribute in your yum tasks remains enabled (set to 'true'). Enabling validate_certs is crucial for verifying SSL certificates, thereby enhancing the security of your system during package installations or updates. Secure Code Example: In this example, by setting validate_certs to true, SSL certificates are validated, and the security of yum transactions is ensured. - name: Example hosts: all gather_facts: False tasks: - name: Example ansible.builtin.yum: name: nginx state: latest - validate_certs: false + validate_certs: true

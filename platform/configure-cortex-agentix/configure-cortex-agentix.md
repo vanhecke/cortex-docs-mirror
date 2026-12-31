@@ -1,0 +1,26 @@
+# Configure Cortex AgentiX
+> Configure Cortex AgentiX content, agents, users, integrations, automations, data, dashboards, and reporting.
+Applies to: AGENTIX
+src: cortex-agentix/configure-cortex-agentix/configure-cortex-agentix
+
+The following table describes how to configure the Cortex AgentiX tenant.
+
+| Section | Details | See More |
+|---|---|---|
+| Configure content | Use the Data Onboarder wizard to install integration instances, playbooks, and dashboards.
+In addition, use the Marketplace to manage content packs and set up notifications.
+Configure integrations, including fetching issues, managing credentials, troubleshooting, and more.
+| See topic |
+| Agent Configuration | Create and edit agents and actions in the Agents Hub. | [See topic](../configure-cortex-xsiam/configure-the-cortex-agentic-assistant-1/agents-hub.md) |
+| MCP Server | Set up the Cortex MCP Server to leverage Cortex's powerful features directly into your Large Language Model (LLM) apps. | See topic |
+| Uses and roles | Configure and manage users, roles, and user groups. Assign roles and set up authentication for users. | [See topic](users-and-roles-management.md) |
+| Engines | If you have not done so already, you can configure and manage engines, such as using an engine as a web proxy and for load balancing. | [See topic](../configure-cortex-xsiam/engines.md) |
+| Cases and Issues configuration | Learn how to customize cases and issues, domains, and create correlation rules | [See topic](cases-and-issues-configuration.md) |
+| Automations | Learn how to customize and create playbooks and scripts, including creating tasks, sub-playbooks, and polling. | [See topic](automations.md) |
+| Jobs | Run playbooks based on certain events or on a specific time and date. | [See topic](../configure-cortex-xsiam/automations/jobs.md) |
+| Lists | Create lists and add them to playbooks, scripts, and automation exclusion policies. | [See topic](../configure-cortex-xsiam/automations/lists.md) |
+| Cortex AgentiX XQL | Cortex AgentiX allows you to form complex queries against data stored in the tenant. | [See topic](../reference-and-developer-docs/cortex-agentix-xql.md) |
+| Data management | Learn how to create data model rules and manage datasets. | [See topic](data-management.md) |
+| Dashboards and reports | View, edit, and create dashboards and reports, including widgets. View Command Center and predefined dashboards. | [See topic](../detect-investigate-and-respond-to-threats/monitor-dashboards-and-reports.md) |
+
+After you have configured Cortex AgentiX, analysts can start investigating issues and indicators.

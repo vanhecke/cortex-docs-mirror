@@ -1,36 +1,41 @@
 # Regsvr32 may have run uncommon or untrusted code
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: System Binary Proxy Execution: Regsvr32 (T1218.010)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/regsvr32-may-have-run-uncommon-or-untrusted-code
 
-ID: analytics/regsvr32-may-have-run-uncommon-or-untrusted-code
-Severity: Informational
-Type: analytics_bioc
-MITRE: System Binary Proxy Execution: Regsvr32 (T1218.010)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+## Description
 
 Regsvr32 may be used to run arbitrary code by passing it's path as a parameter.
 
-## Goal
+## Attacker's goals
 
 Proxy execution of arbitrary code or remote scriptlets via a Microsoft-signed binary.
 
-## Response
+## Investigative actions
 
 Inspect the URL/scriptlet referenced by the '/i' parameter. Verify whether scrobj.dll (COM scriptlet) was loaded.* Check if the remote location is known to be malicious.* Investigate the process execution chain leading to this event.* Investigate all actions triggered by Regsvr32.
 
-## Variation 1: Regsvr32 may have run code from an uncommon remote location
+## Variations (fields that differ from the rule above)
 
-Name: Regsvr32 may have run code from an uncommon remote location
-Severity: High
-Description: Regsvr32 may be used to run arbitrary code by passing it's path as a parameter. The code may also be hosted on an uncommon remote location.
+### Regsvr32 may have run code from an uncommon remote location
+Sev: High
 
-## Variation 2: Regsvr32 may have loaded a scriptlet from an uncommon location
+**Description:**
+Regsvr32 may be used to run arbitrary code by passing it's path as a parameter. The code may also be hosted on an uncommon remote location.
 
-Name: Regsvr32 may have loaded a scriptlet from an uncommon location
-Severity: Medium
-Description: Regsvr32 may be used to run arbitrary code by passing it's path as a parameter. The code is a scriptlet loaded from an uncommon location.
+### Regsvr32 may have loaded a scriptlet from an uncommon location
+Sev: Medium
 
-## Variation 3: Regsvr32 may have run code from an uncommon local path
+**Description:**
+Regsvr32 may be used to run arbitrary code by passing it's path as a parameter. The code is a scriptlet loaded from an uncommon location.
 
-Name: Regsvr32 may have run code from an uncommon local path
-Severity: Low
-Description: Regsvr32 may be used to run arbitrary code by passing it's path as a parameter. The code may also be loaded from a rare path.
+### Regsvr32 may have run code from an uncommon local path
+Sev: Low
+
+**Description:**
+Regsvr32 may be used to run arbitrary code by passing it's path as a parameter. The code may also be loaded from a rare path.

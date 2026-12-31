@@ -1,24 +1,27 @@
 # First SaaS authentication from ASN for user
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts: Cloud Accounts (T1078.004)
+ReqData: OpenAI Audit; Salesforce; Slack Audit Log
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/first-saas-authentication-from-asn-for-user
 
-ID: analytics/first-saas-authentication-from-asn-for-user
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Cloud Accounts (T1078.004)
-Tactics: Initial Access (TA0001)
-Data sources: OpenAI Audit, Salesforce, Slack Audit Log
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 A user successfully authenticated via a SaaS application with a new ASN.
 
-## Goal
+## Attacker's goals
 
-Use an account that was possibly compromised to gain access to the network.
+[shared B0249]
 
-## Response
+## Investigative actions
 
 Confirm that the activity is benign (e.g. the user has switched locations and providers). Verify if the ASN is an approved ASN to authenticate from. Follow further actions done by the user.
 
-## Variation 1: First SaaS authentication from ASN for user via a suspicious IP
+## Variations (fields that differ from the rule above)
 
-Name: First SaaS authentication from ASN for user via a suspicious IP
-Severity: Low
+### First SaaS authentication from ASN for user via a suspicious IP
+Sev: Low

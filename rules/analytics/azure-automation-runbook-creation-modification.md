@@ -1,19 +1,22 @@
 # Azure Automation Runbook Creation/Modification
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Valid Accounts (T1078)
+ReqData: Azure Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/azure-automation-runbook-creation-modification
 
-ID: analytics/azure-automation-runbook-creation-modification
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078)
-Tactics: Persistence (TA0003)
-Data sources: Azure Audit Log
-Modules: Cloud
+## Description
 
 An Azure Automation Runbook was being modified or created.
 
-## Goal
+## Attacker's goals
 
 Persistence using a valid account.
 
-## Response
+## Investigative actions
 
 Check the identity and its actions after the modify/create action.

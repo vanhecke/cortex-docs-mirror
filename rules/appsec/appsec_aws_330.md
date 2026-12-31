@@ -1,11 +1,17 @@
 # User identity should be enforced by EFS access points misconfiguration detected in code
+RuleID: APPSEC_AWS_330
+Sev: MEDIUM
+Cat: Storage
+Subcat: Permissions
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/storage/appsec-aws-330
 
-ID: appsec/appsec_aws_330
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule is designed to ensure that access points for the Elastic File System (EFS) on AWS enforce a specific user identity. If EFS access points do not enforce user identity, it allows for the possibility that unauthorized individuals could gain access to sensitive data. This poses a significant security risk, especially for businesses dealing with confidential or personal information. Therefore, it is essential to implement measures for user identity enforcement to protect data and maintain secure EFS access points.
 
-## Response
+## How to Fix
 
 Resource: aws_efs_access_point Arguments: posix_user.gid To fix this issue, you need to enforce a user identity in your EFS access points using the posix_user block within the access_point configuration settings. Define the user's ID, group ID, and the secondary group ID as shown in the following script: resource "aws_efs_access_point" "test" { filesystem_id = aws_efs_file_system.test.id posix_user { uid = 1000 + gid = 1000 } }

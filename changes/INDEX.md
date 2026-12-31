@@ -1,0 +1,329 @@
+# Documentation changes, newest first
+
+One line per day and source: date source | headline | file
+
+- 2026-12-29 analytics | No detector changed; a second quiet day after the 27 December batch | 2026-12-29-analytics.md
+- 2026-12-29 appsec | No AppSec rule changed; a second consecutive quiet day | 2026-12-29-appsec.md
+- 2026-12-29 biocs | First BIOC export: 360 Palo Alto Networks behavioral rules, all enabled | 2026-12-29-biocs.md
+- 2026-12-29 content | IBM Storage Scale adds commands; a next_link fix ripples through ApiModules and the Microsoft packs | 2026-12-29-content.md
+- 2026-12-29 docs | Outpost CSP permissions split into per-module and per-policy pages across five books | 2026-12-29-docs.md
+- 2026-12-29 posture | A second quiet day — the export ran and the 4,552-rule corpus was unchanged | 2026-12-29-posture.md
+- 2026-12-28 analytics | No detector changed; a quiet day after the 27 December SaaS batch | 2026-12-28-analytics.md
+- 2026-12-28 appsec | No AppSec rule changed; a quiet first day after the baseline export | 2026-12-28-appsec.md
+- 2026-12-28 content | A Docker auto-update sweeps 186 packs; Health Check gains 1,250 lines and ThreatZone moves to the 3.10 API | 2026-12-28-content.md
+- 2026-12-28 docs | XDR and XSIAM RBAC reference becomes a permissions hub; content 2550 respun as 2550-44858 | 2026-12-28-docs.md
+- 2026-12-28 posture | No posture rule changes — the export ran and the 4,552-rule corpus was unchanged | 2026-12-28-posture.md
+- 2026-12-27 analytics | 53 new SaaS detectors for Slack, Salesforce and SaaS sign-in; a new Non-Human Identity Analytics tag on 71 rules | 2026-12-27-analytics.md
+- 2026-12-27 appsec | First AppSec rule export: 1,828 rules across IaC, secrets and CI/CD security | 2026-12-27-appsec.md
+- 2026-12-27 content | Prisma AIRS gains AI Gateway support and playbooks; InternetData lands as a new pack; four Azure packs deprecated | 2026-12-27-content.md
+- 2026-12-27 docs | Agent guide moves to 9.4 with three agent types; 13 more books join the mirror | 2026-12-27-docs.md
+- 2026-12-27 posture | First posture export: 4,552 rules imported across SSPM, CSPM, ITDR, CIEM, DSPM and AISPM | 2026-12-27-posture.md
+- 2026-12-26 analytics | No detector changed; a twelfth quiet day after the 14 December batch | 2026-12-26-analytics.md
+- 2026-12-26 content | Two quiet days running — no content packs changed | 2026-12-26-content.md
+- 2026-12-26 docs | No documentation changes — the export ran and the portal held at 2,949 pages | 2026-12-26-docs.md
+- 2026-12-25 analytics | No detector changed; an eleventh quiet day after the 14 December batch | 2026-12-25-analytics.md
+- 2026-12-25 content | A quiet day — no content packs changed | 2026-12-25-content.md
+- 2026-12-25 docs | No documentation changes — the export ran and the portal held at 2,949 pages | 2026-12-25-docs.md
+- 2026-12-24 analytics | No detector changed; a tenth quiet day after the 14 December batch | 2026-12-24-analytics.md
+- 2026-12-24 content | Half the day is one Docker image bump across 21 packs; FortiGate XDM mappings reworked | 2026-12-24-content.md
+- 2026-12-24 docs | FedRAMP docs drop the bullet barring multi-tenant and MSSP environments | 2026-12-24-docs.md
+- 2026-12-23 analytics | No detector changed; a ninth quiet day after the 14 December batch | 2026-12-23-analytics.md
+- 2026-12-23 content | GitGuardian SaaS gains an event collector; Microsoft unmasks the Client/Application ID across 14 packs | 2026-12-23-content.md
+- 2026-12-23 docs | Identity Posture added to a dozen SaaS connectors; Azure Base permissions become conditional | 2026-12-23-docs.md
+- 2026-12-22 analytics | No detector changed; an eighth quiet day after the 14 December batch | 2026-12-22-analytics.md
+- 2026-12-22 content | A Tessian event collector and a Discern Security MCP pack arrive; Single Connect is rebranded Kron PAM | 2026-12-22-content.md
+- 2026-12-22 docs | Connector licensing rewritten across 40 SaaS pages; XDR agent 9.4.0.503 hotfix for AD-SPM | 2026-12-22-docs.md
+- 2026-12-21 analytics | No detector changed; a seventh quiet day after the 14 December batch | 2026-12-21-analytics.md
+- 2026-12-21 content | AWS WAF gains 19 commands at +4,059 lines; a DarkEye pack is added and Brandefense moves to IOC Lookup API v2 | 2026-12-21-content.md
+- 2026-12-21 docs | Cloud provider permissions split per capability; agent uninstall password capped at 32 characters | 2026-12-21-docs.md
+- 2026-12-20 analytics | No detector changed; a sixth quiet day after the 14 December batch | 2026-12-20-analytics.md
+- 2026-12-20 content | A new Next-Gen Trust Security pack lands at +4,139 lines; Anthropic Claude drops retired models | 2026-12-20-content.md
+- 2026-12-20 docs | Cortex AES activation adds pairing with an existing Cortex XSIAM tenant; Okta connector moves to okta_sso_raw | 2026-12-20-docs.md
+- 2026-12-19 analytics | No detector changed; a fifth quiet day after the 14 December batch | 2026-12-19-analytics.md
+- 2026-12-19 content | A second quiet day — no content packs changed | 2026-12-19-content.md
+- 2026-12-19 docs | No documentation changes — the export ran and the portal held at 2,838 pages | 2026-12-19-docs.md
+- 2026-12-18 analytics | No detector changed; a fourth quiet day after the 14 December batch | 2026-12-18-analytics.md
+- 2026-12-18 content | A quiet day — no content packs changed | 2026-12-18-content.md
+- 2026-12-18 docs | Quiet day: Microsoft Copilot Studio onboarding reworded, losing its all-or-nothing caveat | 2026-12-18-docs.md
+- 2026-12-17 analytics | No detector changed; a third quiet day after the 14 December batch | 2026-12-17-analytics.md
+- 2026-12-17 content | OpenAI splits into a shared API module and a new OpenAIStandardConnector pack; Proofpoint CTR adds commands | 2026-12-17-content.md
+- 2026-12-17 docs | Microsoft Security's DLP capability renamed to DLP Orchestration; custom-integration upload guide rewritten | 2026-12-17-docs.md
+- 2026-12-16 analytics | No detector changed; a second quiet day after the 14 December batch | 2026-12-16-analytics.md
+- 2026-12-16 content | Hydden Control arrives as a new pack; Axonius drops to REST API v2 only | 2026-12-16-content.md
+- 2026-12-16 docs | Quiet day: one reworded sentence on the Cortex Assistant layout page | 2026-12-16-docs.md
+- 2026-12-15 analytics | No detector changed; the day after the 14 December batch is quiet again | 2026-12-15-analytics.md
+- 2026-12-15 content | Three new packs — Group-IB ASM, Contrast Security and Broker API Management; Wiz v2.1.1 reworks resolution notes | 2026-12-15-content.md
+- 2026-12-15 docs | New cidr_contains_cidr XQL operator; GCP Pub/Sub ingestion rewritten and its normalized-log dataset corrected | 2026-12-15-docs.md
+- 2026-12-14 analytics | 23 new detectors, 3 withdrawn: email authentication, ESXi and NGFW coverage all reworked | 2026-12-14-analytics.md
+- 2026-12-14 content | Stairwell pack v2.0.0 deprecates Inception; Certificate Manager SaaS and Docker AI Governance packs added | 2026-12-14-content.md
+- 2026-12-14 docs | Cortex mobile agents now FedRAMP Moderate; CEF/LEEF log formats moved out of tables into code blocks | 2026-12-14-docs.md
+- 2026-12-13 analytics | No detector changed; three weeks now since the 22 November batch | 2026-12-13-analytics.md
+- 2026-12-13 content | New Akamai Event Viewer event collector; Trend Micro Vision One recovers from a 100k-record query cap | 2026-12-13-content.md
+- 2026-12-13 docs | Serverless scanning adds ARM64; data-classification topics no longer auto-map to a profile; 98 kernels added | 2026-12-13-docs.md
+- 2026-12-12 analytics | No detector changed; a fourth consecutive export after the 4–8 December gap | 2026-12-12-analytics.md
+- 2026-12-12 content | A quiet day — no content packs changed | 2026-12-12-content.md
+- 2026-12-12 docs | Kubernetes 1.37 added to agent compatibility; Salesforce batch dataset name corrected; SentinelOne S3 setup rewritten | 2026-12-12-docs.md
+- 2026-12-11 analytics | No detector changed; a third consecutive export after the 4–8 December gap | 2026-12-11-analytics.md
+- 2026-12-11 content | Google Threat Intelligence release 4.0.0 lands at +18,271 lines; Cyberint adds three alert fields | 2026-12-11-content.md
+- 2026-12-11 docs | Xpanse scanning page splits out 28 Web Crawler IPs; the rest of the day is image-URL churn | 2026-12-11-docs.md
+- 2026-12-10 analytics | No detector changed; a second consecutive export after the 4–8 December gap | 2026-12-10-analytics.md
+- 2026-12-10 content | Gmail can skip unparsable emails on fetch; HashiCorp Vault adds SSH key-based auth | 2026-12-10-content.md
+- 2026-12-10 docs | Agentic Endpoint Security gets its own section; Network Scanner now needs the Exposure Management add-on | 2026-12-10-docs.md
+- 2026-12-09 analytics | Twelfth quiet day since the 22 November batch, and the first export since 3 December | 2026-12-09-analytics.md
+- 2026-12-09 content | Kaspersky TIP and endoflife.ai arrive as new packs; auth hardening across three others | 2026-12-09-content.md
+- 2026-12-09 docs | Query Builder is renamed XQL Search across 89 pages; ITDR gains a per-licence capability matrix | 2026-12-09-docs.md
+- 2026-12-03 analytics | A tenth quiet day since the 22 November batch: no rule moved, count still 1,363 | 2026-12-03-analytics.md
+- 2026-12-03 content | FTP command rework; Defender for Cloud makes the client secret optional for certificate auth | 2026-12-03-content.md
+- 2026-12-03 docs | Office 365 ingestion split into four pages; aarch64 Cloud Optimized agents now need kernel 6.4 | 2026-12-03-docs.md
+- 2026-12-02 analytics | A ninth quiet day since the 22 November batch: no rule moved, count still 1,363 | 2026-12-02-analytics.md
+- 2026-12-02 content | OpenCTI 3.0.0 adds reputation and creation commands; PowerDNS and O365 Message Trace hidden in Marketplace | 2026-12-02-content.md
+- 2026-12-02 docs | Security controls split into nine pages; Copilot Studio onboarding loses its Salesforce copy-paste | 2026-12-02-docs.md
+- 2026-11-30 analytics | An eighth quiet day since the 22 November batch: no rule moved, count still 1,363 | 2026-11-30-analytics.md
+- 2026-11-30 content | New Zero Networks Segment Assets integration and a PowerDNS modeling rule; FortiManager gains Workspace Mode | 2026-11-30-content.md
+- 2026-11-30 docs | Office 365 collector now warns of Graph API throttling and points Entra ID sign-ins at Azure Event Hub | 2026-11-30-docs.md
+- 2026-11-29 analytics | A seventh quiet day since the 22 November batch: no rule moved, count still 1,363 | 2026-11-29-analytics.md
+- 2026-11-29 content | New O365 Message Trace modeling rule; NVIDIA OpenShell hidden from the Marketplace | 2026-11-29-content.md
+- 2026-11-29 docs | Query Builder moves to Query Templates with Legacy mode behind an ellipsis; Endpoint DLP docs restructured | 2026-11-29-docs.md
+- 2026-11-28 analytics | A sixth quiet day since the 22 November batch: no rule moved, count still 1,363 | 2026-11-28-analytics.md
+- 2026-11-28 content | Docker image bumps only: two auto-update commits move 121 packs | 2026-11-28-content.md
+- 2026-11-28 docs | Autonomous playbooks can now be self-enabled; eight wrong Legacy Query Builder links fixed | 2026-11-28-docs.md
+- 2026-11-27 analytics | A fifth quiet day since the 22 November batch: no rule moved, count still 1,363 | 2026-11-27-analytics.md
+- 2026-11-27 content | Docker image bumps only: a single auto-update commit moves 33 packs | 2026-11-27-content.md
+- 2026-11-27 docs | Azure Event Hub docs rename "Entra ID Activity logs" to "Entra ID Audit logs" | 2026-11-27-docs.md
+- 2026-11-26 analytics | A fourth quiet day since the 22 November batch: no rule moved, count still 1,363 | 2026-11-26-analytics.md
+- 2026-11-26 content | A JSONFeedApiModule fix stops the service field growing on duplicate indicators; BitSight 1.4.1 | 2026-11-26-content.md
+- 2026-11-26 docs | XQL quoting docs corrected: triple double quotes never enabled regex matching | 2026-11-26-docs.md
+- 2026-11-25 analytics | A third quiet day after the 22 November batch: no rule moved, count still 1,363 | 2026-11-25-analytics.md
+- 2026-11-25 content | Core playbooks migrate to Cortex built-in commands; GuardiCore v2 retries revoked tokens | 2026-11-25-content.md
+- 2026-11-25 docs | XQL "Available datasets" split into five reference pages; XDR agent 9.1 gains a 23 November deployment | 2026-11-25-docs.md
+- 2026-11-24 analytics | A second quiet day after the 22 November batch: no rule moved, count still 1,363 | 2026-11-24-analytics.md
+- 2026-11-24 content | Event collector reliability day: Recorded Future, Rapid7, PhishER and POP3 all fix missed or duplicated fetches | 2026-11-24-content.md
+- 2026-11-24 docs | JFrog registry URL guidance reversed; the XQL reference gets tagged throughout | 2026-11-24-docs.md
+- 2026-11-23 analytics | The first quiet day after the 22 November batch: no rule moved, count still 1,363 | 2026-11-23-analytics.md
+- 2026-11-23 content | GreyNoise deprecates similarity; Gmail narrows the OAuth scope it requests | 2026-11-23-content.md
+- 2026-11-23 docs | No documentation changes — the export ran and the portal was unchanged | 2026-11-23-docs.md
+- 2026-11-22 analytics | 19 new detectors — eight on the ESXi hypervisor CLI, plus npm supply chain and RMM — and 54 edited | 2026-11-22-analytics.md
+- 2026-11-22 content | Azure Storage File Share arrives; Veeam and NVIDIA OpenShell modeling rules land | 2026-11-22-content.md
+- 2026-11-22 docs | Cross-reference link churn only: nine pages rewrote one link each, no prose changed | 2026-11-22-docs.md
+- 2026-11-21 analytics | A thirteenth quiet day, the last before the 22 November batch | 2026-11-21-analytics.md
+- 2026-11-21 content | A second quiet day — nothing landed in the 21 November window | 2026-11-21-content.md
+- 2026-11-21 docs | A quiet day: no documentation page changed, and the portal held at 2,810 pages | 2026-11-21-docs.md
+- 2026-11-20 analytics | A twelfth quiet day: no rule has moved since 8 November | 2026-11-20-analytics.md
+- 2026-11-20 content | A quiet day — no content packs changed in the 20 November window | 2026-11-20-content.md
+- 2026-11-20 docs | A quiet day: no documentation page changed, and the portal held at 2,810 pages | 2026-11-20-docs.md
+- 2026-11-19 analytics | An eleventh quiet day: no rule has moved since 8 November | 2026-11-19-analytics.md
+- 2026-11-19 content | New Search & Delete Email aggregated command; Jamf integration migrated to the MDM APIs | 2026-11-19-content.md
+- 2026-11-19 docs | Yesterday's move of EOL release notes to GitHub is reverted, and link prefixes normalized | 2026-11-19-docs.md
+- 2026-11-18 analytics | A tenth quiet day: the lull since 8 November reaches double figures | 2026-11-18-analytics.md
+- 2026-11-18 content | NVIDIA OpenShell modeling rule added and reverted the same day; Forcepoint argument validation hardened | 2026-11-18-content.md
+- 2026-11-18 docs | Two book roots renamed to readme, moving all ten Compatibility Matrix pages | 2026-11-18-docs.md
+- 2026-11-17 analytics | A ninth quiet day: the lull after 8 November now runs a week and a half | 2026-11-17-analytics.md
+- 2026-11-17 content | A new NVIDIA OpenShell pack, DataminrPulse 2.1.0, and firewall control commands for SentinelOne | 2026-11-17-content.md
+- 2026-11-17 docs | Agentic Endpoint Security gets its own licence, tenant pairing and run-mode; Federated Search drops its region limits | 2026-11-17-docs.md
+- 2026-11-16 analytics | An eighth quiet day: no detector added, withdrawn or edited, count still 1,344 | 2026-11-16-analytics.md
+- 2026-11-16 content | An Elasticsearch event collector lands and AWS gains an SSM Parameters integration | 2026-11-16-content.md
+- 2026-11-16 docs | Topic tags land on all 2,564 pages; XQL Query best practices becomes a full performance guide | 2026-11-16-docs.md
+- 2026-11-15 analytics | A seventh quiet day: no detector added, withdrawn or edited, count still 1,344 | 2026-11-15-analytics.md
+- 2026-11-15 content | Panorays Axis MCP arrives as a new pack; HashiCorp Terraform gains a modeling rule | 2026-11-15-content.md
+- 2026-11-15 docs | New licence management page, MFA setup for Conditional Access Policies, and v2 XQL story presets | 2026-11-15-docs.md
+- 2026-11-14 analytics | Sixth straight quiet day: no rule has moved since the 8 November SSO edits | 2026-11-14-analytics.md
+- 2026-11-14 content | A quiet day: no packs moved in the content repository | 2026-11-14-content.md
+- 2026-11-14 docs | CSP onboarding reworked: Environment Scanning toggle, a licence prerequisite, and FedRAMP on GCP | 2026-11-14-docs.md
+- 2026-11-13 analytics | A fifth quiet day: no rule moved, detector count still 1,344 | 2026-11-13-analytics.md
+- 2026-11-13 content | A one-pack day: McAfee ESM v2 alarm fetch no longer sticks on the same last run | 2026-11-13-content.md
+- 2026-11-13 docs | XTI indicator rules document recurring retrohunting over the past 30 days | 2026-11-13-docs.md
+- 2026-11-12 analytics | A fourth quiet day: no rule moved, detector count still 1,344 | 2026-11-12-analytics.md
+- 2026-11-12 content | ThreatMon Incident Management reaches 2.0.0; Varonis gains Cortex Cloud licences | 2026-11-12-content.md
+- 2026-11-12 docs | Compliance scoring drops "Not Assessed"; Azure onboarding no longer asks for resource group write | 2026-11-12-docs.md
+- 2026-11-11 analytics | A third quiet day: no rule moved, detector count still 1,344 | 2026-11-11-analytics.md
+- 2026-11-11 content | Censys 3.2.4, BMC packs gain cloud licences, and enrichment scripts now skip XDR tenants | 2026-11-11-content.md
+- 2026-11-10 analytics | A second quiet day: no rule moved, detector count still 1,344 | 2026-11-10-analytics.md
+- 2026-11-10 content | Cognyte Luminar V3 feeds added, Azure SQL Management commands migrated, GitHub Maltrail Feed deprecated | 2026-11-10-content.md
+- 2026-11-09 analytics | No rule moved the day after the 8 November SSO batch; count holds at 1,344 | 2026-11-09-analytics.md
+- 2026-11-09 content | Core migrates two scripts to Cortex built-in commands; 27 packs move only for docker image bumps | 2026-11-09-content.md
+- 2026-11-09 docs | Cortex XDR agent 9.4 enters every support matrix and 9.0 drops out | 2026-11-09-docs.md
+- 2026-11-08 analytics | Six SSO rules gain a suspicious-IP variation; a Kubernetes host-write detector added, Delayed Deletion withdrawn | 2026-11-08-analytics.md
+- 2026-11-08 content | A single pack moved: one AUD isolation change to CommonScripts | 2026-11-08-content.md
+- 2026-11-08 docs | Azure onboarding gains a Key Vault discovery role; outposts no longer start in Pending | 2026-11-08-docs.md
+- 2026-11-07 analytics | A tenth quiet day: no rule moved, detector count still 1,344 | 2026-11-07-analytics.md
+- 2026-11-07 content | A quiet day: no content pack changed | 2026-11-07-content.md
+- 2026-11-07 docs | Endpoint DLP docs restructured around a file share channel; Cloud AI Security discovers MCP servers | 2026-11-07-docs.md
+- 2026-11-06 analytics | A ninth quiet day: no rule moved, detector count still 1,344 | 2026-11-06-analytics.md
+- 2026-11-06 content | A single-pack day: Darktrace is the only content pack that moved | 2026-11-06-content.md
+- 2026-11-06 docs | Smartsheet connector added; Apollo.io gains setup steps; XDR-as-a-control section rewritten | 2026-11-06-docs.md
+- 2026-11-05 analytics | An eighth quiet day: no rule moved, detector count still 1,344 | 2026-11-05-analytics.md
+- 2026-11-05 content | Two new KELA packs and a CertificateManagerSaaS API module; 8,430 insertions on an almost purely additive day | 2026-11-05-content.md
+- 2026-11-05 docs | New Cloud Optimized Linux agent type and VMware Tanzu Application Service support | 2026-11-05-docs.md
+- 2026-11-04 analytics | A seventh quiet day: no rule moved, detector count still 1,344 | 2026-11-04-analytics.md
+- 2026-11-04 content | Cortex XDR integration support lands on Platform XSIAM; Generic API Event Collector pagination crash fixed | 2026-11-04-content.md
+- 2026-11-04 docs | IBM Cloud onboarding arrives, custom outposts replace BYOA, and XQL best practices becomes a tuning guide | 2026-11-04-docs.md
+- 2026-11-03 docs | Agentless disk scanning and FIM documented, plus AI Hub data residency and on-write data modeling | 2026-11-03-docs.md
+- 2026-11-02 content | Azure deprecates azure-rg-list-operations; Wiz notes move to the Comments API; Armis throughput | 2026-11-02-content.md
+- 2026-11-02 docs | A quiet day: no documentation page changed, and the portal held at 2,701 pages | 2026-11-02-docs.md
+- 2026-11-01 analytics | A sixth quiet day: no rule moved, detector count still 1,344 | 2026-11-01-analytics.md
+- 2026-11-01 content | BitSight event collector and Tenable.io OOM fixes; ExportToXLSX handles falsy values | 2026-11-01-content.md
+- 2026-11-01 docs | XDR agent 9.4 and a PHP2Shell hotfix; XSIAM datasets move to per-object sharing; new Data Pipelines add-on | 2026-11-01-docs.md
+- 2026-10-31 analytics | A fifth quiet day: no rule moved, detector count still 1,344 | 2026-10-31-analytics.md
+- 2026-10-31 content | A quiet day — no content packs changed in the 31 October window | 2026-10-31-content.md
+- 2026-10-31 docs | A quiet day: no documentation page changed, and the portal held at 2,696 pages | 2026-10-31-docs.md
+- 2026-10-30 analytics | A fourth quiet day: no rule moved, detector count still 1,344 | 2026-10-30-analytics.md
+- 2026-10-30 content | A new pack and nothing else: XSOARIncidentExporter arrives as a push integration | 2026-10-30-content.md
+- 2026-10-30 docs | XTI adds third-party intel feeds and retrohunting; 15 new SaaS connectors; SaaS AI Agent Security exits Beta | 2026-10-30-docs.md
+- 2026-10-29 analytics | A third quiet day: no rule moved, detector count still 1,344 | 2026-10-29-analytics.md
+- 2026-10-29 content | Microsoft Graph Security gains mirroring; SailPoint IdentityNow pagination loop fixed | 2026-10-29-content.md
+- 2026-10-29 docs | Celonis connector switches to OAuth; Grammarly connector and an endpoint protection modules page added | 2026-10-29-docs.md
+- 2026-10-26 analytics | A second quiet day: no rule moved, detector count still 1,344 | 2026-10-26-analytics.md
+- 2026-10-26 content | MCPApiModule aligned with the MCP 2026-07-28 spec; Zendesk gains ticket attachments | 2026-10-26-content.md
+- 2026-10-26 docs | 50 SaaS onboarding pages removed in favour of the connector reference; Microsoft Purview DLP page added | 2026-10-26-docs.md
+- 2026-10-25 analytics | Quiet day: no rule changed, and the detector count holds at 1,344 | 2026-10-25-analytics.md
+- 2026-10-25 content | Lumu SecOps rebuilt on a new API; Active Directory Query escapes LDAP special characters | 2026-10-25-content.md
+- 2026-10-25 docs | Comprehensive CSP onboarding now requires a cloud add-on; Windows Server 2012 dropped from XDR Collector | 2026-10-25-docs.md
+- 2026-10-24 analytics | Six new detectors: three docker.sock container rules and two Okta rules; Docker state manipulation withdrawn | 2026-10-24-analytics.md
+- 2026-10-24 content | ANY.RUN pack gains Cortex XDR playbooks in the mirror's largest single-pack day | 2026-10-24-content.md
+- 2026-10-24 docs | A quiet day: no documentation page changed, and the portal held at 2,715 pages | 2026-10-24-docs.md
+- 2026-10-23 analytics | Quiet day: no rule changed, and the export left no commit for 21-22 October | 2026-10-23-analytics.md
+- 2026-10-23 content | Genesys Cloud is the day's only pack: a seven-line modeling modification | 2026-10-23-content.md
+- 2026-10-23 docs | Issue exceptions and exclusions merge onto one page with a full RBAC matrix; allocation restated in GB/day | 2026-10-23-docs.md
+- 2026-10-20 analytics | Quiet day: no rule changed, and the reference holds at 1,339 detectors | 2026-10-20-analytics.md
+- 2026-10-20 content | Mimecast fetch switches from a cursor to dates; rasterize retry no longer leaks tabs | 2026-10-20-content.md
+- 2026-10-20 docs | Agentic Assistant guidance added across Insights and Tips; the book's links rewritten to relative paths | 2026-10-20-docs.md
+- 2026-10-19 analytics | Quiet day: no rule changed, and the reference holds at 1,339 detectors | 2026-10-19-analytics.md
+- 2026-10-19 content | Azure Log Analytics joins the unified integration; Elastic Defender can isolate endpoints | 2026-10-19-content.md
+- 2026-10-19 docs | setIssue no longer assigns issue owners — use core-update-issue; ten XDR agent tip pages renamed | 2026-10-19-docs.md
+- 2026-10-18 analytics | Quiet day: no rule changed, and the reference holds at 1,339 detectors | 2026-10-18-analytics.md
+- 2026-10-18 content | GroupIB DRP 1.2.0 and Vega 1.0.3 lead a 17,000-line day; the Azure network migration continues | 2026-10-18-content.md
+- 2026-10-18 docs | A new Insights and Tips section adds 49 XSIAM pages; Agentic Playbook Builder named in the playbook docs | 2026-10-18-docs.md
+- 2026-10-17 analytics | Nine detectors added — email resend abuse, Kubernetes credential theft, SSO tunnel operators; PAM goes High | 2026-10-17-analytics.md
+- 2026-10-17 content | A quiet day — no content packs changed in the 17 October window | 2026-10-17-content.md
+- 2026-10-17 docs | Cortex Data Lake connector drops its AgentiX licence line; the engine removal commands are legible again | 2026-10-17-docs.md
+- 2026-10-16 analytics | Quiet after the rewrite: no rule changed, and the reference settles at 1,330 detectors | 2026-10-16-analytics.md
+- 2026-10-16 content | Azure Resource Graph migrated into the unified Azure pack; CommonScripts is the day's largest change | 2026-10-16-content.md
+- 2026-10-16 docs | A quiet day: no documentation page changed, and the portal held at 2,667 pages | 2026-10-16-docs.md
+- 2026-10-15 analytics | 25 detectors added, 6 withdrawn: universal authentication retired, SSO gains Google Workspace | 2026-10-15-analytics.md
+- 2026-10-15 content | Azure pack absorbs IP Group, Storage Container and Compute v2 commands; Armis 1.3.5 | 2026-10-15-content.md
+- 2026-10-15 docs | AWS Workload Federated Identity gets its own setup page; GCP agentless scanning splits out ADSScannedAssetsRole | 2026-10-15-docs.md
+- 2026-10-10 analytics | Quiet again: no analytics rule changed, 1,311 detectors unmoved, and no export for 9 October | 2026-10-10-analytics.md
+- 2026-10-10 content | A quiet day — no content packs changed in the 10 October window | 2026-10-10-content.md
+- 2026-10-10 docs | CSP onboarding is now described as three phases, adding post-deployment tasks | 2026-10-10-docs.md
+- 2026-10-09 content | CrowdStrike Falcon is the day's only pack: Spotlight fetch memory and cursor expiry reworked | 2026-10-09-content.md
+- 2026-10-09 docs | A quiet day: no documentation page changed, and the portal held at 2,667 pages | 2026-10-09-docs.md
+- 2026-10-08 analytics | Ninth quiet day in a row: no analytics rule changed, 1,311 detectors unmoved | 2026-10-08-analytics.md
+- 2026-10-08 content | Azure storage migration is the day's largest change; Cloudflare Zero Trust fetch error 12091 fixed | 2026-10-08-content.md
+- 2026-10-08 docs | Broker VM's AWS IAM policy regains its EC2 resource wildcard; Salesforce adds integration-user requirements | 2026-10-08-docs.md
+- 2026-10-07 analytics | Eighth quiet day in a row: no analytics rule changed, 1,311 detectors unmoved | 2026-10-07-analytics.md
+- 2026-10-07 content | New community IsMalicious pack and Panorays supply-chain ingestion, over a 21-pack uniform bump | 2026-10-07-content.md
+- 2026-10-07 docs | Six SaaS Security connectors get full setup instructions; NIS 2 and CIS Amazon Linux 2023 join the compliance catalog | 2026-10-07-docs.md
+- 2026-10-06 analytics | Seventh quiet day in a row: no analytics rule changed, 1,311 detectors unmoved | 2026-10-06-analytics.md
+- 2026-10-06 content | Okta ingestion replatformed onto a new standard-connector pack; Azure WAF migration | 2026-10-06-content.md
+- 2026-10-06 docs | XDR agent kernel tables add 369 Linux kernel versions, every one requiring content 2450-42344 | 2026-10-06-docs.md
+- 2026-10-05 analytics | Sixth quiet day in a row: no analytics rule changed, 1,311 detectors unmoved | 2026-10-05-analytics.md
+- 2026-10-05 content | A new block-url script and an Azure firewall policy migration, over a wide Docker image bump | 2026-10-05-content.md
+- 2026-10-05 docs | Email remediation rules drop sender IP, SPF, DMARC and reply-to conditions; AppSec Transporter page removed | 2026-10-05-docs.md
+- 2026-10-04 analytics | Fifth quiet day in a row: no analytics rule changed, 1,311 detectors unmoved | 2026-10-04-analytics.md
+- 2026-10-04 content | Unit42 threat intel feed reworked, and a vCenter vcsa-audit SYSCALL parsing fix | 2026-10-04-content.md
+- 2026-10-04 docs | Agentic Playbook Builder documented in private preview; GCP gains an Automation API row, Azure drops a Graph permission | 2026-10-04-docs.md
+- 2026-10-03 analytics | Fourth quiet day in a row: no analytics rule changed, 1,311 detectors unmoved | 2026-10-03-analytics.md
+- 2026-10-03 content | A second quiet day — no content packs changed, upstream head still at 1 October | 2026-10-03-content.md
+- 2026-10-03 docs | Automation rule editing permissions now respect the Endpoints SBAC scoping area only | 2026-10-03-docs.md
+- 2026-10-02 analytics | Third quiet day since the export resumed: no analytics rule changed, 1,311 detectors unmoved | 2026-10-02-analytics.md
+- 2026-10-02 content | A quiet day — no content packs changed, and upstream head unmoved since 1 October | 2026-10-02-content.md
+- 2026-10-02 docs | Six SaaS posture connectors gain full onboarding steps: Okta, PagerDuty, Redis Labs, SAP Ariba, Sentry, Microsoft 365 | 2026-10-02-docs.md
+- 2026-10-01 analytics | Still quiet since the export resumed: no analytics rule changed, 1,311 detectors unmoved | 2026-10-01-analytics.md
+- 2026-10-01 content | A new TypeSafe Jev integration pack, and Censys renamed to "Censys Platform" | 2026-10-01-content.md
+- 2026-10-01 docs | Conditional Access Policy and AD-SPM now require Cortex agent 9.3 or later | 2026-10-01-docs.md
+- 2026-09-30 analytics | Export resumes after a three-week gap; no analytics rule changed since 6 September | 2026-09-30-analytics.md
+- 2026-09-30 content | A quiet day — no content packs changed, and the first content export since 8 September | 2026-09-30-content.md
+- 2026-09-30 docs | SaaS connector pages gain real onboarding steps; cloud permission references move; network mapping documented | 2026-09-30-docs.md
+- 2026-09-08 analytics | A second still day: no analytics rule changed, and the reference holds at 1,311 detectors | 2026-09-08-analytics.md
+- 2026-09-08 content | ModelingRules reverted across 88 packs, undoing yesterday's identity.* migration; new BechtleDarkWebScan pack | 2026-09-08-content.md
+- 2026-09-08 docs | Registry scanning moves into Cloud Security with six new pages; an 80 GB image limit is documented | 2026-09-08-docs.md
+- 2026-09-07 analytics | A quiet day after the ATT&CK re-map: no analytics rule changed, and the reference holds at 1,311 detectors | 2026-09-07-analytics.md
+- 2026-09-07 content | identity.* modeling-rule migration sweeps 90 packs; new Databricks and Akamai Prolexic collectors | 2026-09-07-content.md
+- 2026-09-07 docs | Two SLA functions added to XQL; Gemini 3.5 Flash extended to the CA and DE regions | 2026-09-07-docs.md
+- 2026-09-06 analytics | Defense Evasion becomes Stealth across 271 rules; 12 new detectors, including Git token theft by a JS runtime | 2026-09-06-analytics.md
+- 2026-09-06 content | Two new packs — Prisma AIRS and RelayShield — and an identity.* force-merge across the catalog | 2026-09-06-content.md
+- 2026-09-06 docs | New Alibaba Cloud permissions reference; Salesforce OAuth callback URL replaced; agent proxy limit doubled | 2026-09-06-docs.md
+- 2026-09-05 analytics | A thirteenth quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-09-05-analytics.md
+- 2026-09-05 content | A second quiet day — no content packs changed | 2026-09-05-content.md
+- 2026-09-05 docs | Asset groups gain a documented ceiling of just under 2,000 per tenant | 2026-09-05-docs.md
+- 2026-09-04 analytics | A twelfth quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-09-04-analytics.md
+- 2026-09-04 content | A quiet day — no content packs changed | 2026-09-04-content.md
+- 2026-09-04 docs | The FedRAMP caveat on AWS CloudTrail ingestion is dropped; SaaS AI agent onboarding links resolve | 2026-09-04-docs.md
+- 2026-09-03 analytics | An eleventh quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-09-03-analytics.md
+- 2026-09-03 content | Veeam App v2.0.0 lands; GitHub Feed CIDR truncation and XDR Collector _time parsing fixed | 2026-09-03-content.md
+- 2026-09-03 docs | Tenant users now need a CSP role first; connector consolidation covers only Palo Alto Networks integrations | 2026-09-03-docs.md
+- 2026-09-02 analytics | A tenth quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-09-02-analytics.md
+- 2026-09-02 content | Microsoft Teams moves to a new standard-connector pack; the identity.* modeling-rule sweep finishes | 2026-09-02-content.md
+- 2026-09-02 docs | Azure agentless disk scanning drops from six custom RBAC roles to three; compliance authoring reworked | 2026-09-02-docs.md
+- 2026-09-01 analytics | A ninth quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-09-01-analytics.md
+- 2026-09-01 content | An identity.* modeling-rule sweep touches 26 packs; Flashpoint 2.2.4 is the day's one real release | 2026-09-01-content.md
+- 2026-09-01 docs | MongoDB Atlas (Posture) onboarding added; the Cloud Posture source list grows to about 100 connectors | 2026-09-01-docs.md
+- 2026-08-31 analytics | An eighth quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-08-31-analytics.md
+- 2026-08-31 content | Google SecOps 6.0.0 rewrites the Chronicle pack; a SaaS Claude connector splits into its own pack | 2026-08-31-content.md
+- 2026-08-31 docs | Amazon S3 ingestion adds an sqs:GetQueueAttributes prerequisite; 195 licence notes reworded to "connector" | 2026-08-31-docs.md
+- 2026-08-30 analytics | A seventh quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-08-30-analytics.md
+- 2026-08-30 content | AggregatedScripts gains a block-domain aggregate command; Exchange on-prem adds a credentials fallback | 2026-08-30-content.md
+- 2026-08-30 docs | New Microsoft 365 connector supersedes the legacy one; Cortex Data Security moves out of Cloud Security | 2026-08-30-docs.md
+- 2026-08-29 analytics | A sixth quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-08-29-analytics.md
+- 2026-08-29 content | A single-pack day: Qualys defaults LAST_VM_AUTH_SCAN_DATETIME when the field is missing | 2026-08-29-content.md
+- 2026-08-29 docs | AWS audit log role renamed to cortex-logs-ingestion-access-*; manual deployment method added for AWS, GCP and Azure | 2026-08-29-docs.md
+- 2026-08-28 analytics | A fifth quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-08-28-analytics.md
+- 2026-08-28 content | Two Microsoft fetch fixes: Sentinel's fetch limit and Graph Security's first-fetch timestamp | 2026-08-28-content.md
+- 2026-08-28 docs | Onboard Aha.io deleted and rewritten onto the Aha! connector page; 12 SaaS app links un-broken | 2026-08-28-docs.md
+- 2026-08-27 analytics | A fourth quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-08-27-analytics.md
+- 2026-08-27 content | A 222-pack metadata sweep: supportedModules lands on existing fetch-incidents params | 2026-08-27-content.md
+- 2026-08-27 docs | Cloud posture onboarding pages retire into the vendor tree; new DSPM Database applet page | 2026-08-27-docs.md
+- 2026-08-26 analytics | A third quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-08-26-analytics.md
+- 2026-08-26 content | A narrow 11-pack day: QRadar rewritten, Microsoft Entra ID nearly doubles in additions | 2026-08-26-content.md
+- 2026-08-26 docs | Container registry scanning regrouped by vendor; Identity Profile version floor drops to XSIAM 3.5 | 2026-08-26-docs.md
+- 2026-08-25 analytics | A second quiet day: no analytics rule changed, and the reference holds at 1,300 detectors | 2026-08-25-analytics.md
+- 2026-08-25 content | A broad 42-pack day of additions: AWS, Okta, Netskope and ApiModules lead | 2026-08-25-content.md
+- 2026-08-25 docs | The duplicate SaaS Security tree was deleted — 64 pages gone and its app connection links left broken | 2026-08-25-docs.md
+- 2026-08-24 analytics | A quiet day after the identity overhaul: no rule changed, and the reference holds at 1,300 detectors | 2026-08-24-analytics.md
+- 2026-08-24 content | Event Collector reliability fixes dominate; USTA deprecated in favour of USTAv4 | 2026-08-24-content.md
+- 2026-08-24 docs | Editorial pass over 424 XSIAM pages: 276 gain search descriptions, two lose reference detail | 2026-08-24-docs.md
+- 2026-08-23 analytics | Four universal authentication detectors added; 124 identity detectors gain the SaaS Threat Detection module | 2026-08-23-analytics.md
+- 2026-08-23 content | ThreatZone rewritten in a 20-pack day; Microsoft Graph Files gains new commands | 2026-08-23-content.md
+- 2026-08-23 docs | A 431-page metadata and structure pass across Cortex XSIAM; UPN becomes a mandatory XDM authentication field | 2026-08-23-docs.md
+- 2026-08-22 analytics | A fifth quiet day: no analytics rule changed, and the reference holds at 1,296 detectors | 2026-08-22-analytics.md
+- 2026-08-22 content | A second quiet day — no content packs changed | 2026-08-22-content.md
+- 2026-08-22 docs | A quiet day: no documentation page changed, and the portal held at 2,713 pages | 2026-08-22-docs.md
+- 2026-08-21 analytics | A fourth quiet day: no analytics rule changed, and the reference holds at 1,296 detectors | 2026-08-21-analytics.md
+- 2026-08-21 content | A quiet day — no content packs changed | 2026-08-21-content.md
+- 2026-08-21 docs | SaaS Security ticketing moves to Run Automation; new Slack remediation route for SaaS Posture and AI Agent issues | 2026-08-21-docs.md
+- 2026-08-20 analytics | A third quiet day: no analytics rule changed, and the reference holds at 1,296 detectors | 2026-08-20-analytics.md
+- 2026-08-20 content | quarantine-file moves to platform built-in commands; Box and Slack event collectors get fetch fixes | 2026-08-20-content.md
+- 2026-08-20 docs | 233 Cortex XSIAM pages restyled for search; SaaS section renamed; 18 compliance standards added | 2026-08-20-docs.md
+- 2026-08-19 analytics | A second quiet day: no analytics rule changed, and the reference holds at 1,296 detectors | 2026-08-19-analytics.md
+- 2026-08-19 content | Six identity.* modeling-rule PRs land in one day; Orca's event collector fixes pagination | 2026-08-19-content.md
+- 2026-08-19 docs | IoT Security collector deprecated for a new Device Security one; authentication mapping rewritten | 2026-08-19-docs.md
+- 2026-08-18 analytics | A quiet day: no analytics rule changed, and the reference holds at 1,296 detectors | 2026-08-18-analytics.md
+- 2026-08-18 content | Confluence Cloud gains OAuth and deprecates v1 commands; identity.* modeling rules both land and revert | 2026-08-18-content.md
+- 2026-08-18 docs | Unlinking every issue deletes the case; XDR agent 9.3 and 9.2 added to the mobile support tables | 2026-08-18-docs.md
+- 2026-08-17 analytics | Seven macOS AppleScript detectors added; RMM variations land across five endpoint rules | 2026-08-17-analytics.md
+- 2026-08-17 content | CyberArk EPM adds Idira OAuth; rasterize's 8.15 fork removed; 21 more packs get identity modeling rules | 2026-08-17-content.md
+- 2026-08-17 docs | Cortex CLI and MCP server docs restructured; EDL root certificate switches to DigiCert | 2026-08-17-docs.md
+- 2026-08-16 content | Cyberhaven DLP pack lands at 1.0.0; Elasticsearch v2 gains two-way case and alert mirroring | 2026-08-16-content.md
+- 2026-08-13 content | Azure Key Vault serves credentials on demand; Entra ID IPv6 caller IPs reach the Authentication story | 2026-08-13-content.md
+- 2026-08-12 content | Six packs get XSIAM 3.19 identity.* modeling rules; MS Graph Security stops mapping every host to the tenant ID | 2026-08-12-content.md
+- 2026-08-11 analytics | No analytics rule changed; the reference holds at 1,293 detections | 2026-08-11-analytics.md
+- 2026-08-11 content | Horizon3.ai NodeZero pack added; Akamai WAF SIEM splits incident and event fetch limits | 2026-08-11-content.md
+- 2026-08-11 docs | Marketplace links restored on 296 data-source pages; Cloud Application Security rewritten with licensing | 2026-08-11-docs.md
+- 2026-08-10 analytics | Run-together required_data entries split into separate sources on 18 rules | 2026-08-10-analytics.md
+- 2026-08-10 content | Eight new AWS Network Firewall commands; SOC Framework Pack Manager 1.1.0 reworks pack installation | 2026-08-10-content.md
+- 2026-08-10 docs | Mobile compatibility pages folded into one; AWS Control Tower BYOB onboarding corrected | 2026-08-10-docs.md
+- 2026-08-09 analytics | Analytics rule catalog exported for the first time: 1,293 detectors | 2026-08-09-analytics.md
+- 2026-08-09 content | AWS Security Hub v2 and Intel471 Credentials land; 663 CommonTypes definitions gain module gating | 2026-08-09-content.md
+- 2026-08-09 docs | Cribl gains a generic-UUID onboarding workflow; dev tenant now syncs case fields and layouts | 2026-08-09-docs.md
+- 2026-08-08 docs | Cortex Network Scanner is now supported for FedRAMP; Finland added to the regional IP allowlists | 2026-08-08-docs.md
+- 2026-08-07 docs | Initial import: 2,711 pages across eight books seeded from the Cortex documentation portal | 2026-08-07-docs.md
+- 2026-08-06 content | Brandefense DRPS joins the catalog; EWS Online Powershell v3 gains transport rule commands | 2026-08-06-content.md
+- 2026-08-05 content | Cisco Email Threat Defense connector added; AWS CloudWatchLogs marked for deprecation | 2026-08-05-content.md
+- 2026-08-04 content | TXOne StellarOne parsing and modeling rules added; Salesforce gains file and Knowledge commands | 2026-08-04-content.md
+- 2026-08-03 content | Cyberint 1.5.0 adds four Check Point Exposure Management playbooks and two intelligence commands | 2026-08-03-content.md
+- 2026-08-02 content | Automated Docker bump across 242 packs, with no functional content change | 2026-08-02-content.md
+- 2026-07-30 content | New Binalyze AIR Extended forensics pack; Reco 1.8.0 migrates to the External API | 2026-07-30-content.md
+- 2026-07-29 content | CrowdStrike Falcon event fetching restricted to XSIAM tenants; F5 BIG-IP iRule HTTP logs supported | 2026-07-29-content.md
+- 2026-07-28 content | PAN-OS polling timeouts made configurable; ServiceNow gains note-formatted attachments | 2026-07-28-content.md
+- 2026-07-27 content | New Vega integration pack added; FortiGate modeling rule crash fixed | 2026-07-27-content.md
+- 2026-07-26 content | ThreatMon adds a Threat Feed pack and CVE commands; Sysdig ships a breaking v2.0.0 rewrite | 2026-07-26-content.md

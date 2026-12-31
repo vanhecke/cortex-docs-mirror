@@ -1,31 +1,36 @@
 # AWS Bedrock model invocation logging deletion
-
-ID: analytics/aws-bedrock-model-invocation-logging-deletion
-Severity: Low
-Type: analytics_bioc
-MITRE: Disable or Modify Tools: Disable or Modify Cloud Log (T1685.002)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log
-Modules: Cloud
+Sev: Low
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools: Disable or Modify Cloud Log (T1685.002)
+ReqData: AWS Audit Log
+DetMods: Cloud
 Tags: Cloud AI Infrastructure Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/aws-bedrock-model-invocation-logging-deletion
+
+## Description
 
 A cloud identity deleted the model invocation logging.
 
-## Goal
+## Attacker's goals
 
 Avoid detection by limiting collected data from models.
 
-## Response
+## Investigative actions
 
-Investigate any unusual activity originating from the suspected identity.
+[shared B0247]
 
-## Variation 1: AWS Bedrock model invocation logging deletion by an identity with administrative activity
+## Variations (fields that differ from the rule above)
 
-Name: AWS Bedrock model invocation logging deletion by an identity with administrative activity
-Severity: Informational
-Description: A cloud identity with administrative activity deleted the model invocation logging.
+### AWS Bedrock model invocation logging deletion by an identity with administrative activity
+Sev: Informational
 
-## Variation 2: AWS Bedrock model invocation logging was successfully deleted
+**Description:**
+A cloud identity with administrative activity deleted the model invocation logging.
 
-Name: AWS Bedrock model invocation logging was successfully deleted
-Description: A cloud identity successfully deleted the model invocation logging.
+### AWS Bedrock model invocation logging was successfully deleted
+
+**Description:**
+A cloud identity successfully deleted the model invocation logging.

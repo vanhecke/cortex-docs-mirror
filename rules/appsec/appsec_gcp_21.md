@@ -1,11 +1,18 @@
 # GCP Kubernetes Engine Clusters without any label information misconfiguration detected in code
+RuleID: APPSEC_GCP_21
+Sev: LOW
+Cat: Kubernetes
+Subcat: Resource Management
+FW: Terraform, Terraform Plan
+Prov: GCP
+MappedRule: 689395b5-12d8-47c1-84a9-85881663f3fc
+Tags: cortex-cloud; appsec
+src: iac-security/monitoring/appsec-gcp-21
 
-ID: appsec/appsec_gcp_21
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 Labels are key, value pairs that are attached to objects intended to be used to specify identifying attributes of objects that are meaningful and relevant to users, but do not directly imply semantics to the core system. Labels can be used to organize and select subsets of objects. Labels can be attached to objects at creation time and subsequently added and modified at any time. Each object can have a set of key/value labels defined. Each Key must be unique for a given object. Labels enable users to map their own organizational structures onto system objects in a loosely coupled fashion, without requiring clients to store these mappings. We recommend you configure GKE clusters with labels.
 
-## Response
+## How to Fix
 
 Resource: google_container_cluster Arguments: resource_labels Ensure your google_container_cluster has at least one resource_labels value. resource "google_container_cluster" "example" { ... + resource_labels = { + environment = "production" + team = "backend" + } ... }

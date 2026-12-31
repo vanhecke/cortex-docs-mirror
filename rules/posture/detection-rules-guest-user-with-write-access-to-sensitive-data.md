@@ -1,14 +1,20 @@
 # Guest User with Write Access to Sensitive Data
-
-ID: posture/detection-rules-guest-user-with-write-access-to-sensitive-data
-Severity: Medium
+Sev: Medium
 Type: Detection
-MITRE: T1078.004 (T1078.004) (T1078.004)
-Tactics: TA0001 (TA0001) (TA0001)
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: DATA
+Module: DSPM
+Assets: AZURE_ACTIVE_DIRECTORY_USER
+Clouds: AZURE
+GenFinding: no
+Tactic: TA0001 (TA0001)
+Tech: T1078.004 (T1078.004)
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/guest-user-with-write-access-to-sensitive-data
+
+## Description
 
 Identifies Azure guest users that have write permissions on one or more assets containing sensitive data. External B2B identities are not governed by the organization's full identity lifecycle and may increase the risk of sensitive data modification or destruction if compromised. Write access should be limited to the minimum actions and destination assets required.
 
-## Response
+## Remediation
 
 Manual steps: Azure Active Directory User - Review and restrict the identity's access across sensitive data assets: Sign in to the Azure portal and locate the source identity {entity}. Review its role assignments across sensitive data assets. Revoke assignments that are not required, and replace remaining access with least-privilege roles scoped to necessary actions and destinations. Validate that {entity} can access only the required sensitive data assets.

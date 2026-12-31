@@ -1,12 +1,20 @@
 # Data exposure and data loss risk due to a publicly exposed and vulnerable AWS EC2 instance with permissions over sensitive S3 configuration
-
-ID: posture/detection-rules-data-exposure-and-data-loss-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2-instance-with
-Severity: Critical
+Sev: Critical
 Type: Detection
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: POSTURE
+Module: CSPM
+Assets: EC2_INSTANCE
+Clouds: AWS
+FID: 60001116
+FType: Data exposure and data loss risk due to a publicly exposed and vulnerable AWS EC2 instance with permissions over sensitive S3 configuration
+GenFinding: yes
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/data-exposure-and-data-loss-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2-instance-with
+
+## Description
 
 Publicly exposed and vulnerable AWS EC2 instances with permissions to modify sensitive S3 configurations pose a significant data exposure and loss risk. Attackers can exploit publicly accessible vulnerabilities on these EC2 instances to gain unauthorized access. They could then leverage the granted 's3:PutObjectRetention', 's3:PutLifecycleConfiguration', 's3:PutBucketPolicy', and 's3:PutBucketVersioning' permissions to alter S3 bucket settings, potentially leading to data breaches or complete data loss. Mitigate this risk by immediately restricting public access to the EC2 instance. Implement least privilege access controls, granting only necessary permissions to the EC2 instance for interacting with S3. Address all critical and high vulnerabilities identified on the EC2 instance promptly. To prevent future occurrences, regularly review and audit EC2 instance configurations and associated S3 permissions. Implement strong security group rules, and utilize vulnerability scanning tools for proactive identification and remediation of security flaws.
 
-## Response
+## Remediation
 
-[INTERNET_EXPOSURE] Restrict access to the AWS EC2 instance by configuring Security group rules Sign in to AWS Console Navigate to EC2 Dashboard Identify the reported EC2 instances that you want to restrict public access Go to the 'Security' tab For each security group listed under the 'Security group' section Select 'Edit inbound rules' Update inbound rules that allow unrestricted access (0.0.0.0/0) such that CIDR range 0.0.0.0/0 do not exists Click 'Save rules' to apply the changes [PERMISSION] Remediation steps: Log in to the AWS console Navigate to the EC2 instance Find the role used by the EC2 instance Navigate to the IAM service Click on Roles Choose the relevant role Under 'Permissions policies', find the relevant policy according to the alert details and remove the risky actions [VULNERABILITY] Investigate, assess, prioritize, and patch high or critical vulnerabilities 1: Investigate the affected software or package. Understand what the vulnerability is, what it affects, and how it can potentially be exploited. 2: Determine the exploitability of the vulnerability based on your system's configurations and environment. For instance, if the vulnerable software is not currently running or if the package is not in use, it may not be exploitable. 3: Prioritize the vulnerabilities that can be exploited remotely as they pose a higher risk. Once prioritized, apply patches or updates to fix the vulnerabilities. If patches are not immediately available, consider implementing temporary workarounds or mitigations to reduce the risk until a patch is released.
+[shared B0257]

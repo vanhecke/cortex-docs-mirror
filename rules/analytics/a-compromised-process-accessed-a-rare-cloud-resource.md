@@ -1,35 +1,40 @@
 # A compromised process accessed a rare cloud resource
-
-ID: analytics/a-compromised-process-accessed-a-rare-cloud-resource
-Severity: Informational
-Type: analytics
-MITRE: Application Layer Protocol (T1071)
-Tactics: Command and Control (TA0011)
-Data sources: XDR Agent, XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Informational
+Tactic: Command and Control (TA0011)
+Tech: Application Layer Protocol (T1071)
+ReqData: XDR Agent; XDR Agent with eXtended Threat Hunting (XTH)
 Tags: EDR Windows C2 Analytics
+ActP: 14 Days
+TestP: 2 Hours
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-compromised-process-accessed-a-rare-cloud-resource
+
+## Description
 
 A compromised process accessed a rare cloud resource.
 
-## Goal
+## Attacker's goals
 
 Communicate with the attacker's Command and Control (C2) infrastructure while leveraging a compromised process to evade detection.
 
-## Response
+## Investigative actions
 
 Investigate the compromised process. Identify the rare cloud resource accessed, is it managed by your organization?
 
-## Variation 1: An injected process accessed a rare cloud resource
+## Variations (fields that differ from the rule above)
 
-Name: An injected process accessed a rare cloud resource
-Description: An injected process accessed a rare cloud resource.
+### An injected process accessed a rare cloud resource
 
-## Variation 2: A process sideloading a DLL accessed a rare cloud resource with unusual parameters
+**Description:**
+An injected process accessed a rare cloud resource.
 
-Name: A process sideloading a DLL accessed a rare cloud resource with unusual parameters
-Severity: Medium
-Description: A process sideloading a DLL accessed a rare cloud resource with unusual parameters.
+### A process sideloading a DLL accessed a rare cloud resource with unusual parameters
+Sev: Medium
 
-## Variation 3: A process compromised by DLL sideloading accessed a rare cloud resource
+**Description:**
+A process sideloading a DLL accessed a rare cloud resource with unusual parameters.
 
-Name: A process compromised by DLL sideloading accessed a rare cloud resource
-Description: A process compromised by DLL sideloading accessed a rare cloud resource.
+### A process compromised by DLL sideloading accessed a rare cloud resource
+
+**Description:**
+A process compromised by DLL sideloading accessed a rare cloud resource.

@@ -1,18 +1,21 @@
 # Modification of NTLM restrictions in the Registry
+Sev: Low
+Tactic: Credential Access (TA0006)
+Tech: OS Credential Dumping (T1003)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/modification-of-ntlm-restrictions-in-the-registry
 
-ID: analytics/modification-of-ntlm-restrictions-in-the-registry
-Severity: Low
-Type: analytics_bioc
-MITRE: OS Credential Dumping (T1003)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 Allowing the transmission of NTLM could be part of an NTLM downgrade or an Internal Monologue attack.
 
-## Goal
+## Attacker's goals
 
 Downgrading to a lower NTLM version gives the attacker an easy way to retrieve NTLM hashes from a Windows machine.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]

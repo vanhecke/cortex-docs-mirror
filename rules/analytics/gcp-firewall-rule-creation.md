@@ -1,19 +1,22 @@
 # GCP Firewall Rule creation
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify System Firewall: Cloud Firewall (T1686.001)
+ReqData: Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/gcp-firewall-rule-creation
 
-ID: analytics/gcp-firewall-rule-creation
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify System Firewall: Cloud Firewall (T1686.001)
-Tactics: Defense Impairment (TA0112)
-Data sources: Gcp Audit Log
-Modules: Cloud
+## Description
 
 A GCP VPN firewall rule was created. An attacker might use this technique to block or open access to/from restricted areas.
 
-## Goal
+## Attacker's goals
 
 Access restricted resources.
 
-## Response
+## Investigative actions
 
 Check if there were any network attempts that fit the created rule. Check the cloud identity activity before and after the rule creation.

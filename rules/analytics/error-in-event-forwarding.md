@@ -1,18 +1,21 @@
 # Error in event forwarding
+Sev: Medium
+Tactic: Impact (TA0040)
+Tech: Network Denial of Service (T1498); Service Stop (T1489)
+ReqData: Health Monitoring Data
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 4 Hours
+src: analytics-alerts/alerts-by-name/error-in-event-forwarding
 
-ID: analytics/error-in-event-forwarding
-Severity: Medium
-Type: analytics_bioc
-MITRE: Network Denial of Service (T1498), Service Stop (T1489)
-Tactics: Impact (TA0040)
-Data sources: Health Monitoring Data
+## Description
 
 An error was detected in event forwarding.
 
-## Goal
+## Attacker's goals
 
 N/A.
 
-## Response
+## Investigative actions
 
 N/A.

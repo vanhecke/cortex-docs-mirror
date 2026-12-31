@@ -1,25 +1,30 @@
 # SaaS suspicious external domain user activity
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: External Remote Services (T1133)
+ReqData: Google Workspace Audit Logs; Office 365 Audit
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/saas-suspicious-external-domain-user-activity
 
-ID: analytics/saas-suspicious-external-domain-user-activity
-Severity: Informational
-Type: analytics_bioc
-MITRE: External Remote Services (T1133)
-Tactics: Initial Access (TA0001)
-Data sources: Google Workspace Audit Logs, Office 365 Audit
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 An operation was performed by an identity. This identity belongs to a domain that was not seen in the organization before.
 
-## Goal
+## Attacker's goals
 
 Gain their initial foothold within the organization and explore the environment to achieve their target.
 
-## Response
+## Investigative actions
 
 Investigate the external domain name. Check the identity activity in the organization.
 
-## Variation 1: Suspicious external user activity detected from a domain first seen in the organization
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious external user activity detected from a domain first seen in the organization
-Severity: Low
-Description: An operation was performed by an identity. This identity belongs to a domain that was not seen in the organization, both in cloud and SaaS environments.
+### Suspicious external user activity detected from a domain first seen in the organization
+Sev: Low
+
+**Description:**
+An operation was performed by an identity. This identity belongs to a domain that was not seen in the organization, both in cloud and SaaS environments.

@@ -1,30 +1,35 @@
 # User accessed SaaS resource via anonymous link
+Sev: Informational
+Tactic: Collection (TA0009)
+Tech: Data from Cloud Storage (T1530)
+ReqData: Google Workspace Audit Logs; Office 365 Audit
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/user-accessed-saas-resource-via-anonymous-link
 
-ID: analytics/user-accessed-saas-resource-via-anonymous-link
-Severity: Informational
-Type: analytics_bioc
-MITRE: Data from Cloud Storage (T1530)
-Tactics: Collection (TA0009)
-Data sources: Google Workspace Audit Logs, Office 365 Audit
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 A user accessed a SaaS resource via an anonymous link.
 
-## Goal
+## Attacker's goals
 
 An attacker is attempting to collect sensitive data.
 
-## Response
+## Investigative actions
 
 Check the IP address from which the access originated. Examine the file that was accessed for any sensitive indicators. Follow further actions taken, such as downloading files.
 
-## Variation 1: External user accessed a sensitive SaaS file via anonymous link
+## Variations (fields that differ from the rule above)
 
-Name: External user accessed a sensitive SaaS file via anonymous link
-Severity: Low
-Description: An external user accessed a sensitive SaaS file via an anonymous link.
+### External user accessed a sensitive SaaS file via anonymous link
+Sev: Low
 
-## Variation 2: User accessed a public Google Drive document
+**Description:**
+An external user accessed a sensitive SaaS file via an anonymous link.
 
-Name: User accessed a public Google Drive document
-Description: A user accessed a Google Drive document that is public on the web.
+### User accessed a public Google Drive document
+
+**Description:**
+A user accessed a Google Drive document that is public on the web.

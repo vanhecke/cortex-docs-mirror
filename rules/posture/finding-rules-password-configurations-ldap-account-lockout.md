@@ -1,12 +1,19 @@
 # Password Configurations - LDAP: Account Lockout
-
-ID: posture/finding-rules-password-configurations-ldap-account-lockout
-Severity: Medium
+Sev: Medium
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: JUMPCLOUD_ORGANIZATION
+FID: 160002712
+FType: Account Lockout is not enforced
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/password-configurations-ldap-account-lockout
+
+## Description
 
 Settings that control what happens to a user's connected resource accounts when they are locked out or their password expires. Recommended Value: Should be equal to [ Disable users ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Login to JumpCloud Admin Portal with valid Admin credentials. Click on the 'Settings' tab from the left navbar. Navigate to 'Security' tab. Navigate to the 'Password Configurations' section. Update the 'Account Lockout' radio as the recommended value for all the LDAP. Click 'Save' button.

@@ -1,7 +1,10 @@
 # Azure Pipelines commands transmit data over an unencrypted channel
+RuleID: APPSEC_CICD_195
+Sev: MEDIUM
+Cat: Data Protection
+Tags: cortex-cloud; appsec
+src: ci-cd-security/data-protection/appsec-cicd-195
 
-ID: appsec/appsec_cicd_195
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 Pipeline commands transmitting data over an unencrypted layer such as HTTP allow attackers to perform a man-in-the-middle attack to intercept, tamper with and/or steal information, to possibly run code in the build system and to reach the production environment.

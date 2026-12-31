@@ -1,24 +1,30 @@
 # Penetration testing tool activity attempt
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: Serverless Execution (T1648)
+ReqData: Office 365 Audit
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 2 Days
+src: analytics-alerts/alerts-by-name/penetration-testing-tool-activity-attempt
 
-ID: analytics/penetration-testing-tool-activity-attempt
-Severity: Informational
-Type: analytics_bioc
-MITRE: Serverless Execution (T1648)
-Tactics: Execution (TA0002)
-Data sources: Office 365 Audit
-Modules: Identity Analytics
+## Description
 
 A SaaS API was invoked by a penetration testing tool.
 
-## Goal
+## Attacker's goals
 
 Usage of known tools and frameworks.
 
-## Response
+## Investigative actions
 
 Check if there is an active PT test ongoing.
 
-## Variation 1: Penetration testing tool activity attempt
+## Variations (fields that differ from the rule above)
 
-Severity: Medium
-Description: A SaaS API was successfully invoked by a penetration testing tool.
+### Penetration testing tool activity attempt
+Sev: Medium
+
+**Description:**
+A SaaS API was successfully invoked by a penetration testing tool.

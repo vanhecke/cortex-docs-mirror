@@ -1,65 +1,56 @@
 # Uncommon net localgroup command execution
+Sev: Informational
+Tactic: Discovery (TA0007); Persistence (TA0003)
+Tech: Permission Groups Discovery (T1069); Create Account (T1136)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-net-localgroup-command-execution
 
-ID: analytics/uncommon-net-localgroup-command-execution
-Severity: Informational
-Type: analytics_bioc
-MITRE: Permission Groups Discovery (T1069), Create Account (T1136)
-Tactics: Discovery (TA0007), Persistence (TA0003)
-Data sources: XDR Agent
+## Description
 
 Uncommon net localgroup command execution which may be used for group and user enumeration and unauthorized user creation.
 
-## Goal
+## Attacker's goals
 
 Attackers may attempt to use the command to find local groups permissions settings or modify local memberships.
 
-## Response
+## Investigative actions
 
 Check if the queried group is a sensitive one (e.g. administrators). Check whether the initiating process has executed additional discovery commands.
 
-## Variation 1: Uncommon net localgroup command execution by an RMM CGO
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon net localgroup command execution by an RMM CGO
-Severity: Low
-Description: Uncommon net localgroup command execution which may be used for group and user enumeration and unauthorized user creation. The CGO of this process was a Remote Monitoring & Management tool.
+### Uncommon net localgroup command execution by an RMM CGO
+Sev: Low
 
-## Variation 2: Uncommon net localgroup administrators command execution by a web server process or CGO
+**Description:**
+Uncommon net localgroup command execution which may be used for group and user enumeration and unauthorized user creation. The CGO of this process was a Remote Monitoring & Management tool.
 
-Name: Uncommon net localgroup administrators command execution by a web server process or CGO
-Severity: Medium
-Description: Uncommon net localgroup command execution which may be used for group and user enumeration and unauthorized user creation. When executed from a web server, it might be executed from an installed Webshell.
+### Uncommon net localgroup administrators command execution by a web server process or CGO
+Sev: Medium
 
-## Variation 3: Uncommon unsigned net localgroup administrators command execution by an AI agent
+**Description:**
+Uncommon net localgroup command execution which may be used for group and user enumeration and unauthorized user creation. When executed from a web server, it might be executed from an installed Webshell.
 
-Name: Uncommon unsigned net localgroup administrators command execution by an AI agent
-Severity: Medium
+### Uncommon unsigned net localgroup administrators command execution by an AI agent
+Sev: Medium
 
-## Variation 4: Uncommon unsigned net localgroup administrators command execution
+### Uncommon unsigned net localgroup administrators command execution
+Sev: Medium
 
-Name: Uncommon unsigned net localgroup administrators command execution
-Severity: Medium
+### Uncommon unsigned net localgroup administrators command execution - fixed localization issues
+Sev: Medium
 
-## Variation 5: Uncommon unsigned net localgroup administrators command execution - fixed localization issues
+### Uncommon net localgroup administrators command execution
+Sev: Low
 
-Name: Uncommon unsigned net localgroup administrators command execution - fixed localization issues
-Severity: Medium
+### Uncommon net localgroup execution
+Sev: Low
 
-## Variation 6: Uncommon net localgroup administrators command execution
+### Uncommon remote net localgroup execution
+Sev: Medium
 
-Name: Uncommon net localgroup administrators command execution
-Severity: Low
-
-## Variation 7: Uncommon net localgroup execution
-
-Name: Uncommon net localgroup execution
-Severity: Low
-
-## Variation 8: Uncommon remote net localgroup execution
-
-Name: Uncommon remote net localgroup execution
-Severity: Medium
-
-## Variation 9: Uncommon administrator net localgroup execution by scripting engine or command prompt
-
-Name: Uncommon administrator net localgroup execution by scripting engine or command prompt
-Severity: Low
+### Uncommon administrator net localgroup execution by scripting engine or command prompt
+Sev: Low

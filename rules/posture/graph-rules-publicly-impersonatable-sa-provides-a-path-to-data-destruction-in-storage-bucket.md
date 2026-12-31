@@ -1,12 +1,16 @@
 # Publicly impersonatable SA provides a path to data destruction in storage bucket
-
-ID: posture/graph-rules-publicly-impersonatable-sa-provides-a-path-to-data-destruction-in-storage-bucket
-Severity: Critical
+Sev: Critical
 Type: Graph
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Module: PLATFORM
+Clouds: AWS; AZURE; GCP
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-graph-based-rules/graph-rules-by-name/publicly-impersonatable-sa-provides-a-path-to-data-destruction-in-storage-bucket
+
+## Description
 
 A service account that can be impersonated by everyone provides a path to data destruction in a storage bucket.
 
-## Response
+## Remediation
 
 Restrict who can impersonate the service account. Tighten the permissions on the storage bucket and apply least-privilege.

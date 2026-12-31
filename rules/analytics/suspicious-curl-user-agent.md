@@ -1,24 +1,27 @@
 # Suspicious curl user agent
-
-ID: analytics/suspicious-curl-user-agent
-Severity: Informational
-Type: analytics_bioc
-MITRE: Application Layer Protocol: Web Protocols (T1071.001)
-Tactics: Command and Control (TA0011)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Command and Control (TA0011)
+Tech: Application Layer Protocol: Web Protocols (T1071.001)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-curl-user-agent
+
+## Description
 
 Suspicious user agent provided to curl command.
 
-## Goal
+## Attacker's goals
 
 Impairing host defenses.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Suspicious curl user agent from within a Kubernetes Pod
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious curl user agent from within a Kubernetes Pod
-Severity: Low
+### Suspicious curl user agent from within a Kubernetes Pod
+Sev: Low

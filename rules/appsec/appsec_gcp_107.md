@@ -1,11 +1,18 @@
 # GCP Cloud Function is publicly accessible misconfiguration detected in code
+RuleID: APPSEC_GCP_107
+Sev: MEDIUM
+Cat: Public Exposure
+Subcat: APIs
+FW: Terraform, Terraform Plan
+Prov: GCP
+MappedRule: 9d657a8a-6c31-4bb5-8bb8-d0d55d04263b
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec-gcp-107
 
-ID: appsec/appsec_gcp_107
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule is checking to ensure that cloud functions are not set as public. It falls under the category of Application Security. The rationale behind this check is that making cloud functions public exposes them to potential unauthorized access. This can lead to misuse or exploitation of the functions, potentially causing disruption to services, data breaches, or other security incidents. Therefore, it is crucial to ensure that only authorized entities have access to these functions for the purpose of maintaining robust security.
 
-## Response
+## How to Fix
 
 Resource: "google_cloudfunctions_function_iam_member", "google_cloudfunctions_function_iam_binding" "google_cloudfunctions2_function_iam_member", "google_cloudfunctions2_function_iam_binding" Arguments: member, members To fix this issue, you need to ensure that the access control is set to allow only specific services or accounts to invoke the function. resource "google_cloudfunctions2_function_iam_binding" "fail" { project = google_cloudfunctions_function.pikey.project region = google_cloudfunctions_function.pikey.region cloud_function = google_cloudfunctions_function.pikey.name role = "roles/viewer" members = [ - "allUsers", ] }

@@ -1,29 +1,30 @@
 # Possible Brute-Force attempt
+Sev: Informational
+Tactic: Credential Access (TA0006); Lateral Movement (TA0008)
+Tech: Brute Force (T1110); Remote Services (T1021)
+ReqData: XDR Agent
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 15 Minutes
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/possible-brute-force-attempt
 
-ID: analytics/possible-brute-force-attempt
-Severity: Informational
-Type: analytics
-MITRE: Brute Force (T1110), Remote Services (T1021)
-Tactics: Credential Access (TA0006), Lateral Movement (TA0008)
-Data sources: XDR Agent
-Modules: Identity Analytics
+## Description
 
 A user account attempted to authenticate to a target an excessive number of times in a short period. This may indicate a brute-force attack.
 
-## Goal
+## Attacker's goals
 
 The attacker attempts to gain access to the accounts.
 
-## Response
+## Investigative actions
 
 Verify any successful authentication by the user account referenced by the alert, as these can indicate the attacker managed to guess the credentials.
 
-## Variation 1: Possible Brute-Force attempt on a Honey User Account
+## Variations (fields that differ from the rule above)
 
-Name: Possible Brute-Force attempt on a Honey User Account
-Severity: Medium
+### Possible Brute-Force attempt on a Honey User Account
+Sev: Medium
 
-## Variation 2: Possible Brute-Force attempt with a successful login and suspicious characteristics
-
-Name: Possible Brute-Force attempt with a successful login and suspicious characteristics
-Severity: Low
+### Possible Brute-Force attempt with a successful login and suspicious characteristics
+Sev: Low

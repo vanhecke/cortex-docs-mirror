@@ -1,11 +1,18 @@
 # GCP BigQuery dataset is publicly accessible misconfiguration detected in code
+RuleID: APPSEC_GCP_15
+Sev: HIGH
+Cat: Public Exposure
+Subcat: Storage Buckets
+FW: Terraform, Terraform Plan
+Prov: GCP
+MappedRule: c347d096-1c4b-4605-8eea-cbf1343ce6c7
+Tags: cortex-cloud; appsec
+src: iac-security/public-exposure/appsec-gcp-15
 
-ID: appsec/appsec_gcp_15
-Severity: High
-Tags: cortex-cloud, appsec
+## Impact
 
 Dataset-level permissions help determine which users, groups, and service accounts are allowed to access tables, views, and table data in a specific BigQuery dataset. You can configure BigQuery permissions at a higher level in the Cloud IAM resource hierarchy. Your configurations are inherited and based on the IAM structure you select to apply. We recommend you ensure private datasets remain private by avoiding the All Authenticated Users option which gives all Google account holders access to the dataset, and makes the dataset public.
 
-## Response
+## How to Fix
 
 resource "google_bigquery_dataset" "pass_special_group" { dataset_id = "example_dataset" friendly_name = "test" description = "This is a test description" location = "US" access { role = "READER" special_group = "projectReaders" } }

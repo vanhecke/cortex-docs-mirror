@@ -1,11 +1,17 @@
 # AWS WAF2 does not have a Logging Configuration misconfiguration detected in code
+RuleID: APPSEC2_AWS_31
+Sev: LOW
+Cat: Logging
+Subcat: Disabled or missing
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/logging/appsec2-aws-31
 
-ID: appsec/appsec2_aws_31
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 You can enable comprehensive logging on a web access control list (web ACL) using an Amazon Kinesis Data Firehose stream destined to an Amazon S3 bucket in the same Region. To do so, you must use three AWS services: AWS WAF to create the logs Kinesis Data Firehose to receive the logs Amazon S3 to store the logs Note: AWS WAF and Kinesis Data Firehose must be running in the same Region.
 
-## Response
+## How to Fix
 
 Resource: aws_wafv2_web_acl Attribute: visibility_config - (Required) Defines and enables Amazon CloudWatch metrics and web request sample collection. See Visibility Configuration below for details. resource "aws_wafv2_web_acl" "example" { name = "rate-based-example" description = "Example of a rate based statement." scope = "REGIONAL" ... ++ visibility_config { cloudwatch_metrics_enabled = false metric_name = "friendly-rule-metric-name" sampled_requests_enabled = false } } ++ resource "aws_wafv2_web_acl_logging_configuration" "example" { log_destination_configs = [aws_kinesis_firehose_delivery_stream.example.arn] resource_arn = aws_wafv2_web_acl.example.arn redacted_fields { single_header { name = "user-agent" } } }

@@ -1,12 +1,20 @@
 # Cloud Logging tampering risk due to a publicly exposed and vulnerable AWS EC2 instance with risky Defense Evasion permissions
-
-ID: posture/detection-rules-cloud-logging-tampering-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2-instance-with
-Severity: Critical
+Sev: Critical
 Type: Detection
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: POSTURE
+Module: CSPM
+Assets: EC2_INSTANCE
+Clouds: AWS
+FID: 60001112
+FType: Cloud Logging tampering risk due to a publicly exposed and vulnerable AWS EC2 instance with risky Defense Evasion permissions
+GenFinding: yes
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/cloud-logging-tampering-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2-instance-with
+
+## Description
 
 Publicly exposed, vulnerable AWS EC2 instances with 'cloudtrail:DeleteTrail', 'cloudtrail:PutEventSelectors', 'cloudtrail:StopLogging', 'ec2:DeleteFlowLogs', 's3:PutBucketLogging', 'logs:DeleteLogStream', 'logs:DeleteLogGroup', 'waf:DeleteLoggingConfiguration', and 'waf:PutLoggingConfiguration' permissions pose a significant risk of Cloud Logging tampering. Attackers could exploit this attack path by leveraging the public exposure to gain initial access to the vulnerable EC2 instance. With these permissions, they can delete or modify crucial logs, hindering security monitoring, incident response, and forensic analysis. This compromises the organization's ability to detect and respond to malicious activity effectively. Mitigate this risk by immediately patching all critical and high vulnerabilities on the EC2 instance. Restrict network access to the instance, removing public exposure. This prevents unauthorized access and limits the attack surface. Regularly review and minimize assigned permissions, adhering to the principle of least privilege. To break the attack chain, promptly remediate all identified vulnerabilities. Enforce least privilege by removing unnecessary permissions from the EC2 instance. Implement robust network security controls to prevent unauthorized access to the instance. Continuously monitor security logs for suspicious activity.
 
-## Response
+## Remediation
 
-[INTERNET_EXPOSURE] Restrict access to the AWS EC2 instance by configuring Security group rules Sign in to AWS Console Navigate to EC2 Dashboard Identify the reported EC2 instances that you want to restrict public access Go to the 'Security' tab For each security group listed under the 'Security group' section Select 'Edit inbound rules' Update inbound rules that allow unrestricted access (0.0.0.0/0) such that CIDR range 0.0.0.0/0 do not exists Click 'Save rules' to apply the changes [PERMISSION] Remediation steps: Log in to the AWS console Navigate to the EC2 instance Find the role used by the EC2 instance Navigate to the IAM service Click on Roles Choose the relevant role Under 'Permissions policies', find the relevant policy according to the alert details and remove the risky actions [VULNERABILITY] Investigate, assess, prioritize, and patch high or critical vulnerabilities 1: Investigate the affected software or package. Understand what the vulnerability is, what it affects, and how it can potentially be exploited. 2: Determine the exploitability of the vulnerability based on your system's configurations and environment. For instance, if the vulnerable software is not currently running or if the package is not in use, it may not be exploitable. 3: Prioritize the vulnerabilities that can be exploited remotely as they pose a higher risk. Once prioritized, apply patches or updates to fix the vulnerabilities. If patches are not immediately available, consider implementing temporary workarounds or mitigations to reduce the risk until a patch is released.
+[shared B0257]

@@ -1,0 +1,101 @@
+# Cortex XDR 6.x Release Information
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- Release Information | readme.md | XDR
+  - Features introduced in 2027 | readme/features-introduced-in-2027.md | XDR
+    - January 4, 2027 | readme/features-introduced-in-2027/january-4-2027.md | XDR
+  - Features introduced in 2026 | readme/features-introduced-in-2026.md | XDR
+    - November 2026 | readme/features-introduced-in-2026/november-2026.md | XDR
+      - Release Highlights | readme/features-introduced-in-2026/november-2026/release-highlights.md | XDR
+      - Feature Enhancements | readme/features-introduced-in-2026/november-2026/feature-enhancements.md | XDR
+      - Changed Features | readme/features-introduced-in-2026/november-2026/changed-features.md | XDR
+      - Known Issues | readme/features-introduced-in-2026/november-2026/known-issues.md | XDR
+    - September 6, 2026 | readme/features-introduced-in-2026/september-6-2026.md | XDR
+    - July 2026 | readme/features-introduced-in-2026/july-2026.md | XDR
+      - Release Highlights | readme/features-introduced-in-2026/july-2026/release-highlights.md | XDR
+      - Feature Enhancements | readme/features-introduced-in-2026/july-2026/feature-enhancements.md | XDR
+      - Changed Features | readme/features-introduced-in-2026/july-2026/changed-features.md | XDR
+      - Cortex Cloud Posture Management and Cortex Cloud Runtime Security | readme/features-introduced-in-2026/july-2026/cortex-cloud-posture-management-and-cortex-cloud-runtime-security.md | XDR
+    - July 20, 2026 | readme/features-introduced-in-2026/july-20-2026.md | XDR
+    - May 17, 2026 | readme/features-introduced-in-2026/may-17-2026.md | XDR
+    - May 2026 | readme/features-introduced-in-2026/may-2026.md | XDR
+      - Release Highlights | readme/features-introduced-in-2026/may-2026/release-highlights.md | XDR
+      - Feature Enhancements | readme/features-introduced-in-2026/may-2026/feature-enhancements.md | XDR
+      - Changed Features | readme/features-introduced-in-2026/may-2026/changed-features.md | XDR
+      - Cortex Cloud Posture Management and Cortex Cloud Runtime Security | readme/features-introduced-in-2026/may-2026/cortex-cloud-posture-management-and-cortex-cloud-runtime-security.md | XDR
+    - February 22, 2026 | readme/features-introduced-in-2026/february-22-2026.md | XDR
+    - February 8, 2026 | readme/features-introduced-in-2026/february-08-2026.md | XDR
+    - February 2026 | readme/features-introduced-in-2026/february-2026.md | XDR
+      - Release Highlights | readme/features-introduced-in-2026/february-2026/release-highlights.md | XDR
+      - Feature Enhancements | readme/features-introduced-in-2026/february-2026/feature-enhancements.md | XDR
+      - Changed Features | readme/features-introduced-in-2026/february-2026/changed-features.md | XDR
+      - Cortex Cloud Posture Management and Cortex Cloud Runtime Security | readme/features-introduced-in-2026/february-2026/cortex-cloud-posture-management-and-cortex-cloud-runtime-security.md | XDR
+  - Features Introduced in 2025 | readme/features-introduced-in-2025.md | XDR
+    - December 22, 2025 | readme/features-introduced-in-2025/december-22-2025.md | XDR
+    - November 23, 2025 | readme/features-introduced-in-2025/november-23-2025.md | XDR
+    - November 2025 | readme/features-introduced-in-2025/november-2025.md | XDR
+      - Release Highlights | readme/features-introduced-in-2025/november-2025/release-highlights.md | XDR
+      - Feature Enhancements | readme/features-introduced-in-2025/november-2025/feature-enhancements.md | XDR
+      - Changed Features | readme/features-introduced-in-2025/november-2025/changed-features.md | XDR
+    - July 2025 | readme/features-introduced-in-2025/july-2025.md | XDR
+      - Release Highlights | readme/features-introduced-in-2025/july-2025/release-highlights.md | XDR
+      - Feature Enhancements | readme/features-introduced-in-2025/july-2025/feature-enhancements.md | XDR
+      - Changed Features | readme/features-introduced-in-2025/july-2025/changed-features.md | XDR
+    - April 2025 | readme/features-introduced-in-2025/april-2025.md | XDR
+      - Release Highlights | readme/features-introduced-in-2025/april-2025/release-highlights.md | XDR
+      - Feature Enhancements | readme/features-introduced-in-2025/april-2025/feature-enhancements.md | XDR
+      - Changed Features | readme/features-introduced-in-2025/april-2025/changed-features.md | XDR
+  - Maintenance releases | readme/maintenance-releases.md | XDR
+    - Broker VM 33.0.60 (Major) | readme/maintenance-releases/broker-vm-33060-major.md | XDR
+    - Broker VM 31.200.4 | readme/maintenance-releases/broker-vm-312004.md | XDR
+    - Broker VM 33.0.57 (Major) | readme/maintenance-releases/broker-vm-33057-major.md | XDR
+    - Broker VM 33.0.55 (Major) | readme/maintenance-releases/broker-vm-33055-major.md | XDR
+    - Broker VM 31.200.3 | readme/maintenance-releases/broker-vm-312003.md | XDR
+    - Broker VM 33.0.53 (Major) | readme/maintenance-releases/broker-vm-33053-major.md | XDR
+    - Broker VM 31.200.1 | readme/maintenance-releases/broker-vm-312001.md | XDR
+    - XDR Collectors 1.6.0 (Major) | readme/maintenance-releases/xdr-collectors-160-major.md | XDR
+    - XDR Collectors 1.5.3 (Major) | readme/maintenance-releases/xdr-collectors-153-major.md | XDR
+    - XDR Collectors 1.4.3 (Major) | readme/maintenance-releases/xdr-collectors-143-major.md | XDR
+  - Associated Software and Content Versions | readme/associated-software-and-content-versions.md | XDR
+  - Cortex XDR Agent Release Information | readme/cortex-xdr-agent-release-information.md | XDR
+  - Previous maintenance releases | readme/previous-maintenance-releases.md | XDR
+    - Broker VM | readme/previous-maintenance-releases/broker-vm.md | XDR
+      - Broker VM 32.0.52 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-32052-major.md | XDR
+      - Broker VM 31.100.2 | readme/previous-maintenance-releases/broker-vm/broker-vm-311002.md | XDR
+      - Broker VM 32.0.51 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-32051-major.md | XDR
+      - Broker VM 31.0.58 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-31058-major.md | XDR
+      - Broker VM 31.0.57 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-31057-major.md | XDR
+      - Broker VM 30.0.63 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30063-major.md | XDR
+      - Broker VM 30.0.61 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30061-major.md | XDR
+      - Broker VM 30.0.52 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-30052-major.md | XDR
+      - Broker VM 29.0.77 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-29077-major.md | XDR
+      - Broker VM 29.0.71 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-29071-major.md | XDR
+      - Broker VM 28.0.99 (Major) | readme/previous-maintenance-releases/broker-vm/broker-vm-28099-major.md | XDR
+      - Broker VM 28.0.96 | readme/previous-maintenance-releases/broker-vm/broker-vm-28096-major.md | XDR
+      - Broker VM 27.100.18 | readme/previous-maintenance-releases/broker-vm/broker-vm-2710018.md | XDR
+      - Broker VM 27.100.17 | readme/previous-maintenance-releases/broker-vm/broker-vm-2710017.md | XDR
+      - Broker VM 27.0.47 | readme/previous-maintenance-releases/broker-vm/broker-vm-27047-major.md | XDR
+      - Broker VM 26.100.10 | readme/previous-maintenance-releases/broker-vm/broker-vm-2610010.md | XDR
+      - Broker VM 26.100.3 | readme/previous-maintenance-releases/broker-vm/broker-vm-261003.md | XDR
+      - Broker VM 26.0.119 | readme/previous-maintenance-releases/broker-vm/broker-vm-260119-major.md | XDR
+    - XDR Collectors | readme/previous-maintenance-releases/xdr-collectors.md | XDR
+      - XDR Collectors 1.5.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-153-major-52.md | XDR
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-52.md | XDR
+      - XDR Collectors 1.5.2 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-152-major-51.md | XDR
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-51.md | XDR
+      - XDR Collectors 1.5.2 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-152-major-50.md | XDR
+      - XDR Collectors 1.5.1 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-151-major-50.md | XDR
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-50.md | XDR
+      - XDR Collectors 1.5.1 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-151-major-43.md | XDR
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major-43.md | XDR
+      - XDR Collectors 1.5.1 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-151-major.md | XDR
+      - XDR Collectors 1.4.3 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-143-major.md | XDR
+      - XDR Collectors 1.5.0 (Major) | readme/previous-maintenance-releases/xdr-collectors/xdr-collectors-150-major.md | XDR
+  - Compliance standards updates | readme/compliance-standards-updates.md | XDR
+    - December 2026 | readme/compliance-standards-updates/december-2026.md | XDR
+    - October 2026 | readme/compliance-standards-updates/october-2026.md | XDR
+    - July 2026 | readme/compliance-standards-updates/july-2026.md | XDR
+    - June 2026 | readme/compliance-standards-updates/june-2026.md | XDR
+    - April 2026 | readme/compliance-standards-updates/april-2026.md | XDR
+    - February 2026 | readme/compliance-standards-updates/february-2026.md | XDR

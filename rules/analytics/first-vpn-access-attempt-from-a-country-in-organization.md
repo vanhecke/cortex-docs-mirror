@@ -1,25 +1,30 @@
 # First VPN access attempt from a country in organization
+Sev: Informational
+Tactic: Credential Access (TA0006); Resource Development (TA0042)
+Tech: Compromise Accounts (T1586); Brute Force: Password Guessing (T1110.001)
+ReqData: Palo Alto Networks Global Protect; Third-Party VPNs
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/first-vpn-access-attempt-from-a-country-in-organization
 
-ID: analytics/first-vpn-access-attempt-from-a-country-in-organization
-Severity: Informational
-Type: analytics_bioc
-MITRE: Compromise Accounts (T1586), Brute Force: Password Guessing (T1110.001)
-Tactics: Credential Access (TA0006), Resource Development (TA0042)
-Data sources: Palo Alto Networks Global Protect, Third-Party VPNs
-Modules: Identity Analytics
+## Description
 
 A user attempted to connect from an unusual country that no one from this organization has connected from before. This may indicate the account was compromised.
 
-## Goal
+## Attacker's goals
 
-Use an account that was possibly compromised to gain access to the network.
+[shared B0249]
 
-## Response
+## Investigative actions
 
 See whether the service authentication was successful. Confirm that the activity is benign (e.g. the user has switched locations and providers). Verify if the country is an approved country to connect from. Follow further actions done by the user.
 
-## Variation 1: First successful VPN access from a country in organization
+## Variations (fields that differ from the rule above)
 
-Name: First successful VPN access from a country in organization
-Severity: Low
-Description: A user successfully connected from an unusual country that no one from this organization has connected from before. This may indicate the account was compromised.
+### First successful VPN access from a country in organization
+Sev: Low
+
+**Description:**
+A user successfully connected from an unusual country that no one from this organization has connected from before. This may indicate the account was compromised.

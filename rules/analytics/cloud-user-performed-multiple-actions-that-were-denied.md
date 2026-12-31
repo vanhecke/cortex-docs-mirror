@@ -1,25 +1,28 @@
 # Cloud user performed multiple actions that were denied
-
-ID: analytics/cloud-user-performed-multiple-actions-that-were-denied
-Severity: Informational
-Type: analytics
-MITRE: Account Discovery (T1087), Permission Groups Discovery (T1069)
-Tactics: Discovery (TA0007)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Account Discovery (T1087); Permission Groups Discovery (T1069)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: OCI Analytics
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/cloud-user-performed-multiple-actions-that-were-denied
+
+## Description
 
 An identity performed multiple actions that were denied, which may indicate it is being misused.
 
-## Goal
+## Attacker's goals
 
 Execute various commands to explore the cloud environment.
 
-## Response
+## Investigative actions
 
 Check if the API calls were made by the identity. Check if there are additional calls executed by the identity.
 
-## Variation 1: Cloud non-user identity performed multiple actions that were denied
+## Variations (fields that differ from the rule above)
 
-Name: Cloud non-user identity performed multiple actions that were denied
-Severity: Low
+### Cloud non-user identity performed multiple actions that were denied
+Sev: Low

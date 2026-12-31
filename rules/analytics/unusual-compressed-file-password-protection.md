@@ -1,23 +1,26 @@
 # Unusual compressed file password protection
-
-ID: analytics/unusual-compressed-file-password-protection
-Severity: Low
-Type: analytics_bioc
-MITRE: Archive Collected Data: Archive via Utility (T1560.001)
-Tactics: Collection (TA0009)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Collection (TA0009)
+Tech: Archive Collected Data: Archive via Utility (T1560.001)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/unusual-compressed-file-password-protection
+
+## Description
 
 An adversary might compress sensitive files with password protection to bypass security mitigations when attempting to exfiltrate them.
 
-## Goal
+## Attacker's goals
 
 Exfiltrate or hide sensitive data.
 
-## Response
+## Investigative actions
 
 Check if the action was done using an automation service. Check if there are any other suspicious activities originated from the same machine/executing user.
 
-## Variation 1: Unusual compressed file password protection in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Unusual compressed file password protection in a Kubernetes pod
+### Unusual compressed file password protection in a Kubernetes pod

@@ -1,18 +1,21 @@
 # Uncommon service stop operation
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: Service Stop (T1489)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-service-stop-operation
 
-ID: analytics/uncommon-service-stop-operation
-Severity: Informational
-Type: analytics_bioc
-MITRE: Service Stop (T1489)
-Tactics: Impact (TA0040)
-Data sources: XDR Agent
+## Description
 
 An attempt to stop a service was made using an unusual shell command.
 
-## Goal
+## Attacker's goals
 
 Attackers may disable services to disrupt system functionality and weaken security defenses.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]

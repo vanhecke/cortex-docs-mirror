@@ -1,38 +1,35 @@
 # Uncommon sensitive registry hive dump
+Sev: Low
+Tactic: Credential Access (TA0006)
+Tech: OS Credential Dumping (T1003)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-sensitive-registry-hive-dump
 
-ID: analytics/uncommon-sensitive-registry-hive-dump
-Severity: Low
-Type: analytics_bioc
-MITRE: OS Credential Dumping (T1003)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 A sensitive registry hive was extracted, which is used for accessing credentials.
 
-## Goal
+## Attacker's goals
 
 Adversary may attempt to extract credentials from the Windows Registry Credentials can then be used to perform lateral movement and access restricted information.
 
-## Response
+## Investigative actions
 
 Investigate the process that tried to access the registry hive. Investigate the actions of the user for which his credentials were stored in the registry hive.
 
-## Variation 1: Uncommon sensitive registry hive dump by unsigned and rare process
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon sensitive registry hive dump by unsigned and rare process
-Severity: High
+### Uncommon sensitive registry hive dump by unsigned and rare process
+Sev: High
 
-## Variation 2: Uncommon sensitive registry hive dump by injected process
+### Uncommon sensitive registry hive dump by injected process
+Sev: High
 
-Name: Uncommon sensitive registry hive dump by injected process
-Severity: High
+### Uncommon sensitive registry hive dump by reg.exe lolbin process which was executed by rare causality process
+Sev: High
 
-## Variation 3: Uncommon sensitive registry hive dump by reg.exe lolbin process which was executed by rare causality process
-
-Name: Uncommon sensitive registry hive dump by reg.exe lolbin process which was executed by rare causality process
-Severity: High
-
-## Variation 4: Uncommon sensitive registry hive dump by reg.exe lolbin process
-
-Name: Uncommon sensitive registry hive dump by reg.exe lolbin process
-Severity: Medium
+### Uncommon sensitive registry hive dump by reg.exe lolbin process
+Sev: Medium

@@ -1,24 +1,27 @@
 # A Google Workspace identity performed an unusual admin console activity
-
-ID: analytics/a-google-workspace-identity-performed-an-unusual-admin-console-activity
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078)
-Tactics: Persistence (TA0003)
-Data sources: Google Workspace Audit Logs
-Modules: Identity Threat Module, SaaS Threat Detection
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Valid Accounts (T1078)
+ReqData: Google Workspace Audit Logs
+DetMods: Identity Threat Module, SaaS Threat Detection
 Tags: Google Workspace
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 2 Days
+src: analytics-alerts/alerts-by-name/a-google-workspace-identity-performed-an-unusual-admin-console-activity
+
+## Description
 
 A Google Workspace identity performed an admin console activity for the first time.
 
-## Goal
+## Attacker's goals
 
 To do.
 
-## Response
+## Investigative actions
 
 Check if the identity intended to perform this action or look for signs that the user account is compromised (e.g. abnormal logins, unusual activity). Check if the changes that were made look suspicious. Follow further actions done by the account.
 
-## Variation 1: A non-administrative Google Workspace identity performed an unusual admin console activity
+## Variations (fields that differ from the rule above)
 
-Name: A non-administrative Google Workspace identity performed an unusual admin console activity
+### A non-administrative Google Workspace identity performed an unusual admin console activity

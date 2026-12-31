@@ -1,20 +1,25 @@
 # Rare MS-Update Server was detected
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Trusted Relationship (T1199)
+ReqData: Palo Alto Networks Firewall EAL Logs
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 2 Days
+src: analytics-alerts/alerts-by-name/rare-ms-update-server-was-detected
 
-ID: analytics/rare-ms-update-server-was-detected
-Severity: Informational
-Type: analytics_bioc
-MITRE: Trusted Relationship (T1199)
-Tactics: Initial Access (TA0001)
-Data sources: Palo Alto Networks Firewall EAL Logs
+## Description
 
 The endpoint requested an MS-Update operation from a rare update server.
 
-## Goal
+## Attacker's goals
 
 The Windows Server Update Services enable machines to discover and download software updates from a dedicated update server. Attackers may use the MS-Update protocol to execute unauthorized code through Microsoft binaries.
 
-## Response
+## Investigative actions
 
 Inspect the legitimacy of the server as a WSUS functioning server. Verify that your MS-Update network routine is HTTPS enforced* Verify that this MS-Update server is not a newly deployed server as part of a legitimate IT activity.
 
-## Variation 1: Rare MS-Update Server was detected
+## Variations (fields that differ from the rule above)
+
+### Rare MS-Update Server was detected

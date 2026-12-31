@@ -1,12 +1,20 @@
 # Unauthorized access or account actions risk due to a publicly exposed and vulnerable AWS EC2 instance with sensitive IAM 'write' permissions
-
-ID: posture/detection-rules-unauthorized-access-or-account-actions-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2
-Severity: High
+Sev: High
 Type: Detection
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: POSTURE
+Module: CSPM
+Assets: EC2_INSTANCE
+Clouds: AWS
+FID: 60001026
+FType: Unauthorized access or account actions risk due to a publicly exposed and vulnerable AWS EC2 instance with sensitive IAM 'write' permissions
+GenFinding: yes
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/unauthorized-access-or-account-actions-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2
+
+## Description
 
 Publicly accessible AWS EC2 instances with 'write' permissions in their IAM roles pose a significant security risk. Malicious actors could exploit vulnerabilities to gain unauthorized access and perform actions like creating new users, roles, or modifying existing ones. Attackers might leverage known vulnerabilities in the exposed EC2 instance to gain initial access. With 'write' permissions such as 'iam:CreateRole' or 'iam:CreateUser', they could escalate privileges, compromise sensitive data, and potentially take control of the entire cloud environment. This poses risks to data confidentiality, integrity, and availability. Mitigate this risk by immediately removing public access to the vulnerable EC2 instance. Restrict IAM roles attached to the instance to only necessary permissions, following the principle of least privilege. Regularly scan for vulnerabilities and apply patches promptly. Implement robust security controls, including network segmentation and intrusion detection systems. Review and minimize IAM permissions assigned to EC2 instances. Prioritize remediation of critical and high vulnerabilities identified in vulnerability scans.
 
-## Response
+## Remediation
 
-[INTERNET_EXPOSURE] Restrict access to the AWS EC2 instance by configuring Security group rules Sign in to AWS Console Navigate to EC2 Dashboard Identify the reported EC2 instances that you want to restrict public access Go to the 'Security' tab For each security group listed under the 'Security group' section Select 'Edit inbound rules' Update inbound rules that allow unrestricted access (0.0.0.0/0) such that CIDR range 0.0.0.0/0 do not exists Click 'Save rules' to apply the changes [PERMISSION] Remediation steps: Log in to the AWS console Navigate to the EC2 instance Find the role used by the EC2 instance Navigate to the IAM service Click on Roles Choose the relevant role Under 'Permissions policies', find the relevant policy according to the alert details and remove the risky actions [VULNERABILITY] Investigate, assess, prioritize, and patch high or critical vulnerabilities 1: Investigate the affected software or package. Understand what the vulnerability is, what it affects, and how it can potentially be exploited. 2: Determine the exploitability of the vulnerability based on your system's configurations and environment. For instance, if the vulnerable software is not currently running or if the package is not in use, it may not be exploitable. 3: Prioritize the vulnerabilities that can be exploited remotely as they pose a higher risk. Once prioritized, apply patches or updates to fix the vulnerabilities. If patches are not immediately available, consider implementing temporary workarounds or mitigations to reduce the risk until a patch is released.
+[shared B0257]

@@ -1,20 +1,23 @@
 # An identity disabled bucket logging
-
-ID: analytics/an-identity-disabled-bucket-logging
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools: Disable or Modify Cloud Log (T1685.002)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools: Disable or Modify Cloud Log (T1685.002)
+ReqData: AWS Audit Log
+DetMods: Cloud
 Tags: Data Detection & Response, Cloud Log Tampering Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/an-identity-disabled-bucket-logging
+
+## Description
 
 An identity disabled bucket logging.
 
-## Goal
+## Attacker's goals
 
 Avoid detection by disabling cloud logging capabilities.
 
-## Response
+## Investigative actions
 
 Determine whether this activity was done on purpose. Examine additional API calls made by the identity.

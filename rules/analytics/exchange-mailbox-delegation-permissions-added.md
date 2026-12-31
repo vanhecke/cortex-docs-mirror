@@ -1,24 +1,27 @@
 # Exchange mailbox delegation permissions added
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Account Manipulation: Additional Email Delegate Permissions (T1098.002)
+ReqData: Office 365 Audit
+DetMods: Identity Threat Module, SaaS Threat Detection, Email
+ActP: 14 Days
+TestP: 4 Hours
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/exchange-mailbox-delegation-permissions-added
 
-ID: analytics/exchange-mailbox-delegation-permissions-added
-Severity: Informational
-Type: analytics
-MITRE: Account Manipulation: Additional Email Delegate Permissions (T1098.002)
-Tactics: Persistence (TA0003)
-Data sources: Office 365 Audit
-Modules: Identity Threat Module, SaaS Threat Detection, Email
+## Description
 
 A user added delegation permissions to an Exchange mailbox.
 
-## Goal
+## Attacker's goals
 
 Add delegation permissions to a mailbox for persistence reasons.
 
-## Response
+## Investigative actions
 
 Look for signs that the user account and mailboxes are compromised (e.g. abnormal logins, unusual activity). Investigate the IP address associated with the activity. Follow further actions done by the account. Look for unusual email patterns from the affected mailbox (e.g. unusual email contents).
 
-## Variation 1: Addition of Exchange mailbox delegation permissions with suspicious characteristics
+## Variations (fields that differ from the rule above)
 
-Name: Addition of Exchange mailbox delegation permissions with suspicious characteristics
-Severity: Low
+### Addition of Exchange mailbox delegation permissions with suspicious characteristics
+Sev: Low

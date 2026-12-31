@@ -1,23 +1,26 @@
 # Copy a process memory file
-
-ID: analytics/copy-a-process-memory-file
-Severity: High
-Type: analytics_bioc
-MITRE: OS Credential Dumping: Proc Filesystem (T1003.007)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
+Sev: High
+Tactic: Credential Access (TA0006)
+Tech: OS Credential Dumping: Proc Filesystem (T1003.007)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/copy-a-process-memory-file
+
+## Description
 
 Copy a process memory file using the dd utility.
 
-## Goal
+## Attacker's goals
 
 Read another process memory, mainly for credential access.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Copy a process memory file from a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: Copy a process memory file from a Kubernetes pod
+### Copy a process memory file from a Kubernetes pod

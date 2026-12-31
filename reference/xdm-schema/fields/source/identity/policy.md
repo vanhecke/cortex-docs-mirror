@@ -1,0 +1,94 @@
+# xdm.source.identity.policy
+Applies to: XSIAM
+src: xsiam-data-model-schema/fields/source/identity/policy
+
+The identity who initiated the activity.
+
+Datatype: Compound.Policy
+Dataclass: Compound
+
+## Field groups
+
+* [`xdm.source.identity.policy.security_properties`](policy/security-properties.md)
+
+## Fields
+
+#### `xdm.source.identity.policy.is_empty`
+
+Description: Is policy empty.
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.number_of_users`
+
+[shared B0070]
+
+#### `xdm.source.identity.policy.number_of_groups`
+
+[shared B0071]
+
+#### `xdm.source.identity.policy.is_excessive`
+
+Description: Is excessive
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.guid`
+
+Description: The unique GUID of the identity who initiated the activity.
+Datatype: String
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.description`
+
+Description: The description of the policy.
+Datatype: String
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.owner`
+
+Description: The owner of the policy.
+Datatype: String
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.audit_account_logon_success`
+
+Description: Indicates whether successful account logon attempts are audited.
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.audit_account_logon_failure`
+
+Description: Indicates whether failed account logon attempts are audited.
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.is_lanman_hash_storage_disabled`
+
+Description: Indicates whether storage of LAN Manager hashes is disabled.
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.is_ldap_signing_required`
+
+Description: Indicates whether LDAP signing is required.
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.is_smb_server_signing_required`
+
+Description: Indicates whether SMB server signing is required.
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.last_changed`
+
+Description: The timestamp of when the of the identity who initiated the activity was last changed.
+Datatype: UnixMillis
+Dataclass: Scalar
+
+#### `xdm.source.identity.policy.creation_time`
+
+Description: The creation time of the identity who initiated the activity
+Datatype: UnixMillis
+Dataclass: Scalar

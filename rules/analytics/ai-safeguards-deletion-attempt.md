@@ -1,25 +1,28 @@
 # AI safeguards deletion attempt
-
-ID: analytics/ai-safeguards-deletion-attempt
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log, Azure Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685)
+ReqData: AWS Audit Log; Azure Audit Log
+DetMods: Cloud
 Tags: Cloud AI Infrastructure Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/ai-safeguards-deletion-attempt
+
+## Description
 
 A cloud identity deleted AI safeguards. MITRE ATLAS Technique: AML.T0015 - Evade ML Model.
 
-## Goal
+## Attacker's goals
 
 Evade model's restrictions and potentially accessing sensitive data or banned topics.
 
-## Response
+## Investigative actions
 
 Examine which AI models were affected. Investigate any unusual activity originating from the suspected identity.
 
-## Variation 1: AI safeguards were successfully deleted
+## Variations (fields that differ from the rule above)
 
-Name: AI safeguards were successfully deleted
-Severity: Low
+### AI safeguards were successfully deleted
+Sev: Low

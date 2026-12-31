@@ -1,0 +1,9 @@
+# Oracle Cloud Infrastructure cloud onboarding
+> Follow the Oracle Cloud Infrastructure onboarding wizard and Cortex creates a custom Terraform authentication template to be deployed in Oracle Cloud Infrastructure.
+Applies to: XSIAM XDR CLOUD-PM CLOUD-RT DSPM
+Topics: data-ingestion, onboarding
+src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding, cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding, cortex-cloud-posture-management/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding, cortex-cloud-runtime-security/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding, data-security-documentation/onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding
+
+Cortex onboarding is the process of connecting your Oracle Cloud Infrastructure (OCI) cloud environment to Cortex so it can continuously monitor and protect your cloud resources. This process establishes secure, least-privilege access using API Key authentication with an RSA key pair. Cortex stores a reference to the private key and uses it to sign API requests to your OCI tenancy. You gain visibility into your cloud infrastructure through resource discovery, IAM permission analysis, and identity security monitoring.
+
+The onboarding process provisions the infrastructure in your OCI tenancy required to monitor and analyze your cloud resources. The sections below describe the available capabilities, the resources created, the security model, and the step-by-step onboarding process.

@@ -1,20 +1,23 @@
 # Azure user password reset
-
-ID: analytics/azure-user-password-reset
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078), Account Manipulation (T1098)
-Tactics: Persistence (TA0003)
-Data sources: Azure Audit Log, Microsoft Graph Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Valid Accounts (T1078); Account Manipulation (T1098)
+ReqData: Azure Audit Log; Microsoft Graph Logs
+DetMods: Cloud
 Tags: Microsoft Graph Activity Logs, Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/azure-user-password-reset
+
+## Description
 
 The password of an Azure AD user was reset.
 
-## Goal
+## Attacker's goals
 
 An attacker may attempt to gain access to the account.
 
-## Response
+## Investigative actions
 
 Look for any unusual behavior originated from the suspected identity, and check if they're compromised.

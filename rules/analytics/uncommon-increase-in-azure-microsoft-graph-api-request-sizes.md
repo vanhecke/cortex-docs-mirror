@@ -1,35 +1,34 @@
 # Uncommon increase in Azure Microsoft Graph API request sizes
-
-ID: analytics/uncommon-increase-in-azure-microsoft-graph-api-request-sizes
-Severity: Informational
-Type: analytics
-MITRE: Exfiltration Over Alternative Protocol (T1048)
-Tactics: Exfiltration (TA0010)
-Data sources: Azure Audit Log, Microsoft Graph Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Exfiltration (TA0010)
+Tech: Exfiltration Over Alternative Protocol (T1048)
+ReqData: Azure Audit Log; Microsoft Graph Logs
+DetMods: Cloud
 Tags: Microsoft Graph Activity Logs
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/uncommon-increase-in-azure-microsoft-graph-api-request-sizes
+
+## Description
 
 An identity executed multiple Microsoft Graph actions, leading to an uncommon increase in API request sizes.
 
-## Goal
+## Attacker's goals
 
 Exfiltrate data over Microsoft Graph API.
 
-## Response
+## Investigative actions
 
 Check the identity's role designation in the organization. Check if there are additional calls executed by the identity.
 
-## Variation 1: Unusual Azure high-volume data transfer
+## Variations (fields that differ from the rule above)
 
-Name: Unusual Azure high-volume data transfer
-Severity: Medium
+### Unusual Azure high-volume data transfer
+Sev: Medium
 
-## Variation 2: Suspicious Azure data transfer by identity
+### Suspicious Azure data transfer by identity
+Sev: Medium
 
-Name: Suspicious Azure data transfer by identity
-Severity: Medium
-
-## Variation 3: Unusual data transfer from multiple Azure tenants
-
-Name: Unusual data transfer from multiple Azure tenants
-Severity: Low
+### Unusual data transfer from multiple Azure tenants
+Sev: Low

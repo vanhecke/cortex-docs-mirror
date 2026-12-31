@@ -1,38 +1,36 @@
 # Signed process performed an unpopular DLL injection
-
-ID: analytics/signed-process-performed-an-unpopular-dll-injection
-Severity: Informational
-Type: analytics_bioc
-MITRE: Process Injection (T1055)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Stealth (TA0005)
+Tech: Process Injection (T1055)
+ReqData: XDR Agent
 Tags: Injection Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/signed-process-performed-an-unpopular-dll-injection
+
+## Description
 
 A signed process performed an unpopular DLL injection into another process.
 
-## Goal
+## Attacker's goals
 
 Attackers may inject code into processes to evade process-based defenses, as well as possibly elevate privileges.
 
-## Response
+## Investigative actions
 
 Check whether the injecting process is benign and if this was a desired behavior as part of its normal execution flow.
 
-## Variation 1: Signed process that got injected performed an unpopular and suspicious dll injection
+## Variations (fields that differ from the rule above)
 
-Name: Signed process that got injected performed an unpopular and suspicious dll injection
-Severity: High
+### Signed process that got injected performed an unpopular and suspicious dll injection
+Sev: High
 
-## Variation 2: Signed process that got injected performed an unpopular and suspicious dll injection
+### Signed process that got injected performed an unpopular and suspicious dll injection
+Sev: Medium
 
-Name: Signed process that got injected performed an unpopular and suspicious dll injection
-Severity: Medium
+### Signed process that got injected performed an unpopular dll injection
+Sev: Medium
 
-## Variation 3: Signed process that got injected performed an unpopular dll injection
-
-Name: Signed process that got injected performed an unpopular dll injection
-Severity: Medium
-
-## Variation 4: Signed process performed an unpopular DLL injection
-
-Severity: Low
+### Signed process performed an unpopular DLL injection
+Sev: Low

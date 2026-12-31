@@ -1,34 +1,35 @@
 # First connection from a country in organization
+Sev: Informational
+Tactic: Credential Access (TA0006); Resource Development (TA0042)
+Tech: Compromise Accounts (T1586); Brute Force: Password Guessing (T1110.001)
+ReqData: AzureAD; Azure SignIn Log; Idira; Duo; Google Workspace Authentication; Okta; OneLogin; PingOne
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/first-connection-from-a-country-in-organization
 
-ID: analytics/first-connection-from-a-country-in-organization
-Severity: Informational
-Type: analytics_bioc
-MITRE: Compromise Accounts (T1586), Brute Force: Password Guessing (T1110.001)
-Tactics: Credential Access (TA0006), Resource Development (TA0042)
-Data sources: AzureAD, Azure SignIn Log, Idira, Duo, Google Workspace Authentication, Okta, OneLogin, PingOne
-Modules: Identity Analytics
+## Description
 
 A user connected to an SSO service from an unusual country that no one from this organization has connected from before. This may indicate the account was compromised.
 
-## Goal
+## Attacker's goals
 
 Gain user-account credentials.
 
-## Response
+## Investigative actions
 
 Check if the user is currently located in the aforementioned country, or routed its traffic there via a VPN.
 
-## Variation 1: First successful SSO connection from a country in organization via a suspicious IP
+## Variations (fields that differ from the rule above)
 
-Name: First successful SSO connection from a country in organization via a suspicious IP
-Severity: Medium
+### First successful SSO connection from a country in organization via a suspicious IP
+Sev: Medium
 
-## Variation 2: First connection from a country in organization via a suspicious IP
+### First connection from a country in organization via a suspicious IP
+Sev: Low
 
-Name: First connection from a country in organization via a suspicious IP
-Severity: Low
+### First successful SSO connection from a country in organization
 
-## Variation 3: First successful SSO connection from a country in organization
-
-Name: First successful SSO connection from a country in organization
-Description: A user successfully connected from an unusual country that no one from this organization has connected from before. This may indicate the account was compromised.
+**Description:**
+A user successfully connected from an unusual country that no one from this organization has connected from before. This may indicate the account was compromised.

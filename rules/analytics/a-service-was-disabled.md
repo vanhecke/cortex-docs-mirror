@@ -1,32 +1,33 @@
 # A service was disabled
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: Service Stop (T1489)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-service-was-disabled
 
-ID: analytics/a-service-was-disabled
-Severity: Informational
-Type: analytics_bioc
-MITRE: Service Stop (T1489)
-Tactics: Impact (TA0040)
-Data sources: XDR Agent
+## Description
 
 A service was disabled abnormally. This may be performed by malicious actors in an attempt to evade detection or limit functionality.
 
-## Goal
+## Attacker's goals
 
 Evade detection by certain programs. Limit the functionality and availability of systems, services, and network resources.
 
-## Response
+## Investigative actions
 
 Check if the disabled service could potentially threaten a malicious actor, or if holds a critical role. Investigate the disabling process to understand if it performed other suspicious actions.
 
-## Variation 1: A service was disabled without using the ServiceControlManager RPC interface
+## Variations (fields that differ from the rule above)
 
-Name: A service was disabled without using the ServiceControlManager RPC interface
-Description: A service was disabled abnormally through the registry. This may be performed by malicious actors in an attempt to evade detection or limit functionality.
+### A service was disabled without using the ServiceControlManager RPC interface
 
-## Variation 2: An injected process performed an uncommon service deactivation
+**Description:**
+A service was disabled abnormally through the registry. This may be performed by malicious actors in an attempt to evade detection or limit functionality.
 
-Name: An injected process performed an uncommon service deactivation
+### An injected process performed an uncommon service deactivation
 
-## Variation 3: An unsigned process performed an uncommon service deactivation
-
-Name: An unsigned process performed an uncommon service deactivation
-Severity: Low
+### An unsigned process performed an uncommon service deactivation
+Sev: Low

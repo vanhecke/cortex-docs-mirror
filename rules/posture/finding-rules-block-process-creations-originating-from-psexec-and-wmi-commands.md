@@ -1,12 +1,19 @@
 # Block process creations originating from PSExec and WMI commands
-
-ID: posture/finding-rules-block-process-creations-originating-from-psexec-and-wmi-commands
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000525
+FType: Process creations originating from PSExec and WMI commands is not blocked
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/block-process-creations-originating-from-psexec-and-wmi-commands
+
+## Description
 
 Block process creations originating from PSExec and WMI commands to prevent remote execution attacks. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

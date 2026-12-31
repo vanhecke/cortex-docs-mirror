@@ -1,40 +1,41 @@
 # Uncommon SQL like command line
+Sev: Informational
+Tactic: Credential Access (TA0006)
+Tech: Unsecured Credentials: Credentials In Files (T1552.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-sql-like-command-line
 
-ID: analytics/uncommon-sql-like-command-line
-Severity: Informational
-Type: analytics_bioc
-MITRE: Unsecured Credentials: Credentials In Files (T1552.001)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
+## Description
 
 Uncommon SQL query in command line of an executed process.
 
-## Goal
+## Attacker's goals
 
 An attacker may use SQL queries to steal information stored at the target databases.
 
-## Response
+## Investigative actions
 
 Check if the CGO (Causality Group Owner) is known for running SQL queries in the organization.
 
-## Variation 1: Uncommon SQL like command line executed by a remote actor
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon SQL like command line executed by a remote actor
-Severity: Medium
-Description: Uncommon SQL query in command line of a process which executed remotely.
+### Uncommon SQL like command line executed by a remote actor
+Sev: Medium
 
-## Variation 2: Uncommon SQL like command line executed by an RMM tool
+**Description:**
+Uncommon SQL query in command line of a process which executed remotely.
 
-Name: Uncommon SQL like command line executed by an RMM tool
-Severity: Medium
-Description: Uncommon SQL query in command line of a process executed by a Remote Monitoring & Management tool.
+### Uncommon SQL like command line executed by an RMM tool
+Sev: Medium
 
-## Variation 3: Uncommon SQL like command line executed by an uncommon CGO by an AI agent
+**Description:**
+Uncommon SQL query in command line of a process executed by a Remote Monitoring & Management tool.
 
-Name: Uncommon SQL like command line executed by an uncommon CGO by an AI agent
-Severity: Low
+### Uncommon SQL like command line executed by an uncommon CGO by an AI agent
+Sev: Low
 
-## Variation 4: Uncommon SQL like command line executed by an uncommon CGO
-
-Name: Uncommon SQL like command line executed by an uncommon CGO
-Severity: Low
+### Uncommon SQL like command line executed by an uncommon CGO
+Sev: Low

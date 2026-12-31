@@ -1,36 +1,33 @@
 # Possible webshell file written by a web server process
-
-ID: analytics/possible-webshell-file-written-by-a-web-server-process
-Severity: Low
-Type: analytics_bioc
-MITRE: External Remote Services (T1133), Server Software Component: Web Shell (T1505.003)
-Tactics: Initial Access (TA0001), Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Low
+Tactic: Initial Access (TA0001); Persistence (TA0003)
+Tech: External Remote Services (T1133); Server Software Component: Web Shell (T1505.003)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Webshell Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/possible-webshell-file-written-by-a-web-server-process
+
+## Description
 
 An uncommon file with a web file extension was created, written or renamed by a web server process.
 
-## Goal
+## Attacker's goals
 
 Gaining the ability to execute commands on the host, as well as persistence.
 
-## Response
+## Investigative actions
 
 Investigate the web server access logs for suspicious behavior. Check if the dropped file contains malicious content.
 
-## Variation 1: Possible webshell file written by a node web server process
+## Variations (fields that differ from the rule above)
 
-Name: Possible webshell file written by a node web server process
-Severity: Informational
+### Possible webshell file written by a node web server process
+Sev: Informational
 
-## Variation 2: Possible webshell file written by a web server process in an internet facing server
+### Possible webshell file written by a web server process in an internet facing server
 
-Name: Possible webshell file written by a web server process in an internet facing server
+### Possible webshell file written by a web server process with connections from various sources and high web traffic
 
-## Variation 3: Possible webshell file written by a web server process with connections from various sources and high web traffic
-
-Name: Possible webshell file written by a web server process with connections from various sources and high web traffic
-
-## Variation 4: Possible webshell file written by a web server process by an AI agent
-
-Name: Possible webshell file written by a web server process by an AI agent
+### Possible webshell file written by a web server process by an AI agent

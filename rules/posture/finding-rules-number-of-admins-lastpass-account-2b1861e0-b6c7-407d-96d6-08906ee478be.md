@@ -1,12 +1,19 @@
 # Number of Admins
-
-ID: posture/finding-rules-number-of-admins-lastpass-account-2b1861e0-b6c7-407d-96d6-08906ee478be
-Severity: Medium
+Sev: Medium
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: LASTPASS_ACCOUNT
+FID: 160001231
+FType: Number of Account Admins is not reviewed
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-lastpass-account-2b1861e0-b6c7-407d-96d6-08906ee478be
 
-This setting allows the user to view/manage the admins in the application. Recommended Value: At most [ 5 ]
+## Description
 
-## Response
+[shared B0263]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on 'Admin Console' from the bottom left. Click on 'Users' from the top menu. Manage the roles as per suggested value. Click on the 'Save' button.

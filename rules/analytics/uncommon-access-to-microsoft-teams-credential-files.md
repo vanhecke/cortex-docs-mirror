@@ -1,23 +1,28 @@
 # Uncommon access to Microsoft Teams credential files
+Sev: Low
+Tactic: Credential Access (TA0006)
+Tech: Unsecured Credentials (T1552)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-access-to-microsoft-teams-credential-files
 
-ID: analytics/uncommon-access-to-microsoft-teams-credential-files
-Severity: Low
-Type: analytics_bioc
-MITRE: Unsecured Credentials (T1552)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 Sensitive Microsoft Teams credential files were accessed.
 
-## Goal
+## Attacker's goals
 
 Accessing these files is done by attackers to collect user credentials.
 
-## Response
+## Investigative actions
 
 Investigate the actor process to determine if it was used for legitimate purposes or malicious activity.
 
-## Variation 1: Uncommon access to Microsoft Teams credential files by an unsigned and unpopular process
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon access to Microsoft Teams credential files by an unsigned and unpopular process
-Description: Sensitive Microsoft Teams credential files were accessed. by an unsigned and unpopular process.
+### Uncommon access to Microsoft Teams credential files by an unsigned and unpopular process
+
+**Description:**
+Sensitive Microsoft Teams credential files were accessed. by an unsigned and unpopular process.

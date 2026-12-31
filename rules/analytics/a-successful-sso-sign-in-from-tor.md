@@ -1,24 +1,27 @@
 # A successful SSO sign-in from TOR
+Sev: High
+Tactic: Initial Access (TA0001); Command and Control (TA0011)
+Tech: Proxy: Multi-hop Proxy (T1090.003); Valid Accounts (T1078)
+ReqData: AzureAD; Azure SignIn Log; Idira; Duo; Google Workspace Authentication; Okta; OneLogin; PingOne
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Hour
+src: analytics-alerts/alerts-by-name/a-successful-sso-sign-in-from-tor
 
-ID: analytics/a-successful-sso-sign-in-from-tor
-Severity: High
-Type: analytics_bioc
-MITRE: Proxy: Multi-hop Proxy (T1090.003), Valid Accounts (T1078)
-Tactics: Initial Access (TA0001), Command and Control (TA0011)
-Data sources: AzureAD, Azure SignIn Log, Idira, Duo, Google Workspace Authentication, Okta, OneLogin, PingOne
-Modules: Identity Analytics
+## Description
 
 A successful sign-in from a TOR exit node.
 
-## Goal
+## Attacker's goals
 
 Gain initial access to organization and hiding itself.
 
-## Response
+## Investigative actions
 
 Block all web traffic to and from public Tor entry and exit nodes. Search for additional logins from the same user around the alert timestamp.
 
-## Variation 1: A successful SSO sign-in from TOR via Mobile Device
+## Variations (fields that differ from the rule above)
 
-Name: A successful SSO sign-in from TOR via Mobile Device
-Severity: Medium
+### A successful SSO sign-in from TOR via Mobile Device
+Sev: Medium

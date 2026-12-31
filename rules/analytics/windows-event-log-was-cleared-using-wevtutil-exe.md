@@ -1,33 +1,32 @@
 # Windows Event Log was cleared using wevtutil.exe
+Sev: Low
+Tactic: Impact (TA0040)
+Tech: Inhibit System Recovery (T1490)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/windows-event-log-was-cleared-using-wevtutil-exe
 
-ID: analytics/windows-event-log-was-cleared-using-wevtutil-exe
-Severity: Low
-Type: analytics_bioc
-MITRE: Inhibit System Recovery (T1490)
-Tactics: Impact (TA0040)
-Data sources: XDR Agent
+## Description
 
 A command-line utility was used to clear the Windows Event Log. It may be used to delete logs to cover the tracks of the malicious activity, making it harder to perform analysis.
 
-## Goal
+## Attacker's goals
 
 Delete logs to cover tracks of the malicious activity, making it harder to perform analysis.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Security Event Log was cleared using wevtutil.exe
+## Variations (fields that differ from the rule above)
 
-Name: Security Event Log was cleared using wevtutil.exe
-Severity: High
+### Security Event Log was cleared using wevtutil.exe
+Sev: High
 
-## Variation 2: A Sensitive Windows Event Log was cleared using wevtutil.exe by an AI agent
+### A Sensitive Windows Event Log was cleared using wevtutil.exe by an AI agent
+Sev: Medium
 
-Name: A Sensitive Windows Event Log was cleared using wevtutil.exe by an AI agent
-Severity: Medium
-
-## Variation 3: A Sensitive Windows Event Log was cleared using wevtutil.exe
-
-Name: A Sensitive Windows Event Log was cleared using wevtutil.exe
-Severity: Medium
+### A Sensitive Windows Event Log was cleared using wevtutil.exe
+Sev: Medium

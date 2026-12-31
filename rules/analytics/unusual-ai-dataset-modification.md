@@ -1,25 +1,28 @@
 # Unusual AI dataset modification
-
-ID: analytics/unusual-ai-dataset-modification
-Severity: Low
-Type: analytics_bioc
-MITRE: Data Manipulation: Stored Data Manipulation (T1565.001)
-Tactics: Impact (TA0040)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Low
+Tactic: Impact (TA0040)
+Tech: Data Manipulation: Stored Data Manipulation (T1565.001)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: Cloud AI Infrastructure Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/unusual-ai-dataset-modification
+
+## Description
 
 A cloud identity modified an AI dataset. MITRE ATLAS Techniques: AML.T0059 - Erode Dataset Integrity, AML.T0018.000 - Backdoor ML Model: Poison ML Model. OWASP Top 10 LLM Technique: LLM04 - Data and Model Poisoning.
 
-## Goal
+## Attacker's goals
 
 Poison datasets used by ML models.
 
-## Response
+## Investigative actions
 
 Examine changed datasets and determine which ML models were affected. Investigate any unusual activity originating from the suspected identity.
 
-## Variation 1: Unusual AI dataset modification from an internal IP address
+## Variations (fields that differ from the rule above)
 
-Name: Unusual AI dataset modification from an internal IP address
-Severity: Informational
+### Unusual AI dataset modification from an internal IP address
+Sev: Informational

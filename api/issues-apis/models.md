@@ -1,0 +1,454 @@
+# Models
+Applies to: XSIAM XDR CLOUD
+src: xsiam-api/issues-apis/models, xdr-api/issues-apis/models, cortex-cloud-api/issues-apis/models
+
+## The Issue object
+
+Schemas:
+- `Issue` (object): Issue object returned by the search endpoint. Fields correspond to the PUBLIC_FIELDS_GET_ISSUE list in the codebase.
+  - Issue object returned by the search endpoint. Fields correspond to the PUBLIC_FIELDS_GET_ISSUE list in the codebase.
+  - `_insert_time` (integer int64): Issue creation timestamp in epoch milliseconds.
+  - `action_status` (string): Current action status of the issue.
+  - `agentic_assistant_id` (string): ID of the agentic assistant handling this issue.
+  - `agentic_response_conversation_id` (string): Conversation ID for the agentic response.
+  - `agentic_response_status` (string): Status of the agentic response for this issue.
+  - `asset_accounts` (array of string)
+  - `asset_categories` (array of string, items enum: Storage Bucket, Virtual Machine, Database Instance, Container, Serverless Function, Load Balancer, Firewall, VPN Gateway, IAM Role, IAM User, IAM Group, IAM Policy, Service Account, Kubernetes Cluster, Kubernetes Pod, Kubernetes Node, Network Interface, Subnet, VPC, Security Group, DNS Zone, Certificate, Key Vault, Disk, Snapshot, Image, Queue, Topic, API Gateway, CDN, Other)
+  - `asset_classes` (array of string, items enum: Compute, Data, Network, Identity, Security, Management, Application, IoT, Other)
+  - `asset_cloud_account_names` (array of string): List of cloud account names for assets associated with the issue.
+  - `asset_external_provider_ids` (array of string): List of external provider IDs for assets associated with the issue.
+  - `asset_group_ids` (array of integer)
+  - `asset_group_names` (array of string): Names of the asset groups the issue's assets belong to, derived from asset_group_ids. A group that has been deleted is returned as '<name> (deleted)'. Group IDs with no matching group are omitted.
+  - `asset_ids` (array of string)
+  - `asset_names` (array of string)
+  - `asset_providers` (array of string, items enum: AWS, Azure, GCP, Oracle Cloud, IBM Cloud, Alibaba Cloud, Other)
+  - `asset_regions` (array of string): Cloud regions where the assets are located. Values depend on the cloud provider (e.g., AWS: us-east-1, Azure: eastus, GCP: us-central1).
+  - `asset_types` (array of string)
+  - `assigned_to` (string)
+  - `assigned_to_pretty` (string)
+  - `case_ids` (array of integer): List of case IDs this issue is associated with.
+  - `category` (string, enum: CONFIGURATION, VULNERABILITY, MALWARE, IDENTITY, NETWORK, DATA_LOSS, COMPLIANCE, RUNTIME, SECRETS, IAC, CI_CD_RISKS, DRIFT, API_SECURITY, POSTURE, COMPUTE, LICENSE, OPERATIONAL_RISK, AI_SECURITY): Issue category classification.
+  - `custom_fields` (object)
+  - `description` (string)
+  - `detection.method` (string, enum: TRAPS, MAGNIFIER, ANALYTICS_BIOC, FW, BIOC, IOC, THREAT_INTELLIGENCE, MTH, CORRELATION, PRISMA_CLOUD, PRISMA_CLOUD_COMPUTE, XPANSE, IOT, CREATE_ALERT_PUBLIC_API, HEALTH, EMAIL_ATTACHMENT, ATTACK_PATH, POSTURE_POLICY, CAS_DRIFT_SCANNER, CLOUD_NETWORK_ANALYZER, CAS_IAC_SCANNER, CAS_SECRET_SCANNER, CAS_CI_CD_RISK_SCANNER, CLI_SCANNER, CIEM_SCANNER, API_TRAFFIC_MONITOR, API_POSTURE_SCANNER, AGENTLESS_DISK_SCANNER, KUBERNETES_SCANNER, COMPUTE_POLICY, CSPM_SCANNER, CAS_CVE_SCANNER, CAS_LICENSE_SCANNER, SECRETS_SCANNER, CAS_SAST_SCANNER, DATA_POLICY, CAS_OPERATIONAL_RISK_SCANNER, VULNERABILITY_POLICY, AISPM_RULE_ENGINE, DLP, MIRRORING, AURL, USER_REPORTED_PHISHING, GRAPH_ENGINE): Detection source or method that created the issue.
+  - `detection.rule_id` (string)
+  - `domain` (string, enum: Security, Health, Hunting, IT, Posture): Issue domain. Default domains listed below; custom domains may also be configured per tenant.
+  - `exception_expiration` (integer int64): Epoch timestamp in milliseconds when the exception expires.
+  - `exception_ids` (array of string): List of exception IDs applied to this issue.
+  - `extended_description` (string)
+  - `external_id` (string)
+  - `findings` (array of string)
+  - `id` (integer): Internal numeric ID of the issue.
+  - `impact` (string)
+  - `initial_evidence` (string): Initial evidence that triggered the issue.
+  - `is_excepted` (boolean): Indicates if the issue has an active exception.
+  - `is_excluded` (boolean)
+  - `is_starred` (boolean)
+  - `last_update_timestamp` (integer int64)
+  - `mitre_tactics` (array of string)
+  - `mitre_techniques` (array of string)
+  - `name` (string)
+  - `normalized_fields` (`NormalizedFields`)
+  - `observation_time` (integer int64)
+  - `remediation` (string)
+  - `resolution_status_modified_ts` (integer int64): Epoch timestamp in milliseconds when the resolution status was last modified.
+  - `severity` (string, enum: INFO, LOW, MEDIUM, HIGH, CRITICAL)
+  - `status.progress` (string, enum: New, In Progress, Resolved): Current status of the issue. Built-in values are 'New', 'In Progress', and 'Resolved'. Additional custom statuses may be configured per tenant.
+  - `status.resolution_comment` (string): Free-text comment provided when resolving the issue. Null when the issue is not resolved or no comment was provided.
+  - `status.resolution_reason` (string, enum: RESOLVED_THREAT_HANDLED, RESOLVED_KNOWN_ISSUE, RESOLVED_DUPLICATE, RESOLVED_FALSE_POSITIVE, RESOLVED_OTHER, RESOLVED_TRUE_POSITIVE, RESOLVED_SECURITY_TESTING, RESOLVED_RISK_ACCEPTED, RESOLVED_FIXED, RESOLVED_DISMISSED, RESOLVED_AUTO_RESOLVE): Resolution reason for resolved issues. Null when issue is not resolved. Built-in values are listed below. Additional values may be available depending on tenant configuration.
+  - `tags` (array of string)
+  - `type` (string)
+- `NormalizedFields` (object)
+  - `xdm.application_protocol` (string)
+  - `xdm.cloud.function.id` (string)
+  - `xdm.cloud.function.name` (string)
+  - `xdm.cloud.function.request_id` (string)
+  - `xdm.cloud.function.runtime` (string)
+  - `xdm.cloud.function.version` (string)
+  - `xdm.cloud.project` (string)
+  - `xdm.cloud.project_id` (string)
+  - `xdm.cloud.provider` (string)
+  - `xdm.cloud.region` (string)
+  - `xdm.domain` (string)
+  - `xdm.email.attachment.filename` (string)
+  - `xdm.email.attachment.sha256` (string)
+  - `xdm.email.sender` (string)
+  - `xdm.event.type` (string)
+  - `xdm.file.filename` (string)
+  - `xdm.file.group_id` (string)
+  - `xdm.file.group_name` (string)
+  - `xdm.file.last_modified` (integer)
+  - `xdm.file.metadata_change_time` (integer)
+  - `xdm.file.owner_id` (string)
+  - `xdm.file.owner_name` (string)
+  - `xdm.file.path` (array of string)
+  - `xdm.file.permissions.group` (array of string)
+  - `xdm.file.permissions.others` (array of string)
+  - `xdm.file.permissions.owner` (array of string)
+  - `xdm.file.position.end.character` (integer)
+  - `xdm.file.position.end.line` (integer)
+  - `xdm.file.position.start.character` (integer)
+  - `xdm.file.position.start.line` (integer)
+  - `xdm.file.sha256` (string)
+  - `xdm.file.size` (integer)
+  - `xdm.malware.layer_id` (string)
+  - `xdm.malware.verdict` (string)
+  - `xdm.malware.virus_total_link` (string)
+  - `xdm.observer.name` (string)
+  - `xdm.observer.sub_type` (string)
+  - `xdm.observer.type` (string)
+  - `xdm.observer.unique_identifier` (string)
+  - `xdm.secret.layer_id` (string)
+  - `xdm.secret.secret_type` (string)
+  - `xdm.secret.snippet` (string)
+  - `xdm.secret.unique_identifier` (string)
+  - `xdm.software_package.dependency_type` (string)
+  - `xdm.software_package.installation_type` (string)
+  - `xdm.software_package.language` (string)
+  - `xdm.software_package.layer_id` (string)
+  - `xdm.software_package.package_manager` (string)
+  - `xdm.software_package.purl` (string)
+  - `xdm.software_package.type` (string)
+  - `xdm.software_package.version` (string)
+  - `xdm.source.agent.identifier` (string)
+  - `xdm.source.agent.installation_id` (string)
+  - `xdm.source.host.fqdn` (string)
+  - `xdm.source.host.hostname` (string)
+  - `xdm.source.host.ipv4_addresses` (array of string)
+  - `xdm.source.host.os_family` (string)
+  - `xdm.source.identity.username` (array of string)
+  - `xdm.source.ipv4` (array of string)
+  - `xdm.source.location.country` (array of string)
+  - `xdm.source.process.causality_id` (array of string)
+  - `xdm.source.process.command_line` (array of string)
+  - `xdm.source.process.executable.filename` (string)
+  - `xdm.source.process.executable.path` (array of string)
+  - `xdm.source.process.executable.sha256` (array of string)
+  - `xdm.source.process.executable.signature_status` (array of string)
+  - `xdm.source.process.name` (array of string)
+  - `xdm.target.agent.identifier` (string)
+  - `xdm.target.file.filename` (array of string)
+  - `xdm.target.file.sha256` (array of string)
+  - `xdm.target.host.hostname` (string)
+  - `xdm.target.host.ipv4_addresses` (array of string)
+  - `xdm.target.host.ipv6_addresses` (array of string)
+  - `xdm.target.identity.username` (string)
+  - `xdm.target.ipv4` (array of string)
+  - `xdm.target.ipv6` (array of string)
+  - `xdm.target.location.country` (string)
+  - `xdm.target.module.filename` (string)
+  - `xdm.target.module.sha256` (string)
+  - `xdm.target.port` (array of integer)
+  - `xdm.target.process.command_line` (array of string)
+  - `xdm.target.process.executable.filename` (array of string)
+  - `xdm.target.process.executable.path` (array of string)
+  - `xdm.target.process.executable.sha256` (array of string)
+  - `xdm.target.process.executable.signature_status` (array of string)
+  - `xdm.target.process.executable.signer` (array of string)
+  - `xdm.target.process.name` (string)
+  - `xdm.target.registry.data` (array of string)
+  - `xdm.target.registry.key` (array of string)
+  - `xdm.target.registry.value` (array of string)
+  - `xdm.target.url` (string)
+  - `xdm.url` (string)
+  - `xdm.vulnerability.cve_id` (string)
+  - `xdm.vulnerability.cve_risk_factors` (array of string)
+  - `xdm.vulnerability.cvss_score` (number float)
+  - `xdm.vulnerability.cvss_vector` (string)
+  - `xdm.vulnerability.fix_versions` (array of string)
+  - `xdm.vulnerability.severity` (string, enum: INFO, LOW, MEDIUM, HIGH, CRITICAL)
+
+## The NormalizedFields object
+
+Schemas:
+- `NormalizedFields` (object)
+  - `xdm.application_protocol` (string)
+  - `xdm.cloud.function.id` (string)
+  - `xdm.cloud.function.name` (string)
+  - `xdm.cloud.function.request_id` (string)
+  - `xdm.cloud.function.runtime` (string)
+  - `xdm.cloud.function.version` (string)
+  - `xdm.cloud.project` (string)
+  - `xdm.cloud.project_id` (string)
+  - `xdm.cloud.provider` (string)
+  - `xdm.cloud.region` (string)
+  - `xdm.domain` (string)
+  - `xdm.email.attachment.filename` (string)
+  - `xdm.email.attachment.sha256` (string)
+  - `xdm.email.sender` (string)
+  - `xdm.event.type` (string)
+  - `xdm.file.filename` (string)
+  - `xdm.file.group_id` (string)
+  - `xdm.file.group_name` (string)
+  - `xdm.file.last_modified` (integer)
+  - `xdm.file.metadata_change_time` (integer)
+  - `xdm.file.owner_id` (string)
+  - `xdm.file.owner_name` (string)
+  - `xdm.file.path` (array of string)
+  - `xdm.file.permissions.group` (array of string)
+  - `xdm.file.permissions.others` (array of string)
+  - `xdm.file.permissions.owner` (array of string)
+  - `xdm.file.position.end.character` (integer)
+  - `xdm.file.position.end.line` (integer)
+  - `xdm.file.position.start.character` (integer)
+  - `xdm.file.position.start.line` (integer)
+  - `xdm.file.sha256` (string)
+  - `xdm.file.size` (integer)
+  - `xdm.malware.layer_id` (string)
+  - `xdm.malware.verdict` (string)
+  - `xdm.malware.virus_total_link` (string)
+  - `xdm.observer.name` (string)
+  - `xdm.observer.sub_type` (string)
+  - `xdm.observer.type` (string)
+  - `xdm.observer.unique_identifier` (string)
+  - `xdm.secret.layer_id` (string)
+  - `xdm.secret.secret_type` (string)
+  - `xdm.secret.snippet` (string)
+  - `xdm.secret.unique_identifier` (string)
+  - `xdm.software_package.dependency_type` (string)
+  - `xdm.software_package.installation_type` (string)
+  - `xdm.software_package.language` (string)
+  - `xdm.software_package.layer_id` (string)
+  - `xdm.software_package.package_manager` (string)
+  - `xdm.software_package.purl` (string)
+  - `xdm.software_package.type` (string)
+  - `xdm.software_package.version` (string)
+  - `xdm.source.agent.identifier` (string)
+  - `xdm.source.agent.installation_id` (string)
+  - `xdm.source.host.fqdn` (string)
+  - `xdm.source.host.hostname` (string)
+  - `xdm.source.host.ipv4_addresses` (array of string)
+  - `xdm.source.host.os_family` (string)
+  - `xdm.source.identity.username` (array of string)
+  - `xdm.source.ipv4` (array of string)
+  - `xdm.source.location.country` (array of string)
+  - `xdm.source.process.causality_id` (array of string)
+  - `xdm.source.process.command_line` (array of string)
+  - `xdm.source.process.executable.filename` (string)
+  - `xdm.source.process.executable.path` (array of string)
+  - `xdm.source.process.executable.sha256` (array of string)
+  - `xdm.source.process.executable.signature_status` (array of string)
+  - `xdm.source.process.name` (array of string)
+  - `xdm.target.agent.identifier` (string)
+  - `xdm.target.file.filename` (array of string)
+  - `xdm.target.file.sha256` (array of string)
+  - `xdm.target.host.hostname` (string)
+  - `xdm.target.host.ipv4_addresses` (array of string)
+  - `xdm.target.host.ipv6_addresses` (array of string)
+  - `xdm.target.identity.username` (string)
+  - `xdm.target.ipv4` (array of string)
+  - `xdm.target.ipv6` (array of string)
+  - `xdm.target.location.country` (string)
+  - `xdm.target.module.filename` (string)
+  - `xdm.target.module.sha256` (string)
+  - `xdm.target.port` (array of integer)
+  - `xdm.target.process.command_line` (array of string)
+  - `xdm.target.process.executable.filename` (array of string)
+  - `xdm.target.process.executable.path` (array of string)
+  - `xdm.target.process.executable.sha256` (array of string)
+  - `xdm.target.process.executable.signature_status` (array of string)
+  - `xdm.target.process.executable.signer` (array of string)
+  - `xdm.target.process.name` (string)
+  - `xdm.target.registry.data` (array of string)
+  - `xdm.target.registry.key` (array of string)
+  - `xdm.target.registry.value` (array of string)
+  - `xdm.target.url` (string)
+  - `xdm.url` (string)
+  - `xdm.vulnerability.cve_id` (string)
+  - `xdm.vulnerability.cve_risk_factors` (array of string)
+  - `xdm.vulnerability.cvss_score` (number float)
+  - `xdm.vulnerability.cvss_vector` (string)
+  - `xdm.vulnerability.fix_versions` (array of string)
+  - `xdm.vulnerability.severity` (string, enum: INFO, LOW, MEDIUM, HIGH, CRITICAL)
+
+## The IssueException object
+
+Schemas:
+- `IssueException` (object): Full issue exception object as returned by the public API
+  - Full issue exception object as returned by the public API
+  - `approval_justification` (string): Approval decision justification
+  - `approval_ts` (string date-time): Approval decision timestamp
+  - `approver_email` (string): Email of the assigned approver
+  - `approver_name` (string): Name of the assigned approver
+  - `backward_scan_status` (string, enum: COMPLETED, FAILED, IN_PROGRESS, PENDING): Status of backward scan
+  - `backward_scan_ts` (string date-time): Timestamp of the last backward scan
+  - `created_ts` (string date-time): Creation timestamp
+  - `exception_id` (integer): Auto-incremented exception ID
+  - `expiration_ts` (string date-time): Exception expiration timestamp
+  - `external_exception_id` (string): External tracking ID
+  - `impacted_issues_count` (integer): Number of issues impacted by this exception
+  - `justification_category` (string, enum: COMPENSATING_CONTROL, PLANNED_REMEDIATION, RISK_ACCEPTED, VENDOR_DEPENDENCY): Justification category
+  - `justification_text` (string): Justification text
+  - `modified_ts` (string date-time): Last modification timestamp
+  - `name` (string): Exception name
+  - `pretty_rule` (string): Human-readable representation of the rule
+  - `requestor_email` (string): Email of the user who requested the exception
+  - `requestor_name` (string): Name of the user who requested the exception
+  - `reversion_scan_status` (string, enum: COMPLETED, FAILED, IN_PROGRESS, PENDING): Reversion scan status
+  - `reversion_scan_ts` (string date-time): Timestamp of the last reversion scan
+  - `rule` (string): JSON-encoded filter rule
+  - `status` (string, enum: APPROVED, DISABLED, EXPIRED, NO_DECISION_MADE, PENDING_DECISION, REJECTED, SELF_APPROVED): Exception status
+
+## The CreateIssueException object
+
+Schemas:
+- `CreateIssueException` (object): Request data for creating a new issue exception.
+  - Request data for creating a new issue exception.
+  - `approval_justification` (string): Free-text justification explaining why this exception is approved or rejected
+  - `approver_email` (string, required): Email of the designated approver. Required when the tenant has approval workflow enabled. Must match a registered approver.
+  - `expiration_ts` (string date-time, required): Expiration date/time for the exception. Accepts ISO 8601 date-time or date-only format. Date-only values are normalized to end-of-day UTC (23:59:59).
+  - `external_exception_id` (string): Optional external tracking ID for the exception
+  - `justification_category` (string, required, enum: COMPENSATING_CONTROL, PLANNED_REMEDIATION, RISK_ACCEPTED, VENDOR_DEPENDENCY): Category of justification for the exception
+  - `justification_text` (string, required): Free-text justification explaining why this exception is needed
+  - `name` (string, required): Human-readable name for the exception
+  - `rule` (string, required): JSON-encoded filter rule defining which issues this exception applies to. Uses the standard Cortex filter format with `AND`/`OR` structure. The value of each `SEARCH_FIELD` must be one of the supported field names — see [Issue exception supported fields](https://app.gitbook.com/s/ZuJbX2x7VQJhNovscCwE/issues-apis/issues-papi-tables#supported-fields-for-issue-exception-filters) for the complete list.
+
+## The CreateIssue object
+
+Schemas:
+- `CreateIssue` (object)
+  - `asset_ids` (array of string)
+  - `assigned_to` (string)
+  - `assigned_to_pretty` (string)
+  - `category` (string, required)
+  - `custom_fields` (object)
+  - `description` (string, required)
+  - `extended_description` (string)
+  - `impact` (string)
+  - `initial_evidence` (string)
+  - `is_excluded` (boolean)
+  - `is_starred` (boolean)
+  - `issue_domain` (string, required): Issue domain. Note: The create request uses `issue_domain` as the field name, while the search response returns this value as `domain`.
+  - `mitre_tactics` (array of string)
+  - `mitre_techniques` (array of string)
+  - `name` (string, required)
+  - `normalized_fields` (`NormalizedFields`)
+  - `observation_time` (integer int64, required)
+  - `owner` (string)
+  - `remediation` (string)
+  - `severity` (string, required, enum: INFO, LOW, MEDIUM, HIGH, CRITICAL)
+  - `tags` (array of string)
+  - `type` (string)
+- `NormalizedFields` (object)
+  - `xdm.application_protocol` (string)
+  - `xdm.cloud.function.id` (string)
+  - `xdm.cloud.function.name` (string)
+  - `xdm.cloud.function.request_id` (string)
+  - `xdm.cloud.function.runtime` (string)
+  - `xdm.cloud.function.version` (string)
+  - `xdm.cloud.project` (string)
+  - `xdm.cloud.project_id` (string)
+  - `xdm.cloud.provider` (string)
+  - `xdm.cloud.region` (string)
+  - `xdm.domain` (string)
+  - `xdm.email.attachment.filename` (string)
+  - `xdm.email.attachment.sha256` (string)
+  - `xdm.email.sender` (string)
+  - `xdm.event.type` (string)
+  - `xdm.file.filename` (string)
+  - `xdm.file.group_id` (string)
+  - `xdm.file.group_name` (string)
+  - `xdm.file.last_modified` (integer)
+  - `xdm.file.metadata_change_time` (integer)
+  - `xdm.file.owner_id` (string)
+  - `xdm.file.owner_name` (string)
+  - `xdm.file.path` (array of string)
+  - `xdm.file.permissions.group` (array of string)
+  - `xdm.file.permissions.others` (array of string)
+  - `xdm.file.permissions.owner` (array of string)
+  - `xdm.file.position.end.character` (integer)
+  - `xdm.file.position.end.line` (integer)
+  - `xdm.file.position.start.character` (integer)
+  - `xdm.file.position.start.line` (integer)
+  - `xdm.file.sha256` (string)
+  - `xdm.file.size` (integer)
+  - `xdm.malware.layer_id` (string)
+  - `xdm.malware.verdict` (string)
+  - `xdm.malware.virus_total_link` (string)
+  - `xdm.observer.name` (string)
+  - `xdm.observer.sub_type` (string)
+  - `xdm.observer.type` (string)
+  - `xdm.observer.unique_identifier` (string)
+  - `xdm.secret.layer_id` (string)
+  - `xdm.secret.secret_type` (string)
+  - `xdm.secret.snippet` (string)
+  - `xdm.secret.unique_identifier` (string)
+  - `xdm.software_package.dependency_type` (string)
+  - `xdm.software_package.installation_type` (string)
+  - `xdm.software_package.language` (string)
+  - `xdm.software_package.layer_id` (string)
+  - `xdm.software_package.package_manager` (string)
+  - `xdm.software_package.purl` (string)
+  - `xdm.software_package.type` (string)
+  - `xdm.software_package.version` (string)
+  - `xdm.source.agent.identifier` (string)
+  - `xdm.source.agent.installation_id` (string)
+  - `xdm.source.host.fqdn` (string)
+  - `xdm.source.host.hostname` (string)
+  - `xdm.source.host.ipv4_addresses` (array of string)
+  - `xdm.source.host.os_family` (string)
+  - `xdm.source.identity.username` (array of string)
+  - `xdm.source.ipv4` (array of string)
+  - `xdm.source.location.country` (array of string)
+  - `xdm.source.process.causality_id` (array of string)
+  - `xdm.source.process.command_line` (array of string)
+  - `xdm.source.process.executable.filename` (string)
+  - `xdm.source.process.executable.path` (array of string)
+  - `xdm.source.process.executable.sha256` (array of string)
+  - `xdm.source.process.executable.signature_status` (array of string)
+  - `xdm.source.process.name` (array of string)
+  - `xdm.target.agent.identifier` (string)
+  - `xdm.target.file.filename` (array of string)
+  - `xdm.target.file.sha256` (array of string)
+  - `xdm.target.host.hostname` (string)
+  - `xdm.target.host.ipv4_addresses` (array of string)
+  - `xdm.target.host.ipv6_addresses` (array of string)
+  - `xdm.target.identity.username` (string)
+  - `xdm.target.ipv4` (array of string)
+  - `xdm.target.ipv6` (array of string)
+  - `xdm.target.location.country` (string)
+  - `xdm.target.module.filename` (string)
+  - `xdm.target.module.sha256` (string)
+  - `xdm.target.port` (array of integer)
+  - `xdm.target.process.command_line` (array of string)
+  - `xdm.target.process.executable.filename` (array of string)
+  - `xdm.target.process.executable.path` (array of string)
+  - `xdm.target.process.executable.sha256` (array of string)
+  - `xdm.target.process.executable.signature_status` (array of string)
+  - `xdm.target.process.executable.signer` (array of string)
+  - `xdm.target.process.name` (string)
+  - `xdm.target.registry.data` (array of string)
+  - `xdm.target.registry.key` (array of string)
+  - `xdm.target.registry.value` (array of string)
+  - `xdm.target.url` (string)
+  - `xdm.url` (string)
+  - `xdm.vulnerability.cve_id` (string)
+  - `xdm.vulnerability.cve_risk_factors` (array of string)
+  - `xdm.vulnerability.cvss_score` (number float)
+  - `xdm.vulnerability.cvss_vector` (string)
+  - `xdm.vulnerability.fix_versions` (array of string)
+  - `xdm.vulnerability.severity` (string, enum: INFO, LOW, MEDIUM, HIGH, CRITICAL)
+
+## The IssueSchemaField object
+
+Schemas:
+- `IssueSchemaField` (object)
+  - `data_type` (string)
+  - `field_name` (string)
+  - `field_pretty_name` (string)
+
+## The UpdateIssue object
+
+Schemas:
+- `UpdateIssue` (object): At least one of `severity` or `status` must be provided. When setting `status` to `Resolved`, the `status_resolution_reason` field is required.
+  - At least one of `severity` or `status` must be provided. When setting `status` to `Resolved`, the `status_resolution_reason` field is required.
+  - `severity` (string, enum: INFO, LOW, MEDIUM, HIGH, CRITICAL): Severity to set on the issue. Requires the Change Severity (change_case_issue_severity) RBAC permission; otherwise the API returns 403.
+  - `status` (string, enum: New, In Progress, Resolved)
+  - `status_resolution_comment` (string)
+  - `status_resolution_reason` (string, enum: Resolved - Threat Handled, Resolved - Known Issue, Resolved - Duplicate Issue, Resolved - False Positive, Resolved - Other, Resolved - True Positive, Resolved - Security Testing, Resolved - Risk Accepted, Resolved - Fixed, Resolved - Dismissed): Resolution reason when status is set to 'Resolved'. Required when resolving an issue. Built-in values are listed below. Additional values such as 'Resolved - Risk Accepted', 'Resolved - Fixed', and 'Resolved - Dismissed' may be available depending on tenant licensing. Values are case-insensitive.
+
+## The ExclusionRuleCondition object
+
+Schemas:
+- `ExclusionRuleCondition` (object): Condition that defines which issues the rule excludes. Build it like a filter in the Issue Exclusions UI. **Structure** - The top level is an object with one key: `AND` or `OR`. - A single condition is an object with exactly three keys: `{"SEARCH_FIELD": <field>, "SEARCH_TYPE": <operator>, "SEARCH_VALUE": <value>}`. - `AND` takes a list of conditions and values groups. All of them must match. - A values group matches one field against several values. Use `{"OR": [...]}` with `eq` or `contains`, or `{"AND": [...]}` with `neq` or `not_contains`. It needs at least 2 conditions that use the same field and operator, with different values. - `OR` takes a list of at least 2 `AND` groups. The rule matches when any `AND` group matches. - No other nesting is supported. **Supported fields** Set `SEARCH_FIELD` to the field name shown in the Cortex UI. Names are not case-sensitive. | Field | Type | | ----- | ---- | | External Id | Text | | Name | Text | | Description | Text | | Detection Rule ID | Text | | Category | Text | | Resolution Comment | Text | | Assignee Email | Text | | Insert Time | Timestamp | | Issue Domain | Enum | | Detection Method | Enum | | Status | Enum | | Resolution Reason | Enum | | Severity | Enum | You can also use normalized issue fields, except JSON fields. A normalized field works only if its type is listed in the next table. **Operators by field type** | Type | `SEARCH_TYPE` | `SEARCH_VALUE` | | ---- | ------------- | -------------- | | Text | `eq`, `neq`, `contains`, `not_contains` | A string | | Enum | `eq`, `neq` | A display value, see below | | Boolean | `eq`, `neq` | `true` or `false` | | Number | `eq`, `gt`, `gte`, `lt`, `lte` | A number | | Timestamp | `range` | `{"from": <epoch ms>, "to": <epoch ms>}`. `from` cannot be later than `to`. | For a field that offers a fixed list of values in the Cortex UI, set `SEARCH_VALUE` to the value as the UI shows it, for example `High` for Severity. Values are not case-sensitive. If the value is not valid, the `422` error lists the allowed values.
+  - (object): Condition that defines which issues the rule excludes. Build it like a filter in the Issue Exclusions UI. **Structure** - The top level is an object with one key: `AND` or `OR`. - A single condition is an object with exactly three keys: `{"SEARCH_FIELD": <field>, "SEARCH_TYPE": <operator>, "SEARCH_VALUE": <value>}`. - `AND` takes a list of conditions and values groups. All of them must match. - A values group matches one field against several values. Use `{"OR": [...]}` with `eq` or `contains`, or `{"AND": [...]}` with `neq` or `not_contains`. It needs at least 2 conditions that use the same field and operator, with different values. - `OR` takes a list of at least 2 `AND` groups. The rule matches when any `AND` group matches. - No other nesting is supported. **Supported fields** Set `SEARCH_FIELD` to the field name shown in the Cortex UI. Names are not case-sensitive. | Field | Type | | ----- | ---- | | External Id | Text | | Name | Text | | Description | Text | | Detection Rule ID | Text | | Category | Text | | Resolution Comment | Text | | Assignee Email | Text | | Insert Time | Timestamp | | Issue Domain | Enum | | Detection Method | Enum | | Status | Enum | | Resolution Reason | Enum | | Severity | Enum | You can also use normalized issue fields, except JSON fields. A normalized field works only if its type is listed in the next table. **Operators by field type** | Type | `SEARCH_TYPE` | `SEARCH_VALUE` | | ---- | ------------- | -------------- | | Text | `eq`, `neq`, `contains`, `not_contains` | A string | | Enum | `eq`, `neq` | A display value, see below | | Boolean | `eq`, `neq` | `true` or `false` | | Number | `eq`, `gt`, `gte`, `lt`, `lte` | A number | | Timestamp | `range` | `{"from": <epoch ms>, "to": <epoch ms>}`. `from` cannot be later than `to`. | For a field that offers a fixed list of values in the Cortex UI, set `SEARCH_VALUE` to the value as the UI shows it, for example `High` for Severity. Values are not case-sensitive. If the value is not valid, the `422` error lists the allowed values.

@@ -1,34 +1,33 @@
 # An identity attached an administrative policy to an IAM user or role
+Sev: Informational
+Tactic: Privilege Escalation (TA0004); Persistence (TA0003)
+Tech: Valid Accounts: Cloud Accounts (T1078.004); Account Manipulation: Additional Cloud Roles (T1098.003)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/an-identity-attached-an-administrative-policy-to-an-iam-user-or-role
 
-ID: analytics/an-identity-attached-an-administrative-policy-to-an-iam-user-or-role
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Cloud Accounts (T1078.004), Account Manipulation: Additional Cloud Roles (T1098.003)
-Tactics: Privilege Escalation (TA0004), Persistence (TA0003)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 An identity attached an administrative policy to an IAM user or role.
 
-## Goal
+## Attacker's goals
 
 Escalate privileges in cloud environments.
 
-## Response
+## Investigative actions
 
 Confirm whether this activity was intentional. Check for other API calls that were executed by the identity. Look for any suspicious behavior from the IAM user or role to whom the administrative policy was attached.
 
-## Variation 1: An identity attached an administrative policy to itself
+## Variations (fields that differ from the rule above)
 
-Name: An identity attached an administrative policy to itself
-Severity: Medium
+### An identity attached an administrative policy to itself
+Sev: Medium
 
-## Variation 2: An identity failed to attach an administrative policy to an IAM user or role
+### An identity failed to attach an administrative policy to an IAM user or role
+Sev: Medium
 
-Name: An identity failed to attach an administrative policy to an IAM user or role
-Severity: Medium
-
-## Variation 3: A suspicious identity attached an administrative policy to an IAM user/role
-
-Name: A suspicious identity attached an administrative policy to an IAM user/role
-Severity: Low
+### A suspicious identity attached an administrative policy to an IAM user/role
+Sev: Low

@@ -1,32 +1,37 @@
 # A user modified an Okta network zone
-
-ID: analytics/a-user-modified-an-okta-network-zone
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685), Disable or Modify System Firewall: Cloud Firewall (T1686.001)
-Tactics: Defense Impairment (TA0112)
-Data sources: Okta Audit Log
-Modules: Identity Threat Module, SaaS Threat Detection
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685); Disable or Modify System Firewall: Cloud Firewall (T1686.001)
+ReqData: Okta Audit Log
+DetMods: Identity Threat Module, SaaS Threat Detection
 Tags: Okta Audit Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 2 Days
+src: analytics-alerts/alerts-by-name/a-user-modified-an-okta-network-zone
+
+## Description
 
 An Okta network zone was modified by a user.
 
-## Goal
+## Attacker's goals
 
 An attacker may attempt to modify an Okta network zone to weaken an organization's security controls.
 
-## Response
+## Investigative actions
 
 Follow further actions done by the account. Verify that the configuration change was expected. Look for signs that the user account is compromised (e.g. abnormal logins, unusual activity). Investigate if any other network zones have been changed or removed.
 
-## Variation 1: The user has made an unusual modification to the Okta Network zone
+## Variations (fields that differ from the rule above)
 
-Name: The user has made an unusual modification to the Okta Network zone
-Severity: Medium
-Description: An atypical modification to the Okta Network zone has been performed by the user.
+### The user has made an unusual modification to the Okta Network zone
+Sev: Medium
 
-## Variation 2: A user modified an Okta network zone with suspicious characteristics
+**Description:**
+An atypical modification to the Okta Network zone has been performed by the user.
 
-Name: A user modified an Okta network zone with suspicious characteristics
-Severity: Low
-Description: An Okta network zone was modified by a user with suspicious characteristics.
+### A user modified an Okta network zone with suspicious characteristics
+Sev: Low
+
+**Description:**
+An Okta network zone was modified by a user with suspicious characteristics.

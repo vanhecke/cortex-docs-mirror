@@ -1,24 +1,27 @@
 # A Kubernetes service account was created or deleted
-
-ID: analytics/a-kubernetes-service-account-was-created-or-deleted
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts (T1078)
-Tactics: Persistence (TA0003)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log, Kubernetes Audit Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Valid Accounts (T1078)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log; Kubernetes Audit Logs
+DetMods: Cloud
 Tags: Kubernetes - API, Non-Human Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-kubernetes-service-account-was-created-or-deleted
+
+## Description
 
 A Kubernetes service account was created or deleted.
 
-## Goal
+## Attacker's goals
 
 Maintain persistence using a valid service account.
 
-## Response
+## Investigative actions
 
 Check which changes were made to the Kubernetes service account.
 
-## Variation 1: A Kubernetes service account was created or deleted in a default namespace
+## Variations (fields that differ from the rule above)
 
-Name: A Kubernetes service account was created or deleted in a default namespace
+### A Kubernetes service account was created or deleted in a default namespace

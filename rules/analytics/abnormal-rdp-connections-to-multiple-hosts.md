@@ -1,23 +1,27 @@
 # Abnormal RDP connections to multiple hosts
-
-ID: analytics/abnormal-rdp-connections-to-multiple-hosts
-Severity: Informational
-Type: analytics
-MITRE: Remote Services: Remote Desktop Protocol (T1021.001)
-Tactics: Lateral Movement (TA0008)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Lateral Movement (TA0008)
+Tech: Remote Services: Remote Desktop Protocol (T1021.001)
+ReqData: XDR Agent
 Tags: NDR Lateral Movement Analytics, Enhanced RDP Analytics
+ActP: 14 Days
+TestP: 5 Hours
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/abnormal-rdp-connections-to-multiple-hosts
+
+## Description
 
 The endpoint attempted to initiate rare RDP connections to multiple hosts.
 
-## Goal
+## Attacker's goals
 
 Attackers may attempt to move laterally across the network by using compromised accounts or machines to connect to remote hosts via the RDP protocol.
 
-## Response
+## Investigative actions
 
 Inspect the legitimacy of the user initiating the RDP connections. Verify that this activity is not part of routine IT operations.
 
-## Variation 1: Abnormal RDP connections to multiple hosts
+## Variations (fields that differ from the rule above)
 
-Severity: Low
+### Abnormal RDP connections to multiple hosts
+Sev: Low

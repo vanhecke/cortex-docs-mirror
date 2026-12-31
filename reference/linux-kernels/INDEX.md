@@ -1,0 +1,106 @@
+# Linux Kernel Versions
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- Linux Kernel Versions | readme.md | AGENT
+- AlmaLinux | almalinux.md | AGENT
+  - AlmaLinux [x86_64] | almalinux/x86_64.md | AGENT
+    - AlmaLinux 8 [x86_64] | almalinux/x86_64/8.md | AGENT
+    - AlmaLinux 9 [x86_64] | almalinux/x86_64/9.md | AGENT
+    - AlmaLinux 10 [x86_64] | almalinux/x86_64/10.md | AGENT
+- Amazon Linux | amazon-linux.md | AGENT
+  - Amazon Linux [x86_64] | amazon-linux/x86_64.md | AGENT
+    - Amazon Linux 2018 [x86_64] | amazon-linux/x86_64/2018.md | AGENT
+- Amazon Linux 2 | amazon-linux-2.md | AGENT
+  - Amazon Linux 2 [x86_64] | amazon-linux-2/x86_64.md | AGENT
+    - Amazon Linux 2 2017 [x86_64] | amazon-linux-2/x86_64/2017.md | AGENT
+    - Amazon Linux 2 2018 [x86_64] | amazon-linux-2/x86_64/2018.md | AGENT
+    - Amazon Linux 2 2019 [x86_64] | amazon-linux-2/x86_64/2019.md | AGENT
+    - Amazon Linux 2 2020 [x86_64] | amazon-linux-2/x86_64/2020.md | AGENT
+  - Amazon Linux 2 [aarch64] | amazon-linux-2/aarch64.md | AGENT
+    - Amazon Linux 2 2017 [aarch64] | amazon-linux-2/aarch64/2017.md | AGENT
+    - Amazon Linux 2 2018 [aarch64] | amazon-linux-2/aarch64/2018.md | AGENT
+    - Amazon Linux 2 2019 [aarch64] | amazon-linux-2/aarch64/2019.md | AGENT
+    - Amazon Linux 2 2020 [aarch64] | amazon-linux-2/aarch64/2020.md | AGENT
+- Amazon Linux 2023 | amazon-linux-2023.md | AGENT
+  - Amazon Linux 2023 [x86_64] | amazon-linux-2023/x86_64.md | AGENT
+    - Amazon Linux 2023 2023 [x86_64] | amazon-linux-2023/x86_64/2023.md | AGENT
+  - Amazon Linux 2023 [aarch64] | amazon-linux-2023/aarch64.md | AGENT
+    - Amazon Linux 2023 2023 [aarch64] | amazon-linux-2023/aarch64/2023.md | AGENT
+- CentOS | centos.md | AGENT
+  - CentOS [x86_64] | centos/x86_64.md | AGENT
+    - CentOS 6 [x86_64] | centos/x86_64/6.md | AGENT
+    - CentOS 7 [x86_64] | centos/x86_64/7.md | AGENT
+    - CentOS 8 [x86_64] | centos/x86_64/8.md | AGENT
+  - CentOS [aarch64] | centos/aarch64.md | AGENT
+    - CentOS 7 [aarch64] | centos/aarch64/7.md | AGENT
+    - CentOS 8 [aarch64] | centos/aarch64/8.md | AGENT
+- CentOS Stream | centos-stream.md | AGENT
+  - CentOS Stream [x86_64] | centos-stream/x86_64.md | AGENT
+    - CentOS Stream 8 [x86_64] | centos-stream/x86_64/8.md | AGENT
+    - CentOS Stream 9 [x86_64] | centos-stream/x86_64/9.md | AGENT
+  - CentOS Stream [aarch64] | centos-stream/aarch64.md | AGENT
+    - CentOS Stream 8 [aarch64] | centos-stream/aarch64/8.md | AGENT
+- Debian | debian.md | AGENT
+  - Debian [x86_64] | debian/x86_64.md | AGENT
+    - Debian 9 [x86_64] | debian/x86_64/9.md | AGENT
+    - Debian 10 [x86_64] | debian/x86_64/10.md | AGENT
+    - Debian 11 [x86_64] | debian/x86_64/11.md | AGENT
+    - Debian 12 [x86_64] | debian/x86_64/12.md | AGENT
+    - Debian 13 [x86_64] | debian/x86_64/13.md | AGENT
+  - Debian [aarch64] | debian/aarch64.md | AGENT
+    - Debian 10 [aarch64] | debian/aarch64/10.md | AGENT
+- OpenSUSE | opensuse.md | AGENT
+  - OpenSUSE [x86_64] | opensuse/x86_64.md | AGENT
+    - OpenSUSE 15 [x86_64] | opensuse/x86_64/15.md | AGENT
+- Oracle Linux | oracle-linux.md | AGENT
+  - Oracle Linux [x86_64] | oracle-linux/x86_64.md | AGENT
+    - Oracle Linux 6 [x86_64] | oracle-linux/x86_64/6.md | AGENT
+    - Oracle Linux 7 [x86_64] | oracle-linux/x86_64/7.md | AGENT
+    - Oracle Linux 8 [x86_64] | oracle-linux/x86_64/8.md | AGENT
+    - Oracle Linux 9 [x86_64] | oracle-linux/x86_64/9.md | AGENT
+    - Oracle Linux 10 [x86_64] | oracle-linux/x86_64/10.md | AGENT
+  - Oracle Linux [aarch64] | oracle-linux/aarch64.md | AGENT
+    - Oracle Linux 8 [aarch64] | oracle-linux/aarch64/8.md | AGENT
+    - Oracle Linux 9 [aarch64] | oracle-linux/aarch64/9.md | AGENT
+    - Oracle Linux 10 [aarch64] | oracle-linux/aarch64/10.md | AGENT
+- Red Hat Enterprise Linux (RHEL) | red-hat-enterprise-linux-rhel.md | AGENT
+  - Red Hat Enterprise Linux (RHEL) [x86_64] | red-hat-enterprise-linux-rhel/x86_64.md | AGENT
+    - Red Hat Enterprise Linux (RHEL) 6 [x86_64] | red-hat-enterprise-linux-rhel/x86_64/6.md | AGENT
+    - Red Hat Enterprise Linux (RHEL) 7 [x86_64] | red-hat-enterprise-linux-rhel/x86_64/7.md | AGENT
+    - Red Hat Enterprise Linux (RHEL) 8 [x86_64] | red-hat-enterprise-linux-rhel/x86_64/8.md | AGENT
+    - Red Hat Enterprise Linux (RHEL) 9 [x86_64] | red-hat-enterprise-linux-rhel/x86_64/9.md | AGENT
+    - Red Hat Enterprise Linux (RHEL) 10 [x86_64] | red-hat-enterprise-linux-rhel/x86_64/10.md | AGENT
+  - Red Hat Enterprise Linux (RHEL) [aarch64] | red-hat-enterprise-linux-rhel/aarch64.md | AGENT
+    - Red Hat Enterprise Linux (RHEL) 8 [aarch64] | red-hat-enterprise-linux-rhel/aarch64/8.md | AGENT
+    - Red Hat Enterprise Linux (RHEL) 9 [aarch64] | red-hat-enterprise-linux-rhel/aarch64/9.md | AGENT
+    - Red Hat Enterprise Linux (RHEL) 10 [aarch64] | red-hat-enterprise-linux-rhel/aarch64/10.md | AGENT
+- Rocky Linux | rocky-linux.md | AGENT
+  - Rocky Linux [x86_64] | rocky-linux/x86_64.md | AGENT
+    - Rocky Linux 8 [x86_64] | rocky-linux/x86_64/8.md | AGENT
+    - Rocky Linux 9 [x86_64] | rocky-linux/x86_64/9.md | AGENT
+    - Rocky Linux 10 [x86_64] | rocky-linux/x86_64/10.md | AGENT
+  - Rocky Linux [aarch64] | rocky-linux/aarch64.md | AGENT
+    - Rocky Linux 9 [aarch64] | rocky-linux/aarch64/9.md | AGENT
+- SUSE Linux Enterprise Server | suse-linux-enterprise-server.md | AGENT
+  - SUSE Linux Enterprise Server [x86_64] | suse-linux-enterprise-server/x86_64.md | AGENT
+    - SUSE Linux Enterprise Server 11 [x86_64] | suse-linux-enterprise-server/x86_64/11.md | AGENT
+    - SUSE Linux Enterprise Server 12 [x86_64] | suse-linux-enterprise-server/x86_64/12.md | AGENT
+    - SUSE Linux Enterprise Server 15 [x86_64] | suse-linux-enterprise-server/x86_64/15.md | AGENT
+    - SUSE Linux Enterprise Server 16 [x86_64] | suse-linux-enterprise-server/x86_64/16.md | AGENT
+- Ubuntu | ubuntu.md | AGENT
+  - Ubuntu [x86_64] | ubuntu/x86_64.md | AGENT
+    - Ubuntu 12 [x86_64] | ubuntu/x86_64/12.md | AGENT
+    - Ubuntu 14 [x86_64] | ubuntu/x86_64/14.md | AGENT
+    - Ubuntu 16 [x86_64] | ubuntu/x86_64/16.md | AGENT
+    - Ubuntu 18 [x86_64] | ubuntu/x86_64/18.md | AGENT
+    - Ubuntu 20 [x86_64] | ubuntu/x86_64/20.md | AGENT
+    - Ubuntu 22 [x86_64] | ubuntu/x86_64/22.md | AGENT
+    - Ubuntu 24 [x86_64] | ubuntu/x86_64/24.md | AGENT
+    - Ubuntu 26 [x86_64] | ubuntu/x86_64/26.md | AGENT
+  - Ubuntu [aarch64] | ubuntu/aarch64.md | AGENT
+    - Ubuntu 18 [aarch64] | ubuntu/aarch64/18.md | AGENT
+    - Ubuntu 20 [aarch64] | ubuntu/aarch64/20.md | AGENT
+    - Ubuntu 22 [aarch64] | ubuntu/aarch64/22.md | AGENT
+    - Ubuntu 24 [aarch64] | ubuntu/aarch64/24.md | AGENT
+    - Ubuntu 26 [aarch64] | ubuntu/aarch64/26.md | AGENT

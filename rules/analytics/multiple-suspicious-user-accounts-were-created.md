@@ -1,19 +1,22 @@
 # Multiple suspicious user accounts were created
+Sev: Low
+Tactic: Persistence (TA0003)
+Tech: Create Account (T1136)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/multiple-suspicious-user-accounts-were-created
 
-ID: analytics/multiple-suspicious-user-accounts-were-created
-Severity: Low
-Type: analytics
-MITRE: Create Account (T1136)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Identity Analytics
+## Description
 
 A user was observed creating multiple rare user accounts.
 
-## Goal
+## Attacker's goals
 
 Persistence using a valid account.
 
-## Response
+## Investigative actions
 
 Check the user who created the accounts and verify the activity.

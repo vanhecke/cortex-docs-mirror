@@ -1,12 +1,19 @@
 # External Authentication for end users
-
-ID: posture/finding-rules-external-authentication-for-end-users
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: ZENDESK_INSTANCE
+FID: 160002272
+FType: External Authentication for end users is not restricted
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/external-authentication-for-end-users
+
+## Description
 
 Team members can sign in using third-party services. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Log in to Zendesk Admin Center. Go to Account → Security → End users. Scroll to the 'External authentication' section. Enable the 'External authentication' checkbox. Configure your SAML or OpenID Connect provider settings. Click Save.

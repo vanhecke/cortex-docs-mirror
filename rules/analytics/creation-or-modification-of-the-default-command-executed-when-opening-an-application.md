@@ -1,38 +1,35 @@
 # Creation or modification of the default command executed when opening an application
+Sev: Informational
+Tactic: Privilege Escalation (TA0004)
+Tech: Abuse Elevation Control Mechanism: Bypass User Account Control (T1548.002)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/creation-or-modification-of-the-default-command-executed-when-opening-an-application
 
-ID: analytics/creation-or-modification-of-the-default-command-executed-when-opening-an-application
-Severity: Informational
-Type: analytics_bioc
-MITRE: Abuse Elevation Control Mechanism: Bypass User Account Control (T1548.002)
-Tactics: Privilege Escalation (TA0004)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 Creation or modification of these registry keys can cause the execution of the specified programs, bypassing UAC.
 
-## Goal
+## Attacker's goals
 
 Gain higher privileges by bypassing the User Account Control (UAC).
 
-## Response
+## Investigative actions
 
 Check the registry data modified for a potentially malicious command line. Look for processes running matching the command line for malicious activity.
 
-## Variation 1: Creation or modification of the default command executed when opening the Microsoft optional features settings (Fodhelper.exe)
+## Variations (fields that differ from the rule above)
 
-Name: Creation or modification of the default command executed when opening the Microsoft optional features settings (Fodhelper.exe)
-Severity: Medium
+### Creation or modification of the default command executed when opening the Microsoft optional features settings (Fodhelper.exe)
+Sev: Medium
 
-## Variation 2: Creation or modification of the default command executed when opening an MMC application
+### Creation or modification of the default command executed when opening an MMC application
+Sev: Medium
 
-Name: Creation or modification of the default command executed when opening an MMC application
-Severity: Medium
+### Creation or modification of the default command executed when opening Windows backup and restore (sdclt.exe)
+Sev: Medium
 
-## Variation 3: Creation or modification of the default command executed when opening Windows backup and restore (sdclt.exe)
-
-Name: Creation or modification of the default command executed when opening Windows backup and restore (sdclt.exe)
-Severity: Medium
-
-## Variation 4: Creation or modification of the default command executed when opening Windows Store settings (Wsreset.exe)
-
-Name: Creation or modification of the default command executed when opening Windows Store settings (Wsreset.exe)
-Severity: Medium
+### Creation or modification of the default command executed when opening Windows Store settings (Wsreset.exe)
+Sev: Medium

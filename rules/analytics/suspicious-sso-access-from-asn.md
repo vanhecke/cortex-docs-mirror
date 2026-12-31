@@ -1,28 +1,29 @@
 # Suspicious SSO access from ASN
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts: Domain Accounts (T1078.002)
+ReqData: AzureAD; Azure SignIn Log; Idira; Duo; Google Workspace Authentication; Okta; OneLogin; PingOne
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suspicious-sso-access-from-asn
 
-ID: analytics/suspicious-sso-access-from-asn
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Domain Accounts (T1078.002)
-Tactics: Initial Access (TA0001)
-Data sources: AzureAD, Azure SignIn Log, Idira, Duo, Google Workspace Authentication, Okta, OneLogin, PingOne
-Modules: Identity Analytics
+## Description
 
 A suspicious SSO authentication was made by a user.
 
-## Goal
+## Attacker's goals
 
-Use an account that was possibly compromised to gain access to the network.
+[shared B0249]
 
-## Response
+## Investigative actions
 
 Confirm that the activity is benign (e.g. the user has switched locations and providers). Verify if the ASN is an approved ASN to authenticate from. Follow further actions done by the user.
 
-## Variation 1: Suspicious SSO access from ASN via a suspicious IP
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious SSO access from ASN via a suspicious IP
-Severity: Low
+### Suspicious SSO access from ASN via a suspicious IP
+Sev: Low
 
-## Variation 2: Google Workspace - Suspicious SSO access from ASN
-
-Name: Google Workspace - Suspicious SSO access from ASN
+### Google Workspace - Suspicious SSO access from ASN

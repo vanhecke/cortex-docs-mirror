@@ -1,12 +1,20 @@
 # Unauthorized access risk due to a publicly exposed and vulnerable EC2 instance with risky Secrets Manager permissions
-
-ID: posture/detection-rules-unauthorized-access-risk-due-to-a-publicly-exposed-and-vulnerable-ec2-instance-with-risky
-Severity: High
+Sev: High
 Type: Detection
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: POSTURE
+Module: CSPM
+Assets: EC2_INSTANCE
+Clouds: AWS
+FID: 60001105
+FType: Unauthorized access risk due to a publicly exposed and vulnerable EC2 instance with risky Secrets Manager permissions
+GenFinding: yes
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/unauthorized-access-risk-due-to-a-publicly-exposed-and-vulnerable-ec2-instance-with-risky
+
+## Description
 
 Publicly exposed and vulnerable EC2 instances with 'secretsmanager:GetSecretValue' and 'kms:Decrypt' permissions pose a significant security risk. Malicious actors could exploit vulnerabilities to gain unauthorized access, then leverage these permissions to retrieve sensitive secrets stored in Secrets Manager. This compromises sensitive data and potentially enables further lateral movement within the environment. Attackers might scan for publicly accessible EC2 instances, identify known vulnerabilities, and exploit them for initial access. Successful exploitation grants access to the instance and allows the attacker to use the granted permissions to decrypt secrets, potentially leading to data breaches, identity theft, and service disruption. Mitigate this risk by immediately revoking unnecessary 'secretsmanager:GetSecretValue' and 'kms:Decrypt' permissions from the EC2 instance's IAM role. Implement least privilege access control, granting only the permissions absolutely required for the instance's functionality. Regularly scan for vulnerabilities and promptly patch identified weaknesses. Restrict public access to EC2 instances. Ensure all instances are configured with appropriate security groups and network ACLs, limiting inbound and outbound traffic to only essential connections. Immediately investigate and remediate any publicly exposed instances.
 
-## Response
+## Remediation
 
-[INTERNET_EXPOSURE] Restrict access to the AWS EC2 instance by configuring Security group rules Sign in to AWS Console Navigate to EC2 Dashboard Identify the reported EC2 instances that you want to restrict public access Go to the 'Security' tab For each security group listed under the 'Security group' section Select 'Edit inbound rules' Update inbound rules that allow unrestricted access (0.0.0.0/0) such that CIDR range 0.0.0.0/0 do not exists Click 'Save rules' to apply the changes [PERMISSION] Remediation steps: Log in to the AWS console Navigate to the EC2 instance Find the role used by the EC2 instance Navigate to the IAM service Click on Roles Choose the relevant role Under 'Permissions policies', find the relevant policy according to the alert details and remove the risky actions [VULNERABILITY] Investigate, assess, prioritize, and patch high or critical vulnerabilities 1: Investigate the affected software or package. Understand what the vulnerability is, what it affects, and how it can potentially be exploited. 2: Determine the exploitability of the vulnerability based on your system's configurations and environment. For instance, if the vulnerable software is not currently running or if the package is not in use, it may not be exploitable. 3: Prioritize the vulnerabilities that can be exploited remotely as they pose a higher risk. Once prioritized, apply patches or updates to fix the vulnerabilities. If patches are not immediately available, consider implementing temporary workarounds or mitigations to reduce the risk until a patch is released.
+[shared B0257]

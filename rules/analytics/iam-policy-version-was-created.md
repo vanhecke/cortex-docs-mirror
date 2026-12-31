@@ -1,19 +1,22 @@
 # IAM policy version was created
+Sev: Informational
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Account Manipulation: Additional Cloud Roles (T1098.003)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/iam-policy-version-was-created
 
-ID: analytics/iam-policy-version-was-created
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation: Additional Cloud Roles (T1098.003)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 A cloud identity created an AWS-managed IAM policy version.
 
-## Goal
+## Attacker's goals
 
 Add additional cloud roles or permissions to maintain persistent access or escalate permissions.
 
-## Response
+## Investigative actions
 
-Investigate any unusual activity originating from the suspected identity.
+[shared B0247]

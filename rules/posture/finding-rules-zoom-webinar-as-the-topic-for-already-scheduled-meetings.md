@@ -1,12 +1,19 @@
 # Zoom Webinar as the topic for already-scheduled meetings
-
-ID: posture/finding-rules-zoom-webinar-as-the-topic-for-already-scheduled-meetings
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: ZOOM_ACCOUNT
+FID: 160002451
+FType: Zoom Webinar as the topic for already-scheduled meetings is not configured
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/zoom-webinar-as-the-topic-for-already-scheduled-meetings
+
+## Description
 
 Whether to display Zoom Webinar as the topic for already-scheduled meetings. Recommended Value: Should be equal to [ false ]
 
-## Response
+## Remediation
 
 Remediation Instructions: Go to your Zoom settings (zoom.us). Go to Account Management > Account Settings. Under "Schedule Webinar," find "Always display 'Zoom Webinar' as the webinar topic." Toggle this setting.

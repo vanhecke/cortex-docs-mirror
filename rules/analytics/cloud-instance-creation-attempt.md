@@ -1,29 +1,30 @@
 # Cloud instance creation attempt
+Sev: Informational
+Tactic: Stealth (TA0005); Defense Impairment (TA0112)
+Tech: Masquerading (T1036); Modify Cloud Compute Infrastructure: Create Cloud Instance (T1578.002)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/cloud-instance-creation-attempt
 
-ID: analytics/cloud-instance-creation-attempt
-Severity: Informational
-Type: analytics_bioc
-MITRE: Masquerading (T1036), Modify Cloud Compute Infrastructure: Create Cloud Instance (T1578.002)
-Tactics: Stealth (TA0005), Defense Impairment (TA0112)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 An attempt was made to create a cloud compute instance.
 
-## Goal
+## Attacker's goals
 
 Create a new cloud instance to evade detection or leverage it for further malicious activity.
 
-## Response
+## Investigative actions
 
 Review recent activity related to the identity and the created cloud instance.
 
-## Variation 1: EC2 instance creation with admin profile, public IP address and external security group
+## Variations (fields that differ from the rule above)
 
-Name: EC2 instance creation with admin profile, public IP address and external security group
-Severity: High
+### EC2 instance creation with admin profile, public IP address and external security group
+Sev: High
 
-## Variation 2: EC2 instance creation with admin profile and public IP address
-
-Name: EC2 instance creation with admin profile and public IP address
-Severity: Medium
+### EC2 instance creation with admin profile and public IP address
+Sev: Medium

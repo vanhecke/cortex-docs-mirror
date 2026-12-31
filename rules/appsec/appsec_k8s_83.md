@@ -1,11 +1,17 @@
 # The admission control plugin NamespaceLifecycle is not set misconfiguration detected in code
+RuleID: APPSEC_K8S_83
+Sev: LOW
+Cat: Kubernetes
+Subcat: Native Security Controls
+FW: Helm, Kubernetes, Kustomize
+Prov: OTHER
+Tags: cortex-cloud; appsec
+src: iac-security/compute/appsec-k8s-83
 
-ID: appsec/appsec_k8s_83
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 Reject creating objects in a namespace that is undergoing termination. Setting admission control policy to NamespaceLifecycle ensures that objects cannot be created in non-existent namespaces, and that namespaces undergoing termination are not used for creating the new objects. This is recommended to enforce the integrity of the namespace termination process and also for the availability of the newer objects.
 
-## Response
+## How to Fix
 
 Kind: Pod { "apiVersion: v1 kind: Pod metadata: creationTimestamp: null labels: component: kube-apiserver tier: control-plane name: kube-apiserver namespace: kube-system spec: containers: - command: + - kube-apiserver + - --enable-admission-plugins=NamespaceLifecycle image: gcr.io/google_containers/kube-apiserver-amd64:v1.6.0 ...", }

@@ -1,36 +1,33 @@
 # Logs were not collected from a data source for an abnormally long time
+Sev: Low
+Tactic: Impact (TA0040)
+Tech: Network Denial of Service (T1498); Service Stop (T1489)
+ReqData: Health Monitoring Data
+ActP: 14 Days
+TestP: 1 Day
+DedupP: 6 Hours
+src: analytics-alerts/alerts-by-name/logs-were-not-collected-from-a-data-source-for-an-abnormally-long-time
 
-ID: analytics/logs-were-not-collected-from-a-data-source-for-an-abnormally-long-time
-Severity: Low
-Type: analytics
-MITRE: Network Denial of Service (T1498), Service Stop (T1489)
-Tactics: Impact (TA0040)
-Data sources: Health Monitoring Data
+## Description
 
 Logs were not collected from a data source for an abnormally long time.
 
-## Goal
+## Attacker's goals
 
 N/A.
 
-## Response
+## Investigative actions
 
 N/A.
 
-## Variation 1: Logs were not collected from a Windows Event Collector (WEC) for an abnormally long time
+## Variations (fields that differ from the rule above)
 
-Name: Logs were not collected from a Windows Event Collector (WEC) for an abnormally long time
+### Logs were not collected from a Windows Event Collector (WEC) for an abnormally long time
 
-## Variation 2: Logs were not collected from a Microsoft Windows XDR Collector (XDRC) for an abnormally long time
+### Logs were not collected from a Microsoft Windows XDR Collector (XDRC) for an abnormally long time
 
-Name: Logs were not collected from a Microsoft Windows XDR Collector (XDRC) for an abnormally long time
+### Logs were not collected from a data source for an abnormally long time, which indicates a significant stop
+Sev: Medium
 
-## Variation 3: Logs were not collected from a data source for an abnormally long time, which indicates a significant stop
-
-Name: Logs were not collected from a data source for an abnormally long time, which indicates a significant stop
-Severity: Medium
-
-## Variation 4: Logs were not collected from a data source for an abnormally long time, despite a stable and consistent data stream until recently
-
-Name: Logs were not collected from a data source for an abnormally long time, despite a stable and consistent data stream until recently
-Severity: Medium
+### Logs were not collected from a data source for an abnormally long time, despite a stable and consistent data stream until recently
+Sev: Medium

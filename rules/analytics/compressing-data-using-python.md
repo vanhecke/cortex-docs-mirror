@@ -1,18 +1,21 @@
 # Compressing data using python
+Sev: Low
+Tactic: Collection (TA0009)
+Tech: Archive Collected Data: Archive via Library (T1560.002)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/compressing-data-using-python
 
-ID: analytics/compressing-data-using-python
-Severity: Low
-Type: analytics_bioc
-MITRE: Archive Collected Data: Archive via Library (T1560.002)
-Tactics: Collection (TA0009)
-Data sources: XDR Agent
+## Description
 
 Usage of a Python module to compress files.
 
-## Goal
+## Attacker's goals
 
 Collecting and staging data before exfiltration.
 
-## Response
+## Investigative actions
 
 Investigate the process and command line for access to sensitive files.

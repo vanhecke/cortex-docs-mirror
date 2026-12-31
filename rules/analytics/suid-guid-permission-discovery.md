@@ -1,18 +1,21 @@
 # SUID/GUID permission discovery
+Sev: Low
+Tactic: Discovery (TA0007)
+Tech: File and Directory Discovery (T1083)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/suid-guid-permission-discovery
 
-ID: analytics/suid-guid-permission-discovery
-Severity: Low
-Type: analytics_bioc
-MITRE: File and Directory Discovery (T1083)
-Tactics: Discovery (TA0007)
-Data sources: XDR Agent
+## Description
 
 Attackers may search for potential to elevate permissions using binaries that have the SUID or GUID bit enabled.
 
-## Goal
+## Attacker's goals
 
 Attackers may use GUID/SUID binaries to elevate privileges.
 
-## Response
+## Investigative actions
 
 Check whether additional malicious commands were executed from the same process. Verify if the command-line seems suspicious or contains malicious indicators.

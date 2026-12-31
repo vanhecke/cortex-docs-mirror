@@ -1,18 +1,21 @@
 # Possible Email collection using Outlook RPC
+Sev: Informational
+Tactic: Collection (TA0009)
+Tech: Email Collection: Local Email Collection (T1114.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/possible-email-collection-using-outlook-rpc
 
-ID: analytics/possible-email-collection-using-outlook-rpc
-Severity: Informational
-Type: analytics_bioc
-MITRE: Email Collection: Local Email Collection (T1114.001)
-Tactics: Collection (TA0009)
-Data sources: XDR Agent
+## Description
 
 Outlook was executed using RPC by an uncommon parent process, this may be an indication of email collection activities.
 
-## Goal
+## Attacker's goals
 
 An attacker is trying to perform email collection or manipulation using Outlook.
 
-## Response
+## Investigative actions
 
 Investigate the endpoint to determine if it's a legitimate process that is supposed to use Outlook in its operation to send or extract emails.

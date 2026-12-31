@@ -1,0 +1,105 @@
+# Platform documentation index
+
+XSIAM, XDR, Cortex Cloud, Data Security and AgentiX, merged.
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- **Learn about Cortex XSIAM** | contents: INDEX-learn-about-cortex-xsiam.md
+- **Onboard Cortex XSIAM** | contents: INDEX-onboard-cortex-xsiam.md
+- **Configure Cortex XSIAM** | contents: INDEX-configure-cortex-xsiam.md
+- **Protect your endpoints** | contents: INDEX-protect-your-endpoints.md
+- **Detect, Investigate, and respond to threats** | contents: INDEX-detect-investigate-and-respond-to-threat.md
+- **Cloud Security** | contents: INDEX-cloud-security.md
+- **Data Security** | contents: INDEX-data-security.md
+- **Reference and developer docs** | contents: INDEX-reference-and-developer-docs.md
+- **Insights & Tips - Cortex XSIAM** | contents: INDEX-insights-tips-cortex-xsiam.md
+- **Migrating to a new Broker VM image** | contents: INDEX-migrating-to-a-new-broker-vm-image.md
+- **Learn about Cortex XDR** | contents: INDEX-learn-about-cortex-xdr.md
+- **Onboard Cortex XDR** | contents: INDEX-onboard-cortex-xdr.md
+- **Configure Cortex XDR** | contents: INDEX-configure-cortex-xdr.md
+- **Detect, investigate, and respond to threats** | contents: INDEX-detect-investigate-and-respond-to-threat-2.md
+- **Insights & tips - Cortex XDR** | contents: INDEX-insights-tips-cortex-xdr.md
+- **Migrate to a new Broker VM image**
+- **Get started** | contents: INDEX-get-started.md
+- **onboard and configure** | contents: INDEX-onboard-and-configure.md
+- **Cloud inventory and environment**
+- **Cases and issues** | contents: INDEX-cases-and-issues.md
+- **Agentic assistant** | contents: INDEX-agentic-assistant.md
+- **Dashboards and reports**
+- **Compliance**
+- **Cortex Cloud AI Security** | contents: INDEX-cortex-cloud-ai-security.md
+- **Cortex Cloud Application Security** | contents: INDEX-cortex-cloud-application-security.md
+- **code-to-cloud** | contents: INDEX-code-to-cloud.md
+- **Cortex Cloud Data Classification** | contents: INDEX-cortex-cloud-data-classification.md
+- **Cortex Data Security** | contents: INDEX-cortex-data-security.md
+- **Cortex Cloud Identity Security** | contents: INDEX-cortex-cloud-identity-security.md
+- **Cloud Attack Surface Management** | contents: INDEX-cloud-attack-surface-management.md
+- **Network Exposure Detection** | contents: INDEX-network-exposure-detection.md
+- **SAAS SECURITY** | contents: INDEX-saas-security.md
+- **Vulnerability Management** | contents: INDEX-vulnerability-management.md
+- **Agentless disk scanning**
+- **Agentless file integrity monitoring**
+- **Registry scanning** | contents: INDEX-registry-scanning.md
+- **Rules and Policies** | contents: INDEX-rules-and-policies.md
+- **Serverless function posture security** | contents: INDEX-serverless-function-posture-security.md
+- **Data management** | contents: INDEX-data-management.md
+- **Cortex Cloud Data Sources and Connectors** | contents: INDEX-cortex-cloud-data-sources-and-connectors.md
+- **Marketplace** | contents: INDEX-marketplace.md
+- **Cortex CLI**
+- **Cortex Cloud XQL** | contents: INDEX-cortex-cloud-xql.md
+- **Graph Search** | contents: INDEX-graph-search.md
+- **API specification inventory** | contents: INDEX-api-specification-inventory.md
+- **Insights & tips - Cortex Cloud** | contents: INDEX-insights-tips-cortex-cloud.md
+- **Migrate to a new Broker VM Image**
+- Remediation actions | remediation-actions.md | CLOUD-PM | Use Cortex Cloud Posture Management remediation actions to restore files, scan endpoints, isolate devices, and automate recovery workflows.
+- **Onboard and Configure**
+- **Endpoint security**
+- **Threat Management** | contents: INDEX-threat-management.md
+- **Web and API Security (WAAS)** | contents: INDEX-web-and-api-security-waas.md
+- **Asset Managment**
+- **Agentic Assistant chat**
+- **Discovery Engine** | contents: INDEX-discovery-engine.md
+- **Cloud attack surface management**
+- **Network exposure detection** | contents: INDEX-network-exposure-detection-2.md
+- **Saas Security**
+- **Exposure Management**
+- **Registry Scanning**
+- **Data Management**
+- **Serverless Function Posture Security**
+- **Serverless function runtime security** | contents: INDEX-serverless-function-runtime-security.md
+- **Application Security** | contents: INDEX-application-security.md
+- **Application Security Posture Management (ASPM)** | contents: INDEX-application-security-posture-management.md
+- **Software supply chain security** | contents: INDEX-software-supply-chain-security.md
+- **Code Security** | contents: INDEX-code-security.md
+- **Settings** | contents: INDEX-settings.md
+- **Terraform workflows** | contents: INDEX-terraform-workflows.md
+- Get started with Kubernetes Security | readme~k8s.md | K8S | Secure Kubernetes clusters with posture management, compliance checks, and real-time threat protection. | contents: INDEX-get-started-with-kubernetes-security.md
+- Onboard and configure | onboard-and-configure.md | K8S | contents: INDEX-onboard-and-configure-2.md
+- Cloud workload policies and rules | cloud-workload-policies-and-rules.md | K8S | Configure rules and policies to detect and respond to Kubernetes workload security violations. | contents: INDEX-cloud-workload-policies-and-rules.md
+- Explore and investigate | explore-and-investigate.md | K8S | Monitor your environment, investigate security events, and respond to threats. | contents: INDEX-explore-and-investigate.md
+- Maintain and update | maintain-and-update.md | K8S | Manage Kubernetes Connector instances, monitor status, update configuration, and run on-demand cluster scans. | contents: INDEX-maintain-and-update.md
+- Cortex Cloud Outposts | readme.md | OUTPOSTS
+- About Cortex Cloud outposts | about-cortex-cloud-outposts.md | OUTPOSTS
+- Outpost scan concepts | outpost-scan-concepts.md | OUTPOSTS
+- Scanning use cases | scanning-use-cases.md | OUTPOSTS
+- Outpost planning | outpost-planning.md | OUTPOSTS
+- Outpost creation | outpost-creation.md | OUTPOSTS
+- Appendix A: Permissions | appendix-a-permissions.md | OUTPOSTS
+- Appendix B: Managed resources | appendix-b-managed-resources.md | OUTPOSTS
+- Amazon Web Services (AWS) | amazon-web-services-aws.md | OUTPOSTS
+- Microsoft Azure | microsoft-azure.md | OUTPOSTS
+- Google Cloud Platform (GCP) | google-cloud-platform-gcp.md | OUTPOSTS
+- **Get started with Cortex Data Security** | contents: INDEX-get-started-with-cortex-data-security.md
+- **Agentic AI & Cortex Agentic Assistant** | contents: INDEX-agentic-ai-cortex-agentic-assistant.md
+- **Onboard and configure** | contents: INDEX-onboard-and-configure-3.md
+- **AI Security** | contents: INDEX-ai-security.md
+- **Cortex Data Security Data Sources and Connectors** | contents: INDEX-cortex-data-security-data-sources-and-co.md
+- **Inventory & Monitoring** | contents: INDEX-inventory-monitoring.md
+- **Issue Management** | contents: INDEX-issue-management.md
+- **Advanced tools** | contents: INDEX-advanced-tools.md
+- **Learn about Cortex AgentiX** | contents: INDEX-learn-about-cortex-agentix.md
+- **Onboard Cortex AgentiX** | contents: INDEX-onboard-cortex-agentix.md
+- **Configure Cortex AgentiX** | contents: INDEX-configure-cortex-agentix.md
+- **Detect, Investigate, and Respond to Threats** | contents: INDEX-detect-investigate-and-respond-to-threat-3.md
+- **Reference and Developer Docs** | contents: INDEX-reference-and-developer-docs-2.md
+- **Insights & tips - Cortex AgentiX** | contents: INDEX-insights-tips-cortex-agentix.md

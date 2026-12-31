@@ -1,29 +1,30 @@
 # Kubernetes environment enumeration activity
-
-ID: analytics/kubernetes-environment-enumeration-activity
-Severity: Informational
-Type: analytics
-MITRE: Container and Resource Discovery (T1613)
-Tactics: Discovery (TA0007)
-Data sources: XDR Agent
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Container and Resource Discovery (T1613)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT
+ActP: 14 Days
+TestP: 10 Minutes
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/kubernetes-environment-enumeration-activity
+
+## Description
 
 Multiple resources within a Kubernetes cluster were enumerated. This may indicate an adversary attempting to map the Kubernetes environment and discover resources that may assist to perform additional attacks within the environment.
 
-## Goal
+## Attacker's goals
 
 Map the Kubernetes cluster environment and detect potential resources to abuse.
 
-## Response
+## Investigative actions
 
 Identify which Kubernetes resources were discovered. Investigate whether affected resources were used to extract sensitive information.
 
-## Variation 1: Kubernetes environment enumeration activity from a pod
+## Variations (fields that differ from the rule above)
 
-Name: Kubernetes environment enumeration activity from a pod
-Severity: Medium
+### Kubernetes environment enumeration activity from a pod
+Sev: Medium
 
-## Variation 2: Suspicious Kubernetes environment enumeration activity
-
-Name: Suspicious Kubernetes environment enumeration activity
-Severity: Low
+### Suspicious Kubernetes environment enumeration activity
+Sev: Low

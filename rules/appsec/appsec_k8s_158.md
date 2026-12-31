@@ -1,11 +1,17 @@
 # Kubernetes Roles and ClusterRoles that grant permissions to escalate Roles or ClusterRole are not mi
+RuleID: APPSEC_K8S_158
+Sev: MEDIUM
+Cat: Kubernetes
+Subcat: Access Control
+FW: Helm, Kubernetes, Kustomize
+Prov: OTHER
+Tags: cortex-cloud; appsec
+src: iac-security/iam/appsec-k8s-158
 
-ID: appsec/appsec_k8s_158
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 Role or ClusterRoles that grant permissions to escalate Roles or ClusterRoles should be minimized to reduce powerful identities in the cluster. Such Roles and ClusterRoles can add arbitrary permissions to arbitrary identities. Escalating Roles can add permissions over a namespace, while escalating ClusterRoles can add permissions over the entire cluster. Minimize such Roles and ClusterRoles to limit the number of powerful credentials that if compromised could escalate privileges and possibly take over the entire cluster.
 
-## Response
+## How to Fix
 
 Kind: ClusterRole, Role Arguments: rules ClusterRoles and Roles that grant the "escalate" verbs over "clusterroles" or "roles" in the "rbac.authorization.k8s.io" API group should be minimized. kind: ClusterRole apiVersion: rbac.authorization.k8s.io/v1 metadata: name: <ClusterRole-name> rules: - apiGroups: ["rbac.authorization.k8s.io"] resources: ["roles", "clusterrolebindings"] verbs: ["get", "list", "create", "update"] x- apiGroups: ["rbac.authorization.k8s.io"] x resources: ["clusterroles"] x verbs: ["escalate"]

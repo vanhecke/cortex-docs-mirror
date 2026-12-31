@@ -1,24 +1,27 @@
 # Execution of command from within a Kubernetes pod using kubelet credentials
-
-ID: analytics/execution-of-command-from-within-a-kubernetes-pod-using-kubelet-credentials
-Severity: Low
-Type: analytics_bioc
-MITRE: Access Token Manipulation (T1134)
-Tactics: Privilege Escalation (TA0004)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Privilege Escalation (TA0004)
+Tech: Access Token Manipulation (T1134)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/execution-of-command-from-within-a-kubernetes-pod-using-kubelet-credentials
+
+## Description
 
 A command was executed from within a Kubernetes pod using Kubelet credentials. This activity allows an attacker to impersonate the node and perform privileged operations against the cluster API.
 
-## Goal
+## Attacker's goals
 
 Usage of the Kubernetes API server to perform operations inside the cluster.
 
-## Response
+## Investigative actions
 
 Check if there is an active attack against the Kubernetes cluster.
 
-## Variation 1: Unusual execution of command from within a Kubernetes pod using kubelet credentials
+## Variations (fields that differ from the rule above)
 
-Name: Unusual execution of command from within a Kubernetes pod using kubelet credentials
-Severity: Medium
+### Unusual execution of command from within a Kubernetes pod using kubelet credentials
+Sev: Medium

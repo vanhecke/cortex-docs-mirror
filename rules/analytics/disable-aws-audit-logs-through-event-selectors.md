@@ -1,20 +1,23 @@
 # Disable AWS audit logs through Event Selectors
-
-ID: analytics/disable-aws-audit-logs-through-event-selectors
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools: Disable or Modify Cloud Log (T1685.002)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools: Disable or Modify Cloud Log (T1685.002)
+ReqData: AWS Audit Log
+DetMods: Cloud
 Tags: Cloud Log Tampering Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/disable-aws-audit-logs-through-event-selectors
+
+## Description
 
 An AWS Cloudtrail Event Selector was modified. An attacker might use this technique to disable audit logs.
 
-## Goal
+## Attacker's goals
 
 Evade detection by filtering out audit logs.
 
-## Response
+## Investigative actions
 
 Review the new event selector policy. Check The cloud identity activity prior/after to the event selectors policy modification.

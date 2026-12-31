@@ -1,34 +1,33 @@
 # Conhost.exe spawned a suspicious cmd process
-
-ID: analytics/conhost-exe-spawned-a-suspicious-cmd-process
-Severity: Low
-Type: analytics_bioc
-MITRE: System Binary Proxy Execution (T1218)
-Tactics: Stealth (TA0005)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Stealth (TA0005)
+Tech: System Binary Proxy Execution (T1218)
+ReqData: XDR Agent
 Tags: LOLBIN Execution Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/conhost-exe-spawned-a-suspicious-cmd-process
+
+## Description
 
 Attackers may abuse the conhost process to execute malicious files and evade detection.
 
-## Goal
+## Attacker's goals
 
 Investigate the processes being spawned on the host for malicious activities.
 
-## Response
+## Investigative actions
 
 An adversary may use the conhost process to evade detection.
 
-## Variation 1: Conhost.exe spawned a suspicious powershell encoded command
+## Variations (fields that differ from the rule above)
 
-Name: Conhost.exe spawned a suspicious powershell encoded command
-Severity: High
+### Conhost.exe spawned a suspicious powershell encoded command
+Sev: High
 
-## Variation 2: Conhost.exe spawned a suspicious scripting process with long command line
+### Conhost.exe spawned a suspicious scripting process with long command line
+Sev: Medium
 
-Name: Conhost.exe spawned a suspicious scripting process with long command line
-Severity: Medium
-
-## Variation 3: Conhost.exe spawned a suspicious child process
-
-Name: Conhost.exe spawned a suspicious child process
-Severity: Medium
+### Conhost.exe spawned a suspicious child process
+Sev: Medium

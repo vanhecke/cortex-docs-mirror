@@ -1,30 +1,31 @@
 # GCP Storage Bucket deletion
-
-ID: analytics/gcp-storage-bucket-deletion
-Severity: Informational
-Type: analytics_bioc
-MITRE: Data Destruction (T1485)
-Tactics: Impact (TA0040)
-Data sources: Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: Data Destruction (T1485)
+ReqData: Gcp Audit Log
+DetMods: Cloud
 Tags: Cloud Data Asset Disaster Recovery Risks, Data Detection & Response
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 3 Hours
+src: analytics-alerts/alerts-by-name/gcp-storage-bucket-deletion
+
+## Description
 
 A GCP bucket was deleted. An attacker might use this technique to destroy business data and its workflows.
 
-## Goal
+## Attacker's goals
 
 Data destruction.
 
-## Response
+## Investigative actions
 
 Check which data was deleted from the bucket.
 
-## Variation 1: First time seen deleting a GCP Storage Bucket containing sensitive data
+## Variations (fields that differ from the rule above)
 
-Name: First time seen deleting a GCP Storage Bucket containing sensitive data
-Severity: Medium
+### First time seen deleting a GCP Storage Bucket containing sensitive data
+Sev: Medium
 
-## Variation 2: GCP Storage Bucket containing sensitive data was deleted
-
-Name: GCP Storage Bucket containing sensitive data was deleted
-Severity: Low
+### GCP Storage Bucket containing sensitive data was deleted
+Sev: Low

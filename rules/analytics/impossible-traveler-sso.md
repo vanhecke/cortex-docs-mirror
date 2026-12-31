@@ -1,34 +1,33 @@
 # Impossible traveler - SSO
+Sev: Low
+Tactic: Credential Access (TA0006); Resource Development (TA0042)
+Tech: Compromise Accounts (T1586); Brute Force: Password Guessing (T1110.001)
+ReqData: AzureAD; Azure SignIn Log; Idira; Duo; Google Workspace Authentication; Okta; OneLogin; PingOne
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 6 Hours
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/impossible-traveler-sso
 
-ID: analytics/impossible-traveler-sso
-Severity: Low
-Type: analytics
-MITRE: Compromise Accounts (T1586), Brute Force: Password Guessing (T1110.001)
-Tactics: Credential Access (TA0006), Resource Development (TA0042)
-Data sources: AzureAD, Azure SignIn Log, Idira, Duo, Google Workspace Authentication, Okta, OneLogin, PingOne
-Modules: Identity Analytics
+## Description
 
 User connected from several remote countries, at least one of which is not commonly used in the organization, within a short period of time. This may indicate the account is compromised.
 
-## Goal
+## Attacker's goals
 
 Gain user-account credentials.
 
-## Response
+## Investigative actions
 
 Check if the user routed their traffic via a VPN, or shared their credentials with a remote employee.
 
-## Variation 1: Impossible traveler - non-interactive SSO authentication
+## Variations (fields that differ from the rule above)
 
-Name: Impossible traveler - non-interactive SSO authentication
-Severity: Informational
+### Impossible traveler - non-interactive SSO authentication
+Sev: Informational
 
-## Variation 2: Possible Impossible traveler via SSO
+### Possible Impossible traveler via SSO
+Sev: Informational
 
-Name: Possible Impossible traveler via SSO
-Severity: Informational
-
-## Variation 3: SSO impossible traveler from a VPN or proxy
-
-Name: SSO impossible traveler from a VPN or proxy
-Severity: Informational
+### SSO impossible traveler from a VPN or proxy
+Sev: Informational

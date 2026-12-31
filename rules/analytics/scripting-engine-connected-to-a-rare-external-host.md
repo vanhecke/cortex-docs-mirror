@@ -1,35 +1,34 @@
 # Scripting engine connected to a rare external host
-
-ID: analytics/scripting-engine-connected-to-a-rare-external-host
-Severity: Low
-Type: analytics_bioc
-MITRE: Application Layer Protocol (T1071), Command and Scripting Interpreter (T1059)
-Tactics: Command and Control (TA0011), Execution (TA0002)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Command and Control (TA0011); Execution (TA0002)
+Tech: Application Layer Protocol (T1071); Command and Scripting Interpreter (T1059)
+ReqData: XDR Agent
 Tags: EDR Windows C2 Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/scripting-engine-connected-to-a-rare-external-host
+
+## Description
 
 Scripts connecting to external IP addresses may be sanctioned IT scripts. However, when those external IP addresses are only receiving connections from a few specific endpoints in the organization, these scripts may be an indicator of more suspicious activity. Security testers and adversaries use offensive frameworks that employ forms of scripting which result in this type of network activity.
 
-## Goal
+## Attacker's goals
 
 Connect to the attacker's Command and Control server.
 
-## Response
+## Investigative actions
 
 Check the external address the process connects to. Fetch and investigate the executed script.
 
-## Variation 1: Scripting engine failed to connect to a rare external host
+## Variations (fields that differ from the rule above)
 
-Name: Scripting engine failed to connect to a rare external host
-Severity: Informational
+### Scripting engine failed to connect to a rare external host
+Sev: Informational
 
-## Variation 2: Scripting engine with a modified image name connected to a rare external host
+### Scripting engine with a modified image name connected to a rare external host
+Tactic: Command and Control (TA0011); Execution (TA0002); Stealth (TA0005)
+Tech: Application Layer Protocol (T1071); Command and Scripting Interpreter (T1059); Masquerading (T1036)
 
-Name: Scripting engine with a modified image name connected to a rare external host
-MITRE: Application Layer Protocol (T1071), Command and Scripting Interpreter (T1059), Masquerading (T1036)
-Tactics: Command and Control (TA0011), Execution (TA0002), Stealth (TA0005)
-
-## Variation 3: Windows LOLBIN scripting engine connected to a rare external host
-
-Name: Windows LOLBIN scripting engine connected to a rare external host
-Severity: Medium
+### Windows LOLBIN scripting engine connected to a rare external host
+Sev: Medium

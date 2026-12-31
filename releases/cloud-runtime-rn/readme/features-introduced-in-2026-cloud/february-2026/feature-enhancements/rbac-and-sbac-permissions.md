@@ -1,0 +1,12 @@
+# RBAC and SBAC permissions
+Applies to: CLOUD CLOUD-RT
+src: cortex-cloud-runtime-security-rn/readme/features-introduced-in-2026-cloud/february-2026/feature-enhancements/rbac-and-sbac-permissions
+
+| FEATURE | DESCRIPTION |
+|---|---|
+| Manage access to objects | Enforce least privileged access by managing individual instances of dashboards. New, optional object-based permissions provide granular control over specific items. This unified **Objects** approach allows you to decide exactly who can view or edit each specific dashboard by sharing it with others as **Viewer** or **Editor**. |
+| Enhanced Asset SBAC logs | Gain a more complete and transparent record of your environment configurations with expanded tracking. We updated Management Audit Logs to include all changes related to asset-led Scope-Based Access Control (SBAC). |
+| SBAC for cases and issues without inventory assets or endpoints | Secure your data visibility with stricter default access for cases and issues without specific asset or endpoint references. You can now separately configure which users have access to issues and cases that lack an asset reference or where the referenced asset is not in All Assets and All Endpoints inventories. We added a new optional setting to ensure authorized users can still view all relevant data.
+This change affects users who previously had visibility into these items by default. To restore access, administrators must manually enable the new setting in the user's role configuration. For detailed instructions, see Manage User Scope.
+|
+| Secure issue exclusion access | Keep sensitive data private while managing Issues effectively. When defining user roles, you can now restrict access to the Issue Exclusions page, so only authorized users can view and manage Issue exclusion rules, protecting the associated data. |

@@ -1,31 +1,36 @@
 # A suspicious direct syscall was executed
-
-ID: analytics/a-suspicious-direct-syscall-was-executed
-Severity: Low
-Type: analytics_bioc
-MITRE: Native API (T1106)
-Tactics: Execution (TA0002)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Low
+Tactic: Execution (TA0002)
+Tech: Native API (T1106)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Direct Syscall Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-suspicious-direct-syscall-was-executed
+
+## Description
 
 A suspicious direct syscall was executed.
 
-## Goal
+## Attacker's goals
 
 An attacker might try to use direct syscalls to evade detection from a legitimate program.
 
-## Response
+## Investigative actions
 
 Investigate the direct syscall-mapped image to verify if it is malicious. Check if this direct syscall is part of the process execution flow.
 
-## Variation 1: A suspicious direct syscall was executed by unsigned process from a user folder
+## Variations (fields that differ from the rule above)
 
-Name: A suspicious direct syscall was executed by unsigned process from a user folder
-Severity: High
-Description: A suspicious direct syscall was executed by unsigned process from a user folder.
+### A suspicious direct syscall was executed by unsigned process from a user folder
+Sev: High
 
-## Variation 2: A suspicious direct syscall was executed by a DLL host application
+**Description:**
+A suspicious direct syscall was executed by unsigned process from a user folder.
 
-Name: A suspicious direct syscall was executed by a DLL host application
-Severity: Medium
-Description: A suspicious direct syscall was executed by a DLL host application.
+### A suspicious direct syscall was executed by a DLL host application
+Sev: Medium
+
+**Description:**
+A suspicious direct syscall was executed by a DLL host application.

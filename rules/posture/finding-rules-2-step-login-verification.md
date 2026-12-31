@@ -1,12 +1,19 @@
 # 2-Step Login Verification
-
-ID: posture/finding-rules-2-step-login-verification
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: BOX_ORGANIZATION
+FID: 160000721
+FType: 2-Step Login Verification is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/2-step-login-verification
 
-This setting enforces 2FA for all members of the Organization during login. This will add an extra layer of security to the user's account. Recommended Value: Should be equal to [ true ]
+## Description
 
-## Response
+[shared B0259]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on the 'Admin Console' at the bottom left corner. Click on 'Enterprise Settings' in the left menu. Click on 'Security' under the navigation tab. Navigate to the '2-Step Login Verification' section. Click on the 'Edit configuration' button. Manage '2-Step verification for External Collaborators' under the pop-up as per requirement. Click on 'save'button.

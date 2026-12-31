@@ -1,12 +1,19 @@
 # Enforce two-factor authentication (2FA) for all user
-
-ID: posture/finding-rules-enforce-two-factor-authentication-2fa-for-all-user
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: BUSINESSMAP_INSTANCE
+FID: 160002738
+FType: Two-Factor Authentication is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enforce-two-factor-authentication-2fa-for-all-user
 
-This setting enforces 2FA for all members of the Organization during login. This will add an extra layer of security to the user's account. Recommended Value: Should be equal to [ true ]
+## Description
 
-## Response
+[shared B0259]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on the 'Gear icon' on top right corner. Navigate and click on 'Security & Audit' section. Navigate to the 'Password policy: Enforce two-factor authentication (2FA) for all user' section. Toggle the 'Password policy: Enforce two-factor authentication (2FA) for all user' to the suggested value.

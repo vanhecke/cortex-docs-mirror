@@ -1,19 +1,22 @@
 # A cloud identity started a Cloud Shell session
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: Command and Scripting Interpreter: Cloud API (T1059.009)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-cloud-identity-started-a-cloud-shell-session
 
-ID: analytics/a-cloud-identity-started-a-cloud-shell-session
-Severity: Informational
-Type: analytics_bioc
-MITRE: Command and Scripting Interpreter: Cloud API (T1059.009)
-Tactics: Execution (TA0002)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 A cloud identity started a Cloud Shell session.
 
-## Goal
+## Attacker's goals
 
 Abuse cloud APIs to execute malicious commands.
 
-## Response
+## Investigative actions
 
-Investigate any unusual activity originating from the suspected identity.
+[shared B0247]

@@ -1,24 +1,27 @@
 # Exchange DKIM signing configuration disabled
+Sev: Low
+Tactic: Initial Access (TA0001); Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685); Phishing (T1566)
+ReqData: Office 365 Audit
+DetMods: Identity Threat Module, SaaS Threat Detection, Email
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/exchange-dkim-signing-configuration-disabled
 
-ID: analytics/exchange-dkim-signing-configuration-disabled
-Severity: Low
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685), Phishing (T1566)
-Tactics: Initial Access (TA0001), Defense Impairment (TA0112)
-Data sources: Office 365 Audit
-Modules: Identity Threat Module, SaaS Threat Detection, Email
+## Description
 
 A user disabled an Exchange DomainKeys Identified Mail (DKIM) signing configuration. DKIM helps ensure that emails are authorized and not spoofed.
 
-## Goal
+## Attacker's goals
 
 An attacker is attempting to evade detection.
 
-## Response
+## Investigative actions
 
 Follow further actions done by the account. Verify that the configuration change was expected. Check for a possible phishing campaign on the organization.
 
-## Variation 1: A recently configured Exchange DKIM signing configuration was disabled
+## Variations (fields that differ from the rule above)
 
-Name: A recently configured Exchange DKIM signing configuration was disabled
-Severity: Informational
+### A recently configured Exchange DKIM signing configuration was disabled
+Sev: Informational

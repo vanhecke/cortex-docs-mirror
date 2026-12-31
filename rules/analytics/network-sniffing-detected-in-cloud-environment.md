@@ -1,28 +1,29 @@
 # Network sniffing detected in Cloud environment
+Sev: Informational
+Tactic: Credential Access (TA0006); Discovery (TA0007)
+Tech: Network Sniffing (T1040)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/network-sniffing-detected-in-cloud-environment
 
-ID: analytics/network-sniffing-detected-in-cloud-environment
-Severity: Informational
-Type: analytics_bioc
-MITRE: Network Sniffing (T1040)
-Tactics: Credential Access (TA0006), Discovery (TA0007)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 A network sniffing tool was used in a cloud environment.
 
-## Goal
+## Attacker's goals
 
 Adversaries may sniff network traffic to capture information about an environment, including authentication material passed over the network.
 
-## Response
+## Investigative actions
 
 Check the targeted resources and the sniffing policy. Check The cloud identity activity prior/after the network sniffing.
 
-## Variation 1: Unusual Network sniffing detected in Cloud environment
+## Variations (fields that differ from the rule above)
 
-Name: Unusual Network sniffing detected in Cloud environment
-Severity: Low
+### Unusual Network sniffing detected in Cloud environment
+Sev: Low
 
-## Variation 2: Successful Network sniffing detected in Cloud environment
-
-Name: Successful Network sniffing detected in Cloud environment
+### Successful Network sniffing detected in Cloud environment

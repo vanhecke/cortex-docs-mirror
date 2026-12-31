@@ -1,20 +1,23 @@
 # Unusual AI model invocation
-
-ID: analytics/unusual-ai-model-invocation
-Severity: Informational
-Type: analytics_bioc
-MITRE: Command and Scripting Interpreter: Cloud API (T1059.009)
-Tactics: Execution (TA0002)
-Data sources: AWS Audit Log, Gcp Audit Log
-Modules: Cloud
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: Command and Scripting Interpreter: Cloud API (T1059.009)
+ReqData: AWS Audit Log; Gcp Audit Log
+DetMods: Cloud
 Tags: Cloud AI Infrastructure Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/unusual-ai-model-invocation
+
+## Description
 
 A cloud identity invoked an AI model for the first time. MITRE ATLAS Technique: AML.T0050 - Command and Scripting Interpreter.
 
-## Goal
+## Attacker's goals
 
 Gain access to AI models.
 
-## Response
+## Investigative actions
 
 Examine which AI models were invoked. Investigate any unusual activity originating from the suspected identity.

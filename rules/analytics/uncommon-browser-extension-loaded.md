@@ -1,19 +1,22 @@
 # Uncommon browser extension loaded
-
-ID: analytics/uncommon-browser-extension-loaded
-Severity: Informational
-Type: analytics_bioc
-MITRE: Software Extensions: Browser Extensions (T1176.001)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Software Extensions: Browser Extensions (T1176.001)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Chromium Extensions Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-browser-extension-loaded
+
+## Description
 
 An uncommon browser extension was loaded by a Chromium-based browser.
 
-## Goal
+## Attacker's goals
 
 Gain persistency on a machine and steal sensitive browsing data.
 
-## Response
+## Investigative actions
 
 Investigate the extension and how it was loaded. Check if this extension is currently present at the relevant extensions web store by looking up for its extension ID.

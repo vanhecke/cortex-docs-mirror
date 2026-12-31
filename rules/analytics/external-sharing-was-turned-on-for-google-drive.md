@@ -1,35 +1,34 @@
 # External Sharing was turned on for Google Drive
-
-ID: analytics/external-sharing-was-turned-on-for-google-drive
-Severity: Informational
-Type: analytics_bioc
-MITRE: Transfer Data to Cloud Account (T1537)
-Tactics: Exfiltration (TA0010)
-Data sources: Google Workspace Audit Logs
-Modules: Identity Threat Module, SaaS Threat Detection
+Sev: Informational
+Tactic: Exfiltration (TA0010)
+Tech: Transfer Data to Cloud Account (T1537)
+ReqData: Google Workspace Audit Logs
+DetMods: Identity Threat Module, SaaS Threat Detection
 Tags: Google Workspace
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/external-sharing-was-turned-on-for-google-drive
+
+## Description
 
 An identity has modified Google Drive sharing settings and allowed external sharing.
 
-## Goal
+## Attacker's goals
 
 Adversaries may exfiltrate data, such as sensitive documents.
 
-## Response
+## Investigative actions
 
 Check if the identity intended to perform this action or look for signs that the user account is compromised (e.g. abnormal logins, unusual activity). check the new setting details. Follow further actions done by the account.
 
-## Variation 1: External Sharing was turned on for Google Drive by a non Google Workspace administrative user from an unusual ASN
+## Variations (fields that differ from the rule above)
 
-Name: External Sharing was turned on for Google Drive by a non Google Workspace administrative user from an unusual ASN
-Severity: Low
+### External Sharing was turned on for Google Drive by a non Google Workspace administrative user from an unusual ASN
+Sev: Low
 
-## Variation 2: External Sharing was turned on for Google Drive by a non Google Workspace administrative user
+### External Sharing was turned on for Google Drive by a non Google Workspace administrative user
+Sev: Low
 
-Name: External Sharing was turned on for Google Drive by a non Google Workspace administrative user
-Severity: Low
-
-## Variation 3: External Sharing was turned on for Google Drive from an unusual ASN
-
-Name: External Sharing was turned on for Google Drive from an unusual ASN
-Severity: Low
+### External Sharing was turned on for Google Drive from an unusual ASN
+Sev: Low

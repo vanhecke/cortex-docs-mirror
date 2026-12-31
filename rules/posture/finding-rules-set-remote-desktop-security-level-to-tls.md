@@ -1,12 +1,19 @@
 # Set 'Remote Desktop security level' to 'TLS'
-
-ID: posture/finding-rules-set-remote-desktop-security-level-to-tls
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000514
+FType: Remote Desktop security level' to 'TLS is not set
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/set-remote-desktop-security-level-to-tls
+
+## Description
 
 Set the Remote Desktop security level to TLS to ensure secure remote connections. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

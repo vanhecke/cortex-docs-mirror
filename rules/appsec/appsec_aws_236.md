@@ -1,11 +1,17 @@
 # AWS AMI copying does not use a Customer Managed Key (CMK) misconfiguration detected in code
+RuleID: APPSEC_AWS_236
+Sev: LOW
+Cat: Storage
+Subcat: Encryption
+FW: Terraform
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/storage/appsec-aws-236
 
-ID: appsec/appsec_aws_236
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule identifies AMI copies which are encrypted with default KMS keys and not with Keys managed by Customer. It is a best practice to use customer-managed KMS Keys to encrypt your AMI copies data. It gives you full control over the encrypted data.
 
-## Response
+## How to Fix
 
 resource "aws_ami_copy" "pass" { name = "terraform-example" description = "A copy of ami-xxxxxxxx" source_ami_id = "ami-xxxxxxxx" source_ami_region = "us-west-1" encrypted = true #default is false kms_key_id = aws_kms_key.copy.arn tags = { Name = "HelloWorld" test = "failed" } }

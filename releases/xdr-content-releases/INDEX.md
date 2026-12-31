@@ -1,0 +1,100 @@
+# Cortex XDR Content Releases
+
+One line per page: title | file | applies to | description. Indented lines are subpages. Bold lines are sections without a page of their own.
+
+- Cortex XDR Content Releases | readme.md | AGENT
+  - 2550 | readme/2550.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2540 | readme/2540.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2530 | readme/2530.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2520 | readme/2520.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2510 | readme/2510.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2500 | readme/2500.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2490 | readme/2490.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2480 | readme/2480.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2470 | readme/2470.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2460 | readme/2460.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2450 | readme/2450.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2440 | readme/2440.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2430 | readme/2430.md | AGENT | Content update release notes for current versions of the Cortex XDR agent.
+  - 2420 | readme/2420.md | AGENT
+  - 2410 | readme/2410.md | AGENT
+  - 2400 | readme/2400.md | AGENT
+  - 2390 | readme/2390.md | AGENT
+  - 2380 | readme/2380.md | AGENT
+  - 2370 | readme/2370.md | AGENT
+  - 2360 | readme/2360.md | AGENT
+  - 2350 | readme/2350.md | AGENT
+  - 2340 | readme/2340.md | AGENT
+  - 2330 | readme/2330.md | AGENT
+  - 2320 | readme/2320.md | AGENT
+  - 2310 | readme/2310.md | AGENT
+  - 2300 | readme/2300.md | AGENT
+  - 2290 | readme/2290.md | AGENT
+  - 2280 | readme/2280.md | AGENT
+  - 2270 | readme/2270.md | AGENT
+  - 2260 | readme/2260.md | AGENT
+  - 2250 | readme/2250.md | AGENT
+  - 2240 | readme/2240.md | AGENT
+  - 2230 | readme/2230.md | AGENT
+  - 2220 | readme/2220.md | AGENT
+  - 2210 | readme/2210.md | AGENT
+  - 2200 | readme/2200.md | AGENT
+  - 2190 | readme/2190.md | AGENT
+  - 2180 | readme/2180.md | AGENT
+  - 2170 | readme/2170.md | AGENT
+  - 2160 | readme/2160.md | AGENT
+  - 2150 | readme/2150.md | AGENT
+  - 2140 | readme/2140.md | AGENT
+  - 2130 | readme/2130.md | AGENT
+  - 2120 | readme/2120.md | AGENT
+  - 2110 | readme/2110.md | AGENT
+  - 2100 | readme/2100.md | AGENT
+  - 2090 | readme/2090.md | AGENT
+  - 2080 | readme/2080.md | AGENT
+  - 2070 | readme/2070.md | AGENT
+  - 2060 | readme/2060.md | AGENT
+  - 2050 | readme/2050.md | AGENT
+  - 2040 | readme/2040.md | AGENT
+  - 2030 | readme/2030.md | AGENT
+  - 2020 | readme/2020.md | AGENT
+  - 2010 | readme/2010.md | AGENT
+  - 2000 | readme/2000.md | AGENT
+  - 1990 | readme/1990.md | AGENT
+  - 1980 | readme/1980.md | AGENT
+  - 1970 | readme/1970.md | AGENT
+  - 1960 | readme/1960.md | AGENT
+  - 1950 | readme/1950.md | AGENT
+  - 1940 | readme/1940.md | AGENT
+  - 1930 | readme/1930.md | AGENT
+  - 1920 | readme/1920.md | AGENT
+  - 1910 | readme/1910.md | AGENT
+  - 1900 | readme/1900.md | AGENT
+  - 1890 | readme/1890.md | AGENT
+  - 1880 | readme/1880.md | AGENT
+  - 1870 | readme/1870.md | AGENT
+  - 1860 | readme/1860.md | AGENT
+  - 1850 | readme/1850.md | AGENT
+  - 1840 | readme/1840.md | AGENT
+  - 1830 | readme/1830.md | AGENT
+  - 1820 | readme/1820.md | AGENT
+  - 1810 | readme/1810.md | AGENT
+  - 1800 | readme/1800.md | AGENT
+  - 1790 | readme/1790.md | AGENT
+  - 1780 | readme/1780.md | AGENT
+  - 1770 | readme/1770.md | AGENT
+  - 1760 | readme/1760.md | AGENT
+  - 1750 | readme/1750.md | AGENT
+  - 1740 | readme/1740.md | AGENT
+  - 1730 | readme/1730.md | AGENT
+  - 1720 | readme/1720.md | AGENT
+  - 1710 | readme/1710.md | AGENT
+  - 1700 | readme/1700.md | AGENT
+  - 1690 | readme/1690.md | AGENT
+  - 1680 | readme/1680.md | AGENT
+  - 1670 | readme/1670.md | AGENT
+  - 1660 | readme/1660.md | AGENT
+  - 1650 | readme/1650.md | AGENT
+  - 1640 | readme/1640.md | AGENT
+  - 1630 | readme/1630.md | AGENT
+  - 1620 | readme/1620.md | AGENT
+  - 1610 | readme/1610.md | AGENT

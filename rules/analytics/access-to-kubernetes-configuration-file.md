@@ -1,29 +1,30 @@
 # Access to Kubernetes configuration file
-
-ID: analytics/access-to-kubernetes-configuration-file
-Severity: Informational
-Type: analytics_bioc
-MITRE: Unsecured Credentials: Credentials In Files (T1552.001)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+Sev: Informational
+Tactic: Credential Access (TA0006)
+Tech: Unsecured Credentials: Credentials In Files (T1552.001)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
 Tags: Kubernetes - AGENT, Kubernetes Sensitive File Access Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/access-to-kubernetes-configuration-file
+
+## Description
 
 A process accessed a Kubernetes node configuration file.
 
-## Goal
+## Attacker's goals
 
 Gain access to the Kubernetes environment.
 
-## Response
+## Investigative actions
 
 Look for additional suspicious activities. Verify if the exposed credentials were used to access the API server. Investigate which operations were used against the Kubernetes cluster with the exposed credentials.
 
-## Variation 1: Access to Kubernetes configuration file by an unusual process
+## Variations (fields that differ from the rule above)
 
-Name: Access to Kubernetes configuration file by an unusual process
-Severity: Low
+### Access to Kubernetes configuration file by an unusual process
+Sev: Low
 
-## Variation 2: Access to Kubernetes configuration file in a suspicious Kubernetes context
-
-Name: Access to Kubernetes configuration file in a suspicious Kubernetes context
-Severity: Low
+### Access to Kubernetes configuration file in a suspicious Kubernetes context
+Sev: Low

@@ -1,12 +1,19 @@
 # Enable 'Limit local account use of blank passwords to console logon only'
-
-ID: posture/finding-rules-enable-limit-local-account-use-of-blank-passwords-to-console-logon-only
-Severity: Medium
+Sev: Medium
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000602
+FType: Limit local account use of blank passwords to console logon only is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-limit-local-account-use-of-blank-passwords-to-console-logon-only
+
+## Description
 
 Enable 'Limit local account use of blank passwords to console logon only' to restrict the use of blank passwords to physical console logons, enhancing security. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

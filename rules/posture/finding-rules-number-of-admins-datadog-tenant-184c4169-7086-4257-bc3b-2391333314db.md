@@ -1,12 +1,19 @@
 # Number of Admins
-
-ID: posture/finding-rules-number-of-admins-datadog-tenant-184c4169-7086-4257-bc3b-2391333314db
-Severity: High
+Sev: High
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: DATADOG_TENANT
+FID: 160001231
+FType: Number of Account Admins is not reviewed
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/number-of-admins-datadog-tenant-184c4169-7086-4257-bc3b-2391333314db
 
-This setting allows the user to view/manage the admins in the application. Recommended Value: At most [ 5 ]
+## Description
 
-## Response
+[shared B0263]
+
+## Remediation
 
 Remediation Instructions: Log into the application. Click on 'Profile Icon' from the bottom left corner. Click on the 'Organization Settings' sub-menu. Navigate to the 'Accounts' section from the extended left panel. Click on the 'Users' sub-menu. Manage roles as per suggested value.

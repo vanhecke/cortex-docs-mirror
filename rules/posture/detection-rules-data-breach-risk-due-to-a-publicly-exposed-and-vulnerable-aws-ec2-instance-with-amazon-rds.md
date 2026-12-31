@@ -1,12 +1,20 @@
 # Data breach risk due to a publicly exposed and vulnerable AWS EC2 instance with Amazon RDS database SQL query execution permissions
-
-ID: posture/detection-rules-data-breach-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2-instance-with-amazon-rds
-Severity: Critical
+Sev: Critical
 Type: Detection
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: POSTURE
+Module: CSPM
+Assets: EC2_INSTANCE
+Clouds: AWS
+FID: 60001073
+FType: Data breach risk due to a publicly exposed and vulnerable AWS EC2 instance with Amazon RDS database SQL query execution permissions
+GenFinding: yes
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/detection-rules-by-name/data-breach-risk-due-to-a-publicly-exposed-and-vulnerable-aws-ec2-instance-with-amazon-rds
+
+## Description
 
 Publicly exposed, vulnerable AWS EC2 instances with 'rds-data:ExecuteStatement' and 'rds-data:BatchExecuteStatement' permissions risk database breaches via unauthorized SQL query execution. Attackers could exploit this attack path by leveraging publicly accessible vulnerabilities on the EC2 instance to gain initial access. Successful exploitation allows execution of arbitrary SQL commands against the linked Amazon RDS database, potentially resulting in data exfiltration, modification, or deletion. Mitigate this risk by immediately patching all critical and high vulnerabilities on the affected EC2 instance. Restrict network access to the instance, allowing only necessary inbound connections. This reduces the attack surface and limits potential unauthorized access. Avoid this risk by implementing principle of least privilege; only grant the minimum necessary database permissions to the EC2 instance. Regularly review and update security groups to minimize public exposure. Implement robust intrusion detection and response capabilities.
 
-## Response
+## Remediation
 
-[INTERNET_EXPOSURE] Restrict access to the AWS EC2 instance by configuring Security group rules Sign in to AWS Console Navigate to EC2 Dashboard Identify the reported EC2 instances that you want to restrict public access Go to the 'Security' tab For each security group listed under the 'Security group' section Select 'Edit inbound rules' Update inbound rules that allow unrestricted access (0.0.0.0/0) such that CIDR range 0.0.0.0/0 do not exists Click 'Save rules' to apply the changes [PERMISSION] Remediation steps: Log in to the AWS console Navigate to the EC2 instance Find the role used by the EC2 instance Navigate to the IAM service Click on Roles Choose the relevant role Under 'Permissions policies', find the relevant policy according to the alert details and remove the risky actions [VULNERABILITY] Investigate, assess, prioritize, and patch high or critical vulnerabilities 1: Investigate the affected software or package. Understand what the vulnerability is, what it affects, and how it can potentially be exploited. 2: Determine the exploitability of the vulnerability based on your system's configurations and environment. For instance, if the vulnerable software is not currently running or if the package is not in use, it may not be exploitable. 3: Prioritize the vulnerabilities that can be exploited remotely as they pose a higher risk. Once prioritized, apply patches or updates to fix the vulnerabilities. If patches are not immediately available, consider implementing temporary workarounds or mitigations to reduce the risk until a patch is released.
+[shared B0257]

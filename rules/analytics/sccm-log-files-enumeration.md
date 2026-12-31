@@ -1,26 +1,31 @@
 # SCCM log files enumeration
-
-ID: analytics/sccm-log-files-enumeration
-Severity: Informational
-Type: analytics
-MITRE: Log Enumeration (T1654)
-Tactics: Discovery (TA0007)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
-Modules: Identity Analytics
+Sev: Informational
+Tactic: Discovery (TA0007)
+Tech: Log Enumeration (T1654)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+DetMods: Identity Analytics
 Tags: Microsoft SCCM Analytics
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/sccm-log-files-enumeration
+
+## Description
 
 Multiple local SCCM logs were accessed within a short period of time.
 
-## Goal
+## Attacker's goals
 
 Enumerate data about the SCCM configuration, infrastructure and deployments.
 
-## Response
+## Investigative actions
 
 Check suspicious network connections from the process or host. Check if the user account that initiated the enumeration is supposed to access these files.
 
-## Variation 1: Suspicious SCCM log files enumeration
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious SCCM log files enumeration
-Severity: Low
-Description: Multiple local SCCM logs were abnormally accessed within a short period of time.
+### Suspicious SCCM log files enumeration
+Sev: Low
+
+**Description:**
+Multiple local SCCM logs were abnormally accessed within a short period of time.

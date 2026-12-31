@@ -1,31 +1,36 @@
 # A cloud identity created or modified a security group
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify System Firewall: Cloud Firewall (T1686.001)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/a-cloud-identity-created-or-modified-a-security-group
 
-ID: analytics/a-cloud-identity-created-or-modified-a-security-group
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify System Firewall: Cloud Firewall (T1686.001)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 A cloud identity created or modified a security group.
 
-## Goal
+## Attacker's goals
 
 Bypass network security controls to gain access to restricted cloud resources.
 
-## Response
+## Investigative actions
 
 Check which security rules were added or modified. Check whether the identity that modified the security group rules is permitted to perform such action. Check which cloud resources can be affected by the security group.
 
-## Variation 1: A cloud identity opened a security group to the Internet
+## Variations (fields that differ from the rule above)
 
-Name: A cloud identity opened a security group to the Internet
-Severity: Medium
-Description: A cloud identity modified a security group to allow network access from the Internet.
+### A cloud identity opened a security group to the Internet
+Sev: Medium
 
-## Variation 2: A cloud identity opened a security group to an unknown IP
+**Description:**
+A cloud identity modified a security group to allow network access from the Internet.
 
-Name: A cloud identity opened a security group to an unknown IP
-Severity: Low
-Description: A cloud identity modified a security group to allow network access from an unknown IP.
+### A cloud identity opened a security group to an unknown IP
+Sev: Low
+
+**Description:**
+A cloud identity modified a security group to allow network access from an unknown IP.

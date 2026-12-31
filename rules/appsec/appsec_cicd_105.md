@@ -1,11 +1,18 @@
 # User account credentials (access token and/or SSH Keys) are inactive in GitHub
+RuleID: APPSEC_CICD_105
+Sev: HIGH
+Cat: IAM
+Tags: cortex-cloud; appsec
+src: ci-cd-security/identity-access-management/appsec-cicd-105
 
-ID: appsec/appsec_cicd_105
-Severity: High
-Tags: cortex-cloud, appsec
+## Impact
 
 User account programmatic credentials including personal access tokens (PAT) and SSH keys authorized by SAML SSO, are inactive for more than 90 days. Although not in use, these credentials are still valid, enlarging the attack surface.
 
-## Response
+## Recommended Solution - Buildtime
 
 Minimize potential risks by deleting user account programmatic credentials that are not in use: Request the users to de-authorize or delete PATs and SSH Keys that are not in use Admins can delete credentials through the GitHub API
+
+## Delete Credentials
+
+Delete Credentials from the GitHub web interface SSH Keys: In your GitHub account select Settings > SSH and GPG keys > deauthorize or delete the SSH key PAT: In your GitHub account select Settings > Developer Settings > Personal access tokens > deauthorize or delete the personal access token Delete Credentials using the Admin API: Refer to the Admin API: https://docs.github.com/en/rest/orgs/orgs#remove-a-saml-sso-authorization-for-an-organizatio◊n

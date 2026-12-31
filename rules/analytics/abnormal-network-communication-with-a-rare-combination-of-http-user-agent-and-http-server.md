@@ -1,23 +1,26 @@
 # Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server
+Sev: Informational
+Tactic: Command and Control (TA0011); Exfiltration (TA0010)
+Tech: Web Service (T1102); Exfiltration Over Web Service (T1567)
+ReqData: Palo Alto Networks Firewall EAL Logs; XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/abnormal-network-communication-with-a-rare-combination-of-http-user-agent-and-http-server
 
-ID: analytics/abnormal-network-communication-with-a-rare-combination-of-http-user-agent-and-http-server
-Severity: Informational
-Type: analytics_bioc
-MITRE: Web Service (T1102), Exfiltration Over Web Service (T1567)
-Tactics: Command and Control (TA0011), Exfiltration (TA0010)
-Data sources: Palo Alto Networks Firewall EAL Logs, XDR Agent
+## Description
 
 Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server to an external address.
 
-## Goal
+## Attacker's goals
 
 Data exfiltration, attack tool staging or command and control channel through a trusted service.
 
-## Response
+## Investigative actions
 
 Examine the legitimacy of the application that produced this rare combination of HTTP User Agent with the external HTTP Server. Examine the parent process of this application. Check for anomalies at the time when the communication occurred.
 
-## Variation 1: Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server where both the User Agent and the HTTP Server are rare
+## Variations (fields that differ from the rule above)
 
-Name: Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server where both the User Agent and the HTTP Server are rare
-Severity: Low
+### Abnormal network communication with a rare combination of HTTP User Agent and HTTP Server where both the User Agent and the HTTP Server are rare
+Sev: Low

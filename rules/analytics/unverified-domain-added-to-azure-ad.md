@@ -1,24 +1,27 @@
 # Unverified domain added to Azure AD
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Account Manipulation: Additional Cloud Credentials (T1098.001)
+ReqData: AzureAD Audit Log
+DetMods: Identity Threat Module, SaaS Threat Detection
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Hour
+src: analytics-alerts/alerts-by-name/unverified-domain-added-to-azure-ad
 
-ID: analytics/unverified-domain-added-to-azure-ad
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation: Additional Cloud Credentials (T1098.001)
-Tactics: Persistence (TA0003)
-Data sources: AzureAD Audit Log
-Modules: Identity Threat Module, SaaS Threat Detection
+## Description
 
 A new unverified domain was added to Azure AD.
 
-## Goal
+## Attacker's goals
 
 An attacker attempts to change Active Directory configuration for persistence or defense evasion.
 
-## Response
+## Investigative actions
 
 Check if the new domain is known for the organization. Check whether the user changing the configuration is permitted. Monitor network activity to and from the added domain.
 
-## Variation 1: Rare unverified domain addition to Azure AD
+## Variations (fields that differ from the rule above)
 
-Name: Rare unverified domain addition to Azure AD
-Severity: Low
+### Rare unverified domain addition to Azure AD
+Sev: Low

@@ -1,12 +1,19 @@
 # Enable 'Domain member: Digitally sign secure channel data (when possible)'
-
-ID: posture/finding-rules-enable-domain-member-digitally-sign-secure-channel-data-when-possible
-Severity: Low
+Sev: Low
 Type: Finding
-Tags: cortex-data-security, cortex-cloud-posture, cortex-cloud, cortex-xdr, cortex-xsiam
+Cat: CONFIGURATION
+Module: SSPM
+Assets: MICROSOFT_365_TENANT
+FID: 160000547
+FType: Digitally sign secure channel data (when possible)' is not enabled
+GenFinding: no
+Tags: cortex-data-security; cortex-cloud-posture; cortex-cloud; cortex-xdr; cortex-xsiam
+src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/finding-rules-by-name/enable-domain-member-digitally-sign-secure-channel-data-when-possible
+
+## Description
 
 Enable Domain member: Digitally sign secure channel data (when possible) to ensure data authenticity. Recommended Value: Should be equal to [ true ]
 
-## Response
+## Remediation
 
-Remediation Instructions: Within Microsoft 365 security go to Vulnerability management > Recommendations read the relevant security recommendation and choose remediation or exception options.
+[shared B0261]

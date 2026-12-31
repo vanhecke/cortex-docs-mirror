@@ -1,41 +1,48 @@
 # Non-browser access to a pastebin-like site
+Sev: Low
+Tactic: Command and Control (TA0011)
+Tech: Web Service (T1102)
+ReqData: Palo Alto Networks Url Logs
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/non-browser-access-to-a-pastebin-like-site
 
-ID: analytics/non-browser-access-to-a-pastebin-like-site
-Severity: Low
-Type: analytics_bioc
-MITRE: Web Service (T1102)
-Tactics: Command and Control (TA0011)
-Data sources: Palo Alto Networks Url Logs
+## Description
 
 Non-browser access to a pastebin-like site.
 
-## Goal
+## Attacker's goals
 
 Data exfiltration or attack tool staging.
 
-## Response
+## Investigative actions
 
 Examine the host to verify that the host was not part of infiltration or data exfiltration from the organization. Verify that the host doesn't have sensitive company data that can be easily exfiltrated.
 
-## Variation 1: Non-browser or an uncommon browser access to a pastebin-like site
+## Variations (fields that differ from the rule above)
 
-Name: Non-browser or an uncommon browser access to a pastebin-like site
-Severity: Informational
-Description: Non-browser or an uncommon browser access to a pastebin-like site.
-Response: Examine the host to verify that the host was not part of infiltration or data exfiltration from the organization. Verify that the host doesn't have sensitive company data that can be easily exfiltrated. Check if the process is indeed an uncommon browser or not.
+### Non-browser or an uncommon browser access to a pastebin-like site
+Sev: Informational
 
-## Variation 2: Non-browser access to google sheets API
+**Description:**
+Non-browser or an uncommon browser access to a pastebin-like site.
 
-Name: Non-browser access to google sheets API
-Description: Non-browser access to google sheets API.
+**Investigative actions:**
+Examine the host to verify that the host was not part of infiltration or data exfiltration from the organization. Verify that the host doesn't have sensitive company data that can be easily exfiltrated. Check if the process is indeed an uncommon browser or not.
 
-## Variation 3: Non-browser failed access to a pastebin-like site
+### Non-browser access to google sheets API
 
-Name: Non-browser failed access to a pastebin-like site
-Description: Non-browser failed access to a pastebin-like site.
+**Description:**
+Non-browser access to google sheets API.
 
-## Variation 4: Rare non-browser access to a pastebin-like site
+### Non-browser failed access to a pastebin-like site
 
-Name: Rare non-browser access to a pastebin-like site
-Severity: Medium
-Description: Rare non-browser access to a pastebin-like site.
+**Description:**
+Non-browser failed access to a pastebin-like site.
+
+### Rare non-browser access to a pastebin-like site
+Sev: Medium
+
+**Description:**
+Rare non-browser access to a pastebin-like site.

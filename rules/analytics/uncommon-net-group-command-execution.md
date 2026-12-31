@@ -1,58 +1,47 @@
 # Uncommon net group command execution
+Sev: Informational
+Tactic: Discovery (TA0007); Persistence (TA0003)
+Tech: Permission Groups Discovery (T1069); Create Account (T1136)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/uncommon-net-group-command-execution
 
-ID: analytics/uncommon-net-group-command-execution
-Severity: Informational
-Type: analytics_bioc
-MITRE: Permission Groups Discovery (T1069), Create Account (T1136)
-Tactics: Discovery (TA0007), Persistence (TA0003)
-Data sources: XDR Agent
+## Description
 
 Uncommon net group command execution which may be used for groups and users enumeration and unauthorized user creation.
 
-## Goal
+## Attacker's goals
 
 Attackers may attempt to use the command to find domain-level group permissions settings or modify domain-level memberships.
 
-## Response
+## Investigative actions
 
 Check if the queried group is a sensitive one (e.g. administrators). Check whether the initiating process has executed additional discovery commands.
 
-## Variation 1: Uncommon unsigned net group administrators command execution
+## Variations (fields that differ from the rule above)
 
-Name: Uncommon unsigned net group administrators command execution
-Severity: High
+### Uncommon unsigned net group administrators command execution
+Sev: High
 
-## Variation 2: Uncommon unsigned net group administrators command execution - fixed localization issues
+### Uncommon unsigned net group administrators command execution - fixed localization issues
+Sev: High
 
-Name: Uncommon unsigned net group administrators command execution - fixed localization issues
-Severity: High
+### Uncommon remote net group administrators command execution
+Sev: Low
 
-## Variation 3: Uncommon remote net group administrators command execution
+### Uncommon net group administrators command execution by an AI agent
+Sev: Medium
 
-Name: Uncommon remote net group administrators command execution
-Severity: Low
+### Uncommon net group administrators command execution
+Sev: Medium
 
-## Variation 4: Uncommon net group administrators command execution by an AI agent
+### Uncommon net group execution
+Sev: Low
 
-Name: Uncommon net group administrators command execution by an AI agent
-Severity: Medium
+### Uncommon remote net group execution
+Sev: Low
 
-## Variation 5: Uncommon net group administrators command execution
-
-Name: Uncommon net group administrators command execution
-Severity: Medium
-
-## Variation 6: Uncommon net group execution
-
-Name: Uncommon net group execution
-Severity: Low
-
-## Variation 7: Uncommon remote net group execution
-
-Name: Uncommon remote net group execution
-Severity: Low
-
-## Variation 8: Uncommon administrator net group execution by scripting engine or command prompt
-
-Name: Uncommon administrator net group execution by scripting engine or command prompt
-Severity: Medium
+### Uncommon administrator net group execution by scripting engine or command prompt
+Sev: Medium

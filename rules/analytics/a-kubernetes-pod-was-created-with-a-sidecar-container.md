@@ -1,20 +1,23 @@
 # A Kubernetes Pod was created with a sidecar container
-
-ID: analytics/a-kubernetes-pod-was-created-with-a-sidecar-container
-Severity: Informational
-Type: analytics_bioc
-MITRE: Deploy Container (T1610)
-Tactics: Execution (TA0002)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log, Kubernetes Audit Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Execution (TA0002)
+Tech: Deploy Container (T1610)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log; Kubernetes Audit Logs
+DetMods: Cloud
 Tags: Kubernetes - API
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/a-kubernetes-pod-was-created-with-a-sidecar-container
+
+## Description
 
 A Kubernetes Pod was created with a sidecar container.
 
-## Goal
+## Attacker's goals
 
 Deploy a container into an environment to facilitate execution.
 
-## Response
+## Investigative actions
 
 Check which changes were made to the Kubernetes deployment.

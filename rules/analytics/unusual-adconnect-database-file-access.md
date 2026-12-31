@@ -1,30 +1,35 @@
 # Unusual ADConnect database file access
+Sev: Informational
+Tactic: Credential Access (TA0006)
+Tech: Unsecured Credentials (T1552)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/unusual-adconnect-database-file-access
 
-ID: analytics/unusual-adconnect-database-file-access
-Severity: Informational
-Type: analytics_bioc
-MITRE: Unsecured Credentials (T1552)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 An unusual process accessed the ADConnect database files.
 
-## Goal
+## Attacker's goals
 
 Attackers can abuse the Azure AD Connect database files to get access to the AD Sync account. The AD Sync account is a highly privileged account that can perform a DCSync and get access to on-premise password hashes.
 
-## Response
+## Investigative actions
 
 See whether this was a legitimate action. Follow process/user/host activities. Follow unusual actions of the AD Sync user. Check for unusual Azure AD authentications. Check for a possible DCSync.
 
-## Variation 1: Suspicious access to ADConnect database file
+## Variations (fields that differ from the rule above)
 
-Name: Suspicious access to ADConnect database file
-Severity: Medium
-Description: An unusual process accessed the ADConnect database files with some suspicious characteristics that flagged this access attempt as a suspicious.
+### Suspicious access to ADConnect database file
+Sev: Medium
 
-## Variation 2: Access to ADConnect database file by an unsigned or unusual process
+**Description:**
+An unusual process accessed the ADConnect database files with some suspicious characteristics that flagged this access attempt as a suspicious.
 
-Name: Access to ADConnect database file by an unsigned or unusual process
-Severity: Low
-Description: An unusual process accessed the ADConnect database files with some suspicious characteristics that flagged this access attempt as a suspicious access.
+### Access to ADConnect database file by an unsigned or unusual process
+Sev: Low
+
+**Description:**
+An unusual process accessed the ADConnect database files with some suspicious characteristics that flagged this access attempt as a suspicious access.

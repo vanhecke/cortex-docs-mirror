@@ -1,36 +1,41 @@
 # Stored credentials exported using credwiz.exe
+Sev: Low
+Tactic: Credential Access (TA0006)
+Tech: Credentials from Password Stores (T1555)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/stored-credentials-exported-using-credwiz-exe
 
-ID: analytics/stored-credentials-exported-using-credwiz-exe
-Severity: Low
-Type: analytics_bioc
-MITRE: Credentials from Password Stores (T1555)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
+## Description
 
 Attackers may abuse the credwiz tool to export stored accounts.
 
-## Goal
+## Attacker's goals
 
 An attacker may attempt to gain higher privileges.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: Stored credentials exported using credwiz.exe using keymgr.dll's KRShowKeyMgr function
+## Variations (fields that differ from the rule above)
 
-Name: Stored credentials exported using credwiz.exe using keymgr.dll's KRShowKeyMgr function
-Severity: Medium
-Description: Attackers may abuse the credwiz tool to export stored accounts using keymgr.dll's KRShowKeyMgr function.
+### Stored credentials exported using credwiz.exe using keymgr.dll's KRShowKeyMgr function
+Sev: Medium
 
-## Variation 2: Stored credentials exported using credwiz.exe over RDP
+**Description:**
+Attackers may abuse the credwiz tool to export stored accounts using keymgr.dll's KRShowKeyMgr function.
 
-Name: Stored credentials exported using credwiz.exe over RDP
-Description: Attackers may abuse the credwiz tool to export stored accounts over RDP.
-MITRE: Credentials from Password Stores (T1555), Remote Services: Remote Desktop Protocol (T1021.001)
-Tactics: Credential Access (TA0006), Lateral Movement (TA0008)
+### Stored credentials exported using credwiz.exe over RDP
+Tactic: Credential Access (TA0006); Lateral Movement (TA0008)
+Tech: Credentials from Password Stores (T1555); Remote Services: Remote Desktop Protocol (T1021.001)
 
-## Variation 3: Stored credentials exported using credwiz.exe with a built-in Windows tool
+**Description:**
+Attackers may abuse the credwiz tool to export stored accounts over RDP.
 
-Name: Stored credentials exported using credwiz.exe with a built-in Windows tool
-Description: Attackers may abuse the credwiz tool to export stored accounts with a built-in Windows tool.
+### Stored credentials exported using credwiz.exe with a built-in Windows tool
+
+**Description:**
+Attackers may abuse the credwiz tool to export stored accounts with a built-in Windows tool.

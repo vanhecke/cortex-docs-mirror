@@ -1,0 +1,61 @@
+# xdm.intermediate
+Applies to: XSIAM
+src: xsiam-data-model-schema/fields/intermediate
+
+Information about intermediate entity, such as NAT/VPN/PROXY
+
+## Field groups
+
+* [`xdm.intermediate.host`](intermediate/host.md)
+* [`xdm.intermediate.location`](intermediate/location.md)
+* [`xdm.intermediate.agent`](intermediate/agent.md)
+* [`xdm.intermediate.identity`](intermediate/identity.md)
+* [`xdm.intermediate.user`](intermediate/user.md)
+* [`xdm.intermediate.process`](intermediate/process.md)
+* [`xdm.intermediate.application`](intermediate/application.md)
+* [`xdm.intermediate.asn`](intermediate/asn.md)
+* [`xdm.intermediate.cloud`](intermediate/cloud.md)
+
+## Fields
+
+#### `xdm.intermediate.user_agent`
+
+Description: The user-agent of the intermediate device.
+Datatype: String
+Dataclass: Scalar
+
+#### `xdm.intermediate.ipv4`
+
+Description: The intermediate IPv4 address of the activity.
+Datatype: IPv4
+Dataclass: Scalar
+
+#### `xdm.intermediate.ipv6`
+
+Description: The intermediate IPv6 address of the activity.
+Datatype: IPv6
+Dataclass: Scalar
+
+#### `xdm.intermediate.is_internal_ip`
+
+Description: Whether the intermediate IP address is internal (auto-enriched field).
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.intermediate.port`
+
+Description: The intermediate port.
+Datatype: Number
+Dataclass: Scalar
+
+#### `xdm.intermediate.is_proxy`
+
+Description: Whether the intermediate device is a proxy.
+Datatype: Boolean
+Dataclass: Scalar
+
+#### `xdm.intermediate.is_nat`
+
+Description: Whether the intermediate device is applying NAT.
+Datatype: Boolean
+Dataclass: Scalar

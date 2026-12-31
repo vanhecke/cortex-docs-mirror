@@ -1,34 +1,33 @@
 # IP Rotation Pattern in SSO Spray
+Sev: Informational
+Tactic: Credential Access (TA0006); Resource Development (TA0042)
+Tech: Brute Force: Password Spraying (T1110.003); Brute Force: Password Guessing (T1110.001); Compromise Accounts (T1586)
+ReqData: AzureAD; Azure SignIn Log; Idira; Duo; Google Workspace Authentication; Okta; OneLogin; PingOne
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: 1 Hour
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/ip-rotation-pattern-in-sso-spray
 
-ID: analytics/ip-rotation-pattern-in-sso-spray
-Severity: Informational
-Type: analytics
-MITRE: Brute Force: Password Spraying (T1110.003), Brute Force: Password Guessing (T1110.001), Compromise Accounts (T1586)
-Tactics: Credential Access (TA0006), Resource Development (TA0042)
-Data sources: AzureAD, Azure SignIn Log, Idira, Duo, Google Workspace Authentication, Okta, OneLogin, PingOne
-Modules: Identity Analytics
+## Description
 
 A high volume of SSO authentication attempts was observed in a short time window. This behavior may indicate a password spray attack targeting multiple accounts.
 
-## Goal
+## Attacker's goals
 
 An attacker may be attempting to compromise user accounts through unauthorized access attempts.
 
-## Response
+## Investigative actions
 
 Determine if the activity was performed by a legitimate user. Check for any successful logins that occurred following a series of failed attempts. Investigate the AS organization and evaluate the ASN's reputation for malicious activity. Review historical login behavior from the same IP addresses or ASN. Validate whether MFA was triggered or bypassed during the authentication attempts.
 
-## Variation 1: Potential Targeted SSO Password Spray Activity Detected
+## Variations (fields that differ from the rule above)
 
-Name: Potential Targeted SSO Password Spray Activity Detected
-Severity: Medium
+### Potential Targeted SSO Password Spray Activity Detected
+Sev: Medium
 
-## Variation 2: IP Rotation Pattern in SSO Spray with at least one IP tagged as a suspicious IP
+### IP Rotation Pattern in SSO Spray with at least one IP tagged as a suspicious IP
+Sev: Low
 
-Name: IP Rotation Pattern in SSO Spray with at least one IP tagged as a suspicious IP
-Severity: Low
-
-## Variation 3: Suspicious SSO Login Attempts from Multiple IPs
-
-Name: Suspicious SSO Login Attempts from Multiple IPs
-Severity: Low
+### Suspicious SSO Login Attempts from Multiple IPs
+Sev: Low

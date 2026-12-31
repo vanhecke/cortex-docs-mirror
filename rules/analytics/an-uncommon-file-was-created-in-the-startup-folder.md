@@ -1,51 +1,60 @@
 # An uncommon file was created in the startup folder
+Sev: Informational
+Tactic: Persistence (TA0003)
+Tech: Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder (T1547.001)
+ReqData: XDR Agent with eXtended Threat Hunting (XTH)
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 7 Days
+src: analytics-alerts/alerts-by-name/an-uncommon-file-was-created-in-the-startup-folder
 
-ID: analytics/an-uncommon-file-was-created-in-the-startup-folder
-Severity: Informational
-Type: analytics_bioc
-MITRE: Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder (T1547.001)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent with eXtended Threat Hunting (XTH)
+## Description
 
 An uncommon file was created in the startup folder.
 
-## Goal
+## Attacker's goals
 
 Maintain persistence on the host through automatic execution at startup.
 
-## Response
+## Investigative actions
 
 Determine if the file was created as part of a legitimate application installation, and check other files written by the same process. Identify which program opens this file based on its extension. Check the registry at HKEY_CLASSES_ROOT[extension]\shell[action]\command to see the default application or command used to execute the file.
 
-## Variation 1: An executable file with a non-default extension was added to the startup folder
+## Variations (fields that differ from the rule above)
 
-Name: An executable file with a non-default extension was added to the startup folder
-Severity: Medium
-Description: An executable file with a non-default extension was added to the startup folder.
+### An executable file with a non-default extension was added to the startup folder
+Sev: Medium
 
-## Variation 2: An executable or script was added to the startup folder by an AI agent
+**Description:**
+An executable file with a non-default extension was added to the startup folder.
 
-Name: An executable or script was added to the startup folder by an AI agent
-Severity: Low
-Description: An executable or script was added to the startup folder. This may occur during a legitimate program installation but could also indicate a malicious program persisting on the system.
+### An executable or script was added to the startup folder by an AI agent
+Sev: Low
 
-## Variation 3: An executable or script was added to the startup folder
+**Description:**
+An executable or script was added to the startup folder. This may occur during a legitimate program installation but could also indicate a malicious program persisting on the system.
 
-Name: An executable or script was added to the startup folder
-Severity: Low
-Description: An executable or script was added to the startup folder. This may occur during a legitimate program installation but could also indicate a malicious program persisting on the system.
+### An executable or script was added to the startup folder
+Sev: Low
 
-## Variation 4: A file with an uncommon extension was added to the startup folder
+**Description:**
+An executable or script was added to the startup folder. This may occur during a legitimate program installation but could also indicate a malicious program persisting on the system.
 
-Name: A file with an uncommon extension was added to the startup folder
-Severity: Low
-Description: A file with an uncommon extension was added to the startup folder, which may happen on new program installation, but may also indicate a malicious program persisting itself.
-Goal: Persistence on the host.
-Response: Check if the file was set during installation process (what other files were written by the process). Check the registry at HKEY_CLASSES_ROOT.[extension]\shell[action]\command for the default application or command to execute.
-MITRE: Event Triggered Execution: Change Default File Association (T1546.001), Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder (T1547.001)
+### A file with an uncommon extension was added to the startup folder
+Sev: Low
+Tech: Event Triggered Execution: Change Default File Association (T1546.001); Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder (T1547.001)
 
-## Variation 5: A new shortcut (lnk) was added to the startup folder
+**Description:**
+A file with an uncommon extension was added to the startup folder, which may happen on new program installation, but may also indicate a malicious program persisting itself.
 
-Name: A new shortcut (lnk) was added to the startup folder
-Severity: Low
-Description: A new shortcut (lnk) file was added to the startup folder, which may happen on new program installation, but may also indicate a malicious program persisting itself.
+**Attacker's goals:**
+Persistence on the host.
+
+**Investigative actions:**
+Check if the file was set during installation process (what other files were written by the process). Check the registry at HKEY_CLASSES_ROOT.[extension]\shell[action]\command for the default application or command to execute.
+
+### A new shortcut (lnk) was added to the startup folder
+Sev: Low
+
+**Description:**
+A new shortcut (lnk) file was added to the startup folder, which may happen on new program installation, but may also indicate a malicious program persisting itself.

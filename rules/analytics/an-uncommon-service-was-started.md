@@ -1,23 +1,26 @@
 # An uncommon service was started
-
-ID: analytics/an-uncommon-service-was-started
-Severity: Low
-Type: analytics_bioc
-MITRE: Create or Modify System Process: Systemd Service (T1543.002)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: XDR Agent
+Sev: Low
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Create or Modify System Process: Systemd Service (T1543.002)
+ReqData: XDR Agent
 Tags: Kubernetes - AGENT, Containers
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/an-uncommon-service-was-started
+
+## Description
 
 An uncommon service was started using systemctl or service processes.
 
-## Goal
+## Attacker's goals
 
 Attackers may create systemd services to run malicious payloads.
 
-## Response
+## Investigative actions
 
-Check whether the executing process is benign and if this was a desired behavior as part of its normal execution flow.
+[shared B0248]
 
-## Variation 1: An uncommon service was started in a Kubernetes pod
+## Variations (fields that differ from the rule above)
 
-Name: An uncommon service was started in a Kubernetes pod
+### An uncommon service was started in a Kubernetes pod

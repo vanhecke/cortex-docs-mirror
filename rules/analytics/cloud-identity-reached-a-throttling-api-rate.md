@@ -1,35 +1,40 @@
 # Cloud identity reached a throttling API rate
+Sev: Informational
+Tactic: Impact (TA0040)
+Tech: Network Denial of Service (T1498)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/cloud-identity-reached-a-throttling-api-rate
 
-ID: analytics/cloud-identity-reached-a-throttling-api-rate
-Severity: Informational
-Type: analytics_bioc
-MITRE: Network Denial of Service (T1498)
-Tactics: Impact (TA0040)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log
-Modules: Cloud
+## Description
 
 A cloud identity has executed a high volume of API calls, causing a throttling error.
 
-## Goal
+## Attacker's goals
 
 Abuse cloud resource, such behavior is usually seen during cryptocurrency attacks.
 
-## Response
+## Investigative actions
 
 Check the identity created resources and their legitimacy. Look for any unusual behavior originated from the suspected identity.
 
-## Variation 1: Cloud identity reached a highly unusual throttling API rate
+## Variations (fields that differ from the rule above)
 
-Name: Cloud identity reached a highly unusual throttling API rate
-Severity: Low
-Description: A cloud identity has executed a high volume of API calls, causing a throttling error. This indicates on a high volume of cloud instances allocation, such activity may be related to a cryptocurrency attack.
+### Cloud identity reached a highly unusual throttling API rate
+Sev: Low
 
-## Variation 2: Cloud identity reached an unusual throttling API rate in the cloud project
+**Description:**
+A cloud identity has executed a high volume of API calls, causing a throttling error. This indicates on a high volume of cloud instances allocation, such activity may be related to a cryptocurrency attack.
 
-Name: Cloud identity reached an unusual throttling API rate in the cloud project
-Description: A cloud identity has executed a high volume of API calls, causing a throttling error. This API rate is unusual on the project level.
+### Cloud identity reached an unusual throttling API rate in the cloud project
 
-## Variation 3: Cloud identity reached an unusual throttling API rate
+**Description:**
+A cloud identity has executed a high volume of API calls, causing a throttling error. This API rate is unusual on the project level.
 
-Name: Cloud identity reached an unusual throttling API rate
-Description: A cloud identity has executed a high volume of API calls, causing a throttling error. This activity is unusual for The cloud identity, and was not seen in the last 30 days.
+### Cloud identity reached an unusual throttling API rate
+
+**Description:**
+A cloud identity has executed a high volume of API calls, causing a throttling error. This activity is unusual for The cloud identity, and was not seen in the last 30 days.

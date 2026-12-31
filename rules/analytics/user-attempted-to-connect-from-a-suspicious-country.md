@@ -1,30 +1,33 @@
 # User attempted to connect from a suspicious country
+Sev: Informational
+Tactic: Credential Access (TA0006); Resource Development (TA0042)
+Tech: Compromise Accounts (T1586); Brute Force: Password Guessing (T1110.001)
+ReqData: AzureAD; Azure SignIn Log; Idira; Duo; Google Workspace Authentication; Okta; OneLogin; PingOne
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 30 Days
+src: analytics-alerts/alerts-by-name/user-attempted-to-connect-from-a-suspicious-country
 
-ID: analytics/user-attempted-to-connect-from-a-suspicious-country
-Severity: Informational
-Type: analytics_bioc
-MITRE: Compromise Accounts (T1586), Brute Force: Password Guessing (T1110.001)
-Tactics: Credential Access (TA0006), Resource Development (TA0042)
-Data sources: AzureAD, Azure SignIn Log, Idira, Duo, Google Workspace Authentication, Okta, OneLogin, PingOne
-Modules: Identity Analytics
+## Description
 
 A user connected from an unusual country. This may indicate the account was compromised.
 
-## Goal
+## Attacker's goals
 
 Gain user-account credentials.
 
-## Response
+## Investigative actions
 
 Check if the user is currently located in the aforementioned country, or routed its traffic there via a VPN.
 
-## Variation 1: User attempted to connect from a suspicious country via a suspicious IP
+## Variations (fields that differ from the rule above)
 
-Name: User attempted to connect from a suspicious country via a suspicious IP
-Severity: Low
+### User attempted to connect from a suspicious country via a suspicious IP
+Sev: Low
 
-## Variation 2: User successfully connected from a suspicious country
+### User successfully connected from a suspicious country
+Sev: Low
 
-Name: User successfully connected from a suspicious country
-Severity: Low
-Description: A user successfully connected from an unusual country. This may indicate the account was compromised.
+**Description:**
+A user successfully connected from an unusual country. This may indicate the account was compromised.

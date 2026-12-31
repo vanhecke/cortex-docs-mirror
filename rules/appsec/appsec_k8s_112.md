@@ -1,11 +1,17 @@
 # The RotateKubeletServerCertificate argument for controller managers is not set to True misconfigurat
+RuleID: APPSEC_K8S_112
+Sev: MEDIUM
+Cat: Kubernetes
+Subcat: Native Security Controls
+FW: Helm, Kubernetes, Kustomize
+Prov: OTHER
+Tags: cortex-cloud; appsec
+src: iac-security/iam/appsec-k8s-112
 
-ID: appsec/appsec_k8s_112
-Severity: Medium
-Tags: cortex-cloud, appsec
+## Impact
 
 Enable kubelet server certificate rotation. RotateKubeletServerCertificate causes the kubelet to both request a serving certificate after bootstrapping its client credentials and rotate the certificate as its existing credentials expire. This automated periodic rotation ensures that the there are no downtimes due to expired certificates and thus addressing availability in the CIA security triad. This recommendation only applies if you let kubelets get their certificates from the API server. In case your kubelet certificates come from an outside authority/tool (e.g. Vault) then you need to take care of rotation yourself.
 
-## Response
+## How to Fix
 
 Kind: Pod { "apiVersion: v1 kind: Pod metadata: creationTimestamp: null labels: component: kubelet tier: control-plane name: kubelet namespace: kube-system spec: containers: - command: + - kubelet + - --feature-gates=RotateKubeletServerCertificate=true image: gcr.io/google_containers/kubelet-amd64:v1.6.0", }

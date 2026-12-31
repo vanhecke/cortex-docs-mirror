@@ -1,18 +1,21 @@
 # Extracting credentials from Unix files
+Sev: Low
+Tactic: Credential Access (TA0006)
+Tech: Unsecured Credentials: Credentials In Files (T1552.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Hour
+src: analytics-alerts/alerts-by-name/extracting-credentials-from-unix-files
 
-ID: analytics/extracting-credentials-from-unix-files
-Severity: Low
-Type: analytics_bioc
-MITRE: Unsecured Credentials: Credentials In Files (T1552.001)
-Tactics: Credential Access (TA0006)
-Data sources: XDR Agent
+## Description
 
 Suspicious Unix files containing insecurely stored credentials were accessed.
 
-## Goal
+## Attacker's goals
 
 Adversaries may search local file systems and remote file shares for files containing insecurely stored credentials.
 
-## Response
+## Investigative actions
 
 Investigate the process activities and use of the extracted credentials.

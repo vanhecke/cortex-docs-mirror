@@ -1,11 +1,18 @@
 # Azure Activity Log retention should not be set to less than 365 days misconfiguration detected in co
+RuleID: APPSEC_AZURE_37
+Sev: LOW
+Cat: Logging
+Subcat: Retention
+FW: ARM, Bicep, Terraform, Terraform Plan
+Prov: AZURE
+MappedRule: 700e9da9-b460-41f7-a4c6-b38cc9fcf588
+Tags: cortex-cloud; appsec
+src: iac-security/logging/appsec-azure-37
 
-ID: appsec/appsec_azure_37
-Severity: Low
-Tags: cortex-cloud, appsec
+## Impact
 
 A log profile controls how the activity log is exported and retained. Since the average time to detect a breach is 210 days, the activity log should be retained for 365 days or more, providing time to respond to any incidents. We recommend you set activity log retention for 365 days or greater.
 
-## Response
+## How to Fix
 
 Resource: azurerm_monitor_log_profile Arguments: retention policy Option 1 Option 2 resource "azurerm_monitor_log_profile" "example" { name = "default" categories = [ "Action", "Delete", "Write", ] locations = [ "westus", "global", ] + retention_policy { + enabled = true + days = 365 } } --- resource "azurerm_monitor_log_profile" "example" { name = "default" categories = [ "Action", "Delete", "Write", ] locations = [ "westus", "global", ] + retention_policy { + enabled = false + days = 0 } }

@@ -1,36 +1,39 @@
 # IAM inline policy was added to role
+Sev: Informational
+Tactic: Persistence (TA0003); Privilege Escalation (TA0004)
+Tech: Account Manipulation: Additional Cloud Roles (T1098.003)
+ReqData: AWS Audit Log
+DetMods: Cloud
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/iam-inline-policy-was-added-to-role
 
-ID: analytics/iam-inline-policy-was-added-to-role
-Severity: Informational
-Type: analytics_bioc
-MITRE: Account Manipulation: Additional Cloud Roles (T1098.003)
-Tactics: Persistence (TA0003), Privilege Escalation (TA0004)
-Data sources: AWS Audit Log
-Modules: Cloud
+## Description
 
 A cloud identity added an AWS IAM inline policy to an IAM role.
 
-## Goal
+## Attacker's goals
 
 Add additional cloud roles or permissions to maintain persistent access or escalate permissions.
 
-## Response
+## Investigative actions
 
-Investigate any unusual activity originating from the suspected identity.
+[shared B0247]
 
-## Variation 1: IAM inline admin policy was added to role
+## Variations (fields that differ from the rule above)
 
-Name: IAM inline admin policy was added to role
-Severity: Low
-Description: A cloud identity added an AWS IAM inline admin policy to an IAM role.
+### IAM inline admin policy was added to role
+Sev: Low
 
-## Variation 2: Suspicious addition of an IAM inline policy to a role
+**Description:**
+A cloud identity added an AWS IAM inline admin policy to an IAM role.
 
-Name: Suspicious addition of an IAM inline policy to a role
-Severity: Medium
-Description: An AWS IAM inline policy was added to an IAM role by an identity performing suspicious activity.
+### Suspicious addition of an IAM inline policy to a role
+Sev: Medium
 
-## Variation 3: IAM inline policy was added to role with anomalous indicators
+**Description:**
+An AWS IAM inline policy was added to an IAM role by an identity performing suspicious activity.
 
-Name: IAM inline policy was added to role with anomalous indicators
-Severity: Medium
+### IAM inline policy was added to role with anomalous indicators
+Sev: Medium

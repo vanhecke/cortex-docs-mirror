@@ -1,30 +1,33 @@
 # VPN access with an abnormal operating system
+Sev: Informational
+Tactic: Initial Access (TA0001)
+Tech: Valid Accounts: Domain Accounts (T1078.002)
+ReqData: Palo Alto Networks Global Protect; Third-Party VPNs
+DetMods: Identity Analytics
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/vpn-access-with-an-abnormal-operating-system
 
-ID: analytics/vpn-access-with-an-abnormal-operating-system
-Severity: Informational
-Type: analytics_bioc
-MITRE: Valid Accounts: Domain Accounts (T1078.002)
-Tactics: Initial Access (TA0001)
-Data sources: Palo Alto Networks Global Protect, Third-Party VPNs
-Modules: Identity Analytics
+## Description
 
 A user accessed a VPN with an abnormal operating system.
 
-## Goal
+## Attacker's goals
 
 Use a legitimate user and connect to a VPN service to gain access to the network.
 
-## Response
+## Investigative actions
 
 See whether the service authentication was successful. Confirm that the activity is benign (e.g. the user has really moved to a new operating system). Follow actions and suspicious activities regarding the user.
 
-## Variation 1: VPN access with a suspicious operating system
+## Variations (fields that differ from the rule above)
 
-Name: VPN access with a suspicious operating system
-Severity: Medium
+### VPN access with a suspicious operating system
+Sev: Medium
 
-## Variation 2: VPN access from an abnormal operating system with suspicious characteristics
+### VPN access from an abnormal operating system with suspicious characteristics
+Sev: Low
 
-Name: VPN access from an abnormal operating system with suspicious characteristics
-Severity: Low
-Description: A user accessed a VPN from an abnormal operating system with some more suspicious characteristics that flagged this login attempt as a suspicious login.
+**Description:**
+A user accessed a VPN from an abnormal operating system with some more suspicious characteristics that flagged this login attempt as a suspicious login.

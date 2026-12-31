@@ -1,20 +1,23 @@
 # Kubernetes cluster events deletion
-
-ID: analytics/kubernetes-cluster-events-deletion
-Severity: Informational
-Type: analytics_bioc
-MITRE: Disable or Modify Tools (T1685)
-Tactics: Defense Impairment (TA0112)
-Data sources: AWS Audit Log, Azure Audit Log, Gcp Audit Log, Kubernetes Audit Logs
-Modules: Cloud
+Sev: Informational
+Tactic: Defense Impairment (TA0112)
+Tech: Disable or Modify Tools (T1685)
+ReqData: AWS Audit Log; Azure Audit Log; Gcp Audit Log; Kubernetes Audit Logs
+DetMods: Cloud
 Tags: Kubernetes - API
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 5 Days
+src: analytics-alerts/alerts-by-name/kubernetes-cluster-events-deletion
+
+## Description
 
 Kubernetes cluster events deletion.
 
-## Goal
+## Attacker's goals
 
 Adversaries may delete Kubernetes events to avoid possible detection.
 
-## Response
+## Investigative actions
 
 Check whether these changes are expected.

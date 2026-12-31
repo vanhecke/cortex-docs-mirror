@@ -1,18 +1,21 @@
 # Unusual AWS credentials creation
+Sev: Low
+Tactic: Persistence (TA0003)
+Tech: Account Manipulation: Additional Cloud Credentials (T1098.001)
+ReqData: XDR Agent
+ActP: 14 Days
+TestP: N/A (single event)
+DedupP: 1 Day
+src: analytics-alerts/alerts-by-name/unusual-aws-credentials-creation
 
-ID: analytics/unusual-aws-credentials-creation
-Severity: Low
-Type: analytics_bioc
-MITRE: Account Manipulation: Additional Cloud Credentials (T1098.001)
-Tactics: Persistence (TA0003)
-Data sources: XDR Agent
+## Description
 
 AWS utility was used to create an access key and a secret key.
 
-## Goal
+## Attacker's goals
 
 Maintain access to an AWS provider.
 
-## Response
+## Investigative actions
 
 Check the machine timeline and look for abnormal activity. Investigate what other calls were made to the AWS account.

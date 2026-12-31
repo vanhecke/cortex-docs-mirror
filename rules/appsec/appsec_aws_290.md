@@ -1,11 +1,17 @@
 # IAM policies allow write access without constraints misconfiguration detected in code
+RuleID: APPSEC_AWS_290
+Sev: HIGH
+Cat: IAM
+Subcat: Overly Permissive
+FW: Terraform, Terraform Plan
+Prov: AWS
+Tags: cortex-cloud; appsec
+src: iac-security/iam/appsec-aws-290
 
-ID: appsec/appsec_aws_290
-Severity: High
-Tags: cortex-cloud, appsec
+## Impact
 
 This rule is designed to determine whether IAM (Identity and Access Management) policies within your AWS (Amazon Web Services) environment allow write access without any imposed restrictions. The violation of this rule could be potentially dangerous as the absence of constraints means that an entity with write access is capable of making unlimited changes. This can include, but is not limited to, the modification of resources or data, or the launching of instances. Particularly in a situation where the entity's credentials are compromised, unrestricted write access could lead to severe damage, such as data breaches or loss. Therefore, to enhance security and minimize risks, it is advisable to enforce appropriate constraints on IAM policies wherever possible. For more info, visit cloudsplaning documentation.
 
-## Response
+## How to Fix
 
 Terraform Resource: aws_iam_policy Arguments: policy To fix this issue, you would need to set conditions to your IAM policy which restricts the write access as per your business requirements. * The above code is secure because, besides providing write access to the specified 's3:PutObject' action, it also adds a condition to the policy that restricts the access only to the IP addresses in the range of '203.0.113.0/24'. This constraint significantly reduces the possible attack surface. resource "aws_iam_policy" "policy" { name = "test_policy" path = "/" description = "A test policy" policy = <<EOF { "Version": "2012-10-17", "Statement": [ { "Action": [ "s3:PutObject" ], "Effect": "Allow", "Resource": "arn:aws:s3:::bucket/*", "Condition": { "IpAddress": {"aws:SourceIp": "203.0.113.0/24"} } } ] } EOF }
