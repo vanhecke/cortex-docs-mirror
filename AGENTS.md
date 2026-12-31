@@ -6,9 +6,10 @@ Your working directory is this folder, and every path in this file is relative t
 
 ## Layout
 
+- `README.md`: when this pack was built, from which mirror export, and its size before and after packing.
 - `platform/`: XSIAM, XDR, Cortex Cloud (Runtime, Posture, AppSec, Kubernetes, Outposts), Data Security and AgentiX guides, merged into one file per topic (4866 files). Start with `platform/INDEX.md`.
 - `api/`: REST API docs for XSIAM, XDR, Cortex Cloud and AgentiX, merged (231 files). Start with `api/INDEX.md`.
-- `rules/analytics/`, `rules/appsec/`, `rules/posture/`: one file per rule (1435, 1828, 4552). `CATALOG.tsv` in each folder lists every rule on one line.
+- `rules/analytics/`, `rules/appsec/`, `rules/posture/`, `rules/biocs/`: one file per rule (1435, 1828, 4552, 360). `CATALOG.tsv` in each folder lists every rule on one line.
 - `reference/<book>/`: books that are not merged, each with an `INDEX.md`:
   - `agent`: Cortex XDR Agent Administrator Guide (36 pages)
   - `agent-android`: Cortex XDR Agent Android Guide (10 pages)
