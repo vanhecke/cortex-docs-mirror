@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-30",
+  "sha": "c97c6e3b2a905733c423a05a02b905108eda8eca",
+  "committed_at": "2026-12-30T21:26:28+02:00",
+  "packs": [
+    {
+      "name": "CortexXDR",
+      "insertions": 220,
+      "deletions": 1
+    },
+    {
+      "name": "Databricks",
+      "insertions": 1,
+      "deletions": 0
+    },
+    {
+      "name": "DatabricksAuditLogs",
+      "insertions": 1601,
+      "deletions": 0
+    },
+    {
+      "name": "QRadar",
+      "insertions": 9,
+      "deletions": 3
+    },
+    {
+      "name": "ServiceNow",
+      "insertions": 95,
+      "deletions": 5
+    }
+  ],
+  "commits": [
+    {
+      "sha": "eb14832f459dfcd15b0b6ad3835c4bf7e82e9ce8",
+      "subject": "CIAC-18524 Databricks Audit Logs: new event collector pack (#46839)"
+    },
+    {
+      "sha": "4320e210f2589a704202f6544f859b9558a47d85",
+      "subject": "fix(ServiceNow): parse get_attachments with argToBoolean (CRTX-311832) (#47068)"
+    },
+    {
+      "sha": "755bfde108401b394f326d6b0561661c4f86d784",
+      "subject": "[CRTX-270665] Cortex XDR IR: filter fetched incidents and xdr-case-list… (#46989)"
+    },
+    {
+      "sha": "c97c6e3b2a905733c423a05a02b905108eda8eca",
+      "subject": "XSUP-83857 QRadar v3: fix the fetch_mode argument definition (#47117)"
+    },
+    {
+      "sha": "5157521dd3de0c1c7607e7adbad7ea93760b0ce6",
+      "subject": "Auto Updated Docker PR from 2026-12-30 GitLab Pipeline ID 16535021 [Success] (#47124)"
+    }
+  ]
+}
