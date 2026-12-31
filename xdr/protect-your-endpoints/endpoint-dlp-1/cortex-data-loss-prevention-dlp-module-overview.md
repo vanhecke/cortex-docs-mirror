@@ -50,6 +50,21 @@ The following table lists the platform, browser, and endpoint requirements for t
 
 <details>
 
+<summary><strong>Key capabilities</strong></summary>
+
+The DLP module includes the following capabilities, which extend how DLP inspects files, where it enforces data-in-motion rules, and what evidence it keeps for investigation.
+
+| Capability                                                                                                   | What the capability does                                                                                                                                       | Availability                                      |
+| ------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| [Archive file classification](../how-dlp-classifies-files#how-dlp-inspects-archives)                         | Inspects the files inside archives, including compressed and nested archives up to 50 levels deep, and applies the matching rule action to the entire archive. | Cortex XDR agent 9.3 and later                    |
+| [True-file type detection](../how-dlp-classifies-files#how-dlp-identifies-the-file-type)                     | Identifies binary files by their content instead of their file extension, so renaming a file doesn't bypass data-in-motion rules.                              | Cortex XDR agent 9.4 and later                    |
+| [File share channel](../configure-dlp-end-to-end/create-data-in-motion-rules#file-share-channel-rules)       | Applies data-in-motion rules to files that users copy from an endpoint to a network file share.                                                                | Cortex XDR agent 9.4 and later, Windows and macOS |
+| [File retrieval for DLP issues](../configure-dlp-end-to-end/view-the-dlp-issue-card-panel#retrieve-the-file) | Retrieves the exact file version that triggered a DLP issue, even after the user changes or deletes the original file.                                         | Cortex XDR agent 9.4 and later                    |
+
+</details>
+
+<details>
+
 <summary><strong>Agent limitations</strong></summary>
 
 **Platform**
