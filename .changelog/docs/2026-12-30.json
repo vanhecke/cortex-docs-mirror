@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-30",
+  "source": "docs",
+  "sha": "55d6b3f3b575046d6104dafa4c0c18ce38793037",
+  "headline": "XSIAM 4.0 first deployment moves to January 6; XDR Collectors 1.6.0 builds named",
+  "summary_md": "- The **Cortex XSIAM 4.0** release note page was renamed from January 4 to **January 6, 2027**, and the first deployment date in the XDR Collectors 1.6.0 maintenance note moved with it.\n- **XDR Collectors 1.6.0** placeholder builds became real numbers: Windows **1.6.0.5545** and Linux **1.6.0.5548**.\n- The **Endpoint DLP** module overview gained a \"Key capabilities\" table naming four features and the agent version each needs.\n- A five-file day; nothing else moved.",
+  "highlights": [
+    {
+      "title": "XSIAM 4.0 release note page renamed to January 6, 2027",
+      "detail": "The page moved from january-4-2027 to january-6-2027, so any bookmark or link to the January 4 path breaks.",
+      "paths": ["xsiam-rn/readme/features-introduced-in-2027-xsiam/january-6-2027"]
+    },
+    {
+      "title": "XDR Collectors 1.6.0 build numbers replace the XXXX placeholders",
+      "detail": "Both the release note and the maintenance-release page now give Windows 1.6.0.5545 and Linux 1.6.0.5548 instead of 1.6.0.XXXX.",
+      "paths": [
+        "xsiam-rn/readme/features-introduced-in-2027-xsiam/january-6-2027",
+        "xsiam-rn/readme/maintenance-releases/xdr-collectors-160-major"
+      ]
+    },
+    {
+      "title": "Endpoint DLP capabilities now carry explicit agent-version requirements",
+      "detail": "Archive file classification needs Cortex XDR agent 9.3 and later; true-file type detection, the file share channel (Windows and macOS only) and file retrieval for DLP issues each need 9.4 and later.",
+      "paths": ["xdr/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview"]
+    }
+  ],
+  "items": {
+    "xsiam-rn/readme/features-introduced-in-2027-xsiam/january-6-2027": "Renamed from january-4-2027; the XDR Collectors section now states Windows 1.6.0.5545 and Linux 1.6.0.5548.",
+    "xsiam-rn/readme/maintenance-releases/xdr-collectors-160-major": "Names the 1.6.0 Windows and Linux builds and moves the first of the two deployments to January 6.",
+    "xdr/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview": "Adds a Key capabilities table covering archive inspection to 50 nested levels, true-file type detection, file share rules and DLP file retrieval."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
