@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-11",
+  "source": "docs",
+  "sha": "6df4a1c8745d8db418b85f7a38e8da21a6d32f02",
+  "headline": "XQL reference strips 116 dataset links; new YARA rules page; Windows 7 extended support now runs to 2027",
+  "summary_md": "- The **Cortex XQL Command Reference** lost link rows across 123 pages: 116 **Datasets** links and 13 **XQL recipes** links were deleted outright, while 87 **Stages** and **Functions** links were repointed from `docs-cortex.paloaltonetworks.com` to relative in-book paths.\n- **New page:** *YARA rules* — custom YARA scanning of Windows endpoint disks, via the tenant, the public API, the AgentiX Endpoint Investigation Agent, playbooks, or the `xdr_yara_scan_data` dataset.\n- **Data freshness metrics are documented as estimates**, not measurements: delays land in coarse buckets and a new page tells you to query `_insert_time − _time` on the raw dataset when you need real latency.\n- **Windows 7 extended support via agent 7.9.103-CE moved from December 31, 2026 to December 31, 2027.**\n- Endpoint DLP got a reshuffle: the issue page became *View the DLP issue card panel*, file retrieval was renamed, and the dashboard page now says its data refreshes once a day.",
+  "highlights": [
+    {
+      "title": "Windows 7 extended support extended by a year, to December 31, 2027",
+      "detail": "The only substantive edit on the Windows compatibility page: agent 7.9.103-CE support for Windows 7 now runs through the end of 2027 rather than 2026.",
+      "paths": [
+        "compatibility/where-can-i-install-the-cortex-xdr-agent/endpoint-operating-systems-supported/windows"
+      ]
+    },
+    {
+      "title": "Data freshness metrics are bucketed estimates, and the docs now say so",
+      "detail": "`data_freshness_max_delay` reports the ceiling of the bucket a delay fell into (30, 60, 300, 3,600, 86,400 or 604,800 seconds) and the median and 90th percentile are approximations, so one late log can make a whole 5-minute window look bad even when over 99% arrived on time.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics",
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics/understanding-data-freshness-metrics-vs.-ingestion-latency"
+      ]
+    },
+    {
+      "title": "New page: YARA file scanning of Windows endpoints",
+      "detail": "Documents importing `.yar` rules, the five ways to run a scan, what each match records, and that results are queryable in the `xdr_yara_scan_data` dataset; the page frames it as complementary to real-time malware protection, which checks files on write or run rather than on disk.",
+      "paths": [
+        "xsiam/detect-investigate-and-respond-to-threats/threat-management/yara-rules"
+      ]
+    },
+    {
+      "title": "116 broken or retired dataset links removed from the XQL reference",
+      "detail": "Every **Datasets** line pointed at the retired Cortex XQL Schema Reference Guide on docs-cortex, and 45 of them had been mangled into `google.com/search` URLs; all of them are gone rather than repointed, unlike the stage and function links.",
+      "paths": [
+        "xql/readme/functions/values",
+        "xql/readme/functions/atan2"
+      ]
+    },
+    {
+      "title": "Broker VM image moved to Debian 13, with a first-boot warning",
+      "detail": "A new Important note warns that snapshotting, cloning or hard-resetting a Broker VM during its first boot can cause unrecoverable malfunctions, and that shutdowns must go through the tenant or the TUI.",
+      "paths": [
+        "xsiam/migrating-to-a-new-broker-vm-image/migrating-to-a-new-broker-vm-image"
+      ]
+    },
+    {
+      "title": "Google Workspace connector scope links are now broken",
+      "detail": "The OAuth scope lists were split from run-together text into readable bullets, but every link target became a concatenation of all the scope URLs, so none of them resolve — the scope strings themselves are correct.",
+      "paths": [
+        "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google/google-workspace/google-workspace-connector"
+      ]
+    }
+  ],
+  "items": {
+    "xsiam/detect-investigate-and-respond-to-threats/threat-management/yara-rules": "New page on running custom YARA rules against Windows endpoint disks, and the `xdr_yara_scan_data` dataset the results land in.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics/understanding-data-freshness-metrics-vs.-ingestion-latency": "New page replacing \"Measuring data freshness\"; explains the delay buckets and gives XQL for real per-event latency on raw datasets.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/administration-and-troubleshooting/overview-of-data-ingestion-metrics": "The `data_freshness_*` field descriptions now state they are bucket ceilings and statistical estimates over a 5-minute aggregation period.",
+    "compatibility/where-can-i-install-the-cortex-xdr-agent/endpoint-operating-systems-supported/windows": "Windows 7 extended support via agent 7.9.103-CE moves from December 31, 2026 to December 31, 2027.",
+    "xsiam/migrating-to-a-new-broker-vm-image/migrating-to-a-new-broker-vm-image": "Now about the Debian 13 image, and warns against snapshots, clones or hard resets during first boot.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/view-the-dlp-issue-card-panel": "Replaces \"Cortex DLP threat detection and issues\"; documents every field on the issue card and which three are editable.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/file-retrieval-for-dlp-issues": "Renamed from \"File retrieval for Block and Report issues\"; the 186-day, 50-version, 1,024 MB backup limits are unchanged.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/configure-dlp-end-to-end/endpoint-dlp-dashboard": "Reorganized by question; adds that dashboard data refreshes once a day, so real-time response needs the Issues table.",
+    "xsiam/protect-your-endpoints/endpoint-dlp-1/cortex-data-loss-prevention-dlp-module-overview/true-file-type-detection": "Windows extension-based identification is promoted from a note to a Limitation; the text-file and post-policy-change notes are dropped.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/okta/ingest-logs-and-data-from-okta": "Adds Identity Security destinations for Okta data, including the `ciem_permissions_with_last_access` dataset for CIEM visibility.",
+    "xsiam/configure-cortex-xsiam/automations/scripts/accelerate-script-development-using-the-automation-engineer-agent": "Rewritten shorter; adds that the agent only uses commands present in your tenant and substitutes or defers otherwise.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/google/google-workspace/google-workspace-connector": "Scope lists split into bullets, but each link now points at a concatenation of all the scope URLs.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/anthropic/claude": "Configuration steps folded into a single Data Security section; the RBAC prerequisite is unchanged.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-office-365/microsoft-365": "Same restructure into a Data Security section; tab steps become bold headings with bullets.",
+    "xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/microsoft/microsoft-teams": "Same restructure; the connector still scans channel messages, chats and shared files."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
