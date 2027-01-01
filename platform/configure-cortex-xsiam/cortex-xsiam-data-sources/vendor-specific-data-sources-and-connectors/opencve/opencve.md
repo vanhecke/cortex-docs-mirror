@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 OpenCVE is a platform used to locally import the list of CVEs and perform searches on it (by vendors, products, CVSS, CWE...). Users subscribe to vendors or products, and OpenCVE alerts them when a new CVE is created or when an update is done in an existing CVE.
 

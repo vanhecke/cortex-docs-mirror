@@ -16,4 +16,4 @@ Disable insecure guest logons in SMB to prevent unauthorized access. Recommended
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

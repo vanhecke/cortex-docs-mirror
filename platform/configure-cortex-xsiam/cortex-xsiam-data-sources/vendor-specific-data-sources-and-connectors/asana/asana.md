@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0045 B0027]
+[shared B0041 B0027]
 
 * **Security Posture:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -23,7 +23,7 @@ To access Asana, Cortex XSIAM requires the following information, which you will
 
 * **Service Account** **Token**: A token that Asana generates for a service account that you create. The token is an alphanumeric string that Cortex XSIAM uses to authenticate to the Asana API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Create an Asana service account token
 

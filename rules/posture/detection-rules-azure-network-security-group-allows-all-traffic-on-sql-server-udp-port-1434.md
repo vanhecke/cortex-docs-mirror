@@ -19,4 +19,4 @@ Azure Network Security Groups (NSGs) permitting all traffic on SQL Server's UDP 
 
 ## Remediation
 
-[shared B0256]
+[shared B0252]

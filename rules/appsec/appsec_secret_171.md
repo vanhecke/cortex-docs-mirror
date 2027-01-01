@@ -12,4 +12,4 @@ The Docker Swarm Unlock Key is essential for cryptographic operations, including
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

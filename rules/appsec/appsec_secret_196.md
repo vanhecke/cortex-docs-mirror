@@ -12,4 +12,4 @@ The Salesforce OAuth2 Secret is used to exchange an authorization code for an OA
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

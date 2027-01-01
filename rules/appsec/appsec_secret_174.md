@@ -12,4 +12,4 @@ The Tableau Personal Access Token (PAT) grants the creator's privileges for REST
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

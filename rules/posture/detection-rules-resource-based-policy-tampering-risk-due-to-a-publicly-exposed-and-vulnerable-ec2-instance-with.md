@@ -17,4 +17,4 @@ Publicly exposed and vulnerable EC2 instances with permissions to alter resource
 
 ## Remediation
 
-[shared B0257]
+[shared B0253]

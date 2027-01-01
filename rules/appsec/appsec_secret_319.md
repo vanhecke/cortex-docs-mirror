@@ -12,4 +12,4 @@ The HashiCorp Vault Recovery Token is the ultimate "break-glass" credential, des
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

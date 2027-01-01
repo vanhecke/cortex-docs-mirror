@@ -16,4 +16,4 @@ Block persistence through WMI event subscription to prevent unauthorized persist
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

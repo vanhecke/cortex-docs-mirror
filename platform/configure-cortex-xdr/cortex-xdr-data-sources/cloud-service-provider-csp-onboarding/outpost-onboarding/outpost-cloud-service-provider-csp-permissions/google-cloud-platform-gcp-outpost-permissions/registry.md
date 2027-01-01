@@ -1,10 +1,14 @@
 # Registry permissions
-> Review the Google Cloud Platform (GCP) outpost permissions that Cortex XDR requests for the Registry module, organized by role.
+> Review the Google Cloud permissions that Cortex XDR uses for registry scans in an outpost, organized by role.
 Applies to: XDR
 src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/registry
 
-The following IAM roles are required for the **Registry** module.
+Registry permissions let the outpost scan the images in your container registries. The scanner reads the registry credentials that it needs from Secret Manager.
 
-* [dspmSecretManager](registry/dspmsecretmanager.md)
-* [Monitored project (customer-granted)](registry/monitored-project-customer-granted.md)
-* [roles/secretmanager.secretAccessor](registry/roles-secretmanager-secretaccessor.md)
+The following table lists the roles that registry scanning uses:
+
+| Role or policy | Description | Created |
+|---|---|---|
+| [Secret management role (dspmSecretManager\_{suffix})](registry/dspmsecretmanager.md) | Lets Cortex XDR create, update, and delete the secrets that store credentials for scans. Covers only the outpost project, and doesn't include permission to read the secret values. | For every outpost |
+| [Monitored project (customer-granted)](registry/monitored-project-customer-granted.md) | Permissions that apply in the project that you monitor, not in the outpost project. | By you, in the project that you monitor. The outpost template doesn't create these permissions. |
+| [Secret Manager Secret Accessor (roles/secretmanager.secretAccessor)](registry/roles-secretmanager-secretaccessor.md) | Lets the registry scanner read the credentials for scans. Covers only the outpost project. | For every outpost |

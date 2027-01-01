@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Integrate with Fortinet products. FortiManager is a single console central management system that manages Fortinet devices. Use FortiSIEM to fetch and update issues, search events, and manage watchlists and resource lists. FortiSandbox is an advanced security tool that combines proactive mitigation, enhanced threat detection, and in-depth reporting to counter advanced threats. FortiMail is a comprehensive email security solution offering advanced threat protection, data loss prevention, encryption, and email authentication.
 

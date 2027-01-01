@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Abnormal Security provides comprehensive defense against the entire landscape of messaging threats, ranging from high-sophistication Vendor Email Compromise (VEC) and targeted spear-phishing to lower-priority graymail and unsolicited spam. Threat data is ingested via the Abnormal Security REST API, enabling continuous visibility into detected threats, remediation status, and attack metadata.
 

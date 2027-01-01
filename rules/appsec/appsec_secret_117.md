@@ -12,4 +12,4 @@ The MongoDB Atlas Keys ID is the public key component. When exposed with the Pri
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

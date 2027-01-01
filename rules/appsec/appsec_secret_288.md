@@ -12,4 +12,4 @@ A Base64 encoded AWS IAM Access Key is the public identifier component of the IA
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

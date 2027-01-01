@@ -12,7 +12,7 @@ Gets a list of saved XQL library queries. XQL library queries are reusable named
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -42,7 +42,7 @@ Creates and saves an XQL library query, a reusable named query that can be refer
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -61,7 +61,7 @@ Deletes a saved XQL library query. Any other query still referencing the deleted
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

@@ -4,7 +4,7 @@ src: cortex-xsiam-rn/readme/compliance-standards-updates/april-2026
 
 ## New built-in compliance standards
 
-[shared B0239]
+[shared B0235]
 
 | Compliance Standard | Description | |
 |---|---|---|
@@ -21,7 +21,7 @@ src: cortex-xsiam-rn/readme/compliance-standards-updates/april-2026
 
 The underlying rules were updated for the following compliance standards:
 
-[shared B0240]
+[shared B0236]
 
 | Compliance Standard | Change Description |
 |---|---|

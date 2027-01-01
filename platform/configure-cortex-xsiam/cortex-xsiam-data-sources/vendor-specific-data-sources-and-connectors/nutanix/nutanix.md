@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Nutanix Hypervisor abstracts and isolates the VMs and their programs from the underlying server hardware, enabling a more efficient use of physical resources, simpler maintenance and operations, and reduced costs. This integration was integrated and tested with version v2 of Nutanix.
 

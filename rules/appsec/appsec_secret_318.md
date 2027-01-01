@@ -12,4 +12,4 @@ The HashiCorp Vault Batch Token grants temporary, client-only access to secrets.
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

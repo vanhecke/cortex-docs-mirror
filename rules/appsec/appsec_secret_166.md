@@ -12,4 +12,4 @@ The Stripe Webhook Secret is used to verify the authenticity of webhook events. 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

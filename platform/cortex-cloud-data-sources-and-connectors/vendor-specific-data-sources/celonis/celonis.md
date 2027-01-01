@@ -4,7 +4,7 @@ Applies to: CLOUD-PM
 Other versions: CLOUD-PM `../celonis.md`; CLOUD-RT `../celonis~cloud-rt.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/celonis.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/celonis/celonis.md`
 src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/celonis/celonis
 
-[shared B0049 B0027 B0050]
+[shared B0045 B0027 B0046]
 
 ### How to configure the Celonis connector
 
@@ -23,7 +23,7 @@ To access Celonis, Cortex Cloud requires the following information, which you wi
 
 > **Important:** The Client Secret is displayed only once, at the time the OAuth client is created. If you navigate away without copying it, you must regenerate the secret and update the Cortex Cloud instance.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Identify Your Team Name and Realm
 

@@ -4,7 +4,7 @@ src: cortex-xdr-6.x-rn/readme/compliance-standards-updates/october-2026
 
 ## New built-in compliance standards
 
-[shared B0239]
+[shared B0235]
 
 | Compliance standard | Version | Description | |
 |---|---|---|---|
@@ -16,7 +16,7 @@ src: cortex-xdr-6.x-rn/readme/compliance-standards-updates/october-2026
 
 The underlying rules were updated for the some standards:
 
-[shared B0240]
+[shared B0236]
 
 | Change summary | Details |
 |---|---|

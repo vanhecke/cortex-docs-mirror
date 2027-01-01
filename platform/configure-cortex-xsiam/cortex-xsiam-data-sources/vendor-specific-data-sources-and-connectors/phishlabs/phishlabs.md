@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 PhishLabs (Fortra) provides 24/7 detection and rapid mitigation of email-based and digital risks. The IOC feed retrieves malicious indicators from the PhishLabs global feed and email-based issues from the user feed. [Digital Risk Protection (DRP)](https://www.phishlabs.com/digital-risk-protection/) delivers proactive detection and mitigation of digital risks across email, domain, social media, mobile, dark, deep, and open web vectors. PhishLabs EIR protects against threats that reach employee inboxes past your email security stack.
 

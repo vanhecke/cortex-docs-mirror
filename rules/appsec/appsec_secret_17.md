@@ -12,4 +12,4 @@ The Stripe Access Key (Secret API Key) grants unrestricted access to all Stripe 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

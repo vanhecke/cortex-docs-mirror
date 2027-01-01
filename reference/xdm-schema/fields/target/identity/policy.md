@@ -21,11 +21,11 @@ Dataclass: Scalar
 
 #### `xdm.target.identity.policy.number_of_users`
 
-[shared B0070]
+[shared B0066]
 
 #### `xdm.target.identity.policy.number_of_groups`
 
-[shared B0071]
+[shared B0067]
 
 #### `xdm.target.identity.policy.is_excessive`
 

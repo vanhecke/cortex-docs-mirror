@@ -12,4 +12,4 @@ The Sourcegraph Access Token grants programmatic access to your codebase, search
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Integrate with the Quest KACE Systems Management Appliance to manage tickets and fetch issues. This is a beta integration, tested with QuestKace version v10.0.290.
 

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Infoblox BloxOne Threat Defense is a hybrid cybersecurity solution that leverages DNS as the first line of defense to detect and block cyber threats. This connector collects Threat Defense events, sharing threat intelligence, automated indicator enrichment, and DNS-based security controls.
 

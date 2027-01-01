@@ -12,4 +12,4 @@ The Splunk Authentication Token grants access to sensitive operational data, sec
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

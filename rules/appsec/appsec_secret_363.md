@@ -12,4 +12,4 @@ The OpenAI Project API Key V2 is a scoped credential for specific AI projects. E
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

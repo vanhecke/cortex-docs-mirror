@@ -12,4 +12,4 @@ The FullStory API Key grants access to user session replay services. Exposure le
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

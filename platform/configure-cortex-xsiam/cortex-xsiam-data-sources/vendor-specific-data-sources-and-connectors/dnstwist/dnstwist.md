@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Interfaces with dnstwist to find similar-looking domains that adversaries can use for attacks. dnstwist detects typosquatting, phishing attacks, fraud, and corporate espionage, and is useful as an additional source of targeted threat intelligence.
 

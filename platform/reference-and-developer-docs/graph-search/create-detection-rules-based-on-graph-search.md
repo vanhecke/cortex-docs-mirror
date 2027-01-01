@@ -17,7 +17,7 @@ src: cortex-xsiam/reference-and-developer-docs/graph-search/create-detection-rul
 
 [/only]
 
-[shared B0066]
+[shared B0062]
 
 The Graph Engine is a Cortex detection method that identifies threats by analyzing relationships between entities rather than evaluating individual events in isolation.\
 The engine periodically queries a contextual security graph that represents your environment as:

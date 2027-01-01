@@ -12,4 +12,4 @@ A GitLab Token (Personal Access Token) is used for API authentication and Git ac
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

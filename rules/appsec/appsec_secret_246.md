@@ -12,4 +12,4 @@ The Discord OAuth2 Secret is the Client Secret. Exposure is a Critical Risk allo
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

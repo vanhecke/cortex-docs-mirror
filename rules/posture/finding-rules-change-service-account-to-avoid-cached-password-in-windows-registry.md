@@ -16,4 +16,4 @@ Change the service account to avoid cached passwords in the Windows registry to 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

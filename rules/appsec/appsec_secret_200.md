@@ -12,4 +12,4 @@ Kubernetes Cluster Credentials (e.g., tokens, kubeconfig) grant an attacker the 
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

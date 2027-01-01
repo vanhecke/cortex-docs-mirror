@@ -12,4 +12,4 @@ The CircleCI Project Token is an API token used for programmatic interaction wit
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

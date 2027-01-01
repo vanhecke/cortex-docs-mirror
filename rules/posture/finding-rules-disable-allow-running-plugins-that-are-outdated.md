@@ -16,4 +16,4 @@ Disable the option to run outdated plugins to prevent security vulnerabilities. 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

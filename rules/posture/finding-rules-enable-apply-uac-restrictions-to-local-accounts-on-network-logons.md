@@ -16,4 +16,4 @@ Enable 'Apply UAC restrictions to local accounts on network logons' to increase 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

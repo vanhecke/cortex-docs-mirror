@@ -18,4 +18,4 @@ Hide its action and avoid detection.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

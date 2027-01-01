@@ -12,4 +12,4 @@ The FTP User Name is a required component for FTP authentication. If the corresp
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

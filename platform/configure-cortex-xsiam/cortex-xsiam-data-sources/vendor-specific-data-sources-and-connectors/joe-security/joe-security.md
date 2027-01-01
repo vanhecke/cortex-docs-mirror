@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Access the full set of possibilities the Joe Sandbox Cloud provides via RESTful Web API v2 to detonate and analyze suspicious files and URLs and enrich indicators.
 

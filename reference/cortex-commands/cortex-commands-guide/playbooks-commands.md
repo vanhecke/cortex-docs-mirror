@@ -10,7 +10,7 @@ Runs an automation playbook on the specified issues, executing its configured ta
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

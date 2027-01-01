@@ -16,4 +16,4 @@ Enable cloud-delivered protection to receive the latest threat intelligence from
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

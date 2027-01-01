@@ -16,4 +16,4 @@ Enable FileVault Disk Encryption in macOS to encrypt the entire drive and protec
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

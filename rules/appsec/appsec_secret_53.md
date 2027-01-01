@@ -12,4 +12,4 @@ The Netlify Token grants access to the web hosting/deployment platform. Exposure
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

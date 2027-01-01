@@ -12,4 +12,4 @@ The Datadog Secret is the primary key for agent data submission. Exposure is a M
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

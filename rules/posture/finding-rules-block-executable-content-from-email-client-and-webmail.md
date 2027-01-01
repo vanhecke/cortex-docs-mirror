@@ -16,4 +16,4 @@ Block executable content from email clients and webmail to prevent malware infec
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -12,4 +12,4 @@ Neo4j Credentials grant Critical Risk access to the graph database. Exposure ena
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

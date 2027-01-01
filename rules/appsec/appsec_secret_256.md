@@ -12,4 +12,4 @@ The Rails Master Key is a highly sensitive credential used for encrypting sensit
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

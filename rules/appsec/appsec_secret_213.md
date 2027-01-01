@@ -12,4 +12,4 @@ The Akamai API Client Token is the public identifier component used to identify 
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

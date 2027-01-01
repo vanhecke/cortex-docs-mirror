@@ -12,4 +12,4 @@ An Authentication Tuple provides all necessary credential components in a single
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

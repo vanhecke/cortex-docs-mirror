@@ -16,4 +16,4 @@ Enable Domain member: Require strong (Windows 2000 or later) session key to ensu
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

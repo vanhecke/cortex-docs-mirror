@@ -12,4 +12,4 @@ The RapidAPI Key grants access to APIs via the marketplace. Exposure can lead to
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

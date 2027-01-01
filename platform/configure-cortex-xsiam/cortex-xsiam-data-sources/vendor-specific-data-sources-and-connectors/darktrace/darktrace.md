@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Enrich your security operations with Darktrace's self-learning AI. This connector fetches a list of model breaches, filtered by the specified parameters, so anomalous activity across your network, SaaS, cloud, and industrial environments is available alongside your other security data. Alerts from the connector populate as issues.
 

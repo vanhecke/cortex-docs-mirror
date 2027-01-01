@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Netcraft protects organizations against cybercrime threats such as phishing, fraud, and malware. This connector integrates Netcraft's takedown, submission, and screenshot management services to report suspicious URLs, emails, and files, obtain their screenshots, and track takedowns.
 

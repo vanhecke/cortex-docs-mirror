@@ -16,4 +16,4 @@ Fix Microsoft Defender for Endpoint sensor data collection in macOS to ensure ac
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Provides threat intelligence and security analysis using the APIVoid V2 API. APIVoid wraps up a number of services such as ipvoid and urlvoid.
 

@@ -12,4 +12,4 @@ The Infracost API Key connects to cloud cost estimation services. Exposure is a 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

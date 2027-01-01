@@ -10,7 +10,7 @@ Returns a list of findings based on the provided filter criteria.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

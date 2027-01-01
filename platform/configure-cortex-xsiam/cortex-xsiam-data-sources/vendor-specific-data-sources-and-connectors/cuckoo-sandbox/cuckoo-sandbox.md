@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Cuckoo Sandbox is an automated malware analysis system. Analyze files and URLs in a safe environment (sandbox) and view Cuckoo's tasks and machines.
 

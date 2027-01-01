@@ -12,4 +12,4 @@ The PayPal Token Key grants access to the PayPal API. Exposure is a Critical Ris
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

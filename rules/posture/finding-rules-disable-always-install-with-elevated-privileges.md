@@ -16,4 +16,4 @@ Disable 'Always install with elevated privileges' to prevent installations that 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

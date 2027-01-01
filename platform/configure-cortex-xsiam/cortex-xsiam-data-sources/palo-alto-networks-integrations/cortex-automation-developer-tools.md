@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-net
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 This sub-capability is available with any active Cortex license.
 

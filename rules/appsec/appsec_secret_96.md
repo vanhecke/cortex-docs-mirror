@@ -12,4 +12,4 @@ The Crates API Token is used to authenticate publishing and managing packages on
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

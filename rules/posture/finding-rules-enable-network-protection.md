@@ -16,4 +16,4 @@ Enable 'Network Protection' to block connections to malicious or risky network r
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

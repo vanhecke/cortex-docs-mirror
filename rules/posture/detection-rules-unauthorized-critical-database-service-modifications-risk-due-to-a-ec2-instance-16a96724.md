@@ -17,4 +17,4 @@ Unauthorized modification of critical database services is a significant securit
 
 ## Remediation
 
-[shared B0257]
+[shared B0253]

@@ -20,7 +20,7 @@ Each IOC table of fields is separated into three parts:
 
 Similar to STIX User Account Object, this indicator type represents a user account in various platforms such as operating system, social media accounts, and Active Directory. The value for the object is usually the username for logging in.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -43,7 +43,7 @@ Similar to STIX User Account Object, this indicator type represents a user accou
 
 Network domain name, similar to the STIX Domain Name object. The value is the domain address.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -66,7 +66,7 @@ Network domain name, similar to the STIX Domain Name object. The value is the do
 
 A single user email address.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -85,7 +85,7 @@ A single user email address.
 
 Represents a single file. For backward compatibility, the indicator has multiple fields for different types of hashes. New hashes, however, should be stored under the **Hashes** grid field. The file value should be its hash (either MD5, SHA-1, SHA-256, or SHA-512, in that order).
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -118,7 +118,7 @@ Represents a single file. For backward compatibility, the indicator has multiple
 
 Represents an IP address and its subnet (CIDR). If no subnet is provided, the address is treated as a single IP (same as a /32 subnet).
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -139,7 +139,7 @@ Represents an IP address and its subnet (CIDR). If no subnet is provided, the ad
 
 Represents the properties of a uniform resource locator.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -160,7 +160,7 @@ Represents the properties of a uniform resource locator.
 
 Attack patterns are a type of TTP (Tactics, Techniques and Procedures) that describe ways adversaries attempt to compromise targets. Attack patterns help categorize attacks, generalize specific attacks to the patterns that they follow, and provide detailed information about how attacks are performed. An example of an attack pattern is spear phishing, where an attacker sends a carefully crafted email message with the intent of getting the target to click a link or open an attachment that delivers malware. Attack patterns can also be more specific, such as spear phishing by a particular threat actor (for example, an email saying the target won a contest).
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -185,7 +185,7 @@ Campaigns can be characterized by their objectives and the issues they cause, pe
 
 For example, a campaign can describe a crime syndicate's attack using a specific variant of malware and new C2 servers against the executives of ACME Bank during the summer of 2020 to gain secret information about an upcoming merger with another bank.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -204,7 +204,7 @@ For example, a campaign can describe a crime syndicate's attack using a specific
 
 A course of action is an action taken either to prevent an attack or to respond to an attack that is in progress. It may describe technical, automatable responses (applying patches, reconfiguring firewalls), but can also describe higher level actions such as employee training or policy changes. For example, a course of action to mitigate a vulnerability could describe applying the patch that fixes it.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -222,7 +222,7 @@ A course of action is an action taken either to prevent an attack or to respond 
 
 To preserve backward compatibility, our vulnerability indicator is referred to as CVE, but it is equivalent to the Vulnerability object defined by STIX. Unlike STIX, in TIM the object is identified by its CVE number. A vulnerability is a weakness or defect in the requirements, designs, or implementations of the computational logic (code) found in software and some hardware components (firmware) that can be directly exploited to negatively impact the confidentiality, integrity, or availability of that system.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -243,7 +243,7 @@ To preserve backward compatibility, our vulnerability indicator is referred to a
 
 The Infrastructure SDO represents a type of TTP and describes any systems, software services and any associated physical or virtual resources that support some purpose (for example, C2 servers used as part of an attack, a device or server that is part of a defense, and database servers targeted by an attack). While elements of an attack can be represented by other SDOs or SCOs, the Infrastructure SDO represents a named group of related data that constitutes the infrastructure.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -264,7 +264,7 @@ An intrusion set is a grouped set of adversarial behaviors and resources with co
 
 Whereas a campaign is a set of attacks over a period of time against a specific set of targets to achieve an objective, an intrusion set is the entire attack package and may be used over a very long period of time in multiple campaigns to achieve potentially multiple purposes.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -286,7 +286,7 @@ Whereas a campaign is a set of attacks over a period of time against a specific 
 
 Malware is a type of TTP that represents malicious code. It generally refers to a program that is inserted into a system, usually covertly. The intent is to compromise the confidentiality, integrity, or availability of the victim's data, applications, or operating system (OS) or otherwise annoy or disrupt the victim.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -310,7 +310,7 @@ Malware is a type of TTP that represents malicious code. It generally refers to 
 
 Reports are collections of threat intelligence focused on one or more topics, such as a description of a threat actor, malware, or attack technique, including context and related details. They are used to group related threat intelligence together so that it can be published as a comprehensive cyber threat story.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -328,7 +328,7 @@ Reports are collections of threat intelligence focused on one or more topics, su
 
 Threat actors are individuals, groups, or organizations believed to be operating with malicious intent. A threat actor is not an intrusion set but may support or be affiliated with various intrusion sets, groups, or organizations over time.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|
@@ -353,7 +353,7 @@ Threat actors are individuals, groups, or organizations believed to be operating
 
 Tools are legitimate software used by threat actors to perform attacks. Knowing how and when threat actors use such tools can help understand how campaigns are executed. Unlike malware, these tools or software packages are often found on a system and have legitimate purposes for power users, system administrators, network administrators, or even regular users. Remote access tools such as RDP and network scanning tools such as Nmap are examples of tools that may be used by a threat actor during an attack.
 
-[shared B0060]
+[shared B0056]
 
 | Custom Fields - Core | Description |
 |---|---|

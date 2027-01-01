@@ -12,4 +12,4 @@ The Lacework API Secret is the confidential credential used with the KeyID to au
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

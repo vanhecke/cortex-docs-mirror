@@ -17,4 +17,4 @@ Publicly exposed and vulnerable EC2 instances with 'secretsmanager:GetSecretValu
 
 ## Remediation
 
-[shared B0257]
+[shared B0253]

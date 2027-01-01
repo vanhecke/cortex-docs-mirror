@@ -12,4 +12,4 @@ The DigitalOcean Spaces Connection String contains the full set of credentials (
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

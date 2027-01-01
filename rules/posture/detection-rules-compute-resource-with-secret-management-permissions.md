@@ -19,4 +19,4 @@ Identifies compute resources which have Secret Management permissions. Secret Ma
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

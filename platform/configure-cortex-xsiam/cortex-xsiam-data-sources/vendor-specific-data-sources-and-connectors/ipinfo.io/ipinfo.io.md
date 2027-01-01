@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the IPinfo.io API to get data about an IP address. IPinfo v2 lets you set source reliability and enriches data with IP-hostname relationships.
 

@@ -19,4 +19,4 @@ Obtain a list of resources that could be targeted for lateral movement.
 
 ## Investigative actions
 
-[shared B0247]
+[shared B0243]

@@ -63,7 +63,7 @@ To access Anthropic Claude, Cortex requires the following information, which you
 
 * **Compliance Access Key:** A long-lived API key with the `sk-ant-api01-` prefix, generated from the Claude Enterprise admin settings. Cortex uses this key to authenticate to the Anthropic Compliance API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Generate a Compliance Access Key
 

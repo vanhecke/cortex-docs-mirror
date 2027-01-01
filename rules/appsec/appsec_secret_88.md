@@ -12,4 +12,4 @@ The Firebase Cloud Messaging API key authorizes server-to-server communication f
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

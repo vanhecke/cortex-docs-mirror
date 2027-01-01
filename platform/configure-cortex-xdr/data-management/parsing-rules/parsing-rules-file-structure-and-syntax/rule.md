@@ -12,7 +12,7 @@ Requires a Data Collection add-on.
 **Warning:**
 ### Prerequisite
 
-[shared B0039]
+[shared B0035]
 
 Rules are very similar to functions in modern programming languages. They are essentially pieces of Cortex Query Language (XQL) syntax, tagged with a name - alias, for easier code reuse and avoiding code duplications. A `RULE` is an add-on to the Parsing Rule syntax and is optional to configure.
 

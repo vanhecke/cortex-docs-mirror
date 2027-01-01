@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 BloodHound Enterprise is a cyber security tool for identifying, analyzing, and mitigating attack paths within Active Directory environments. It maps potential attack paths, highlights excessive permissions or misconfigurations, and provides actionable recommendations to reduce vulnerabilities. Use this connector to fetch audit logs from BloodHound Enterprise as events in Cortex XSIAM.
 

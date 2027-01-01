@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 KnowBe4 KMSAT provides security awareness training and simulated phishing data. Use the connector to exchange external data with the KnowBe4 console for automation, playbooks, and reports.
 

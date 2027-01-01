@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/gemini-enterprise.md`; CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/gemini-enterprise/gemini-enterprise.md`; CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/gemini-enterprise~cloud-rt.md`; XSIAM `../gemini-enterprise.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/gemini-enterprise/gemini-enterprise
 
-[shared B0048 B0027]
+[shared B0044 B0027]
 
 * **Agent Security Scanning:** BEFORE YOU BEGIN - In the Google Cloud Console, on your target service account, grant access to the service account `google-onboarding@{{project_id}}.iam.gserviceaccount.com` and assign it the `Service Account Token Creator` role. Once completed, you can monitor and assess the security posture of your Gemini Enterprise agents.
 

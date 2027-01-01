@@ -12,4 +12,4 @@ The FTP Credentials Assignment exposes cleartext credentials (username/password)
 
 ## How to Fix
 
-[shared B0255]
+[shared B0251]

@@ -12,4 +12,4 @@ The PubNub Subscription Key is used to receive messages. Exposure allows unautho
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -12,4 +12,4 @@ The Python Package Index (PyPI) Key is an API token used for publishing, modifyi
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

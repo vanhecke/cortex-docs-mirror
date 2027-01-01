@@ -16,4 +16,4 @@ Set enforce password history to 24 or more passwords to prevent password reuse. 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

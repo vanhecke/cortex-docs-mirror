@@ -15,7 +15,7 @@ This feature is included with a Cortex XSIAM Premium license. It is also include
 
 [only XDR]
 
-[shared B0040]
+[shared B0036]
 
 [/only]
 

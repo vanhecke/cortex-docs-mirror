@@ -12,4 +12,4 @@ The DigitalOcean Personal Access Token (PAT) grants programmatic access to manag
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

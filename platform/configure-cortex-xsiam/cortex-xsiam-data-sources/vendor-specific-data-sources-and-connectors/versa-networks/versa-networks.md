@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Versa Director is a virtualization and service creation platform that simplifies the design, automation, and delivery of SASE services. It provides the management, monitoring, and orchestration capabilities needed to deliver the networking and security capabilities within Versa SASE.
 

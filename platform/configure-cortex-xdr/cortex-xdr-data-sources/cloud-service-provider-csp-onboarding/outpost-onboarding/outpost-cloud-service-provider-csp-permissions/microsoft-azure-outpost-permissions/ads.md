@@ -1,9 +1,13 @@
-# ADS permissions
-> Review the Microsoft Azure outpost permissions that Cortex XDR requests for the ADS module, organized by role.
+# Agentless Disk Scanning (ADS) permissions
+> Review the Microsoft Azure permissions that Cortex XDR uses for ADS scans in an outpost, organized by role.
 Applies to: XDR
 src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/ads
 
-The following Azure roles are required for the **ADS** module.
+ADS permissions let the outpost scan the disks of your workloads without an agent. Cortex XDR creates temporary disks for the scan and deletes them after the scan.
 
-* [Storage Blob Data Contributor](ads/storage-blob-data-contributor.md)
-* [wo-role](ads/wo-role.md)
+The following table lists the roles that ADS uses:
+
+| Role or policy | Description | Created |
+|---|---|---|
+| [Main outpost role ({resource-group-name}-cortex-role)](ads/wo-role.md) | Lets Cortex XDR create, read, and delete the temporary disks for scans. Covers only the outpost's resource group and, if **Outpost networking** is set to **Custom**, your virtual network. | For every outpost |
+| [Storage Blob Data Contributor (Built-in role)](ads/storage-blob-data-contributor.md) | Lets the ADS scanner read scan input and write scan results. Can read and write blobs only in the outpost's communication containers. | For every outpost |

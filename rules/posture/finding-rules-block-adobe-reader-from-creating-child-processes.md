@@ -16,4 +16,4 @@ Block Adobe Reader from creating child processes to prevent potential exploits. 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

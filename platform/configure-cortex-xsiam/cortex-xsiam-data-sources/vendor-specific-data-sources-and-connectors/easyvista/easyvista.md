@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the EasyVista integration to search for issues and requests, and retrieve their status and information. This integration was integrated and tested with EasyVista v2016.1.300.2. For more information, visit the [EasyVista REST API documentation](https://wiki.easyvista.com/xwiki/bin/view/Documentation/WebService+REST).
 

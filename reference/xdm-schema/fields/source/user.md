@@ -264,11 +264,11 @@ Examples: jon.doe@mycompany.com
 
 #### `xdm.source.user.last_login`
 
-[shared B0069]
+[shared B0065]
 
 #### `xdm.source.user.last_used`
 
-[shared B0069]
+[shared B0065]
 
 #### `xdm.source.user.has_mfa`
 

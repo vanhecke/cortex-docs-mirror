@@ -12,4 +12,4 @@ The Azure Event Grid Access Key secures the event delivery pipeline. Exposure is
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

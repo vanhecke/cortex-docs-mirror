@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Halcyon is a device management platform that helps organizations monitor, control, and secure their network of devices. This integration fetches security alerts and operational events from the Halcyon platform and ingests them into Cortex XSIAM.
 

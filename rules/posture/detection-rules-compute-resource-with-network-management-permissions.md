@@ -19,4 +19,4 @@ Identifies compute resources which have Network Management permissions. Network 
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

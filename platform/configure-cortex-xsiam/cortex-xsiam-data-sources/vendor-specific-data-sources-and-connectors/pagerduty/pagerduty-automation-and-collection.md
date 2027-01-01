@@ -8,7 +8,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 [only XSIAM XDR AGENTIX]
 
-[shared B0041]
+[shared B0037]
 
 [/only]
 
@@ -20,7 +20,7 @@ Use PagerDuty to manage schedules and on-call users via PagerDuty API v2. Use Ru
 
 [only CLOUD-PM CLOUD-RT]
 
-[shared B0042]
+[shared B0038]
 
 [/only]
 

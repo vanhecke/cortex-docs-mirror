@@ -6,7 +6,7 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 
 The capabilities and sub-capabilities listed for this connector are available with any active Cortex Cloud or Cortex Cloud Posture Security license.
 
-[shared B0027 B0050]
+[shared B0027 B0046]
 
 ### How to configure the Contentful connector
 
@@ -14,7 +14,7 @@ To access Asana, Cortex Cloud requires the following information, which you will
 
 * **Contentful personal access token**
 
-[shared B0044]
+[shared B0040]
 
 #### **Task 1:** Create a Personal Access Token in Contentful
 

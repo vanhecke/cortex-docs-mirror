@@ -12,4 +12,4 @@ The Slack Configuration Refresh Token is used to renew access tokens for an appl
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

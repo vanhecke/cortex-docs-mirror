@@ -12,4 +12,4 @@ MongoDB Credentials grant an attacker unauthorized access to databases, potentia
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

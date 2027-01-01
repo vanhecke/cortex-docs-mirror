@@ -17,4 +17,4 @@ Publicly exposed AWS EC2 instances with critical or high vulnerabilities and 'wr
 
 ## Remediation
 
-[shared B0257]
+[shared B0253]

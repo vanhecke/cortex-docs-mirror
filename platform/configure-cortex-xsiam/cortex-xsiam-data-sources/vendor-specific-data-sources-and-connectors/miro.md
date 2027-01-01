@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -22,7 +22,7 @@ To access Miro, Cortex requires the following information, which you will specif
 * **Client ID:** The public identifier for your Miro application, generated when you create an app in Miro. Cortex uses this value to identify your integration with the Miro authorization server.
 * **Client Secret:** The confidential secret key for your Miro application. Cortex uses the Client ID and Client Secret to verify your application's identity during the OAuth 2.0 workflow.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Create a Miro App
 

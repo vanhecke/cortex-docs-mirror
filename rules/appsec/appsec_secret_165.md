@@ -12,4 +12,4 @@ The AMQP Password grants High Risk access to the message queuing system. Exposur
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

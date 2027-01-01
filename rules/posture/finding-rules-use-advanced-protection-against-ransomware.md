@@ -16,4 +16,4 @@ Use advanced protection against ransomware to safeguard against ransomware attac
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

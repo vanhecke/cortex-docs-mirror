@@ -25,7 +25,7 @@ To customize the configuration for specific Cortex XDR agents, configure a new r
 1. Add a new profile and define basic settings.
    1.  From Cortex, select **Inventory** → **Endpoints** → **Policy Management** → **Prevention** → **Profiles**. Click **+Add Profile**, and select whether to create a new profile or import a profile from a file.
 
-[shared B0063]
+[shared B0059]
 
    2. Select the **Windows** platform, and **Restrictions** as the profile type.
    3. Click **Next**.
@@ -33,7 +33,7 @@ To customize the configuration for specific Cortex XDR agents, configure a new r
    5. For **Description**, to provide additional context for the purpose or business reason for creating the profile, enter a profile description. For example, you might include a case identification number or a link to a help desk ticket.
 2.  Configure **Executable Files** to restrict file execution to pre-defined locations.
 
-[shared B0065]
+[shared B0061]
 
 - Block
 
@@ -58,7 +58,7 @@ To customize the configuration for specific Cortex XDR agents, configure a new r
 |
 3.  Configure **Network Location Files** to restrict access to all network locations except for explicitly trusted ones.
 
-[shared B0065]
+[shared B0061]
 
 - Block
 
@@ -73,7 +73,7 @@ To add files or folders to the **Allow List**, define a list on the **Legacy Age
 |
 4.  Configure **Removable Media Files** to restrict file execution launched from external drives that are attached to endpoints in your network.
 
-[shared B0065]
+[shared B0061]
 
 - Block
 
@@ -88,7 +88,7 @@ To add files or folders to the **Allow List**, define a list on the **Legacy Age
 |
 5.  Configure **Optical Drive Files** to restrict file execution launched from optical disc drives that are attached to endpoints in your network.
 
-[shared B0065]
+[shared B0061]
 
 - Block
 
@@ -103,7 +103,7 @@ To add files or folders to the **Allow List**, define a list on the **Legacy Age
 |
 6.  Configure **Custom Prevention Rules**.
 
-[shared B0065]
+[shared B0061]
 
 - Enabled
 
@@ -146,7 +146,7 @@ Configure custom BIOC prevention rules here:
 ### Notice
 A Threat Intel Management (TIM) license is required for this feature.
 
-[shared B0065]
+[shared B0061]
 
 - Enabled
 
@@ -190,7 +190,7 @@ If you are ready to apply your new profile to endpoints, you do this by adding i
 
 [/only]
 
-[shared B0063]
+[shared B0059]
 
 [only XSIAM CLOUD-RT]
 
@@ -213,7 +213,7 @@ If you are ready to apply your new profile to endpoints, you do this by adding i
 
 [/only]
 
-[shared B0065]
+[shared B0061]
 
 - Enabled
 
@@ -271,7 +271,7 @@ Configure custom BIOC prevention rules here:
 ### Notice
 A Threat Intel Management (TIM) license is required for this feature.
 
-[shared B0065]
+[shared B0061]
 
 - Enabled
 
@@ -331,7 +331,7 @@ If you are ready to apply your new profile to endpoints, you do this by adding i
 
 [/only]
 
-[shared B0063]
+[shared B0059]
 
    2. Select the **Linux** platform, and **Restrictions** as the profile type.
    3. Click **Next**.
@@ -339,7 +339,7 @@ If you are ready to apply your new profile to endpoints, you do this by adding i
    5. For **Description**, to provide additional context for the purpose or business reason for creating the profile, enter a profile description. For example, you might include a case identification number or a link to a help desk ticket.
 2.  Configure **Custom Prevention Rules**.
 
-[shared B0065]
+[shared B0061]
 
 - Enabled
 
@@ -382,7 +382,7 @@ Configure custom BIOC prevention rules here:
 ### Notice
 A Threat Intel Management (TIM) license is required for this feature.
 
-[shared B0065]
+[shared B0061]
 
 - Enabled
 
@@ -413,7 +413,7 @@ If you are ready to apply your new profile to endpoints, you do this by adding i
 1. Add a new profile and define basic settings.
    1.  From Cortex XDR, select **Inventory** → **Endpoints** → **Policy Management** → **Prevention** → **Profiles**. Click **+Create new**, and select whether to create a new profile or import a profile from a file.
 
-[shared B0063]
+[shared B0059]
 
    2. Select the **CaaS** platform, and **Restrictions** as the profile type.
    3. Click **Next**.
@@ -422,7 +422,7 @@ If you are ready to apply your new profile to endpoints, you do this by adding i
    2. For **Description**, to provide additional context for the purpose or business reason for creating the profile, enter a profile description. For example, you might include a case identification number or a link to a help desk ticket.
 3.  Configure the **Altered Binary Execution Restriction** to ensure that only original, unaltered ELF binaries that are present when a container is initialized are allowed to execute. Supported from Cortex XDR agent 9.2 and above.
 
-[shared B0065]
+[shared B0061]
 
 - Disabled
 
@@ -456,7 +456,7 @@ The configuration of each of the resources is based on allow/deny lists.
 1. Add a new profile and define basic settings.
    1.  From Cortex, select **Inventory** → **Endpoints** → **Policy Management** → **Prevention** → **Profiles**. Click **+Add Profile**, and select whether to create a new profile or import a profile from a file.
 
-[shared B0063]
+[shared B0059]
 
    2. Select the **Serverless Function** platform, and **Restrictions** as the profile type and then click **Next**.
    3. For **Profile Name**, enter a unique name for the profile. The name can contain only letters, numbers, or spaces, and must be no more than 30 characters. The name will be visible from the list of profiles when you configure a policy rule.

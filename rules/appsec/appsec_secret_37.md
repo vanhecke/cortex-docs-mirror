@@ -12,4 +12,4 @@ The DroneCI Token is used to authorize requests and grant access to the CI/CD se
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

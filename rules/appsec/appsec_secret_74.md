@@ -12,4 +12,4 @@ The Vercel Access Token grants access to projects and deployment configurations.
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

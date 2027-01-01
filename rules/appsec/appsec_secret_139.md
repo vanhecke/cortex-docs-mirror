@@ -12,4 +12,4 @@ The Zoom API JWT Secrets component is used to sign the payload of a JWT. Leakage
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

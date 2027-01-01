@@ -2,9 +2,9 @@
 Applies to: CLOUD CLOUD-RT
 src: cortex-cloud-runtime-security-rn/readme/maintenance-releases/xdr-collectors-160-major
 
-The XDR Collectors major release for Windows 1.6.0.XXXX and Linux 1.6.0.XXXX will be released as part of the Cortex Cloud Runtime Security 2.3 release. This version replaces the previous version released on October 18, 2026 as the major version for the release. The release is divided into two deployments: January 4, 2027 and January 18, 2027.
+The XDR Collectors major release for Windows 1.6.0.5545 and Linux 1.6.0.5548 will be released as part of the Cortex Cloud Runtime Security 2.3 release. This version replaces the previous version released on October 18, 2026 as the major version for the release. The release is divided into two deployments: January 6, 2027 and January 18, 2027.
 
-[shared B0241]
+[shared B0237]
 
 | FEATURE/ISSUE | DESCRIPTION |
 |---|---|

@@ -11,7 +11,7 @@ Gets a list of cases from the Cortex platform, according to the passed filters, 
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -239,7 +239,7 @@ Updates the properties of a case. Only the fields provided are changed.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

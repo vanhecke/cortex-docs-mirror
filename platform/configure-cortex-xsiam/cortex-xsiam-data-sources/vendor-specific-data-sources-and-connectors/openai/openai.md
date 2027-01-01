@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Integrate with OpenAI to interact with GPT models through the Chat Completions endpoint and collect OpenAI Audit logs and ChatGPT Compliance logs as events in Cortex.
 

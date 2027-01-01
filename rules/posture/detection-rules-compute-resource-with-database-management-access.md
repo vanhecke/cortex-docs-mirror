@@ -19,4 +19,4 @@ Identifies compute resources which have Database Management permissions. Databas
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

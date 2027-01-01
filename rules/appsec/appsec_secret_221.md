@@ -12,4 +12,4 @@ The Redis Server Password grants an attacker full, unauthorized access to the in
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

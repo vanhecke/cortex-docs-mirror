@@ -12,4 +12,4 @@ The Webflow API Token grants access to website projects and collections. Exposur
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

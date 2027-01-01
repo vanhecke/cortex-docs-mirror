@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: CLOUD-PM CLOUD-RT `../../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/ping-identity.md`; CLOUD-PM `../../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/ping-identity/ping-identity.md`; CLOUD-RT `../../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/ping-identity/pingone/ping-identity.md`; XDR DSPM `../../../../../configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-data-sources/ping-identity.md`; XSIAM `../../ping-identity.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/ping-identity/pingone/ping-identity
 
-[shared B0047 B0027 B0051]
+[shared B0043 B0027 B0047]
 
 ### How to configure the Ping Identity connector
 

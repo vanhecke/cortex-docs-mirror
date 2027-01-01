@@ -16,4 +16,4 @@ Set the Remote Desktop security level to TLS to ensure secure remote connections
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

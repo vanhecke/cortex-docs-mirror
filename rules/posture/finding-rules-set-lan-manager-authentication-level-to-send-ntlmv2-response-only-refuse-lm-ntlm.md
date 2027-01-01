@@ -16,4 +16,4 @@ Set LAN Manager authentication level to 'Send NTLMv2 response only. Refuse LM & 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

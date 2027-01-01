@@ -12,4 +12,4 @@ The reCAPTCHA Key is a critical security component for protecting websites again
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

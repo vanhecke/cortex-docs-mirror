@@ -12,4 +12,4 @@ The FTP Password grants High Risk access to the FTP server. Exposure grants unau
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

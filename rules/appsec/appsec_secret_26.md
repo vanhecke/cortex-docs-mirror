@@ -12,4 +12,4 @@ The Auth0 Key grants access to the authentication service. Exposure can lead to 
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

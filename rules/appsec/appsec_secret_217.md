@@ -12,4 +12,4 @@ PingIdentity Keys compromise the centralized identity management system. An atta
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

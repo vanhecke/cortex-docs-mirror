@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the BlueCat Address Manager integration to enrich IP addresses and manage response policies. This integration supports BlueCat Address Manager version 9.5.
 

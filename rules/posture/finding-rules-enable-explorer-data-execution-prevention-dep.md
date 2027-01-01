@@ -16,4 +16,4 @@ Enable Explorer Data Execution Prevention (DEP) to prevent the execution of mali
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -16,4 +16,4 @@ Disable 'Allow Basic authentication' for WinRM Service to ensure basic authentic
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

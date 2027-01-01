@@ -12,4 +12,4 @@ A Base64 encoded AWS SES Key provides programmatic access to send emails using y
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

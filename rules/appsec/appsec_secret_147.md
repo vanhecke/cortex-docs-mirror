@@ -12,4 +12,4 @@ The Adobe API ID (Client ID) is the unique identifier for authentication. Combin
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

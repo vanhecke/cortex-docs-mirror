@@ -2,7 +2,7 @@
 Applies to: AGENT
 src: xdr-agent-release-notes/release-information/changed-features
 
-[shared B0072]
+[shared B0068]
 
 | FEATURE | DESCRIPTION |
 |---|---|

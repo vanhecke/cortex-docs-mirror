@@ -16,4 +16,4 @@ Enable Local Admin password management to ensure secure handling and management 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

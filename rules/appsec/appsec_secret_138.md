@@ -12,4 +12,4 @@ The Zoom API JWT Keys (Key/ID component) aid an attacker in generating a JWT for
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

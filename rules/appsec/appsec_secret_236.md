@@ -12,4 +12,4 @@ Snowflake Credentials grant Critical Risk access to the data warehouse. Exposure
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

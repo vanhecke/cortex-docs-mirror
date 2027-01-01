@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/data-management/parsing-rules/parsing-r
 **Warning:**
 ### Prerequisite
 
-[shared B0039]
+[shared B0035]
 
 The Parsing Rules editor contains the following views:
 

@@ -9,13 +9,13 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/palo-alto-net
 
 [only XSIAM XDR AGENTIX]
 
-[shared B0041]
+[shared B0037]
 
 [/only]
 
 [only CLOUD-PM CLOUD-RT]
 
-[shared B0042]
+[shared B0038]
 
 [/only]
 

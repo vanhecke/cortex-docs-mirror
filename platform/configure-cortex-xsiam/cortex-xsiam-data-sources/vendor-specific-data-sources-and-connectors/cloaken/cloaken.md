@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the Cloaken integration to unshorten URLs in AWS behind TOR. Unshorten a URL to run the expanded URL through intelligence sources.
 

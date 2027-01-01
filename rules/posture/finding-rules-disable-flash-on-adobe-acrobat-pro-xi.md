@@ -16,4 +16,4 @@ Disable Flash on Adobe Acrobat Pro XI to protect against Flash-related security 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

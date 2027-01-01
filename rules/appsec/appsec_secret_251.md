@@ -12,4 +12,4 @@ The DigitalOcean Spaces Secret Key is the highly confidential component granting
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

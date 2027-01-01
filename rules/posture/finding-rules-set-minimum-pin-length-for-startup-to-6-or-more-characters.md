@@ -16,4 +16,4 @@ Set 'Minimum PIN length for startup' to 6 or more characters to ensure a strong 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

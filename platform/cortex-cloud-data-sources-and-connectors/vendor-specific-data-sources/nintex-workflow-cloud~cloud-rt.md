@@ -6,7 +6,7 @@ src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vend
 
 This connector requires either:
 
-[shared B0045 B0027]
+[shared B0041 B0027]
 
 **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
 
@@ -21,7 +21,7 @@ To access Nintex Workflow Cloud, Cortex Cloud requires the following information
 * **Client ID:** The unique identifier for the app you create in Nintex Workflow Cloud. Cortex Cloud uses this value to identify your integration.
 * **Client Secret:** The secret key associated with your Nintex Workflow Cloud app. Cortex Cloud uses the Client ID and Client Secret to authenticate to the Nintex Workflow Cloud API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Create an App in Nintex Workflow Cloud
 

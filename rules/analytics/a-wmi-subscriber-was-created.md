@@ -19,4 +19,4 @@ Command execution and persistence on the host.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

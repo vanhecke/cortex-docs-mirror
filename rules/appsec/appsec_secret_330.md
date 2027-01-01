@@ -12,4 +12,4 @@ The Dify API Key authenticates to the Dify LLM application platform. Exposure is
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

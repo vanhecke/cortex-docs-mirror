@@ -12,4 +12,4 @@ The Tencent Cloud Secret ID is the public identifier component of a Cloud API cr
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

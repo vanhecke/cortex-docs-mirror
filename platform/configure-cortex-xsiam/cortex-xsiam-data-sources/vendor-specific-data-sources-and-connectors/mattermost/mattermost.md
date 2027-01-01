@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Mattermost is an open-source, self-hostable online chat service with file sharing, search, and integrations, designed as an internal chat for organizations and companies. This connector integrates with Mattermost to send messages and notifications, and to mirror investigations.
 

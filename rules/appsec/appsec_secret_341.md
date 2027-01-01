@@ -12,4 +12,4 @@ The Snowflake Connector Credential provides SQL access to the Snowflake Data Clo
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

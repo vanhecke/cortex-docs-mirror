@@ -12,4 +12,4 @@ The Mailgun Domain Sending Key grants programmatic control over email sending se
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

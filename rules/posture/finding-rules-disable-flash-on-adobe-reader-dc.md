@@ -16,4 +16,4 @@ Disable Flash on Adobe Reader DC to reduce security vulnerabilities associated w
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

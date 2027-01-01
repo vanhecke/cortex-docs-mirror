@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Manage and create Freshdesk tickets, and streamline security-related service management and IT operations with Freshservice. View, create, update, and delete tickets, users, vendors, software, and purchase orders; fetch and mirror tickets.
 

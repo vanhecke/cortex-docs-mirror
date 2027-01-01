@@ -12,4 +12,4 @@ The Mailjet Keys ID is the API Key component acting as the unique identifier. Ex
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

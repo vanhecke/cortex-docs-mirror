@@ -16,4 +16,4 @@ Set default behavior for 'AutoRun' to 'Enabled: Do not execute any autorun comma
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

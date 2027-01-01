@@ -13,10 +13,10 @@ The XDR Collectors major release for Windows 1.4.3.1686 was released as part of 
 * 2.2 on July 20, 2026
 * 2.3 on October 18, 2026
 
-[shared B0241]
+[shared B0237]
 
 | FEATURE/ISSUE | DESCRIPTION |
 |---|---|
 | New XDR Collector release versions for supporting different versions of Windows | To provide compatibility to older and newer versions of Windows, Cortex Cloud now supports the following XDR Collector major versions:
 
-[shared B0242 B0243 B0244]
+[shared B0238 B0239 B0240]

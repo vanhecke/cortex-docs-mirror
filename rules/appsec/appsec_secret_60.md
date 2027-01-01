@@ -12,4 +12,4 @@ A Pulumi Access Token provides programmatic access to the Pulumi infrastructure 
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

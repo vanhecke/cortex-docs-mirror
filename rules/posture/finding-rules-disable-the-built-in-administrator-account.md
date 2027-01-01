@@ -16,4 +16,4 @@ Disable the built-in Administrator account to reduce attack surface. Recommended
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

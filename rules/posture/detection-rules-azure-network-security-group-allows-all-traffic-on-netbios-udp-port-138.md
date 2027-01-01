@@ -19,4 +19,4 @@ Azure Network Security Groups (NSGs) permitting unrestricted inbound NetBIOS (UD
 
 ## Remediation
 
-[shared B0256]
+[shared B0252]

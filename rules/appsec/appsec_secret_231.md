@@ -12,4 +12,4 @@ The Razorpay API key authenticates API requests to the payment services. Exposur
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Manage secrets and protect sensitive data through the Thales CipherTrust Manager security platform. Configure, manage, and monitor user groups, users, and digital certificates, and manage local and external Certificate Authorities to maintain secure communication channels and access control.
 

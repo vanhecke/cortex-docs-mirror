@@ -7,7 +7,7 @@ src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-dat
 **Warning:**
 **Important**
 
-[shared B0038]
+[shared B0034]
 
 This sub-capability is available with any active Cortex XSIAM, Cortex XDR, or Cortex AgentiX license.
 

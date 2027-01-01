@@ -12,4 +12,4 @@ The Jenkins API Token is generated for programmatic API access to the CI/CD cont
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

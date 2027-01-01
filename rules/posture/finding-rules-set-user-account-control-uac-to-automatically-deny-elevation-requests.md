@@ -16,4 +16,4 @@ Set User Account Control (UAC) to automatically deny elevation requests to incre
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

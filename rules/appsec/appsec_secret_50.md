@@ -12,4 +12,4 @@ The Intercom Access Token grants access to customer communications and data. Exp
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

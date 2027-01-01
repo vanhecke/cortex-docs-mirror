@@ -12,4 +12,4 @@ A NuGet API Key is a token used for publishing packages and managing the NuGet g
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

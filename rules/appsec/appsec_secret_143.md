@@ -12,4 +12,4 @@ The Contentful Content Delivery API Key is a read-only token for published conte
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

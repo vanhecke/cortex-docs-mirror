@@ -12,4 +12,4 @@ The LinkedIn OAuth2 Client Secret is the confidential component used for authent
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

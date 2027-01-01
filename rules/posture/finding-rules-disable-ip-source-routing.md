@@ -16,4 +16,4 @@ Disable IP source routing to protect network devices from malicious routing info
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

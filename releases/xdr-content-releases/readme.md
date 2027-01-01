@@ -13,7 +13,7 @@ To view and access information about the On-prem version, visit the [Customer Su
 
 | Version | Release Date | Release Notes |
 |---|---|---|
-| 2550 | 28-December-2026 | [Release Notes](readme/2550.md) |
+| 2550 | 31-December-2026 | [Release Notes](readme/2550.md) |
 | 2540 | 13-December-2026 | [Release Notes](readme/2540.md) |
 | 2530 | 1-December-2026 | [Release Notes](readme/2530.md) |
 | 2520 | 24-November-2026 | [Release Notes](readme/2520.md) |

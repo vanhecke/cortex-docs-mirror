@@ -12,4 +12,4 @@ The Base64 Midtrans API Key carries the same Extremely Critical Risk as the plai
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -9,7 +9,7 @@ You can use Agent Settings prevention profiles to customize the Cortex XDR agent
 1. Add a new profile and define basic settings.
    1.  Select **Endpoints** → **Policy Management** → **Prevention** → **Profiles**. Click **+Add Profile**, and select whether to create a new profile or import a profile from a file.
 
-[shared B0063]
+[shared B0059]
 
    2. Select the **iOS** platform, and **Agent Settings** as the profile type.
    3. Click **Next**.

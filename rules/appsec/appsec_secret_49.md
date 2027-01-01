@@ -12,4 +12,4 @@ The HubSpot API Key grants API access to the account's customer data. Exposure l
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -12,4 +12,4 @@ The Slack App Token is a long-lived token issued to an application. A leaked tok
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

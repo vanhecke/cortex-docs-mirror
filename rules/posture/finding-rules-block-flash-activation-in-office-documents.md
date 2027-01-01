@@ -16,4 +16,4 @@ Block Flash activation in Office documents to prevent the execution of Flash con
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

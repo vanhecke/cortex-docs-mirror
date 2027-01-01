@@ -16,4 +16,4 @@ Turn on Microsoft Defender Antivirus real-time protection in macOS to continuous
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

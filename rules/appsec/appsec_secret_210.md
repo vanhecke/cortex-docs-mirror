@@ -12,4 +12,4 @@ The Akamai API Client Secret is the confidential credential granting programmati
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

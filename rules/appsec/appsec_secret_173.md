@@ -12,4 +12,4 @@ The Putty Private Key is a cryptographic key used to securely authenticate with 
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

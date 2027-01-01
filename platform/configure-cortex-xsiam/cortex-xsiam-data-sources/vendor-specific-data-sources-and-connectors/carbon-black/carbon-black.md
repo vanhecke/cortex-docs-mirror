@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 VMware Carbon Black is a cloud-delivered endpoint protection platform. Carbon Black Endpoint Standard (formerly CB Defense) is a next-generation antivirus (NGAV) and behavioral EDR solution, Enterprise EDR delivers advanced threat hunting and issue response, App Control (formerly Enterprise Protection) provides endpoint threat prevention, and Live Response lets security operators collect information and take action on remote endpoints in real time.
 

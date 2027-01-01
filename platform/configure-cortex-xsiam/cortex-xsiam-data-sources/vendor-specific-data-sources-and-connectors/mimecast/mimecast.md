@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 The Mimecast platform offers protection against email threats and data leaks while preventing service downtime through email archiving and uptime services. Use this connector to fetch Audit and SIEM events with the Mimecast Event Collector v2, and to run automation and fetch issues with Mimecast v2.
 

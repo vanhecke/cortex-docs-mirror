@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Perch Security is a crowd-sourced threat and intelligence feed which also provides network security. Use the integration to manage alerts, indicators, and communities.
 

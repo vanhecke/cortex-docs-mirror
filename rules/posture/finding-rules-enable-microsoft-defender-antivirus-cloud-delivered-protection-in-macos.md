@@ -16,4 +16,4 @@ Enable Microsoft Defender Antivirus cloud-delivered protection in macOS to lever
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -19,4 +19,4 @@ Azure Network Security Groups (NSGs) permitting unrestricted inbound traffic on 
 
 ## Remediation
 
-[shared B0256]
+[shared B0252]

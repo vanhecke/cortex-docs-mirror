@@ -19,4 +19,4 @@ Obtaining the account password policy facilitates password brute-force attacks a
 
 ## Investigative actions
 
-[shared B0247]
+[shared B0243]

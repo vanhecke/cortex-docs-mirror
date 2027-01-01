@@ -12,4 +12,4 @@ The Sauce Labs Key grants the user's privileges in the cloud testing environment
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

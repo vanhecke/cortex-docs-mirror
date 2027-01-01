@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 TheHive Project is an open source and free Security Issue Response Platform designed to make life easier for SOCs, CSIRTs, CERTs and any information security practitioner dealing with security issues that need to be investigated and acted upon swiftly.
 

@@ -12,4 +12,4 @@ The Azure App Configuration Connection String contains all necessary credentials
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

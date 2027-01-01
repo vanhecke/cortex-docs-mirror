@@ -10,7 +10,7 @@ Creates a war room entry for the specified issues and/or cases. At least one of 
 
 **Required Licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

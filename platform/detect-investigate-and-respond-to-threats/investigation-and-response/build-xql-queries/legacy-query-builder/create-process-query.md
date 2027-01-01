@@ -54,13 +54,13 @@ For example, you can create a process query to search for processes executed on 
 
     Select **+HOST** and specify one or more of the following attributes:
 
-[shared B0059]
+[shared B0055]
 
         **INSTALLATION TYPE** can be Cortex XDR agent.
     * **PROCESS**: **NAME**, **PATH**, **CMD**, **MD5**, **SHA256**, **USER NAME**, **SIGNATURE**, or **PID**.
 6.  Specify the time period for which you want to search for events.
 
-[shared B0057 B0058]
+[shared B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../how-to-build-xql-queries/review-xql-query-results.md).

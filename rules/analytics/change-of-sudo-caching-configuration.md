@@ -19,7 +19,7 @@ Attackers may use the sudoers file to elevate privileges.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]
 
 ## Variations (fields that differ from the rule above)
 

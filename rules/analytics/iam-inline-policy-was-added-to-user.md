@@ -19,7 +19,7 @@ Add additional cloud roles or permissions to maintain persistent access or escal
 
 ## Investigative actions
 
-[shared B0247]
+[shared B0243]
 
 ## Variations (fields that differ from the rule above)
 

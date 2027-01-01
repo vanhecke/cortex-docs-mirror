@@ -12,4 +12,4 @@ An Azure Service Management Certificate is an X.509 certificate used for authent
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

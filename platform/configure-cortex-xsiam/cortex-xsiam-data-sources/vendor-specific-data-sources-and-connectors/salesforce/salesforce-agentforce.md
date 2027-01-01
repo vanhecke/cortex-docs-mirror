@@ -17,7 +17,7 @@ To access Salesforce Agentforce, Cortex requires the following information, whic
 * **Client ID:** The Consumer Key generated when you create a Connected App or External Client App in Salesforce. Cortex uses this value to identify your integration.
 * **Client Secret:** The Consumer Secret generated for your Connected App or External Client App. Cortex uses the Client ID and Client Secret to authenticate to the Salesforce Agentforce API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Identify Your Instance URL
 

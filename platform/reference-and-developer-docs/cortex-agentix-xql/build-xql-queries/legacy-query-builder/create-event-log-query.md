@@ -60,7 +60,7 @@ Some examples of event log queries you can run include:
 
 [/only]
 
-[shared B0054 B0055]
+[shared B0050 B0051]
 
     * **HOST**: **HOST NAME**, **HOST IP** address, **HOST OS**, **HOST MAC ADDRESS**, or **INSTALLATION TYPE**.
     * **INSTALLATION TYPE** can be either Cortex XDR agent or Data Collector.
@@ -70,7 +70,7 @@ Some examples of event log queries you can run include:
     Options are **Last 24H** (hours), **Last 7D** (days), **Last 1M** (month), or select a **Custom** time period.
 6.  Choose when to run the query.
 
-[shared B0058]
+[shared B0054]
 
     While the query is running, you can always navigate away from the page, and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 7. When you are ready, view the results of the query. For more information, see [Review XQL query results](../how-to-build-xql-queries/review-xql-query-results.md).

@@ -16,4 +16,4 @@ Ensure BitLocker drive compatibility to prevent any issues with encrypted drives
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

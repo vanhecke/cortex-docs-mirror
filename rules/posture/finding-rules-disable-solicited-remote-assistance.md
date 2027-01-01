@@ -16,4 +16,4 @@ Disable Solicited Remote Assistance to minimize the risk of unauthorized remote 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

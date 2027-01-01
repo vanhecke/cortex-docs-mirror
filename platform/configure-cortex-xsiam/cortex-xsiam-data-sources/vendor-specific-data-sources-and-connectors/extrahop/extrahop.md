@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 ExtraHop Reveal(x) 360 is a cloud-based network detection and response platform that provides complete visibility of network communications at enterprise scale, with real-time threat detections backed by machine learning and guided investigation workflows. It monitors network traffic using behavioral analytics to identify and respond to security threats in hybrid and multi-cloud environments.
 

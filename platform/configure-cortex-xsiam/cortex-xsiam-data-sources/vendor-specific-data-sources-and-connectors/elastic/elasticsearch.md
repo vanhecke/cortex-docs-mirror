@@ -8,7 +8,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 [only XSIAM XDR AGENTIX]
 
-[shared B0041]
+[shared B0037]
 
 [/only]
 
@@ -20,7 +20,7 @@ Elasticsearch is the distributed search and analytics engine at the heart of the
 
 [only CLOUD-PM CLOUD-RT]
 
-[shared B0042]
+[shared B0038]
 
 [/only]
 

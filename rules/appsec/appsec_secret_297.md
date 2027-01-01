@@ -12,4 +12,4 @@ The Azure Batch Key is an authentication key used to manage and access the High-
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

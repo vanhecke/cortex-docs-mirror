@@ -6,7 +6,7 @@ src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vend
 
 The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Security license.
 
-[shared B0027 B0050]
+[shared B0027 B0046]
 
 ### How to configure the Contentful connector
 
@@ -14,7 +14,7 @@ To access Asana, Cortex Cloud requires the following information, which you will
 
 * **Contentful personal access token**
 
-[shared B0044]
+[shared B0040]
 
 #### **Task 1:** Create a Personal Access Token in Contentful
 

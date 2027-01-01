@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Sophos Central is a cloud-based management platform for Sophos' cybersecurity solutions, providing centralized control and real-time visibility over endpoint, mobile, email, web, and firewall protection from a single interface. Sophos Firewall is an on-premise firewall that lets you manage your firewall, respond to threats, and monitor what's happening on your network.
 

@@ -16,4 +16,4 @@ Disable the enumeration of administrator accounts on elevation to enhance securi
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

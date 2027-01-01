@@ -16,4 +16,4 @@ Set 'Account lockout threshold' to 1-10 invalid login attempts to protect accoun
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

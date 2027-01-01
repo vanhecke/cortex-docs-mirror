@@ -12,7 +12,7 @@ Requires a Data Collection add-on.
 **Warning:**
 ### Prerequisite
 
-[shared B0039]
+[shared B0035]
 
 A `COLLECT` section defines a rule that enables data reduction and data manipulation at the Broker VM to help avoid sending unnecessary data to the Cortex XDR server and reduces traffic, storage, and computing costs. In addition, the `COLLECT` section is used to manipulate, alter, and enrich the data before it’s passed to the Cortex XDR server. While this rule is optional to configure, once added, this rule runs before the `INGEST` section.
 

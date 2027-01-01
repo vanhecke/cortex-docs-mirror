@@ -12,4 +12,4 @@ The Okta OAuth 2.0 Client Credential is the "password" for a specific applicatio
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

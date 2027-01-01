@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/gainsight.md`; CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/gainsight/gainsight.md`; CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/gainsight~cloud-rt.md`; XSIAM `../gainsight.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/gainsight/gainsight
 
-[shared B0047 B0027 B0051]
+[shared B0043 B0027 B0047]
 
 ### How to configure the Gainsight connector
 

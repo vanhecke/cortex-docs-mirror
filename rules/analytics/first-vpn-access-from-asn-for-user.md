@@ -15,7 +15,7 @@ A user logged in to a VPN with a new ASN.
 
 ## Attacker's goals
 
-[shared B0249]
+[shared B0245]
 
 ## Investigative actions
 

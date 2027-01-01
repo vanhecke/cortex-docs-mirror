@@ -12,4 +12,4 @@ IBM DB2 Credentials grant an attacker unauthorized access to the database instan
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

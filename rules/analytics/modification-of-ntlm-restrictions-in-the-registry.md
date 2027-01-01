@@ -18,4 +18,4 @@ Downgrading to a lower NTLM version gives the attacker an easy way to retrieve N
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

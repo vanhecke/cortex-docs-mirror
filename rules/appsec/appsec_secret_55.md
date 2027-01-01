@@ -12,4 +12,4 @@ The Notion Integration Token grants access to a Notion workspace. Exposure allow
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Integrate with SentinelOne for endpoint protection. Fetch activities, threats, and alerts from SentinelOne, and use SentinelOne to receive alerts from endpoints, search for processes, block endpoints, and manage the endpoint protection policy.
 

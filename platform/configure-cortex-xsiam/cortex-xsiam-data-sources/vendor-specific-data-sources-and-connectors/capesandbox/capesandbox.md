@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 CAPE Sandbox is an open-source software for automating the analysis of suspicious files and URLs. It provides comprehensive malware analysis capabilities, including behavioral analysis, memory forensics, and network traffic capture. This integration allows you to interact with CAPE Sandbox for automated malware analysis.
 

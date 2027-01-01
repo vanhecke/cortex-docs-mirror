@@ -16,4 +16,4 @@ Set a minimum password length to 15 or more characters in macOS to enhance passw
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

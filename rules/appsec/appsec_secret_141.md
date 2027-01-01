@@ -12,4 +12,4 @@ The Zoom API Key (Client ID) is the public identifier. If the corresponding Clie
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

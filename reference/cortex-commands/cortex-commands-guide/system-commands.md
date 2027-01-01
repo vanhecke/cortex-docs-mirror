@@ -10,7 +10,7 @@ Runs a health check on the Cortex Platform. Useful for verifying connectivity be
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 There are no input arguments for this command.
 

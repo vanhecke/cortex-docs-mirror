@@ -6,7 +6,7 @@ src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-dat
 **Warning:**
 **Important**
 
-[shared B0038]
+[shared B0034]
 
 This sub-capability is available with any active Cortex XSIAM, Cortex Cloud Posture Security with the Application Security Posture Management (ASPM) module, Cortex Cloud, Cortex Cloud Runtime Security, Cortex XDR, or Cortex AgentiX license with the Attack Surface Management (ASM), Exposure Management, or Threat Intel Management (TIM) add-on.
 

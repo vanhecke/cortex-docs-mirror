@@ -12,4 +12,4 @@ The Samsara API Token grants programmatic access to IoT and fleet management sol
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

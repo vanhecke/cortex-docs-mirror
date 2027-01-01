@@ -16,4 +16,4 @@ Enable EDR (Endpoint Detection and Response) in block mode to automatically bloc
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

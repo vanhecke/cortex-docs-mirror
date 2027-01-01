@@ -4,7 +4,7 @@ src: cloud-posture-management-rn/readme/compliance-standards-updates/december-20
 
 ## New built-in compliance standards
 
-[shared B0239]
+[shared B0235]
 
 | Compliance standard | Description |
 |---|---|
@@ -21,7 +21,7 @@ src: cloud-posture-management-rn/readme/compliance-standards-updates/december-20
 
 The underlying rules were updated for the some standards:
 
-[shared B0240]
+[shared B0236]
 
 | Change summary | Details |
 |---|---|

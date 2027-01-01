@@ -10,7 +10,7 @@ The tasks below are organized according to the operating systems used by your or
 
 **Windows**
 
-[shared B0062 B0063]
+[shared B0058 B0059]
 
    2. Select the **Windows** platform, and **Agent Settings** as the profile type.
    3. Click **Next**.
@@ -327,7 +327,7 @@ If you disable or delay automatic content updates provided by Palo Alto Networks
 
 - When you add a Cortex XDR agent to an endpoint group with a disabled content auto-upgrades policy, the policy is applied to the added agent as well.
 
-[shared B0064]
+[shared B0060]
 
 - Enabled
 
@@ -342,7 +342,7 @@ If you disable content updates, the agent stops retrieving them from the Cortex 
 
 - Disabled (default)
 
-[shared B0061]
+[shared B0057]
 
 - Immediately
 
@@ -533,7 +533,7 @@ What to do next
 
 **macOS**
 
-[shared B0062 B0063]
+[shared B0058 B0059]
 
    2. Select the **macOS** platform, and **Agent Settings** as the profile type.
    3. Click **Next**.
@@ -746,7 +746,7 @@ If you disable or delay automatic content updates provided by Palo Alto Networks
 ### Note
 If you disable content updates for a newly installed agent, the agent retrieves the content for the first time from Cortex XSIAM, and then disables content updates on the endpoint.
 
-[shared B0064]
+[shared B0060]
 
 - Enabled (default)
 
@@ -761,7 +761,7 @@ If you disable content updates, the agent stops retrieving them from the Cortex 
 
 - Disabled (default)
 
-[shared B0061]
+[shared B0057]
 
 - Immediately
 
@@ -927,7 +927,7 @@ What to do next
 
 To see which of these settings are available on the **Cloud Optimized** tab, see Settings by agent type.
 
-[shared B0062 B0063]
+[shared B0058 B0059]
 
    2. Select the **Linux** platform, and **Agent Settings** as the profile type.
    3. Click **Next**.
@@ -1089,7 +1089,7 @@ If you disable or delay automatic content updates provided by Palo Alto Networks
 
 - When you add a Cortex XDR agent to an endpoint group with a disabled content auto-upgrades policy, the policy is applied to the added agent as well.
 
-[shared B0064]
+[shared B0060]
 
 - Enabled (default)
 
@@ -1104,7 +1104,7 @@ If you disable content updates, the agent stops retrieving them from the Cortex 
 
 - Disabled (default)
 
-[shared B0061]
+[shared B0057]
 
 - Immediately
 
@@ -1289,7 +1289,7 @@ If you disable or delay automatic content updates provided by Palo Alto Networks
 
 - When you add a Cortex XDR agent to an endpoint group with a disabled content auto-upgrades policy, the policy is applied to the added agent as well.
 
-[shared B0064]
+[shared B0060]
 
 - Enabled
 
@@ -1316,7 +1316,7 @@ What to do next
 
 **iOS**
 
-[shared B0062 B0063]
+[shared B0058 B0059]
 
    2. Select the **iOS** platform, and **Agent Settings** as the profile type.
    3. Click **Next**.

@@ -4,7 +4,7 @@ Applies to: CLOUD-PM
 Other versions: CLOUD-PM `../automox.md`; CLOUD-RT `../automox~cloud-rt.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/automox.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/automox/automox.md`
 src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/automox/automox
 
-[shared B0049 B0027 B0050]
+[shared B0045 B0027 B0046]
 
 ### How to configure the Automox connector
 
@@ -18,7 +18,7 @@ To access Automox, Cortex Cloud requires the following information, which you wi
 * **API Key**: A unique, alphanumeric string that you generate from an Automox account. Cortex Cloud uses the key to authenticate to the Automox API. The API key inherits the permissions of the Automox account.
 * **Organization ID**: A unique identifier for your organization within the Automox platform.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Generate and Copy an API Key for Your Organization
 

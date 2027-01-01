@@ -12,4 +12,4 @@ SoftLayer (IBM Cloud) Credentials grant administrative access to legacy infrastr
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

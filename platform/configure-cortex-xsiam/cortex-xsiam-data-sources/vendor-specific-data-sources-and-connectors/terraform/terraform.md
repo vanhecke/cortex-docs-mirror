@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/terraform.md`; CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/terraform/terraform.md`; CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/terraform~cloud-rt.md`; XSIAM `../terraform.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/terraform/terraform
 
-[shared B0049 B0027]
+[shared B0045 B0027]
 
 * SaaS Posture Configuration Monitoring: Detect, monitor and alert on settings of your SAAS application.
   * `saas-posture-config-remediation`: Help remediate the misconfigured security settings of your SAAS application.

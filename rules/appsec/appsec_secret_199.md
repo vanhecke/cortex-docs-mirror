@@ -12,4 +12,4 @@ A HashiCorp Vault Token is the primary credential for accessing and managing all
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

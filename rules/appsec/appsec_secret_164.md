@@ -12,4 +12,4 @@ The AMQP User Name is a required component for message queue authentication. If 
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

@@ -15,7 +15,7 @@ Gets the prevalence of one or more process command lines.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -63,7 +63,7 @@ Gets the prevalence of one or more domains.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -111,7 +111,7 @@ Gets the prevalence of one or more files, identified by their SHA256 hashes.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -159,7 +159,7 @@ Gets the prevalence of one or more IP addresses.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -207,7 +207,7 @@ Gets the prevalence of one or more processes, identified by their process names.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -255,7 +255,7 @@ Gets the prevalence of one or more registry paths, identified by paired key and 
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

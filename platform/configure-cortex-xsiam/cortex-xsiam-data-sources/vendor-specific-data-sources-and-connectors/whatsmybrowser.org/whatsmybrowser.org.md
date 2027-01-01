@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 The User Agent Parse API from WhatIsMyBrowser lets you send a User Agent String and receive a detailed response describing as much as possible about the string. WhatIsMyBrowser parses user agent strings and gives insight into known user agents, including whether a user agent string is known to be malicious.
 

@@ -11,7 +11,7 @@ Gets a list of existing API keys.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -54,7 +54,7 @@ Deletes the specified API keys. Any integration or script still using a deleted 
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

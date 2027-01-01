@@ -16,4 +16,4 @@ Ensure screensaver is set to start in 20 minutes or less in macOS to automatical
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

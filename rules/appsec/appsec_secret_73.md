@@ -12,4 +12,4 @@ The Cloudflare API Credential grants access to the CDN and security settings. Ex
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

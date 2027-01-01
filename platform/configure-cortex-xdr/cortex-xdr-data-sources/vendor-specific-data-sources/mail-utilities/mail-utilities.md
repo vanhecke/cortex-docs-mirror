@@ -6,7 +6,7 @@ src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-dat
 **Warning:**
 **Important**
 
-[shared B0038]
+[shared B0034]
 
 Mail Utilities lets you listen to a mailbox and spawn an issue from received email, and send emails including rich HTML and embedded files. It includes the Mail Sender (New) integration for sending mail.
 

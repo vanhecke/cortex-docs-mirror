@@ -18,7 +18,7 @@ An attacker may attempt to gain higher privileges.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]
 
 ## Variations (fields that differ from the rule above)
 

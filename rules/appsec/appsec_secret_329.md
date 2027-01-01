@@ -12,4 +12,4 @@ The Brave Search API Key grants programmatic access to Brave's search index. Exp
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

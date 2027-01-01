@@ -12,4 +12,4 @@ The Zoom API Secret is the confidential credential used to request an Access Tok
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

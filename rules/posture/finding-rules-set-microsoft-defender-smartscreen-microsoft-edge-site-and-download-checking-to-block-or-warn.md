@@ -16,4 +16,4 @@ Configure Microsoft Defender SmartScreen in Microsoft Edge to block or warn for 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

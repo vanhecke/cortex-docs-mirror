@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 CybelAngel is a cybersecurity firm specializing in external attack surface protection and management. This connector receives reports from the CybelAngel platform, providing advanced EASM protection for enhanced security.
 

@@ -12,4 +12,4 @@ The Shopify App Token grants programmatic access to store data (customer lists, 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -1,11 +1,17 @@
 # Monitored project (customer-granted)
-> Review the Google Cloud Platform (GCP) outpost permissions that Cortex XDR requests for the Monitored project (customer-granted) role in the Registry module.
+> Review the Google Cloud permissions that Cortex XDR uses in monitored projects for registry outpost scans.
 Applies to: XDR
 src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/registry/monitored-project-customer-granted
 
-The following GCP permissions are granted by the **Monitored project (customer-granted)** role.
+These permissions apply in the Google Cloud project that you monitor, not in the outpost project. Cortex XDR uses them at runtime for registry scans.
 
-| Permission | Description |
+Created: By you, in the project that you monitor. The outpost template doesn't create these permissions.
+Assignment scope: The project that you monitor.
+Used by: Cortex XDR and the scanner VMs, for registry scans.
+
+**Monitored project permissions:**
+
+| Permission | Purpose |
 |---|---|
 | `secretmanager.secrets.update` | Update secret metadata. This is used to modify labels or settings on secrets, such as marking them for replication or tracking ownership. This runtime permission is needed at the monitored project level, not at the outpost project. |
 | `secretmanager.versions.access` | Access secret payloads. This permission allows the scanner to retrieve the actual sensitive value (e.g., a password) stored in a secret version to authenticate against a target. This runtime permission is needed at the monitored project level, not at the outpost project. |

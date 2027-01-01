@@ -8,7 +8,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 [only XSIAM XDR AGENTIX]
 
-[shared B0041]
+[shared B0037]
 
 Integrate with IBM QRadar to detect, prioritize, and respond to threats across the enterprise. IBM Security QRadar SOAR provides case management for continual issue-response improvement, while IBM QRadar v3 (SIEM) aggregates and parses logs, fetches offenses with their enriched data as issues, and lets you run QRadar actions from the platform.
 
@@ -16,7 +16,7 @@ Integrate with IBM QRadar to detect, prioritize, and respond to threats across t
 
 [only CLOUD-PM CLOUD-RT]
 
-[shared B0042]
+[shared B0038]
 
 Integrate with IBM QRadar to detect, prioritize, and respond to threats across the enterprise. IBM QRadar v3 (SIEM) aggregates and parses logs, fetches offenses with their enriched data as issues, and lets you run QRadar actions from the platform.
 

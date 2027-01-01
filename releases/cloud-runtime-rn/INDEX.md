@@ -4,7 +4,7 @@ One line per page: title | file | applies to | description. Indented lines are s
 
 - Cortex Cloud Runtime Security Release Information | readme.md | CLOUD CLOUD-RT
   - Features introduced in 2027 | readme/features-introduced-in-2027-cloud.md | CLOUD CLOUD-RT
-    - January 4, 2027 | readme/features-introduced-in-2027-cloud/january-4-2027.md | CLOUD CLOUD-RT
+    - January 6, 2027 | readme/features-introduced-in-2027-cloud/january-6-2027.md | CLOUD CLOUD-RT
   - Features introduced in 2026 | readme/features-introduced-in-2026-cloud.md | CLOUD CLOUD-RT
     - November 2026 | readme/features-introduced-in-2026-cloud/november-2026.md | CLOUD CLOUD-RT
       - Release Highlights | readme/features-introduced-in-2026-cloud/november-2026/release-highlights.md | CLOUD CLOUD-RT

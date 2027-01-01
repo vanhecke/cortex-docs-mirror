@@ -12,4 +12,4 @@ The Jira Token grants programmatic access to project information. Exposure leads
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

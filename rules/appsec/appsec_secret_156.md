@@ -12,4 +12,4 @@ The GitHub OAuth App Client ID is the public identifier for your application in 
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

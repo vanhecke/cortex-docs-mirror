@@ -11,7 +11,7 @@ The capabilities and sub-capabilities listed for this connector are available wi
 
 [only CLOUD-PM]
 
-[shared B0049]
+[shared B0045]
 
 [/only]
 

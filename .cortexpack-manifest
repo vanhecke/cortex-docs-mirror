@@ -260,10 +260,6 @@ _shared/B0256.md
 _shared/B0257.md
 _shared/B0258.md
 _shared/B0259.md
-_shared/B0260.md
-_shared/B0261.md
-_shared/B0262.md
-_shared/B0263.md
 api/INDEX.md
 api/alert-notification-rules/alert-notification-rules-overview.md
 api/alert-notification-rules/alert-notification-rules.md
@@ -821,7 +817,12 @@ changes/2026-12-29-biocs.md
 changes/2026-12-29-content.md
 changes/2026-12-29-docs.md
 changes/2026-12-29-posture.md
+changes/2026-12-30-analytics.md
+changes/2026-12-30-appsec.md
+changes/2026-12-30-biocs.md
+changes/2026-12-30-content.md
 changes/2026-12-30-docs.md
+changes/2026-12-30-posture.md
 changes/INDEX.md
 platform/INDEX-advanced-tools.md
 platform/INDEX-agentic-ai-cortex-agentic-assistant.md
@@ -2617,7 +2618,6 @@ platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-storage-objectviewer-built-in-role-managed-by-gcp.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-viewer-built-in-role-managed-by-gcp.md
-platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-storage-objectviewer-built-in-role-managed-by-gcp.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/kubernetes-security.md
@@ -2637,9 +2637,9 @@ platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/kubernetes-security.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection.md
+platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection/storage-blob-data-contributor-built-in-role.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/registry-scan.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/serverless-scan.md
-platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/ads.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/discovery-engine.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/registry-scan.md
 platform/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/ads.md
@@ -5370,7 +5370,6 @@ platform/onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboar
 platform/onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp.md
 platform/onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-storage-objectviewer-built-in-role-managed-by-gcp.md
 platform/onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-viewer-built-in-role-managed-by-gcp.md
-platform/onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm.md
 platform/onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp.md
 platform/onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-storage-objectviewer-built-in-role-managed-by-gcp.md
 platform/onboard-and-configure/csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/kubernetes-security.md
@@ -5388,9 +5387,9 @@ platform/onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/m
 platform/onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine.md
 platform/onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/kubernetes-security.md
 platform/onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection.md
+platform/onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection/storage-blob-data-contributor-built-in-role.md
 platform/onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/registry-scan.md
 platform/onboard-and-configure/csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/serverless-scan.md
-platform/onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/ads.md
 platform/onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/discovery-engine.md
 platform/onboard-and-configure/csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/registry-scan.md
 platform/onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/ads.md
@@ -5467,7 +5466,6 @@ platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-prov
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-storage-objectviewer-built-in-role-managed-by-gcp.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/discovery-engine/roles-viewer-built-in-role-managed-by-gcp.md
-platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-iam-serviceaccounttokencreator-built-in-role-managed-by-gcp.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/dspm/roles-storage-objectviewer-built-in-role-managed-by-gcp.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/google-cloud-platform-cloud-onboarding/google-cloud-platform-gcp-provider-permissions/kubernetes-security.md
@@ -5487,9 +5485,9 @@ platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-prov
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/discovery-engine.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/kubernetes-security.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection.md
+platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/log-collection/storage-blob-data-contributor-built-in-role.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/registry-scan.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/microsoft-azure-cloud-onboarding/microsoft-azure-provider-permissions/serverless-scan.md
-platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/ads.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/agentless-disk-scanning-ads.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/discovery-engine.md
 platform/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/oracle-cloud-infrastructure-cloud-onboarding/oracle-cloud-infrastructure-oci-provider-permissions/registry-scan.md
@@ -7594,7 +7592,7 @@ releases/cloud-runtime-rn/readme/features-introduced-in-2026-cloud/november-2026
 releases/cloud-runtime-rn/readme/features-introduced-in-2026-cloud/november-2026/release-highlights.md
 releases/cloud-runtime-rn/readme/features-introduced-in-2026-cloud/september-6-2026.md
 releases/cloud-runtime-rn/readme/features-introduced-in-2027-cloud.md
-releases/cloud-runtime-rn/readme/features-introduced-in-2027-cloud/january-4-2027.md
+releases/cloud-runtime-rn/readme/features-introduced-in-2027-cloud/january-6-2027.md
 releases/cloud-runtime-rn/readme/maintenance-releases.md
 releases/cloud-runtime-rn/readme/maintenance-releases/broker-vm-312001.md
 releases/cloud-runtime-rn/readme/maintenance-releases/broker-vm-312003.md
@@ -7739,6 +7737,7 @@ releases/content/2026-12-27.md
 releases/content/2026-12-28.md
 releases/content/2026-12-29.md
 releases/content/2026-12-30.md
+releases/content/2026-12-31.md
 releases/content/INDEX.md
 releases/data-security-rn/INDEX.md
 releases/data-security-rn/readme.md
@@ -7897,7 +7896,7 @@ releases/xdr-rn/readme/features-introduced-in-2026/november-2026/known-issues.md
 releases/xdr-rn/readme/features-introduced-in-2026/november-2026/release-highlights.md
 releases/xdr-rn/readme/features-introduced-in-2026/september-6-2026.md
 releases/xdr-rn/readme/features-introduced-in-2027.md
-releases/xdr-rn/readme/features-introduced-in-2027/january-4-2027.md
+releases/xdr-rn/readme/features-introduced-in-2027/january-6-2027.md
 releases/xdr-rn/readme/maintenance-releases.md
 releases/xdr-rn/readme/maintenance-releases/broker-vm-312001.md
 releases/xdr-rn/readme/maintenance-releases/broker-vm-312003.md

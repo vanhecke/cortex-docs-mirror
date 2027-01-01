@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 CYFIRMA's core platform, DeCYFIR, combines cyber threat intelligence with attack surface discovery and digital risk protection to deliver predictive, personalized, contextual, and multi-layered threat intelligence. This connector collects Access Logs, Asset Logs, and Digital Risk Keyword Logs automatically from DeCYFIR into Cortex XSIAM.
 

@@ -12,4 +12,4 @@ The Groq API Key grants access to the Groq LPU (Language Processing Unit) infere
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

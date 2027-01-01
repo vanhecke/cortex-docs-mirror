@@ -12,4 +12,4 @@ The Grafana Service Account Token grants authenticated access to dashboards and 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

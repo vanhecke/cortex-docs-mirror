@@ -12,4 +12,4 @@ Twitter Access Keys grant an application access to the API on behalf of a user. 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

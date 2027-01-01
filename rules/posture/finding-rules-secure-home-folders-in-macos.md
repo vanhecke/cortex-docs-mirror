@@ -16,4 +16,4 @@ Secure Home Folders in macOS to safeguard personal and sensitive data within use
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

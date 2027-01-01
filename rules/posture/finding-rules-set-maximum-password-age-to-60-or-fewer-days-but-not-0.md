@@ -16,4 +16,4 @@ Set the maximum password age to 60 or fewer days to ensure regular password chan
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

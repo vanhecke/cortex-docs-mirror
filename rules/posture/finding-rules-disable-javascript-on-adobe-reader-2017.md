@@ -16,4 +16,4 @@ Disable JavaScript on Adobe Reader 2017 to mitigate risks from JavaScript vulner
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

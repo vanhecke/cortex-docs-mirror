@@ -3,7 +3,7 @@
 Applies to: CLOUD-RT
 src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/microsoft/microsoft-365-agent
 
-[shared B0048 B0027]
+[shared B0044 B0027]
 
 * Agent Security Scanning
 

@@ -2,7 +2,7 @@
 Applies to: XDR
 src: cortex-xdr-6.x-rn/readme/features-introduced-in-2026/november-2026/changed-features
 
-[shared B0072]
+[shared B0068]
 
 | FEATURE | DESCRIPTION |
 |---|---|

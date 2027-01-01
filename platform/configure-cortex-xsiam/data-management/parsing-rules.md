@@ -18,7 +18,7 @@ Requires a Data Collection add-on.
 **Warning:**
 ### Prerequisite
 
-[shared B0039]
+[shared B0035]
 
 Cortex includes an editor for creating 3rd party Parsing Rules, which enables you to:
 

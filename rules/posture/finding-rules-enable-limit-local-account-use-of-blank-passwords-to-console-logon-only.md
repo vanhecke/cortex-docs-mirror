@@ -16,4 +16,4 @@ Enable 'Limit local account use of blank passwords to console logon only' to res
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

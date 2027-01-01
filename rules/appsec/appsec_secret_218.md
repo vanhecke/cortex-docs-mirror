@@ -12,4 +12,4 @@ The Slack Application Secret is the Client Secret used in the OAuth negotiation 
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

@@ -16,4 +16,4 @@ Set 'Enforce password history' to '24 or more password(s)' in macOS to prevent t
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

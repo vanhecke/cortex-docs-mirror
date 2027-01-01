@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Collect and analyze endpoint data using Cyber Triage. It sends an agentless collection tool to a remote endpoint, retrieves volatile and file system data, and analyzes it for evidence of an intrusion. Requires the Team version of Cyber Triage (not the Standalone desktop version).
 

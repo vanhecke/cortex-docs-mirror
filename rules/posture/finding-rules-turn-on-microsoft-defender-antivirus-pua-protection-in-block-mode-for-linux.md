@@ -16,4 +16,4 @@ Turn on Microsoft Defender Antivirus PUA protection in block mode for Linux to p
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

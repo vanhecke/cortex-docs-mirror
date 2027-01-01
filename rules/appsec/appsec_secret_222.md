@@ -12,4 +12,4 @@ The Slack Signing Secret is used to verify that incoming requests are authentica
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

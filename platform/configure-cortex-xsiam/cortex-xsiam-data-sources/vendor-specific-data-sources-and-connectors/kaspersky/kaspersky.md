@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the Kaspersky administration console to manage endpoints, administration groups, host and software details, and policies. This beta connector supports a subset of endpoint and API use cases.
 

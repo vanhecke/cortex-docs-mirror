@@ -12,4 +12,4 @@ The PayPal OAuth2 Key allows an app to act on behalf of a PayPal account. Exposu
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

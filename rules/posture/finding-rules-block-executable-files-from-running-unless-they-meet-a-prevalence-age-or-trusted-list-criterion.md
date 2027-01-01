@@ -16,4 +16,4 @@ Block executable files from running unless they meet a prevalence, age, or trust
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

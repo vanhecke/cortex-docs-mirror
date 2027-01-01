@@ -19,4 +19,4 @@ Identifies compute resources which have Cloud Security Service permissions. Clou
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

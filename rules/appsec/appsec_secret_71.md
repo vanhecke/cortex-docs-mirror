@@ -12,4 +12,4 @@ A Vault Unseal Key is a cryptographic share of the master key required to unlock
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

@@ -12,4 +12,4 @@ The Square Access Token V2 (Application Secret) grants authenticated access to m
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

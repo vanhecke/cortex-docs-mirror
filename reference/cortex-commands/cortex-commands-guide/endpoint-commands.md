@@ -35,7 +35,7 @@ Returns information about an endpoint.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -91,7 +91,7 @@ Gets a list of endpoints, according to the passed filters. If there are no filte
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -351,7 +351,7 @@ Deletes selected endpoints in the Cortex app. You can delete up to 1000 endpoint
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -369,7 +369,7 @@ Isolates the specified endpoint, blocking all network traffic except its connect
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -398,7 +398,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -427,7 +427,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -469,7 +469,7 @@ Cancels the scan on the selected endpoints. A scan can only be canceled if the s
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -508,7 +508,7 @@ Retrieves the name of the security policy currently assigned to a specific endpo
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -534,7 +534,7 @@ Returns the full policy configuration applied to a specific endpoint, including 
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -564,7 +564,7 @@ Returns the agent update version distribution for the provided endpoint IDs.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -610,7 +610,7 @@ Gets a list of device control violations filtered by selected fields. Returns up
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -696,7 +696,7 @@ Add a tag to one or more endpoints. If no filters are provided, the tag will be 
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -727,7 +727,7 @@ Gets a list of endpoints according to the passed filters, and changes their alia
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -760,7 +760,7 @@ Updates the agent version on the specified endpoints, optionally within a schedu
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -794,7 +794,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -828,7 +828,7 @@ Remove a tag from one or more endpoints. If no filters are provided, the tag wil
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -862,7 +862,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -927,7 +927,7 @@ Terminates a process tree on an agent by its causality ID.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -1013,7 +1013,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -1099,7 +1099,7 @@ This command has a Quick Action: List YARA Rules.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -1168,7 +1168,7 @@ This command has a Quick Action: Delete YARA Rule(s).
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -1201,7 +1201,7 @@ This command has a Quick Action: Add YARA Rule(s).
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -1231,7 +1231,7 @@ This command has a Quick Action: Run YARA scan.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -1260,7 +1260,7 @@ This command has a Quick Action: Abort YARA Scan.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 

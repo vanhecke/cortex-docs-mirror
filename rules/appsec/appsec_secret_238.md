@@ -12,4 +12,4 @@ The Azure OpenAI API Key is the confidential credential used to authenticate req
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

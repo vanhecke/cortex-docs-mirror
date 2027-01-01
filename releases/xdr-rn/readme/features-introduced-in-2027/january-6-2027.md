@@ -1,12 +1,12 @@
-# January 4, 2027
+# January 6, 2027
 Applies to: XDR
-src: cortex-xdr-6.x-rn/readme/features-introduced-in-2027/january-4-2027
+src: cortex-xdr-6.x-rn/readme/features-introduced-in-2027/january-6-2027
 
 This section describes the new features and updates of the Cortex XDR 6.0 release.
 
 ## XDR Collectors
 
-XDR Collectors: Windows 1.6.0.XXXX and Linux 1.6.0.XXXX
+XDR Collectors: Windows 1.6.0.5545 and Linux 1.6.0.5548
 
 | FEATURE/ISSUE | DESCRIPTION |
 |---|---|

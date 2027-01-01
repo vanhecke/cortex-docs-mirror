@@ -13,7 +13,7 @@ Creates an issue exception based on the provided filter rule and justification.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -40,7 +40,7 @@ Returns the issue exception approval settings and the list of configured approve
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 There are no input arguments for this command.
 
@@ -68,7 +68,7 @@ Returns the full global exceptions configuration applied across endpoints.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 There are no input arguments for this command.
 
@@ -108,7 +108,7 @@ Returns a list of issue exception rules based on the provided filter criteria.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

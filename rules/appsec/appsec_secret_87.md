@@ -12,4 +12,4 @@ The SendGrid Key grants programmatic control over email sending services. Exposu
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

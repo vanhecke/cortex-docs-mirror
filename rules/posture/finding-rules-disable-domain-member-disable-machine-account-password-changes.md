@@ -16,4 +16,4 @@ Disable Domain member: Disable machine account password changes to maintain secu
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

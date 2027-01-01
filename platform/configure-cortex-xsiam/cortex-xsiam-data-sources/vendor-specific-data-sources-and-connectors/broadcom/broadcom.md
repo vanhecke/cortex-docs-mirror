@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Broadcom Symantec security products for endpoint, email, web, and data protection. This connector groups Symantec Endpoint Detection and Response (EDR), Endpoint Protection, Endpoint Security, Data Loss Prevention, Email Security Cloud, Messaging Gateway, Management Center, Cloud Secure Web Gateway, CloudSOC, and Blue Coat Content and Malware Analysis to manage protection, collect events, and perform remediation.
 

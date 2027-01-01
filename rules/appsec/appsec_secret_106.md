@@ -12,4 +12,4 @@ A Clojars Deploy Token authenticates individuals to publish or manage artifacts 
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

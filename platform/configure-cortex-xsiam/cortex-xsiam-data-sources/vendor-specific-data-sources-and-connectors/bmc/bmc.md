@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 BMC connectors help streamline security-related service management and IT operations. Manage service requests, issues, change requests, tasks, problem investigations, known errors, and work order tickets in BMC Helix ITSM and BMC Helix Remedyforce, and get server details from BMC Remedy AR System.
 

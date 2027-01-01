@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -19,7 +19,7 @@ To access BambooHR, Cortex requires the following information, which you will sp
 * **Subdomain:** The subdomain in your BambooHR company URL. For example, in `https://yourcompany.bamboohr.com`, the subdomain is `yourcompany`.
 * **API Key:** The BambooHR API key that Cortex uses to authenticate to your instance.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Collect Information for Accessing Your BambooHR Instance
 

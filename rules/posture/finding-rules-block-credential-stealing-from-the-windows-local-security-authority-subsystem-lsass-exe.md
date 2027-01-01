@@ -16,4 +16,4 @@ Block credential stealing from the Windows Local Security Authority Subsystem (l
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

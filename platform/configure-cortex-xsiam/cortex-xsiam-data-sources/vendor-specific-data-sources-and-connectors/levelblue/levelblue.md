@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Trustwave Secure Email Gateway (SEG) is a secure messaging solution that protects businesses and users from email-borne threats, including phishing, blended threats, and spam. It also delivers improved policy enforcement and data leakage prevention.
 

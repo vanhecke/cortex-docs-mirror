@@ -18,7 +18,7 @@ Delete logs to cover tracks of the malicious activity, making it harder to perfo
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]
 
 ## Variations (fields that differ from the rule above)
 

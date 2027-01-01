@@ -6,7 +6,7 @@ src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-dat
 **Warning:**
 **Important**
 
-[shared B0038]
+[shared B0034]
 
 Streamline security-related service management and IT operations with Freshservice. View, create, update, and delete tickets, users, vendors, software, and purchase orders; fetch and mirror tickets.
 

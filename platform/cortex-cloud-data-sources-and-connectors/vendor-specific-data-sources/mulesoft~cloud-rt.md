@@ -4,7 +4,7 @@ Applies to: CLOUD-RT
 Other versions: CLOUD-PM `mulesoft.md`; CLOUD-PM `mulesoft/mulesoft.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/mulesoft.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/mulesoft/mulesoft.md`
 src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/mulesoft
 
-[shared B0047 B0027]
+[shared B0043 B0027]
 
 * SaaS Posture Configuration Monitoring: Detect, monitor and alert on settings of your SaaS application.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application.

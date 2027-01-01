@@ -12,4 +12,4 @@ The MSSQL Connection String exposes cleartext user credentials (UID/PWD). This i
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

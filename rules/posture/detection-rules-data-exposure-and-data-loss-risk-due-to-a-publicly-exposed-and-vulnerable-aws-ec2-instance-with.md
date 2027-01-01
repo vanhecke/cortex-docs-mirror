@@ -17,4 +17,4 @@ Publicly exposed and vulnerable AWS EC2 instances with permissions to modify sen
 
 ## Remediation
 
-[shared B0257]
+[shared B0253]

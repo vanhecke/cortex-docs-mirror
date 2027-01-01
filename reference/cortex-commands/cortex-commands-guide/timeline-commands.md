@@ -17,7 +17,7 @@ Returns all named timelines available for a specific case. Use this command to d
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -129,7 +129,7 @@ Returns a list of timeline records for a specific case. Multiple filters are com
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -262,7 +262,7 @@ Returns all distinct tags used across timeline records for a case. Use this comm
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -374,7 +374,7 @@ Creates a manual timeline record for a case. Manual records are always created w
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -420,7 +420,7 @@ Deletes a manual timeline record from a case. Only manually created records can 
 
 **Required Licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -449,7 +449,7 @@ Adds or removes tags on one or more timeline records. Use tags\_to\_add to appen
 
 **Required Licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -477,7 +477,7 @@ Assigns one or more timeline records to a named timeline. If the named timeline 
 
 **Required Licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -502,7 +502,7 @@ Marks or unmarks a timeline record as evidence.
 
 **Required Licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

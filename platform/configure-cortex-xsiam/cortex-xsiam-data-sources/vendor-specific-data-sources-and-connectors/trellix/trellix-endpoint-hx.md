@@ -8,7 +8,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 [only XSIAM]
 
-[shared B0041]
+[shared B0037]
 
 FireEye Endpoint Security (HX) is an integrated solution that detects what others miss and protects endpoints against known and unknown threats. It provides access to information about endpoints, acquisitions, alerts, indicators, and containment, and collects FireEye HX audit events into Cortex.
 

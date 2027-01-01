@@ -18,4 +18,4 @@ Evading detection by indirectly executing their malicious programs.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

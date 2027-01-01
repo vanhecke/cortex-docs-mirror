@@ -12,4 +12,4 @@ An Encrypted Private Key is a private key protected by a passphrase. Exposure is
 
 ## How to Fix
 
-[shared B0255]
+[shared B0251]

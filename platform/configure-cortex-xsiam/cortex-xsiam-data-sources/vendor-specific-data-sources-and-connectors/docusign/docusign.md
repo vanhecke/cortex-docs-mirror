@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Docusign is a leading provider of electronic signature and digital transaction management technology, allowing individuals and organizations to sign, send, and manage documents digitally. Fetch Customer Events (Monitor API) and Audit Users (Admin API) logs from Docusign for threat detection and compliance monitoring, and run automation and remediation commands against the service.
 

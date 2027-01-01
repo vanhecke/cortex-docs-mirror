@@ -16,4 +16,4 @@ Disable JavaScript in Adobe Reader 2015 to enhance security. Recommended Value: 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

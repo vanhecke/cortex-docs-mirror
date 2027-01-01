@@ -12,4 +12,4 @@ The PlanetScale Token grants programmatic access to database operations. Exposur
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

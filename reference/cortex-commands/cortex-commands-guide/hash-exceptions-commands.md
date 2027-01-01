@@ -16,7 +16,7 @@ Adds files to the allowlist by their SHA256 hash, preventing them from being blo
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -45,7 +45,7 @@ Removes files from the allowlist by their SHA256 hash, so they are no longer tru
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -73,7 +73,7 @@ Blocks requested files that are not already on the block list or the allow list.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -102,7 +102,7 @@ Removes file hashes from the blocklist, allowing files with those hashes to run 
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -158,4 +158,4 @@ Checks whether a SHA256 hash is present in the blocklist or allowlist.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]

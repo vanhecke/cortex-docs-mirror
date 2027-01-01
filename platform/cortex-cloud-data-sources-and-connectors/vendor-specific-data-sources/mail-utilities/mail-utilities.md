@@ -6,7 +6,7 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 **Warning:**
 **Important**
 
-[shared B0042]
+[shared B0038]
 
 Mail Utilities lets you listen to a mailbox and spawn an issue from received email, and send emails including rich HTML and embedded files. It includes the Mail Sender (New) integration for sending mail.
 

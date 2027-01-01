@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 RunZero is a network discovery and asset inventory platform that uncovers every network in use and identifies every device connected, without credentials. Use this connector to collect events automatically from RunZero.
 

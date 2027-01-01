@@ -16,4 +16,4 @@ Change the service executable path to a common protected location to enhance sec
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

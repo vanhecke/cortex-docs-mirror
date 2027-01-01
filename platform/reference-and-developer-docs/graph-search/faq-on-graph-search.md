@@ -7,7 +7,7 @@ src: cortex-xdr/reference-and-developer-docs/graph-search/faq-on-graph-search, c
 **Warning:**
 ### Prerequisite
 
-[shared B0066]
+[shared B0062]
 
 Here are a number of Frequently Asked Questions (FAQ) about Graph Search:
 

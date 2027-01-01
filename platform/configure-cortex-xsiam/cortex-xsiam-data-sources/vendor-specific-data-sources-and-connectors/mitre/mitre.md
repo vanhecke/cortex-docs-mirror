@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 MITRE ATT\&CK is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations of cyber security threats. Use the MITRE ATT\&CK Feed to fetch indicators from MITRE ATT\&CK in STIX format — techniques and sub-techniques as Attack Patterns, groups as Intrusion Sets, software as Tools or Malware, and mitigations as Courses of Action.
 

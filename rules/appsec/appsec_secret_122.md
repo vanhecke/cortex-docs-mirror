@@ -12,4 +12,4 @@ The Mandrill API Key grants programmatic control over email sending services. Ex
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

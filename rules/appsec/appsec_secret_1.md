@@ -12,4 +12,4 @@ Artifactory Credentials are used to authenticate and authorize access to your ar
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

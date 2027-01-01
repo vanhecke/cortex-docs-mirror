@@ -12,4 +12,4 @@ The Vapi API Key controls voice AI infrastructure. Exposure is a High Risk allow
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

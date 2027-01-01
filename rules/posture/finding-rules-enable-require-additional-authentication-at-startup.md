@@ -16,4 +16,4 @@ Enable 'Require additional authentication at startup' to add an extra layer of s
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

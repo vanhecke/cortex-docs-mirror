@@ -12,4 +12,4 @@ The Pusher Channels Secret is the confidential secret used for full authenticati
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

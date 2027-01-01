@@ -16,4 +16,4 @@ Block outdated ActiveX controls for Internet Explorer to prevent the use of pote
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

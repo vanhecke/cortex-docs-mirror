@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 The SolarWinds integration interacts with the SWIS API to fetch alerts and events, and provides commands to retrieve lists of alerts and events. It requires installation of the SolarWinds Orion Platform, which consolidates the full suite of monitoring capabilities into one platform.
 

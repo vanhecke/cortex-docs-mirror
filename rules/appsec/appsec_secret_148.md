@@ -12,4 +12,4 @@ The Adobe API Secret is a confidential Client Secret. Exposure grants an attacke
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

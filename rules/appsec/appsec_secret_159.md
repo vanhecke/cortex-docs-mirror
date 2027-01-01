@@ -12,4 +12,4 @@ The MySQL Password grants Critical Risk access to the database. Exposure allows 
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

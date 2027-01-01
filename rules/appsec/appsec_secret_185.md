@@ -12,4 +12,4 @@ The Eventbrite OAuth2 Keys are used for authentication and authorization. Exposu
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

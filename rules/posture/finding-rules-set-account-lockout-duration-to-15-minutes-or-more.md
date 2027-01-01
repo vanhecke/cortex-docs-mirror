@@ -16,4 +16,4 @@ Set 'Account lockout duration' to 15 minutes or more to prevent brute force atta
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

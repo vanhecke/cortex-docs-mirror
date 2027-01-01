@@ -15,7 +15,7 @@ An authentication to a SaaS application was made with a first seen ASN.
 
 ## Attacker's goals
 
-[shared B0249]
+[shared B0245]
 
 ## Investigative actions
 

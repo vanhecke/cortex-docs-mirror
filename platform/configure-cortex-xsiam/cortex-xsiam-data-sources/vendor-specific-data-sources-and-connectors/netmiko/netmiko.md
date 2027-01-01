@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Netmiko provides SSH-based access to network devices, servers, and other appliances that support this method of configuration. For a complete list of supported platforms, see [Netmiko Platforms.md on GitHub](https://github.com/ktbyers/netmiko/blob/develop/PLATFORMS.md).
 

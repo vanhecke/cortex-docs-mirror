@@ -16,4 +16,4 @@ Disable 'Autoplay' for all drives to prevent automatic execution of potentially 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

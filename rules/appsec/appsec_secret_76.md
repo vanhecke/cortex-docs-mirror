@@ -12,4 +12,4 @@ The Scalr API Token grants access to remote operations backend for Terraform. Ex
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

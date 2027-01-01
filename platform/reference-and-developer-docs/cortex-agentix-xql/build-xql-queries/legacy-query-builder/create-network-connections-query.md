@@ -52,11 +52,11 @@ Some examples of a network query you can run include:
        * **PRODUCT**
        * **VENDOR**
 
-[shared B0052]
+[shared B0048]
 
     Specify one or more attributes for the source.
 
-[shared B0053]
+[shared B0049]
 
     * **HOST NAME**: Name of the source.
     * **HOST IP**: IP address of the source.
@@ -75,7 +75,7 @@ Some examples of a network query you can run include:
     * **Run search for both the process and the Causality actor**: The causality actor—also referred to as the causality group owner (CGO)—is the parent process in the execution chain that the app identified as being responsible for initiating the process tree. Select this option if you want to apply the same search criteria to the causality actor. If you clear this option, you can then configure different attributes for the causality actor.
 5.  (Optional) Limit the scope to a destination.
 
-[shared B0053]
+[shared B0049]
 
     Specify one or more of the following attributes:
 
@@ -84,7 +84,7 @@ Some examples of a network query you can run include:
     * Destination **TARGET HOST**,**NAME**, **PORT**, **HOST NAME**, **PROCESS USER NAME**, **HOST IP**, **CMD**, **HOST OS**, **MD5**, **PROCESS PATH**, **USER ID**, **SHA256**, **SIGNATURE**, or **PID**
 6.  Specify the time period for which you want to search for events.
 
-[shared B0057 B0058]
+[shared B0053 B0054]
 
 [only XSIAM CLOUD-PM AGENTIX]
 

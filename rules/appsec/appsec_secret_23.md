@@ -12,4 +12,4 @@ An Alibaba Cloud Key grants programmatic access to cloud resources. Exposure all
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

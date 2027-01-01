@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -18,7 +18,7 @@ To access Google Analytics, Cortex requires the following information, which you
 * **Service Account Email:** The `client_email` value from your Google Cloud service account JSON key file. Cortex uses this value to identify the service account during authentication.
 * **Service Account JSON Credential File:** The JSON key file downloaded from Google Cloud Console. Cortex uses the `client_email` and `private_key` fields in this file to sign authentication tokens and call the Google Analytics Admin API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Create a Service Account and Download the JSON Key
 

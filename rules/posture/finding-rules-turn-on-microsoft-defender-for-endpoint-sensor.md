@@ -16,4 +16,4 @@ Activate the Microsoft Defender for Endpoint sensor to enhance endpoint security
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

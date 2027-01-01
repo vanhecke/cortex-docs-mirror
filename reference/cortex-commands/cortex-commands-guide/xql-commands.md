@@ -25,7 +25,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -96,7 +96,7 @@ Returns the XQL query quota allocated to and used by the tenant.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 There are no input arguments for this command.
 
@@ -147,7 +147,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -283,7 +283,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -362,7 +362,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -461,7 +461,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -541,7 +541,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -620,7 +620,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -741,7 +741,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -884,7 +884,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -963,7 +963,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -1106,7 +1106,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -1185,7 +1185,7 @@ This is a polling command.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

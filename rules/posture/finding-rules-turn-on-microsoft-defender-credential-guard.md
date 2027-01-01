@@ -16,4 +16,4 @@ Enable Microsoft Defender Credential Guard to protect against credential theft. 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

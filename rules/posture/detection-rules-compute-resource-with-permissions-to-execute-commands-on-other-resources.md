@@ -19,4 +19,4 @@ Identifies compute resources which have permissions to execute commands on other
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

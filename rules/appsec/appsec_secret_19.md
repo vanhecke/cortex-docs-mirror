@@ -12,4 +12,4 @@ A Hex High Entropy String indicates the presence of a highly random, unstructure
 
 ## How to Fix
 
-[shared B0255]
+[shared B0251]

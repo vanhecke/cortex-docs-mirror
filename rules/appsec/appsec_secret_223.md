@@ -12,4 +12,4 @@ SSH Passwords stored directly in code are a Critical Risk. Exposure allows anyon
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

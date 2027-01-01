@@ -12,4 +12,4 @@ The Facebook Access Token identifies a user, app, or Page, used to make Graph AP
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -25,7 +25,7 @@ This feature is included with a Cortex Premium license. It is also included with
 
 [/only]
 
-[shared B0066]
+[shared B0062]
 
 Before you start to search assets and findings by their relationships by building Graph Search queries, consider the following:
 

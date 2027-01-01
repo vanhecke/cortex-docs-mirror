@@ -12,4 +12,4 @@ The Checkout.com Sandbox API Secret Key is for test environments. Exposure is a 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

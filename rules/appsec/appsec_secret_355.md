@@ -12,4 +12,4 @@ The IBM Cloud Object Storage (COS) HMAC credential provides S3-compatible access
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

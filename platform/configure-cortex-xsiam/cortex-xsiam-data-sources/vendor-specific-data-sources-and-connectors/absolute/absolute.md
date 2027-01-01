@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Absolute is an adaptive endpoint security solution that delivers device security, data security, and asset management of endpoints. Manage and secure your data, devices, and applications with an unbreakable connection to every endpoint, so your sensitive data remains protected even when accessed from outside your network.
 

@@ -12,4 +12,4 @@ The WeChat App Secret Key is the confidential credential used for authentication
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

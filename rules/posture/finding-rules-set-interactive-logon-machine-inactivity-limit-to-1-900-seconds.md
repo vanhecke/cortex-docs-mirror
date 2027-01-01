@@ -16,4 +16,4 @@ Set the Interactive logon: Machine inactivity limit to 1-900 seconds to log out 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

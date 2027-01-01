@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 The Orca Security connector combines the deep and contextual alert findings of Orca with Cortex analytic capabilities. Import Orca alerts regarding vulnerabilities, malware, misconfigurations, lateral movement risk, authentication risk, and insecure high-risk data, with real-time threat detection as alerts are pushed from Orca. For more information, visit [Orca Security](https://orca.security/).
 

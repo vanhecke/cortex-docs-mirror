@@ -12,4 +12,4 @@ The PubNub Secret Key is used to sign messages and authenticate write access. Ex
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

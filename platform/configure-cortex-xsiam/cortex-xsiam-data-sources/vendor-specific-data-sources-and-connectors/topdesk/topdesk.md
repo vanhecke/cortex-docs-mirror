@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 TOPdesk's Enterprise Service Management software (ESM) lets your service teams join forces and process requests from a single platform. Connect to the TOPdesk portal to get information from the portal, as well as create and update issues.
 

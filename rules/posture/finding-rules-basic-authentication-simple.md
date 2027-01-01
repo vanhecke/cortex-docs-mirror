@@ -12,7 +12,7 @@ src: cloud-saas-active-directory-posture-rules/cortex-posture-query-based-rules/
 
 ## Description
 
-[shared B0260]
+[shared B0256]
 
 ## Remediation
 

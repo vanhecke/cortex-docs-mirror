@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Integrate with Twilio to send SMS text messages, and with Twilio SendGrid, a cloud-based email delivery platform, to collect email activity events such as deliveries, opens, clicks, bounces, and spam reports for analysis in Cortex.
 

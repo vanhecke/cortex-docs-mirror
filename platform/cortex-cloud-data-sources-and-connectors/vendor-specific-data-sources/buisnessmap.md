@@ -3,7 +3,7 @@
 Applies to: CLOUD-RT
 src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/buisnessmap
 
-[shared B0047 B0027]
+[shared B0043 B0027]
 
 * **Security Posture:** Detect, monitor and alert on settings of your SaaS application.
   * `saas-posture-config-remediation`: Help remediate the misconfigured security settings of your SaaS application.
@@ -18,7 +18,7 @@ To access Businessmap, Cortex Cloud Runtime Security requires the following info
 * **Host name**: A unique subdomain for your Businessmap instance, which appears as part of your Businessmap URL.
 * **API Key**: A generated character string that identifies a Businessmap administrator to the Businessmap API. Cortex Cloud Runtime Security requires this API key to authenticate to the API. The key inherits the permissions of the administrator who creates it. Required permissions: The user who generates the API key must have the following Admin privileges: Manage Integrations, Access Audit Logs.
 
-[shared B0044]
+[shared B0040]
 
 #### **Task 1:** Identify your Host name
 

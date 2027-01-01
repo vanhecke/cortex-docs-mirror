@@ -16,4 +16,4 @@ Disable Microsoft Defender Firewall notifications when programs are blocked for 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

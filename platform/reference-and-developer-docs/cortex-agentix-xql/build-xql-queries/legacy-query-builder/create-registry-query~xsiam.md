@@ -29,11 +29,11 @@ Instead of `HKEY_CURRENT_USER`, use `HKEY_USERS&#x26;#x3C;SID>`, where SID is ei
        * **KEY PREVIOUS NAME**: Name of the registry key before modification.
        * **VALUE NAME**: Registry value name.
 
-[shared B0052]
+[shared B0048]
 
     Specify one or more attributes for the source.
 
-[shared B0053]
+[shared B0049]
 
     * **NAME**: Name of the parent process.
     * **PATH**: Path to the parent process.
@@ -47,7 +47,7 @@ Instead of `HKEY_CURRENT_USER`, use `HKEY_USERS&#x26;#x3C;SID>`, where SID is ei
     * **Run search for process, Causality, and OS actors**: The causality actor—also referred to as the causality group owner (CGO)—is the parent process in the execution chain that the Cortex XDR agent identified as being responsible for initiating the process tree. The OS actor is the parent process that creates an OS process on behalf of a different indicator. By default, this option is enabled to apply the same search criteria to initiating processes. To configure different attributes for the parent or initiate the process, clear this option.
 5.  (_Optional_) Limit the scope to an endpoint or endpoint attributes:
 
-[shared B0054 B0055 B0056 B0057 B0058]
+[shared B0050 B0051 B0052 B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../how-to-build-xql-queries/review-xql-query-results.md).

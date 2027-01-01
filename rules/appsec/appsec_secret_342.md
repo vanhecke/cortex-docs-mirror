@@ -12,4 +12,4 @@ The Artifactory Reference Token is a lightweight token used for authentication. 
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

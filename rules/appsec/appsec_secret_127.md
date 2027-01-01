@@ -12,4 +12,4 @@ The Pusher Channels Key is the public identifier used to authenticate the applic
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

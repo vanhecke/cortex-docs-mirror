@@ -12,4 +12,4 @@ The HashiCorp Vault AppRole (RoleID/SecretID) is the standard method for machine
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

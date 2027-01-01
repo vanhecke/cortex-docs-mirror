@@ -4,7 +4,7 @@ One line per page: title | file | applies to | description. Indented lines are s
 
 - Release Information | readme.md | XDR
   - Features introduced in 2027 | readme/features-introduced-in-2027.md | XDR
-    - January 4, 2027 | readme/features-introduced-in-2027/january-4-2027.md | XDR
+    - January 6, 2027 | readme/features-introduced-in-2027/january-6-2027.md | XDR
   - Features introduced in 2026 | readme/features-introduced-in-2026.md | XDR
     - November 2026 | readme/features-introduced-in-2026/november-2026.md | XDR
       - Release Highlights | readme/features-introduced-in-2026/november-2026/release-highlights.md | XDR

@@ -12,7 +12,7 @@ Retrieves a list of issue exclusions. If no arguments are provided, all exclusio
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -69,7 +69,7 @@ Adds an alert exclusion rule. Alerts matching the filter criteria will be suppre
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -91,7 +91,7 @@ Deletes an alert exclusion rule. Alerts matching the filter criteria will be rai
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

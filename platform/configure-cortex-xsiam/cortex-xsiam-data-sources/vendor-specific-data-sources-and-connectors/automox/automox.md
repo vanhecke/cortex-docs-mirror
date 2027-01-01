@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/automox.md`; CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/automox/automox.md`; CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/automox~cloud-rt.md`; XSIAM `../automox.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/automox/automox
 
-[shared B0047 B0027]
+[shared B0043 B0027]
 
 * SaaS Posture Configuration Monitoring: Detect, monitor and alert on settings of your SaaS application.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application.
@@ -21,7 +21,7 @@ To access Automox, Cortex XSIAM requires the following information, which you wi
 * **API Key**: A unique, alphanumeric string that you generate from an Automox account. Cortex XSIAM uses the key to authenticate to the Automox API. The API key inherits the permissions of the Automox account.
 * **Organization ID**: A unique identifier for your organization within the Automox platform.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Generate and Copy an API Key for Your Organization
 

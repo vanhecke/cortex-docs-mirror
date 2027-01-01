@@ -6,7 +6,7 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 **Warning:**
 **Important**
 
-[shared B0042]
+[shared B0038]
 
 [only CLOUD-PM]
 

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 iManage Threat Manager uses machine learning and user behavior analytics to detect unusual user behavior, prevent data loss, and ensure compliance, protecting privileged information against internal and external threat actors. Fetch and manage security alerts from iManage Threat Manager.
 

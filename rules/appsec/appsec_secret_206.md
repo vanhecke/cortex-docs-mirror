@@ -12,4 +12,4 @@ The Gemfury Access Token grants full access to a hosted package repository. Expo
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

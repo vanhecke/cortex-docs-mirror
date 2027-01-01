@@ -16,4 +16,4 @@ Enable Domain member: Digitally sign secure channel data (when possible) to ensu
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

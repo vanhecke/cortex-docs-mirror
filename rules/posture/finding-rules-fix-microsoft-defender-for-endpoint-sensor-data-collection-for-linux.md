@@ -16,4 +16,4 @@ Fix Microsoft Defender for Endpoint sensor data collection for Linux to ensure a
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

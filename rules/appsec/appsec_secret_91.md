@@ -12,4 +12,4 @@ The Mapbox Token grants access to mapping services. Exposure allows for unauthor
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

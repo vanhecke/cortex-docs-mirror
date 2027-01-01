@@ -16,4 +16,4 @@ Block Office applications from injecting code into other processes to prevent ex
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

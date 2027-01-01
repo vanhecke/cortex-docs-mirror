@@ -12,4 +12,4 @@ The IBM API Connect credential authenticates to the API Gateway management layer
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

@@ -16,4 +16,4 @@ Set folder access-based enumeration for shares to ensure users can only see file
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

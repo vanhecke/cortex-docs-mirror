@@ -11,7 +11,7 @@ Returns a list of assets with their scan coverage status based on the provided f
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -117,7 +117,7 @@ Returns the distribution of values (counts and percentages) for the specified as
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

@@ -16,4 +16,4 @@ Fix data collection issues in the Microsoft Defender for Endpoint sensor to ensu
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -12,4 +12,4 @@ The AMQP Credentials Assignment exposes cleartext credentials for the message qu
 
 ## How to Fix
 
-[shared B0255]
+[shared B0251]

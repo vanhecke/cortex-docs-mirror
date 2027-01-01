@@ -12,4 +12,4 @@ The GitGuardian Monitoring API Key provides internal security data and analytics
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

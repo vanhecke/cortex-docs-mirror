@@ -16,4 +16,4 @@ Block the execution of potentially obfuscated scripts to prevent malicious scrip
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

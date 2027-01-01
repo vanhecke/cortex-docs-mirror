@@ -12,4 +12,4 @@ Redshift Credentials grant Critical Risk access to the data warehouse cluster. E
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

@@ -12,4 +12,4 @@ The Azure DevOps Personal Access Token (PAT) allows access to the Microsoft dev 
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

@@ -12,4 +12,4 @@ A GitHub Token (PAT, OAuth, or App Token) is a primary credential for programmat
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

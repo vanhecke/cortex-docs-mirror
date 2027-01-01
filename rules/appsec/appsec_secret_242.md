@@ -12,4 +12,4 @@ The Plaid access token grants an application access to a user's sensitive financ
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

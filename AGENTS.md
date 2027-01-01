@@ -1,13 +1,13 @@
 # Cortex documentation, offline
 
-Condensed copy of the Palo Alto Networks Cortex docs portal, built by cortexpack from the mirror exported 2026-12-30. Local use only. Plain Markdown: read with Read, search with Grep/rg.
+Condensed copy of the Palo Alto Networks Cortex docs portal, built by cortexpack from the mirror exported 2026-12-31. Local use only. Plain Markdown: read with Read, search with Grep/rg.
 
 Your working directory is this folder, and every path in this file is relative to it. Run `rg`, `awk` and `head` directly on those paths: no `cd`, and one command per call. Read-only permission setups refuse commands chained with `cd`, `;`, `&&` or `| xargs`.
 
 ## Layout
 
 - `README.md`: when this pack was built, from which mirror export, and its size before and after packing.
-- `platform/`: XSIAM, XDR, Cortex Cloud (Runtime, Posture, AppSec, Kubernetes, Outposts), Data Security and AgentiX guides, merged into one file per topic (4866 files). Start with `platform/INDEX.md`.
+- `platform/`: XSIAM, XDR, Cortex Cloud (Runtime, Posture, AppSec, Kubernetes, Outposts), Data Security and AgentiX guides, merged into one file per topic (4863 files). Start with `platform/INDEX.md`.
 - `api/`: REST API docs for XSIAM, XDR, Cortex Cloud and AgentiX, merged (231 files). Start with `api/INDEX.md`.
 - `rules/analytics/`, `rules/appsec/`, `rules/posture/`, `rules/biocs/`: one file per rule (1435, 1828, 4552, 360). `CATALOG.tsv` in each folder lists every rule on one line.
 - `reference/<book>/`: books that are not merged, each with an `INDEX.md`:
@@ -47,7 +47,7 @@ Your working directory is this folder, and every path in this file is relative t
   - `xsiam-rn`: Cortex XSIAM Release Information (98 pages)
   - `content`: content pack releases, one file per day
 - `changes/`: what changed in the docs per day. `changes/INDEX.md` lists them newest first.
-- `_shared/`: 263 text blocks that repeat on many pages, stored once.
+- `_shared/`: 259 text blocks that repeat on many pages, stored once.
 
 ## Reading a page
 

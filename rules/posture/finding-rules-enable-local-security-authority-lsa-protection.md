@@ -16,4 +16,4 @@ Enable Local Security Authority (LSA) protection to prevent credential dumping. 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -4,7 +4,7 @@ Applies to: CLOUD-RT
 Other versions: CLOUD-PM `redis-labs.md`; CLOUD-PM `redis-labs/redis-labs.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/redis-labs.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/redis-labs/redis-labs.md`
 src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/redis-labs
 
-[shared B0047 B0027]
+[shared B0043 B0027]
 
 * SaaS Posture Configuration Monitoring: Detect, monitor and alert on settings of your SaaS application.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SaaS application.

@@ -16,7 +16,7 @@ src: cortex-xsiam/reference-and-developer-docs/graph-search/manage-the-graph-sea
 
 [/only]
 
-[shared B0066]
+[shared B0062]
 
 [only XSIAM]
 

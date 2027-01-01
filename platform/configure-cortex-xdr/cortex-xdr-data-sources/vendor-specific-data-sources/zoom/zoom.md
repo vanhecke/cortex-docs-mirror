@@ -6,7 +6,7 @@ src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-dat
 **Warning:**
 **Important**
 
-[shared B0038]
+[shared B0034]
 
 Zoom lets users create and join virtual meeting rooms to communicate over video and audio, share screens and files, and chat.
 

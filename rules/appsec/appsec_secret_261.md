@@ -12,4 +12,4 @@ A HashiCorp Vault Unseal Key is a cryptographic share of the master key required
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

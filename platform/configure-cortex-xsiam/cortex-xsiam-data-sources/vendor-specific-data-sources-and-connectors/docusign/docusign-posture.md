@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0045 B0027]
+[shared B0041 B0027]
 
 **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
 
@@ -20,7 +20,7 @@ To access DocuSign, Cortex XSIAM requires the following information, which you w
 * **Integration Key (Client ID):** A unique identifier generated when you create a DocuSign OAuth application. Cortex XSIAM uses this value to identify your integration.
 * **Secret Key:** A client secret generated within your DocuSign OAuth application. Cortex XSIAM uses the Integration Key and Secret Key to authenticate to the DocuSign API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Create a DocuSign OAuth Application
 

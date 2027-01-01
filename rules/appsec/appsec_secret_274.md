@@ -12,4 +12,4 @@ An Atlassian Access Token is a long-lived token used to authenticate programmati
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

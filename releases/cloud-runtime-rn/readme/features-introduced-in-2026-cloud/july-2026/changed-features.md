@@ -2,7 +2,7 @@
 Applies to: CLOUD CLOUD-RT
 src: cortex-cloud-runtime-security-rn/readme/features-introduced-in-2026-cloud/july-2026/changed-features
 
-[shared B0072]
+[shared B0068]
 
 | FEATURE | DESCRIPTION |
 |---|---|

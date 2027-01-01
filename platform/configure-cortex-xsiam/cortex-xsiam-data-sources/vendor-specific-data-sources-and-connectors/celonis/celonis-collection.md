@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Celonis is a process mining and execution management platform that helps organizations analyze and optimize their business processes for improved efficiency and performance. This connector collects Celonis Audit, Studio Adoption, and Login History logs.
 

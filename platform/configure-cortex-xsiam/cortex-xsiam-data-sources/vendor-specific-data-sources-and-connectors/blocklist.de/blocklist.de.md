@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the Blocklist.de feed integration to fetch indicators from the daily Threat Feed and custom feeds from Blocklist.de. When you configure your servers, you can use this information to reject a connection because of the indicators received from the Blocklist.de feed.
 

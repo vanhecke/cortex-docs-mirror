@@ -12,4 +12,4 @@ The Grafana API Key grants authenticated access to dashboards and data sources. 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

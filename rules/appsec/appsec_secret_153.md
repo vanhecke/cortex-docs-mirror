@@ -12,4 +12,4 @@ The Azure Active Directory (AAD) Client Secret (now Microsoft Entra ID) is used 
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

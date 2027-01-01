@@ -219,7 +219,7 @@ If you disable content updates, the agent stops retrieving them from the Cortex 
 
 - Disabled (Default)
 
-[shared B0061]
+[shared B0057]
 
 - Immediate (Default)
 

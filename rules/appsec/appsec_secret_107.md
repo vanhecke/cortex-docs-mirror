@@ -12,4 +12,4 @@ The OpenAI API Key authenticates requests to costly and proprietary AI models. E
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

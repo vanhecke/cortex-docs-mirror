@@ -12,4 +12,4 @@ Zoom SDK Keys and Secrets are used to authenticate and initialize SDK-based appl
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

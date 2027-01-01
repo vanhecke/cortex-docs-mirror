@@ -12,4 +12,4 @@ The Laravel App Key (APP_KEY) is the master cryptographic key for the framework.
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

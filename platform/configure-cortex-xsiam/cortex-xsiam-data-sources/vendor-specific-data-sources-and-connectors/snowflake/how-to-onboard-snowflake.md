@@ -50,7 +50,7 @@ To access Snowflake, Cortex requires the following information, which you will s
 * **Account Locator As An Identifier:** The unique, system-generated alphanumeric identifier assigned by Snowflake to your specific account instance. The SQL script generates and returns this value.
 * **Service User PAT:** A secure, long-lived Programmatic Access Token for a dedicated service user account. The SQL script generates and returns this value. Cortex uses this token to securely connect to your Snowflake instance.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Verify Administrator Permissions
 

@@ -12,4 +12,4 @@ The Django Secret Key is a critical, confidential setting used for cryptographic
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the LockPath KeyLight integration to manage GRC tickets in the Keylight platform. Fetch records from a component as issues and manage tickets in NAVEX Global's Lockpath KeyLight.
 

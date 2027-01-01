@@ -12,4 +12,4 @@ The Salesforce OAuth2 ID (Client ID) is the public identifier. Its exposure is n
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

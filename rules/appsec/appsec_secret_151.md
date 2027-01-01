@@ -12,4 +12,4 @@ Redis Credentials grant an attacker full access to the in-memory data store inst
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

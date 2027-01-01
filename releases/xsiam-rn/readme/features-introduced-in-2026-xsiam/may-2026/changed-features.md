@@ -2,7 +2,7 @@
 Applies to: XSIAM
 src: cortex-xsiam-rn/readme/features-introduced-in-2026-xsiam/may-2026/changed-features
 
-[shared B0072]
+[shared B0068]
 
 | FEATURE | DESCRIPTION | LICENSE/ADD-ON |
 |---|---|---|

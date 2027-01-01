@@ -12,4 +12,4 @@ The SMTP credentials Password grants authentication to the email server. Exposur
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

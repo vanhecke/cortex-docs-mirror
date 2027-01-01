@@ -18,4 +18,4 @@ Adversaries may abuse Python commands and scripts to download additional malicio
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

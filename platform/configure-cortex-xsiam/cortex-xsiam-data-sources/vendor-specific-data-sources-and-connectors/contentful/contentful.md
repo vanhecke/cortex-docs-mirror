@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/contentful.md`; CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/contentful/contentful.md`; CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/contentful~cloud-rt.md`; XSIAM `../contentful.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/contentful/contentful
 
-[shared B0047 B0027 B0050]
+[shared B0043 B0027 B0046]
 
 ### How to configure the Contentful connector
 
@@ -12,7 +12,7 @@ To access Asana, Cortex XSIAM requires the following information, which you will
 
 * **Contentful personal access token**
 
-[shared B0044]
+[shared B0040]
 
 #### **Task 1:** Create a Personal Access Token in Contentful
 

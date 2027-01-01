@@ -16,4 +16,4 @@ Encrypt all BitLocker-supported drives to protect data from unauthorized access.
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

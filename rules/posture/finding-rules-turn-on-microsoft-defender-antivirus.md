@@ -16,4 +16,4 @@ Turn on Microsoft Defender Antivirus to protect against malware and other threat
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -12,4 +12,4 @@ The Artifactory Access Token authenticates to the JFrog ecosystem. Exposure is a
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

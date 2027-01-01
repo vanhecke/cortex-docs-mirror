@@ -12,4 +12,4 @@ The Zendesk Token grants programmatic access to customer support data. Exposure 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

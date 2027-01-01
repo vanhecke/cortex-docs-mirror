@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -20,7 +20,7 @@ To access Featureos, Cortex requires the following information, which you will s
 * **Email:** The email address of the Featureos account that Cortex uses to sign in to your instance.
 * **Password:** The password for the Featureos account.
 
-[shared B0044]
+[shared B0040]
 
 ### Task 1: Collect Information for Accessing Your Featureos Instance
 

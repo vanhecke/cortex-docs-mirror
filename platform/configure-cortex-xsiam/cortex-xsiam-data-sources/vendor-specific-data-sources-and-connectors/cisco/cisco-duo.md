@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 [only XSIAM]
 
-[shared B0047]
+[shared B0043]
 
 [/only]
 
@@ -34,7 +34,7 @@ To access Cisco Duo, Cortex requires the following information, which you will s
 * **Integration Key**: Cortex accesses the Admin API through an Admin API application that you create in Cisco Duo. Cisco Duo generates an Integration Key to uniquely identify this application. The Integration Key acts as a username for Cortex to identify itself during the connection process.
 * **Secret Key:** Cortex accesses the Admin API through an Admin API application that you create in Cisco Duo. Cisco Duo generates a Secret Key, which acts as a password that Cortex uses to securely authenticate to Cisco Duo.
 
-[shared B0044]
+[shared B0040]
 
 #### **Task 1:** Create the Admin API application
 

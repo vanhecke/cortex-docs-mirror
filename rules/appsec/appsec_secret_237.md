@@ -12,4 +12,4 @@ The Azure OpenAI API endpoint is the target URL for your dedicated large languag
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

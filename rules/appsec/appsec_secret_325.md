@@ -12,4 +12,4 @@ The GitGuardian Internal Monitoring Key protects the security dashboard itself. 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

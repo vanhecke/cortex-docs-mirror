@@ -16,4 +16,4 @@ Disable 'Store LAN Manager hash value on next password change' to prevent storin
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

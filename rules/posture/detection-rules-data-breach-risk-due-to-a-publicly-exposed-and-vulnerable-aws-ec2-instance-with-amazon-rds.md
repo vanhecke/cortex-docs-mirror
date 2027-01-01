@@ -17,4 +17,4 @@ Publicly exposed, vulnerable AWS EC2 instances with 'rds-data:ExecuteStatement' 
 
 ## Remediation
 
-[shared B0257]
+[shared B0253]

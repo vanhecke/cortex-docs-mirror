@@ -12,4 +12,4 @@ The Shippo API Token connects your application to multi-carrier shipping network
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

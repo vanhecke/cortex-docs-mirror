@@ -12,4 +12,4 @@ The Aiven API Key grants administrative access for managing data services (e.g.,
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

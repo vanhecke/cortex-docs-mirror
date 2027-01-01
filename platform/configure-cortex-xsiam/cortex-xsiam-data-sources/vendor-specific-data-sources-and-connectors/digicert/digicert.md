@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Vercara UltraDNS is a cloud-based DNS management platform that provides DNS services and configuration management capabilities. This connector collects DNS configuration audit logs from Vercara UltraDNS, tracking DNS record changes and user activities for security and compliance. For more information, visit https://vercara.digicert.com/resources/ultradns.
 

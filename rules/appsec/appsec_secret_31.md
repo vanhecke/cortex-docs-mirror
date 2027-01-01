@@ -12,4 +12,4 @@ The Coinbase Key grants programmatic access to a cryptocurrency exchange account
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

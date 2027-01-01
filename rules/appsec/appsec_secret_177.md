@@ -12,4 +12,4 @@ The Google Bard API Key authenticates requests to costly and proprietary AI mode
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -15,7 +15,7 @@ RDP is used by attackers to laterally move to new hosts. Standard processes do n
 
 ## Attacker's goals
 
-[shared B0249]
+[shared B0245]
 
 ## Investigative actions
 

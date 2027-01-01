@@ -16,4 +16,4 @@ Disable merging of local Microsoft Defender Firewall connection rules with group
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

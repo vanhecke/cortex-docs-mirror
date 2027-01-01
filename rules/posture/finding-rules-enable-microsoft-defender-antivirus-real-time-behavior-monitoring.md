@@ -16,4 +16,4 @@ Enable Microsoft Defender Antivirus real-time behavior monitoring to continually
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

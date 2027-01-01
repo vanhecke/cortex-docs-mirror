@@ -12,4 +12,4 @@ The AWS MWS Auth Token grants access to the Amazon Marketplace Web Service (MWS)
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

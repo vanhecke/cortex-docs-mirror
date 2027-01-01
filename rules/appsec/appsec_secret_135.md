@@ -12,4 +12,4 @@ The Lacework API Key (KeyID) is the identifier component used for server-to-serv
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

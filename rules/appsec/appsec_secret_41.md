@@ -12,4 +12,4 @@ The Fastly Personal Token grants access to Content Delivery Network (CDN) servic
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

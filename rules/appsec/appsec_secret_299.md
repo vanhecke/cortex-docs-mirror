@@ -12,4 +12,4 @@ The Azure SignalR Connection String grants access to the SignalR Service. Exposu
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

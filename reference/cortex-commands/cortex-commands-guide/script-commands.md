@@ -23,7 +23,7 @@ Gets a list of scripts available in the scripts library. If no arguments are pro
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -85,7 +85,7 @@ Gets the code of a specific script in the script library.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -111,7 +111,7 @@ Gets the full definition of a specific script in the scripts library.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -193,7 +193,7 @@ Retrieves the results of a script execution action.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -267,7 +267,7 @@ Retrieves the files retrieved from a specific endpoint after running a script. R
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -286,7 +286,7 @@ Retrieves the status of a script execution action.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -347,7 +347,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -383,7 +383,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -417,7 +417,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -451,7 +451,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -485,7 +485,7 @@ This is a polling command.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -515,7 +515,7 @@ Runs any script from the XDR script library by UID with custom parameters. Use g
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 

@@ -12,4 +12,4 @@ The Okta Client Secret is critical for authenticating applications in OAuth/OIDC
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

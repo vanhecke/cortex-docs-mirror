@@ -12,4 +12,4 @@ The Shopify Keys (PAT/API key) grant programmatic access to a store's data. Expo
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

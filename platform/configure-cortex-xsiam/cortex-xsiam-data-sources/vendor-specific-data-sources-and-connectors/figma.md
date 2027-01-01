@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -19,7 +19,7 @@ To access Figma, Cortex requires the following information, which you will speci
 
 > **Note:** To generate an Access Token, your Figma account must have Multi-Factor Authentication (MFA) configured. If you see a two-factor authentication warning during token creation, enable MFA on your account before proceeding.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Identify Your Organization ID
 

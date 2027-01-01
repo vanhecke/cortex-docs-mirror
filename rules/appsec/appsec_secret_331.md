@@ -12,4 +12,4 @@ The Linear Personal API Key grants access to the Linear issue tracking system. E
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

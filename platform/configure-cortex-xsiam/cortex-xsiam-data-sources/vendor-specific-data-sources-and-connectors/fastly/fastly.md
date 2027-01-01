@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Integrate with Fastly products. Use Fastly Feed to get assigned CIDRs and add them to your firewall's allowlist in order to enable using Fastly's services, and use the Signal Sciences next-gen web application firewall to increase security and maintain reliability.
 

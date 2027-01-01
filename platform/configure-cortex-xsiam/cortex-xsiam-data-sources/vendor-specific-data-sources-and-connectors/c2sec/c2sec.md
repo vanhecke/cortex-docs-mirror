@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the C2sec irisk integration to scan domains and return scan results. Add domains to a portfolio, check scan status, re-scan domains, and retrieve issues and scan results for a domain.
 

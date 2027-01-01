@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Integrate with LogRhythm using its REST API to deliver security operations across your enterprise IT environment. Execute queries on logs, get host information, add new hosts and update host status, and query and update alarms. Retrieve case summaries, create new cases, or update the properties of a case; manage tags and lists; and fetch cases and alarms as issues.
 

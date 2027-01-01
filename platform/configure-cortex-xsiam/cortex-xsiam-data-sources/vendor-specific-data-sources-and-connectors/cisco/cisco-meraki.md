@@ -11,7 +11,7 @@ The capabilities and sub-capabilities listed for this connector are available wi
 
 [only CLOUD-PM]
 
-[shared B0049]
+[shared B0045]
 
 [/only]
 
@@ -27,7 +27,7 @@ To access Cisco Meraki, Cortex requires the following information, which you wil
 
 * **API Key**: The token is an alphanumeric string that Cortex uses to authenticate to the Cisco Meraki API.
 
-[shared B0044]
+[shared B0040]
 
 #### **Task 1: Create a Cisco Meraki** **API Key**
 

@@ -16,4 +16,4 @@ Set 'Reset account lockout counter after' to 15 minutes or more to ensure that f
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

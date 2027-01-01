@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Collect events automatically from NetBox, the network source of truth for infrastructure. You can also use the _**netbox-get-events**_ command to manually collect events.
 

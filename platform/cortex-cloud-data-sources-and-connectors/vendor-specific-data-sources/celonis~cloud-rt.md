@@ -28,7 +28,7 @@ To access Celonis, Cortex Cloud requires the following information, which you wi
 
 > **Important:** The Client Secret is displayed only once, at the time the OAuth client is created. If you navigate away without copying it, you must regenerate the secret and update the Cortex Cloud instance.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Identify Your Team Name and Realm
 

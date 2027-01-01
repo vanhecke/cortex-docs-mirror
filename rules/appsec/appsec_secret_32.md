@@ -12,4 +12,4 @@ The Confluent Key grants access to managed Kafka services. Exposure can lead to 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

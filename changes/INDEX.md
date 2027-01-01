@@ -2,7 +2,12 @@
 
 One line per day and source: date source | headline | file
 
+- 2026-12-30 analytics | No detector changed; a third quiet day after the 27 December batch | 2026-12-30-analytics.md
+- 2026-12-30 appsec | No AppSec rule changed; a third consecutive quiet day | 2026-12-30-appsec.md
+- 2026-12-30 biocs | Quiet day: all 360 BIOC rules unchanged, no additions or withdrawals | 2026-12-30-biocs.md
+- 2026-12-30 content | Databricks Audit Logs arrives as a new event collector pack; Cortex XDR IR, ServiceNow and QRadar v3 get fixes | 2026-12-30-content.md
 - 2026-12-30 docs | XSIAM 4.0 first deployment moves to January 6; XDR Collectors 1.6.0 builds named | 2026-12-30-docs.md
+- 2026-12-30 posture | A third quiet day — the export ran and no posture rule changed | 2026-12-30-posture.md
 - 2026-12-29 analytics | No detector changed; a second quiet day after the 27 December batch | 2026-12-29-analytics.md
 - 2026-12-29 appsec | No AppSec rule changed; a second consecutive quiet day | 2026-12-29-appsec.md
 - 2026-12-29 biocs | First BIOC export: 360 Palo Alto Networks behavioral rules, all enabled | 2026-12-29-biocs.md

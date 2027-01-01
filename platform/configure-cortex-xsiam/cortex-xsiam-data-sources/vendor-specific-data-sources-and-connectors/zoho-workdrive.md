@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -32,7 +32,7 @@ To access Zoho WorkDrive, Cortex requires the following information, which you w
 | India | `in` | https://api-console.zoho.in |
 | China | `com.cn` | https://api-console.zoho.com.cn |
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Identify Your Zoho Region
 

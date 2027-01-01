@@ -16,4 +16,4 @@ Set account lockout threshold to 5 or lower in macOS to mitigate the risk of bru
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

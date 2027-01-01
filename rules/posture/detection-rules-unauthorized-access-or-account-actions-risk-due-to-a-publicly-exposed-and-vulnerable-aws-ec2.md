@@ -17,4 +17,4 @@ Publicly accessible AWS EC2 instances with 'write' permissions in their IAM role
 
 ## Remediation
 
-[shared B0257]
+[shared B0253]

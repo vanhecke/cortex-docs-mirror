@@ -12,4 +12,4 @@ The Heroku Platform Key provides authentication for managing applications, Dynos
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

@@ -12,4 +12,4 @@ Thycotic Secret Server Credentials grant access to the Secret Server platform. E
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

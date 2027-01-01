@@ -18,4 +18,4 @@ Attackers may disable services to disrupt system functionality and weaken securi
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

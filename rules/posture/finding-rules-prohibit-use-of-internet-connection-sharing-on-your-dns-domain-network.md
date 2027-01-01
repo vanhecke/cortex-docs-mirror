@@ -16,4 +16,4 @@ Prohibit the use of Internet Connection Sharing on your DNS domain network to pr
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

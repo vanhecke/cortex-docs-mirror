@@ -12,4 +12,4 @@ The GitLab Personal Access Token (PAT) acts as a proxy for a human user. Exposur
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

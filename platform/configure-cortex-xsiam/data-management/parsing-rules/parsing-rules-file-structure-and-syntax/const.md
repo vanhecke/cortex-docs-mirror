@@ -16,7 +16,7 @@ Requires a Data Collection add-on.
 **Warning:**
 ### Prerequisite
 
-[shared B0039]
+[shared B0035]
 
 A `CONST` section is used to define strings and numbers that can be reused multiple times within Cortex Query Language (XQL) statements in other `INGEST` sections by using `$constName`. This can be helpful to avoid writing the same value in multiple sections, similar to constants in modern programming languages.
 

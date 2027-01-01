@@ -16,4 +16,4 @@ Resolve connectivity issues with the Windows Defender Antivirus cloud service to
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

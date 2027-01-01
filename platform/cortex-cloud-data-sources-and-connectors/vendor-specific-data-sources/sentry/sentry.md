@@ -4,7 +4,7 @@ Applies to: CLOUD-PM
 Other versions: CLOUD-PM `../sentry.md`; CLOUD-RT `../sentry~cloud-rt.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/sentry.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/sentry/sentry.md`
 src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/sentry/sentry
 
-[shared B0049 B0027]
+[shared B0045 B0027]
 
 * **Security Posture**: Detect, monitor and alert on settings of your SAAS application.
   * **saas-posture-config-remediation**: Help remediate the misconfigured security settings of your SAAS application.

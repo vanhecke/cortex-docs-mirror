@@ -16,4 +16,4 @@ Disable the Password Manager to prevent the storage of sensitive information in 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

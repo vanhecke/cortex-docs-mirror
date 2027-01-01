@@ -16,4 +16,4 @@ Restrict Unrestricted Access Accounts for Linux to limit account permissions and
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -4,7 +4,7 @@ Applies to: CLOUD-RT
 Other versions: CLOUD-PM `lastpass.md`; CLOUD-PM `lastpass/lastpass.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/lastpass.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/lastpass/lastpass.md`
 src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/lastpass
 
-[shared B0047 B0027]
+[shared B0043 B0027]
 
 * Security Posture: Detect, monitor and alert on settings of your SAAS application.
   * saas-posture-config-remediation: Help remediate the misconfigured security settings of your SAAS application.

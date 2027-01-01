@@ -16,4 +16,4 @@ Fix Microsoft Defender for Endpoint impaired communications for Linux to maintai
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

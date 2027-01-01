@@ -12,4 +12,4 @@ MariaDB Credentials (username/password) grant an attacker unauthorized access to
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

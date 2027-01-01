@@ -2,7 +2,7 @@
 Applies to: AGENTIX
 src: cortex-agentix-rn/features-introduced-in-this-release/july-2026/changed-features
 
-[shared B0072]
+[shared B0068]
 
 | FEATURE | DESCRIPTION |
 |---|---|

@@ -8,7 +8,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 [only XSIAM AGENTIX]
 
-[shared B0041]
+[shared B0037]
 
 Integrate with Microsoft Azure services. Create and manage Azure Virtual Machines (Azure Compute), deploy and manage containerized applications with Azure Kubernetes Services (AKS), filter network traffic with Azure Network Security Groups, manage auditing and threat policies for Azure SQL, deploy and manage storage accounts, blob services, containers, file shares, tables, and queues (Azure Storage), query resources at scale with Azure Resource Graph, collect and analyze data in Azure Data Explorer clusters, and safeguard and manage cryptographic keys and secrets with Azure Key Vault.
 
@@ -16,7 +16,7 @@ Integrate with Microsoft Azure services. Create and manage Azure Virtual Machine
 
 [only CLOUD-PM]
 
-[shared B0042]
+[shared B0038]
 
 Integrate with Microsoft Azure services.
 

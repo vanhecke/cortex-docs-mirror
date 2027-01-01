@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Rapid7 InsightIDR is a cloud-based SIEM that provides real-time alerting and investigation tools for detection and response, authentication monitoring, and endpoint visibility. Rapid7 InsightVM (Nexpose) provides vulnerability management, assessment, and response, prioritizing risk across vulnerabilities, configurations, and controls. Rapid7 AppSec manages application vulnerabilities and scans.
 

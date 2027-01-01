@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Genetec Security Center is a platform that unifies your data so that you can manage security policies, monitor events, and run investigations. This connector collects events from the Security Center Audit Trail endpoint.
 

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Tenable vulnerability management for auditors and security analysts. Nessus is a vulnerability scanner by Tenable Network Security. Tenable Vulnerability Management (formerly Tenable.io) is a comprehensive asset-centric solution that accurately tracks resources while accommodating dynamic assets such as cloud, mobile devices, containers, and web applications. Tenable.sc gives you a real-time, continuous assessment of your security posture so you can find and fix vulnerabilities faster.
 

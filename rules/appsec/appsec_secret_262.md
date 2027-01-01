@@ -12,4 +12,4 @@ A Slack Webhook URL allows services to post messages to a specific channel. Expo
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

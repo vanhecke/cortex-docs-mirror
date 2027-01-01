@@ -16,4 +16,4 @@ Enable Tamper Protection to prevent unauthorized changes to Microsoft Defender A
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

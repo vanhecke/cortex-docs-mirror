@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Integrate with Exabeam products. The Exabeam Security Management Platform provides end-to-end detection, User Event Behavioral Analytics (UEBA), and SOAR. Exabeam Data Lake provides a searchable log management system for log collection, storage, processing, and presentation, and the Exabeam Security Operations Platform offers a centralized and scalable platform for log management.
 

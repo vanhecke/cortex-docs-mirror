@@ -12,4 +12,4 @@ Slack Application Credentials (generic combination of sensitive keys/tokens) lea
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

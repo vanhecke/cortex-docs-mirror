@@ -7,7 +7,7 @@ The XDR Collectors major release for Windows 1.5.2.2326 and Linux 1.5.2.2173 was
 * 2.0 on January 28, 2026
 * 2.1 on May 3, 2026
 
-[shared B0241]
+[shared B0237]
 
 | ISSUE | DESCRIPTION |
 |---|---|

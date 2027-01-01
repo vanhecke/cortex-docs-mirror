@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Access and run commands on a terminal in a remote location over SSH. Transfer files between the platform and a remote machine, and execute commands on the remote machine.
 

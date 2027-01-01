@@ -4,7 +4,7 @@ Applies to: CLOUD-PM
 Other versions: AGENTIX `../../../configure-cortex-agentix/cortex-agentix-data-sources-and-connectors/vendor-specific-data-sources-and-connectors/vmware.md`; CLOUD-PM `../vmware.md`; CLOUD-RT `../vmware~cloud-rt.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/vmware.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/vmware/vmware.md`
 src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/vmware/vmware
 
-[shared B0049 B0027 B0051]
+[shared B0045 B0027 B0047]
 
 ### How to configure the VMware connector
 

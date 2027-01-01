@@ -12,4 +12,4 @@ OVH Keys (API key, public key, and confidential secret) are used to authenticate
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

@@ -12,4 +12,4 @@ A Slack Workflow Webhook URL allows services to post messages or trigger actions
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

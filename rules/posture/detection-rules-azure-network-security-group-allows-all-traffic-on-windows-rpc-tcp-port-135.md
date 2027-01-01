@@ -19,4 +19,4 @@ Unrestricted inbound access on TCP port 135 (Windows RPC) within Azure Network S
 
 ## Remediation
 
-[shared B0256]
+[shared B0252]

@@ -12,4 +12,4 @@ The Mailchimp Access Key grants programmatic control over email campaigns and su
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

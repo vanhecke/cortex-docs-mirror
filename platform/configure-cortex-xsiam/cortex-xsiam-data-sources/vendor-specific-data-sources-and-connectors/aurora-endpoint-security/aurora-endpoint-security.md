@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 CylancePROTECT is an integrated threat prevention solution that combines the power of artificial intelligence (AI) to block malware infections. Use this connector to manage endpoints, streamline remediation, and respond to threats.
 

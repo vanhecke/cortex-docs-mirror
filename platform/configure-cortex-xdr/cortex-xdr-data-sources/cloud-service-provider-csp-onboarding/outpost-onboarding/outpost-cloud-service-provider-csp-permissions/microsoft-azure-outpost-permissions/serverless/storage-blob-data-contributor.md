@@ -1,10 +1,17 @@
-# Storage Blob Data Contributor
-> Review the Microsoft Azure outpost permissions that Cortex XDR requests for the Storage Blob Data Contributor role in the Serverless module.
+# Storage Blob Data Contributor (Built-in role)
+> Review the Microsoft Azure role that lets the Cortex XDR serverless scanner store scan results in an outpost.
 Applies to: XDR
 src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/serverless/storage-blob-data-contributor
 
-[shared B0035]
+Microsoft built-in role that lets the serverless scanner read scan input from, and write results to, the outpost's communication containers.
 
-| Permission | Assigned To (Component) | Applies To (Scope) | Principal (Identity) | Description |
-|---|---|---|---|---|
-| **Storage Blob Data Contributor** (built-in) | `cortex-<resources_sufix>` (Resource Group) \[Condition: container `*bc-sc*` input/output paths] | Resource group | serverless (`serverless-outpost-id`) managed identity | Built-in role granting the serverless scanner read/write access to communication blob storage (input/output containers). Conditioned to `*bc-sc*` containers. |
+Created: For every outpost.
+Assigned to: The serverless scanner managed identity (`serverless-{suffix}`).
+Assignment scope: Outpost resource group only. The role can read and write blobs only in the communication containers.
+Used by: The serverless scanner VMs, to read scan input and store scan results.
+
+**Storage Blob Data Contributor permissions:**
+
+| Permission | Purpose |
+|---|---|
+| **Storage Blob Data Contributor** (built-in) | Built-in role granting the serverless scanner read/write access to communication blob storage (input/output containers). Conditioned to `*bc-sc*` containers. |

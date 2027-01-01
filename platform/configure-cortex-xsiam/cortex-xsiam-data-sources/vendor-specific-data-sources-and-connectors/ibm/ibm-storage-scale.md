@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 IBM Storage Scale (formerly IBM Spectrum Scale, originally GPFS) is a high-performance, software-defined parallel file system for managing massive amounts of unstructured data across storage types, locations, and cloud environments. This connector collects Command Line Interface (CLI) audit log records from the IBM Storage Scale API, using a concurrent fetching mechanism to efficiently ingest large volumes of data from enterprise-level storage environments.
 

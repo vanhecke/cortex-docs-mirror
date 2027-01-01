@@ -12,4 +12,4 @@ The Airtable API Key v1 provides broad access to Airtable bases. Exposure is a H
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

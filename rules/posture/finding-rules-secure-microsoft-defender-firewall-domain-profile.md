@@ -16,4 +16,4 @@ Secure the Microsoft Defender Firewall domain profile to protect domain-connecte
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -18,4 +18,4 @@ Account discovery.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

@@ -16,4 +16,4 @@ Secure the Microsoft Defender Firewall private profile to protect devices on pri
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

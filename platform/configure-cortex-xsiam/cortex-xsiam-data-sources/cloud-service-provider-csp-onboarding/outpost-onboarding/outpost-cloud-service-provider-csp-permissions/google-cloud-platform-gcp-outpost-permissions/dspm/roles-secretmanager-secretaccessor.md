@@ -1,10 +1,20 @@
-# roles/secretmanager.secretAccessor
-> Review the Google Cloud Platform (GCP) outpost permissions that Cortex XSIAM requests for the roles/secretmanager.secretAccessor role in the DSPM module.
+# Secret Manager Secret Accessor (roles/secretmanager.secretAccessor)
+> Review the Google Cloud role that lets the Cortex XSIAM DSPM scanner read credentials in an outpost.
 Applies to: XSIAM
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-secretmanager-secretaccessor
 
-The following GCP permissions are granted by the `roles/secretmanager.secretAccessor` role.
+Google Cloud predefined role that lets the DSPM scanner read secret values from Secret Manager. The secrets store the credentials for scan targets.
 
-| Permission | Description |
+Created: For every outpost.
+Assigned to: The DSPM scanner service account (`dspm-scan-runner`).
+Assignment scope: Outpost project only.
+Used by: The DSPM scanner VMs, to read the credentials that a scan needs.
+
+**Note:**
+**Note:** If proxy authentication is turned on, the Cortex XSIAM service account (`cortex-engine`) also gets this role, only on the secret that stores the proxy credentials.
+
+**`roles/secretmanager.secretAccessor` permissions:**
+
+| Permission | Purpose |
 |---|---|
 | `roles/secretmanager.secretAccessor` | Read secret values from Secret Manager. This permission allows the DSPM scanner or container registry scanner to retrieve credentials needed to access Cloud SQL databases, customer container registries, or other protected resources. |

@@ -12,4 +12,4 @@ The Duo Key (skey) is a confidential secret used for Multi-Factor Authentication
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

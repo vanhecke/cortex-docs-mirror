@@ -12,4 +12,4 @@ The Trendmicro Cloudone Apikey grants access to the cloud security platform API.
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Forescout CounterACT is a unified device visibility and control platform for IT and OT security. Forescout EyeInspect delivers flexible and scalable OT/ICS asset visibility, giving you in-depth device visibility for the computing systems used to manage industrial operations.
 

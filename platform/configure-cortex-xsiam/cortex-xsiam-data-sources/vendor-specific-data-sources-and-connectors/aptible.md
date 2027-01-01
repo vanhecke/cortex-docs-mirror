@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -19,7 +19,7 @@ To access Aptible, Cortex requires the following information, which you will spe
 * **Email:** The email address of the Aptible account that Cortex uses to sign in to your instance. Required Permissions: The user must be assigned to the Rooms Collaborator role, or a role with greater permissions.
 * **Password:** The password for the Aptible account.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Collect Information for Accessing Your Aptible Instance
 

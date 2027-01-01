@@ -12,4 +12,4 @@ The Dropbox App Credential (Access Token) allows access to a user's files on Dro
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

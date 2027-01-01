@@ -16,4 +16,4 @@ Block JavaScript or VBScript from launching downloaded executable content to red
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

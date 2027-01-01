@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -20,7 +20,7 @@ To access Microsoft Power BI, Cortex requires the following information, which y
 * **Tenant ID:** The Directory (tenant) ID for your Microsoft Entra instance. Cortex uses this value to scope authentication to your organization.
 * **Client Secret:** A secret key generated within your registered application. Cortex uses the Client ID, Tenant ID, and Client Secret to authenticate to the Power BI API using the Client Credentials flow.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Register a Power BI App in Microsoft Entra
 

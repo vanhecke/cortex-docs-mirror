@@ -12,4 +12,4 @@ The NX Cloud token (read-write) grants access to the remote cache. Exposure risk
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -12,4 +12,4 @@ An Azure Storage Account Access Key grants full Shared Key authorization to the 
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

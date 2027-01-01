@@ -11,7 +11,7 @@ Retrieves the list of current users in the environment.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -61,7 +61,7 @@ Retrieves the list of current user emails associated with one or more user group
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

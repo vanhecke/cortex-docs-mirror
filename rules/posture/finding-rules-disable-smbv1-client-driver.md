@@ -16,4 +16,4 @@ Disable SMBv1 client driver to eliminate the use of the outdated and insecure SM
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

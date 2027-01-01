@@ -12,4 +12,4 @@ A Databricks Authentication Token (PAT) provides access to Databricks REST APIs 
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

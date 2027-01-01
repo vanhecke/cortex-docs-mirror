@@ -17,7 +17,7 @@ Note: This is a polling command. / This command has a quick action: Quarantine F
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -56,7 +56,7 @@ Retrieves the quarantine status for a specific file on an endpoint.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -92,7 +92,7 @@ Reports an incorrect WildFire verdict for a file hash.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -126,7 +126,7 @@ This command has a quick action: Restore File From Quarantine.
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 

@@ -12,4 +12,4 @@ LDAP Credentials (username/password) grant authentication access to the director
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

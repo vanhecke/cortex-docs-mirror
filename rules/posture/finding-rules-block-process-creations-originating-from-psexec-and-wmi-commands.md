@@ -16,4 +16,4 @@ Block process creations originating from PSExec and WMI commands to prevent remo
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

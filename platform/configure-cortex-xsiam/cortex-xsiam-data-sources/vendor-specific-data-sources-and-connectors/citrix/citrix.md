@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Citrix Cloud is a cloud-based management platform that provides the centralized control plane for delivering and managing all Citrix digital workspace services, including virtual apps and desktops. Citrix DaaS delivers secure virtual apps and desktops from the cloud while maintaining centralized control and configuration management. This connector collects Citrix Cloud system log records and Citrix DaaS configuration log records.
 

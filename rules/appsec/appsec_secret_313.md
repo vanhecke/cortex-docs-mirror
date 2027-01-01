@@ -12,4 +12,4 @@ The Sourcegraph Access Token grants unauthenticated programmatic access to your 
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

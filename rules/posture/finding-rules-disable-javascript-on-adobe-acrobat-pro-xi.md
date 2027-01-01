@@ -16,4 +16,4 @@ Disable JavaScript on Adobe Acrobat Pro XI to enhance security by preventing the
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

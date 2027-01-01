@@ -12,4 +12,4 @@ The PostgreSQL Connection String exposes cleartext user credentials. Exposure pr
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

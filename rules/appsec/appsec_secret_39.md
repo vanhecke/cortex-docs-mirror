@@ -12,4 +12,4 @@ The Dynatrace Token grants access to performance and monitoring data. Exposure a
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

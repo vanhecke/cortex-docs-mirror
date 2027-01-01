@@ -16,7 +16,7 @@ src: cortex-xsiam/reference-and-developer-docs/graph-search/how-to-build-graph-s
 
 [/only]
 
-[shared B0066]
+[shared B0062]
 
 You can build Graph Search queries using the built-in query interface embedded in XQL Search. Graph queries are composed of assets, findings, and relationship types that connect them. These data objects are represented by nodes and edges, and the paths are found based on the contextual data. Every query is structured to use a certain pattern and includes these default data objects that you define by selecting the available assets and findings that you want to query in the graph. The output is provided by default in a Graph format, but you can also view the results in a Table format. The resulting graph provides an illustration of the nodes, node attributes, and edges that can connect two nodes based on your selections in the query.
 

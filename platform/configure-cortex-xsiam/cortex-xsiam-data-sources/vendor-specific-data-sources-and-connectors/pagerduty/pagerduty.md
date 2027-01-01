@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: CLOUD-PM CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/pagerduty.md`; CLOUD-PM CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/pagerduty/pagerduty.md`; XDR AGENTIX `../../../../configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-data-sources/pagerduty.md`; XSIAM `../pagerduty.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/pagerduty/pagerduty
 
-[shared B0047 B0027]
+[shared B0043 B0027]
 
 * **Security Posture**: Detect, monitor and alert on settings of your SaaS application.
   * `saas-posture-config-remediation`: Help remediate the misconfigured security settings of your SaaS application.

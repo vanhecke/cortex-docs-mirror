@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 [Cohesity Helios](https://www.cohesity.com/products/helios/) is a next-gen data management platform that combines an immutable file system with DataLock, anomaly detection, policy-based data isolation, quorum, and MFA to protect backup data from ransomware attacks. This connector integrates ransomware detection and audit and alert log collection into Cortex XSOAR for automated ransomware attack recovery.
 

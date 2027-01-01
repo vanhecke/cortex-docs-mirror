@@ -52,11 +52,11 @@ Some examples of a network query you can run include:
        * **LOCAL PORT**: Local port used to make the connection.
        * **PROTOCOL**: Network transport protocol over which the traffic was sent.
 
-[shared B0052]
+[shared B0048]
 
     Specify one or more attributes for the source.
 
-[shared B0053]
+[shared B0049]
 
 [only XSIAM CLOUD-PM CLOUD-RT]
 
@@ -90,7 +90,7 @@ Some examples of a network query you can run include:
 
 [/only]
 
-[shared B0054 B0055 B0056 B0057 B0058]
+[shared B0050 B0051 B0052 B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../how-to-build-xql-queries/review-xql-query-results.md).

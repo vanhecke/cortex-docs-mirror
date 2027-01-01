@@ -17,4 +17,4 @@ Publicly exposed, vulnerable AWS EC2 instances with 'cloudtrail:DeleteTrail', 'c
 
 ## Remediation
 
-[shared B0257]
+[shared B0253]

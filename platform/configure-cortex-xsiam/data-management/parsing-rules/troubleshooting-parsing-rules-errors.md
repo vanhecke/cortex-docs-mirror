@@ -16,7 +16,7 @@ Requires a Data Collection add-on.
 **Warning:**
 ### Prerequisite
 
-[shared B0039]
+[shared B0035]
 
 To help you easily identify and resolve parsing errors in Cortex, all parsing errors are saved to a separate dataset called `parsing_rules_errors`. This dataset displays important information about each error, including the **RAW\_LOG**, log metadata, Parsing Rule metadata, and error description, which you need to effectively troubleshoot the problem. In addition, a **Parsing Rules Error** notification is sent to the Notification Center whenever a new parsing error is added to the dataset.
 

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Uptycs is a cloud-native security analytics platform that provides unified visibility across endpoints, cloud workloads, and containers. Use this connector to collect events and security alerts from the Uptycs platform for centralized monitoring and case response.
 

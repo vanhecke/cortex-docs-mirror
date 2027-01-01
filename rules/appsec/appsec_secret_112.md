@@ -12,4 +12,4 @@ An Azure Functions HTTP Trigger Key is essential for securing serverless resourc
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

@@ -23,7 +23,7 @@ To access Automox, Cortex Cloud requires the following information, which you wi
 * **API Key**: A unique, alphanumeric string that you generate from an Automox account. Cortex **Cloud** uses the key to authenticate to the Automox API. The API key inherits the permissions of the Automox account.
 * **Organization ID**: A unique identifier for your organization within the Automox platform.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Generate and Copy an API Key for Your Organization
 

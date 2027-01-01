@@ -19,4 +19,4 @@ Abuse cloud APIs to execute malicious commands.
 
 ## Investigative actions
 
-[shared B0247]
+[shared B0243]

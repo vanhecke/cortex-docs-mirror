@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Email Hippo is an email intelligence and data services provider that delivers accurate cloud-based email validation and domain profiling. Check the reputation of a given domain name or email address and return enrichment data for available indicators (observables).
 

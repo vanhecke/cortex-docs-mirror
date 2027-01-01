@@ -6,7 +6,7 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 **Warning:**
 **Important**
 
-[shared B0042]
+[shared B0038]
 
 This connector is available with any active Cortex Posture Security with the Application Security Posture Management (ASPM) module, Cortex, or Cortex license with the Attack Surface Management (ASM), Exposure Management, or Threat Intel Management (TIM) add-on.
 

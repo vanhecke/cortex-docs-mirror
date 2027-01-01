@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Shodan is a search engine for Internet-connected devices. Unlike traditional search engines that index websites, Shodan indexes information about devices connected to the internet, such as servers, routers, webcams, and other IoT devices.
 

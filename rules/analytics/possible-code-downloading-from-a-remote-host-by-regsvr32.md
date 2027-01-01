@@ -19,4 +19,4 @@ Gain code execution on the host and evade security controls.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

@@ -10,7 +10,7 @@ Lists all user groups in the tenant with their metadata, including group UUIDs, 
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

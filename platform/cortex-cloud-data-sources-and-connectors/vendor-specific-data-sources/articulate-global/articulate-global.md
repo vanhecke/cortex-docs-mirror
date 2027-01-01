@@ -6,7 +6,7 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 
 This connector requires either:
 
-[shared B0045 B0027]
+[shared B0041 B0027]
 
 * **Security Posture:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -20,7 +20,7 @@ To access Articulate Global, Cortex Cloud requires the following information, wh
 * **Email Id:** The login email address of an Articulate Global administrator. Required permissions: The administrator must be assigned to the Account Admin role.
 * **Password:** The password for the Articulate Global administrator account.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Identify the Account for Accessing Articulate Global
 

@@ -16,4 +16,4 @@ Enable Microsoft Defender Antivirus cloud-delivered protection for Linux to leve
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

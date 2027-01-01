@@ -12,4 +12,4 @@ The PagerDuty Authorization Token grants access to incident management and respo
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

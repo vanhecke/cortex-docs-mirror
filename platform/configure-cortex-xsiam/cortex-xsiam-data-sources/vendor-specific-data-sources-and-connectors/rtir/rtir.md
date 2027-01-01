@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the RTIR (Request Tracker for IR) integration to manage tickets: create, search, edit, resolve, and comment on tickets, and retrieve ticket data, history, and attachments. Tested with RTIR v4.4.2 using the SDK python-rtir v1.0.11.
 

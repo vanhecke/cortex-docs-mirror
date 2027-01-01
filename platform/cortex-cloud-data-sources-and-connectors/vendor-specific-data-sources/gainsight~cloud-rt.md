@@ -6,7 +6,7 @@ src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vend
 
 The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Security license.
 
-[shared B0027 B0051]
+[shared B0027 B0047]
 
 ### How to configure the Gainsight connector
 

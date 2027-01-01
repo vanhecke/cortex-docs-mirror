@@ -12,4 +12,4 @@ The ODBC Connection String exposes cleartext credentials (UID/PWD). This is a Cr
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

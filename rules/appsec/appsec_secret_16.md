@@ -12,4 +12,4 @@ The Square OAuth Secret is used to obtain permission to manage seller account re
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

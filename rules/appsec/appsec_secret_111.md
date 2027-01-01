@@ -12,4 +12,4 @@ A Microsoft Teams Webhook URL allows services to post messages to a specific cha
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

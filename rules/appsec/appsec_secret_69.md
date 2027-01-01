@@ -12,4 +12,4 @@ A Travis Personal Token grants unauthorized access to CI/CD pipelines, exposure 
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

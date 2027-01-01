@@ -6,7 +6,7 @@ src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vend
 
 This connector requires either:
 
-[shared B0045 B0027]
+[shared B0041 B0027]
 
 * **Security Posture:** Detect, monitor and alert on settings of your SAAS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SAAS application.

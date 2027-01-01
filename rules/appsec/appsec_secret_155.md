@@ -12,4 +12,4 @@ The GitHub OAuth App Client Secret is a highly sensitive credential used to exch
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

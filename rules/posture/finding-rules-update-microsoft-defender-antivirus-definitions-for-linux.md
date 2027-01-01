@@ -16,4 +16,4 @@ Update Microsoft Defender Antivirus definitions for Linux to receive the latest 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

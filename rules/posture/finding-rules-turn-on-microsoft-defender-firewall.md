@@ -16,4 +16,4 @@ Turn on Microsoft Defender Firewall to protect against network threats. Recommen
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -14,7 +14,7 @@ July 29, 2025 Release
 
 The XDR Collectors major release for Windows 1.5.1.2019 and Linux 1.5.1.1919 was released as part of the release of Cortex XSIAM 3.2 on July 29, 2025.
 
-[shared B0241]
+[shared B0237]
 
 | FEATURE/ISSUE | DESCRIPTION |
 |---|---|

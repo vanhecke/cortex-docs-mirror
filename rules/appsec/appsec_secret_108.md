@@ -12,4 +12,4 @@ The Samsara API Key grants programmatic access to IoT and fleet management solut
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

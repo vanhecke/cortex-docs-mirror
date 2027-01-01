@@ -4,7 +4,7 @@ Applies to: CLOUD-RT
 Other versions: CLOUD-PM `youtrack.md`; CLOUD-PM `youtrack/youtrack.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/youtrack.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/youtrack/youtrack.md`
 src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/youtrack
 
-[shared B0049 B0027 B0051]
+[shared B0045 B0027 B0047]
 
 ### How to configure the YouTrack connector
 

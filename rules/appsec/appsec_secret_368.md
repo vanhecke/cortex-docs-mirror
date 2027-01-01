@@ -12,4 +12,4 @@ The Resend API Key is designed for developer-centric transactional emails. Expos
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

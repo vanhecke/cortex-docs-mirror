@@ -12,4 +12,4 @@ The SMTP credentials Secret (User ID/Token) is a component of the authentication
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

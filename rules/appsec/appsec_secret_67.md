@@ -12,4 +12,4 @@ The Sumo Logic Key grants access to log and metric data. Exposure allows an atta
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

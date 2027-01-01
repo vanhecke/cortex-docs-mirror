@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Integrate with Zoho Corporation products. ManageEngine Endpoint Central is a unified endpoint management (UEM) platform that manages and secures servers, desktops, laptops, and mobile devices from a single console, and serves as an event collector for audit logs. Service Desk Plus is an IT service management (ITSM) solution for fetching and managing service desk requests.
 

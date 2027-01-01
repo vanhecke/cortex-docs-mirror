@@ -16,4 +16,4 @@ Disable merging of local Microsoft Defender Firewall rules with group policy fir
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

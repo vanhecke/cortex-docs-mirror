@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Provides threat analysts and issue response teams with the advanced malware isolation and inspection environment needed to safely execute advanced malware samples and understand their behavior. Detonate both files and URLs.
 

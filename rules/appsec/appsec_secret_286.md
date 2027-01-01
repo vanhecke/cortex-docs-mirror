@@ -12,4 +12,4 @@ The Freshdesk API Token grants access to customer support data. Exposure leads t
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

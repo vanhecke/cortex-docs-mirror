@@ -18,7 +18,7 @@ Attackers may attempt to dump the memory of sensitive processes.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]
 
 ## Variations (fields that differ from the rule above)
 

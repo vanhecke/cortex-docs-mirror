@@ -7,7 +7,7 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 **Note:**
 The capabilities and sub-capabilities listed for this connector are available with any active Cortex Cloud or Cortex Cloud Posture Security license.
 
-[shared B0027 B0051]
+[shared B0027 B0047]
 
 ### How to configure the Splunk connector
 

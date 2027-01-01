@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Integrate with AlienVault to fetch threat intelligence indicators, query Indicators of Compromise in AlienVault OTX, and search and monitor alarms and events from AlienVault USM Anywhere. Includes the AlienVault OTX TAXII feed and the open-source AlienVault Reputation Data feed.
 

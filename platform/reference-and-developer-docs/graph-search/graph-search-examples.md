@@ -12,7 +12,7 @@ This feature is included with a Cortex Premium license. It is also included with
 **Warning:**
 ### Prerequisite
 
-[shared B0066]
+[shared B0062]
 
 Review the following topics:
 

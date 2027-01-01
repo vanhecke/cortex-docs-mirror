@@ -12,4 +12,4 @@ A Rails Secret Key Base is a critical, confidential string used for cryptographi
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

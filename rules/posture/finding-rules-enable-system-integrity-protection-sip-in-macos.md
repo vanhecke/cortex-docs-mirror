@@ -16,4 +16,4 @@ Enable System Integrity Protection (SIP) in macOS to protect system processes an
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

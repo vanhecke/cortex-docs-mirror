@@ -16,4 +16,4 @@ Set IPv6 source routing to highest protection to safeguard against source routin
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

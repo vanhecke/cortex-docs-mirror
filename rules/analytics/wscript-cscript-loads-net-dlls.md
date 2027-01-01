@@ -19,4 +19,4 @@ Gain code execution on the host.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

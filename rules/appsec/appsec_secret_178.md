@@ -12,4 +12,4 @@ An Azure Subscription Key grants programmatic access to a wide range of Azure se
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

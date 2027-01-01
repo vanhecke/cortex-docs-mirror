@@ -12,4 +12,4 @@ The Figma Personal Access Token grants programmatic access to a user's account a
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

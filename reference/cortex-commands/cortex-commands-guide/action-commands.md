@@ -13,7 +13,7 @@ Retrieves the status of an action by its action ID. Returns per-endpoint status 
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -47,7 +47,7 @@ Returns file retrieval details for a completed file retrieval action. Use getAct
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 

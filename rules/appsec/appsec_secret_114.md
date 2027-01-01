@@ -12,4 +12,4 @@ The Clarifai API Key grants access to AI models for image and video recognition.
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

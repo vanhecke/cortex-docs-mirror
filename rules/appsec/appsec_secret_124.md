@@ -12,4 +12,4 @@ The OpenWeatherMap Token grants access to global weather data and forecasts. Exp
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

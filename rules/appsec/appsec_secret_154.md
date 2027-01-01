@@ -12,4 +12,4 @@ The DataDog Token grants access to sensitive performance metrics, application lo
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

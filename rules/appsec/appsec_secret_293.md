@@ -12,4 +12,4 @@ The Azure API Management Repository Key is a highly sensitive key for internal r
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

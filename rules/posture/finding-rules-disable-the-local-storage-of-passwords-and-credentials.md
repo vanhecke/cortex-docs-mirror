@@ -16,4 +16,4 @@ Disable the local storage of passwords and credentials to prevent them from bein
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

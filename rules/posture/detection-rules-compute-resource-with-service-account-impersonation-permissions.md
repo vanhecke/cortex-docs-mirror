@@ -19,4 +19,4 @@ Identifies compute resources which have Service Account Impersonation permission
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

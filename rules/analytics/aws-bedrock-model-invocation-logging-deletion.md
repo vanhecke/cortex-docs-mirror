@@ -20,7 +20,7 @@ Avoid detection by limiting collected data from models.
 
 ## Investigative actions
 
-[shared B0247]
+[shared B0243]
 
 ## Variations (fields that differ from the rule above)
 

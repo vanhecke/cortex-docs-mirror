@@ -12,4 +12,4 @@ The Yandex Predictor API Key grants access to machine learning prediction servic
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

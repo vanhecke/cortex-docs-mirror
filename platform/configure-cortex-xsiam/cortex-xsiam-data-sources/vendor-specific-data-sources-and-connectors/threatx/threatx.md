@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the ThreatX integration to enrich intel and automate enforcement actions on the ThreatX Next Gen WAF. Add and remove CIDR ranges and IP addresses to block lists or the allow list, gather Entity metadata for intel enrichment and DBot scoring, and set Entity notes for SOC integration or further automation.
 

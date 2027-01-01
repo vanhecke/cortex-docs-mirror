@@ -15,7 +15,7 @@ A user connected to a VPN from an unusual country that the user has not connecte
 
 ## Attacker's goals
 
-[shared B0249]
+[shared B0245]
 
 ## Investigative actions
 

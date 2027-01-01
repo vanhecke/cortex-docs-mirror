@@ -17,7 +17,7 @@ For Cortex XSIAM NG SIEM, Cortex XSIAM Enterprise, and Cortex XSIAM Enterprise+ 
 
 [only XDR]
 
-[shared B0040]
+[shared B0036]
 
 [/only]
 

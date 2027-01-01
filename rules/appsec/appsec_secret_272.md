@@ -12,4 +12,4 @@ The Midtrans API Key (Client/Server Key pair) authenticates with the payment gat
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

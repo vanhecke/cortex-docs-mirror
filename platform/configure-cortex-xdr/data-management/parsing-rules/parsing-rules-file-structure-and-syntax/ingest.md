@@ -12,7 +12,7 @@ Requires a Data Collection add-on.
 **Warning:**
 ### Prerequisite
 
-[shared B0039]
+[shared B0035]
 
 An `INGEST` section is used to define the resulting dataset. The `COLLECT`, `CONST`, and `RULE` sections are only add-ons, used to help organize the `INGEST` sections, and are optional to configure. Yet, a Parsing Rules file that contains no `INGEST` sections, generates no Parsing Rules. Therefore, the `INGEST` section is mandatory to configure.
 

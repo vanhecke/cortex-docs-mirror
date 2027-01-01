@@ -16,4 +16,4 @@ Disable running or installing downloaded software with an invalid signature to e
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

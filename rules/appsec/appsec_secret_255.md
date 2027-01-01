@@ -12,4 +12,4 @@ A GitLab Enterprise Server Key is a Personal Access Token (PAT) used to authenti
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

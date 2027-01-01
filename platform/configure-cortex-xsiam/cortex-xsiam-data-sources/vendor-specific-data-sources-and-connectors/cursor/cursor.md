@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: APPSEC `../../../../code-security/ide/cursor.md`; CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/cursor.md`; CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/cursor/cursor.md`; CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/cursor~cloud-rt.md`; XSIAM `../cursor.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/cursor/cursor
 
-[shared B0048 B0027]
+[shared B0044 B0027]
 
 * Agent Security Scanning
 

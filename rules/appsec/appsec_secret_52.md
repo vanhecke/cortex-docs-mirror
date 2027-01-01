@@ -12,4 +12,4 @@ The LaunchDarkly Personal Token grants programmatic access to feature flag confi
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

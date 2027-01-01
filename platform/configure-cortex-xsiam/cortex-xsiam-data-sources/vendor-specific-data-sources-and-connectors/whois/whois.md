@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Whois is an open source tool and protocol for querying details about a domain, including the registrant that owns the domain name, the registrar who registered it, the creation date, and other domain metadata. Use the Whois integration to get enriched data for domains and IPs.
 

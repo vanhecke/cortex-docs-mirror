@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Lookout Mobile Endpoint Security (MES) protects mobile devices from threats such as phishing, malware, network attacks, and device vulnerabilities using AI-driven threat intelligence. Use this connector to automatically collect events from Lookout Mobile Endpoint Security. This integration was integrated and tested with version v2 of the Mobile Risk API.
 

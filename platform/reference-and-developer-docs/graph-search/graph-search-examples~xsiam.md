@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: XDR CLOUD-PM CLOUD-RT `graph-search-examples.md`
 src: cortex-xsiam/reference-and-developer-docs/graph-search/graph-search-examples
 
-[shared B0020 B0066]
+[shared B0020 B0062]
 
 Review the following topics:
 

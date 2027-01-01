@@ -13,7 +13,7 @@ Returns a list of BIOC rules based on the provided filter criteria.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -131,7 +131,7 @@ Creates a Behavioral Indicator of Compromise (BIOC) rule that triggers an issue 
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -159,7 +159,7 @@ Deletes Behavioral Indicator of Compromise (BIOC) rules matching the specified f
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -184,7 +184,7 @@ Sets an existing Behavioral Indicator of Compromise (BIOC) rule. Only the fields
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

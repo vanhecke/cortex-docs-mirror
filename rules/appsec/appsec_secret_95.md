@@ -12,4 +12,4 @@ The SendinBlue Key grants programmatic control over email sending services. Expo
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

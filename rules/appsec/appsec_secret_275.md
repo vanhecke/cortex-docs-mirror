@@ -12,4 +12,4 @@ The New Relic Insights Query Key grants read-only access to all Insights data. E
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

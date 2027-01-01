@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Redmine is a flexible, open-source project management and issue tracking web application. Written using the Ruby on Rails framework, it is cross-platform and cross-database, and provides a web-based platform for managing projects, tracking tasks, and handling various project-related activities.
 

@@ -12,4 +12,4 @@ The RubyGems API Key is used for package management, including publishing and de
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

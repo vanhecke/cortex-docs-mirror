@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Check any URL to detect suspicious behavior. CheckPhish (by BolsterAI) classifies URLs by disposition, detecting zero-day phishing, tech support scams, gift card scams, survey scams, adult websites, drug/pharmacy spam, illegal streaming, gambling, hacked websites, and cryptojacking/cryptomining.
 

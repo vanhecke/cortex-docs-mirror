@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Integrate with Anomali products. Anomali ThreatStream is a leading threat intelligence platform designed to help organizations collect, analyze, and act on vast amounts of threat data. Use Anomali Match to search indicators and enrich domains, use the ThreatStream Feed to automatically fetch Indicators of Compromise (IOCs) such as IPs, domains, URLs, and file hashes, and use ThreatStream v3 to query and submit threats.
 

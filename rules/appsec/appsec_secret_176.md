@@ -12,4 +12,4 @@ The Line Messaging OAuth2 Keys (Client ID/Secret) authenticate applications usin
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

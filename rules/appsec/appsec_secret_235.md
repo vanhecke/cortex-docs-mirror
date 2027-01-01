@@ -12,4 +12,4 @@ GitHub App Keys are sensitive developer or build credentials (such as a Personal
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

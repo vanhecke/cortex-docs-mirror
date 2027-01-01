@@ -12,4 +12,4 @@ The Telegram Bot Token grants full control over the bot's operations. Exposure a
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

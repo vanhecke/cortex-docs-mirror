@@ -12,4 +12,4 @@ The GitLab Feature Flags Client Token grants read-only access to flag configurat
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: XDR CLOUD-PM CLOUD-RT `faq-on-graph-search.md`
 src: cortex-xsiam/reference-and-developer-docs/graph-search/faq-on-graph-search
 
-[shared B0020 B0066]
+[shared B0020 B0062]
 
 **What data is currently searchable in Graph Search?**
 

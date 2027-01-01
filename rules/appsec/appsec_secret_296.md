@@ -12,4 +12,4 @@ The Azure Communication Services Connection String grants full control over the 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

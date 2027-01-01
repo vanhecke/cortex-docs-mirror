@@ -14,7 +14,7 @@ Returns a list of issues and their metadata, filtered by built-in arguments or b
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -192,7 +192,7 @@ Updates the properties of an issue. This command does not provide an explicit in
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -218,7 +218,7 @@ Returns comprehensive recommendations for one or more issues, including remediat
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -326,7 +326,7 @@ Returns the full original alert data that caused the creation of the specified i
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -348,7 +348,7 @@ Returns a list of tenant health issues based on the provided filter criteria.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

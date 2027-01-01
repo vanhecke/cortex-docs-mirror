@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Nmap scans your network and discovers everything connected to it, along with a wide variety of information about what's connected, what services each host is operating, and so on. It helps you protect your network by allowing you to quickly spot security vulnerabilities in your systems. Runs nmap scans with the given parameters.
 

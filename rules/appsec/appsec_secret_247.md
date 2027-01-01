@@ -12,4 +12,4 @@ A Kubernetes Docker Secret stores authentication credentials for accessing priva
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

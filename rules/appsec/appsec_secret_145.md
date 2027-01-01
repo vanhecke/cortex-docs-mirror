@@ -12,4 +12,4 @@ The AWS Simple Email Service (SES) client secret grants programmatic access to s
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

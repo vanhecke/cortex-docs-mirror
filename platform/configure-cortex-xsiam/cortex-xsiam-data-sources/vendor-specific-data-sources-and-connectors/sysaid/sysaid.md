@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 SysAid is a robust IT management system designed to meet all of the needs of an IT department. Fetch service records, list and search assets and users, and list, search, update, close, create, and delete service records.
 

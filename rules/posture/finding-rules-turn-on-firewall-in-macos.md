@@ -16,4 +16,4 @@ Turn on Firewall in macOS to protect against unauthorized access and network thr
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 TAXII connectors for exchanging cyber threat intelligence. Ingest indicators from TAXII 1.x and TAXII 2.0/2.1 servers (TAXII Feed and TAXII 2 Feed), and serve system indicators as an outbound feed over TAXII or TAXII2 (TAXII Server and TAXII2 Server).
 

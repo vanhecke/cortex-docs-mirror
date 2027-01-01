@@ -16,4 +16,4 @@ Disable SMBv1 server to stop the server from using the outdated and vulnerable S
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

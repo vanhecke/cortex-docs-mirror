@@ -12,4 +12,4 @@ A Frame.io Token grants authentication for API requests to the video collaborati
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

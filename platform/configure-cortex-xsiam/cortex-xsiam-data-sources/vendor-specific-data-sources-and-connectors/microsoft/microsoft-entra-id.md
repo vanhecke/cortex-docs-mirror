@@ -37,7 +37,7 @@ To access Microsoft Entra ID, Cortex requires the following information, which y
 * **Client ID**: Cortex accesses the Microsoft Graph API through a Microsoft Entra service principal that represents an application that you create. Microsoft Entra generates the client ID to uniquely identify the application and its associated service principal.
 * **Client Secret**: Cortex accesses the Microsoft Graph API through a Microsoft Entra service principal that represents an application that you create. Microsoft Entra generates the client secret, which Cortex uses to authenticate to the service principal.
 
-[shared B0044]
+[shared B0040]
 
 #### **Task 1:** Create and register Your Microsoft Entra application
 

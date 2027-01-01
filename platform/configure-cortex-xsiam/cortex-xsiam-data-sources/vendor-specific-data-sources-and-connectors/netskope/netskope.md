@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Integrate with Netskope to retrieve alerts and events, collect events extracted from SaaS traffic and logs, and manage quarantine files, URL lists, and hash lists. With the Netskope API you can proactively respond to security threats, enforce web access policies, and administer your Netskope environment.
 

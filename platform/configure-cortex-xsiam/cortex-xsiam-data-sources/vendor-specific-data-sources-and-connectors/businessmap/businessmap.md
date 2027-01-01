@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/businessmap.md`; CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/businessmap/businessmap.md`; XSIAM `../businessmap.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/businessmap/businessmap
 
-[shared B0047 B0027]
+[shared B0043 B0027]
 
 * **Security Posture:** Detect, monitor and alert on settings of your SaaS application.
   * `saas-posture-config-remediation`: Help remediate the misconfigured security settings of your SaaS application.
@@ -19,7 +19,7 @@ To access Businessmap, Cortex XSIAM requires the following information, which yo
 * **Host name**: A unique subdomain for your Businessmap instance, which appears as part of your Businessmap URL.
 * **API Key**: A generated character string that identifies a Businessmap administrator to the Businessmap API. Cortex XSIAM requires this API key to authenticate to the API. The key inherits the permissions of the administrator who creates it. Required permissions: The user who generates the API key must have the following Admin privileges: Manage Integrations, Access Audit Logs.
 
-[shared B0044]
+[shared B0040]
 
 #### **Task 1:** Identify your Host name
 

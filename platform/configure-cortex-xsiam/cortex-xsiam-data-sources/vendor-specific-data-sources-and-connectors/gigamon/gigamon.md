@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 ICEBRG is a network security product used in conjunction with Cortex XSOAR to get events and reports produced in ICEBRG for queries. Top use cases include searching events by query and getting reports by UUID.
 

@@ -12,4 +12,4 @@ Cloudant Credentials grant access to the document-oriented database service. Exp
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

@@ -16,4 +16,4 @@ Disable 'Network access: Let Everyone permissions apply to anonymous users' to r
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

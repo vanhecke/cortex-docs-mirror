@@ -5,7 +5,7 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
 
@@ -21,7 +21,7 @@ To access Zoom, Cortex requires the following information, which you will specif
 * **Client ID:** The client identifier generated when you create a Server-to-Server OAuth app in the Zoom Marketplace.
 * **Client Secret:** The client secret generated when you create a Server-to-Server OAuth app in the Zoom Marketplace. Cortex uses the Client ID and Client Secret to authenticate to the Zoom API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Create a Server-to-Server OAuth App in Zoom
 

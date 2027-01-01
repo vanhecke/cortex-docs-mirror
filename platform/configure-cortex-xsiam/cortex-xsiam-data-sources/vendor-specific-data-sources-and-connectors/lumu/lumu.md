@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Analyze suspicious hashes, URLs, domains, and IP addresses with Maltiverse. Enrich indicators, retrieve reputation data, and calculate reputation scores across different IOC types.
 

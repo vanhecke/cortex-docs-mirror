@@ -18,4 +18,4 @@ Adversaries may use the rsync tool to exfiltrate secrets.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

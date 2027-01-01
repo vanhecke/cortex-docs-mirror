@@ -12,4 +12,4 @@ The Okta Token grants access to the Okta API on behalf of the user who created i
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -12,4 +12,4 @@ A Generic Terraform Variable Secret contains sensitive data (e.g., credentials, 
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

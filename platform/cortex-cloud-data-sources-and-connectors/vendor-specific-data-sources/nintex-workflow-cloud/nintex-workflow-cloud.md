@@ -4,7 +4,7 @@ Applies to: CLOUD-PM
 Other versions: CLOUD-PM `../nintex-workflow-cloud.md`; CLOUD-RT `../nintex-workflow-cloud~cloud-rt.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/nintex-workflow-cloud.md`; XSIAM `../../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/nintex-workflow-cloud/nintex-workflow-cloud.md`
 src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/nintex-workflow-cloud/nintex-workflow-cloud
 
-[shared B0049 B0027 B0050]
+[shared B0045 B0027 B0046]
 
 ### How to configure the Nintex Workflow Cloud connector
 
@@ -15,7 +15,7 @@ To access Nintex Workflow Cloud, Cortex Cloud requires the following information
 * **Client ID:** The unique identifier for the app you create in Nintex Workflow Cloud. Cortex Cloud uses this value to identify your integration.
 * **Client Secret:** The secret key associated with your Nintex Workflow Cloud app. Cortex Cloud uses the Client ID and Client Secret to authenticate to the Nintex Workflow Cloud API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Create an App in Nintex Workflow Cloud
 

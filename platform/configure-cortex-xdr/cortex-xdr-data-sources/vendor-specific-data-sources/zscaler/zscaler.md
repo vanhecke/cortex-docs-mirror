@@ -6,7 +6,7 @@ src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-dat
 **Warning:**
 **Important**
 
-[shared B0038]
+[shared B0034]
 
 Zscaler is a cloud security solution built for performance and flexible scalability. This connector collects Zscaler Internet Access (ZIA) logs.
 

@@ -4,7 +4,7 @@ Applies to: CLOUD-RT
 Other versions: CLOUD-PM `shopify.md`; CLOUD-PM `shopify/shopify.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/shopify.md`; XSIAM `../../configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/shopify/shopify.md`
 src: cortex-cloud-runtime-security/cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/shopify
 
-[shared B0049 B0027 B0050]
+[shared B0045 B0027 B0046]
 
 ### How to configure the Shopify connector
 

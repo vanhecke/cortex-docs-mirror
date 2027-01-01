@@ -12,4 +12,4 @@ The WeChat App User ID is the public Client ID. When coupled with the App Key Se
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

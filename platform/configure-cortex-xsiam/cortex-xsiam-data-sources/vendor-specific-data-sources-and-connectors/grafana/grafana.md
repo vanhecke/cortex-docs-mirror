@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Grafana alerting service. Manage alerts and monitoring data from Grafana Labs: fetch alerts, get/pause/unpause alerts, manage users, teams, and organizations, list dashboards, and create annotations.
 

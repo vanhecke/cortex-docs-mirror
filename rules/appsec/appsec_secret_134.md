@@ -12,4 +12,4 @@ The Webex App Secret controls content encryption keys. A leaked Secret is a Crit
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

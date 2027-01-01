@@ -4,7 +4,7 @@ Applies to: XSIAM
 Other versions: CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/qualtrics.md`; CLOUD-PM `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/qualtrics/qualtrics.md`; CLOUD-RT `../../../../cortex-cloud-data-sources-and-connectors/vendor-specific-data-sources/qualtrics~cloud-rt.md`; XSIAM `../qualtrics.md`
 src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specific-data-sources-and-connectors/qualtrics/qualtrics
 
-[shared B0047 B0027]
+[shared B0043 B0027]
 
 * **Security Posture:** Detect, monitor and alert on settings of your SaaS application.
   * `saas-posture-config-remediation`: Help remediate the misconfigured security settings of your SaaS application.

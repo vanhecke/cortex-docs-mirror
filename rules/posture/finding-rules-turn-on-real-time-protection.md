@@ -16,4 +16,4 @@ Turn on real-time protection to continuously monitor and protect against threats
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

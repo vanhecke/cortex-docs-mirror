@@ -12,4 +12,4 @@ The Ubidots API Key controls Industrial IoT data streams. Exposure is a High Ris
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

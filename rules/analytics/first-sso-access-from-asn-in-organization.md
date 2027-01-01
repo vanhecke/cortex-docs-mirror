@@ -15,7 +15,7 @@ An SSO authentication was made with a new ASN.
 
 ## Attacker's goals
 
-[shared B0249]
+[shared B0245]
 
 ## Investigative actions
 

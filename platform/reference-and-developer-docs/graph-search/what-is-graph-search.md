@@ -16,7 +16,7 @@ src: cortex-xsiam/reference-and-developer-docs/graph-search/what-is-graph-search
 
 [/only]
 
-[shared B0066]
+[shared B0062]
 
 [only XSIAM]
 

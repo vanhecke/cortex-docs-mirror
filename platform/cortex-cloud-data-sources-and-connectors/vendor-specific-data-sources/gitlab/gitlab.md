@@ -6,13 +6,13 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 
 [only CLOUD-PM]
 
-[shared B0049]
+[shared B0045]
 
 [/only]
 
 [only CLOUD-RT]
 
-[shared B0047]
+[shared B0043]
 
 [/only]
 

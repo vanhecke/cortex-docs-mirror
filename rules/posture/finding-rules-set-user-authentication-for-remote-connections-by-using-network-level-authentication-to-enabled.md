@@ -16,4 +16,4 @@ Set user authentication for remote connections by using Network Level Authentica
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

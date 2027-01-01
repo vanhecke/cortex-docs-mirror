@@ -12,4 +12,4 @@ The Alchemy API Key connects DApps to the blockchain via RPC nodes. Exposure is 
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

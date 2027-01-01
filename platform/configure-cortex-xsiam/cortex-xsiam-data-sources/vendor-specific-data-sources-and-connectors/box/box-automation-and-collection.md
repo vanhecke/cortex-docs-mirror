@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Manage Box users and collect events from Box's logs. Authentication is handled via JSON Web Tokens (JWT) using a Box custom app with Server Authentication.
 

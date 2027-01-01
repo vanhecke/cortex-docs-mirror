@@ -16,4 +16,4 @@ Restrict anonymous access to named pipes and shares to enhance security by limit
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

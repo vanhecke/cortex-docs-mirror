@@ -6,7 +6,7 @@ src: cortex-xdr/configure-cortex-xdr/cortex-xdr-data-sources/vendor-specific-dat
 **Warning:**
 **Important**
 
-[shared B0038]
+[shared B0034]
 
 [GitHub](https://github.com/about) is an internet hosting provider that uses Git for software development and version control, adding access control and collaboration features such as bug tracking, feature requests, task management, and continuous integration.
 

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 SecurityScorecard provides security ratings and risk assessments for organizations by continuously monitoring their external attack surface, evaluating domains across security factors such as network security, DNS health, patching cadence, and endpoint security. This connector collects history events from SecurityScorecard for security monitoring and compliance in Cortex XSIAM.
 

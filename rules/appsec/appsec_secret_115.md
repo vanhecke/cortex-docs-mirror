@@ -12,4 +12,4 @@ The Azure Machine Learning web service API Key is the primary credential for acc
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

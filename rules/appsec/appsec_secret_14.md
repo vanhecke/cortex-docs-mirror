@@ -12,4 +12,4 @@ The Slack Token grants authentication for API requests to a Slack workspace. Exp
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

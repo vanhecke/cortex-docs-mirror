@@ -12,4 +12,4 @@ A Databricks Authentication Token (PAT) grants scoped access to a Databricks wor
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

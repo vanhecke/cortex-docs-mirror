@@ -6,7 +6,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Zoom lets users create and join virtual meeting rooms to communicate over video and audio, share screens and files, and chat. This connector manages Zoom users and meetings, provisions users via IAM, collects operation logs and activity reports, interacts with the Zoom Mail API, and fetches Zoom endpoint IP ranges as an indicator feed.
 

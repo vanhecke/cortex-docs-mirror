@@ -12,4 +12,4 @@ A Docker Swarm Join Token is a secret identifier used to authenticate and author
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

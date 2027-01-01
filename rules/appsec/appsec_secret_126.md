@@ -12,4 +12,4 @@ The Mailjet Keys Secret is the confidential component required for full authenti
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -16,7 +16,7 @@ src: cortex-xsiam/reference-and-developer-docs/graph-search/supported-assets-and
 
 [/only]
 
-[shared B0066]
+[shared B0062]
 
 The following tables list the supported assets and findings that can be used in Graph Search.
 

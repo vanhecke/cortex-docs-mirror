@@ -16,4 +16,4 @@ Disable JavaScript on Adobe Acrobat 2017 to enhance security by blocking script 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

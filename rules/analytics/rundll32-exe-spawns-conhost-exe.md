@@ -19,4 +19,4 @@ Evading detections by running code from a signed Microsoft executable.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

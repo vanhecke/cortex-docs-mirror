@@ -16,4 +16,4 @@ Fix Microsoft Defender for Endpoint impaired communications in macOS to ensure s
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

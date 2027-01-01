@@ -2,7 +2,7 @@
 Applies to: CLOUD CLOUD-PM
 src: cloud-posture-management-rn/readme/features-introduced-in-2026-cloud/november-2026/changed-features
 
-[shared B0072]
+[shared B0068]
 
 | FEATURE | DESCRIPTION |
 |---|---|

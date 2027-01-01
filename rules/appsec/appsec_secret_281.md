@@ -12,4 +12,4 @@ MSSQL Credentials (username/password) grant a Microsoft SQL Server login. Exposu
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

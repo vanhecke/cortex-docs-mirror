@@ -1,13 +1,20 @@
-# wo-role
-> Review the Microsoft Azure outpost permissions that Cortex Data Security requests for the wo-role role in the Proxy module.
+# Main outpost role ({resource-group-name}-cortex-role)
+> Review the Microsoft Azure permissions that Cortex Data Security uses to manage the public IP addresses of the outpost proxy VM.
 Applies to: DSPM
 src: data-security-documentation/onboard-and-configure/csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/proxy/wo-role
 
-[shared B0036]
+Custom Azure RBAC role that lets Cortex Data Security create, attach, and delete the public IP addresses of the proxy VM. This page lists only the permissions that the proxy uses.
 
-| Permission | Assigned To (Component) | Applies To (Scope) | Principal (Identity) | Description |
-|---|---|---|---|---|
-| `Microsoft.Network/publicIPAddresses/delete` | `cortex-<resources_sufix>` (Resource Group) | Resource group | Outpost app registration SP | Delete unused public IP addresses. Critical for network security hygiene and cost management; cleans up temporary public IPs used by proxy VMs. |
-| `Microsoft.Network/publicIPAddresses/join/action` | `cortex-<resources_sufix>` (Resource Group) | Resource group | Outpost app registration SP | Attach public IP addresses to the NIC of a proxy VM. Necessary for secure network configuration of the egress proxy. |
-| `Microsoft.Network/publicIPAddresses/read` | `cortex-<resources_sufix>` (Resource Group) | Resource group | Outpost app registration SP | List existing static public IP addresses. Identifies available IPs that can be used by proxy VMs for egress traffic. |
-| `Microsoft.Network/publicIPAddresses/write` | `cortex-<resources_sufix>` (Resource Group) | Resource group | Outpost app registration SP | Create or update public IP addresses. Provisions necessary public entry/exit points for the isolated environment's communication needs (proxy VMs). |
+Created: For every outpost.
+Assigned to: The service principal of the outpost app registration.
+Assignment scope: Outpost resource group. If **Outpost networking** is set to **Custom**, also your virtual network.
+Used by: Cortex Data Security, to give the proxy VM outbound internet access.
+
+**`{resource-group-name}-cortex-role` permissions:**
+
+| Permission | Purpose |
+|---|---|
+| `Microsoft.Network/publicIPAddresses/delete` | Delete unused public IP addresses. Critical for network security hygiene and cost management; cleans up temporary public IPs used by proxy VMs. |
+| `Microsoft.Network/publicIPAddresses/join/action` | Attach public IP addresses to the NIC of a proxy VM. Necessary for secure network configuration of the egress proxy. |
+| `Microsoft.Network/publicIPAddresses/read` | List existing static public IP addresses. Identifies available IPs that can be used by proxy VMs for egress traffic. |
+| `Microsoft.Network/publicIPAddresses/write` | Create or update public IP addresses. Provisions necessary public entry/exit points for the isolated environment's communication needs (proxy VMs). |

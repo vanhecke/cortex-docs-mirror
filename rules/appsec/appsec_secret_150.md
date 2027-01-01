@@ -12,4 +12,4 @@ The Pingdom Token grants access to monitoring and reporting data. An attacker co
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

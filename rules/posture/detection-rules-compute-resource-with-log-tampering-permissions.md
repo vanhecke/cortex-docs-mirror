@@ -19,4 +19,4 @@ Identifies compute resources which have Log Tampering permissions. Log Tampering
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

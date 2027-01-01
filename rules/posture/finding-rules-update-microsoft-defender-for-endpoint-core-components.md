@@ -16,4 +16,4 @@ Update Microsoft Defender for Endpoint core components to ensure the latest secu
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

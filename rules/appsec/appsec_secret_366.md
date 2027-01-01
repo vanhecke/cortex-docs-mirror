@@ -12,4 +12,4 @@ The VirusTotal API Key grants access to malware intelligence. Exposure is a Medi
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

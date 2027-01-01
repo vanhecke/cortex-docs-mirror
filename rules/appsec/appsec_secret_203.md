@@ -12,4 +12,4 @@ The Keycloak API key grants access to the centralized Identity and Access Manage
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

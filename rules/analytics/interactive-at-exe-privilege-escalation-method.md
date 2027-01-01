@@ -19,4 +19,4 @@ Attackers may attempt to use the command to gain persistence on the endpoint usi
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]

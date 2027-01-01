@@ -16,4 +16,4 @@ Block untrusted and unsigned processes that run from USB devices to prevent malw
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -27,7 +27,7 @@ To access GoToMeeting, Cortex requires the following information, which you will
 
 > **Important:** The Personal Access Token is displayed only once, at the time of creation. If you navigate away without copying it, you must regenerate the token and update the Cortex instance.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Create a GoTo OAuth Client
 

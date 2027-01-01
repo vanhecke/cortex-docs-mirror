@@ -4,10 +4,10 @@ src: cortex-xsiam-rn/readme/previous-maintenance-releases/xdr-collectors/xdr-col
 
 The XDR Collectors major release for Windows 1.4.3.1686 was released as part of the release of Cortex XSIAM 3.0 on February 16, 2025.
 
-[shared B0241]
+[shared B0237]
 
 | FEATURE/ISSUE | DESCRIPTION |
 |---|---|
 | New XDR Collector release versions for supporting different versions of Windows | To provide compatibility to older and newer versions of Windows, Cortex XSIAM now supports the following XDR Collector major versions:
 
-[shared B0242 B0243 B0244]
+[shared B0238 B0239 B0240]

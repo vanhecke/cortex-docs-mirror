@@ -12,4 +12,4 @@ The Slack Application ID is the Client ID. If the Client Secret is compromised, 
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

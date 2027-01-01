@@ -20,7 +20,7 @@ To access Microsoft Copilot Studio, Cortex requires the following information, w
 * **Client Secret:** Generate a Client Secret for your registered app on the Microsoft Entra admin center or the Azure portal.
 * **Microsoft Graph API Permissions:** Create an app registration in your Microsoft Azure Portal to grant Palo Alto Networks® secure, read-only access to your Microsoft Copilot Studio environment.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Identify Your Tenant ID
 

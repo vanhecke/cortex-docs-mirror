@@ -16,4 +16,4 @@ Set 'Maximum password age' to '90 or fewer days, but not 0' in macOS to require 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

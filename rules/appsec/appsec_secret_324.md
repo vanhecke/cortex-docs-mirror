@@ -12,4 +12,4 @@ The GitLab Runner Authentication Token connects a build agent to the GitLab inst
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

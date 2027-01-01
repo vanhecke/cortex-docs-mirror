@@ -16,7 +16,7 @@ To access Glean, Cortex requires the following information, which you will speci
 * **Instance URL:** The complete backend URL for your Glean organization, typically in the format `https://<tenant-name>-be.glean.com`.
 * **Glean API Token:** An API token generated from the Glean Admin Console. Cortex uses this token to authenticate to the Glean API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Identify Your Instance URL
 

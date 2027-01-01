@@ -19,7 +19,7 @@ Attackers may use the container administration commands to execute commands with
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]
 
 ## Variations (fields that differ from the rule above)
 

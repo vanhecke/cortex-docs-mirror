@@ -19,4 +19,4 @@ Azure Network Security Groups (NSGs) permitting all inbound traffic on FTP-Data 
 
 ## Remediation
 
-[shared B0256]
+[shared B0252]

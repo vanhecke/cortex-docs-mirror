@@ -16,4 +16,4 @@ Disable 'Autoplay for non-volume devices' to prevent automatic execution of pote
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

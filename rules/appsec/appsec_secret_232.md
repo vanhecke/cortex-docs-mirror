@@ -12,4 +12,4 @@ The PGP Private Key is used to decrypt messages and digitally sign messages or f
 
 ## How to Fix
 
-[shared B0255]
+[shared B0251]

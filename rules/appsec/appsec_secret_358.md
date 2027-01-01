@@ -12,4 +12,4 @@ The Duffel API Key provides access to airline reservation systems. Exposure is a
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

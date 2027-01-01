@@ -19,4 +19,4 @@ Identifies compute resources which have Data Destruction permissions. Data Destr
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

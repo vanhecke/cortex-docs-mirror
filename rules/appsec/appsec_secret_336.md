@@ -12,4 +12,4 @@ The Artifactory Reference Token (With Host) is a specialized token containing th
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

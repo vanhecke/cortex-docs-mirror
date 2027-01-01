@@ -12,4 +12,4 @@ Artifactory Basic Auth Credentials (User/Pass) often belong to service accounts 
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

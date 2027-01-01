@@ -16,4 +16,4 @@ Update Microsoft Defender Antivirus definitions regularly to ensure the latest p
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -16,4 +16,4 @@ Block Win32 API calls from Office macros to prevent macro-based attacks. Recomme
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

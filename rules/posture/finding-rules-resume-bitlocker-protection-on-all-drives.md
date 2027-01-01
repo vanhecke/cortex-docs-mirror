@@ -16,4 +16,4 @@ Resume BitLocker protection on all drives to ensure continuous data protection. 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

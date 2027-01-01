@@ -12,4 +12,4 @@ Elastic Cloud Credentials (API keys or passwords) authenticate access to your ho
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

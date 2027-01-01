@@ -16,4 +16,4 @@ Enable 'Microsoft network client: Digitally sign communications (always)' to ens
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

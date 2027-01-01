@@ -12,4 +12,4 @@ The Elastic Email Key grants programmatic control over email sending services. E
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

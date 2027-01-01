@@ -12,4 +12,4 @@ Oracle Credentials grant High Security Risk access to the database and OCI resou
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

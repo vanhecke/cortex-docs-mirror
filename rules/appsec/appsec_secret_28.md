@@ -12,4 +12,4 @@ The Buildkite Agent Token is required for an agent to connect to the Buildkite s
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

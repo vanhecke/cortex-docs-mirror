@@ -16,4 +16,4 @@ Block webpages from automatically running Flash plugins to reduce security risks
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

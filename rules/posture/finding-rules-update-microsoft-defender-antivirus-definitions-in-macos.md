@@ -16,4 +16,4 @@ Update Microsoft Defender Antivirus definitions in macOS to ensure the latest th
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

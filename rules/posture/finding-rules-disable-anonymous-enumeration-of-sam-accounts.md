@@ -16,4 +16,4 @@ Disable 'Anonymous enumeration of SAM accounts' to protect sensitive Security Ac
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -7,7 +7,7 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 **Warning:**
 **Important**
 
-[shared B0042]
+[shared B0038]
 
 This connector is available with any active Cortex, or Cortex license.
 

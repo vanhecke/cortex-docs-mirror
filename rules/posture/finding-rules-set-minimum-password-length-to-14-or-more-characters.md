@@ -16,4 +16,4 @@ Set the minimum password length to 14 or more characters to ensure strong passwo
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

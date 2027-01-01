@@ -16,4 +16,4 @@ Disable JavaScript on Adobe Reader DC to minimize risks from script-based vulner
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

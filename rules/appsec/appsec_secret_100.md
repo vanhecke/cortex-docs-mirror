@@ -12,4 +12,4 @@ The Checkout.com API Key grants access to payment processing services. Exposure,
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

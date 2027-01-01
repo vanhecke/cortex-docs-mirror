@@ -16,4 +16,4 @@ Enable Microsoft Defender Antivirus scanning of downloaded files and attachments
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

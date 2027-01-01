@@ -19,4 +19,4 @@ Identifies compute resources which have Administrative permissions. Administrati
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

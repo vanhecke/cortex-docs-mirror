@@ -12,4 +12,4 @@ A Terraform Cloud API Token (User, Team, or Organization) grants programmatic ac
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

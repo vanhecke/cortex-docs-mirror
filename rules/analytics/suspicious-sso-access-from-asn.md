@@ -15,7 +15,7 @@ A suspicious SSO authentication was made by a user.
 
 ## Attacker's goals
 
-[shared B0249]
+[shared B0245]
 
 ## Investigative actions
 

@@ -16,4 +16,4 @@ Enable blocking of third-party cookies to enhance privacy and security. Recommen
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

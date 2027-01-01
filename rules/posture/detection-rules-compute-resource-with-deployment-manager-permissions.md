@@ -19,4 +19,4 @@ Identifies compute resources which have Deployment Manager permissions. Deployme
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

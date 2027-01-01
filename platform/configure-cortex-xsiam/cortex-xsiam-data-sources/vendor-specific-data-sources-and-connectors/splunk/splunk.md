@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Note:**
 The capabilities and sub-capabilities listed for this connector are available with any active Cortex XSIAM or Cortex Cloud Posture Security license.
 
-[shared B0027 B0051]
+[shared B0027 B0047]
 
 ### How to configure the Splunk connector
 

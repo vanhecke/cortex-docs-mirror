@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the GRR integration to manage and communicate with the clients connected to your GRR server. This integration was integrated and tested with GRR Rapid Response v3.2.3.2.
 

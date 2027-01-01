@@ -16,4 +16,4 @@ Set controlled folder access to enabled or audit mode to protect files from unau
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

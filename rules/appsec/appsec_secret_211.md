@@ -12,4 +12,4 @@ A Generic Database Credential grants an attacker a clear path to unauthorized ac
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

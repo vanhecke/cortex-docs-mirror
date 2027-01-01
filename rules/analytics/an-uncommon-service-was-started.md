@@ -19,7 +19,7 @@ Attackers may create systemd services to run malicious payloads.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]
 
 ## Variations (fields that differ from the rule above)
 

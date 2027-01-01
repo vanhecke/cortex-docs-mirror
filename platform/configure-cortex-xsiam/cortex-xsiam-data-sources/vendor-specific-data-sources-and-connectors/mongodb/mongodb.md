@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Connect to MongoDB to search and query entries, manipulate key/value pairs, and write log data to MongoDB collections. Also fetch and manage alerts and events from MongoDB Atlas, the fully managed cloud database service.
 

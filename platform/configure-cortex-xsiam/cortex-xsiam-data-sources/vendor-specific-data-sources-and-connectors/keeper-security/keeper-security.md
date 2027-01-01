@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Access the Keeper Security Admin Console to track and manage multiple Keeper Security products. Fetches audit logs from the Keeper Security Admin Console as events, with XDM mapping for key event types.
 

@@ -19,4 +19,4 @@ Obtaining a list of principals that could be targeted for lateral movement.
 
 ## Investigative actions
 
-[shared B0247]
+[shared B0243]

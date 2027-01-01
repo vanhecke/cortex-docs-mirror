@@ -5,7 +5,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 This connector requires either:
 
-[shared B0046 B0027]
+[shared B0042 B0027]
 
 * **SaaS Posture Configuration Monitoring:** Detect, monitor and alert on settings of your SaaS application.
   * **saas-posture-config-remediation:** Help remediate the misconfigured security settings of your SaaS application.
@@ -19,7 +19,7 @@ To access Basecamp, Cortex requires the following information, which you will sp
 * **Client ID:** A unique identifier for your application, generated when you register an app in the 37signals Launchpad. Cortex uses this value to identify your integration.
 * **Client Secret:** A secret key generated within your registered Basecamp application. Cortex uses the Client ID and Client Secret to authenticate to the Basecamp API.
 
-[shared B0044]
+[shared B0040]
 
 #### Task 1: Create a Basecamp App
 

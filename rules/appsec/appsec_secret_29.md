@@ -12,4 +12,4 @@ A CircleCI Personal Token grants full read and write permissions for API interac
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

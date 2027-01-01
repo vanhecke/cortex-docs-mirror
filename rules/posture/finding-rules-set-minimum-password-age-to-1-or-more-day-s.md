@@ -16,4 +16,4 @@ Set the minimum password age to 1 or more days to prevent frequent password chan
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

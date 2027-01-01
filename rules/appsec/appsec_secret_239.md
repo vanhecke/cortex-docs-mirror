@@ -12,4 +12,4 @@ The Fernet Key is a symmetric encryption key. Exposure is a Catastrophic Risk. A
 
 ## How to Fix
 
-[shared B0255]
+[shared B0251]

@@ -12,4 +12,4 @@ The GitLab Deploy Token is typically a scoped credential for CI/CD operations. E
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

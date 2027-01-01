@@ -19,7 +19,7 @@ Attackers may try to exfiltrate data over encrypted network protocol.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]
 
 ## Variations (fields that differ from the rule above)
 

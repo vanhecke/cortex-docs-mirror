@@ -12,4 +12,4 @@ The Atlassian OAuth2 Key (Client ID/Secret) enables an attacker to impersonate t
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

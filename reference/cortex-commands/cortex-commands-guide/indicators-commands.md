@@ -15,7 +15,7 @@ Adds an IOC rule. When ioc\_object is provided, other arguments are ignored. For
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -79,7 +79,7 @@ Disables IOC indicators in the Cortex XDR. Only supports indicators that were pr
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -95,7 +95,7 @@ Enables IOC indicators in the Cortex XDR. Only supports indicators that were pre
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -111,7 +111,7 @@ Pushes indicators from Threat Management to Detection IOC Rules. Supported indic
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -129,7 +129,7 @@ Returns a list of IOC rules, with optional filtering based on the provided filte
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -239,7 +239,7 @@ Returns a list of IOC/BIOC suppression rules, with optional filtering based on t
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

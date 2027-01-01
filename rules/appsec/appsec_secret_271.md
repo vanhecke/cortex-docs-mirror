@@ -12,4 +12,4 @@ The OpenAI Project API Key is a confidential key tied to a specific project. Exp
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -16,4 +16,4 @@ Turn on Microsoft Defender Antivirus real-time protection for Linux to continuou
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

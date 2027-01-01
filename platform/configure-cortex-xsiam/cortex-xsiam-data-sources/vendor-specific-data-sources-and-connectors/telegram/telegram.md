@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Integrate with Telegram to run automation and remediation commands. This is a beta connector, which lets you implement and test pre-release software; it might contain bugs and receive non-backward compatible updates during the beta phase.
 

@@ -16,4 +16,4 @@ Enable Safe DLL Search Mode to prevent DLL injection attacks. Recommended Value:
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

@@ -16,4 +16,4 @@ Enable 'Require domain users to elevate when setting a network's location' to en
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

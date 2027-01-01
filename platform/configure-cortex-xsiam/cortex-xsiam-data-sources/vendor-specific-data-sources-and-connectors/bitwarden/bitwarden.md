@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Bitwarden Password Manager integrates with Cortex to fetch records of events that occur within your Teams or Enterprise organization. Password Manager helps organizations store their passwords and other sensitive data securely in an encrypted vault and can identify compromised passwords.
 

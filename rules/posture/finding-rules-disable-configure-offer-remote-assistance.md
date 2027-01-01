@@ -16,4 +16,4 @@ Disable 'Configure Offer Remote Assistance' to prevent Remote Assistance configu
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

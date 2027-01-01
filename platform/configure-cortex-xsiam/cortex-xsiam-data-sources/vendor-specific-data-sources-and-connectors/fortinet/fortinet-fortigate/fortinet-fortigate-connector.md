@@ -8,7 +8,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 [only XSIAM]
 
-[shared B0042]
+[shared B0038]
 
 [/only]
 

@@ -12,4 +12,4 @@ The SonarQube Token grants access to code analysis data. Exposure can lead to un
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -12,4 +12,4 @@ An IBM Cloud IAM Key grants programmatic access to manage resources and configur
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

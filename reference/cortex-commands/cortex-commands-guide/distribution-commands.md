@@ -16,7 +16,7 @@ Retrieves the creation status of one or more agent installers (distributions), s
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -42,7 +42,7 @@ Downloads an agent installer (distribution) package and returns it as a file ent
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 
@@ -61,7 +61,7 @@ Retrieves the list of agent versions available per operating system for creating
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 There are no input arguments for this command.
 
@@ -87,7 +87,7 @@ Creates an agent installer (also known as a distribution) used to deploy or upgr
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Note:**
 This is a polling command.
@@ -138,7 +138,7 @@ Deletes an agent installer (also known as a distribution). This does not affect 
 
 This command requires one of the following licenses:
 
-[shared B0067]
+[shared B0063]
 
 **Arguments**
 

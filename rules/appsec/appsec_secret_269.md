@@ -12,4 +12,4 @@ The Nessus Agent Key is used by an Agent to link itself to the Manager console f
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

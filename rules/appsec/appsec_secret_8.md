@@ -12,4 +12,4 @@ IBM COS HMAC Credentials (Access Key/Secret Key) grant S3-compatible access to I
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

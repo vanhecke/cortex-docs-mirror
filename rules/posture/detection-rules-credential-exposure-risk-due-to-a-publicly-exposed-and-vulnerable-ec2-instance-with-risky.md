@@ -17,4 +17,4 @@ Publicly exposed and vulnerable AWS EC2 instances with excessive permissions pos
 
 ## Remediation
 
-[shared B0257]
+[shared B0253]

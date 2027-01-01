@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use MXToolbox to check for website and server issues. MXToolbox monitors and analyzes server systems around the world, and can be queried for threat intelligence information.
 

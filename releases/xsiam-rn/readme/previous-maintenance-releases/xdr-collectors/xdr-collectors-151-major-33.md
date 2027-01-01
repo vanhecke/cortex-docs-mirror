@@ -7,7 +7,7 @@ The XDR Collectors major release for Windows 1.5.1.2048 and Linux 1.5.1.1950 was
 * 3.2 on August 13, 2025
 * 3.3 on November 9, 2025
 
-[shared B0241]
+[shared B0237]
 
 | FEATURE/ISSUE | DESCRIPTION |
 |---|---|

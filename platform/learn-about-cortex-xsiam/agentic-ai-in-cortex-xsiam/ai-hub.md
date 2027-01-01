@@ -24,6 +24,9 @@ Model availability, processing routes, and configuration options in Cortex Agent
 | All Other Regions | All other tenant locations | AI Hub (routes to US or EU). Requires opt-in. | Not available |
 
 **Note:**
+**NOTE:** Support for local models for South Korea (KR) and France (FR) ends February 27, 2027.
+
+**Note:**
 **NOTE:** The option to access agentic capabilities through the AI Hub requires data that is strictly necessary to execute active prompts (for example, prompt text, attached document contents, and generated LLM responses) to be routed cross-region to the selected EU or US region.
 
 ### Operational impact

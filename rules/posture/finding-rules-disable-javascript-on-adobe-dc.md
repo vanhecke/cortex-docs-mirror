@@ -16,4 +16,4 @@ Disable JavaScript on Adobe DC to enhance security and prevent script-based atta
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

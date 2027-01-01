@@ -16,4 +16,4 @@ Enable Microsoft Defender Antivirus email scanning to detect and block malware i
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

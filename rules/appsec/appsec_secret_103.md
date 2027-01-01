@@ -12,4 +12,4 @@ The Typeform Personal Access Token grants access to form data, configurations, a
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

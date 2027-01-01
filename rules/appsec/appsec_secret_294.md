@@ -12,4 +12,4 @@ The Azure API Management Subscription Key is used by subscribers to call APIs. E
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

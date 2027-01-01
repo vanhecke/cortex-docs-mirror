@@ -16,4 +16,4 @@ Enable PUA (Potentially Unwanted Application) protection in block mode to preven
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

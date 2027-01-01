@@ -12,4 +12,4 @@ The NPM Token authenticates the user or system to the NPM registry for operation
 
 ## How to Fix
 
-[shared B0250]
+[shared B0246]

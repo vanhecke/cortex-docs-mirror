@@ -12,4 +12,4 @@ A Base64 encoded AWS IAM Secret Key is the confidential credential component use
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

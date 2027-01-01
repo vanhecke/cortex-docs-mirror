@@ -12,4 +12,4 @@ Solr Credentials grant authenticated access to the search platform instance. Exp
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

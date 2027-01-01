@@ -84,7 +84,7 @@ How to build an event log query
     To specify an additional exception (match this value except), click the **+** to the right of the value and specify the exception value.
 4.  (_Optional_) Limit the scope to an endpoint or endpoint attributes:
 
-[shared B0054 B0055]
+[shared B0050 B0051]
 
     * **HOST**: **HOST NAME**, **HOST IP** address, **HOST OS**, **HOST MAC ADDRESS**, or **INSTALLATION TYPE**.
     * **INSTALLATION TYPE** can be either Cortex XDR agent or Data Collector.
@@ -94,7 +94,7 @@ How to build an event log query
     Options are **Last 24H** (hours), **Last 7D** (days), **Last 1M** (month), or select a **Custom** time period.
 6.  Choose when to run the query.
 
-[shared B0058]
+[shared B0054]
 
     While the query is running, you can always navigate away from the page, and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 7. When you are ready, view the results of the query. For more information, see [Review XQL query results](../../reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results.md).
@@ -133,7 +133,7 @@ How to build a file query
 
     Select **+PROCESS** and specify one or more of the following attributes for the acting (parent) process.
 
-[shared B0053]
+[shared B0049]
 
     * **NAME**: Name of the parent process.
     * **PATH**: Path to the parent process.
@@ -149,7 +149,7 @@ How to build a file query
 
     Select **+Host** and specify one or more of the following attributes:
 
-[shared B0059]
+[shared B0055]
 
         **INSTALLATION TYPE** can be either Cortex XDR agent or Data Collector.
     * **PROCESS**: **NAME**, **PATH**, **CMD**, **MD5**, **SHA256**, **USER NAME**, **SIGNATURE**, or **PID**.
@@ -157,7 +157,7 @@ How to build a file query
     Use a pipe (**|**) to separate multiple values. Use an asterisk (**\***) to match any string of characters.
 6.  Specify the time period for which you want to search for events.
 
-[shared B0057 B0058]
+[shared B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../../reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results.md).
@@ -184,7 +184,7 @@ How to build an image load query
 
     Specify one or more attributes for the source.
 
-[shared B0053]
+[shared B0049]
 
     * **NAME**: Name of the parent process.
     * **PATH**: Path to the parent process.
@@ -199,13 +199,13 @@ How to build an image load query
     **Run search for both the process and the Causality actor**: The causality actor—also referred to as the causality group owner (CGO)—is the parent process in the execution chain that the app identified as being responsible for initiating the process tree. Select this option if you want to apply the same search criteria to the causality actor. If you clear this option, you can then configure different attributes for the causality actor.
 5.  (_Optional_) Limit the scope to an endpoint or endpoint attributes:
 
-[shared B0054 B0055 B0059]
+[shared B0050 B0051 B0055]
 
         **INSTALLATION TYPE** can be either Cortex XDR agent or Data Collector.
     * **PROCESS**: **NAME**, **PATH**, **CMD**, **MD5**, **SHA256**, **USER NAME**, **SIGNATURE**, or **PID**.
 6.  Specify the time period for which you want to search for events.
 
-[shared B0057 B0058]
+[shared B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../../reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results.md).
@@ -237,11 +237,11 @@ How to build a network connection query
        * **PRODUCT**
        * **VENDOR**
 
-[shared B0052]
+[shared B0048]
 
     Specify one or more attributes for the source.
 
-[shared B0053]
+[shared B0049]
 
     * **HOST NAME**: Name of the source.
     * **HOST IP**: IP address of the source.
@@ -260,7 +260,7 @@ How to build a network connection query
     * **Run search for both the process and the Causality actor**: The causality actor—also referred to as the causality group owner (CGO)—is the parent process in the execution chain that the app identified as being responsible for initiating the process tree. Select this option if you want to apply the same search criteria to the causality actor. If you clear this option, you can then configure different attributes for the causality actor.
 5.  (Optional) Limit the scope to a destination.
 
-[shared B0053]
+[shared B0049]
 
     Specify one or more of the following attributes:
 
@@ -269,7 +269,7 @@ How to build a network connection query
     * Destination **TARGET HOST**,**NAME**, **PORT**, **HOST NAME**, **PROCESS USER NAME**, **HOST IP**, **CMD**, **HOST OS**, **MD5**, **PROCESS PATH**, **USER ID**, **SHA256**, **SIGNATURE**, or **PID**
 6.  Specify the time period for which you want to search for events.
 
-[shared B0057 B0058]
+[shared B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../../reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results.md).
@@ -303,11 +303,11 @@ When you run the query, depending on the outcome of the results, the value speci
        * **LOCAL PORT**: Local port used to make the connection.
        * **PROTOCOL**: Network transport protocol over which the traffic was sent.
 
-[shared B0052]
+[shared B0048]
 
     Specify one or more attributes for the source.
 
-[shared B0053]
+[shared B0049]
 
     * **NAME**: Name of the parent process.
     * **PATH**: Path to the parent process.
@@ -321,7 +321,7 @@ When you run the query, depending on the outcome of the results, the value speci
     * **Run search for process, Causality, and OS actors**: The causality actor—also referred to as the causality group owner (CGO)—is the parent process in the execution chain that the Cortex XDR agent identified as being responsible for initiating the process tree. The OS actor is the parent process that creates an OS process on behalf of a different indicator. By default, this option is enabled to apply the same search criteria to initiating processes. To configure different attributes for the parent or initiate the process, clear this option.
 5.  (_Optional_) Limit the scope to an endpoint or endpoint attributes:
 
-[shared B0054 B0055 B0056 B0057 B0058]
+[shared B0050 B0051 B0052 B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../../reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results.md).
@@ -378,13 +378,13 @@ How to build a process query
 
     Select **+HOST** and specify one or more of the following attributes:
 
-[shared B0059]
+[shared B0055]
 
         **INSTALLATION TYPE** can be Cortex XDR agent.
     * **PROCESS**: **NAME**, **PATH**, **CMD**, **MD5**, **SHA256**, **USER NAME**, **SIGNATURE**, or **PID**.
 6.  Specify the time period for which you want to search for events.
 
-[shared B0057 B0058]
+[shared B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../../reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results.md).
@@ -419,11 +419,11 @@ Instead of `HKEY_CURRENT_USER`, use `HKEY_USERS\&#x3C;SID>`, where SID is either
        * **KEY PREVIOUS NAME**: Name of the registry key before modification.
        * **VALUE NAME**: Registry value name.
 
-[shared B0052]
+[shared B0048]
 
     Specify one or more attributes for the source.
 
-[shared B0053]
+[shared B0049]
 
     * **NAME**: Name of the parent process.
     * **PATH**: Path to the parent process.
@@ -437,7 +437,7 @@ Instead of `HKEY_CURRENT_USER`, use `HKEY_USERS\&#x3C;SID>`, where SID is either
     * **Run search for process, Causality, and OS actors**: The causality actor—also referred to as the causality group owner (CGO)—is the parent process in the execution chain that the Cortex XDR agent identified as being responsible for initiating the process tree. The OS actor is the parent process that creates an OS process on behalf of a different indicator. By default, this option is enabled to apply the same search criteria to initiating processes. To configure different attributes for the parent or initiate the process, clear this option.
 5.  (_Optional_) Limit the scope to an endpoint or endpoint attributes:
 
-[shared B0054 B0055 B0056 B0057 B0058]
+[shared B0050 B0051 B0052 B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../../reference-and-developer-docs/cortex-agentix-xql/build-xql-queries/how-to-build-xql-queries/review-xql-query-results.md).

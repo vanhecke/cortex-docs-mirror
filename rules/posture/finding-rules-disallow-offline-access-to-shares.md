@@ -16,4 +16,4 @@ Disallow offline access to shares to prevent unauthorized access to shared resou
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

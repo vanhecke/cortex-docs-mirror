@@ -14,7 +14,7 @@ Gets a list of correlation rules. Filter arguments support both a single string 
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -64,7 +64,7 @@ Creates a correlation rule, which runs the given XQL query on a schedule or in r
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -109,7 +109,7 @@ Deletes one or more correlation rules by ID. Deleting a rule stops it from gener
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -125,7 +125,7 @@ Updates the fields of an existing correlation rule. Only the fields provided are
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -167,7 +167,7 @@ Returns the contributing events for the specified correlation alerts.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

@@ -12,4 +12,4 @@ The Azure Search Admin Key grants full administrative control over the search in
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

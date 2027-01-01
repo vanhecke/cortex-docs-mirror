@@ -12,4 +12,4 @@ The Slack Bot Token grants access to the Slack workspace on behalf of the bot. E
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

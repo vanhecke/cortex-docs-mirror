@@ -24,7 +24,7 @@ Some examples of image load queries you can run include:
 
     Specify one or more attributes for the source.
 
-[shared B0053]
+[shared B0049]
 
     * **NAME**: Name of the parent process.
     * **PATH**: Path to the parent process.
@@ -39,13 +39,13 @@ Some examples of image load queries you can run include:
     **Run search for both the process and the Causality actor**: The causality actor—also referred to as the causality group owner (CGO)—is the parent process in the execution chain that the app identified as being responsible for initiating the process tree. Select this option if you want to apply the same search criteria to the causality actor. If you clear this option, you can then configure different attributes for the causality actor.
 5.  (_Optional_) Limit the scope to an endpoint or endpoint attributes:
 
-[shared B0054 B0055 B0059]
+[shared B0050 B0051 B0055]
 
         **INSTALLATION TYPE** can be either Cortex XDR agent or Data Collector.
     * **PROCESS**: **NAME**, **PATH**, **CMD**, **MD5**, **SHA256**, **USER NAME**, **SIGNATURE**, or **PID**.
 6.  Specify the time period for which you want to search for events.
 
-[shared B0057 B0058]
+[shared B0053 B0054]
 
     While the query is running, you can always navigate away from the page and a notification is sent when the query completes. You can also **Cancel** the query or run a new query, where you have the option to **Run only new query (cancel previous)** or **Run both queries**.
 8. When you are ready, view the results of the query. For more information, see [Review XQL query results](../how-to-build-xql-queries/review-xql-query-results.md).

@@ -12,4 +12,4 @@ The Azure Entra ID Token (OAuth or Actor token) is an identity credential for th
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

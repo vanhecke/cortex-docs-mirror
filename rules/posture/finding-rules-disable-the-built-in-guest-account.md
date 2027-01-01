@@ -16,4 +16,4 @@ Disable the built-in Guest account to enhance security. Recommended Value: Shoul
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

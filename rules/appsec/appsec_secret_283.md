@@ -12,4 +12,4 @@ The Cloudinary API Key grants authenticated access to media management services.
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

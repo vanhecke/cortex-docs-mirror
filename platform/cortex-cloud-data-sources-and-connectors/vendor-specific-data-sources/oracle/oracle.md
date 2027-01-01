@@ -7,7 +7,7 @@ src: cortex-cloud-posture-management/cortex-cloud-data-sources-and-connectors/ve
 **Warning:**
 **Important**
 
-[shared B0042]
+[shared B0038]
 
 Integrate with Oracle Cloud Infrastructure to fetch audit log events for security audits, tracking usage and changes to resources, and helping ensure compliance. Integrate with Oracle Identity Access Management to run CRUD (create, read, update, and delete) operations for employee lifecycle processes.
 

@@ -16,4 +16,4 @@ Disable 'Installation and configuration of Network Bridge on your DNS domain net
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

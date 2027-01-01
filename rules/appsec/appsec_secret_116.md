@@ -12,4 +12,4 @@ The MongoDB Atlas Keys Secret grants server-to-server access to cloud resources.
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

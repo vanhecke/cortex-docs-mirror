@@ -8,7 +8,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 [only XSIAM]
 
-[shared B0041]
+[shared B0037]
 
 Workday offers enterprise-level software solutions for financial management, human resources, and planning. Automate actions in Workday, fetch Workday reports to create corresponding issues as part of identity lifecycle management, and collect user activity and sign-on events from Workday.
 
@@ -16,7 +16,7 @@ Workday offers enterprise-level software solutions for financial management, hum
 
 [only CLOUD-PM]
 
-[shared B0042]
+[shared B0038]
 
 Workday offers enterprise-level software solutions for financial management, human resources, and planning. Automate actions in Workday, fetch Workday reports to create corresponding issues as part of identity lifecycle management.
 

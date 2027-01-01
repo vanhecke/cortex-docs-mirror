@@ -12,4 +12,4 @@ The Elliptic Curve Private Key (Base64) is a raw cryptographic secret. Exposure 
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

@@ -21,7 +21,7 @@ To access Couchbase, Cortex Cloud requires the following information, which you 
 
 * **API Key**: A unique, confidential alphanumeric string that you generate using an Organization Owner account on the Couchbase Capella platform. This credential, which Couchbase calls the API Secret, proves your identity and grants Cortex Cloud the authority to authenticate and interact with your Couchbase instance. Couchbase displays this sensitive API Secret only once during key generation.
 
-[shared B0044]
+[shared B0040]
 
 #### **Task 1:** Generate and Copy the API Key for Your Organization
 

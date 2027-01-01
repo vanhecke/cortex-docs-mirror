@@ -16,4 +16,4 @@ Enable Gatekeeper in macOS to ensure only trusted software runs on the system by
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

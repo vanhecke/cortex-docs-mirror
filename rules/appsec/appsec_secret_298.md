@@ -12,4 +12,4 @@ The Azure Cosmosdb Key (master key) grants root-level access to the entire accou
 
 ## How to Fix
 
-[shared B0253]
+[shared B0249]

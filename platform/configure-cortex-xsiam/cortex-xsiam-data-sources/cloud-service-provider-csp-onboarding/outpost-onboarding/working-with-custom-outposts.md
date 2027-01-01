@@ -13,7 +13,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/cloud-service
 
 [only XDR]
 
-[shared B0040]
+[shared B0036]
 
 [/only]
 

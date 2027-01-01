@@ -16,4 +16,4 @@ Block all Office applications from creating child processes to prevent malicious
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

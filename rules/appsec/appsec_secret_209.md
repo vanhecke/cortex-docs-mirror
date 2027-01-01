@@ -12,4 +12,4 @@ The Cloudera model key grants access to machine learning models and data lake fu
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 ArcSight is a security information and event management (SIEM) solution. ArcSight ESM collects and analyzes security log data from across the enterprise to surface signs of compromise, attacks, and other malicious activity, and generates cases for security teams. ArcSight Logger delivers universal log management that unifies searching, reporting, alerting, and analysis across any type of enterprise machine data.
 

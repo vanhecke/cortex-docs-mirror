@@ -19,7 +19,7 @@ Attackers may try to download a script using wget or curl.
 
 ## Investigative actions
 
-[shared B0248]
+[shared B0244]
 
 ## Variations (fields that differ from the rule above)
 

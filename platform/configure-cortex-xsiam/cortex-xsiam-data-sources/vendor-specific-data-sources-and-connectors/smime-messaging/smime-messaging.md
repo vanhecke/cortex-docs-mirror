@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the S/MIME (Secure Multipurpose Internet Mail Extensions) integration to send and receive secure MIME data. Send S/MIME-signed, encrypted, or signed-and-encrypted messages, and decrypt or verify S/MIME messages.
 

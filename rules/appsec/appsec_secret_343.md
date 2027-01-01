@@ -12,4 +12,4 @@ The Azure Logic App Shared Access Signature (SAS) is a URI-based token. Exposure
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

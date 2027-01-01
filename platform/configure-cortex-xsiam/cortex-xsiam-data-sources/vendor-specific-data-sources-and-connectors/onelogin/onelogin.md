@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 OneLogin provides simple customer authentication and streamlined workforce identity operations. Collect events from the OneLogin API into Cortex.
 

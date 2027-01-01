@@ -19,4 +19,4 @@ Identifies compute resources which have Data Service Management permissions. Dat
 
 ## Remediation
 
-[shared B0258]
+[shared B0254]

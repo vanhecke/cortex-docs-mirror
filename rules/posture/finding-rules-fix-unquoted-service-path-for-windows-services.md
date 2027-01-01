@@ -16,4 +16,4 @@ Fix unquoted service paths for Windows services to prevent path manipulation att
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

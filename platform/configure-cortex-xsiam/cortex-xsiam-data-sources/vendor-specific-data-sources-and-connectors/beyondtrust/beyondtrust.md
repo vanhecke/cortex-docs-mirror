@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Integrate with BeyondTrust products. BeyondTrust Password Safe provides unified password and session management for accountability and control over privileged accounts. BeyondTrust Privilege Management Cloud (PM Cloud) retrieves audit events and activity logs for endpoint privilege management.
 

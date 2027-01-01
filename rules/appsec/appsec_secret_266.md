@@ -12,4 +12,4 @@ The Azure Functions App Key (Header) secures access to a specific Function endpo
 
 ## How to Fix
 
-[shared B0252]
+[shared B0248]

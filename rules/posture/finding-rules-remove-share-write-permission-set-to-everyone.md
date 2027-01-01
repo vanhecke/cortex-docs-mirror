@@ -16,4 +16,4 @@ Remove share write permissions set to ‘Everyone’ to control write access. Re
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

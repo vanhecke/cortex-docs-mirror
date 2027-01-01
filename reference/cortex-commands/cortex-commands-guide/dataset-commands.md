@@ -10,7 +10,7 @@ Returns a list of datasets, optionally filtered by name.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

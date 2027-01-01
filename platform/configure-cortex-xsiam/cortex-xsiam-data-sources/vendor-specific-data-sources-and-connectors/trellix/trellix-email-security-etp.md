@@ -8,7 +8,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 
 [only XSIAM]
 
-[shared B0041]
+[shared B0037]
 
 Trellix Email Security - Cloud is a cloud-based platform that protects against advanced email attacks. Use this connector to import messages as issues, search for messages with specific attributes, retrieve alert data, and fetch Alert, Email Trace, and Activity Log events for investigation and threat hunting.
 

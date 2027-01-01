@@ -16,4 +16,4 @@ Disable Anonymous enumeration of shares to protect network shares from being acc
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

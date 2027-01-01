@@ -16,7 +16,7 @@ Retrieves assets from the Cortex platform using optional filter criteria. If no 
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -142,7 +142,7 @@ Searches for asset groups from the Cortex platform using one or more filter crit
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -218,7 +218,7 @@ Creates an asset group, either from a fixed list of specific assets or from asse
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -238,7 +238,7 @@ Deletes an asset group. This does not delete the assets themselves, only the gro
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -254,7 +254,7 @@ Updates an existing asset group's name, description, or membership filter.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 
@@ -274,7 +274,7 @@ Gets the schema of the asset inventory.
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 There are no input arguments for this command.
 
@@ -298,7 +298,7 @@ Gets the possible values of a specified field in the asset schema for fields of 
 
 **Required licenses**
 
-[shared B0068]
+[shared B0064]
 
 **Arguments**
 

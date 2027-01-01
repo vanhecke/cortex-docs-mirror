@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041]
+[shared B0037]
 
 Integrate with Oracle Cloud Infrastructure to fetch audit log events for security audits, tracking usage and changes to resources, and helping ensure compliance. Integrate with Oracle Identity Access Management to run CRUD (create, read, update, and delete) operations for employee lifecycle processes.
 

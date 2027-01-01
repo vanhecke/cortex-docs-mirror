@@ -16,4 +16,4 @@ Remove shares from the root folder to improve organizational security and manage
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

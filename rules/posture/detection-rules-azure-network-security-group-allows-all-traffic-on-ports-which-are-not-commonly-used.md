@@ -19,4 +19,4 @@ Azure Network Security Groups (NSGs) permitting inbound traffic on uncommon port
 
 ## Remediation
 
-[shared B0256]
+[shared B0252]

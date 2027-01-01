@@ -16,4 +16,4 @@ Enable 'Local Machine Zone Lockdown Security' to enforce strict security setting
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

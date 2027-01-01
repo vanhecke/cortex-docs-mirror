@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 VigilanteATI provides advanced threat intelligence. InfoArmor’s VigilanteATI platform and cyber threat services extend your IT security team.
 

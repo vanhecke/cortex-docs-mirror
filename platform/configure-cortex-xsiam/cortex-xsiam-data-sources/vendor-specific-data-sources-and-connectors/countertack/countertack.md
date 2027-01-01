@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 CounterTack is a predictive endpoint protection platform that empowers endpoint security teams to assure endpoint protection by identifying cyber threats.
 

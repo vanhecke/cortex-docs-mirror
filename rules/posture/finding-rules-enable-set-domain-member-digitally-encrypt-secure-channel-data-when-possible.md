@@ -16,4 +16,4 @@ Enable Domain member: Digitally encrypt secure channel data (when possible) to e
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

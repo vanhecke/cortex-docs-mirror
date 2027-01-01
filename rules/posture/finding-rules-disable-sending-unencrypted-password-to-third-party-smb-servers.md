@@ -16,4 +16,4 @@ Disable sending unencrypted passwords to third-party SMB servers to protect agai
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

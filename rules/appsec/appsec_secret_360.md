@@ -12,4 +12,4 @@ The Elliptic Curve Private Key is a standard format cryptographic secret. Exposu
 
 ## How to Fix
 
-[shared B0254]
+[shared B0250]

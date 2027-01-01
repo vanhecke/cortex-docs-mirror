@@ -15,7 +15,7 @@ A user attempted to connect from an unusual country that no one from this organi
 
 ## Attacker's goals
 
-[shared B0249]
+[shared B0245]
 
 ## Investigative actions
 

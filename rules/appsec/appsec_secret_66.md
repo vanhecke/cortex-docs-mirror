@@ -12,4 +12,4 @@ The Splunk User Credentials grant access to monitoring and logging data. Exposur
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

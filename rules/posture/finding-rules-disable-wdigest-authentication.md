@@ -16,4 +16,4 @@ Disable 'WDigest Authentication' to prevent the storage of credentials in a way 
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

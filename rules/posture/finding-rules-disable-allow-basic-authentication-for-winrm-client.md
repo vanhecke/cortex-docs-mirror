@@ -16,4 +16,4 @@ Disable 'Allow Basic authentication' for WinRM Client to prevent the use of basi
 
 ## Remediation
 
-[shared B0261]
+[shared B0257]

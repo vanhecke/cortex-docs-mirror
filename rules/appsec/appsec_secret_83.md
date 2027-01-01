@@ -12,4 +12,4 @@ The PayPal Token ID grants access to the PayPal API. Exposure is a Critical Risk
 
 ## How to Fix
 
-[shared B0251]
+[shared B0247]

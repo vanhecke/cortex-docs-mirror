@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 Use the AttackIQ integration to simulate a platform that provides validations for security controls, responses, and remediation exercises. Retrieve testing scenarios, execute penetration assessments, and retrieve detailed assessment results.
 

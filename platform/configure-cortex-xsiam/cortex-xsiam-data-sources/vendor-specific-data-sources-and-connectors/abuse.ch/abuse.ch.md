@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 abuse.ch is a set of community threat intelligence projects. Fetch and enrich indicators of compromise from URLhaus (malicious URLs used for malware distribution), Feodo Tracker (botnet C\&C IP blocklists), MalwareBazaar (malware samples and file-hash intel), ThreatFox (IOCs associated with malware), and the SSL Blacklist (malicious SSL certificates and associated IP addresses).
 

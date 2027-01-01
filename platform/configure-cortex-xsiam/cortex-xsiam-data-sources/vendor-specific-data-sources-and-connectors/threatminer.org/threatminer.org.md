@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0026]
+[shared B0037 B0026]
 
 ThreatMiner is a threat intelligence portal for data mining threat intelligence, enriching indicators such as domains, IP addresses, and file hashes with related intelligence.
 

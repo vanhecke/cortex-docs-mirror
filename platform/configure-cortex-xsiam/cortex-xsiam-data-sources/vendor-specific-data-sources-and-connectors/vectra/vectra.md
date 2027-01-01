@@ -7,7 +7,7 @@ src: cortex-xsiam/configure-cortex-xsiam/cortex-xsiam-data-sources/vendor-specif
 **Warning:**
 **Important**
 
-[shared B0041 B0043]
+[shared B0037 B0039]
 
 Vectra is the leading AI-driven threat detection and response platform for the enterprise. It detects advanced attacker behaviors across hybrid and multi-cloud environments, giving security teams high-fidelity signal and rich context to prioritize, investigate, and respond to threats in real time. Learn more at [Vectra Website](https://www.vectra.ai/).
 
