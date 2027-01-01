@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-31",
+  "source": "analytics",
+  "sha": "5ebb2b6808fe1179b6617edb58ad49208e1d8c73",
+  "headline": "No detector changed; the year closes on a fourth quiet day",
+  "summary_md": "- **No detector changed.** The export touched no file under `analytics/` — nothing added, withdrawn, renamed or edited.\n- The run marker holds at **1,435 detectors**, unchanged since the 27 December batch.\n- Fourth quiet day in a row, and the last of 2026; **27 December** is still the last day any rule moved.\n- The marker advanced **30 → 31 December**, a twenty-third consecutive export since the 4–8 December gap.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
