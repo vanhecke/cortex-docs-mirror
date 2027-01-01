@@ -1,16 +1,24 @@
 ---
 description: >-
-  Review the Google Cloud Platform (GCP) outpost permissions that Cortex XSIAM
-  requests for the roles/cloudkms.cryptoKeyEncrypterDecrypter role in the DSPM
-  module.
+  Review the Google Cloud role that Cortex XSIAM uses to encrypt and decrypt
+  data for DSPM scans in an outpost.
 tags:
   - cortex-xsiam
 ---
 
-# roles/cloudkms.cryptoKeyEncrypterDecrypter
+# Cloud KMS CryptoKey Encrypter/Decrypter (roles/cloudkms.cryptoKeyEncrypterDecrypter)
 
-The following GCP permissions are granted by the `roles/cloudkms.cryptoKeyEncrypterDecrypter` role.
+Google Cloud predefined role that lets Cortex XSIAM encrypt and decrypt data with the Cloud KMS keys in the outpost project.
 
-| Permission                                   | Description                                                                                                                                                                                                   |
+|                  |                                                        |
+| ---------------- | ------------------------------------------------------ |
+| Created          | For every outpost.                                     |
+| Assigned to      | The Cortex XSIAM service account (`cortex-engine`).    |
+| Assignment scope | Outpost project only.                                  |
+| Used by          | Cortex XSIAM, to handle encrypted data for DSPM scans. |
+
+**`roles/cloudkms.cryptoKeyEncrypterDecrypter` permissions:**
+
+| Permission                                   | Purpose                                                                                                                                                                                                       |
 | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `roles/cloudkms.cryptoKeyEncrypterDecrypter` | Encrypt and decrypt data using Cloud KMS keys. This is essential for the DSPM scanner VM to handle encrypted data securely during scanning operations and to ensure communication artifacts remain protected. |

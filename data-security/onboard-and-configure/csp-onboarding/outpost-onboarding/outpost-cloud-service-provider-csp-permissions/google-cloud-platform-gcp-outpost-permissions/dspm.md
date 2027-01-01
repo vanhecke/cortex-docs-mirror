@@ -1,23 +1,27 @@
 ---
 description: >-
-  Review the Google Cloud Platform (GCP) outpost permissions that Cortex Data
-  Security requests for the DSPM module, organized by role.
+  Review the Google Cloud permissions that Cortex Data Security uses for DSPM
+  scans in an outpost, organized by role.
 tags:
   - cortex-data-security
 ---
 
-# DSPM permissions
+# Data Security Posture Management (DSPM) permissions
 
-The following IAM roles are required for the **DSPM** module.
+DSPM permissions let the outpost scan your data stores for sensitive data. Cortex Data Security creates temporary copies of the data in the outpost project, scans them there, and deletes them after the scan.
 
-* [dspmBigQuery](dspm/dspmbigquery)
-* [dspmCloudKMS](dspm/dspmcloudkms)
-* [dspmCloudSql](dspm/dspmcloudsql)
-* [dspmSecretManager](dspm/dspmsecretmanager)
-* [Monitored project (customer-granted)](dspm/monitored-project-customer-granted)
-* [roles/bigtable.reader](dspm/roles-bigtable-reader)
-* [roles/cloudkms.cryptoKeyEncrypterDecrypter](dspm/roles-cloudkms-cryptokeyencrypterdecrypter)
-* [roles/cloudkms.viewer](dspm/roles-cloudkms-viewer)
-* [roles/cloudsql.client](dspm/roles-cloudsql-client)
-* [roles/secretmanager.secretAccessor](dspm/roles-secretmanager-secretaccessor)
-* [roles/servicenetworking.serviceAgent](dspm/roles-servicenetworking-serviceagent)
+The following table lists the roles that DSPM uses:
+
+| Role or policy                                                                                                                          | Description                                                                                                                                                                                   | Created                                                                                         |
+| --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| [DSPM BigQuery role (dspmBigQuery\_{suffix})](dspm/dspmbigquery)                                                                        | Lets Cortex Data Security run BigQuery jobs that export data for scans. The jobs run in the outpost project.                                                                                  | For every outpost                                                                               |
+| [DSPM Cloud KMS role (dspmCloudKMS\_{suffix})](dspm/dspmcloudkms)                                                                       | Lets Cortex Data Security create and manage the encryption keys for scans. Covers only the outpost project.                                                                                   | For every outpost                                                                               |
+| [DSPM Cloud SQL role (dspmCloudSql\_{suffix})](dspm/dspmcloudsql)                                                                       | Lets Cortex Data Security create, manage, and delete the temporary Cloud SQL instances for scans. Covers only the outpost project.                                                            | For every outpost                                                                               |
+| [Secret management role (dspmSecretManager\_{suffix})](dspm/dspmsecretmanager)                                                          | Lets Cortex Data Security create, update, and delete the secrets that store credentials for scans. Covers only the outpost project, and doesn't include permission to read the secret values. | For every outpost                                                                               |
+| [Monitored project (customer-granted)](dspm/monitored-project-customer-granted)                                                         | Permissions that apply in the project that you monitor, not in the outpost project.                                                                                                           | By you, in the project that you monitor. The outpost template doesn't create these permissions. |
+| [Bigtable Reader (roles/bigtable.reader)](dspm/roles-bigtable-reader)                                                                   | Lets the DSPM scanner read Bigtable data in the outpost project. Read-only.                                                                                                                   | For every outpost                                                                               |
+| [Cloud KMS CryptoKey Encrypter/Decrypter (roles/cloudkms.cryptoKeyEncrypterDecrypter)](dspm/roles-cloudkms-cryptokeyencrypterdecrypter) | Lets Cortex Data Security encrypt and decrypt data for scans with Cloud KMS keys. Covers only the outpost project.                                                                            | For every outpost                                                                               |
+| [Cloud KMS Viewer (roles/cloudkms.viewer)](dspm/roles-cloudkms-viewer)                                                                  | Lets Cortex Data Security read information about the Cloud KMS keys and key rings in the outpost project. Read-only.                                                                          | For every outpost                                                                               |
+| [Cloud SQL Client (roles/cloudsql.client)](dspm/roles-cloudsql-client)                                                                  | Lets the DSPM scanner connect to Cloud SQL instances. Covers only the outpost project.                                                                                                        | For every outpost                                                                               |
+| [Secret Manager Secret Accessor (roles/secretmanager.secretAccessor)](dspm/roles-secretmanager-secretaccessor)                          | Lets the DSPM scanner read the credentials for scans. Covers only the outpost project.                                                                                                        | For every outpost                                                                               |
+| [Service Networking Service Agent (roles/servicenetworking.serviceAgent)](dspm/roles-servicenetworking-serviceagent)                    | Lets Google Cloud set up private connections to Cloud SQL. Covers only the outpost project.                                                                                                   | For every outpost                                                                               |

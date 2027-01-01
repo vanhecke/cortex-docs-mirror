@@ -20,6 +20,10 @@ Model availability, processing routes, and configuration options in Cortex XDR d
 | All Other Regions       | All other tenant locations                                                                                                            | AI Hub (routes to US or EU). Requires opt-in. | Not available                                                                                                                                                                                                                                                                                                                              |
 
 {% hint style="info" %}
+**NOTE:** Support for local models for South Korea (KR) and France (FR) ends February 27, 2027.
+{% endhint %}
+
+{% hint style="info" %}
 **NOTE:** The option to access agentic capabilities through the AI Hub requires data that is strictly necessary to execute active prompts (for example, prompt text, attached document contents, and generated LLM responses) to be routed cross-region to the selected EU or US region.
 {% endhint %}
 

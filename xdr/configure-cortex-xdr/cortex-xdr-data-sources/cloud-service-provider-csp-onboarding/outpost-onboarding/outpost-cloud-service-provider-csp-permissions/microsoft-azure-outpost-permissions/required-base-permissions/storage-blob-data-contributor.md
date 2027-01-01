@@ -1,16 +1,24 @@
 ---
 description: >-
-  Review the Microsoft Azure outpost permissions that Cortex XDR requests for
-  the Storage Blob Data Contributor role in the Required base permissions
-  module.
+  Review the Microsoft Azure role that lets Cortex XDR exchange scan data with
+  the outpost scanners through blob storage.
 tags:
   - cortex-xdr
 ---
 
-# Storage Blob Data Contributor
+# Storage Blob Data Contributor (Built-in role)
 
-The following Azure permissions are granted by the **Storage Blob Data Contributor** role.
+Microsoft built-in role that lets Cortex XDR exchange scan data with the scanners through the outpost's communication containers. The scanner VMs don't connect to Cortex XDR directly.
 
-| Permission                                   | Assigned To (Component)                                                                          | Applies To (Scope) | Principal (Identity)        | Description                                                                                                                            |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------------ | --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| **Storage Blob Data Contributor** (built-in) | `cortex-<resources_sufix>` (Resource Group) \[Condition: container `*bc-sc*` input/output paths] | Resource group     | Outpost app registration SP | Built-in role granting read/write access to communication blob storage (input/output containers). Conditioned to `*bc-sc*` containers. |
+|                  |                                                                                                      |
+| ---------------- | ---------------------------------------------------------------------------------------------------- |
+| Created          | For every outpost.                                                                                   |
+| Assigned to      | The service principal of the outpost app registration.                                               |
+| Assignment scope | Outpost resource group only. The role can read and write blobs only in the communication containers. |
+| Used by          | Cortex XDR, to send scan input and collect scan results.                                             |
+
+**Storage Blob Data Contributor permissions:**
+
+| Permission                                   | Purpose                                                                                                                                |
+| -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| **Storage Blob Data Contributor** (built-in) | Built-in role granting read/write access to communication blob storage (input/output containers). Conditioned to `*bc-sc*` containers. |

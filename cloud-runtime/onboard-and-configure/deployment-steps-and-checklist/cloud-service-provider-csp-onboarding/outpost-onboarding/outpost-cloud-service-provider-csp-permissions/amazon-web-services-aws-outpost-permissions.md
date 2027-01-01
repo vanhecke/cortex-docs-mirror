@@ -1,7 +1,7 @@
 ---
 description: >-
-  List of Amazon Web Services (AWS) permissions for use during Cortex Cloud
-  outpost onboarding to enable continuous monitoring in your cloud environment.
+  Review the Amazon Web Services (AWS) permissions that a Cortex Cloud outpost
+  needs, organized by module and policy.
 tags:
   - cortex-cloud-runtime
   - cortex-cloud
@@ -9,12 +9,23 @@ tags:
 
 # Amazon Web Services (AWS) outpost permissions
 
-When onboarding Amazon Web Services (AWS) outposts, Cortex Cloud creates an authentication template that requests the permissions needed for monitoring your cloud environment. Depending on which security capabilities you select in the onboarding wizard, different permissions are requested.
+When you create an AWS outpost, the onboarding wizard generates a CloudFormation or Terraform template. When you deploy it, the template creates the IAM roles and policies that the outpost needs. You don't need to create or attach the permissions yourself. Review them to confirm that they meet your organization's security requirements.
 
-The permissions are organized by security module. Each module page lists its policies, and each policy page lists the CSP permissions being requested as well as the purpose (and where relevant, the scope).
+## AWS outpost permissions by module
 
-See the policies and permissions for each module:
+Each module page lists its policies, and each policy page lists its permissions, their purpose, and their scope. The following table lists the modules:
 
-* [Required base permissions](amazon-web-services-aws-outpost-permissions/required-base-permissions)
-* [ADS permissions](amazon-web-services-aws-outpost-permissions/ads)
-* [DSPM permissions](amazon-web-services-aws-outpost-permissions/dspm)
+| Module                                                                                             | Description                                                                                          |
+| -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| [Required base permissions](amazon-web-services-aws-outpost-permissions/required-base-permissions) | Create, network, and delete the temporary scanner and proxy VMs, and exchange scan data with them.   |
+| [Agentless Disk Scanning (ADS)](amazon-web-services-aws-outpost-permissions/ads)                   | Create, attach, and delete the temporary volumes that ADS scans.                                     |
+| [Data Security Posture Management (DSPM)](amazon-web-services-aws-outpost-permissions/dspm)        | Manage the temporary volumes, Amazon Redshift resources, and identity tokens that a DSPM scan needs. |
+
+## How AWS outpost permissions are assigned
+
+Take the following into consideration when you review the permissions:
+
+* Every outpost gets the permissions for all modules, whichever security capabilities you select. Only the **Outpost networking** option and proxy authentication change the permissions.
+* A policy can appear in more than one module. Each module page lists only the permissions that the module uses.
+* The policies cover resources in the outpost account. The exceptions are the permissions to assume roles and use encryption keys in the AWS accounts that you monitor.
+* Most permissions that change or delete resources apply only to resources that have the `managed_by: paloaltonetworks` tag.

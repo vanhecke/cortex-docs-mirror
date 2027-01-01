@@ -1,17 +1,25 @@
 ---
 description: >-
-  Review the Amazon Web Services (AWS) outpost permissions that Cortex Cloud
-  requests for the artifact-bucket-list-access policy in the Required base
-  permissions module.
+  Review the AWS policy that lets Cortex Cloud and the DSPM scanner list the
+  objects in the artifact buckets of an outpost.
 tags:
   - cortex-cloud-runtime
   - cortex-cloud
 ---
 
-# artifact-bucket-list-access
+# Artifact bucket list policy (artifact-bucket-list-access)
 
-The following AWS permissions are granted by the `artifact-bucket-list-access` policy.
+Customer-managed policy that lets Cortex Cloud and the DSPM scanner list the objects in the outpost's artifact buckets. DSPM scans use the artifact buckets to store temporary data.
 
-| Permission      | Scope                                                                                                                                                                               | Used By IAM Roles                                                                                       | Description                                                                                                                                                                                          |
-| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `s3:ListBucket` | Users can view: The list of contents for the specific `${cf_template_bucket}` and the contents of any S3 bucket they own that has a name starting with the prefix `${bucket_name}-` | `gcp_saas_role`, `dspm_scanner`, `proxy_vm`, `ads_scanner`, `registry_scanner`, `scanner_of_serverless` | List bucket contents. This permission allows Cortex to view the objects within specific S3 buckets. It is necessary to identify available input files, logs, or templates that need to be processed. |
+|                  |                                                                                                                                                                                      |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Created          | For every outpost.                                                                                                                                                                   |
+| Attached to      | The main outpost role and the DSPM scanner role: `gcp_saas_role` and `dspm_scanner` (Terraform), or `{name-prefix}-gcp-saas-role` and `{name-prefix}-dspm-scanner` (CloudFormation). |
+| Assignment scope | Outpost account only.                                                                                                                                                                |
+| Used by          | Cortex Cloud and the DSPM scanner VMs, to find DSPM scan data.                                                                                                                       |
+
+**`artifact-bucket-list-access` permissions:**
+
+| Permission      | Purpose                                                                                                                                                                                              | Scope            |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
+| `s3:ListBucket` | List bucket contents. This permission allows Cortex to view the objects within specific S3 buckets. It is necessary to identify available input files, logs, or templates that need to be processed. | Artifact buckets |

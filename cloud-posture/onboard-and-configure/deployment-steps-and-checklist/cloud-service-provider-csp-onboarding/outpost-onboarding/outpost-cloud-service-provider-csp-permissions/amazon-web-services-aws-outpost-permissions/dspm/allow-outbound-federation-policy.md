@@ -1,16 +1,25 @@
 ---
 description: >-
-  Review the Amazon Web Services (AWS) outpost permissions that Cortex Cloud
-  requests for the allow_outbound_federation_policy policy in the DSPM module.
+  Review the AWS policy that lets the Cortex Cloud DSPM scanner request identity
+  tokens.
 tags:
   - cortex-cloud-posture
   - cortex-cloud
 ---
 
-# allow\_outbound\_federation\_policy
+# Outbound identity federation policy (allow\_outbound\_federation\_policy)
 
-The following AWS permissions are granted by the `allow_outbound_federation_policy` policy.
+Customer-managed policy that lets the DSPM scanner request short-lived identity tokens from AWS. The scanner exchanges a token for access to a database service, so that no long-lived credentials are needed.
 
-| Permission                | Scope                                                                      | Used By IAM Roles | Description                                                                                         |
-| ------------------------- | -------------------------------------------------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------- |
-| `sts:GetWebIdentityToken` | Resource belongs to Web Outbound Identity enbled in outpost for DBaaS DSPM | `dspm_scanner`    | Retrieve web outbound identity token for token exchange in DBaaS like Databricks and MongoDB Atlas. |
+|                  |                                                                                                     |
+| ---------------- | --------------------------------------------------------------------------------------------------- |
+| Created          | For every outpost.                                                                                  |
+| Attached to      | The DSPM scanner role: `dspm_scanner` (Terraform) or `{name-prefix}-dspm-scanner` (CloudFormation). |
+| Assignment scope | Outpost account.                                                                                    |
+| Used by          | The DSPM scanner VMs, to authenticate to the database services that they scan.                      |
+
+**`allow_outbound_federation_policy` permissions:**
+
+| Permission                | Purpose                                                                                             | Scope                                                                           |
+| ------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| `sts:GetWebIdentityToken` | Retrieve web outbound identity token for token exchange in DBaaS like Databricks and MongoDB Atlas. | Tokens for audiences that match `*.dspm.cortex.local`, valid for up to one hour |

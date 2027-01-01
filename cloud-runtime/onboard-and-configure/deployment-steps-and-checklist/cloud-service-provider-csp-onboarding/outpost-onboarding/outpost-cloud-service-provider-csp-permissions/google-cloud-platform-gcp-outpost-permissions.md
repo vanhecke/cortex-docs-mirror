@@ -1,7 +1,7 @@
 ---
 description: >-
-  List of Google Cloud Platform (GCP) permissions for use during Cortex Cloud
-  onboarding outposts to enable continuous monitoring in your cloud environment.
+  Review the Google Cloud Platform (GCP) permissions that a Cortex Cloud outpost
+  needs, organized by module and role.
 tags:
   - cortex-cloud-runtime
   - cortex-cloud
@@ -9,12 +9,22 @@ tags:
 
 # Google Cloud Platform (GCP) outpost permissions
 
-When onboarding Google Cloud Platform (GCP), Cortex Cloud creates an authentication template that requests the permissions needed for monitoring your cloud outpost environment. Depending on which security capabilities you select in the onboarding wizard, different permissions are requested.
+When you create a GCP outpost, the onboarding wizard generates a Terraform template. When you deploy it, the template creates the service accounts, custom roles, and role assignments that the outpost needs. You don't need to create or assign the permissions yourself. Review them to confirm that they meet your organization's security requirements.
 
-The permissions are organized by security module. Each module page lists its roles, and each role page lists the CSP permissions being requested as well as the purpose (and where relevant, the scope).
+## GCP outpost permissions by module
 
-See the roles and permissions for each module:
+Each module page lists its roles, and each role page lists its permissions and their purpose. The following table lists the modules:
 
-* [Required base permissions](google-cloud-platform-gcp-outpost-permissions/required-base-permissions)
-* [DSPM permissions](google-cloud-platform-gcp-outpost-permissions/dspm)
-* [Registry permissions](google-cloud-platform-gcp-outpost-permissions/registry)
+| Module                                                                                               | Description                                                                              |
+| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| [Required base permissions](google-cloud-platform-gcp-outpost-permissions/required-base-permissions) | Create and delete the temporary scanner and proxy VMs, and exchange scan data with them. |
+| [Data Security Posture Management (DSPM)](google-cloud-platform-gcp-outpost-permissions/dspm)        | Manage the temporary databases, encryption keys, and credentials that a DSPM scan needs. |
+| [Registry](google-cloud-platform-gcp-outpost-permissions/registry)                                   | Manage and read registry credentials for container image scans.                          |
+
+## How GCP outpost permissions are assigned
+
+Take the following into consideration when you review the permissions:
+
+* Every outpost gets the permissions for all modules, whichever security capabilities you select. Only the **Outpost networking** option and proxy authentication change the permissions.
+* A role can appear in more than one module. Each module page lists only the permissions that the module uses.
+* The role assignments cover only the outpost project, or a single resource in it, such as a bucket or a service account. The exception is the permissions for the projects that you monitor.

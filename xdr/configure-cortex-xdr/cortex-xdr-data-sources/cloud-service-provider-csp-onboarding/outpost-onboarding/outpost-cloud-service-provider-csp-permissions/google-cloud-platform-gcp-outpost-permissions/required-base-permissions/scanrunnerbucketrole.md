@@ -1,17 +1,29 @@
 ---
 description: >-
-  Review the Google Cloud Platform (GCP) outpost permissions that Cortex XDR
-  requests for the scanRunnerBucketRole role in the Required base permissions
-  module.
+  Review the Google Cloud permissions that Cortex XDR and the outpost scanners
+  use to exchange scan data through a storage bucket.
 tags:
   - cortex-xdr
 ---
 
-# scanRunnerBucketRole
+# Scan runner bucket role (scanRunnerBucketRole\_{suffix})
 
-The following GCP permissions are granted by the `scanRunnerBucketRole` role.
+Custom IAM role that lets Cortex XDR and the scanner VMs exchange scan data through the outpost's communication bucket. The scanner VMs don't connect to Cortex XDR directly. They write their results to the bucket, and Cortex XDR collects the results from it.
 
-| Permission               | Description                                                                                                                                                   |
+|                  |                                                                                                                                                                                                                       |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Created          | For every outpost.                                                                                                                                                                                                    |
+| Assigned to      | The Cortex XDR service account (`cortex-engine`), the scanner service accounts (`scan-runner`, `dspm-scan-runner`, `registry-scan-runner`, and `scanner-of-runner`), and the proxy service account (`outpost-proxy`). |
+| Assignment scope | The outpost's communication bucket only. The proxy service account can access only objects under `output/logs/`.                                                                                                      |
+| Used by          | Cortex XDR and the scanner VMs, to exchange scan data. The proxy VM, to write its logs.                                                                                                                               |
+
+{% hint style="info" %}
+**Note:** If **Outpost networking** is set to **Egress routing off**, the outpost has no proxy VM, so the template doesn't create the `outpost-proxy` service account.
+{% endhint %}
+
+**`scanRunnerBucketRole_{suffix}` permissions:**
+
+| Permission               | Purpose                                                                                                                                                       |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `storage.objects.create` | Create or upload objects. This allows the scanner to write scan results, logs, or other artifacts to the designated communication or customer-data buckets.   |
 | `storage.objects.delete` | Delete objects. This is used to remove temporary files, logs, or scan results from the artifact bucket once they have been processed or are no longer needed. |

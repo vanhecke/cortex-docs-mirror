@@ -1,16 +1,25 @@
 ---
 description: >-
-  Review the Google Cloud Platform (GCP) outpost permissions that Cortex Cloud
-  requests for the roles/cloudsql.client role in the DSPM module.
+  Review the Google Cloud role that the Cortex Cloud DSPM scanner uses to
+  connect to Cloud SQL in an outpost.
 tags:
   - cortex-cloud-runtime
   - cortex-cloud
 ---
 
-# roles/cloudsql.client
+# Cloud SQL Client (roles/cloudsql.client)
 
-The following GCP permissions are granted by the `roles/cloudsql.client` role.
+Google Cloud predefined role that lets the DSPM scanner connect to the Cloud SQL instances in the outpost project.
 
-| Permission              | Description                                                                                                                                                                                           |
+|                  |                                                                   |
+| ---------------- | ----------------------------------------------------------------- |
+| Created          | For every outpost.                                                |
+| Assigned to      | The DSPM scanner service account (`dspm-scan-runner`).            |
+| Assignment scope | Outpost project only.                                             |
+| Used by          | The DSPM scanner VMs, to connect to the databases that they scan. |
+
+**`roles/cloudsql.client` permissions:**
+
+| Permission              | Purpose                                                                                                                                                                                               |
 | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `roles/cloudsql.client` | Connect to and execute data operations on Cloud SQL databases. This allows the scanner to authenticate and interact with Cloud SQL instances to perform security assessments and data classification. |

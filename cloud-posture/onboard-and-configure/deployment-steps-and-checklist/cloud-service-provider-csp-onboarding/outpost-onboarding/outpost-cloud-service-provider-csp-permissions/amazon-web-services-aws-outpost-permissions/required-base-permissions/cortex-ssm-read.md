@@ -1,17 +1,25 @@
 ---
 description: >-
-  Review the Amazon Web Services (AWS) outpost permissions that Cortex Cloud
-  requests for the cortex-ssm-read policy in the Required base permissions
-  module.
+  Review the AWS policy that lets the Cortex Cloud outpost scanners read
+  parameters.
 tags:
   - cortex-cloud-posture
   - cortex-cloud
 ---
 
-# cortex-ssm-read
+# Parameter Store read policy (cortex-ssm-read)
 
-The following AWS permissions are granted by the `cortex-ssm-read` policy.
+Customer-managed policy that lets the scanners read the outpost's parameters in AWS Systems Manager Parameter Store. It covers only parameters that belong to the outpost.
 
-| Permission         | Scope                                                                                                                                         | Used By IAM Roles                                 | Description                                                                                                                                                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ssm:GetParameter` | SSM parameter named `cortex-outposts-...`, but only if that specific parameter resource is already tagged with `managed_by: paloaltonetworks` | `ads_scanner`, `dspm_scanner`, `registry_scanner` | Retrieve an SSM parameter. This permission allows Cortex to fetch stored secrets, such as credentials for unmanaged container registries or database connections, enabling the scanner to authenticate and access those resources securely. |
+|                  |                                                                                                                                                                                                                                    |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Created          | For every outpost.                                                                                                                                                                                                                 |
+| Attached to      | The ADS, DSPM, and registry scanner roles: `ads-scanner`, `dspm_scanner`, and `registry_scanner` (Terraform), or `{name-prefix}-ads-scanner`, `{name-prefix}-dspm-scanner`, and `{name-prefix}-registry-scanner` (CloudFormation). |
+| Assignment scope | Outpost account only.                                                                                                                                                                                                              |
+| Used by          | The ADS, DSPM, and registry scanner VMs, to read the parameters that a scan needs.                                                                                                                                                 |
+
+**`cortex-ssm-read` permissions:**
+
+| Permission         | Purpose                                                                                                                                                                                                                                     | Scope                                                                                                                            |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `ssm:GetParameter` | Retrieve an SSM parameter. This permission allows Cortex to fetch stored secrets, such as credentials for unmanaged container registries or database connections, enabling the scanner to authenticate and access those resources securely. | Parameters in the outpost account whose names start with `cortex-outposts-` and that have the `managed_by: paloaltonetworks` tag |

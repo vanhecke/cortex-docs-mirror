@@ -1,17 +1,26 @@
 ---
 description: >-
-  Review the Google Cloud Platform (GCP) outpost permissions that Cortex Cloud
-  requests for the dspmSecretManager role in the DSPM module.
+  Review the Google Cloud permissions that Cortex Cloud uses to manage the
+  credentials for DSPM scans in an outpost.
 tags:
   - cortex-cloud-posture
   - cortex-cloud
 ---
 
-# dspmSecretManager
+# Secret management role (dspmSecretManager\_{suffix})
 
-The following GCP permissions are granted by the `dspmSecretManager` role.
+Custom IAM role that lets Cortex Cloud manage the secrets that store credentials for scan targets. The role doesn't include permission to read the secret values.
 
-| Permission                     | Description                                                                                                                                                                      |
+|                  |                                                         |
+| ---------------- | ------------------------------------------------------- |
+| Created          | For every outpost.                                      |
+| Assigned to      | The Cortex Cloud service account (`cortex-engine`).     |
+| Assignment scope | Outpost project only.                                   |
+| Used by          | Cortex Cloud, to manage the credentials for DSPM scans. |
+
+**`dspmSecretManager_{suffix}` permissions:**
+
+| Permission                     | Purpose                                                                                                                                                                          |
 | ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `secretmanager.secrets.create` | Create a new secret. This is used to securely store credentials or configuration data required by the scanner, such as temporary database passwords, to connect to scan targets. |
 | `secretmanager.secrets.delete` | Delete a secret. This allows the system to clean up and remove secrets once they are no longer needed, preventing sensitive data from persisting in the environment.             |

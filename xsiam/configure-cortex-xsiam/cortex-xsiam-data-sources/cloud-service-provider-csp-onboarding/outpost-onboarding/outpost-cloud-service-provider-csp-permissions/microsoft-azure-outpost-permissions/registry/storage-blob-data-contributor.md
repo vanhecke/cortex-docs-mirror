@@ -1,15 +1,24 @@
 ---
 description: >-
-  Review the Microsoft Azure outpost permissions that Cortex XSIAM requests for
-  the Storage Blob Data Contributor role in the Registry module.
+  Review the Microsoft Azure role that lets the Cortex XSIAM registry scanner
+  store scan results in an outpost.
 tags:
   - cortex-xsiam
 ---
 
-# Storage Blob Data Contributor
+# Storage Blob Data Contributor (Built-in role)
 
-The following Azure permissions are granted by the **Storage Blob Data Contributor** role.
+Microsoft built-in role that lets the registry scanner read scan input from, and write results to, the outpost's communication containers.
 
-| Permission                                   | Assigned To (Component)                                                                          | Applies To (Scope) | Principal (Identity)                              | Description                                                                                                                                                 |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------------ | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Storage Blob Data Contributor** (built-in) | `cortex-<resources_sufix>` (Resource Group) \[Condition: container `*bc-sc*` input/output paths] | Resource group     | registry (`registry-outpost-id`) managed identity | Built-in role granting the registry scanner read/write access to communication blob storage (input/output containers). Conditioned to `*bc-sc*` containers. |
+|                  |                                                                                                      |
+| ---------------- | ---------------------------------------------------------------------------------------------------- |
+| Created          | For every outpost.                                                                                   |
+| Assigned to      | The registry scanner managed identity (`registry-{suffix}`).                                         |
+| Assignment scope | Outpost resource group only. The role can read and write blobs only in the communication containers. |
+| Used by          | The registry scanner VMs, to read scan input and store scan results.                                 |
+
+**Storage Blob Data Contributor permissions:**
+
+| Permission                                   | Purpose                                                                                                                                                     |
+| -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Storage Blob Data Contributor** (built-in) | Built-in role granting the registry scanner read/write access to communication blob storage (input/output containers). Conditioned to `*bc-sc*` containers. |

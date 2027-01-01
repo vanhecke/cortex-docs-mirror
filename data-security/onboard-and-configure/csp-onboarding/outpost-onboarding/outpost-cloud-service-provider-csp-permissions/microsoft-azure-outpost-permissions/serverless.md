@@ -1,13 +1,17 @@
 ---
 description: >-
-  Review the Microsoft Azure outpost permissions that Cortex Data Security
-  requests for the Serverless module, organized by role.
+  Review the Microsoft Azure permissions that Cortex Data Security uses for
+  serverless scans in an outpost, organized by role.
 tags:
   - cortex-data-security
 ---
 
 # Serverless permissions
 
-The following Azure roles are required for the **Serverless** module.
+Serverless permissions let the outpost scan your serverless functions. The scanner stores the scan results in the outpost, and Cortex Data Security collects them from there.
 
-* [Storage Blob Data Contributor](serverless/storage-blob-data-contributor)
+The following table lists the roles that serverless scanning uses:
+
+| Role or policy                                                                            | Description                                                                                                                                  | Created           |
+| ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| [Storage Blob Data Contributor (Built-in role)](serverless/storage-blob-data-contributor) | Lets the serverless scanner read scan input and write scan results. Can read and write blobs only in the outpost's communication containers. | For every outpost |

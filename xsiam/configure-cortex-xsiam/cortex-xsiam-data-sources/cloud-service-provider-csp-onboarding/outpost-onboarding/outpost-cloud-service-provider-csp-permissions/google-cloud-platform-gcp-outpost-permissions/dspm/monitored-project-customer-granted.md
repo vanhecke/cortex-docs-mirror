@@ -1,16 +1,24 @@
 ---
 description: >-
-  Review the Google Cloud Platform (GCP) outpost permissions that Cortex XSIAM
-  requests for the Monitored project (customer-granted) role in the DSPM module.
+  Review the Google Cloud permissions that Cortex XSIAM uses in monitored
+  projects for DSPM outpost scans.
 tags:
   - cortex-xsiam
 ---
 
 # Monitored project (customer-granted)
 
-The following GCP permissions are granted by the **Monitored project (customer-granted)** role.
+These permissions apply in the Google Cloud project that you monitor, not in the outpost project. Cortex XSIAM uses them at runtime for DSPM scans.
 
-| Permission                            | Description                                                                                                                                                                                                                                                                                                                                  |
+|                  |                                                                                                 |
+| ---------------- | ----------------------------------------------------------------------------------------------- |
+| Created          | By you, in the project that you monitor. The outpost template doesn't create these permissions. |
+| Assignment scope | The project that you monitor.                                                                   |
+| Used by          | Cortex XSIAM and the scanner VMs, for DSPM scans.                                               |
+
+**Monitored project permissions:**
+
+| Permission                            | Purpose                                                                                                                                                                                                                                                                                                                                      |
 | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `cloudsql.instances.connect`          | Connect to a Cloud SQL instance. This permission allows the scanner to establish a connection to the database instance to perform data scanning and classification. This runtime permission is needed at the monitored project level, not at the outpost project.                                                                            |
 | `cloudsql.instances.createTagBinding` | Apply tags to a Cloud SQL instance. This is used to tag temporary instances created for scanning, facilitating resource tracking, cost allocation, and automated cleanup. This runtime permission is needed at the monitored project level, not at the outpost project.                                                                      |

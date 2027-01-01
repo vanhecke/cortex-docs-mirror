@@ -1,16 +1,25 @@
 ---
 description: >-
-  Review the Google Cloud Platform (GCP) outpost permissions that Cortex XDR
-  requests for the dspmCloudSql role in the DSPM module.
+  Review the Google Cloud permissions that Cortex XDR uses to scan Cloud SQL
+  data in an outpost.
 tags:
   - cortex-xdr
 ---
 
-# dspmCloudSql
+# DSPM Cloud SQL role (dspmCloudSql\_{suffix})
 
-The following GCP permissions are granted by the `dspmCloudSql` role.
+Custom IAM role that lets Cortex XDR restore Cloud SQL backups to temporary instances in the outpost project. DSPM scans the temporary instance instead of your live database.
 
-| Permission                         | Description                                                                                                                                                                                             |
+|                  |                                                                         |
+| ---------------- | ----------------------------------------------------------------------- |
+| Created          | For every outpost.                                                      |
+| Assigned to      | The Cortex XDR service account (`cortex-engine`).                       |
+| Assignment scope | Outpost project only.                                                   |
+| Used by          | Cortex XDR, to manage the temporary Cloud SQL instances for DSPM scans. |
+
+**`dspmCloudSql_{suffix}` permissions:**
+
+| Permission                         | Purpose                                                                                                                                                                                                 |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `cloudsql.databases.create`        | Create databases. This is performed as part of an instance restore operation. It allows the creation of a temporary database copy for safe scanning without impacting the live production database.     |
 | `cloudsql.databases.delete`        | Delete databases. This is used to clean up temporary databases created for scanning once the analysis is complete, ensuring no residual data remains in the environment.                                |

@@ -1,27 +1,30 @@
 ---
 description: >-
-  Review the Amazon Web Services (AWS) outpost permissions that Cortex Data
-  Security requests for the Required base permissions module, organized by
-  policy.
+  Review the AWS base permissions that every Cortex Data Security outpost needs,
+  organized by policy.
 tags:
   - cortex-data-security
 ---
 
 # Required base permissions
 
-The following IAM policies are required for the **Required base permissions** module.
+Required base permissions let Cortex Data Security run the outpost. Cortex Data Security creates temporary scanner VMs, exchanges scan data with them through Amazon S3 buckets, and deletes the VMs after the scan.
 
-* [artifact-bucket-delete-object-access](required-base-permissions/artifact-bucket-delete-object-access)
-* [artifact-bucket-list-access](required-base-permissions/artifact-bucket-list-access)
-* [artifact-bucket-put-policy-access](required-base-permissions/artifact-bucket-put-policy-access)
-* [artifact-bucket-write-access](required-base-permissions/artifact-bucket-write-access)
-* [assume-role-other-accounts](required-base-permissions/assume-role-other-accounts)
-* [cf-template-bucket-access](required-base-permissions/cf-template-bucket-access)
-* [cortex-communications-bucket-access](required-base-permissions/cortex-communications-bucket-access)
-* [cortex-communications-proxy-bucket-access](required-base-permissions/cortex-communications-proxy-bucket-access)
-* [cortex-ssm-read](required-base-permissions/cortex-ssm-read)
-* [dspm-kms-access](required-base-permissions/dspm-kms-access)
-* [redshit-operations](required-base-permissions/redshit-operations)
-* [saas-role-policy](required-base-permissions/saas-role-policy)
-* [saas-role-policy-ec2](required-base-permissions/saas-role-policy-ec2)
-* [scanner-communications-bucket-access](required-base-permissions/scanner-communications-bucket-access)
+The following table lists the policies that every outpost uses:
+
+| Role or policy                                                                                                                                   | Description                                                                                                                                                                                              | Created                                                                           |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| [Artifact bucket delete policy (artifact-bucket-delete-object-access)](required-base-permissions/artifact-bucket-delete-object-access)           | Lets Cortex Data Security delete DSPM scan data that is no longer needed. Covers only the outpost's artifact buckets, which store temporary data for DSPM scans.                                         | For every outpost                                                                 |
+| [Artifact bucket list policy (artifact-bucket-list-access)](required-base-permissions/artifact-bucket-list-access)                               | Lets Cortex Data Security and the DSPM scanner list DSPM scan data. Covers only the outpost's artifact buckets, which store temporary data for DSPM scans.                                               | For every outpost                                                                 |
+| [Artifact bucket policy management (artifact-bucket-put-policy-access)](required-base-permissions/artifact-bucket-put-policy-access)             | Lets Cortex Data Security read and update the bucket policies that control access to DSPM scan data. Covers only the outpost's artifact buckets, which store temporary data for DSPM scans.              | For every outpost                                                                 |
+| [Artifact bucket read and write policy (artifact-bucket-write-access)](required-base-permissions/artifact-bucket-write-access)                   | Lets the DSPM scanner read and write DSPM scan data. Covers only the outpost's artifact buckets, which store temporary data for DSPM scans.                                                              | For every outpost                                                                 |
+| [Cross-account access policy (assume-role-other-accounts)](required-base-permissions/assume-role-other-accounts)                                 | Lets the scanners assume roles in the AWS accounts that you monitor. Works only for roles that also trust the scanner role.                                                                              | For every outpost                                                                 |
+| [CloudFormation template bucket policy (cf-template-bucket-access)](required-base-permissions/cf-template-bucket-access)                         | Lets Cortex Data Security read and write objects in the bucket that stores the outpost's CloudFormation templates. Covers only this bucket.                                                              | For every outpost                                                                 |
+| [Communication bucket access policy (cortex-communications-bucket-access)](required-base-permissions/cortex-communications-bucket-access)        | Lets Cortex Data Security exchange scan data with the scanners. Covers only the outpost's communication buckets.                                                                                         | For every outpost                                                                 |
+| [Proxy VM bucket access policy (cortex-communications-proxy-bucket-access)](required-base-permissions/cortex-communications-proxy-bucket-access) | Lets the proxy VM write its logs. Covers only the log folder in the outpost's communication buckets.                                                                                                     | For every outpost, unless **Outpost networking** is set to **Egress routing off** |
+| [Parameter Store read policy (cortex-ssm-read)](required-base-permissions/cortex-ssm-read)                                                       | Lets the scanners read parameters in AWS Systems Manager Parameter Store. Covers only parameters that belong to the outpost.                                                                             | For every outpost                                                                 |
+| [DSPM encryption key policy (dspm-kms-access)](required-base-permissions/dspm-kms-access)                                                        | Lets the DSPM scanner use AWS KMS keys to read encrypted data in the accounts that you monitor. Works only for keys that also give the scanner access. Denies direct use of keys in the outpost account. | For every outpost                                                                 |
+| [Redshift scanning policy (redshit-operations)](required-base-permissions/redshit-operations)                                                    | Lets Cortex Data Security use encryption keys and Availability Zones for Amazon Redshift scans, which run on a temporary copy of the data in the outpost account.                                        | For every outpost                                                                 |
+| [Main outpost role core policy (saas-role-policy)](required-base-permissions/saas-role-policy)                                                   | Lets Cortex Data Security assign scanner roles, read scan messages, manage scan parameters, and assume roles in the AWS accounts that you monitor. Any role that it assumes must also trust the outpost. | For every outpost                                                                 |
+| [Main outpost role EC2 policy (saas-role-policy-ec2)](required-base-permissions/saas-role-policy-ec2)                                            | Lets Cortex Data Security create, network, and delete the temporary scanner and proxy VMs in the outpost account.                                                                                        | For every outpost                                                                 |
+| [Scanner bucket access policy (scanner-communications-bucket-access)](required-base-permissions/scanner-communications-bucket-access)            | Lets the scanners read scan input and write scan results. Covers only the outpost's communication buckets.                                                                                               | For every outpost                                                                 |

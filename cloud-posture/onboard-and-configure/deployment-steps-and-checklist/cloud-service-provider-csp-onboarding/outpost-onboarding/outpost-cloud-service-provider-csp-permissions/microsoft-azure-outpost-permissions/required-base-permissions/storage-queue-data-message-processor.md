@@ -1,17 +1,25 @@
 ---
 description: >-
-  Review the Microsoft Azure outpost permissions that Cortex Cloud requests for
-  the Storage Queue Data Message Processor role in the Required base permissions
-  module.
+  Review the Microsoft Azure role that lets Cortex Cloud read messages about new
+  scan data in an outpost.
 tags:
   - cortex-cloud-posture
   - cortex-cloud
 ---
 
-# Storage Queue Data Message Processor
+# Storage Queue Data Message Processor (Built-in role)
 
-The following Azure permissions are granted by the **Storage Queue Data Message Processor** role.
+Microsoft built-in role that lets Cortex Cloud read and process messages in the outpost's communication queues. The messages tell Cortex Cloud that new scan data is available.
 
-| Permission                                          | Assigned To (Component)                                                             | Applies To (Scope) | Principal (Identity)        | Description                                                                                                                                       |
-| --------------------------------------------------- | ----------------------------------------------------------------------------------- | ------------------ | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Storage Queue Data Message Processor** (built-in) | `cortex-<resources_sufix>` (Resource Group) \[Condition: queue name like `*bc-sq*`] | Resource group     | Outpost app registration SP | Built-in role granting read/process access to Storage Queue messages used for outpost event processing. Conditioned to queues matching `*bc-sq*`. |
+|                  |                                                                                                       |
+| ---------------- | ----------------------------------------------------------------------------------------------------- |
+| Created          | For every outpost.                                                                                    |
+| Assigned to      | The service principal of the outpost app registration.                                                |
+| Assignment scope | Outpost resource group only. The role can read and process messages only in the communication queues. |
+| Used by          | Cortex Cloud, to find out when scan data is ready.                                                    |
+
+**Storage Queue Data Message Processor permissions:**
+
+| Permission                                          | Purpose                                                                                                                                           |
+| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Storage Queue Data Message Processor** (built-in) | Built-in role granting read/process access to Storage Queue messages used for outpost event processing. Conditioned to queues matching `*bc-sq*`. |

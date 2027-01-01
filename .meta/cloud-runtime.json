@@ -1554,85 +1554,85 @@
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "artifact-bucket-delete-object-access",
+                                  "title": "Artifact bucket delete policy (artifact-bucket-delete-object-access)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/artifact-bucket-delete-object-access",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "artifact-bucket-list-access",
+                                  "title": "Artifact bucket list policy (artifact-bucket-list-access)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/artifact-bucket-list-access",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "artifact-bucket-put-policy-access",
+                                  "title": "Artifact bucket policy management (artifact-bucket-put-policy-access)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/artifact-bucket-put-policy-access",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "artifact-bucket-write-access",
+                                  "title": "Artifact bucket read and write policy (artifact-bucket-write-access)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/artifact-bucket-write-access",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "assume-role-other-accounts",
+                                  "title": "Cross-account access policy (assume-role-other-accounts)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/assume-role-other-accounts",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "cf-template-bucket-access",
+                                  "title": "CloudFormation template bucket policy (cf-template-bucket-access)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/cf-template-bucket-access",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "cortex-communications-bucket-access",
+                                  "title": "Communication bucket access policy (cortex-communications-bucket-access)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/cortex-communications-bucket-access",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "cortex-communications-proxy-bucket-access",
+                                  "title": "Proxy VM bucket access policy (cortex-communications-proxy-bucket-access)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/cortex-communications-proxy-bucket-access",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "cortex-ssm-read",
+                                  "title": "Parameter Store read policy (cortex-ssm-read)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/cortex-ssm-read",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "dspm-kms-access",
+                                  "title": "DSPM encryption key policy (dspm-kms-access)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/dspm-kms-access",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "redshit-operations",
+                                  "title": "Redshift scanning policy (redshit-operations)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/redshit-operations",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "saas-role-policy",
+                                  "title": "Main outpost role core policy (saas-role-policy)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/saas-role-policy",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "saas-role-policy-ec2",
+                                  "title": "Main outpost role EC2 policy (saas-role-policy-ec2)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/saas-role-policy-ec2",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "scanner-communications-bucket-access",
+                                  "title": "Scanner bucket access policy (scanner-communications-bucket-access)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/scanner-communications-bucket-access",
                                   "type": "document",
                                   "children": []
@@ -1640,12 +1640,12 @@
                               ]
                             },
                             {
-                              "title": "ADS permissions",
+                              "title": "Agentless Disk Scanning (ADS) permissions",
                               "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/ads",
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "saas-role-policy-ec2",
+                                  "title": "Main outpost role EC2 policy (saas-role-policy-ec2)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/ads/saas-role-policy-ec2",
                                   "type": "document",
                                   "children": []
@@ -1653,30 +1653,30 @@
                               ]
                             },
                             {
-                              "title": "DSPM permissions",
+                              "title": "Data Security Posture Management (DSPM) permissions",
                               "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm",
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "allow_outbound_federation_policy",
+                                  "title": "Outbound identity federation policy (allow_outbound_federation_policy)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/allow-outbound-federation-policy",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "redshit-operations",
+                                  "title": "Redshift scanning policy (redshit-operations)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/redshit-operations",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "redshit-operations (CloudFormation only)",
+                                  "title": "Redshift scanning policy, CloudFormation only (redshit-operations)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/redshit-operations-cloudformation-only",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "saas-role-policy-ec2",
+                                  "title": "Main outpost role EC2 policy (saas-role-policy-ec2)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/saas-role-policy-ec2",
                                   "type": "document",
                                   "children": []
@@ -1696,76 +1696,76 @@
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "Key Vault access policy",
-                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/key-vault-access-policy",
+                                  "title": "Main outpost role ({resource-group-name}-cortex-role)",
+                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/wo-role",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "Storage Blob Data Contributor",
+                                  "title": "Storage Blob Data Contributor (Built-in role)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/storage-blob-data-contributor",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "Storage Queue Data Message Processor",
+                                  "title": "Storage Queue Data Message Processor (Built-in role)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/storage-queue-data-message-processor",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "wo-role",
-                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/wo-role",
+                                  "title": "Key Vault access policy",
+                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/key-vault-access-policy",
                                   "type": "document",
                                   "children": []
                                 }
                               ]
                             },
                             {
-                              "title": "ADS permissions",
+                              "title": "Agentless Disk Scanning (ADS) permissions",
                               "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/ads",
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "Storage Blob Data Contributor",
-                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/ads/storage-blob-data-contributor",
+                                  "title": "Main outpost role ({resource-group-name}-cortex-role)",
+                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/ads/wo-role",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "wo-role",
-                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/ads/wo-role",
+                                  "title": "Storage Blob Data Contributor (Built-in role)",
+                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/ads/storage-blob-data-contributor",
                                   "type": "document",
                                   "children": []
                                 }
                               ]
                             },
                             {
-                              "title": "DSPM permissions",
+                              "title": "Data Security Posture Management (DSPM) permissions",
                               "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm",
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "Key Vault access policy",
-                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/key-vault-access-policy",
-                                  "type": "document",
-                                  "children": []
-                                },
-                                {
-                                  "title": "private-endpoint-role",
+                                  "title": "Private endpoint role ({resource-group-name}-private-endpoint-role)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/private-endpoint-role",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "Storage Blob Data Contributor",
+                                  "title": "Main outpost role ({resource-group-name}-cortex-role)",
+                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/wo-role",
+                                  "type": "document",
+                                  "children": []
+                                },
+                                {
+                                  "title": "Storage Blob Data Contributor (Built-in role)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/storage-blob-data-contributor",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "wo-role",
-                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/wo-role",
+                                  "title": "Key Vault access policy",
+                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/dspm/key-vault-access-policy",
                                   "type": "document",
                                   "children": []
                                 }
@@ -1777,14 +1777,14 @@
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "Key Vault access policy",
-                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/registry/key-vault-access-policy",
+                                  "title": "Storage Blob Data Contributor (Built-in role)",
+                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/registry/storage-blob-data-contributor",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "Storage Blob Data Contributor",
-                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/registry/storage-blob-data-contributor",
+                                  "title": "Key Vault access policy",
+                                  "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/registry/key-vault-access-policy",
                                   "type": "document",
                                   "children": []
                                 }
@@ -1796,7 +1796,7 @@
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "Storage Blob Data Contributor",
+                                  "title": "Storage Blob Data Contributor (Built-in role)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/serverless/storage-blob-data-contributor",
                                   "type": "document",
                                   "children": []
@@ -1809,7 +1809,7 @@
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "wo-role",
+                                  "title": "Main outpost role ({resource-group-name}-cortex-role)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/proxy/wo-role",
                                   "type": "document",
                                   "children": []
@@ -1822,7 +1822,7 @@
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "Microsoft Graph application permission",
+                                  "title": "Microsoft Graph application permission (Application.Read.All)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/graph-application-integration/microsoft-graph-application-permission",
                                   "type": "document",
                                   "children": []
@@ -1842,43 +1842,43 @@
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "dspmCustomerDataStorage",
+                                  "title": "Customer data bucket export role (dspmCustomerDataStorage_{suffix})",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/dspmcustomerdatastorage",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "dspmDeleteCustomerDataStorage",
+                                  "title": "Customer data bucket delete role (dspmDeleteCustomerDataStorage_{suffix})",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/dspmdeletecustomerdatastorage",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/compute.admin",
+                                  "title": "Compute Admin (roles/compute.admin)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/roles-compute-admin",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/iam.serviceAccountTokenCreator",
+                                  "title": "Service Account Token Creator (roles/iam.serviceAccountTokenCreator)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/roles-iam-serviceaccounttokencreator",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/iam.serviceAccountUser",
+                                  "title": "Service Account User (roles/iam.serviceAccountUser)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/roles-iam-serviceaccountuser",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/pubsub.subscriber",
+                                  "title": "Pub/Sub Subscriber (roles/pubsub.subscriber)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/roles-pubsub-subscriber",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "scanRunnerBucketRole",
+                                  "title": "Scan runner bucket role (scanRunnerBucketRole_{suffix})",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/required-base-permissions/scanrunnerbucketrole",
                                   "type": "document",
                                   "children": []
@@ -1886,30 +1886,30 @@
                               ]
                             },
                             {
-                              "title": "DSPM permissions",
+                              "title": "Data Security Posture Management (DSPM) permissions",
                               "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm",
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "dspmBigQuery",
+                                  "title": "DSPM BigQuery role (dspmBigQuery_{suffix})",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/dspmbigquery",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "dspmCloudKMS",
+                                  "title": "DSPM Cloud KMS role (dspmCloudKMS_{suffix})",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/dspmcloudkms",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "dspmCloudSql",
+                                  "title": "DSPM Cloud SQL role (dspmCloudSql_{suffix})",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/dspmcloudsql",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "dspmSecretManager",
+                                  "title": "Secret management role (dspmSecretManager_{suffix})",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/dspmsecretmanager",
                                   "type": "document",
                                   "children": []
@@ -1921,37 +1921,37 @@
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/bigtable.reader",
+                                  "title": "Bigtable Reader (roles/bigtable.reader)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-bigtable-reader",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/cloudkms.cryptoKeyEncrypterDecrypter",
+                                  "title": "Cloud KMS CryptoKey Encrypter/Decrypter (roles/cloudkms.cryptoKeyEncrypterDecrypter)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-cloudkms-cryptokeyencrypterdecrypter",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/cloudkms.viewer",
+                                  "title": "Cloud KMS Viewer (roles/cloudkms.viewer)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-cloudkms-viewer",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/cloudsql.client",
+                                  "title": "Cloud SQL Client (roles/cloudsql.client)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-cloudsql-client",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/secretmanager.secretAccessor",
+                                  "title": "Secret Manager Secret Accessor (roles/secretmanager.secretAccessor)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-secretmanager-secretaccessor",
                                   "type": "document",
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/servicenetworking.serviceAgent",
+                                  "title": "Service Networking Service Agent (roles/servicenetworking.serviceAgent)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/dspm/roles-servicenetworking-serviceagent",
                                   "type": "document",
                                   "children": []
@@ -1964,7 +1964,7 @@
                               "type": "document",
                               "children": [
                                 {
-                                  "title": "dspmSecretManager",
+                                  "title": "Secret management role (dspmSecretManager_{suffix})",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/registry/dspmsecretmanager",
                                   "type": "document",
                                   "children": []
@@ -1976,7 +1976,7 @@
                                   "children": []
                                 },
                                 {
-                                  "title": "roles/secretmanager.secretAccessor",
+                                  "title": "Secret Manager Secret Accessor (roles/secretmanager.secretAccessor)",
                                   "path": "onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions/registry/roles-secretmanager-secretaccessor",
                                   "type": "document",
                                   "children": []

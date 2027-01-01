@@ -1,7 +1,7 @@
 ---
 description: >-
-  Review the Microsoft Azure outpost permissions that Cortex Cloud requests for
-  the Required base permissions module, organized by role.
+  Review the Microsoft Azure base permissions that every Cortex Cloud outpost
+  needs, organized by role.
 tags:
   - cortex-cloud-posture
   - cortex-cloud
@@ -9,9 +9,13 @@ tags:
 
 # Required base permissions
 
-The following Azure roles are required for the **Required base permissions** module.
+Required base permissions let Cortex Cloud run the outpost. Cortex Cloud creates temporary scanner VMs, exchanges scan data with them through Azure storage, and deletes the VMs after the scan.
 
-* [Key Vault access policy](required-base-permissions/key-vault-access-policy)
-* [Storage Blob Data Contributor](required-base-permissions/storage-blob-data-contributor)
-* [Storage Queue Data Message Processor](required-base-permissions/storage-queue-data-message-processor)
-* [wo-role](required-base-permissions/wo-role)
+The following table lists the roles that every outpost uses:
+
+| Role or policy                                                                                                         | Description                                                                                                                                                                                            | Created                                                                                                                                    |
+| ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Main outpost role ({resource-group-name}-cortex-role)](required-base-permissions/wo-role)                             | Lets Cortex Cloud create, network, and delete the temporary scanner and proxy VMs. Covers only the outpost's resource group and, if **Outpost networking** is set to **Custom**, your virtual network. | For every outpost                                                                                                                          |
+| [Storage Blob Data Contributor (Built-in role)](required-base-permissions/storage-blob-data-contributor)               | Lets Cortex Cloud exchange scan data with the scanners. Can read and write blobs only in the outpost's communication containers.                                                                       | For every outpost                                                                                                                          |
+| [Storage Queue Data Message Processor (Built-in role)](required-base-permissions/storage-queue-data-message-processor) | Lets Cortex Cloud read and process messages about new scan data. Covers only the outpost's communication queues.                                                                                       | For every outpost                                                                                                                          |
+| [Key Vault access policy](required-base-permissions/key-vault-access-policy)                                           | Lets Cortex Cloud create, read, and delete the secrets that the outpost uses. Covers only the outpost key vault.                                                                                       | For outposts that you deployed with an earlier template. The current template gives the same access through the main outpost role instead. |

@@ -1,16 +1,25 @@
 ---
 description: >-
-  Review the Google Cloud Platform (GCP) outpost permissions that Cortex XDR
-  requests for the dspmCloudKMS role in the DSPM module.
+  Review the Google Cloud permissions that Cortex XDR uses to manage encryption
+  keys for DSPM scans in an outpost.
 tags:
   - cortex-xdr
 ---
 
-# dspmCloudKMS
+# DSPM Cloud KMS role (dspmCloudKMS\_{suffix})
 
-The following GCP permissions are granted by the `dspmCloudKMS` role.
+Custom IAM role that lets Cortex XDR create and manage Cloud KMS keys in the outpost project. The keys keep data encrypted during DSPM scans.
 
-| Permission                                | Description                                                                                                                                                                                                                  |
+|                  |                                                           |
+| ---------------- | --------------------------------------------------------- |
+| Created          | For every outpost.                                        |
+| Assigned to      | The Cortex XDR service account (`cortex-engine`).         |
+| Assignment scope | Outpost project only.                                     |
+| Used by          | Cortex XDR, to manage the encryption keys for DSPM scans. |
+
+**`dspmCloudKMS_{suffix}` permissions:**
+
+| Permission                                | Purpose                                                                                                                                                                                                                      |
 | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `cloudkms.cryptoKeys.create`              | Create a new cryptographic key. This key is used specifically for Bigtable encryption operations. It ensures that data extracted or processed during Bigtable scanning remains encrypted and secure.                         |
 | `cloudkms.cryptoKeys.getIamPolicy`        | Retrieve the IAM policy for a cryptographic key. This allows the system to verify access permissions for the keys used in Bigtable encryption, ensuring that only authorized entities can use them.                          |
