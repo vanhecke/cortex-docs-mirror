@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-31",
+  "source": "posture",
+  "sha": "09c11d12a7902d5b27759e8f88a0a39cc41c3a3f",
+  "headline": "A fourth quiet day closes the year — no posture rule changed",
+  "summary_md": "- **Nothing moved.** The run marker is the only file in the commit; no file under `posture/` was added, modified or withdrawn.\n- The corpus still holds **4,552 rules**, unchanged since the 2026-12-27 import.\n- Four settled days, none with any churn — the posture reference has not moved once since the baseline.",
+  "highlights": [
+    {
+      "title": "Quiet, not missed",
+      "detail": "The run marker's date advanced from 2026-12-30 to 2026-12-31 with its rule count held at 4,552, so the sync completed and found nothing changed upstream.",
+      "paths": []
+    }
+  ],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
