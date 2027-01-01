@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-31",
+  "source": "biocs",
+  "sha": "dc936df09de0dffa64163b99c82a601faac05766",
+  "headline": "Second quiet day in a row: the 360-rule BIOC catalog closes the year unchanged",
+  "summary_md": "- No BIOC rule changed. The export ran, found the same 360 rules it found yesterday, and wrote nothing under `biocs/`.\n- Nothing was added or withdrawn, so the catalog ends 2026 at the same 360 rules it was seeded with on 29 December.\n- No rule's severity, MITRE mapping, hunted event type or filter moved.\n- This is the second consecutive quiet day for this source.",
+  "highlights": [
+    {
+      "title": "The year-end export confirms a no-change day rather than a missed run",
+      "detail": "The commit's single changed file is the dated run marker, which the export rewrites on every run precisely so that a quiet day can be told apart from an export that never fired.",
+      "paths": [".meta/exported-biocs.json"]
+    }
+  ],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
