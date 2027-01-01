@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-31",
+  "source": "docs",
+  "sha": "846af2cc50eea14f53d81a7d67d82fd2d552070b",
+  "headline": "Outpost CSP permission pages rewritten across five books; AI Hub drops local models for KR and FR",
+  "summary_md": "- **Outpost CSP permissions** got a documentation rewrite, mirrored identically into Cortex Cloud Posture, Cloud Runtime, Data Security, XDR and XSIAM: 55 policy and role pages per book gained a *Created / Attached to / Assignment scope / Used by* summary table, and their permission tables shrank to *Permission* + *Purpose*.\n- Not one permission was added or removed — every identifier and its occurrence count is unchanged. This is presentation, not entitlement.\n- The index pages now state that **every outpost gets the permissions for all modules**, contradicting the previous claim that the wizard's capability selection changes which permissions are requested.\n- **AI Hub** gained a note that local model support for South Korea (KR) and France (FR) ends February 27, 2027.\n- **XDR Collectors 1.6.0** build numbers landed (Windows 1.6.0.5545, Linux 1.6.0.5548) and the release notes page moved from January 4 to January 6, 2027.",
+  "highlights": [
+    {
+      "title": "The wizard no longer decides which outpost permissions you get",
+      "detail": "All three CSP index pages replaced \"Depending on which security capabilities you select in the onboarding wizard, different permissions are requested\" with \"Every outpost gets the permissions for all modules, whichever security capabilities you select\" — only the Outpost networking option and proxy authentication (plus, on Azure, bringing your own app registration or managed identities) change them.",
+      "paths": [
+        "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions",
+        "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions",
+        "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions"
+      ]
+    },
+    {
+      "title": "AWS permission tables lost their per-permission Scope and Used By IAM Roles columns",
+      "detail": "Nineteen AWS policy pages dropped both columns, so tag conditions such as `managed_by: paloaltonetworks` are now stated once per page and once on the AWS index rather than per permission.",
+      "paths": [
+        "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions",
+        "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/redshit-operations",
+        "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/saas-role-policy-ec2"
+      ]
+    },
+    {
+      "title": "AI Hub local models for South Korea and France end February 27, 2027",
+      "detail": "A new note on all five AI Hub pages; the region/processing-route table above it is unchanged, so France and South Korea still appear under Supported Local Regions.",
+      "paths": [
+        "agentix/learn-about-cortex-agentix/agentic-ai-in-cortex-agentix/ai-hub",
+        "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/ai-hub",
+        "xdr/learn-about-cortex-xdr/agentic-ai-in-cortex-xdr/ai-hub"
+      ]
+    },
+    {
+      "title": "XDR Collectors 1.6.0 release notes renamed from January 4 to January 6, 2027",
+      "detail": "Both the Cortex XDR and Cortex Cloud Runtime Security pages moved, so bookmarks to the January 4 page break, and the placeholder 1.6.0.XXXX builds became Windows 1.6.0.5545 and Linux 1.6.0.5548.",
+      "paths": [
+        "xdr-rn/readme/features-introduced-in-2027/january-6-2027",
+        "cloud-runtime-rn/readme/features-introduced-in-2027-cloud/january-6-2027"
+      ]
+    },
+    {
+      "title": "Content release 2550 re-dated to 31 December 2026 and given a second version block",
+      "detail": "The index date moved from 28-December-2026, and the release notes gained content version 2550-44891 with two modified entries — Behavioral Threat Protection rules and the EDR detection module, on Windows, MacOS and Linux.",
+      "paths": [
+        "xdr-content-releases/readme/2550",
+        "xdr-content-releases/readme"
+      ]
+    },
+    {
+      "title": "Every outpost policy and role page was retitled",
+      "detail": "Slug-style titles became descriptive ones — `saas-role-policy-ec2` is now \"Main outpost role EC2 policy (saas-role-policy-ec2)\", `roles/pubsub.subscriber` is now \"Pub/Sub Subscriber (roles/pubsub.subscriber)\" — which also reordered the navigation in all five books.",
+      "paths": [
+        "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions"
+      ]
+    }
+  ],
+  "items": {
+    "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions": "Replaces the bullet list of modules with a table and adds a \"How AWS outpost permissions are assigned\" section.",
+    "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions": "Same restructure, and the bring-your-own-app-registration note now also covers bringing your own scanner managed identities.",
+    "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/google-cloud-platform-gcp-outpost-permissions": "Same restructure; states that role assignments cover only the outpost project or a single resource in it.",
+    "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/dspm/redshit-operations": "Rewritten to explain that Redshift data is restored to a temporary Serverless workgroup in the outpost account, scanned, then deleted.",
+    "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/amazon-web-services-aws-outpost-permissions/required-base-permissions/saas-role-policy-ec2": "Now described as the customer-managed policy for the temporary EBS volumes ADS scans; same ten ec2 permissions.",
+    "cloud-posture/onboard-and-configure/deployment-steps-and-checklist/cloud-service-provider-csp-onboarding/outpost-onboarding/outpost-cloud-service-provider-csp-permissions/microsoft-azure-outpost-permissions/required-base-permissions/wo-role": "Retitled to \"Main outpost role ({resource-group-name}-cortex-role)\" and given the new assignment summary table.",
+    "agentix/learn-about-cortex-agentix/agentic-ai-in-cortex-agentix/ai-hub": "Adds the note that local model support for South Korea (KR) and France (FR) ends February 27, 2027.",
+    "cloud-posture/get-started/agentic-ai-in-cortex-cloud/ai-hub": "Same KR/FR local model end-of-support note.",
+    "cloud-runtime/get-started/agentic-ai-in-cortex-cloud/ai-hub": "Same KR/FR local model end-of-support note.",
+    "xdr/learn-about-cortex-xdr/agentic-ai-in-cortex-xdr/ai-hub": "Same KR/FR local model end-of-support note.",
+    "xsiam/learn-about-cortex-xsiam/agentic-ai-in-cortex-xsiam/ai-hub": "Same KR/FR local model end-of-support note.",
+    "xdr-rn/readme/features-introduced-in-2027/january-6-2027": "Renamed from january-4-2027; the XDR Collectors builds are now Windows 1.6.0.5545 and Linux 1.6.0.5548.",
+    "cloud-runtime-rn/readme/features-introduced-in-2027-cloud/january-6-2027": "Renamed from january-4-2027; same XDR Collectors build numbers for the Cortex Cloud 2.3 release.",
+    "xdr-rn/readme/maintenance-releases/xdr-collectors-160-major": "Placeholder builds replaced and the first deployment date restated as January 6, 2027.",
+    "xdr-content-releases/readme/2550": "Adds content version 2550-44891: Behavioral Threat Protection and EDR detection module rules modified on Windows, MacOS and Linux."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": true
+}
