@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-31",
+  "source": "content",
+  "sha": "756e1ec4cef08574ad5ff6bc95d74869fb4985f2",
+  "headline": "Four new packs land — Cisco Meraki, Cisco Webex, Asana and KOAT — as legacy cisco-meraki sheds 5,455 lines",
+  "summary_md": "- 168 packs on 9 upstream commits, +22,755/-6,003 — the month's heaviest content day by insertions, and the only one carrying four brand-new packs.\n- **Cisco Meraki Standard Connector** (+6,869/-0) arrives with OAuth 2.0 and an event collector while the legacy **cisco-meraki** pack drops 5,455 lines (#47017): the integration has moved, so existing Meraki instances need re-pointing.\n- **Cisco Webex** (+3,809/-0, #47049), **Asana Standard Connector** (+1,489/-0, #47008) and the **KOAT** MCP pack (+431/-0, #47108) are the other three new arrivals.\n- **ApiModules** takes +6,289/-3, the second-largest edit of the day and the shared layer every integration imports.\n- 131 of the 168 packs sit in two tight bands (68 at +9/-2, 63 at +4/-1) and carry nothing but a version bump; the only commit of the day that sweeps that broadly is \"Bump core packs for locking version 8.17\" (#47111).",
+  "highlights": [
+    {
+      "title": "Cisco Meraki is rebuilt as a standard connector with OAuth 2.0",
+      "detail": "#47017 adds CiscoMerakiStandardConnector at +6,869/-0 with OAuth 2.0 and an event collector, while the old cisco-meraki pack goes +203/-5,455 — the day's only large deletion and a migration rather than an in-place upgrade.",
+      "paths": [
+        "Packs/CiscoMerakiStandardConnector",
+        "Packs/cisco-meraki"
+      ]
+    },
+    {
+      "title": "ApiModules grows by 6,289 lines against 3 deletions",
+      "detail": "The second-largest edit of the day in the shared module layer that every integration imports; three of the day's four new packs are standard connectors, but the snapshot does not tie the addition to any one of them.",
+      "paths": [
+        "Packs/ApiModules"
+      ]
+    },
+    {
+      "title": "Cisco Webex and Asana Standard Connector are new packs",
+      "detail": "Cisco Webex arrives at +3,809/-0 (#47049) and the Asana Event Collector ships as Asana Standard Connector at +1,489/-0 (#47008) — two new ingestion sources with no prior pack to upgrade from.",
+      "paths": [
+        "Packs/CiscoWebex",
+        "Packs/AsanaStandardConnector"
+      ]
+    },
+    {
+      "title": "SentinelOne V2 gains UAM filters and Emerging Threats commands",
+      "detail": "+2,171/-245 under #47116: multi-select UAM view types, a UAM severity filter and new Emerging Threats commands — the largest edit to an existing integration pack on the day.",
+      "paths": [
+        "Packs/SentinelOne"
+      ]
+    },
+    {
+      "title": "131 of 168 packs carry only a version bump",
+      "detail": "68 packs move by exactly +9/-2 and another 63 by exactly +4/-1, from AWS-EC2 and AnsibleTower through to rasterize and WindowsForensics — mechanical breadth, consistent with the 8.17 core-pack version lock in #47111.",
+      "paths": [
+        "Packs/AWS-EC2",
+        "Packs/AnsibleTower",
+        "Packs/qualys",
+        "Packs/rasterize"
+      ]
+    },
+    {
+      "title": "Two import-time bugs are fixed",
+      "detail": "GreyNoise (+63/-2) stops returning 403 on IP lookups with Community API keys (#47042, merged as #47110), and NodeZeroMCP (+15/-3) and Databricks (+25/-2) are fixed for ModuleNotFoundError on named ApiModule imports (#47130).",
+      "paths": [
+        "Packs/GreyNoise",
+        "Packs/NodeZeroMCP",
+        "Packs/Databricks"
+      ]
+    }
+  ],
+  "items": {
+    "Packs/CiscoMerakiStandardConnector": "New pack, +6,869/-0: Cisco Meraki with OAuth 2.0, an event collector and a standard connector (#47017).",
+    "Packs/ApiModules": "+6,289/-3, the day's second-largest edit in the shared module layer; no commit subject names it directly.",
+    "Packs/CiscoWebex": "New pack, +3,809/-0 (#47049) — a new ingestion source with no prior pack.",
+    "Packs/SentinelOne": "+2,171/-245: multi-select UAM view types, a UAM severity filter and Emerging Threats commands (#47116).",
+    "Packs/AsanaStandardConnector": "New pack, +1,489/-0: the Asana Event Collector, CIAC-18502 (#47008).",
+    "Packs/cisco-meraki": "+203/-5,455 — the legacy Meraki pack emptied as the integration moved to CiscoMerakiStandardConnector (#47017).",
+    "Packs/KOAT": "New pack, +431/-0: the KOAT MCP pack (#47108).",
+    "Packs/GreyNoise": "+63/-2: fixes 403 responses on IP lookups made with Community API keys (#47042, merged as #47110).",
+    "Packs/Databricks": "+25/-2: fixes ModuleNotFoundError for named ApiModule imports (#47130).",
+    "Packs/NodeZeroMCP": "+15/-3: fixes ModuleNotFoundError for named ApiModule imports (#47130).",
+    "Packs/MajorBreachesInvestigationandResponse": "+44/-9, the largest change outside the day's named commits; no commit subject names it.",
+    "Packs/Cherwell": "+42/-8; no commit subject of the day names it.",
+    "Packs/Troubleshoot": "+39/-8; no commit subject of the day names it.",
+    "Packs/DiscernSecurityMCP": "+24/-1, one of three MCP packs sharing that exact churn with GenericMCP and PanoraysMCP.",
+    "Packs/AnsibleTower": "A bare +9/-2 version bump, the first of 68 identical pack changes on the day."
+  },
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
