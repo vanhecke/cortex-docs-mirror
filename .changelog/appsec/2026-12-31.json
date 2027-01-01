@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-31",
+  "source": "appsec",
+  "sha": "04408549e6974609e37ac26d5e54c726396c73a4",
+  "headline": "No AppSec rule changed; a fourth consecutive quiet day",
+  "summary_md": "- **No rule changed.** The export touched no file under `appsec/` — nothing added, withdrawn, renamed or edited.\n- The run marker holds at **1,828 rules**, unchanged since the 27 December baseline.\n- Fourth quiet day in a row, closing the year: **27 December** is still the only day any AppSec rule has moved.\n- The marker advanced **30 → 31 December**, confirming the export ran.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
