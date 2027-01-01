@@ -1,0 +1,890 @@
+{
+  "date": "2026-12-31",
+  "sha": "d372ced86e65aa1d911d19f7ecf0bc202712b513",
+  "committed_at": "2026-12-31T19:34:40+02:00",
+  "packs": [
+    {
+      "name": "AWS-EC2",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AWS-Enrichment-Remediation",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AWS-IAM",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AWS-Organizations",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AWS-Route53",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AWS-S3",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AWS_SystemManager",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AccessInvestigation",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Active_Directory_Query",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AggregatedScripts",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AnsibleTower",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ApiModules",
+      "insertions": 6289,
+      "deletions": 3
+    },
+    {
+      "name": "ArcherRSA",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AsanaStandardConnector",
+      "insertions": 1489,
+      "deletions": 0
+    },
+    {
+      "name": "Asset",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AtlassianCloudMCP",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "Attlasian",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "AutoFocus",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AwakeSecurity",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Azure-Enrichment-Remediation",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AzureCompute",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "AzureNetworkSecurityGroups",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Base",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "BeyondTrust_Password_Safe",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "BigFix",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "BluecatAddressManager",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "C2sec",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CIRCL",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CarbonBlackDefense",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CarbonBlackEnterpriseEDR",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Carbon_Black_Enterprise_Response",
+      "insertions": 22,
+      "deletions": 4
+    },
+    {
+      "name": "Change_Management",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CheckPhish",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Cherwell",
+      "insertions": 42,
+      "deletions": 8
+    },
+    {
+      "name": "CircleCI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CiscoASA",
+      "insertions": 6,
+      "deletions": 0
+    },
+    {
+      "name": "CiscoFirepower",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CiscoMerakiStandardConnector",
+      "insertions": 6869,
+      "deletions": 0
+    },
+    {
+      "name": "CiscoWebex",
+      "insertions": 3809,
+      "deletions": 0
+    },
+    {
+      "name": "CloudIncidentResponse",
+      "insertions": 34,
+      "deletions": 7
+    },
+    {
+      "name": "CloudflareMCP",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "CommonDashboards",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CommonPlaybooks",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CommonReports",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CommonScripts",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CommonTypes",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CommonWidgets",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "ContentManagement",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Core",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CoreAlertFields",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CortexAttackSurfaceManagement",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CortexResponseAndRemediation",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CortexXDR",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "CounterTack",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CrowdStrikeOpenAPI",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "CuckooSandbox",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "DBotTruthBombs",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "Databricks",
+      "insertions": 25,
+      "deletions": 2
+    },
+    {
+      "name": "DefaultPlaybook",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "DemistoLocking",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "DemistoRESTAPI",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "DiscernSecurityMCP",
+      "insertions": 24,
+      "deletions": 1
+    },
+    {
+      "name": "EDL",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "EasyVista",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Envoy",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedAlienVault",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedBlocklist_de",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedBruteForceBlocker",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedCloudflare",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedDShield",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedFeodoTracker",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedMajesticMillion",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedMitreAttackv2",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "FeedSpamhaus",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedTorExitAddresses",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FeedUnit42v2",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Feedsslabusech",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FidelisElevateNetwork",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FidelisEndpoint",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FiltersAndTransformers",
+      "insertions": 23,
+      "deletions": 5
+    },
+    {
+      "name": "FireEyeETP",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Forescout",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FortiSIEM",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "FreshDesk",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GCP-Enrichment-Remediation",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "GCP-IAM",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "GDPR",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "GenericMCP",
+      "insertions": 24,
+      "deletions": 1
+    },
+    {
+      "name": "GitHubMCP",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "GoogleCloudCompute",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "GoogleKeyManagementService",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "GreyNoise",
+      "insertions": 63,
+      "deletions": 2
+    },
+    {
+      "name": "HelloIAMWorld",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "HelloWorld",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Identity",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "ImageOCR",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Imperva_WAF",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "Incapsula",
+      "insertions": 29,
+      "deletions": 6
+    },
+    {
+      "name": "IvantiHeat",
+      "insertions": 27,
+      "deletions": 5
+    },
+    {
+      "name": "Jira",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "JsonWhoIs",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "KOAT",
+      "insertions": 431,
+      "deletions": 0
+    },
+    {
+      "name": "LogRhythmRest",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Lokpath_Keylight",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Looker",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MITRECoA",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "ML",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MajorBreachesInvestigationandResponse",
+      "insertions": 44,
+      "deletions": 9
+    },
+    {
+      "name": "Malware",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "MalwareInvestigationAndResponse",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "MaxMind_GeoIP2",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "MicrosoftGraphIdentityandAccess",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftGraphUser",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "MicrosoftTeams",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "NodeZeroMCP",
+      "insertions": 15,
+      "deletions": 3
+    },
+    {
+      "name": "OnboardingIntegration",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PAN-OS",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Packetsled",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Palo_Alto_Networks_WildFire",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "PanoraysMCP",
+      "insertions": 24,
+      "deletions": 1
+    },
+    {
+      "name": "Perch",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PhishLabs",
+      "insertions": 17,
+      "deletions": 3
+    },
+    {
+      "name": "Pipl",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PrismaAccess",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "PrismaCloud",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "ProofpointServerProtection",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "RSANetWitnessEndpoint",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "RTIR",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Ransomware",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "Rapid7_Nexpose",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Salesforce",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "SentinelOne",
+      "insertions": 2171,
+      "deletions": 245
+    },
+    {
+      "name": "ServiceNow",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "ServiceNowMCP",
+      "insertions": 7,
+      "deletions": 1
+    },
+    {
+      "name": "ShiftManagement",
+      "insertions": 19,
+      "deletions": 4
+    },
+    {
+      "name": "SignalSciences",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Slack",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "SplunkPy",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Stealthwatch_Cloud",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SymantecBlueCoatMalwareAnalysis",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SymantecEndpointProtection",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "SymantecManagementCenter",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TIM_Processing",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "TIM_SIEM",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Tanium",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TaniumThreatResponse",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Telegram",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Tenable_io",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "ThreatExchange",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ThreatIntelReports",
+      "insertions": 18,
+      "deletions": 4
+    },
+    {
+      "name": "ThreatIntelligenceManagement",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "ThreatMiner",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "ThreatX",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "TrendMicroDDA",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Troubleshoot",
+      "insertions": 39,
+      "deletions": 8
+    },
+    {
+      "name": "Unit42Intel",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Unit42ThreatIntelligencebyPaloAltoNetworks",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "Venafi",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "VirusTotal",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "VulnDB",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "WhatIsMyBrowser",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "Whois",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "WindowsForensics",
+      "insertions": 9,
+      "deletions": 2
+    },
+    {
+      "name": "cisco-ise",
+      "insertions": 10,
+      "deletions": 3
+    },
+    {
+      "name": "cisco-meraki",
+      "insertions": 203,
+      "deletions": 5455
+    },
+    {
+      "name": "ctf01",
+      "insertions": 14,
+      "deletions": 3
+    },
+    {
+      "name": "qualys",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "rasterize",
+      "insertions": 4,
+      "deletions": 1
+    },
+    {
+      "name": "{cisco-meraki",
+      "insertions": 0,
+      "deletions": 0
+    }
+  ],
+  "commits": [
+    {
+      "sha": "5dbf173b39e6128422046bdf7a492a3854b62c3c",
+      "subject": "Add KOAT MCP pack (#47108)"
+    },
+    {
+      "sha": "4724931635fffea0cec3d38bbf82ed71087de355",
+      "subject": "SentinelOne V2 - multi-select UAM view types, UAM severity filter and Emerging Threats commands (#47116)"
+    },
+    {
+      "sha": "348aeba4b130185e2897f0447fd3d5f9f9c3d813",
+      "subject": "Added note about event's timezone (#47121)"
+    },
+    {
+      "sha": "15df3cfd1fad99987a2cfde060ee9c021e74ef2e",
+      "subject": "Bump core packs for locking version 8.17 (#47111)"
+    },
+    {
+      "sha": "074c7b94ef2816d7dde0f9ee2bb6121226fb5184",
+      "subject": "CIAC-18502: Asana Event Collector (Asana Standard Connector) (#47008)"
+    },
+    {
+      "sha": "cbfacaa49e535511b7a5dd9c5c6aeb28acf882f1",
+      "subject": "CIAC-18635: Cisco Meraki OAuth 2.0, event collector and standard connector pack (#47017)"
+    },
+    {
+      "sha": "85772889b66aaa69ed3ae31ac96b35ffd6b9aa4f",
+      "subject": "GreyNoise Community: fix 403 on ip lookups with Community API keys (#47042) (#47110)"
+    },
+    {
+      "sha": "e78bb79afdac527ccf196e4afbe8f380db6eb441",
+      "subject": "Fix ModuleNotFoundError for named ApiModule imports in NodeZeroMCP and Databricks (#47130)"
+    },
+    {
+      "sha": "d372ced86e65aa1d911d19f7ecf0bc202712b513",
+      "subject": "CIAC-18587: add the Cisco Webex pack (#47049)"
+    }
+  ]
+}
