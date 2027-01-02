@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-01",
+  "source": "biocs",
+  "sha": "95f1a794b6d3fb8513dec74435834ca15d1e81bd",
+  "headline": "Third quiet day running: the BIOC catalog opens 2027 at the same 360 rules",
+  "summary_md": "- No BIOC rule changed. The export ran and wrote nothing under `biocs/`.\n- The catalog enters 2027 at 360 rules, the count it has held since the 29 December seed.\n- Nothing was added or withdrawn, and no rule's severity, MITRE mapping, hunted event type or filter moved.\n- Third consecutive quiet day for this source.",
+  "highlights": [
+    {
+      "title": "The only changed file is the dated run marker, which moved to 2027-01-01",
+      "detail": "Its embedded count still reads 360, so the export saw the full catalog and found it unchanged rather than failing to fire.",
+      "paths": [".meta/exported-biocs.json"]
+    }
+  ],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
