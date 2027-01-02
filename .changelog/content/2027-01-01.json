@@ -1,0 +1,11 @@
+{
+  "date": "2027-01-01",
+  "source": "content",
+  "sha": "b64af186493a01a70a093b35aba17ba783725055",
+  "headline": "New Year's Day: no content packs changed, upstream head unmoved",
+  "summary_md": "- Nothing moved: the snapshot records **no packs changed and no commits** for the day.\n- Upstream did not advance either — the head is still 31 December's `d372ced`, unchanged from the previous day's snapshot.\n- No pack was added, updated or withdrawn, so there is nothing here to act on.\n- A full stop after a busy close to the year: 169 packs on 31 December, 5 on 30 December and 48 on 29 December.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
