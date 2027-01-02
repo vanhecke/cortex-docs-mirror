@@ -1,0 +1,11 @@
+{
+  "date": "2027-01-01",
+  "source": "analytics",
+  "sha": "9dc2448b9f3a5e11098c14bb5d32db3d7aa1676e",
+  "headline": "No detector changed; the year opens on a fifth quiet day",
+  "summary_md": "- **No detector changed.** The export touched no file under `analytics/` — nothing added, withdrawn, renamed or edited.\n- The run marker holds at **1,435 detectors**, unchanged since the 27 December batch.\n- Fifth quiet day in a row, and the first of 2027; **27 December** is still the last day any rule moved.\n- The marker advanced **31 December → 1 January**, a twenty-fourth consecutive export since the 4–8 December gap.",
+  "highlights": [],
+  "items": {},
+  "generated_by": "claude-code/claude-opus-5",
+  "truncated": false
+}
