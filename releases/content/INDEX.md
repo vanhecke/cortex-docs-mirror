@@ -1,5 +1,6 @@
 # Content pack releases, newest first
 
+- 2027-01-01 | 0 packs | 2027-01-01.md
 - 2026-12-31 | 169 packs | 2026-12-31.md
 - 2026-12-30 | 5 packs | 2026-12-30.md
 - 2026-12-29 | 48 packs | 2026-12-29.md

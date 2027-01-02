@@ -682,8 +682,10 @@ changes/2026-11-09-content.md
 changes/2026-11-09-docs.md
 changes/2026-11-10-analytics.md
 changes/2026-11-10-content.md
+changes/2026-11-10-docs.md
 changes/2026-11-11-analytics.md
 changes/2026-11-11-content.md
+changes/2026-11-11-docs.md
 changes/2026-11-12-analytics.md
 changes/2026-11-12-content.md
 changes/2026-11-12-docs.md
@@ -823,6 +825,13 @@ changes/2026-12-30-biocs.md
 changes/2026-12-30-content.md
 changes/2026-12-30-docs.md
 changes/2026-12-30-posture.md
+changes/2026-12-31-analytics.md
+changes/2026-12-31-appsec.md
+changes/2026-12-31-biocs.md
+changes/2026-12-31-content.md
+changes/2026-12-31-docs.md
+changes/2026-12-31-posture.md
+changes/2027-01-01-docs.md
 changes/INDEX.md
 platform/INDEX-advanced-tools.md
 platform/INDEX-agentic-ai-cortex-agentic-assistant.md
@@ -7738,6 +7747,7 @@ releases/content/2026-12-28.md
 releases/content/2026-12-29.md
 releases/content/2026-12-30.md
 releases/content/2026-12-31.md
+releases/content/2027-01-01.md
 releases/content/INDEX.md
 releases/data-security-rn/INDEX.md
 releases/data-security-rn/readme.md

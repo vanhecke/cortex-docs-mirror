@@ -2,6 +2,13 @@
 
 One line per day and source: date source | headline | file
 
+- 2027-01-01 docs | No documentation changes — the export ran and the portal held at 11,251 pages | 2027-01-01-docs.md
+- 2026-12-31 analytics | No detector changed; the year closes on a fourth quiet day | 2026-12-31-analytics.md
+- 2026-12-31 appsec | No AppSec rule changed; a fourth consecutive quiet day | 2026-12-31-appsec.md
+- 2026-12-31 biocs | Second quiet day in a row: the 360-rule BIOC catalog closes the year unchanged | 2026-12-31-biocs.md
+- 2026-12-31 content | Four new packs land — Cisco Meraki, Cisco Webex, Asana and KOAT — as legacy cisco-meraki sheds 5,455 lines | 2026-12-31-content.md
+- 2026-12-31 docs | Outpost CSP permission pages rewritten across five books; AI Hub drops local models for KR and FR | 2026-12-31-docs.md
+- 2026-12-31 posture | A fourth quiet day closes the year — no posture rule changed | 2026-12-31-posture.md
 - 2026-12-30 analytics | No detector changed; a third quiet day after the 27 December batch | 2026-12-30-analytics.md
 - 2026-12-30 appsec | No AppSec rule changed; a third consecutive quiet day | 2026-12-30-appsec.md
 - 2026-12-30 biocs | Quiet day: all 360 BIOC rules unchanged, no additions or withdrawals | 2026-12-30-biocs.md
@@ -143,8 +150,10 @@ One line per day and source: date source | headline | file
 - 2026-11-12 docs | Compliance scoring drops "Not Assessed"; Azure onboarding no longer asks for resource group write | 2026-11-12-docs.md
 - 2026-11-11 analytics | A third quiet day: no rule moved, detector count still 1,344 | 2026-11-11-analytics.md
 - 2026-11-11 content | Censys 3.2.4, BMC packs gain cloud licences, and enrichment scripts now skip XDR tenants | 2026-11-11-content.md
+- 2026-11-11 docs | XQL reference strips 116 dataset links; new YARA rules page; Windows 7 extended support now runs to 2027 | 2026-11-11-docs.md
 - 2026-11-10 analytics | A second quiet day: no rule moved, detector count still 1,344 | 2026-11-10-analytics.md
 - 2026-11-10 content | Cognyte Luminar V3 feeds added, Azure SQL Management commands migrated, GitHub Maltrail Feed deprecated | 2026-11-10-content.md
+- 2026-11-10 docs | XSIAM engine docs rebuilt; new Cortex Container Registry, Managed Services and Identity Security pages | 2026-11-10-docs.md
 - 2026-11-09 analytics | No rule moved the day after the 8 November SSO batch; count holds at 1,344 | 2026-11-09-analytics.md
 - 2026-11-09 content | Core migrates two scripts to Cortex built-in commands; 27 packs move only for docker image bumps | 2026-11-09-content.md
 - 2026-11-09 docs | Cortex XDR agent 9.4 enters every support matrix and 9.0 drops out | 2026-11-09-docs.md
